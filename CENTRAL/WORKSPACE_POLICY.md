@@ -28,4 +28,4 @@
 
 Jev 真實 smoke test 最多一次；若實際發現程式缺陷，最小修補、針對性回歸後才重測。缺金鑰或服務權限記 CREDENTIALS_UNAVAILABLE／具體原因，不能冒稱 live PASS，也不購買方案；其餘已授權工作繼續，採確定性 routing。
 
-API key 僅讀程序環境並用認證 header，不進程式、文件、TASK 或日誌。新輸出避免原始行情／完整帳戶外傳；Jev 僅接收任務摘要及允許選項。
+API key 優先讀程序環境；未提供時，僅實際 Jev 呼叫可按 DATA/local/jev.json 唯讀讀已授權的既有 .env，值只留當次 Adapter 私有記憶體並用認證 header。不改全域環境，不進程式、文件、TASK、CI secrets 或日誌；設定只存路徑，普通 dispatch 不讀憑證檔。新輸出避免原始行情／完整帳戶外傳；Jev 僅接收任務摘要及允許選項。

@@ -8,6 +8,8 @@ import re
 import time
 import urllib.error
 import urllib.request
+from pathlib import Path
+from jev_credentials import resolve_credentials
 
 ENDPOINT = 'https://api.typesafe.ai/v1/systemone'
 
@@ -58,12 +60,16 @@ def reject_credentials(value, *, environment=None):
 
 class JevAdapter:
     def __init__(self, *, model, environment=None, transport=None, timeout=15,
-                 max_payload_bytes=24000):
+                 max_payload_bytes=24000, repo_root=None):
         self.model = model
-        self.environment = os.environ if environment is None else environment
+        self.environment = environment
+        self.repo_root = Path(__file__).resolve().parents[1] if repo_root is None else Path(repo_root)
         self.transport = _http if transport is None else transport
         self.timeout = timeout
         self.max_payload_bytes = max_payload_bytes
+
+    def check_sensitive(self, value):
+        reject_credentials(value, environment=self.environment)
 
     def choose(self, state, choices, question):
         """Return sanitized advice or a safe unavailable/invalid reason, without retry."""
@@ -86,6 +92,12 @@ class JevAdapter:
             raise ValueError('input must be finite JSON') from None
         if len(encoded) > self.max_payload_bytes:
             raise ValueError('minimized payload too large')
+        credential_source = 'process'
+        if self.environment is None:
+            self.environment, reason, credential_source = resolve_credentials(repo_root=self.repo_root)
+            if reason:
+                return {'status': 'unavailable', 'reason': reason}
+        reject_credentials(body, environment=self.environment)
         key = self.environment.get('TYPESAFE_API_KEY') or self.environment.get('JEV_API_KEY')
         if not key:
             return {'status': 'unavailable', 'reason': 'CREDENTIALS_UNAVAILABLE'}
@@ -116,6 +128,7 @@ class JevAdapter:
         if not valid:
             return {'status': 'invalid', 'reason': 'INVALID_TYPED_RESPONSE'}
         return {'status': 'success', 'choice': choice, 'confidence': confidence,
+                'credential_source': credential_source,
                 'probabilities': dict(probabilities), 'model': self.model,
                 'usage': {n: usage[n] for n in ['input_tokens', 'output_tokens']},
                 'latency_ms': round((time.monotonic() - started) * 1000, 2)}

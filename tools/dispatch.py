@@ -57,7 +57,8 @@ def route_task(kind, *, deep=False, reason=None, profile=None, adviser=None, obj
                 if received.get('status') == 'success' and received.get('choice') in eligible:
                     selected = received['choice']
                     advice = {key: received[key] for key in [
-                        'status', 'choice', 'confidence', 'probabilities', 'model', 'usage', 'latency_ms']
+                        'status', 'choice', 'confidence', 'probabilities', 'model', 'usage', 'latency_ms',
+                        'credential_source']
                               if key in received}
                 elif received.get('status') == 'unavailable':
                     safe_reason = received.get('reason', '')
@@ -171,14 +172,18 @@ def main():
     parser.add_argument('--input', action='append', default=[])
     args = parser.parse_args()
     adviser = None
+    adapter = None
     if args.jev:
         from jev_adapter import JevAdapter
         settings = _policies()[1]['jev']
-        adviser = JevAdapter(model=settings['model'], timeout=settings['timeout_seconds'],
-                             max_payload_bytes=settings['max_payload_bytes']).choose
+        adapter = JevAdapter(model=settings['model'], timeout=settings['timeout_seconds'],
+                             max_payload_bytes=settings['max_payload_bytes'])
+        adviser = adapter.choose
     try:
         route = route_task(args.kind, deep=args.deep, reason=args.reason, profile=args.profile,
                            adviser=adviser, objective=args.objective)
+        if adapter is not None:
+            adapter.check_sensitive({'arguments':vars(args),'route':route})
         if args.task_id:
             if not args.deliverable or not args.agent:
                 raise ValueError('task preparation requires deliverable and agent')

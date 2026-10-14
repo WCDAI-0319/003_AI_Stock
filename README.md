@@ -92,4 +92,6 @@ python tools/dispatch.py --kind research --jev
 
 預設只列選路，不建立任務或啟動 Agent。Codex 可為尚無 TASK 的新工作加 --task-id、--objective、--deliverable、--agent、--write-scope 準備記錄；已發布 task_id 直接沿用，接續不重送。GPT 只更新兩份固定派工檔，Codex 是正式成果修改者，預設直接 main。GitHub 文件存在不代表自動喚醒；實際受理／工作看回執。沒有 Job 授權、gpt-dispatch、鎖／ACK 流程。
 
-Jev 僅讀 TYPESAFE_API_KEY／JEV_API_KEY 程序環境，缺金鑰或服務失敗維持原選路；目前環境未配置，實際 API 認證尚未驗證。介面遵循 [TypeSafe 官方 API](https://docs.typesafe.ai/api)，不輸出金鑰或整段研究資料。
+Jev 優先使用 TYPESAFE_API_KEY／JEV_API_KEY 程序環境；未提供時，僅在真正需要 Jev 呼叫時讀取被 Git 忽略的 DATA/local/jev.json 所指定既有 .env。設定只存 credentials_file 路徑，可參考 [jev.example.json](DATA/jev.example.json)，不能放 key 值。key 只留當次 Adapter 私有記憶體，不改全域環境；普通 dispatch 不讀憑證檔，CI 無本機設定仍正常 fallback。
+
+本機自動載入驗證見當前 TASK；桌面 App／OS 重啟與其他服務帳戶的存取權限另列實測範圍。介面遵循 [TypeSafe 官方 API](https://docs.typesafe.ai/api)，不輸出金鑰或整段研究資料。

@@ -31,4 +31,6 @@ python tools/dispatch.py --kind research --jev
 
 建立任務時另給 --task-id、--objective、--deliverable、--agent、--write-scope，必要時用 --input 指向既有成果。工具拒絕覆寫既有 TASK；接續直接更新原 TASK，避免重新派工。
 
-Jev 呼叫依 [官方 API](https://docs.typesafe.ai/api)、[Choice](https://docs.typesafe.ai/primitives/choice) 與 [Models](https://docs.typesafe.ai/models)；僅讀 TYPESAFE_API_KEY／JEV_API_KEY 程序環境，單次最長 15 秒、不自動重試。所有配置的這兩種 key 值都在 HTTP body、route 輸出與 TASK 持久化前排除。未配置或服務失敗照原 routing 繼續，TASK 保留简短原因，不能聲稱已通過真實服務驗證。
+Jev 呼叫依 [官方 API](https://docs.typesafe.ai/api)、[Choice](https://docs.typesafe.ai/primitives/choice) 與 [Models](https://docs.typesafe.ai/models)。環境任一 TYPESAFE_API_KEY／JEV_API_KEY 優先；否則由 gitignored DATA/local/jev.json 的 credentials_file 指定已授權 .env，僅在實際 Choice 呼叫時唯讀載入兩個允許名稱到 Adapter 私有記憶體。不寫 key、不修改全域環境；普通 dispatch、固定 profile 或唯一選項不讀該檔。
+
+單次 timeout 15 秒、不自動重試。所有已載入 key 在 HTTP body、route 輸出與 TASK 持久化前排除。缺設定／key、缺檔、無權限與格式無效分別回報 CREDENTIALS_UNAVAILABLE、CREDENTIALS_FILE_MISSING、CREDENTIALS_PERMISSION_DENIED、CREDENTIALS_CONFIG_INVALID／CREDENTIALS_FILE_INVALID，保留原因並照原 routing 繼續。CI 沒有本機設定時維持 fallback，不要求 CI secrets。實測 SUCCESS 才能報 live PASS。
