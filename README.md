@@ -2,7 +2,7 @@
 
 延續既有研究，主線為 **C1最大複利**。沿用[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)主要資料夾與文件權責，研究歷史／結論合併管理、模型架構／版本合併說明，採精簡派工。
 
-先讀本檔 → [目前狀態](CENTRAL/CURRENT_STATUS.md) → 狀態指定的 TASK；策略工作再讀[模型架構與目前版本](MODEL/LATEST_MODEL.md)。過去研究從[單一索引](RESULTS/RESEARCH_INDEX.md)找指定報告，不整樹重讀。數字以[本輪報告](RESULTS/c1_execution_activation_20261014/REPORT.md)及[比較表](RESULTS/c1_execution_activation_20261014/final_kpi_comparison.csv)為準。
+先讀本檔 → [目前狀態](CENTRAL/CURRENT_STATUS.md) → 有派工時讀固定 [CODEX_INPUT](CENTRAL/CODEX_INPUT.md)／[CODEX_JOB_STATE](CENTRAL/CODEX_JOB_STATE.md) → 同一 task_id 的 TASK；策略工作再讀[模型架構與目前版本](MODEL/LATEST_MODEL.md)。過去研究從[單一索引](RESULTS/RESEARCH_INDEX.md)找指定報告，不整樹重讀。數字以[本輪報告](RESULTS/c1_execution_activation_20261014/REPORT.md)及[比較表](RESULTS/c1_execution_activation_20261014/final_kpi_comparison.csv)為準。
 
 | 設定 | 2017–2025倍數 | 最大回撤 | 2026單年截至10/12 |
 |---|---:|---:|---:|
@@ -78,6 +78,7 @@ Initial_Files、002_TW_Stock及TW_Stock/DATA含所有子目錄為唯讀。只對
 | [ROADMAP](CENTRAL/ROADMAP.md)／[OPEN_PROBLEMS](CENTRAL/OPEN_PROBLEMS.md) | 主線順序／尚未排程問題 |
 | [WORKSPACE_POLICY](CENTRAL/WORKSPACE_POLICY.md) | 寫入、協作、Git、保存與清理 |
 | [DISPATCH_CONTRACT](CENTRAL/DISPATCH_CONTRACT.md) | 任務與交接、宿主派工、交付驗證 |
+| [CODEX_INPUT](CENTRAL/CODEX_INPUT.md)／[CODEX_JOB_STATE](CENTRAL/CODEX_JOB_STATE.md) | GPT 固定派工正文／初始指標；Codex 實際接手回執，詳細工作留唯一 TASK |
 | [AI_RUNTIME_LEVELS](CENTRAL/AI_RUNTIME_LEVELS.json) | 模型／推理等級與使用者決策界線 |
 | [SKILL_ROUTING_POLICY](CENTRAL/SKILL_ROUTING_POLICY.json) | 任務選 Skills 與可選 Jev 輔助 |
 | [模型架構與版本](MODEL/LATEST_MODEL.md) | 架構介面與目前版本指標，参数只引用版本檔 |
@@ -89,6 +90,6 @@ python tools/dispatch.py --kind validate --deep --reason '深入核對交割與�
 python tools/dispatch.py --kind research --jev
 ```
 
-預設只列選路，不建立任務或啟動 Agent。加 --task-id、--objective、--deliverable、--agent、--write-scope 可建立唯一 TASK，再由主 Agent 透過宿主工具派工。沒有 Job 授權、gpt-dispatch、鎖／ACK 流程。
+預設只列選路，不建立任務或啟動 Agent。Codex 可為尚無 TASK 的新工作加 --task-id、--objective、--deliverable、--agent、--write-scope 準備記錄；已發布 task_id 直接沿用，接續不重送。GPT 只更新兩份固定派工檔，Codex 是正式成果修改者，預設直接 main。GitHub 文件存在不代表自動喚醒；實際受理／工作看回執。沒有 Job 授權、gpt-dispatch、鎖／ACK 流程。
 
 Jev 僅讀 TYPESAFE_API_KEY／JEV_API_KEY 程序環境，缺金鑰或服務失敗維持原選路；目前環境未配置，實際 API 認證尚未驗證。介面遵循 [TypeSafe 官方 API](https://docs.typesafe.ai/api)，不輸出金鑰或整段研究資料。

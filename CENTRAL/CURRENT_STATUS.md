@@ -8,7 +8,9 @@
 
 仍保留的研究／實盤確認問題見 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)；數值與已測原因以主報告為準。
 
-ACTIVE：無正在修改的研究任務。最近完成：[文件合併與派工](../RESULTS/project_structure_20261014/TASK.md)，43 項合成檢查、來源比對及獨立審查通過。模型與研究歷史已合併說明，10 個 Skills 與 routing／Jev 介面可用。
+ACTIVE：[gov-003-lean-dispatch-jev-20261014](../RESULTS/gov-003-lean-dispatch-jev-20261014/TASK.md)。本對話直接 GO 已由原 Codex 接手，單一修改者 /root，不重新派工。固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)；正文發布與實際受理分開。
+
+前次 [文件合併與派工](../RESULTS/project_structure_20261014/TASK.md) 的 43 項檢查與凍結身分驗證可复用，策略未變。本次只做派工權責／輕量檢查修整與指定 Jev smoke。
 
 派工由 tools/dispatch.py 準備唯一 TASK，再使用宿主 Agent 工具；準備不等於受理。實際宿主模型須另記觀測證據，未觀測就記未知。
 

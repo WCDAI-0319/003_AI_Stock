@@ -10,16 +10,22 @@
 
 ## 執行與派工
 
-依 DISPATCH_CONTRACT 準備一份 TASK，主 Agent 負責协调、整合與必要驗證。同一修改範圍一位主要執行者；復用適任既有 Agent，僅在工作可獨立、確有並行效益或需隔離上下文時新增。
+外部 GPT 僅可更新 CENTRAL/CODEX_INPUT.md 及 CODEX_JOB_STATE.md 的派工正文／初始指標，其他正式 Repo／main 路徑由 Codex 修改。Codex 接手後可更新同一 JOB_STATE 的實際回執，詳細工作只維護同一 TASK；GPT 不覆寫執行者回執。此處「主 Agent」是 Codex 的協調執行角色，不擴大外部 GPT 寫入權限。
+
+依 DISPATCH_CONTRACT 沿用已發布任務的 task_id／TASK；新工作尚無記錄時才準備一份。主 Agent 負責协调、整合與必要驗證。同一修改範圍一位主要執行者；復用適任既有 Agent，僅在工作可獨立、確有並行效益或需隔離上下文時新增。
 
 共用資料與回測由指定執行者處理一次；其他人讀成果／明細。已完成且输入／設定相同的工作直接復用。更換執行者先保存進度並停止原修改者，收到宿主受理再記錄新執行者；訊息送達不等於執行或完成。
 
 每完成階段更新同一 TASK 的成果、檢查、卡點與下一步；優先上下文壓縮持續執行。既有授權內的測試、排錯、接續自行完成，僅真正需使用者決策、無法繼續或完成時回報。
 
+單線已授權研究與治理工作預設直接提交／push main；僅有實際修改衝突或獨立重構需求才考慮 branch／PR。Git 可恢復的文件不另做實體備份。研究成果進 main 與 MODEL Champion 定版分開，沿用既有版本／FREEZE／RESULTS；不另建保護鏈。ChatGPT GitHub Plugin 的寫入前詢問屬帳戶設定，本政策未更動該設定，Codex 的獨立 Git 認證仍分開使用。
+
 ## Routing 與檢查
 
 模型與需使用者決策的界線由 AI_RUNTIME_LEVELS.json 管；Skill／Jev 選用由 SKILL_ROUTING_POLICY.json 管。Skills 僅提供 HOW，不自行擴大任務權限。
 
-修改資金、時序、票數、NAV 或成交時驗對應行為；文件整理驗連結／權責／原檔身分，不重跑全研究。保留現有輕量 CI，不加 Job／dispatch 狀態／ACK 門檻。Jev 是可選輔助，異常保留原因並採確定性選路。
+一般診斷／程式只驗受影響行為；治理文件做一次權責、連結及修改範圍一致性檢查。研究成果或 Champion 定版再核來源身分、PIT、資金帳務與 KPI；已完成且適用的驗證直接复用，不為文書重跑研究或全面 audit。只有實際影響交付的問題才修，reviewer 並非每張任務的必要條件。保留現有輕量 CI，不加 Job／dispatch 狀態／ACK、preflight、Terminal 或反覆審批門檻。
+
+Jev 真實 smoke test 最多一次；若實際發現程式缺陷，最小修補、針對性回歸後才重測。缺金鑰或服務權限記 CREDENTIALS_UNAVAILABLE／具體原因，不能冒稱 live PASS，也不購買方案；其餘已授權工作繼續，採確定性 routing。
 
 API key 僅讀程序環境並用認證 header，不進程式、文件、TASK 或日誌。新輸出避免原始行情／完整帳戶外傳；Jev 僅接收任務摘要及允許選項。
