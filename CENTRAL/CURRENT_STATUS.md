@@ -8,9 +8,9 @@
 
 仍保留的研究／實盤確認問題見 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)；數值與已測原因以主報告為準。
 
-ACTIVE：[gov-003-lean-dispatch-jev-20261014](../RESULTS/gov-003-lean-dispatch-jev-20261014/TASK.md)。本對話直接 GO 已由原 Codex 接手，單一修改者 /root，不重新派工。固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)；正文發布與實際受理分開。
+ACTIVE：無正在執行的研究／治理工作。最近完成：[gov-003-lean-dispatch-jev-20261014](../RESULTS/gov-003-lean-dispatch-jev-20261014/TASK.md)，原 Codex 直接 GO 接續，21 項受影響檢查與最小文件檢查通過，實作已 push 且 CI PASS。固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)；正文發布與實際受理分開。
 
-前次 [文件合併與派工](../RESULTS/project_structure_20261014/TASK.md) 的 43 項檢查與凍結身分驗證可复用，策略未變。本次只做派工權責／輕量檢查修整與指定 Jev smoke。
+前次 [文件合併與派工](../RESULTS/project_structure_20261014/TASK.md) 的檢查與凍結身分驗證可复用，策略未變。本次 Jev 指定 smoke 為 CREDENTIALS_UNAVAILABLE，未發出推論 API，不冒稱 live PASS；原上游宿主派工拒絕未宣稱已修復。
 
 派工由 tools/dispatch.py 準備唯一 TASK，再使用宿主 Agent 工具；準備不等於受理。實際宿主模型須另記觀測證據，未觀測就記未知。
 
