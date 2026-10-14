@@ -14,7 +14,7 @@
 | C1 後續診斷 | 已完成；復用原結論與明細 | [原封存報告](../HISTORY/research_snapshots/c1_diagnosis_20261013/REPORT.md) |
 | 風險控制、撤出／再進場與狀態切換 | 已完成舊輪；須依新差異才重測 | [原封存報告](../HISTORY/research_snapshots/c1_risk_2341_20261014/REPORT.md) |
 | 003 初次移存與驗證 | 已完成；不是新研究 | [搬遷紀錄](../HISTORY/repository_setup_20261014/STRUCTURE.md)、[原驗證紀錄](repository_setup_20261014/REPOSITORY_CHECKS.json) |
-| 文件合併、精簡派工與 Jev 接線 | 當前任務，未改策略 | [TASK](project_structure_20261014/TASK.md) |
+| 文件合併、精簡派工與 Jev 接線 | 已完成，未改策略；真 API 認證未驗證 | [TASK](project_structure_20261014/TASK.md) |
 
 大量舊試驗／快取與未搬入證據，按 [LOCAL_EVIDENCE_INDEX](../HISTORY/LOCAL_EVIDENCE_INDEX.json) 的名稱與身分回查，不整樹讀取。上述 HISTORY 連結指向既有封存原檔；新研究報告直接留 RESULTS，索引不複製檔案。
 

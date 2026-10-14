@@ -6,7 +6,7 @@
 |---|---|---|
 | C1 共同帳務修正、訂單上限／資金活化／局部風控研究 | 已完成 | [研究索引](../RESULTS/RESEARCH_INDEX.md)，精確設定直接復用 |
 | 003 程式、資料與結果移存 | 已完成 | [搬遷紀錄](../HISTORY/repository_setup_20261014/STRUCTURE.md) |
-| 文件合併、精簡派工、AI／Skill／Jev routing | 執行中 | [唯一任務](../RESULTS/project_structure_20261014/TASK.md) |
+| 文件合併、精簡派工、AI／Skill／Jev routing | 已完成 | [唯一任務](../RESULTS/project_structure_20261014/TASK.md)，43 項合成檢查與獨立審查通過 |
 | C1 後續改善 | 尚未啟動 | 從 [OPEN_PROBLEMS](OPEN_PROBLEMS.md) 選有新差異的假說，保持共同帳戶比較 |
 | C2／C3 | 暫緩 | 當前優先 C1；不為此重跑舊研究 |
 

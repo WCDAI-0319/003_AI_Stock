@@ -7,7 +7,7 @@
 
 ## 任務範圍
 
-- 狀態：執行中。主要修改者：/root；獨立唯讀審查沿用 /root/strategy_validation。
+- 狀態：完成。主要修改者：/root；獨立唯讀審查沿用 /root/strategy_validation，已完成且未修改檔案。
 - 起點：b48c50347badd5b53e4bdfd9b707461d8c639b37；repository 僅 WCDAI-0319/003_AI_Stock。
 - 寫入：README、AGENTS、CENTRAL、MODEL/LATEST_MODEL、DATA 目錄說明、RESULTS 新索引／本任務、SKILLS、tools 與新增合成測試。
 - 既有計算碼、凍結參數、行情、訂單、帳戶與研究報告保持原檔身分；002、Initial_Files、TW_Stock/DATA 遞迴唯讀。
@@ -19,7 +19,7 @@
 
 - [x] 1. 合併文件與來源索引；建立 SPEC、ROADMAP、OPEN_PROBLEMS、工作／派工規則與 10 個精簡 Skills。
 - [x] 2. 先新增合成測試並觀察失敗，再實作 dispatch.py 與 jev_adapter.py；測 routing 下限、受限模型、未受理狀態、唯讀路徑、不可覆寫及服務失敗 fallback。
-- [ ] 3. 單次獨立唯讀審查；修正實際問題，檢查原檔 hash、連結與必要測試後提交／推送 003，核對遠端與 CI。
+- [x] 3. 單次獨立唯讀審查；修正實際問題，檢查原檔 hash、連結與必要測試後提交／推送 003，核對遠端與 CI。
 
 ## Review Focus
 
@@ -45,4 +45,16 @@ Checkpoint 3（審查中）：38 項合成測試 PASS；verify_package --check-o
 
 ## 驗證／交付
 
-本機與獨立審查已完成；提交／遠端與 CI 待確認。真實 Jev API 認證仍未驗證，原因僅為目前程序環境沒有金鑰。
+| 驗證 | 實際結果 |
+|---|---|
+| 本機合成／單元檢查 | 43 PASS；原 22 項＋新增 21 項，無回測 |
+| 原檔／凍結身分 | 726 檔 source/destination、17 計算檔、4 profile、22 完整帳戶、2 基準與 6 compact 敏感度 PASS |
+| 文件與搬遷 | 相對連結／JSON／git diff --check PASS；兩份移位紀錄 byte 相同，沒有丟棄封存 |
+| 獨立審查 | 原 /root/strategy_validation PASS；兩項實際問題已 red→green 修復 |
+| 實作提交 | fb9d803e89c750f1b0805cff83d945face76895e，003 main 遠端一致，private 保持 |
+| 實作 CI | [38534356658](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38534356658) completed/success，head 與實作提交一致 |
+| 後續狀態文件提交 | 本 TASK／CURRENT_STATUS／ROADMAP 的完成紀錄；最新 SHA 與 CI 由 Git／GitHub 现场或 DATA/local/reports/project_structure_publication_20261014.json 查核 |
+| 模型觀測 | routing 是請求設定；本轮宿主未提供可核實的實際模型欄位，保留未知 |
+| Jev 實際服務 | 介面與 fake transport 合約／失敗處理通過；未配置程序環境金鑰，真 API 認證未驗證 |
+
+交付完成，沒有仍在修改的研究工作。下一輪直接依研究索引、SPEC 與新 TASK 接續，不重跑已完成步驟。Jev 未配置採確定性 routing，不構成研究停工條件；未使用 Astra／Max／Pro，未動 002／Initial_Files／原凍結成果。
