@@ -1,11 +1,36 @@
-# 目前模型
+# 模型架構與目前版本
 
-唯一目前主線：[c1_execution_activation_20261014/strategies.json](c1_execution_activation_20261014/strategies.json)。選取期間2017–2025，最大化總資產，實際票數上限15；使用者允許上限15/20/25/30均可沿用此設定。
+本檔合併架構、介面與版本選擇，不另維護 ARCHITECTURE.md。策略數值與參數由版本 JSON 管；績效與限制由 [主報告](../RESULTS/c1_execution_activation_20261014/REPORT.md) 管。
 
-- preopen：盤前確認買力，287.248952倍。
-- settled：僅已交割現金，129.580633倍。
-- preopen_risk／settled_risk：局部price_light參考，219.652003／108.371222倍。
+## 架構與介面
 
-原始FREEZE與C1_FIXED_RULE都保持byte不變。新的strategies.json只抽取相同設定並綁原FREEZE SHA，没有重新调参。它不是002的Module Version事務或晋升流程。
+```text
+PIT 資料／固定 targets
+  → 選股權重與可用風險訊號
+  → 可替換 Controller：曝險與再進場
+  → 可替換 Planner：盤前標的／股數／價格／買力預留／實際票數
+  → 預定條件成交模擬
+  → SettlementBook：現金、應收、應付與交割日曆
+  → 同一連續帳戶的持倉、NAV、績效與股票貢獻
+```
 
-2026早已曝光，本次只是移存旧diagnostic；不因放新repo就变成新樣本外。模型局限以README/CURRENT_STATUS及主報告為準。
+| 責任 | 現有介面／實作 | 邊界 |
+|---|---|---|
+| 輸入與結果身分 | CODE/repository_runtime.py、DATA/SOURCE_MANIFEST.json | 綁輸入、日期／股號、日曆與來源 hash，精確同設定复用結果 |
+| 選股訊號 | CODE/research_70x、CODE/c1_independent_cash/signals_cash.py | 既有固定核心；新假說用新工作副本 |
+| 曝險控制 | simulate 的 controller、CODE/c1_risk_2341_20261014/risk_rules.py | 使用決策前可得訊號；未知不能冒稱風險解除 |
+| 盤前規劃 | simulate 的 planner、CODE/c1_execution_activation_20261014/execution_policy.py | 一次計畫；經濟意圖與整張／零股實際票數分開 |
+| 成交與帳務 | CODE/c1_execution_activation_20261014/engine_activation.py 及其帳務依賴 | 既有預定價格路徑；買力預留與交割日帳不能混成實盤認證 |
+| 績效與驗證 | 已完成 RESULTS 明細、CODE/c1_risk_2341_20261014/verify_ledgers.py | 共用連續帳戶、成本與基準，不能拼接各年最佳 |
+
+保持現有 Controller／Planner 可替換介面，不預建 002 十個模組／十四條 lane。當有第二種實際實作或獨立維護需求時，再拆 CODE 模組；變更介面／帳務的理由與檢查記在該次 TASK。
+
+## 目前版本
+
+唯一目前版本：[c1_execution_activation_20261014/strategies.json](c1_execution_activation_20261014/strategies.json)。2017–2025 選參數；四個 profile 為 preopen、settled、preopen_risk、settled_risk。前兩個保留不同資金政策，後兩個為局部風控取捨。
+
+這一版本實際票數上限 15，使用者允許上限 15／20／25／30 均可沿用。限制與新研究目標見 [SPEC](../CENTRAL/SPEC.md)，詳盡參數只讀版本檔。
+
+原 FREEZE、C1_FIXED_RULE、strategies.json 均保持身分，不因文件合併重新選參數。版本的輸入／來源綁定與舊 hash 保留；新研究另建版本，不改既有數字。
+
+2026 至 10/12 已曝光，屬診斷期間；完整研究沿革與相異口徑從 [研究索引](../RESULTS/RESEARCH_INDEX.md) 進入。

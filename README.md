@@ -1,8 +1,8 @@
 # AI Stock 台股策略研究
 
-延續既有研究，主線為 **C1最大複利**。參考[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)的資料夾分層，沿用既有來源與成果，不繼承它的派工、鎖或審批流程。
+延續既有研究，主線為 **C1最大複利**。沿用[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)主要資料夾與文件權責，研究歷史／結論合併管理、模型架構／版本合併說明，採精簡派工。
 
-先讀本檔 → [目前狀態](CENTRAL/CURRENT_STATUS.md) → [目前模型](MODEL/LATEST_MODEL.md)。數字以[本輪報告](RESULTS/c1_execution_activation_20261014/REPORT.md)及[比較表](RESULTS/c1_execution_activation_20261014/final_kpi_comparison.csv)為準。
+先讀本檔 → [目前狀態](CENTRAL/CURRENT_STATUS.md) → 狀態指定的 TASK；策略工作再讀[模型架構與目前版本](MODEL/LATEST_MODEL.md)。過去研究從[單一索引](RESULTS/RESEARCH_INDEX.md)找指定報告，不整樹重讀。數字以[本輪報告](RESULTS/c1_execution_activation_20261014/REPORT.md)及[比較表](RESULTS/c1_execution_activation_20261014/final_kpi_comparison.csv)為準。
 
 | 設定 | 2017–2025倍數 | 最大回撤 | 2026單年截至10/12 |
 |---|---:|---:|---:|
@@ -17,15 +17,16 @@
 ## 資料夾
 
 ```text
-CENTRAL/  目前狀態、資料邊界及這次整理說明
+CENTRAL/  目標／順序／狀態／待處理問題／工作與派工規則／routing
 CODE/     可執行入口＋保持原位階關係的計算碼工作副本
 DATA/     資料目錄、來源hash、交割日曆、範例路徑
   local/  本機設定、新輸出及cache；不進Git
-MODEL/    現行模型指標、原始FREEZE與四個策略設定
-RESULTS/  主線報告、KPI、逐日訂單/成交/持倉/現金/NAV
-HISTORY/  舊結論與程式快照、原證據索引、搬入檔案的hash清單
-tests/    22項合成/單元檢查，不跑完整研究
-tools/    測試及檔案身分驗證
+MODEL/    LATEST_MODEL合併架構／介面／目前版本；版本JSON保存規則
+RESULTS/  研究報告／結論／歷史索引、明細；每任務一份TASK
+HISTORY/  既有冷封存、搬遷與原證據索引；不再複製研究報告
+SKILLS/   10個精簡工作程序；profit_sum併performance，hygiene併cleanup
+tests/    合成／單元檢查，不跑完整研究
+tools/    派工準備／AI選路／Jev介面、測試與套件身分驗證
 ```
 
 [逐日明細索引](RESULTS/LEDGER_INDEX.json)的主路徑相對於本repo；原始凍結文件和歷史快照內的舊絕對路徑保留作來源證據，不能拿來當新執行入口。
@@ -63,8 +64,31 @@ python CODE/run_c1.py --period historical --strategy preopen
 ## 保留與來源
 
 - [資料目錄](DATA/DATA_CATALOG.md)：哪些上Git、哪些留本機。
-- [結構與搬入說明](CENTRAL/STRUCTURE.md)：對照002及本次整理邊界。
+- [搬入紀錄](HISTORY/repository_setup_20261014/STRUCTURE.md)：對照002及初次移存邊界，為當時紀錄。
 - [原證據位置](HISTORY/LOCAL_EVIDENCE_INDEX.json)、[逐檔SHA清單](HISTORY/COPY_MANIFEST.json)：舊檔原位保留，只複製工作副本；這不是另建一套重複raw備份。
 - CODE內的計算碼與MODEL原FREEZE保持原始bytes；歷史研究腳本在HISTORY/code_snapshots，只在追查來源時讀，不直接當現在入口。
 
 Initial_Files、002_TW_Stock及TW_Stock/DATA含所有子目錄為唯讀。只對003_AI_Stock提交；不向002push。所有新程式、資料、cache及日誌均留在AI選股下的研究輸出目錄。
+
+## 權責與派工
+
+| 文件 | 管理範圍 |
+|---|---|
+| [SPEC](CENTRAL/SPEC.md) | 目標、操作限制、比較口徑與交付 |
+| [ROADMAP](CENTRAL/ROADMAP.md)／[OPEN_PROBLEMS](CENTRAL/OPEN_PROBLEMS.md) | 主線順序／尚未排程問題 |
+| [WORKSPACE_POLICY](CENTRAL/WORKSPACE_POLICY.md) | 寫入、協作、Git、保存與清理 |
+| [DISPATCH_CONTRACT](CENTRAL/DISPATCH_CONTRACT.md) | 任務與交接、宿主派工、交付驗證 |
+| [AI_RUNTIME_LEVELS](CENTRAL/AI_RUNTIME_LEVELS.json) | 模型／推理等級與使用者決策界線 |
+| [SKILL_ROUTING_POLICY](CENTRAL/SKILL_ROUTING_POLICY.json) | 任務選 Skills 與可選 Jev 輔助 |
+| [模型架構與版本](MODEL/LATEST_MODEL.md) | 架構介面與目前版本指標，参数只引用版本檔 |
+| [資料可信度](DATA/PROJECT_DATA_TRUST_POLICY.md) | 來源可信度、PIT 與代理假設 |
+
+```powershell
+python tools/dispatch.py --kind research
+python tools/dispatch.py --kind validate --deep --reason '深入核對交割與盤前時序'
+python tools/dispatch.py --kind research --jev
+```
+
+預設只列選路，不建立任務或啟動 Agent。加 --task-id、--objective、--deliverable、--agent、--write-scope 可建立唯一 TASK，再由主 Agent 透過宿主工具派工。沒有 Job 授權、gpt-dispatch、鎖／ACK 流程。
+
+Jev 僅讀 TYPESAFE_API_KEY／JEV_API_KEY 程序環境，缺金鑰或服務失敗維持原選路；目前環境未配置，實際 API 認證尚未驗證。介面遵循 [TypeSafe 官方 API](https://docs.typesafe.ai/api)，不輸出金鑰或整段研究資料。

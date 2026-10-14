@@ -2,6 +2,8 @@
 
 此處为冷證據，正常工作不要整樹閱讀。主線從根README進入。
 
+新研究的報告、結論與失敗原因集中 RESULTS；統一從 [RESEARCH_INDEX](../RESULTS/RESEARCH_INDEX.md) 導航。此目錄保留既有封存，之後只新增確有必要的舊事件／搬遷紀錄，不再每輪複製研究報告。
+
 - code_snapshots：舊程序完整源碼，含仍需追溯的依賴；保留原日期/版本，不直接執行。
 - research_snapshots：初始三候選、70倍、不同action/資金版、交割修正、2024/2026歸因與上一輪風控的報告/凍結/manifest。
 - reference_002：本次參考的002 README、gitignore與HEAD身分；只有結構參考，沒有繼承治理。

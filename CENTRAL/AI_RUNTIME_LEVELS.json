@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "owner": "CENTRAL/AI_RUNTIME_LEVELS.json",
+  "profiles": {
+    "LUNA_LOW": {"model": "gpt-6-luna", "reasoning": "low", "automatic": true},
+    "LUNA_MEDIUM": {"model": "gpt-6-luna", "reasoning": "medium", "automatic": true},
+    "SOL_HIGH": {"model": "gpt-6.1-sol", "reasoning": "high", "automatic": true},
+    "SOL_XHIGH": {"model": "gpt-6.1-sol", "reasoning": "xhigh", "automatic": true},
+    "ASTRA_HIGH": {"model": "gpt-6-astra", "reasoning": "high", "automatic": false},
+    "ASTRA_XHIGH": {"model": "gpt-6-astra", "reasoning": "xhigh", "automatic": false},
+    "SOL_MAX": {"model": "gpt-6.1-sol", "reasoning": "max", "automatic": false},
+    "ASTRA_MAX": {"model": "gpt-6-astra", "reasoning": "max", "automatic": false},
+    "PRO": {"model": null, "reasoning": null, "automatic": false, "host_capability_check_required": true}
+  },
+  "rule": "Routine work uses lower-cost profiles; research/code use SOL_HIGH, necessary deep work uses SOL_XHIGH with a recorded reason. Astra, Max and Pro require direct user choice. Requested routing is not proof of the host's actual runtime."
+}

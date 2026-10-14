@@ -15,6 +15,8 @@
 
 SOURCE_MANIFEST為外部資產path/byte/hash/target-values身分；calendars提供path/hash。來源根目錄由AI_STOCK_EXTERNAL_ROOT或忽略的local/paths.json設定。paths.example.json不含機器固定路徑。
 
+本檔負責輸入資料期間、用途與缺口；研究結論與歷史從 [RESULTS/RESEARCH_INDEX](../RESULTS/RESEARCH_INDEX.md) 進入。來源可信度與 PIT 使用規則見 [PROJECT_DATA_TRUST_POLICY](PROJECT_DATA_TRUST_POLICY.md)，不在此重建研究報告或版本參數。
+
 新input manifest需保留截至當時可用的財報/營收時間，不以今天快照回填；target排序/權重仍依凍結C1設定。核對日期、股號、價格與target對應，提供新資料截止與完整交割尾端日曆。新輸入算出的結果另存、標pending，不冒稱曾經由22帳戶驗證或全新OOS。
 
 沒有網路自動下載、排程更新或原專案寫入。精確排隊/逐筆/容量等缺口沿用研究抽象，不作为整理或研究继续的新增门槛。

@@ -1,0 +1,21 @@
+# 研究、結論與歷史索引
+
+本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
+
+| 研究／事件 | 狀態／口徑 | 唯一證據入口 |
+|---|---|---|
+| 目前 C1：執行、資金活化、15／20／25／30 與局部風控 | 已完成；目前採用版本，歷史選參數、2026 已曝光診斷 | [主報告](c1_execution_activation_20261014/REPORT.md)、[逐日明細索引](LEDGER_INDEX.json) |
+| 初始三候選 | 舊研究，當前僅 C1；不能直接當目前版本 | [原封存報告](../HISTORY/research_snapshots/initial_three_candidates/REPORT.md) |
+| C1 訂單上限初次比較 | 舊搜尋；實際限制／資金口徑須看原文 | [原封存報告](../HISTORY/research_snapshots/c1_action_limits/REPORT.md) |
+| 四組獨立策略與閒置資金 | 舊研究；後續已修正成交／交割口徑 | [原封存報告](../HISTORY/research_snapshots/c1_independent_cash/REPORT.md) |
+| 盤前／交割帳務修正 | 舊基準；保留兩種資金政策沿革 | [原封存報告](../HISTORY/research_snapshots/c1_corrected_20261013/REPORT.md) |
+| 當時 2026 單年診斷 | 已曝光；不能當新的 OOS | [原封存報告](../HISTORY/research_snapshots/c1_forward_corrected_20261013/REPORT.md) |
+| 2024／2026 歸因與改善假說 | 已完成診斷；假說與已測結果分開 | [改善計畫](../HISTORY/research_snapshots/c1_2024_2026_plan_20261013/FINDINGS_AND_IMPROVEMENT_PLAN.md) |
+| C1 後續診斷 | 已完成；復用原結論與明細 | [原封存報告](../HISTORY/research_snapshots/c1_diagnosis_20261013/REPORT.md) |
+| 風險控制、撤出／再進場與狀態切換 | 已完成舊輪；須依新差異才重測 | [原封存報告](../HISTORY/research_snapshots/c1_risk_2341_20261014/REPORT.md) |
+| 003 初次移存與驗證 | 已完成；不是新研究 | [搬遷紀錄](../HISTORY/repository_setup_20261014/STRUCTURE.md)、[原驗證紀錄](repository_setup_20261014/REPOSITORY_CHECKS.json) |
+| 文件合併、精簡派工與 Jev 接線 | 當前任務，未改策略 | [TASK](project_structure_20261014/TASK.md) |
+
+大量舊試驗／快取與未搬入證據，按 [LOCAL_EVIDENCE_INDEX](../HISTORY/LOCAL_EVIDENCE_INDEX.json) 的名稱與身分回查，不整樹讀取。上述 HISTORY 連結指向既有封存原檔；新研究報告直接留 RESULTS，索引不複製檔案。
+
+新研究完成只加一列；結果不佳或淘汰同樣保留原報告。重新研究需在 TASK 指明相較已完成工作有哪些新輸入／規則／假設差異。

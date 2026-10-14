@@ -1,0 +1,13 @@
+# 主線與下一步
+
+研究目標由 [SPEC](SPEC.md) 管；目前狀態見 [CURRENT_STATUS](CURRENT_STATUS.md)。本檔只排工作順序，不授予新的權限。
+
+| 階段 | 狀態 | 成果／接續 |
+|---|---|---|
+| C1 共同帳務修正、訂單上限／資金活化／局部風控研究 | 已完成 | [研究索引](../RESULTS/RESEARCH_INDEX.md)，精確設定直接復用 |
+| 003 程式、資料與結果移存 | 已完成 | [搬遷紀錄](../HISTORY/repository_setup_20261014/STRUCTURE.md) |
+| 文件合併、精簡派工、AI／Skill／Jev routing | 執行中 | [唯一任務](../RESULTS/project_structure_20261014/TASK.md) |
+| C1 後續改善 | 尚未啟動 | 從 [OPEN_PROBLEMS](OPEN_PROBLEMS.md) 選有新差異的假說，保持共同帳戶比較 |
+| C2／C3 | 暫緩 | 當前優先 C1；不為此重跑舊研究 |
+
+下一輪若獲指示，先復用資料／已完成設定，再測實際新差異。優先評估預留買力、集中度與少量中長周期訊號的投報取捨；不因文件整理自動啟動研究。
