@@ -8,7 +8,7 @@
 
 仍保留的研究／實盤確認問題見 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)；數值與已測原因以主報告為準。
 
-ACTIVE：[jev-existing-key-autoload-20261015](../RESULTS/jev-existing-key-autoload-20261015/TASK.md)，原 Codex 唯一修改者。50 項合成測試與正常入口 live SUCCESS 已驗，待發布／CI；固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)。
+ACTIVE：無正在執行的研究／治理工作。最近完成：[jev-existing-key-autoload-20261015](../RESULTS/jev-existing-key-autoload-20261015/TASK.md)，50 項合成測試、正常入口 autoload live SUCCESS 與實作 CI PASS。固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)。
 
 前次治理完成證據保持原檔。Jev 原先缺程序環境 key；現按忽略的本機設定自動唯讀載入既有 TW_Stock/.env，無手動注入，正常入口驗收成功。新 Python 程序可重新讀取設定；桌面 App／OS 重啟及其他服務帳戶尚未實測。上游宿主派工拒絕仍未宣稱已修復。
 
