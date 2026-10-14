@@ -1,0 +1,5 @@
+period,strategy,risk_days,risk_sell_tickets,risk_sell_unfilled,mean_target_exposure,mean_actual_exposure,exposure_above_target10pct_days,risk_price_recovery_days,sum_return_difference_on_risk_price_recovery_days,missed_positive_baseline_sum,reentry_steps,reentry_reversed_within5sessions,missed_return_scope
+historical,盤前確認買力＋局部風控,620,3046,710,0.8686189608021878,0.7280373442243585,30,60,-0.003401871112444499,1.7185681666034514,41,2,descriptive daily-return differences;NOT counterfactual recoverable compound profit
+historical,已交割現金＋局部風控,560,2685,930,0.8762192342752964,0.6095759118935906,14,54,-0.024024988902167643,0.998178092694389,35,2,descriptive daily-return differences;NOT counterfactual recoverable compound profit
+2026,盤前確認買力＋局部風控,55,224,51,0.8766711229946524,0.7296282813990514,3,13,-0.021247358873111577,0.1458992783225691,6,1,descriptive daily-return differences;NOT counterfactual recoverable compound profit
+2026,已交割現金＋局部風控,60,209,60,0.8619652406417112,0.6191538133362635,3,13,-0.010302010563024155,0.14011565538208737,7,3,descriptive daily-return differences;NOT counterfactual recoverable compound profit

@@ -1,0 +1,182 @@
+{
+  "mapping": [
+    {
+      "group": "selected",
+      "funding": "preopen",
+      "action_limit": 15,
+      "actual_operating_cap": 15,
+      "setting_name": "ad99c4ef23a208ee6813ae63",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/ad99c4ef23a208ee6813ae63",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/ad99c4ef23a208ee6813ae63",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\ad99c4ef23a208ee6813ae63",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\ad99c4ef23a208ee6813ae63"
+    },
+    {
+      "group": "selected",
+      "funding": "preopen",
+      "action_limit": 20,
+      "actual_operating_cap": 15,
+      "setting_name": "ad99c4ef23a208ee6813ae63",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/ad99c4ef23a208ee6813ae63",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/ad99c4ef23a208ee6813ae63",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\ad99c4ef23a208ee6813ae63",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\ad99c4ef23a208ee6813ae63"
+    },
+    {
+      "group": "selected",
+      "funding": "preopen",
+      "action_limit": 25,
+      "actual_operating_cap": 15,
+      "setting_name": "ad99c4ef23a208ee6813ae63",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/ad99c4ef23a208ee6813ae63",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/ad99c4ef23a208ee6813ae63",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\ad99c4ef23a208ee6813ae63",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\ad99c4ef23a208ee6813ae63"
+    },
+    {
+      "group": "selected",
+      "funding": "preopen",
+      "action_limit": 30,
+      "actual_operating_cap": 15,
+      "setting_name": "ad99c4ef23a208ee6813ae63",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/ad99c4ef23a208ee6813ae63",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/ad99c4ef23a208ee6813ae63",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\ad99c4ef23a208ee6813ae63",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\ad99c4ef23a208ee6813ae63"
+    },
+    {
+      "group": "selected",
+      "funding": "settled",
+      "action_limit": 15,
+      "actual_operating_cap": 15,
+      "setting_name": "9323baeb047083cb08208fca",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/9323baeb047083cb08208fca",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/9323baeb047083cb08208fca",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\9323baeb047083cb08208fca",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\9323baeb047083cb08208fca"
+    },
+    {
+      "group": "selected",
+      "funding": "settled",
+      "action_limit": 20,
+      "actual_operating_cap": 15,
+      "setting_name": "9323baeb047083cb08208fca",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/9323baeb047083cb08208fca",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/9323baeb047083cb08208fca",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\9323baeb047083cb08208fca",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\9323baeb047083cb08208fca"
+    },
+    {
+      "group": "selected",
+      "funding": "settled",
+      "action_limit": 25,
+      "actual_operating_cap": 15,
+      "setting_name": "9323baeb047083cb08208fca",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/9323baeb047083cb08208fca",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/9323baeb047083cb08208fca",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\9323baeb047083cb08208fca",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\9323baeb047083cb08208fca"
+    },
+    {
+      "group": "selected",
+      "funding": "settled",
+      "action_limit": 30,
+      "actual_operating_cap": 15,
+      "setting_name": "9323baeb047083cb08208fca",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/9323baeb047083cb08208fca",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/9323baeb047083cb08208fca",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\9323baeb047083cb08208fca",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\9323baeb047083cb08208fca"
+    },
+    {
+      "group": "risk_references",
+      "funding": "preopen",
+      "action_limit": 15,
+      "actual_operating_cap": 15,
+      "setting_name": "0afc7877bebe9c24d97c6eac",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/0afc7877bebe9c24d97c6eac",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/0afc7877bebe9c24d97c6eac",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\0afc7877bebe9c24d97c6eac",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\0afc7877bebe9c24d97c6eac"
+    },
+    {
+      "group": "risk_references",
+      "funding": "preopen",
+      "action_limit": 20,
+      "actual_operating_cap": 15,
+      "setting_name": "0afc7877bebe9c24d97c6eac",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/0afc7877bebe9c24d97c6eac",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/0afc7877bebe9c24d97c6eac",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\0afc7877bebe9c24d97c6eac",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\0afc7877bebe9c24d97c6eac"
+    },
+    {
+      "group": "risk_references",
+      "funding": "preopen",
+      "action_limit": 25,
+      "actual_operating_cap": 15,
+      "setting_name": "0afc7877bebe9c24d97c6eac",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/0afc7877bebe9c24d97c6eac",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/0afc7877bebe9c24d97c6eac",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\0afc7877bebe9c24d97c6eac",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\0afc7877bebe9c24d97c6eac"
+    },
+    {
+      "group": "risk_references",
+      "funding": "preopen",
+      "action_limit": 30,
+      "actual_operating_cap": 15,
+      "setting_name": "0afc7877bebe9c24d97c6eac",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/0afc7877bebe9c24d97c6eac",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/0afc7877bebe9c24d97c6eac",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\0afc7877bebe9c24d97c6eac",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\0afc7877bebe9c24d97c6eac"
+    },
+    {
+      "group": "risk_references",
+      "funding": "settled",
+      "action_limit": 15,
+      "actual_operating_cap": 15,
+      "setting_name": "f5c4eeeca9dffab0507c56f7",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/f5c4eeeca9dffab0507c56f7",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/f5c4eeeca9dffab0507c56f7",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\f5c4eeeca9dffab0507c56f7",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\f5c4eeeca9dffab0507c56f7"
+    },
+    {
+      "group": "risk_references",
+      "funding": "settled",
+      "action_limit": 20,
+      "actual_operating_cap": 15,
+      "setting_name": "f5c4eeeca9dffab0507c56f7",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/f5c4eeeca9dffab0507c56f7",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/f5c4eeeca9dffab0507c56f7",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\f5c4eeeca9dffab0507c56f7",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\f5c4eeeca9dffab0507c56f7"
+    },
+    {
+      "group": "risk_references",
+      "funding": "settled",
+      "action_limit": 25,
+      "actual_operating_cap": 15,
+      "setting_name": "f5c4eeeca9dffab0507c56f7",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/f5c4eeeca9dffab0507c56f7",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/f5c4eeeca9dffab0507c56f7",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\f5c4eeeca9dffab0507c56f7",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\f5c4eeeca9dffab0507c56f7"
+    },
+    {
+      "group": "risk_references",
+      "funding": "settled",
+      "action_limit": 30,
+      "actual_operating_cap": 15,
+      "setting_name": "f5c4eeeca9dffab0507c56f7",
+      "historical_folder": "RESULTS/c1_execution_activation_20261014/ledgers/published/f5c4eeeca9dffab0507c56f7",
+      "forward_folder": "RESULTS/c1_execution_activation_20261014/ledgers/forward/f5c4eeeca9dffab0507c56f7",
+      "original_historical_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\published\\f5c4eeeca9dffab0507c56f7",
+      "original_forward_folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\forward\\f5c4eeeca9dffab0507c56f7"
+    }
+  ],
+  "all_paths_relative_to_repository": true,
+  "immutable_original_index": "RESULTS/c1_execution_activation_20261014/LEDGER_INDEX.json"
+}

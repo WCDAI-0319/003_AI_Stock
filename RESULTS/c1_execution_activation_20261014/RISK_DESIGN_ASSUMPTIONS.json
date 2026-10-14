@@ -1,0 +1,13 @@
+{
+  "declared_before_local_risk_results": true,
+  "normal_state": "original selected C1 weights; no perpetual inverse-volatility replacement",
+  "fresh_wallet_relative20": "unknown until21 prior NAV points, never substitute0",
+  "reentry_priority": "already active risk plus confirmed market/core price recovery takes precedence over both wallet-relative weakness and lagging MA60/20dayloss/60daydrawdown market triggers",
+  "confirmation": "two or three consecutive known price-recovery sessions, then25percentage-point steps",
+  "peak_reset": "reset event NAV peak to current prior NAV only when full exposure restored, not atcalendar-year boundary",
+  "unknown_recovery": "does not release existing risk",
+  "tradeoff": "this early recovery hypothesis can reenter while slower market risk remains elevated; quantify false recoveries and lost rebounds instead of assuming protection",
+  "cash_reserve": "disable new parking during risk state; reductions and actual unfilled exits remain in same wallet",
+  "etf_value_telemetry": "parking_value is total0050 value only for parking-enabled policies; when risk also allocatesETF it is NOT pure parking-sleeve attribution; exact holdings ledger gives totalETF value for every case",
+  "no2026selection": true
+}

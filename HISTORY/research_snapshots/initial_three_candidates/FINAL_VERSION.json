@@ -1,0 +1,44 @@
+{
+  "original_frozen_at_utc": "2026-10-12T19:53:36.592837+00:00",
+  "corrected_selection_locked_at_utc": "2026-10-12T20:24:48.058892+00:00",
+  "selected": {
+    "Candidate1": {
+      "id": "momentum_120_N20_F0.65_E0.95",
+      "kind": "momentum",
+      "lookback": 120,
+      "n": 20,
+      "floor": 0.65,
+      "exposure": 0.95
+    },
+    "Candidate2": {
+      "id": "lowvol_60_N20_F0.4_E0.95",
+      "kind": "lowvol",
+      "lookback": 60,
+      "n": 20,
+      "floor": 0.4,
+      "exposure": 0.95
+    },
+    "Candidate3": {
+      "id": "momentum_120_N20_F0.4_E0.95",
+      "kind": "momentum",
+      "lookback": 120,
+      "n": 20,
+      "floor": 0.4,
+      "exposure": 0.95
+    }
+  },
+  "old_selection": {
+    "Candidate1": "momentum_120_N20_F0.65_E0.95",
+    "Candidate2": "lowvol_120_N20_F0.4_E0.95",
+    "Candidate3": "momentum_120_N20_F0.4_E0.95"
+  },
+  "parameters_changed_from_original": true,
+  "source_alignment_correction": "77 historical and8 2026 declared dates absent observedmarket calendar; deferred neutrally to first laterobserved session; inputprices unchanged",
+  "earlier_2026_outcomes_already_seen": true,
+  "holdout_label": "Corrected-source repeat verification of previouslyseen 2026; not a second independent virgin holdout",
+  "core_engine_sha256": "4025a618119804a852c6910dbb3a6cd8b30c3031b408069012a45a5d71e1b76b",
+  "core_signal_sha256": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07",
+  "history_path": "history_corrected",
+  "forward_path": "forward_corrected",
+  "cutoff": "2026-10-12"
+}

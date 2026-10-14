@@ -1,0 +1,69 @@
+{
+  "settings": {
+    "cfg": {
+      "family": "mixture",
+      "mixture": "m10_20_60",
+      "lookback": 60,
+      "n": 6,
+      "period": 1,
+      "revenue": "i1_i2",
+      "trend": 60,
+      "market_trend": 60,
+      "floor": 0.95,
+      "exposure": 1.0,
+      "price_min": 5.0,
+      "liquidity_min": 20000000.0,
+      "universe": 500,
+      "weighting": "score",
+      "lifecycle": "buffer3_fixed",
+      "refill": "partial",
+      "etf_filter": "none",
+      "activity": "none",
+      "weight_power": 0.75,
+      "cash_target_buffer": 0.0,
+      "execution_buy_band": 0.99,
+      "execution_sell_band": 1.005,
+      "execution_min_error": 0.01,
+      "max_orders": 15,
+      "buy_min_error": 0.02,
+      "sell_min_error": 0.01,
+      "priority": "sell_first",
+      "allocation": "proportional",
+      "quantity_reference": "mark",
+      "cash_mode": "none",
+      "action_budget": 8,
+      "funding_mode": "contingent",
+      "intraday_assumption": "declared_sequence_touch",
+      "planned_funding": "whole_targets"
+    },
+    "funding": "preopen",
+    "policy": {
+      "exit_first": true,
+      "exit_band": 1.0,
+      "stable_gate": 0.03,
+      "parking_max": 0.2,
+      "parking_buffer": 0.02,
+      "parking_buy_band": 1.0
+    },
+    "risk": {},
+    "bps": 10,
+    "path": "OLHC"
+  },
+  "input_identity": {
+    "panel_sha": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+    "target_sha": "547ef0cdbcdf6b26ce8c565bef84ca6444d0d5ad6c147122825980c6e836c59e",
+    "engine_sha": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "planner_sha": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6"
+  },
+  "full_ledgers": false,
+  "completed_at": "2026-10-14T00:10:01.018671+00:00",
+  "files": {
+    "annual_returns.json": "adeb11ce3a3280bc2bec538aeb985c21f2cbe0dd168214d248d6bea36064932a",
+    "CASE.json": "85fd969ca7e00cbe794fd59fdc3af4ee754e546d511275891bdbf8eedd655f48",
+    "daily_account.csv": "b55fd8071d629df4b06a8d1084a9e239f158c9e2c958bf408ecc61d84e3f9cd9",
+    "drawdown_episodes.json": "589aa9ca545e81a37ec62c353dce0dc76029b7edd2317bf5d38259ed0f057ee3",
+    "metrics.json": "b27a30bdc6e852e010a09c43baae4fca177784e09884e241c3f12702fb308415",
+    "risk_daily.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "stock_attribution.csv": "ab71d5c39da3599598826c72942a631e219fc29546e69790a160a7c9d55856db"
+  }
+}

@@ -1,0 +1,30 @@
+# Local configuration, inputs, generated outputs and runtime caches
+DATA/local/
+DATA/raw/
+DATA/cleaned/
+DATA/derived/
+DATA/Initials/
+Initial_Files/
+research_output/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials*.json
+service-account*.json
+
+# Current frozen state.npz is research evidence, not a raw price cache.
+# Only explicitly allowlisted RESULTS state snapshots are published.

@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-10-14T05:15:54.233617+00:00",
+  "scope": "repository organization; no strategy change or new research",
+  "package_original_source_comparison": "726 PASS",
+  "core_profiles": 4,
+  "copied_full_wallets": 22,
+  "benchmarks": 2,
+  "compact_sensitivities": 6,
+  "local_tests": 22,
+  "check_inputs_historical": "2194x2040 PASS",
+  "check_inputs_forward": "187x2040 incl empty prior-close anchor PASS",
+  "exact_completed_result_reuse": [
+    "historical/preopen",
+    "2026/settled"
+  ],
+  "research_recalculation": false,
+  "source_002_head": "483a9bd8a79128718e77ab433e78c8f95a5226d1",
+  "old_sources_moved_or_deleted": false,
+  "remote_private_unchanged": true,
+  "review": {
+    "outcome": "PASS",
+    "reviewer": "existing /root/strategy_validation",
+    "scope": "source identity,portable runtime,input calendar/date/code bindings,relative result mappings,docs/data boundaries",
+    "synthetic_tests": 22,
+    "full_wallet_simulations_rerun": 0,
+    "unchanged_calculation_files": 17,
+    "runtime_sha256": "56d1b4c7b32d9bc25a846f795361a4db6fc0e2c2b64da2b3dd55685da8d7959d",
+    "entry_sha256": "dec6bc55346395d4b11a02f5b2e86dd8bcecfa8cf8387313cefc6d1637afdcb9",
+    "resolved": [
+      "calendar/input-registry identity in exact reuse",
+      "explicit dates/codes on new target input",
+      "bytecode/temp output root"
+    ]
+  }
+}

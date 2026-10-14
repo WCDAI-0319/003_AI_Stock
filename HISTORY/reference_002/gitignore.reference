@@ -1,0 +1,8 @@
+DATA/Initials/
+DATA/raw/
+DATA/raw_backup/
+DATA/cleaned/
+tools/.runtime/
+.env
+__pycache__/
+*.py[cod]

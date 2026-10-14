@@ -1,0 +1,54 @@
+{
+  "assets": {
+    "historical_panel": {
+      "relative_path": "cache/history_ca_aligned.npz",
+      "sha256": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "bytes": 51929773,
+      "targets_values_sha256": null
+    },
+    "historical_targets": {
+      "relative_path": "c1_independent_cash/targets/9fddf7e790061db08105be87e8a26a8fabc77e748920786e88a5ccf059b7ba30.npz",
+      "sha256": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "bytes": 177762,
+      "targets_values_sha256": "547ef0cdbcdf6b26ce8c565bef84ca6444d0d5ad6c147122825980c6e836c59e"
+    },
+    "historical_features": {
+      "relative_path": "c1_risk_2341_20261014/historical_features.npz",
+      "sha256": "9320bb1f91a7edddaa4941c14288dada4c356e3d6b2ece4811386cf048c8eb59",
+      "bytes": 28203794,
+      "targets_values_sha256": null
+    },
+    "combined_panel": {
+      "relative_path": "cache/combined.npz",
+      "sha256": "c2588ef32909f98aec82ac77d4d013969f060537939bc4c563a104b4667f90d5",
+      "bytes": 55267647,
+      "targets_values_sha256": null
+    },
+    "combined_targets": {
+      "relative_path": "c1_forward_corrected_20261013/shared_targets.npz",
+      "sha256": "8bb0707aa72cedfaa3b45f22e67e3510f589402a86dbad01e1ccedb4d486329b",
+      "bytes": 193139,
+      "targets_values_sha256": "55e2dac655eaa1ab373cbc9b8fc6b12bee0ff116646c9aa53de87eee06fc3627"
+    },
+    "forward_features": {
+      "relative_path": "c1_execution_activation_20261014/forward_features.npz",
+      "sha256": "cd2382d5c38429d386c463376f5fc9d489e613f397e04b9b56c023ce6dc89792",
+      "bytes": 1744787,
+      "targets_values_sha256": null
+    }
+  },
+  "historical_cutoff": "2025-12-31",
+  "actual_forward_cutoff": "2026-10-12",
+  "sources_read_only": true,
+  "raw_data_in_git": false,
+  "calendars": {
+    "historical": {
+      "repository_path": "DATA/calendars/historical.json",
+      "sha256": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "2026": {
+      "repository_path": "DATA/calendars/2026.json",
+      "sha256": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9"
+    }
+  }
+}

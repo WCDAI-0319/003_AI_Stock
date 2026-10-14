@@ -1,0 +1,25 @@
+{
+  "primary_period": "2017-01-03..2025-12-31",
+  "initial_capital": 1000000,
+  "cost_bps": 10,
+  "path": "OHLC",
+  "funding": [
+    "preopen",
+    "settled"
+  ],
+  "caps": [
+    15,
+    20,
+    25,
+    30
+  ],
+  "coarse": "fulljoint:budget unique8/10/13/ceil(cap/2)/cap;BUY.99/1.0;SELL1.0/1.02;balanced/sell_first;NAV error gates2/1pct or4/2pct",
+  "refine": "top3 per funding/allowedcap historical only:each BUY/SELL existing+-0.005, dedup; no2026seed",
+  "cash": "top2 per funding/allowedcap:9fixed policies incl original/exit-first/exit-onlyband1/.99/stablegates/ETFparking10,20pct withbuffer0,2pct",
+  "risk": "bestexecutionperfunding/allowedcap:4fixed local-only recipes; normalC1unchanged",
+  "rolling": "common declared historical grid, annualchooseprior-yearprefixNAV, singlecontinuouswallet; fullperiod hypothesis exploration disclosed",
+  "choice": "highesthistoricalasset_multiple;widerallowancecanretainnarrowoperationalcap",
+  "forward": "freeze before2026price read;onefixedalready-exposeddiagnosticbatchthrough2026-10-12",
+  "reference": "old219.644923and216.276017included,compatiblecasesreused;0050sameaccount/cost",
+  "new_raw_acquisition": false
+}

@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "scope": "2024/2026 cause study and improvement plan only",
+  "new_strategy_wallet_simulations": 0,
+  "optimizer_runs": 0,
+  "originals_unchanged": true,
+  "2026attribution_and18existing_probes_reused": true,
+  "2026_virgin_holdout": false,
+  "strategy_implementation_or_promotion": false,
+  "reviewed_code_sha256": {
+    "analyse_years.py": "1d2a3fd825ebe843295287634472ceed244a1423fa84ad3f5ff08faccec57e8f",
+    "tracking_diagnostics.py": "abed13256ad862b3a203e871ba0bad4aab6a5519650dddcecce242be86840149"
+  },
+  "files": {
+    "FINDINGS_AND_IMPROVEMENT_PLAN.md": "af9f7e52fffd40381872aba6f04b1aa6824b7ffbed30d08e2245548a96cbddd6",
+    "SOURCE_RULE_REVIEW.md": "2b5e4b702fe62b5997a80f2b180c9d4a9f0b3bf77448c71f0b7b48a11c5d2d07",
+    "2024_ATTRIBUTION.json": "573415ad52ac78cc52533a08245c43c126f58332cb4cb4caa687b1d5563bd3b9",
+    "2026_REUSED_ATTRIBUTION.json": "9a2fa5eeafff187cde5e3f5e3ef4891656ca3afc30e0f1c9cbf25eaa6fb91061",
+    "TARGET_REFERENCE.json": "1d8552a532cb290e810a454fe6a072d5886bb262382fea236757d1d2d7728013",
+    "TRACKING_SUMMARY.json": "d500b23f9fe0d5e81633b2511bd56486e36b548343e712d32d44040882d4d747",
+    "CLOSE_TRACKING_SUMMARY.json": "7d1cf5e664f12b6c0b505c9feca6a878bdac8786bc8dbb467aa6b5faf700fbfe",
+    "previous_probe_tradeoffs.csv": "f5cf81fa05e4d8f28469373ce9bc81e5a7e110c236787e41fb7ab7c86b7a6568",
+    "ANALYSIS_COMPLETE.json": "32ec9a220fe8eeacaa68d4626f8b683e784f66a03dcbceb3a74b93a3f2980c27",
+    "REVIEW.json": "27631cde73477109ddbbbdb02fd4f514fbc2294cda7043ae6576a9cf89eedfb8",
+    "tests_green.log": "3a74c8fb23ab2ee0f97554b73cfeaa0f9d6dc20398f1858fb597d4a45c39bf7c"
+  }
+}

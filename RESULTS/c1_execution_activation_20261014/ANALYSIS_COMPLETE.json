@@ -1,0 +1,10 @@
+{
+  "completed_at": "2026-10-14T00:25:03.153206+00:00",
+  "freeze_sha256": "111f2af6655e42cf9ce07f5cd6cce7af57bd55a9c84c42423ced70d56d5f94eb",
+  "verifier_sha256": "43e5fcc11bc0c2a664f937e3a2bcdbfbb305c6ee37caf2ec12aac0cc176482dc",
+  "selected_count": 8,
+  "unique_selected": 2,
+  "unique_risk_references": 2,
+  "total_unique_history": 696,
+  "retuning": false
+}

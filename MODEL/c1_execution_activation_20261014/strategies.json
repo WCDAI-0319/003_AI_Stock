@@ -1,0 +1,248 @@
+{
+  "source_freeze_sha256": "111f2af6655e42cf9ce07f5cd6cce7af57bd55a9c84c42423ced70d56d5f94eb",
+  "strategies": {
+    "preopen": {
+      "id": "ad99c4ef23a208ee6813ae63",
+      "settings": {
+        "cfg": {
+          "family": "mixture",
+          "mixture": "m10_20_60",
+          "lookback": 60,
+          "n": 6,
+          "period": 1,
+          "revenue": "i1_i2",
+          "trend": 60,
+          "market_trend": 60,
+          "floor": 0.95,
+          "exposure": 1.0,
+          "price_min": 5.0,
+          "liquidity_min": 20000000.0,
+          "universe": 500,
+          "weighting": "score",
+          "lifecycle": "buffer3_fixed",
+          "refill": "partial",
+          "etf_filter": "none",
+          "activity": "none",
+          "weight_power": 0.75,
+          "cash_target_buffer": 0.0,
+          "execution_buy_band": 0.99,
+          "execution_sell_band": 1.005,
+          "execution_min_error": 0.01,
+          "max_orders": 15,
+          "buy_min_error": 0.02,
+          "sell_min_error": 0.01,
+          "priority": "sell_first",
+          "allocation": "proportional",
+          "quantity_reference": "mark",
+          "cash_mode": "none",
+          "action_budget": 8,
+          "funding_mode": "contingent",
+          "intraday_assumption": "declared_sequence_touch",
+          "planned_funding": "whole_targets"
+        },
+        "funding": "preopen",
+        "policy": {
+          "exit_first": true,
+          "exit_band": 1.0,
+          "stable_gate": 0.03,
+          "parking_max": 0.2,
+          "parking_buffer": 0.02,
+          "parking_buy_band": 1.0
+        },
+        "risk": {},
+        "bps": 10,
+        "path": "OHLC"
+      },
+      "allowed_caps": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    "settled": {
+      "id": "9323baeb047083cb08208fca",
+      "settings": {
+        "cfg": {
+          "family": "mixture",
+          "mixture": "m10_20_60",
+          "lookback": 60,
+          "n": 6,
+          "period": 1,
+          "revenue": "i1_i2",
+          "trend": 60,
+          "market_trend": 60,
+          "floor": 0.95,
+          "exposure": 1.0,
+          "price_min": 5.0,
+          "liquidity_min": 20000000.0,
+          "universe": 500,
+          "weighting": "score",
+          "lifecycle": "buffer3_fixed",
+          "refill": "partial",
+          "etf_filter": "none",
+          "activity": "none",
+          "weight_power": 0.75,
+          "cash_target_buffer": 0.0,
+          "execution_buy_band": 0.985,
+          "execution_sell_band": 1.015,
+          "execution_min_error": 0.01,
+          "max_orders": 15,
+          "buy_min_error": 0.02,
+          "sell_min_error": 0.01,
+          "priority": "sell_first",
+          "allocation": "proportional",
+          "quantity_reference": "mark",
+          "cash_mode": "none",
+          "action_budget": 15,
+          "funding_mode": "contingent",
+          "intraday_assumption": "declared_sequence_touch",
+          "planned_funding": "whole_targets"
+        },
+        "funding": "settled",
+        "policy": {
+          "exit_first": true,
+          "exit_band": 0.99
+        },
+        "risk": {},
+        "bps": 10,
+        "path": "OHLC"
+      },
+      "allowed_caps": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    "preopen_risk": {
+      "id": "0afc7877bebe9c24d97c6eac",
+      "settings": {
+        "cfg": {
+          "family": "mixture",
+          "mixture": "m10_20_60",
+          "lookback": 60,
+          "n": 6,
+          "period": 1,
+          "revenue": "i1_i2",
+          "trend": 60,
+          "market_trend": 60,
+          "floor": 0.95,
+          "exposure": 1.0,
+          "price_min": 5.0,
+          "liquidity_min": 20000000.0,
+          "universe": 500,
+          "weighting": "score",
+          "lifecycle": "buffer3_fixed",
+          "refill": "partial",
+          "etf_filter": "none",
+          "activity": "none",
+          "weight_power": 0.75,
+          "cash_target_buffer": 0.0,
+          "execution_buy_band": 0.99,
+          "execution_sell_band": 1.005,
+          "execution_min_error": 0.01,
+          "max_orders": 15,
+          "buy_min_error": 0.02,
+          "sell_min_error": 0.01,
+          "priority": "sell_first",
+          "allocation": "proportional",
+          "quantity_reference": "mark",
+          "cash_mode": "none",
+          "action_budget": 8,
+          "funding_mode": "contingent",
+          "intraday_assumption": "declared_sequence_touch",
+          "planned_funding": "whole_targets"
+        },
+        "funding": "preopen",
+        "policy": {
+          "exit_first": true,
+          "exit_band": 1.0,
+          "stable_gate": 0.03,
+          "parking_max": 0.2,
+          "parking_buffer": 0.02,
+          "parking_buy_band": 1.0
+        },
+        "risk": {
+          "name": "price_light",
+          "cut": 0.75,
+          "severe_cut": 0.5,
+          "confirmation": 2,
+          "reentry_step": 0.25
+        },
+        "bps": 10,
+        "path": "OHLC"
+      },
+      "allowed_caps": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    "settled_risk": {
+      "id": "f5c4eeeca9dffab0507c56f7",
+      "settings": {
+        "cfg": {
+          "family": "mixture",
+          "mixture": "m10_20_60",
+          "lookback": 60,
+          "n": 6,
+          "period": 1,
+          "revenue": "i1_i2",
+          "trend": 60,
+          "market_trend": 60,
+          "floor": 0.95,
+          "exposure": 1.0,
+          "price_min": 5.0,
+          "liquidity_min": 20000000.0,
+          "universe": 500,
+          "weighting": "score",
+          "lifecycle": "buffer3_fixed",
+          "refill": "partial",
+          "etf_filter": "none",
+          "activity": "none",
+          "weight_power": 0.75,
+          "cash_target_buffer": 0.0,
+          "execution_buy_band": 0.985,
+          "execution_sell_band": 1.015,
+          "execution_min_error": 0.01,
+          "max_orders": 15,
+          "buy_min_error": 0.02,
+          "sell_min_error": 0.01,
+          "priority": "sell_first",
+          "allocation": "proportional",
+          "quantity_reference": "mark",
+          "cash_mode": "none",
+          "action_budget": 15,
+          "funding_mode": "contingent",
+          "intraday_assumption": "declared_sequence_touch",
+          "planned_funding": "whole_targets"
+        },
+        "funding": "settled",
+        "policy": {
+          "exit_first": true,
+          "exit_band": 0.99
+        },
+        "risk": {
+          "name": "price_light",
+          "cut": 0.75,
+          "severe_cut": 0.5,
+          "confirmation": 2,
+          "reentry_step": 0.25
+        },
+        "bps": 10,
+        "path": "OHLC"
+      },
+      "allowed_caps": [
+        15,
+        20,
+        25,
+        30
+      ]
+    }
+  },
+  "selection_period": "2017-2025",
+  "virgin2026": false,
+  "source_input_manifest_sha256": "6ffdd9c1ebf169a6204d4c67e33b34f2d6a3764c214832af9f3e65b13f03201f"
+}

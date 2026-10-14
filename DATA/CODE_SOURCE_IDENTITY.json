@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\engine_activation.py",
+      "destination": "CODE/c1_execution_activation_20261014/engine_activation.py",
+      "bytes": 22353,
+      "sha256": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014\\execution_policy.py",
+      "destination": "CODE/c1_execution_activation_20261014/execution_policy.py",
+      "bytes": 9024,
+      "sha256": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_independent_cash\\engine_cash.py",
+      "destination": "CODE/c1_independent_cash/engine_cash.py",
+      "bytes": 16166,
+      "sha256": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_independent_cash\\engine_contingent.py",
+      "destination": "CODE/c1_independent_cash/engine_contingent.py",
+      "bytes": 16319,
+      "sha256": "a044d5f5e8391364398624ab3d07142c30d957615b7964e79404031e56ad09cf",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_independent_cash\\execution_cash.py",
+      "destination": "CODE/c1_independent_cash/execution_cash.py",
+      "bytes": 6298,
+      "sha256": "fdb4d227eb6426f92a4ce609bf83bbbdcccd631fa198991f3c9b5b7ed7ef131d",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_independent_cash\\contingent_cash.py",
+      "destination": "CODE/c1_independent_cash/contingent_cash.py",
+      "bytes": 5997,
+      "sha256": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_independent_cash\\common_actions.py",
+      "destination": "CODE/c1_independent_cash/common_actions.py",
+      "bytes": 4315,
+      "sha256": "9eaea1437dd7f96d1fc09a2850476a2c66c91e283a7783b71f28f962d56a27f6",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_independent_cash\\signals_cash.py",
+      "destination": "CODE/c1_independent_cash/signals_cash.py",
+      "bytes": 8628,
+      "sha256": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\research_70x\\signals70.py",
+      "destination": "CODE/research_70x/signals70.py",
+      "bytes": 8366,
+      "sha256": "a56180bb1d1db6c1a1570575b907f30c3c81d5208a877a8bf203fcc81432dca2",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\research_70x\\signals70_stage2.py",
+      "destination": "CODE/research_70x/signals70_stage2.py",
+      "bytes": 5184,
+      "sha256": "d329d97c3be3b691955fedcbdde9e49a8ac4433cc2025e8c83f8ceee947e74e7",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\research_70x\\signals70_stage4.py",
+      "destination": "CODE/research_70x/signals70_stage4.py",
+      "bytes": 5288,
+      "sha256": "4de5287a4814b02fa617de83ad746410f68ca83a7fd7cece48f5ced54a3602ee",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\src\\signals.py",
+      "destination": "CODE/src/signals.py",
+      "bytes": 2893,
+      "sha256": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\src\\data.py",
+      "destination": "CODE/src/data.py",
+      "bytes": 5690,
+      "sha256": "4b3e37e1e52cd7998cf9e6996238314cbf5eeb540cdc2855f9c59b1fdcb2686f",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_risk_2341_20261014\\risk_rules.py",
+      "destination": "CODE/c1_risk_2341_20261014/risk_rules.py",
+      "bytes": 6496,
+      "sha256": "a71013bcc0a002e8cec90cbad4847038e8a1ecdd7eeafb7cc572ebe723355353",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_risk_2341_20261014\\verify_ledgers.py",
+      "destination": "CODE/c1_risk_2341_20261014/verify_ledgers.py",
+      "bytes": 10859,
+      "sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_corrected_20261013\\engine_corrected.py",
+      "destination": "CODE/c1_corrected_20261013/engine_corrected.py",
+      "bytes": 20196,
+      "sha256": "eed7c05204b8a7da0421c1a190ffa04ff3963968e440e21bc874ffb4595d2391",
+      "kind": "active_unchanged_calculation"
+    },
+    {
+      "source": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_corrected_20261013\\run_c1.py",
+      "destination": "CODE/c1_corrected_20261013/run_c1.py",
+      "bytes": 13969,
+      "sha256": "30d5d96b46edd6245f78aa2f8cb852ff4e435a8947fc00eb319393cdff9bbdde",
+      "kind": "active_unchanged_calculation"
+    }
+  ],
+  "calculations_unchanged": true
+}

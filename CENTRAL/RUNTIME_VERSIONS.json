@@ -1,0 +1,6 @@
+{
+  "python": "3.12.10",
+  "tested_numpy": "2.5.3",
+  "tested_pandas": "3.0.6",
+  "dependency_ranges": "requirements.txt; synthetic tests and byte-hash checks do not install or read raw data"
+}

@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/WCDAI-0319/002_TW_Stock",
+  "head": "483a9bd8a79128718e77ab433e78c8f95a5226d1",
+  "scope": "README folder structure and data/gitignore boundary only; no governance inheritance",
+  "source_mutation": false
+}

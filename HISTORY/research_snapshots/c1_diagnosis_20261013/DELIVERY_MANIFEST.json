@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "scope": "annual comparison, exact2026 diagnosis,18 predeclared opportunity probes",
+  "retuning_or_strategy_promotion": false,
+  "2026_virgin_holdout": false,
+  "originals_unchanged": true,
+  "case_count": 18,
+  "source_sha256": {
+    "diagnosis.py": "b2229814f66cbdcac9e8504f6e905462a5ef3675c64dc464d7f0179f565acf89",
+    "test_diagnosis.py": "5e81ee92fa697619a0507819c0e80e1504614e9a2d71c5651b94809bd362b928",
+    "verify_probes.py": "988f7c0d079bd1bf5a5ee64e34c7b839be8a723acf9b7eff0bb140009c979c94"
+  },
+  "files": {
+    "REPORT.md": "d5b5c5202488319cf23836690438cb39c95406544c5b099ea87dead3e4dce8c0",
+    "annual_return_table.csv": "a1d20315b373891a8778954899456345a270bd40540922be993c2aa16511707c",
+    "monthly_2026.csv": "d17440406e9d54f8c0b87bb0e97d0ff099aab7c63ab09f23f5a2806b72a0a0dd",
+    "ATTRIBUTION.json": "d8743a768d90455c8a351bd8576e5b4acbbcc3b86a8a7cc1d9ef71ad8b238d9f",
+    "probe_comparison.csv": "57d23abb024db15355c60c669652685f0d4c4b9bc30918dacd3562cffb83fb26",
+    "VERIFIED.json": "10a4a50e03935e18a00d92c2c5dff560d45adf2986c16d3cce58c0cc17ecff93",
+    "REVIEW.json": "36ba5b04d39402b981ee1757948b98b06563f8f93dcd308df07d75dfd4deef51",
+    "DECLARATION.json": "07468e0fa3d1c3bb3e8c239f3ddc7fcb46f179a77d3818b0a8b6c1d14d428bac",
+    "JOBS.json": "6f34940c1bb3458b085376a0cdd63979ff406d814609cfdec9aa64af010433ed"
+  }
+}

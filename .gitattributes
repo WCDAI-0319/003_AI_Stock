@@ -1,0 +1,5 @@
+# Frozen evidence uses byte hashes: preserve line endings on every platform.
+* -text
+*.gz binary
+*.npz binary
+*.png binary

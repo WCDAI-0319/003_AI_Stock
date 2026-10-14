@@ -1,0 +1,240 @@
+{
+  "original_root": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output",
+  "directories": [
+    {
+      "name": "c1_2024_2026_plan_20261013",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_2024_2026_plan_20261013",
+      "file_count": 53,
+      "bytes": 1902770,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {
+        "DELIVERY_MANIFEST.json": "dfdc171f493ac5179e315f437c79aed92f3851714d59a8ae62de1f5767841920"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "c1_action_limits",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_action_limits",
+      "file_count": 5255,
+      "bytes": 180150279,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {
+        "REPORT.md": "f6dcf4c0a2220f7897c92c5d095d0c4b1e8eef189c4abfda0a2344f771a3d5b7",
+        "FREEZE.json": "806e2a2ccb7cf483b875d4f7979ad08971b720e590a762658596e15c1f44e55b",
+        "DELIVERY_MANIFEST.json": "e3f7556c91c0ae944971016c33de4aa8aa09b21ff561c05cd84f89823167b99e"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "c1_corrected_20261013",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_corrected_20261013",
+      "file_count": 1569,
+      "bytes": 568761333,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {
+        "REPORT.md": "3a6ae074c3134731971ec7711bbc79c9e1068ae45ecc3cb27c89776223d54f31",
+        "DELIVERY_MANIFEST.json": "38f6b41b8cf71f52efba14646e637104cd6048cf8afab95a25739fa6d34c874a"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "c1_diagnosis_20261013",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_diagnosis_20261013",
+      "file_count": 303,
+      "bytes": 25650165,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {
+        "REPORT.md": "d5b5c5202488319cf23836690438cb39c95406544c5b099ea87dead3e4dce8c0",
+        "DELIVERY_MANIFEST.json": "7c021b19b1a0f8b7a3eb401d3a3acdd3c8a7715c857c770f2d2d2bfbd130d90b"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "c1_execution_activation_20261014",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_execution_activation_20261014",
+      "file_count": 5802,
+      "bytes": 825050876,
+      "disposition": "active_original",
+      "identity_pointers": {
+        "REPORT.md": "2445000ce4e248d802ca1fd1c3d0812876ce11305cae41243fa583d52e82c93f",
+        "FREEZE.json": "111f2af6655e42cf9ce07f5cd6cce7af57bd55a9c84c42423ced70d56d5f94eb",
+        "DELIVERY_MANIFEST.json": "a2a3c3d52f46a7e37f7123fa10f5988265e2520a3a346ce1294e988e6cea26f3"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "c1_forward_corrected_20261013",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_forward_corrected_20261013",
+      "file_count": 112,
+      "bytes": 5291595,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {
+        "REPORT.md": "89884eeea330d4fd04932802511b83e710f77aa40eb8e9c24fdff9f370be83cb",
+        "DELIVERY_MANIFEST.json": "6a54fab0d2192c81f400c3dc0551cf1955e25a9e4a5a3c78b45541adb3d08ee8"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "c1_independent_cash",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_independent_cash",
+      "file_count": 29130,
+      "bytes": 2074730595,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {
+        "REPORT.md": "f43c2f707d6926e54ed87dcc45c6e9ca3524ef05dee36c6e26a5a81621aa15ef",
+        "FREEZE.json": "07d27d7baa65f399272dadaf446d38d48370a58937e94f92378314c330c3b614",
+        "DELIVERY_MANIFEST.json": "0d2d105179220fe88b9b000a84e861269619977924bb9b26566fa80e9d047fcc"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "c1_risk_2341_20261014",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_risk_2341_20261014",
+      "file_count": 2395,
+      "bytes": 481297303,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {
+        "REPORT.md": "549b8de29d897d38116d6b357e5ea6d9620d4aec12d1d37444cb34c3190ec4bd",
+        "FREEZE.json": "f93d39be1bccb44766c35a8dab54374c1024056e8845128f8a1ad1c31c527c5d",
+        "DELIVERY_MANIFEST.json": "c821a00050f1d0a700ef0767f7f07845acdbe3f511846bdbce747e5e04b7d8ef"
+      },
+      "physical_move": false
+    },
+    {
+      "name": "cache",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\cache",
+      "file_count": 3302,
+      "bytes": 262920395,
+      "disposition": "local_inputs",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "forward",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\forward",
+      "file_count": 218,
+      "bytes": 5649822,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "forward_corrected",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\forward_corrected",
+      "file_count": 218,
+      "bytes": 5577424,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "forward_provisional_incomplete_115days",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\forward_provisional_incomplete_115days",
+      "file_count": 219,
+      "bytes": 3937900,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "history",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\history",
+      "file_count": 681,
+      "bytes": 139799219,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "history_corrected",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\history_corrected",
+      "file_count": 757,
+      "bytes": 139705053,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "next_orders",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\next_orders",
+      "file_count": 6,
+      "bytes": 5335,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "next_orders_final",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\next_orders_final",
+      "file_count": 6,
+      "bytes": 3282,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "prior_research",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\prior_research",
+      "file_count": 3,
+      "bytes": 33329,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "raw_2026",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\raw_2026",
+      "file_count": 762,
+      "bytes": 56849210,
+      "disposition": "local_inputs",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "research_70x",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\research_70x",
+      "file_count": 7199,
+      "bytes": 202220190,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "settlement_review_20261013",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\settlement_review_20261013",
+      "file_count": 2,
+      "bytes": 4731,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "src",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\src",
+      "file_count": 14,
+      "bytes": 189741,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "tests",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\tests",
+      "file_count": 10,
+      "bytes": 90630,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    },
+    {
+      "name": "verification",
+      "local_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\verification",
+      "file_count": 7,
+      "bytes": 41167,
+      "disposition": "cold_original_evidence",
+      "identity_pointers": {},
+      "physical_move": false
+    }
+  ],
+  "policy": "source artifacts remain unchanged; this is a navigation archive, not a second physical backup"
+}

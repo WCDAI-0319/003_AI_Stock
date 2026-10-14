@@ -1,0 +1,30 @@
+{
+  "original_freeze_sha256": "daff83349fd3f65e2b399ffd8a5d4914f7e2996f8680d3041414ac69257c5c08",
+  "recorded_at_utc": "2026-10-12T20:07:27.368991+00:00",
+  "strategy_rules_changed": false,
+  "selected_parameters_changed": false,
+  "core_engine_signals_sha256_unchanged": true,
+  "provisional_2026_results_seen": true,
+  "provisional_results_location": "forward_provisional_incomplete_115days",
+  "files": {
+    "src/forward_data.py": {
+      "original_sha256": "551f5018821bd21b866b2282843699a827a0046d14dbbf5899ba7bf603abaabe",
+      "current_sha256": "1610ec85d650dd97654ec6b4650ef9bc9896ac5548c2d2a8e4fdfdb787dd4d12",
+      "category": "data_transport_or_parser"
+    },
+    "src/forward_validation.py": {
+      "original_sha256": "c08253e0562d17a6c41ec309fba0b56fb0ebe1b1f434e9e22c4efc71c0cb6119",
+      "current_sha256": "3e90e038dfd2191a105ab16645bc26a4a8236a039f1f036d89fdcb6f1273e02c",
+      "category": "data_transport_or_parser"
+    }
+  },
+  "repairs": [
+    "Official HTTP307/308 retrieval browser headers and official endpoint/curl fallback; verified default TLS",
+    "ROCChinese event date parser",
+    "2026 independent cost states: 10bps continuation had mistakenly reused5bps state; eachcost now resumes its own saved historicalstate",
+    "Official-calendar coverage check, no assumed holidays",
+    "Use independent official monthly market-stat dates for observed session calendar; scheduledJuly10 anomaly remains disclosed; date-set reconciliation only",
+    "Generic missingeventdate alignment to earliest later observed session. Same correction applied to77 historical and8 forward events through new cache helper; raw prices untouched. Recompute2017-2025 selection deterministically without2026inputs; previouslyseen2026 no new virginholdout claim"
+  ],
+  "results_note": "Provisional incomplete results invalidated; no 2026 driven selection/parameter/order/accounting convention change; rerun only necessary corrected data validation"
+}

@@ -1,0 +1,5 @@
+{
+  "external_root": "${AI_STOCK_EXTERNAL_ROOT}",
+  "initial_files_root": "${AI_STOCK_INITIAL_FILES}",
+  "tw_stock_data_root": "${TW_STOCK_DATA_ROOT}"
+}

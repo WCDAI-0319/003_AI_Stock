@@ -1,0 +1,4342 @@
+{
+  "passed": true,
+  "completed_at": "2026-10-14T00:13:54.939310+00:00",
+  "ledger_count": 22,
+  "full_ledgers": [
+    {
+      "name": "9323baeb047083cb08208fca",
+      "days": 2194,
+      "orders": 21239,
+      "fills": 12602,
+      "holdings": 71215,
+      "max_daily_orders": 15,
+      "asset_multiple": 129.58063317224088,
+      "max_drawdown": -0.3932549613045707,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "published",
+      "complete_sha256": "8a8e6a8690c43e3ae95f1851a4102a78a3b7005527fec539d4d111027dc57ef3",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "0afc7877bebe9c24d97c6eac",
+      "days": 2194,
+      "orders": 19157,
+      "fills": 13347,
+      "holdings": 90633,
+      "max_daily_orders": 15,
+      "asset_multiple": 219.65200304892787,
+      "max_drawdown": -0.37074718925219563,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "published",
+      "complete_sha256": "d782b7569dca685b145248a3da5c0b34fadd121d2f991066d9ab0b12e3841f83",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "ad99c4ef23a208ee6813ae63",
+      "days": 2194,
+      "orders": 19930,
+      "fills": 13794,
+      "holdings": 88690,
+      "max_daily_orders": 15,
+      "asset_multiple": 287.2489519360969,
+      "max_drawdown": -0.42984362466739834,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "published",
+      "complete_sha256": "349e43e73d679fe3f274d16f9fdafcc2cfbd7ae9c060780820db2a5099fbfc92",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "f5c4eeeca9dffab0507c56f7",
+      "days": 2194,
+      "orders": 20735,
+      "fills": 12333,
+      "holdings": 77567,
+      "max_daily_orders": 15,
+      "asset_multiple": 108.37122211324763,
+      "max_drawdown": -0.35544318953668763,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "published",
+      "complete_sha256": "41aa00eee1a511f0f02d9e0200a85f2e306f860dae9165cee5564cf910f2e6b8",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "preopen_cap15",
+      "days": 2194,
+      "orders": 22184,
+      "fills": 13747,
+      "holdings": 200377,
+      "max_daily_orders": 15,
+      "asset_multiple": 206.93086997545655,
+      "max_drawdown": -0.3636785603787215,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "ea94e0a7eb02c8c6ffc283fcae3d0a502f4373afe225192d10bcf4929b6ced1c",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "preopen_cap20",
+      "days": 2194,
+      "orders": 22516,
+      "fills": 13524,
+      "holdings": 201752,
+      "max_daily_orders": 16,
+      "asset_multiple": 191.80628284420283,
+      "max_drawdown": -0.36415308073681274,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "d3a6a04291d09ff09f96b1207b979439156df38e10c176cec9f10df71812c254",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "preopen_cap25",
+      "days": 2194,
+      "orders": 22516,
+      "fills": 13524,
+      "holdings": 201752,
+      "max_daily_orders": 16,
+      "asset_multiple": 191.80628284420283,
+      "max_drawdown": -0.36415308073681274,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "2892fd014487c0d4f3d9f91c0add32370b5121a79d6f47932c7200ed3790df86",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "preopen_cap30",
+      "days": 2194,
+      "orders": 22516,
+      "fills": 13524,
+      "holdings": 201752,
+      "max_daily_orders": 16,
+      "asset_multiple": 191.80628284420283,
+      "max_drawdown": -0.36415308073681274,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "29c6daf125a6fd7db9559542c1c3a080e621d8dbbea524b32be3f66418345ac9",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "settled_cap15",
+      "days": 2194,
+      "orders": 22289,
+      "fills": 12212,
+      "holdings": 228366,
+      "max_daily_orders": 15,
+      "asset_multiple": 80.41064012043718,
+      "max_drawdown": -0.3758675495396723,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "869dfd621bbafa3aca25b5d7e7dd492e1c9295eeb148a190da821d79ea34f48a",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "settled_cap20",
+      "days": 2194,
+      "orders": 22289,
+      "fills": 12212,
+      "holdings": 228366,
+      "max_daily_orders": 15,
+      "asset_multiple": 80.41064012043718,
+      "max_drawdown": -0.3758675495396723,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "cde4cdff7b8b7f170cc682ac6a14b0431346a29f354c26543c4a29b448944594",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "settled_cap25",
+      "days": 2194,
+      "orders": 22289,
+      "fills": 12212,
+      "holdings": 228366,
+      "max_daily_orders": 15,
+      "asset_multiple": 80.41064012043718,
+      "max_drawdown": -0.3758675495396723,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "6e31edcf7552aae357ba2e6a00b401865f1cbaa2b3a8ed7df3c0e601b4bdb8db",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "0afc7877bebe9c24d97c6eac",
+      "days": 187,
+      "orders": 1208,
+      "fills": 827,
+      "holdings": 1637,
+      "max_daily_orders": 15,
+      "asset_multiple": 1.8426980367883656,
+      "max_drawdown": -0.33865528425210834,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "983fd83b6c70541dd9fb3d774409e5db2c59f163889cf44818bac984ecc5c679",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "104cc248723ef70fb0a27ff3",
+      "days": 187,
+      "orders": 1198,
+      "fills": 782,
+      "holdings": 1542,
+      "max_daily_orders": 15,
+      "asset_multiple": 1.195296194472527,
+      "max_drawdown": -0.3873139864278019,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "f46c33c0bd165cd304fcd46df8ab898ac46b4d0df3ee977863a3ffe47fd65e1a",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "settled_cap30",
+      "days": 2194,
+      "orders": 22289,
+      "fills": 12212,
+      "holdings": 228366,
+      "max_daily_orders": 15,
+      "asset_multiple": 80.41064012043718,
+      "max_drawdown": -0.3758675495396723,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "rolling",
+      "complete_sha256": "410407653b1a62b1ba7532f677bd3caece94c719ef5eedaec2354ed456e3b5d7",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "1d3888cb260beaa5c3ee697b",
+      "days": 187,
+      "orders": 1240,
+      "fills": 865,
+      "holdings": 1638,
+      "max_daily_orders": 15,
+      "asset_multiple": 1.842317824423228,
+      "max_drawdown": -0.4101814969070394,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "08106a4946d10efdec508c0f64f6e3827428c8dcfdbc138475b446d47283f40b",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "346191beb8ca45f915ffde76",
+      "days": 187,
+      "orders": 1205,
+      "fills": 785,
+      "holdings": 1541,
+      "max_daily_orders": 15,
+      "asset_multiple": 1.2780660913084834,
+      "max_drawdown": -0.37022272608042395,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "b4c722505d262cef669974e410af6fb78c01b7eac483383bb7c840fd9f4b3188",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "51bc21e28decf9ae0a368a7c",
+      "days": 187,
+      "orders": 1207,
+      "fills": 790,
+      "holdings": 1616,
+      "max_daily_orders": 15,
+      "asset_multiple": 1.2355462355766813,
+      "max_drawdown": -0.37720943071265434,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "1d1c74d71622ecbdbaddafaeadd998a3678b5e67c1693d259810d1e98b141f47",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "9323baeb047083cb08208fca",
+      "days": 187,
+      "orders": 1205,
+      "fills": 787,
+      "holdings": 1541,
+      "max_daily_orders": 15,
+      "asset_multiple": 1.2576807485806067,
+      "max_drawdown": -0.3746801218456288,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "88ceac8bfedc0a8a72748f662e44981c636462a42c00077c4c48b59cc9fac7fd",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "ad99c4ef23a208ee6813ae63",
+      "days": 187,
+      "orders": 1232,
+      "fills": 856,
+      "holdings": 1638,
+      "max_daily_orders": 14,
+      "asset_multiple": 1.802899115392675,
+      "max_drawdown": -0.4141166981812713,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "175f57a6ebfe5358e968c764a0d42154c03e9af3b77bbd7d1ec29036317963d7",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "c8cf034e4ba3eb5c3a7e627b",
+      "days": 187,
+      "orders": 1225,
+      "fills": 854,
+      "holdings": 1638,
+      "max_daily_orders": 14,
+      "asset_multiple": 1.68022708971627,
+      "max_drawdown": -0.43087918930203695,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "a67a11f1a5dd564d4155a640648d774f35cb118da29e613d2bd3d8ab6504ab1d",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "f1dc5b4749f142b40556d06e",
+      "days": 187,
+      "orders": 1232,
+      "fills": 858,
+      "holdings": 1639,
+      "max_daily_orders": 14,
+      "asset_multiple": 1.7509139538054088,
+      "max_drawdown": -0.41974665660383237,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "7552dbac945de0b43f50f0380701f9605a5e32e0425d8e36265b12a4e857aaa3",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    },
+    {
+      "name": "f5c4eeeca9dffab0507c56f7",
+      "days": 187,
+      "orders": 1187,
+      "fills": 767,
+      "holdings": 1545,
+      "max_daily_orders": 13,
+      "asset_multiple": 1.2597042046729956,
+      "max_drawdown": -0.3534379295939113,
+      "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+      "group": "forward",
+      "complete_sha256": "b9e8316ea3d86d91a2cbe3c236030ac2446bd722c3215d7ec770ad12674228d9",
+      "verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b"
+    }
+  ],
+  "compact_cases": [
+    {
+      "group": "search",
+      "name": "00400937ff5e488ee3b4ba23",
+      "complete_sha256": "ebde8259474824bebcd656987cb1c0e0708d02bbed07161b07408e2ff1a16a2a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "009da7fda0985a0cece8a74c",
+      "complete_sha256": "7fdffed0ca1f346aef0fc70ad07f609e7db0de352396a5918341550cea226566",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "00b2ea14a36035c378f0eab3",
+      "complete_sha256": "5565ef0bbd5108dd0141ef5dc2e49cc7c6acd3f87c7395843c1f41ccd9c44f50",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "00df877e5da3d5b943e88aef",
+      "complete_sha256": "ef741813751e1ee4659ab9e604abbfa1a9d5dd3511febd95c870bfbc7953d6fc",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "00eca52af780823699faf9ca",
+      "complete_sha256": "dcf328252c199f9d7ccfdb822093b8951420c2f7cad4ff92121c3953a50b108e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "011a84be8c78ae4cfc6d206d",
+      "complete_sha256": "75a3d6f2d57c38250103d83fa223dbcd6fcf5e3c2b51c008289d1624a6ad3300",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "012e708797078ee9ef56650f",
+      "complete_sha256": "5ca8a28ed611a62a45ebabf70d86a36e96191132bbb73f850ffad81b7b08d5ae",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "014939b026b8e373b1fc908b",
+      "complete_sha256": "cda304c0372154dfe08366dd52a5311c8c637c7e4c58e68b7acc82b059638e2e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "01b69cc834b84964850078fd",
+      "complete_sha256": "3491f28782d7f5ec49a1c5cbe3f65917557a2911ef8c76439cad530b5d4c4ce6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "01e26e2f5ea5e440f01e898b",
+      "complete_sha256": "223c006a3e37022227d1f26e4cb43cf08f37de5d1e9be835dcaf1d5f59a1864c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "027c9a0f322baae4b489f49a",
+      "complete_sha256": "68188dcf610f72935cc4d8b76727a78ae681f8669deb2491af3827805a34d780",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "028997cd2c34ce8883bb5f01",
+      "complete_sha256": "026949b290ed9f567338ac972b996a6752592488c53fa8c8ec7e34a153e263fe",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "02d549c400d133b0506c66f7",
+      "complete_sha256": "410a1cf0bf0437c1dcf96c837ce529922492a868dc252f1074f725a99c376989",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "03502c892a4f170d2a85a0d7",
+      "complete_sha256": "a21d6e1ca99baed33efa5d7841bf1ed4f145c45cc210fe17f441d17a87c4e017",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0357de3a27553eb95cad9819",
+      "complete_sha256": "caef98485b43932701362544d08aa03328a3002377c84ffedece928b7fecfc05",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "03a43d3c4c4247b45af1562a",
+      "complete_sha256": "04947a4c8b796d517b1ddef1c71cfc0084af911a7a57a8ffc27f695885dd5d15",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "043df33a4eeb8ca057211af0",
+      "complete_sha256": "962b1889e053751299236b64f3b4e08c9a9454cc8e97e5c6bda5b0d1ef234342",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0451a146bd6fc31b860fb03e",
+      "complete_sha256": "5f5f5ef114b2b5b2b11b17141ac0ce392d00f22a5ca77f7a5470c5b5d34805e2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0471aa5e6f72b7b793acb586",
+      "complete_sha256": "7db1c02403f1674e65dc58a064b4119b0c9f53f0e0fbcc29edf4cc482315614a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "049197e28dfcf78c61ecebcd",
+      "complete_sha256": "bbaef74f4167472bb90fcb02da4078aa8edf891ad801bc5e5c8fbcc36a29b6a5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "04a387a4eba94c0afe2e8917",
+      "complete_sha256": "5cf74ec1c7948142cc741632b79007f8dd853ca6ba1415244f1099419a715297",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "04f34f9e8e76da7220add6a6",
+      "complete_sha256": "3f63241d497947bdcf646a0d276f382af3b0d05c17fe80d014e52cff53338304",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0500ce7839e2e02b9c39aa4b",
+      "complete_sha256": "706e2f8f0028562534de2ead2dcae79ea9cf8c674f07f371dfb2f4803cc10e57",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "050323168cb4ace22f5bd2f3",
+      "complete_sha256": "8c72887c66c60abf3a58b408e9364a172afeebcb8bebd1b00ab0e9051dfd00a8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0594c7e5bc4e4da3f2cdd0f9",
+      "complete_sha256": "04cecfb96c633a2da76af085f7829591f47667de87000e1745c268d869ee24f7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "05ab1f10bd14cab844c91d8d",
+      "complete_sha256": "48f8a313a9f29168dc95c76007e1634ace87e26c99d17be3b68b80c34a634893",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "05e4bc993272df2294289337",
+      "complete_sha256": "10effbb75553595f202af9264fb748a85d97ef13e534e1aba94b1b9e11d502e2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "060e3d5fd4ddcbc748912373",
+      "complete_sha256": "12494662380d2e28b38c5023d58a26aae2cf3d2d91b78c02bb047704bc8f3148",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0652e828f89497982c4dc9ae",
+      "complete_sha256": "e11be6b53205f8ed30543703de234ebf77dfceec38124ee88d832918870fa9b3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "06d26250729077c57dd063a2",
+      "complete_sha256": "688c95cdb37cb4f2dc419423c676765d158d1ddd441bf04c540f067cff8179d8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "07547641c447180ba7e4ca59",
+      "complete_sha256": "ff820c762742fb3c70deb8495947b71bece149f1c926c2dbd7dca418bd59de01",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0778d3fea25143c14400fc88",
+      "complete_sha256": "c128d34995f6f6fd76ab40b3a6bf8f77d56fe855f89464987a9d18aba72f54ae",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "09803bb3cb48c9e316430b6e",
+      "complete_sha256": "3c8645cb03ddbad39a1e09b0931a96f198d4e364f78a3f769c023b265ccda9fe",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "09d5f1272369c130b0226edd",
+      "complete_sha256": "5e30285222ff8b0d705aa8538b8e7e0a08a24ccc33383bd1861dd5a4b497a3bb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "09e9b60bf5f67102b840d75c",
+      "complete_sha256": "ed9353abcad759df4b86d5dc65344f640d1038620909eaeccea4681f26bd15a5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0a5098c073ec86b1eb63125a",
+      "complete_sha256": "8df046213c086b08184f70a20ac11c85bd5a9d1ad649350c34fa369069958b37",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0aa82f7bfdebc108bdb51a7e",
+      "complete_sha256": "bb77cb010ef529b4e826ba604e902c013cc85b96f890f4a9f74451edfa1921d2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0afc7877bebe9c24d97c6eac",
+      "complete_sha256": "37a5a182c9fa862ed7a35a288ab1dbb36e8b6313be3c8fd6728698167c33bbdf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0bba7409e52cf9a1e8b525a1",
+      "complete_sha256": "5b10a4b6f43cf5eb98db5f5982f9b328126dabe5ca8809ad98c9bafa309b1148",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0bf57ebbaa520cf8b07032be",
+      "complete_sha256": "afc814d1a39ec677aa314d02dc4259df370632dd65f054de0dbb761a37fcd8db",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0c4ab9cdc7718c0468c02cb7",
+      "complete_sha256": "038eb5995c4ef99caed8e696440f2040abe8792ea85b26b7789698925d393fbe",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0c6e956fa17537dbea592f30",
+      "complete_sha256": "32e257f965880d264a0eef9557972cf516009416e13bb0b2c74e30e38b402353",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0d039f53d60e530eaf99c565",
+      "complete_sha256": "d5563561cbcbcc401949af898226f4c04110322bef7c18ec09cce8ee21c0797d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0d24180bd7bccac344d6d3f9",
+      "complete_sha256": "645ff023dd08aba8d92dc2514760c5ccc218f24e80cab89a6c16172a09ac4a66",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0e1be4c0b52c7b30fc0875f6",
+      "complete_sha256": "b148507184fc541b1ade5058fbdf811e6d01d28eb4e260b09e70b35cb096b305",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0e73f78a99f1c3447940d37b",
+      "complete_sha256": "90988cd64bd6b10c6a5f8dc2e6d6b9ab532fba3420d9bcd27448c4c82c90a511",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0ea9889c6fec9ab7ca3cef07",
+      "complete_sha256": "978fd929b73c0961d2e2e43868f2f3c7b5b76937e7c6624dbd7315d34bf2fef1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0f1e312f98f833afbb48b4fb",
+      "complete_sha256": "ffee6cb0f190103c088f1516dc19937dbe34c99a97df642c2016b9117df9ee67",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0f273b95c81eb7c93b12316f",
+      "complete_sha256": "37b333e5e95a43f125fda1c170d9d7912199ce8b45b2f7324ce0d7396f37ae59",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0f7037776934066decdb4722",
+      "complete_sha256": "b4bfdb06692223e808c4de80ecb021d7f97368c0e6e48dcda1211c31ce5ca037",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "0faf6a25ea822c816fc6b5b6",
+      "complete_sha256": "6858bda37e1dc549e598af86701dfcc94950601fc61bec942ec99e1fcee1c950",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "100f22667c6fffa1a635aa3f",
+      "complete_sha256": "5e54f042aa5e4bd61270d8156259fccddc9cc6f9d2edd85a39cc75e07489ce67",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "10ea20a720820fb2229b0a2b",
+      "complete_sha256": "6a9efdc0f2f75032f447c6aa7d808e8b789c2dbb5f8b19d1900b392de326ae93",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "10f0e8fff711f4dc39dfd99c",
+      "complete_sha256": "9e096d1dc584007a4d91c46e8b6c6b347e2a0a8dbe630706d69f85c9563d714b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "115d74617fa41cf32e7ddd4d",
+      "complete_sha256": "dc2384a7a9d0a9981ed8d58877c28a852d3a45564975bb68ce4461269ee2d606",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "12324e53e7cfc08788cae965",
+      "complete_sha256": "5aa5f40fc02399ef92d2e43864075b76b4c0fd78cafbc212a2e1ada93843fc4b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "125723eb595a909129da40c3",
+      "complete_sha256": "ed286257b41f4edecf2a88f220670b42c3be12a41f06a1dcff3c973444f5663c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "13493675d0b86c7b6cf9da45",
+      "complete_sha256": "89f065e95972fe91ac7eca6e83ee64c4b609197aad278fed35b169043a5c7fa0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "140f483efc36a40a4acff3e9",
+      "complete_sha256": "75b379df25ad7095f30ee466cc1c68ee1136c9aa957a9460f243f0419d7072e9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "143747d669378e0a3a39ec66",
+      "complete_sha256": "27918a098a447832e596d9d824070000ad1602f0675025464472c9a117b74dab",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "147ba52672b156bfeea6a0b9",
+      "complete_sha256": "20772a7a76ddec0505babc33c1562b0543891f9ecd016671ebffa2ca5e69b50e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "14951905b2ca4c535cdba06e",
+      "complete_sha256": "37dcf735b1b63f28300a42aa43ace2956ffa4ef07e8f5384c8e04ad325b592bc",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "151e181495e48ec266ee9275",
+      "complete_sha256": "cedcfb4a6e8c00ea5da429c3e38b5225ba3c76fbe6cfafeda4854ffb552a7c5b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "152256b38ceab5efcef6ba0c",
+      "complete_sha256": "98265adacc307cf781943fa7d229417cbc9a7378dae74f31c53cd1f501e22117",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "15263dd6830db7992388ebd7",
+      "complete_sha256": "c263a588c94771fd9c6eb3e348de9b9be6a160d471c5112592b02fb803106aaf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1533027d58e0b426ce7a87fd",
+      "complete_sha256": "b0cbfe998ec83fcd364b3e6ad4082e2982c4bc400fcd5d626ab560806988d517",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "15404a1dddb36f29b5be3920",
+      "complete_sha256": "f8c26507a923682ec79d05e08482ab09a0c6a37e395d9d26695a4ece9ccd5e2b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1571550f035b291736197d5b",
+      "complete_sha256": "9032cf42cb9d4c6171065ae103a7b50d1dc486c116ed60c332cc6d07f1711b71",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "15c45b8e7c78237fe758f5c2",
+      "complete_sha256": "e486a005b290a303220b2c83eb354942da9bb9f0796c0e60fe0d7313bd5c4326",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "15d81f579b4ed9976d64711f",
+      "complete_sha256": "61b97877573984d0304c5e22b55d16c51f44fc03d6711160036bfa3ccbe43522",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "176d9bfda082f0c018a6329f",
+      "complete_sha256": "59d0337b63604d49d7ed09e0374d0cebd2b044347825c70fecaf029b4c534ca9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "180660b1849910758c234239",
+      "complete_sha256": "74b9686d29c20289ca6a87a8b54e2cd12046cf31c417080642ad6cb2c141abee",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "18814f2976a271be74b065c0",
+      "complete_sha256": "44e9fe5f53e425d285b9f8cdec2829ba20fe879ca7a83c394093c06409783a2a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "18bf5141206b60ec46b6ea4e",
+      "complete_sha256": "5523960a27efdcf6aa6c60e5836373e256b4ae9d5a7d564df5b93d7c4d82144f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "18df6237a0ac137b56f65e85",
+      "complete_sha256": "1f20ed5819bf2e23d2ec76f75c0a8b72e7e7de30e63c306a33d4de1483a63a9e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "18eff5d989250837dd474345",
+      "complete_sha256": "14c24bf537a8a10a8a1fe95ff7ad6151b63164c703b138caddd8a0ad328b2883",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "190248fecd7d31c65ce96352",
+      "complete_sha256": "39bf0a75474a2aba678a50dace7a2d90b8132d198964ee49e9b0b704a79d929c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "192f35d1e12330a53757f04f",
+      "complete_sha256": "cd480a90cfba7f59b9e10f84eb639d2a5759d6a4aa5dd925cd02dc315dea89af",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1a0de06f23de26ba4c93c50e",
+      "complete_sha256": "142d4a55a40e87ae65cc97327473b6485f446eb31721e67f9cc37f9fb45eb3ae",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1a50bce1810012c6d8133694",
+      "complete_sha256": "370de5cbdfd66a96db9e9b1e64406661a3c557705544c9aeebaae649d3cd9159",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1a5490af3658b4aae8454c17",
+      "complete_sha256": "ff74fb15f6100c475f020d3da961f20a5002099f8cc117a0c1b1d5a3ca09c97b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1ab62e2c3a39b9d59b70e83c",
+      "complete_sha256": "1fee9a5ef076a8cc44a234a164e8a2a397cb2b3139ce3195b81ab9fd14b432a9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1b79ba0b84069d0ef8dde75a",
+      "complete_sha256": "e746729a79498f8bd2c77e61314657a63e1082dec50258cf8631de27736e7761",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1bcd5bbce71e322de15fcc4a",
+      "complete_sha256": "9b55cedc2a33d4781fe4786d169f12362ef7ac4e4c3c3f6f0a30e487e13599f6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1bfb14124250b2b95030141d",
+      "complete_sha256": "ccd547ba5566a5fd519d9240d4af3d6c33de49a0a4d1fd20c09a75a4ec580a09",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1c978bcd329bc13b39374928",
+      "complete_sha256": "3a1cfd8647cbf0aea44381b064b18840763c19c2d5ecc0fad7c0b0efee18577e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1d9dec2634836214ccb6dc98",
+      "complete_sha256": "2996f4234eee5ce64fc4b2459a3a906e39a3edcbb44e043c553c4004518f88e3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1ea839d9086f687807987021",
+      "complete_sha256": "a5c976a241e7589ca6e9ea9e9ae4087dc4e25c513383d0ca979d8901fbda919f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1f8ce897b43e8e19da79a9c2",
+      "complete_sha256": "8bae3e65b076d0b07eb013f7ffd14e70940b33c56f8fd5435e9635bf4e1869b7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1fac45312540a4668270a3f3",
+      "complete_sha256": "d7d79cc6b55fd7c211152d303b01be2b0883dc6e6dbf7e8b4e7705e0f2be7271",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1fb5a0e03b7fc68e7a330450",
+      "complete_sha256": "bf974fb78dfb8c77b5c4ebb5b42d8b2174d1db7d99fb100501d7004f7b6195bc",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "1fc486b92f56dcac57c00e18",
+      "complete_sha256": "643bffe0d9f802538c33ae6d07d7c3cfc701dd7bd7cfdae8cf229364835ebc0e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2058cd9ed3ba8ec3c64f4764",
+      "complete_sha256": "e4314aa22e4bd866ccc6c714f20221bb8688a8259cc33e5f767f0573621a617a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "206ed5d49586a183d8b7de33",
+      "complete_sha256": "b9fbd08b2dcc0124385d692358612cb8a72d7ef69e19508800fecde8cab81f45",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2253e5f997d1dd743fae9aa0",
+      "complete_sha256": "6ecc87e4b448a48fd0f3bc3843b69441ce26a7481fea08ae47cdfb4c59277501",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "22918e8daaf2c9d365f4f0e7",
+      "complete_sha256": "aa0bd2033b082693e7a9e0e510ff194e6dccf7aad9de40f1a4d3f6540ac0b46a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "229192856753a2b4959fc128",
+      "complete_sha256": "9c1af48b8cb2da13a62ff9e3d07d1dddd40f9fbb9c28cf844b11da947ba29164",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "229c2e04d0fcea2301d9c204",
+      "complete_sha256": "0da58da257bee32a561877ed905782aaae3e042ac2012e16add0240765e840b6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "236b9d2a66eb395eca73e86f",
+      "complete_sha256": "07e80e6a29b07cf4de54198baa4fa8074110ce8d613cc19f2a3fe15aa9e73e33",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "23785411b79e26b1396ec664",
+      "complete_sha256": "c28c2c95b6fe4f0fcee2ea300ef5c1a79a4266d28225620a6741aee561efa036",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "237eb4af2fd6c80eac9de4e3",
+      "complete_sha256": "043361e26fe758d748cf95f1768c0d5d7946981b995962f309c6bd8f52d07b89",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2433f1be95bfba5ad87bb2f7",
+      "complete_sha256": "e4b6f5ef26907101e1ec4ed9c6d8183733c919801bd1a24c75838b3e0ab38e3f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "24475bbc8d5e37e0c73e976f",
+      "complete_sha256": "7c2a5ea460e54ad8be958c1e8bc975460210cfb8275b4fbb4ab2630b6d8a4e2d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "248211f1fdaf6eb3c2fb6fba",
+      "complete_sha256": "dab85e4307c81f253aad2ddf680cad63591f5fcfd6ae4b33e07e58de680be485",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "248590e7529174dfe6db4b36",
+      "complete_sha256": "dcf2ce5c2268688d58d0a5eb4d5c95cfa347441da8408409981fed9101e7545d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "24970f22ac73da40f1c1e29d",
+      "complete_sha256": "b3947156f85db843cc63383e5ced71aa546307875e79b3ee620741adc7492458",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "24b5c73f5dd50826031e286f",
+      "complete_sha256": "04f884cea10e34a1b242679d7e30c0c97be175e9a498a2c2b05abf7395472889",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "24d8a72223e77bf1ceb0bf1d",
+      "complete_sha256": "59b35da1e7e9f1058f5c6edeae9147f336e58d9f082920a2693f6268b1b44c58",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "24ee5a3da9f1a66405d5c0ef",
+      "complete_sha256": "1f83e44214282a8c3968f13ffb660899cad00d3c386a6c1932e0427ccc9819f3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "25247c72a3c019ea32fcce1e",
+      "complete_sha256": "9e9d211f65ef96db4938a226df1cbf5d9cfac4c3bd9bebec3f8b1bd486960c79",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "253814a1279f75f96071da22",
+      "complete_sha256": "04c1b7e3ee4f20e6afe9147e9bcc187d7001097bf47176768aed42d3c6cf5538",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "254bdab74fe729b6d8c3271a",
+      "complete_sha256": "bb97c65aeef18f8003c9d71bc730fdc28a8d13b72185825ff92d058707e04146",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "25808e8c0b25ad70f126a7bf",
+      "complete_sha256": "8cabbf9f4ab1ace50db664eb7fc74786e666afb4a71ec2c9eba9fdfde5a2913c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "25980335bd22515e4b2a4e33",
+      "complete_sha256": "bdaf1010c9f16419fdcd4445121c9319b0e45d111bf45dcf13957921f28534e2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "25d8c824723ec7997d7cbb33",
+      "complete_sha256": "2c0022b520daa287878effec2c5ecd01dd63f31219314fbbe621929b14b06b6b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "263c0070f038fc1a4f9b7564",
+      "complete_sha256": "98ff6dfcf83dc8dda384327d9908469e6cd3086cb3093795778238a4a6c12939",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "26a583e9ae45319663b9e905",
+      "complete_sha256": "957e8829efdb6ef9f6879b1c4411a7b4156738e7c68790bced9921ee17026272",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "272deba0088732d1a1fe2438",
+      "complete_sha256": "b192d8f8b98d8d81ee0a61ec8eec978fa53d0485a68f0f3db1f677192dfcefe3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2894444fbcd1f1862cf1f487",
+      "complete_sha256": "4d5e48097908194c30e1395c51b7365e1ad767593440694fa2a73f42b66b911d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "298aee7dff34b555c33e47a5",
+      "complete_sha256": "7be100c833f5f34aa759e71ecf5afab7fc9368540c62aef3cf5883e8a906c4e5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "29e1465a7e333681b45f3481",
+      "complete_sha256": "0b90590180d978f79f21e874632f0cfd4868c1a62f3766b3234c9d5a68c1c011",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2a7bbb7b8f3159b2b01dfdc2",
+      "complete_sha256": "a75346d208ccd558a265aee55e339226a350b1869a6427ddba01a56157c5ae68",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2aa7533d297d208bbfe8af6f",
+      "complete_sha256": "7f2a128964a63ff82fb8d8a7d9c059436476ecfadacd6d1d872aef06cb03ac60",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2ab7cefa4729afc3b0e3fd64",
+      "complete_sha256": "b828b65b756f8b3da4c318d0ff7eb1b17b6f016edbfb2224afc5a539b2a4e085",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2bd6fc6e3fd48ffaa8d4e3d8",
+      "complete_sha256": "09cda1d8af44da0b3aee39052c610ed2ecd14453de640131df0725d4cf58a146",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2c4b23a9f21a261f44bb4da6",
+      "complete_sha256": "b331219bf421791dd51c96f465f40a983a4f5cf891ec2e7532ca3c03fbe673d2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2c5e7521b3f3cf9012c1bac6",
+      "complete_sha256": "2c6758672b3649c63fae2abf800c899d7eea80ee6f4a44440275ac69c9f3e742",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2ca95a069983be2e75c6b65a",
+      "complete_sha256": "0bebe965a2fcb7e7a98fe6987b855b97832a8ad648d523fcc7d26e60f2dbd88c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2d5354e1e5b19aa9714a1f97",
+      "complete_sha256": "b52621190a77cc25510eb76705d9e406e9555c7a8ea146ee4a4d7669ae282c9d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2dd92a2cde9dec2efe293143",
+      "complete_sha256": "9fe1dc7c12030900af912838f2c2f83fd5ee7da1ba6dd5a9edf5586ec58267a8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2ec666231f2e3bb68b0eb564",
+      "complete_sha256": "c07fa57cfa5b321042e5cf81ddeea8cb36be75ab37d8e53f32d010a74f017bb5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2f0a2e7d4d9e6b4f6c840023",
+      "complete_sha256": "5776b1cc3823518ba730e32cf4095a8777fba53803e93e80e1da5fd6092f10e7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2f1bd9835dcc26330550bcb4",
+      "complete_sha256": "6d57f9a5df6c81132b0806cd58bf859ccee0e08a77a539725b23de85a6c17607",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2f409228af34fc4cb507550d",
+      "complete_sha256": "9676881cfee7abe2c4b8dd3c54ee3c55dc73da9d96fbbf344d179db1d8882145",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2f6435a5ca0c476499e04c39",
+      "complete_sha256": "d01d50f46232300993368ec169f746127cf9bf2a6a7bf597946e8139b8d1d51b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2fa67d625cdd43037451c6ba",
+      "complete_sha256": "fd724cf1c23126429e283664d74d937a0add71f8de5c45bfcad10015e5f064ef",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "2fde8b8fc602da64f329353d",
+      "complete_sha256": "ed80aa2b80f6c860efe761f366054f0fffb517c50297810a299982ca267c087e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3005c50268fec08771e1c17c",
+      "complete_sha256": "78c9e99ef85f44143e604981dcb69b37b042ad892472950e2f7db42bef32e4ac",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "303c49f9fcc4eda801ad2b9d",
+      "complete_sha256": "85fa755d027c517730a3de66f1028e9cdc51ccede35560a724f97d560f4680a8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "306ba4d10fb0393e8ca59bb6",
+      "complete_sha256": "a309d9a1244e6b00689f96dd3c141f5a216a88536e14779a01377a4deb5d2c28",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "30c33e80d330c38f4a2566e8",
+      "complete_sha256": "319540e67d5f4c0fe39a4731536690eb6307974d2e5f6349c311aa35922204d3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "30f2305ca5033d12fd240d6c",
+      "complete_sha256": "1aeabd4066817122244d76add02e76750f669d62949a674523259eef408dad69",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "30f5d304328e835c90565799",
+      "complete_sha256": "7e51ae1d5c41dc2307c8a988c543fed176b807a1d4ac18d3ee0c1444232ee166",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "310f547a880392ffa78e9f57",
+      "complete_sha256": "9aee5685bcbb3dbc654dad194d91d804c401db09a56244a738109efda84b742e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "311272be5ef87208b502e126",
+      "complete_sha256": "ef7613e0742ec84f1e758fefaedf51b26418877418ecbe8dc9200c74d9dddca7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3140da599c4c152922285960",
+      "complete_sha256": "739a4cd8e0c99588354f8fdf4a400abb23044356c616542aba037ff4c15a30b3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "319ac8412e2cd431212e342e",
+      "complete_sha256": "f5b6dac72bcd06ead855bcdccafb0c38f2a9c1a174233d4de11cb0a190f97480",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "31c6d65dc5612a2da601a12b",
+      "complete_sha256": "968984a2ecd0e72cd8ea208da6a94e77184a4935488e69539c20d99638a743e0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3216299d40d709029b0e1b92",
+      "complete_sha256": "00011ea551a496f384cc00e3404df2006aa6a1be3d6a8e81d77ec19527cd818d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "32360ce66d7d8a462d22a645",
+      "complete_sha256": "31b81bbdb28cf4d7e4073557e4e05e2d1a1691e166be482bbc98570eb658dbe8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "32a28f8646841770d9101b4a",
+      "complete_sha256": "05f4d6d660397b1d329e19c1d22b55f90ebc3fd82fe810db7a50259d09d296b6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "32cb2c6b0f9e609bf330f97f",
+      "complete_sha256": "824f51ceedd072097b96ecb39d8b77b01c9c6478559eb42a7c59cab905cc91cf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "32e41b889022b4888fad166e",
+      "complete_sha256": "f0c2c5cde92b8348e96242a738c6123ffa7e43a78e88af82690abe8a2b5b6f27",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "33964723ae07dcc0b0823094",
+      "complete_sha256": "9c3b285fd172d9f2f76f5027ad29106e7b3609c336f3cd71825ccc0a2598e4ed",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "339a0745e3406506e2397c13",
+      "complete_sha256": "8e292c0a47a0b58f64f5676ac4159caed07bd68a19350deae4201574cfd33f5f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "339ccff77f13c4d9daa5c062",
+      "complete_sha256": "642744c26721b3f8b43e9a98e47810c0c79c9af7b47fe16034bf895f78af0927",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "33afc4af97b998592bdceb2c",
+      "complete_sha256": "2555c2205701516a68a62526416db3a83f9814c1f3c0a33ca90f978f43396e52",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "33d91e4fbf715564e227d320",
+      "complete_sha256": "1160a5bea6cd23d5a5895e0099f25df300c0125817011d6353ce37d3fddf68c7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "33fe692580460db94ae8b931",
+      "complete_sha256": "3467e85d63dbc37b866b0fcc83be20d89fc43b5638f84f81d76c529cb829808e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "34059cd0c1941e4ded7b6348",
+      "complete_sha256": "0ace803dc3d7081dd43f3eaf86a083b9bd3c7a624878d9edf2d2d89b82b50333",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3407535b8c1c48d29961c2ef",
+      "complete_sha256": "2c6e8552b90c636263453572270e4dcb0a1fa82b101cc72a6267102b66cb03c3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "348f3f7659a148d2e375fa8c",
+      "complete_sha256": "8d70c96ccc40a35117ac0ceda66b64a6f988288ddcb0e8802cd3d0d95c957d55",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "35597548187381e0caf5de5c",
+      "complete_sha256": "9429ddba5f359c3f6105686a330b52e1c76b610209a6f9bc3a983fcc6b377d1d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "35a756508b9e92f89f76d269",
+      "complete_sha256": "93b244c2113b5578b379d9057747a43c7166715f77b06ede80091e8efdc53940",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "35c97de1f80b6213f246aad7",
+      "complete_sha256": "71be5d33fecacdf8bb501391b1b04f3f56607b07c6b7643a2146816b1d93f178",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "360cfa18476ec501898bbc69",
+      "complete_sha256": "d61431648fd4113a3a0c8dcc8200b802cf0f00c46c46aade0b9789c09e891322",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3689801260dfda243038aa84",
+      "complete_sha256": "ddc0f494f567c642c2880c9fb54266f547b96957abea6f3cd2920747a80b10d7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "36a52f3da4754f009987093e",
+      "complete_sha256": "0669583413f264e25cc17dba1301a0ab7b20d5c7388172705c7aaefa6cc0e532",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3850fc9a6128bc5e3ea374fa",
+      "complete_sha256": "3bbdae8ff367bc9330c3ac1aaf9952b3f2474e4203772a6632e586815d7ac014",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "38ae211da59abf118d1eaee2",
+      "complete_sha256": "66004baec086366992f8fabc1507af6818ef4983310fcb70416dcb7bb9db7c18",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "394105b4983b493f43db9e1d",
+      "complete_sha256": "2b79034594f135226c28558021448f7e944a5e64a884543186e7d4774b28137b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "398dc16a50e5fcc438f314c4",
+      "complete_sha256": "801f5f8229f02b5febc8042cc848437aecfb2d81b851ba2611e71755a4b6f274",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "398e74dea21ac7ba35643a0f",
+      "complete_sha256": "ded671b835021d682fd30547876363372c2b6b479bdad1ba150750a49af3dfa9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3b49411c42789aa494a1c41e",
+      "complete_sha256": "4ad945615434ff86dcc521f4201505306f8d95b30cbf0675bdaa58582538ca0a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3bfce520d0d6a62b3d81850d",
+      "complete_sha256": "5ff04afa14c97574c44a1d6fc8b37f2cf9c6109a7e5c61a152b21b9092e7a19e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3c02b26152cae7ff04c83860",
+      "complete_sha256": "a82d80f95c9587156d50032b6676a3456ce0ee41656094a3dfbd63c361f348f5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3c7d9720450f97f68fdd7947",
+      "complete_sha256": "47c6c52f5c4a6500244173e1977c42ec64db794935d85664de186723f98b8fd5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3c892094783e24208a18f994",
+      "complete_sha256": "ca3705b7fb68540e021f4515544e5cdf1a507ef1960cbaf0c0edfec620e8b916",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3cc6c46965a19e8fd695740b",
+      "complete_sha256": "730f5ca0cfcac642d0ddcfbbc30fbbe75e818f04890c9eb8da681a4949e27eae",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3d70e57e1125f6caefdbb89e",
+      "complete_sha256": "fb3c0f0170b0ed294ec412eb02f8e8b570c5d8975601ebaf546fe9113b1bf6c8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3ddbc1ba5980ca5b2d170c52",
+      "complete_sha256": "6359d427c3fd2f5a03b5ba652daede26ee881f317a58f26fe0fdf3edc6375206",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3e50f483ca0c989acd6241dc",
+      "complete_sha256": "aab161224d6b04f148a9954d9a3f7b4eda01fd832bfb0b13bf04437744b15356",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3eae2b3d68f6ac9f76c9d908",
+      "complete_sha256": "129154b6fbfdad63fdca89205e3435e6efbf00b154c98a09531cc1512cac35e0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3f34b017fa0ac9838007edd0",
+      "complete_sha256": "515d1cbdee1413ec1cbe657a574e140f0ee7da76db5d1ba572cfe88f68087607",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3f5a8f678a9d1f40a17c1171",
+      "complete_sha256": "b4e1a5d4df46c76cd5fd8ce47b17cb107ea98967ef2c22683a83a936b785e4d5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "3fe20c8a4323a38a66996d6f",
+      "complete_sha256": "48dc82ff72751343f289eda40593ff3eafcaa68cfa3074be5e03fc55d4c2af4f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4044d72c15cfd70f95c5a1db",
+      "complete_sha256": "1d1c0022dc9b8b4c259a03c953c639a75fc3c363bc46674faccce949dceb8fef",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "40561bed77ba749376fbb658",
+      "complete_sha256": "af1cc281b705b8f60c5ce0ccd7d2ce18fe8e3d8ea3f0730050bd93b4319ddbf3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "40ffc78e52eea86f15f958fa",
+      "complete_sha256": "fbf329d69094682fa210efc8f9efa415acd36a8e2b7ac1c75281118b5d09da17",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4123ed713d62b5b007c0c528",
+      "complete_sha256": "8b8d3cf99b3d0344a6cd69db10c252f80888d0eca3fb9866db4934801d36fce7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4167b8b7e9d3cc8e9efc0d7e",
+      "complete_sha256": "ab6dfb5e501f282f338a282bf9b4b278ea281661f0cc9f90ac1945e78a6af13f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4177c7b4f8bd06075f6c5f00",
+      "complete_sha256": "6cf8376e958bc510b171392d7bd19a4a3a71311cc288e8745d446b80ae3be7e5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "41f735055a255c75c31c719f",
+      "complete_sha256": "a437dae9a90fdab3dbdb181264ffda2ca1d1f306f16cd65af09583336be91d4d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "424acc14306dcaafba06ee5e",
+      "complete_sha256": "e9862bf44cb2ecfde457888a56c29128ee7f0f173219527cb7f129d7f2baf5fe",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "42c0c67ca229ca68f3238784",
+      "complete_sha256": "6931c10110fcb051453b21d1a73070a046134a024d7c91f74587994fe7a4d8d5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "42e720953eb22e506e2f931e",
+      "complete_sha256": "fd79b243dee234508629a20eac60069448b50a8a8d0d12decb5692fc9d2856e9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "436f188b20a9fa902bcbe026",
+      "complete_sha256": "528de434e65c9218a01c1195e2e2655a67093c5b752dcff2a715256523f6c8dd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "43db8284b38cfe33a7f25e4a",
+      "complete_sha256": "e12fd95d60f16c3dec0f924e51474105946954d4e40fb666b40b39a739541339",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "440c60a5894379c1fab7bdbb",
+      "complete_sha256": "e523f294ab082638391bc9059543c48b4d86f111d95742f8e612d5084c5f28b0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "44bc74482d405d430a20ee09",
+      "complete_sha256": "616b2911ca18ecbb15264492202284c5f3dbab4cd4b3ff1ba7e17e59399f50d1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "46937049c6924812e1ac6a56",
+      "complete_sha256": "caed8fa801fcea7c0da1728a14f3ec448f2a895d2788db42e05c2458cca9d144",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "47485a8bc6e57f9f846a0d66",
+      "complete_sha256": "6a9447e648fe0009aad71cf77dd5dcabbfdd96d18bea0acc7791acfbe522ddf2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "475d314f1ac5ea9a9c6cff2f",
+      "complete_sha256": "0399a86705bb599c16aeb586de456402f380cb3fbcb200da54d3798891c040e6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "47d5792ebdbeb333e437fcf7",
+      "complete_sha256": "2e7474338e6b34f5b9f083fa92a6c8b57a4a8816f7e3f10333231b5169595461",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "486165fa82db308e382fd4c6",
+      "complete_sha256": "e9dcd7c7f35c4c8df8347fcc536bfb36d03fcc254dc34e76236d36c0f1cb657a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4964b68359eb57b3f7a22076",
+      "complete_sha256": "9fd9312b4a855a65bb717041fd2cd7f1390de03613b454aa645b6b08d9c97306",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "49d2da639d345d32f1165f44",
+      "complete_sha256": "1f6d8b4dc87ca9a4e8898b36c75b85f32177ca616b6c194d6e6fc2de0e75fcc0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "49f494ec3267dd240ab44ddd",
+      "complete_sha256": "81127c226d0f07f9137d5d499240177a83fb15035012a473f1632f2cb65309e6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4a849261d43bc91179b1f8a0",
+      "complete_sha256": "bd282cee7aa256691ba3c74b2566570522f115143403eb0d96b0b6e60869485d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4affd14bfc55506f843f9c71",
+      "complete_sha256": "ce3594f8c25e5c0d0e53d511f337b4c0455cc52c4e987d0508f26fa09ad5f247",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4b1cf8b1117241330ea212e6",
+      "complete_sha256": "eab0e6e75cc502882774e721e7c544dc2b63ad21df1ea2d7127375fd96c5fee3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4b60420db3dc3d6b3debffb9",
+      "complete_sha256": "20391f79373af356dd22c9d7fe5919fa23cfa854ff70b64aa55910e42d07dc71",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4b696936f5b72616411c914e",
+      "complete_sha256": "d2a57d098bc4173d9f1996feabf1d252ed04611ca8327945c03703fec0a7de4e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4c6961a13bb9839cb6cb340a",
+      "complete_sha256": "861f6240f7a8592bdfbebb4de3b8206e8cfff70b6ec2da59d664a2d8fed58af0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4d4bc2f142b09d8e53a4b07d",
+      "complete_sha256": "1df634f21cb63fb321aec3b33f8ecdd04bd2685f6ae9f3b99fef3394838daac8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4df7e18ad6c8d947dc52a438",
+      "complete_sha256": "445b75b5999272e26363d2e38069ff2d62daadfef7a2852462bcc257ddf2289f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4e7e388460e50c1de1d85acf",
+      "complete_sha256": "6f3e4daacf9508fab2fb360f54d4e8f052d098966f0cd289a2785ca629e520b4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4ea115bfbe9db0dd93b6464d",
+      "complete_sha256": "49b13e82f35a12b500ad17ac6971ae1eb0fa02404909b8cbcf4cdd42fcae26d0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "4ea20ae2aedf0badc8cda5fd",
+      "complete_sha256": "f7f2fc6f3b61c5f38232f904c8f4b4868b44e5649ab2d521cb3b1075eb5fd1fa",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "503035b2ddaf2e7474becd86",
+      "complete_sha256": "2a2a570bce10c44848409951fc732b25355df712a3729572852b12596170ad7f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "50b1196452e89634f3e6a363",
+      "complete_sha256": "1ed49bec81f8b2568d2fdc435b6d887120594a121b622134b8455964108b2768",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "50d3fdc4e24ae4c1ed27f8ff",
+      "complete_sha256": "0e906b14ac5aed82e24370efe011344495c4dd9879beea190c0ff2a89d3619be",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "51627d5222069634766a4b0b",
+      "complete_sha256": "b7bd4037dc2b1cb6baa84fa88582bf361d937aa7916d9683deb794b016442a02",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "51992807bd6ed69ae7ee693a",
+      "complete_sha256": "ff564f32e33b80f0b3002b0642442d8809b5009bf35c05436be49c97f9a4d86d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "529ffebb9b1aeee0b7c177a8",
+      "complete_sha256": "4d9a0c9f1e15cb87338a823ecd4548751518cf7550fc570a28b4c666fe0a7ad8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5454d55d00c3e2a79222a570",
+      "complete_sha256": "af30b50db676471894e733d8162741cad84e5cdb81324b99bd3259eb809d10ec",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "54627e9189f9cebc907d86c8",
+      "complete_sha256": "00c671121b8846f82ccd17374bcb6afbb4a38e728c2b1bce89474a9f93b693cb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "549e4ee167b810268f3bf4a5",
+      "complete_sha256": "fc89b23713ea07e39feda2caa9b3d4cf103e9d2ee2cd16be7fe5c23e8482c63f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "54b99917574374026f5e8646",
+      "complete_sha256": "414251d5a7cca42efcbf20ad3382a57945a49559d3482be73fd72ff45930714b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "551a949b6fef2eb909f93cbd",
+      "complete_sha256": "4747eb6a10c2ae2911194d370d618e4870beaa818929f12475b142ddb5094eee",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5566390c11e63935ba7c5172",
+      "complete_sha256": "0a7ed44a30b0b9160bd7311a83544044035e9f5b276e9b51908792d4cb95ca17",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "55712e5c19285c1c54472b90",
+      "complete_sha256": "8251f8f70dde1bc82f62f26328d73c115b8045fb803df47935482570636d496c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5587091796664d39c5ffc69e",
+      "complete_sha256": "0a03c6d057b9aa76bd08932c04ff1e17e22862be42b25d8025e5bfc61d420e54",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5648a3e71be61fd2b778a2a0",
+      "complete_sha256": "b9e59c0649599e345546e252515c2b9ccb1fb0f55b3df400c5b7b35f65896c4a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "56881c5a47d7ac47ba337019",
+      "complete_sha256": "474423f79a6f2ed7e4abce04f17b0f5a75e16b1c5d07f1a74017d54d00dd8023",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "56dca77d80ac2d3455b27b25",
+      "complete_sha256": "e5e4b72fec75dde6ace5ccca200cf26373c69712a99cab69b87151bc41872a4c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "56f8ab7f74f1cabeccd848ce",
+      "complete_sha256": "ca2d7102cd86a4863950ee4327ec40bdba8b6e2becc47eed88a0e705f9417b95",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "57212ffa686196ca1a1cb34b",
+      "complete_sha256": "8a65ea46e309c30e206290d5afb4cd13d92e36ffcbaf23cacdf58a1af6e15d98",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "57548ec2afaa81d1590a354f",
+      "complete_sha256": "348dab520af46a976749c5e009559cb265a8e94ae2b824102aa5ddc914e95763",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "577c2a2d1f8b760dcdb57890",
+      "complete_sha256": "317b762096e7d5b5c69cb4849655587a9810c15bee836f0889dc8e57997014b7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "57c45b8b10e2a8c9cd3b9239",
+      "complete_sha256": "63226cc98583c9703c0d1331e65c6b0021a0e5efa42b34724f893a084acb8461",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "57e14691e5dc911b42c94b4d",
+      "complete_sha256": "1b82c70f593fe6c91cb48f07a7fd0ea8077eaa634e3e69542ef3dff42f744acb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "587764f812860b86562f2732",
+      "complete_sha256": "8308f2f4ab0ad6356cb36bba68a69d2e13a89bbb8c937107931ea1d6ce048839",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "58dda500fc97d97130d66ba3",
+      "complete_sha256": "c6e4d4cd31220c05d85f08d9ccd5d3f9979fbe5469bdd0f235f5c660731fa49f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5944afadd809e5f110243b09",
+      "complete_sha256": "caa49dd221d67559eb4cab78ba2bb546ab856f0c4097e7a3da4b285994346921",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "59aec51b9d1c3b65ce59ce93",
+      "complete_sha256": "c97170de7de184771451a22aadf12ccad4e5bc810d237a9324c507d8a4fffd03",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5b3d53fd9a031e6494f137cd",
+      "complete_sha256": "68b6ab022dd2ba7a3730cf1934850549d4fabcf7a5e9e509e04a9338274ce03d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5bdf24c7c33539e21f89fa85",
+      "complete_sha256": "df7855ab047717b24e9d4cf8e77391561c43edba49362bb4ce06ca60b9c9370a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5cf7b279f1317eb4c5fa06f8",
+      "complete_sha256": "ced56f273b25ac427391c38e03b7ca7f2bf4d66c3f44ecf456da6951096decc0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5d43171974f167cc7302f123",
+      "complete_sha256": "530b8c3ee27814e1ae17531f4ea833079ecb2b85fc8da6deb6dfca8cbb9a8b07",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5d443856f2d48eb7e03ff132",
+      "complete_sha256": "0b483a5cd28719560397ce15ad81bab459914074d174d3e7df745b38000728f5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5de7e9a4bc028cc159a7c061",
+      "complete_sha256": "f7a5891f4f0ce6b683b6e6694638bf7c6ec22b65014e32aea98c589ce1300fdd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5f29b0124f8836b92e608462",
+      "complete_sha256": "cb6525df3ab8d274855658fdd6051dace71780f7debde332f27c835138200ea7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5f317db36f2b9d97f8eb6099",
+      "complete_sha256": "29e6e7fc9ea80a4eb403c70415713906d8f8428129d33193f4c6ec62ea2e3a2a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "5fe074b224cc9c4292fa03fd",
+      "complete_sha256": "cce8df9494d2ed0f70648700b292f786a6fcbe0fac6167a2de531af49610ec8d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6061704b2ae881ea0b678f00",
+      "complete_sha256": "9903c988229be81bbc109b90e538ac1c58e50b9b93bae6c1e9d5fab81741cd4d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "60d49ce2e7247d42d6eee715",
+      "complete_sha256": "4824194318a45c92749a67bb0d4a9a6e10ce57ecf1275974fd5e8a0925b8d030",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "60e33775e8fd3067d2b7e56d",
+      "complete_sha256": "3ff13cda1d4db928f6242e3837704a38e1268e9de2963bcce3e00ab71ceceb0e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6143e8f8bc6555f7a6ed54a8",
+      "complete_sha256": "71394749bfd03b846e03f4678d5fcfafd4f8e7c9b744bdb7830ed6b3e8f7d833",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6192d85bd116016626b715fb",
+      "complete_sha256": "5ad86e641cdee6fe8909f44e608087b1e449e49971d5971bd89914672de65c26",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "61b46cd9f69993012c20e1f5",
+      "complete_sha256": "2a49687ed79b1fc0beb81c6fcfdcbe7fc562f73e23ef8564b4515aa67739fa0f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "61b4ff60392e3aa96668b12b",
+      "complete_sha256": "39ea8f5ff99ae2fa6f274dfad7d0fd892b4bf15690ba90792de3863b63403e6b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "61cd5db5ffafede9307f065c",
+      "complete_sha256": "b76d06e9204cf87734f831c40e46dc46fd5b335bcf7373150cb62ed3b852f8ef",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "622dcf0bc6ccd077f6fff085",
+      "complete_sha256": "d161506cea1ae3a4ae9ec3d73e99542d13307f56eb226a0e000387803a1b0ea8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "624204a4372f77fc97c1670a",
+      "complete_sha256": "c113ded68b952be1f3568ea8b2b64a9d122b2a50ed287f0e1346e84ff605142b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "627e9869635aac8fc81aa106",
+      "complete_sha256": "c6a584d7b5108ebe128e10c0ab58f735e50b3644677c5911147352437d435c73",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "62c7ea033ab09288a29f653f",
+      "complete_sha256": "e0d907b56c689969a6e042d25e5c53511b9e065fb5901630cfd3127cd5f6e431",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "62da0d308e47cf7d3693e877",
+      "complete_sha256": "854887b1acda8966bd70bd230ea6beb70bb8916b78aac673937e6c2933234a2e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6386a39740cb6739e78bfd2c",
+      "complete_sha256": "9dad1bc6f0d45695c31409f2c02116c2c347a1eda7ae98087c952dd02a286b30",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "63bb6ad7ab0e5b1694d320cb",
+      "complete_sha256": "db76bbcd9e220be186d437e85511b70d1b4a1d895d3dc1bf51a20fd086b863b4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "64ed45d3338dd9438a09ba14",
+      "complete_sha256": "74c919a5b102cd453826b17134e5b1f59a90c1d16ada4220ad14c4968b1c0792",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6550361299fdb9feb4645da0",
+      "complete_sha256": "4950c07436610ed61f548c8d4bfa2e4d7f2b873773bf4f08e1c5904a2788245a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "65d42ac56e53f7c5f711f3e7",
+      "complete_sha256": "78b91d277a4b969d9713e32435e8776217da10d0966f011e8612f8db41ba31c4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "65febff6c560a66f01335a79",
+      "complete_sha256": "a9e05e56f211ef8ed1dcba925b3ab14b991ad84db9895800b4c2092fe76c8bb5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6621c57971064228594e1ef8",
+      "complete_sha256": "86ccbc0919e572182729e33c0af642af78f1d2b3b6b23cbcc3d5b80ebea54d81",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "66a11e1870b71015a9e08265",
+      "complete_sha256": "adae8e3ec3148f0199fc6f349492b65d15e078b45ee33902af6d66428b74be8a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "66c9723b682def17c700ffcc",
+      "complete_sha256": "6e0f6897c60422a5b10dc0d484a9d0b3ebbc253f1867a9b1579c37ae36f772b8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "66eb7436835ac070e7604097",
+      "complete_sha256": "b292622c99a6fe63077f9b92b5de0d0e28b77070d057cbcff61766b4118c0777",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "67199e57c8615c388b01946c",
+      "complete_sha256": "2ec082fefaf8719e43c46558c810c7bf204eadeb2352c7a0fbdfd3e4bcba5be9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "67b65529bffc293fd347a84d",
+      "complete_sha256": "88ecea025b1b92b0fdf8d006c89d512ed82f1cbc32fc4478fa4ad1dea74e537f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "68a1a334c3ec3b42ab7f2c35",
+      "complete_sha256": "9e95f83702585a35b2c55dcae5324c966ecc3e51bdb7b58efc81b37e6ecb0d80",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "692b9fde537337953a4c3fb1",
+      "complete_sha256": "42fb156a25bee854d70031790420b132dcde5c4d32c1197fbec3da8f3fa4ccda",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "694d37224b0ef0f6583e03e2",
+      "complete_sha256": "f4d3825994713ff5b4e894a2b5fd7db19cb4e5af5171241b9d256e7cd1d5efed",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6aa78afe75250564546f53dc",
+      "complete_sha256": "cb872e6b01052a70bbef0b59e196a37a6d4832a9b4357a0b624e63c39c172f0b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6aaf523b2f5f4cd68616482b",
+      "complete_sha256": "2c542dfbe1dadb0e2585127da0c5ea409ff4f5edcc2b7e49f1733bc0baef6b03",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6aed58a3923709df0e29fd75",
+      "complete_sha256": "000efa68e830bc8c0362af4c98c9b5d6eb703de05dcc68cfa0cd7fda9bc4084c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6b1ff9644d480b0ba43b3d6c",
+      "complete_sha256": "1a92249fbf4e054a5549bb4bb9acb0099ed3f27144546089c942e4bc19e16d3a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6d016d30c753d755183157c5",
+      "complete_sha256": "74e82076dcac07f78cbc54d1a5c38f674570c2a01dc391ea5ab2f74667919061",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6d69de70fa0b761e5df8f080",
+      "complete_sha256": "c5a9499a455ee4c02fbd223fc653904e9805bdc4997f6b924eb18693f973087f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6eb5371d317611692a9785b3",
+      "complete_sha256": "ec188b80ec495df28e9b4ab4fc11cf9739adc9857aa0ceac05a2b4d2fd4a1c02",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6ecae1eda8898bc8c8d4da94",
+      "complete_sha256": "1fbc773c7e96482c503bf52efe870308636b609c8b3308281cd0e7dc11978b3c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "6ed8831e456f39fbc935cf02",
+      "complete_sha256": "306baa565cd80edbb163648c1ccda3faeea4239f3d2b657207dc521e75d2c3de",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "701b816e3d7b12f09ab815aa",
+      "complete_sha256": "834163056b5d4a67a243c1d045dd2e9e5eb08e6cabdbbc30442762028fcf943b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7027c52b1ee80fb9d952a43e",
+      "complete_sha256": "e4e37794dcce8940fbd49414e9e35a1290299a51f445283073f1f174af86a5cf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "71ad00c7ae5a0cf102fccac6",
+      "complete_sha256": "bf829376b5a5591064555f7f73661ece989adede6ccb88817e78410a7032d0fa",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "72086b8099983002eb1de1ba",
+      "complete_sha256": "b32da63319bce2a13bfdb0b1249844f15d8865bd934c0724c18dbb9891f22e9e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "72eeaafc1ec6a46c81b33c98",
+      "complete_sha256": "e73e41ad40d91324aa6f42484af6e1e1f98a303e889f939cd923219eb3038968",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "73337c2ab799d6e357e13c11",
+      "complete_sha256": "db5af1a74d7bb8175b4ce128a181bb490096d355b5d65a51a46037476716b2a2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "734e829f9896e80e65f9da5e",
+      "complete_sha256": "54395441ab49b7bf32e382901aa784da6ae6b41cffa4f8aa2d1c84acd60bc049",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "740e73462ea2af8dec99775c",
+      "complete_sha256": "fc6a358eaad38c26703e4c87ec70bea971c2aaf54e8e38df7328fc89a9013a51",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "748cd43db6bef82dc976bfb6",
+      "complete_sha256": "ee38d2112200bf521e7f5fdf25f34bab76ac206d041027e4207b8deaeb34c4a0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "74a07e28a88a59d2e979e9de",
+      "complete_sha256": "22813ddcddc655a5b34c33a02296d4b6cb331b2e55b759d84673025152714b07",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "750dcc87d4f7414717f3ece6",
+      "complete_sha256": "e45b9483b7b78be8e706f69d6de13b162c46e630a701a44a1d997da8a090f8d3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "75535009636b2a1169dc1b16",
+      "complete_sha256": "4f20ade14068641f5e86c60bcd98c90ab2f4220a16e69c52918afaaa9393766e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "765efa63971594c5f6bc6a27",
+      "complete_sha256": "16d77a42da5aab49e13d5fa93e741dce17b16f7b85c4c65276be9546b17ca42a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "76bbfa6ae802dbabb744cae1",
+      "complete_sha256": "fff892b96321b5f43b6c12d7f97701259666d8e9000159246a0c35dbe24b1476",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "775ce1ffc0ffaa8ca4586e23",
+      "complete_sha256": "881d35f074bac6ef9ae727e265119f884e605986d0d7da790c4649931387bc07",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "77958f0bd210ed4b8de1572a",
+      "complete_sha256": "086229b02ac849d95895ab1580dcc30f9dbffc7997bc2e834e77af90a18a941c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "779bc335a955a2a9a4f025b9",
+      "complete_sha256": "17a36931a6d02a4e4bd13f55b0ed302acb608e6965d244c8aea36171aa8a51bf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "779f1adaca294d65c357a682",
+      "complete_sha256": "9b17c0f84b7333ede2b3cdaacde4c5d5fbdf78e1f1e3328c770cbfb14db32996",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "77e37dbd80e9f9f89afb6848",
+      "complete_sha256": "192bdf0c12343755b0f3d17b93cad6f9b9b7b9f7e0a618dda44761b7b12250a0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7804ebe2d4a3c224c24909e2",
+      "complete_sha256": "ee0b11a44abccb721c73a9dc877f3c402474d5f3514dc57841493c7578720a51",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7829adf1ad16bd30059c84a6",
+      "complete_sha256": "e2c23ad2b40b2290af729ae56d04136c5e12f86f55e9ddf2b34f30961d512a66",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "78750f7e6d7c61005510cc68",
+      "complete_sha256": "0919c338bedd3b96a5ece4a09923ae1037447134c43e8711ddf157e7cf9d3314",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "79ba3c4e5516fbf5a78e54ef",
+      "complete_sha256": "1ea7280eed6e4a107a1398af5a1a6ba5e940f87a88cee3b35f6a8ed1b66e2150",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7a96b10bbb619a78c5cf162b",
+      "complete_sha256": "92f6aaab46aa4523d152ee45eb36f8dba8a9af8ce4fef8fd5aa3d01afc5333d8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7b36336826509482af2858c2",
+      "complete_sha256": "3a0da33746c0fcc27948a430e43785c2a25595d9003746f5aa55ccc3f4dac14f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7b44162f7ac4bef14a065ed1",
+      "complete_sha256": "f9a65709221d8d8836e2b2608b525dca497512135296177b12b44edce5cd71f1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7b88191908e4b17fd1d9f29c",
+      "complete_sha256": "5147011a2948a3e0afb9add4bb6b3a4d462633d5edfd75f3a9544a35083ea4d4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7bb6614f87637902386c67b3",
+      "complete_sha256": "55b0f18b4e35b450ed8a240bd77bb1f88e99c13b4088eafca523cccb9b552dd5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7c6c59c5a9380483360bfdd6",
+      "complete_sha256": "f12f63aa07682ffdda68252ad5b6f6e3e77cdbddacb113e98bd6597d6acf8406",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7c984f87f20e87157501340b",
+      "complete_sha256": "1c65cd73afc481601e5f4c61cc1a982a156ace147f2e6fa9867b875046affdf8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7da8c65de20ce56bf6aeab6d",
+      "complete_sha256": "d8eec3bfb31338103efd7fd8afce94101ab8d8ba841ba572d95cce486f0a4144",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7dc20c860af5f20822ef238c",
+      "complete_sha256": "2bfdb272ff3eb802d1aa5966118b3a10573297597ba70db4f56c29b675ed4f6e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7e1a6902b36b86a676b405b3",
+      "complete_sha256": "02e9386a78f0b558297050771e465ebc98091e5130b55a027a1e6eb815c6b89f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7e5f1ba0dd2cc6a7181bfcff",
+      "complete_sha256": "4059815ab7154cb93179428776afd7b8cdf8ba37cdba6ce50c93ec5b0939e430",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7ecc0007ef3779c564614076",
+      "complete_sha256": "5fa1aa13042923ee4bd026e3b09f5f9b3eb72575eccfc75d0ac669b8f910eccb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7eece55130a239738c27e6fd",
+      "complete_sha256": "72088379f64b8aedb4f820890dc243237e86cf184ed92be4bbc1cd2ef2615367",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7f2a9ffcc77d49c956540a53",
+      "complete_sha256": "2858fd88c80a45321f33eaf5e8a18c1be004e1f06995ce9bcd5cde6ca93d21a3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7f66ce51539a0b4a290e0ff2",
+      "complete_sha256": "ab8c14f3589988a5b4b061ebbe681ab97ea938f660e9d194c34a331fc7061c3e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "7fc25995e524364953bb9c97",
+      "complete_sha256": "f537077e3824c893d63826dcd0d19a644c8d19d5aeee6030ea75d5dedcb7d7b8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "806784e0e17d2290ea61931b",
+      "complete_sha256": "f6fb2392ed3c9b9803d6e93e912bfe7bda88bbebaaee5a9369e4f12096571dd5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8213ce474404f692172741bc",
+      "complete_sha256": "c4e517f971afc4b2c41a7e630a6bc9c85fbe9045af6217a3f55f4d1a0ce5d885",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "82a949c84d7580fd6884bdc6",
+      "complete_sha256": "349a87fc119f87ad5885329f429ccf9c1a238f7a845f1663e401eddad99bf3b2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "83b4bb49ac404f8afb2f54ea",
+      "complete_sha256": "8f6ea9e5c2dfd5cc71d3edd28871bd13a7e472a3ccacace25ebdf718bb2c55b3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "83c154fd311fb6714e83a54d",
+      "complete_sha256": "2205fa977f2edc1be44c21c0783c132a7e5a9c6d4c11342ffbc3d88e7d6593e9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "83c7f0f480f9c4ea94d441ac",
+      "complete_sha256": "6fc625f17158aed52f2c309358fa0fbd703cf931103bb6b56ee8638f6ecb5e47",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "83d64282fd45a7ebac58eed9",
+      "complete_sha256": "35255db1e8dc6fca1c189d557488edd4a759787d47f70c26b2ecc09171814660",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8405fb24dec0bc12f6d732e5",
+      "complete_sha256": "c2997277625557dc90373e0034e5acfcf64d1c7c3e6ea9c0a269961407a2b51e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8450627f287bb3edaaa18fbc",
+      "complete_sha256": "869e2d5fd56599710fb1b407f7cdf17da1bf23ae77720bbe5ddeb92bd9cfdd33",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "848931ea9a4953c20d48555e",
+      "complete_sha256": "f4b9ce1e49eb73229c2f781b21d0204e15f794160d665cfa91861a8f2f0cf780",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "849849e7b673f3ee35cccb18",
+      "complete_sha256": "598a0e58108fcbf9efc1b58e9467169d3315c9b2701f9a3cfb4c61825d911b4d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "85562deb2262562d3e5162d4",
+      "complete_sha256": "f00b59d94b230ff04b5e0d9314ec155b38c05bb7c49f01d13a9a06f05fe06833",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "857a4b2101396fa4b8946b10",
+      "complete_sha256": "a4ce20c3f57bed24fa5393bcbcf30d66440b2dfc6f8f3724ef50ee11632cd4b2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "85d23c4bdf32248048f3f5c6",
+      "complete_sha256": "932426dba60270f78614afdc9aa13d14ef6cf31217a08f25c25f29a9f74c6e3e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8638e42beee7c750470cf552",
+      "complete_sha256": "c172a061b51fef73b298728c006470a3e79113337703263a9441c0ff5d63eff1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "866444b8d7c5be9eb0e30446",
+      "complete_sha256": "5c2ba11b2fc1a673fc0b000dec3e7ff80e97cfab74809dd39045031733a4e99f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "88385818fc646467feb6c079",
+      "complete_sha256": "e914f3a6a08789dd7131a1bb7c353351a2c51c8ded4e9796ee68aea9bfd6b470",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "88abc14bdca36b624f158176",
+      "complete_sha256": "e109eadcd7a94cddbdbed96369ef68d4e984c0a982eb52df9b7aa906ee5fa631",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "88ecf47c6bf8f4398af2efa5",
+      "complete_sha256": "1c596553992db50571f7b5dcbbf2075987fd5e3ae3b5f5c8c927124063ab2633",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "892a21b384c29ec49f650366",
+      "complete_sha256": "7022654e5585471b0860d3e1f3e9d65c5e4aff7ef300f0dae90e672d1ccc6ceb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8985672bac717683fb7e8593",
+      "complete_sha256": "27d8fab39d1707b8d04a36becb507ae0eb16bdc919dd4fcab61657c8f1670f3f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "899344258ea45c5320b3ac11",
+      "complete_sha256": "1cd73995751e3c578a0841bbe5be4666cf6f8f907a9fecabbd132ea42fa97981",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "89d32259d28491d1cf6a25f5",
+      "complete_sha256": "f1980c349c094bd1c3650e61442b29f15afed6f3f5eb1e55d65e9245138c0813",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8a0506a13db2f6baa7264763",
+      "complete_sha256": "8d534f608e50b9c65441fbe6e1d2bc3def5fafcbaac97905c0401f08cb6fb4d3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8b140cceeb51a211f7ee62f7",
+      "complete_sha256": "a3879ef2a2c8dd301c5b4063236c8d3e4f61e7ad710cd25d36728de3473304da",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8bed984bd19eafcad25408fa",
+      "complete_sha256": "709f15f799a9dfc02c22ecdbc98ff3de3a693efb4adff3710f9f3aaac8d82149",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8c64277fe451236b3670e16e",
+      "complete_sha256": "36b28b8b8c540fa1be1b66153398c39023b65c577f078da21b2f1cf884fb9bb1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8c674f618c819435f857cbcf",
+      "complete_sha256": "e3839eede3cca58315b36f518558af10ee25636e85d8e4d1f0a30fbb1dfb4d79",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8c81706c9a58f4875f1e804a",
+      "complete_sha256": "bdad42cc000b53ea8b9b16d3b1430cc46bc969f57dc09edf5f9cb1a2b245ba9e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8c9b5b45dcd9a64102604eda",
+      "complete_sha256": "4aa72ea1e0cfd4713deffa36c1dd6f5ca4d95460c19b1de0505028a5f1007196",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8cf52b3a179ce6f78448a856",
+      "complete_sha256": "d8db8607e846fac05befb9cc02e090df27bfce8a3b4bc47709393c4d3d02ea94",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8d1b638e041924e0baa95772",
+      "complete_sha256": "128ced5104660ab2a0cba1ed3cfa672678c9fa60690cf2306b30d71b63211cc6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8d353675c3eb23e3ce163f36",
+      "complete_sha256": "27f54b1e2ffd55c8c6904aea6dd721ec2be0137cb22e27547ae575e72182a0d8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8d36532370de709e3b9c48f1",
+      "complete_sha256": "323d8956f7bd5595afaff68cd4d7ad258b0f13b778bdefe50071836eb1055582",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8dce51598bc951b69127501c",
+      "complete_sha256": "259c2555f6407de84b9a3912b59ecd67bf1a5846edf4b14153118557bd5d53f2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8ef011da2abb800a31d57af3",
+      "complete_sha256": "9ac09623e3093aad4eefd29baf3d42895a49205ae60e6625663b7ca07c9af9af",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8f44472ea3a4f2ca05de5b1d",
+      "complete_sha256": "aa7746ce358f07bee59bfbc522f4feb8c2617465e83963764f5b48d53654cce1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8f49e6e7e8b691dc7325e98b",
+      "complete_sha256": "4573f6ff6d243410ff2f19fac2c6060c602dec138f0241400e0ff86b84a17b93",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8f6cef95268a0f3ec4422a2c",
+      "complete_sha256": "09fb3ffb97c1aca398254d9542ec04f03b45432f5e9944941c050fb942ec58c3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8f98401d201562171acdbf93",
+      "complete_sha256": "bb6151fffa0b9dd0c62ea67cd9af0965943c2f179c88e4a8759cb5df5953cdab",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8fb37b5b149edd1e798a932e",
+      "complete_sha256": "cd92b1685be3817cfed38a642ba18426bee51a2bfeb0d22c4e04df4681f2cca3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "8ffe5d11768382a3b89ae964",
+      "complete_sha256": "4f6f4ce91f0250422791d84906f172c81262dfeb2b52de519a030bca979c2ec2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "90ffc3cd82301cf39fd5dfef",
+      "complete_sha256": "002fb831792bb324f42d1aeccfc91c0141b9e3c14d4628e42abee832cde133d4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "91373ebc649f2f28f269a621",
+      "complete_sha256": "97646c9a274d71326dae87aaea90318e7d737e3356076ccf5d04c12aac63585a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "91b660441217d503493c4a4e",
+      "complete_sha256": "410a91390f27dd60beb5504ae63c7e889159f525eb4198ddfa275246364f24af",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "92047acc8d91c457fec8d7a3",
+      "complete_sha256": "6502c0c6e42b61ded563fe869dbd40310ce52a99f019d979ecffab1d64ffb9d7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "92d312ceb97171399149d7f4",
+      "complete_sha256": "535cbd1abef3b5c94cd8073cf9796ee2a79973fec2333829f15d21197442e4a8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9323baeb047083cb08208fca",
+      "complete_sha256": "9e3bc82f29025255b9d67d9c722070af2f5c5fbbdeb204d24fb5c071dcc2434d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "93a33e09806ffd20441925da",
+      "complete_sha256": "68e707f3d104b6c11f8228fdfce39ea157c7487818ad7034c1eab160e775ea7b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "93f872f0246829c8a77c50d3",
+      "complete_sha256": "a5bc89536f3436c866c818e02e6f6b49c91e20d7621687d0ffecb16e7cf524b2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "940cc947ce15a848cb653373",
+      "complete_sha256": "b7de1618e859d06d1961d6eca60e4bbdeacd836c6a92c5a0fdb5864af0929357",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "94301a35015a20bd10221f6c",
+      "complete_sha256": "a4bba82304ffb48097fb5d10d5620b3b815315e7f67139ae9aa4829e1dac7a50",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "948f3d104cc2f203220a8e6c",
+      "complete_sha256": "68d08ad24782a551b4c76a018a016514badcd6ce9c1a9ddfaf39bfdf2d964408",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "94db8e84cd8a72425c8e1f0b",
+      "complete_sha256": "cc2f221778e9382dd90093741f8056f58edd41c215e5ebc41a0a17718d285a2c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "951979478db47cfda04ca6e8",
+      "complete_sha256": "b32ff3a889d15a5d7121a38997758aabcfdebd152ed0e9dab562ce0287e46a58",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "956f821d53b426742c3c4e96",
+      "complete_sha256": "b89948654f0dc5f52c034491cee9cd0602f057c8ff6d59036b348154eb058b65",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "95b5d5e6500e9fb88db3cb3a",
+      "complete_sha256": "f59c190c13b0587aa215809df5a4fcc72bf3a901a0d2a8cebeaf1e124ee609d2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "95bcf54cba5243b4d014d064",
+      "complete_sha256": "c0f01d21dd131c40f07b0f25206e03bc0a4606f9cd8704013d154a24c86281d6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9624c0b5db01a8c282333530",
+      "complete_sha256": "525adffb3b1188fe60d276aa01bba1c51e4018bef5254a96391be626bc09e4c4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9779595afe7cc4eac5c5e25c",
+      "complete_sha256": "5f5d96925ac6cbc1e06fd460cb8821a3e85ef80d4f85bf71b7bf6ec5d660764b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "978ea5526a7db8648f8cd17b",
+      "complete_sha256": "6f686e29dbc0088476763a81a7f686b33cc2ded4adc2bb766dabf2b3a04bb8ef",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "97b10b4d0637c21d5f3de3ee",
+      "complete_sha256": "175703af01ddb4a86e38f3a6803c594bd9e84fbb950ef6229794e9911822f9a5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "97c048b84fd22888d78b1b0b",
+      "complete_sha256": "07ae6019b8d7529f8e05d0670c2534e72da45df589441db3c2e35b3ca79949df",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "97e26a035ac2cd07f8e16360",
+      "complete_sha256": "4b09542744448abb3e89cece89df9ea36a2a2ec30803135b9ee92b1a97bf0613",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "98311672cc48bf6fcd6f093b",
+      "complete_sha256": "f44c3d83c6571534b480898c82dcf0aa72a68519816f35ad0faaec9093b479a2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9872b1b4fdc043dd107f7fdd",
+      "complete_sha256": "a69aa0eadd067c722f335d4766bf84be8e300ca07d5bba5584798b09b3185fab",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "98f84dddeec22caa57d83468",
+      "complete_sha256": "19015437fb975ed57dd4f0927cac7b67ef634e742c322eec798c1a7d61e62f5e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "99d4778a395cf7ccabf1f9b4",
+      "complete_sha256": "bec49d85c934b6c1e8922b2790e98708f311bf7770e4e0710bfe1fa95893f329",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "99d52546da3689df6127ce94",
+      "complete_sha256": "053a93bf3e887c9542467cf4971cab81398018532ee7a2d882cc544d31792a36",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9a085a8650801d6f00f8d99e",
+      "complete_sha256": "ed9cdcee31e7d69529f4a526b6016cbfcb769eb1a29b785737cf68178672b2d2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9a1817d4c6cac10bd7ae7f30",
+      "complete_sha256": "5c9f6ca3f2b9e77b422f72c2b5f29db77f3fc5b95b51eae334fad2bc489e661f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9a3f69c3f28b81b612cb6440",
+      "complete_sha256": "cbf1ebeb7bad77afe926ab521bce6c05010612bbb0108efeba50de63fe4282fb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9b126030461b0e8558fa3b54",
+      "complete_sha256": "a7895c3824657705325a1896ea88866b690dd786248bfb6e121a0593db3c1f3c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9bf76d2ab347a96ee2cf1878",
+      "complete_sha256": "4315a532e56265d771e9702df513717eace70b6a505d5ab94d578636d157ded2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9bfab22067d0b0d07f1c8162",
+      "complete_sha256": "2d267c559c5a82fc9b9a8224189cbd1f6b7acddf7a11e91c20f60549cc7c04b1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9c005be29bbb2045fd0599ac",
+      "complete_sha256": "7389534c0d025a0e2897d96bc629034e0023c3eafbc2619fccde2553ec92332d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9cb2d53fe60c92a8ddb9af34",
+      "complete_sha256": "d4ab0fda022ee641997c957a93619492757a755ca460c8bd2e51c7ef7767a3ed",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9d29ce881800dfd29f3f382e",
+      "complete_sha256": "e1aad9b95c1be45cec4156e48042d220235bb1ec531e124fb4cd607a6ed765ca",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9d74dfc525f8e79395041fa7",
+      "complete_sha256": "94644500b1a89a009188c1bcbd2c63cd2c6e88dcc652d747a66360d139a146a8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9d8d34c4802405cd6c7f74a2",
+      "complete_sha256": "b3b309c4efd710ffe32a44f5299323f8d66a6d531518da35caac0434867274cd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9d96a22c769bf203fd304fcd",
+      "complete_sha256": "a9c8005e41b5f7840436df0314ffa33809d6778b806de1ad17ac250426ef93cf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9df4350674e5a98fdbef253c",
+      "complete_sha256": "798e613f2c9f335a39fb64717a76c07f8fc7eba674703334402b958bab33b2e3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9e15d9a9db4f1f27ea53dc37",
+      "complete_sha256": "6a6baa551e16c293ead70fe1ec2756d71ff42f57cd012eef78a160059a518182",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "9efe85400bfcc2d059b21ab7",
+      "complete_sha256": "8116e8305f80e5002e01f16c66394cb9c09dc1c86591c8f24a639eca25c8d7e6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a063ee385af4d9cb5dfd2132",
+      "complete_sha256": "3d9791e59e0f95ef032f10bac5b682c25ef0409581a7f6f4bc00e694df6bb90c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a0989547a1d34c54911610a0",
+      "complete_sha256": "143efee3e0893c624573fef5cc90f193410e58aed6f7b34e044815562b95809f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a13af0fdf1f7c33cce236c49",
+      "complete_sha256": "d4e3c6ae619c2826ad06f89c910cdb11eb3042ea2bb547c01f50a654bbe4d6c7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a13d0901c6ad78122abd1d9a",
+      "complete_sha256": "115d4d2c358f1bcd7a23a3f87501e5d981ff666f73deb1b87112f52dd0efa5d2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a182d52b582166d7f66179ca",
+      "complete_sha256": "c2790937cb584febaecd3130ad13765867d39f478a94c5d8360f9d0a475c61e8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a1ac06f6f321a459341deb77",
+      "complete_sha256": "e163249f680db3d8577ff65970a035aca6533f6d314f53a9afff8f8603ea238e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a1d319311b0369a115dab765",
+      "complete_sha256": "68be2c99f8b540b08643711aa7fc1aca98bd8892fed0aa6dff5547ec1897c179",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a203ac1ebbcf9c925503f5f7",
+      "complete_sha256": "abbc5c183e1060770f7b02dc52cdbae42b5775953ccc6a9990e7b020eedd2a32",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a3a3b6385fe7bde4e3f7a35f",
+      "complete_sha256": "59a0f8dcf76b40ef4c9912c3419b1ae7bd2556f94ecac2b91916a333a27d80fa",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a427792dee4961dd41422a8d",
+      "complete_sha256": "a3a78abc9452055d47eb8c2cd52f8448338b63492528630191f942a2e1623929",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a44e464e17891a0557636696",
+      "complete_sha256": "ac32fb7a95b00f82004cd7b30d4b32c3041e4fa633424228f8556c32c18caeb5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a4b8b5130f5174e4014928dc",
+      "complete_sha256": "e9f1bf2cfdec4508c30695bc4f2f92df801cfaab2e28e9ccbbeb23d04b739644",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a4ba97eb895f116f41d3bbb7",
+      "complete_sha256": "9ca65e27d7dd7c0cf1deae8b1fe1895e8eddac43ceadcbc000d4cd69f005a378",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a5175be015375da922e44669",
+      "complete_sha256": "6bc0caf14a995597ab30ee110fc9bf79e3b5a61a0441b2b06f1dd23ab63c6adf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a598703926b24437accdff85",
+      "complete_sha256": "556397b20a4b5909e238c21c8b750a6b471009223389e60f4afc0fc77714bf86",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a5f41ab5274b59f977a9b912",
+      "complete_sha256": "28f30095fe8bb1e9d54d6a8933d5d30d5cf708711d14e9b71d74be9bd09105c8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a6a5851edc87c5cf4e1a075c",
+      "complete_sha256": "49785d6898dfd22ecd0047e85589eb0c93fbdeffe429301e069e21786f28ebd9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a6cfba73585d114c6f00f7ad",
+      "complete_sha256": "aab77d08a0a43ebb98a9d71ac0d60d805187555ec9bd273e3dbe7bea2551f1e1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a791a52e2cef562e8553f0d8",
+      "complete_sha256": "ec3dc6d774f5d25fbf3a53cdd6fdb6df22aa2a2cef25212a4bfa254e30e8838e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "a7ee59e1765cdbe1eadc2196",
+      "complete_sha256": "1fc8ebb5f95b41594f83ece35964d7a36f283b3fb816b57a73fa4a5e301b5f9d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "aa42931fbc66accf223d287f",
+      "complete_sha256": "fecbad7feee3317bfebe271dd560ded105a0a9ea16f2756bb5fc9169b68c399c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ac47876ca56b8fcd89a742e5",
+      "complete_sha256": "c7bf20b8bf0ea61d8bba8441f8983d989db02ab17e82ba2d7b766891a06bf388",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ac500e4c00eb1ee5b5b6016b",
+      "complete_sha256": "56a128088604a9e2643935b09413495ffd547797a735af91e17170ac1439ec56",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "acc7fc01794ddb26413066d1",
+      "complete_sha256": "0d1d8f6cc08b2601841749b2e21da39c3a4753c9f630ccd91f97be8eca8f5162",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "acfc7e5ab806e926cf0665ef",
+      "complete_sha256": "9e1c01798a3a6293b800b855120fca0f0c28c81f45a2db6a25a9f0f75b6c2e7c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ad99c4ef23a208ee6813ae63",
+      "complete_sha256": "5ec1ad205d92ff248d8cf0fa38ef32581ce252f7857d277952b71a3f567e8127",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "adb5aaea5dda2d0f7e3e6872",
+      "complete_sha256": "a7e8fd88846f0ce0306238ad92e9130e8f4fdab2af164b39afcc5bb106432418",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ae347f733638f7ea314a859f",
+      "complete_sha256": "2323c4d2caebbc17ed8389b292d9572895cd56aa4f55c703fd8f00f01b4d23f7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ae3777923d7ac8bf3dc11c26",
+      "complete_sha256": "ce07e3981f381bce0bc77d32f9da98c3ca92e5bc33917d845c06be0c75b09de2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ae5fde6346444f265171ebb7",
+      "complete_sha256": "92791339498caf615c0f6d615d7575dbb6132e36b195721f8d84c3ca846fe861",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "aebd5372bc5b85a8743515ef",
+      "complete_sha256": "eaf1150d0c8804edd9c11d54ded5870096e5bb21c0d8e3be65cd9779809a6c92",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "aec2b5aa6d5eb7906ce3434e",
+      "complete_sha256": "4a1de1adb10f5f533c63a526614432a7b63b24503d469f2f41be3a24e68fd107",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "af1dcca28e4eab16807eb13c",
+      "complete_sha256": "15a87189cb85fe32ae2ee026722e2ee3f481e4db356d86bc3e41880539579361",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "af27123a52d079dedf27138e",
+      "complete_sha256": "feb8d9b6f22bac6e347cb4428b82e39a47112691d738d285a942d7ce495f5cfc",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "af8c3ad8b9a4bcc8f67c82db",
+      "complete_sha256": "b13996397963161a8329a659b71c745c14efb477d7b9ec862e14bf0eab6ab2de",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "afdc3ec17cff49ebb1a1eba9",
+      "complete_sha256": "b95f82c62e9ace0b792b8d08e51fa3f678c6168ed8eb95ab5bbcacc2ab7c7ca3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "afdd5715c6e36aa0902adb25",
+      "complete_sha256": "acd24a63734f85f2c34ac927373eda55038d319265fdef70d79389b0c99fcc06",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "afee9a8daf10b030796eea73",
+      "complete_sha256": "c1fe09d353f67d4177d769b6923e7e323de93903a9d43549b12d684af8c6f98c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b01afbdddf98402de71819b9",
+      "complete_sha256": "94e7f5df4262e46336bb92614dd4f4a560161510ac7ea0fc7dff8b2370d60b01",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b0b5e10d0a6a47b1efb4d606",
+      "complete_sha256": "37be33217209d36d5cfee9d07e691110ef62d13f3903cd62285d399107fc8498",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b1dacfd2ead4743ca408f864",
+      "complete_sha256": "6d413c5b042336ac1b04b437bb1415c954d823420aa4a495647a4051537f703b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b20e65f9fde6af2ba115713b",
+      "complete_sha256": "e8023b1cf2e3af64a0835dbd58034b9951ee476ddd21e2ff6df490bacdd64048",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b21087d8acd44259cd7b2dd4",
+      "complete_sha256": "831d8140a9615337f70767e7f6cbb3cd9a0aef726a6aecdaed00d3be7c3a8ec3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b2684daaf8dc4e3df2e6819e",
+      "complete_sha256": "a7f088ef365bf971526831bdc10b4efd53d93018ab6dbbc94d0875d66e1e6221",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b4af46503801a7b987b0449d",
+      "complete_sha256": "d60947b99e900672c971f71613e208bcaa61d55a3f8c3340df245cc913b747fd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b4e20768d194bdf3249ab1f5",
+      "complete_sha256": "46efb6ce794f18368a13587a5cd99a6c5725940230d1d6195e4d60149bdc9903",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b4fa19ce6e079672271a5dfd",
+      "complete_sha256": "7277f0cc480411f9bec513220c9546841cc3bf2db1bf7d1bc494bab20e8ff63e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b54e0fb229c37ea5538f6f44",
+      "complete_sha256": "8f554a0f4284c181c3a6516a1b2b9816d5e626052a9d558d37e34250b7f5ac97",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b5f67ca28a3b0060f9d24bc1",
+      "complete_sha256": "ef30b5a81d8de3d1b47afa4cd6f1e1e6d8f06bf0b897f7307ccd46e78ac0633a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b5fc54718e5000ee3a12805f",
+      "complete_sha256": "86f5df917fe44846ae886b17dfc77ca736e6d16677fd52ddc1f563e0fd7c6191",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b62c6e393aef76f6dc01604c",
+      "complete_sha256": "1c134dd30d3b8745a363d18f471772e2593294a5a6f068597d277bf873689fce",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b76845bb7626750372e2c74b",
+      "complete_sha256": "31c5dcf9206d1bd6bdae1fc81cab74af03c41503ee6cfbbbaed0f487303673f6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b791552dea311fbd02c04305",
+      "complete_sha256": "8c973724c80549f65b343677252b39a331a39297d005ae742fb329bbc624522b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b79fc4f33473da0be6f37e83",
+      "complete_sha256": "3ed023e4d66655d7d92f1538231f9d386bcdb0843aa37ab28836fe3c288c6ec0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b7e492b4796d38d800df73b1",
+      "complete_sha256": "d49cab04dd4bbde103664e924c9e279036e78f076e79d4f1d35faec942705e4d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b9030963a21be7ad04170a57",
+      "complete_sha256": "9f7c41f73b7c39e54b1dacf5054f5f5fbeccda3c96092c5642c8451c722d05b9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b9142a01e71462557688b2c9",
+      "complete_sha256": "a7360e7fbcc64b651da975cadf4af33141cb3cf335b2e6034f6a6965e0662998",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b94f4b31c125db6be75df615",
+      "complete_sha256": "eac455da978f1ddba4b548a5d54e99a69ffc05a03832e8e03d96ffe3a3c5c0b5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b98c0c1328c713854dd573dc",
+      "complete_sha256": "15b35733ea3172e8c37d6de1fac03339f99eee65434939226cb88d02c4dff5f8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "b9a803338b22a42680b93b3b",
+      "complete_sha256": "7f3c57ec70da066caf425baf9b029de88eb0f9435a312b32a828c9291c3579f9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ba008d9c04a5a1a8b6390ab9",
+      "complete_sha256": "6498ad6d5c5983dfd5f69f14c9739c8026647270d67ec7f61a686a52e071e074",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ba02a7f0e278e2e227c678dc",
+      "complete_sha256": "03ea3e1434b65da153a374217503afbb36bebd3840295d31231c15f6e19d079c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ba4ae12816e226851f7cb8f1",
+      "complete_sha256": "a26660c9858779a2cad0e25a4fe5e1e325311523c5b072b6ae58bac08d829501",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bc061ed5612854acf499ad57",
+      "complete_sha256": "9ae2807ff262fcd5e1107ae1f1df590df48920e9f9664fb8553710c1f4592670",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bc865360500934fbefb90c4b",
+      "complete_sha256": "2e9e1c6943c57cbfc318254a3c14092a9e7bbfa517f58bd2e532c76b92849bdb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bca074d5b4674576afa92e26",
+      "complete_sha256": "e7352c3a068805309d22b010e03ed7ba5c62cd0f7af224ab77c63d668838b3ec",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bcafe7984a226008a810214a",
+      "complete_sha256": "cbe26b4d3daf090fa311eff0c378ac8f73573ef78db6f3133cdb8ebd9540b709",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bcc4305f876966b60afd636a",
+      "complete_sha256": "247954b43adc5c87ee39b31d320567aee46e1b99eae0e294da1728f8afd2d433",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bd1887cf7b9a3f35060b04b8",
+      "complete_sha256": "65371aef95ce21cff9ad2ee4839048257d8109684d35e8d2df85e747b26959a7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bd62d5c6d97d513422e4a32f",
+      "complete_sha256": "c499b9d88dc47a88d351bf7a9377e85fed798b5e1ae4a113a61ba9c8bf0a2f7d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bdd25c8dd9c5bb01324eb236",
+      "complete_sha256": "83120db73a2ccfa10958887474f428d0d9fada90e42c1ec686a6a64cfe22cedc",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "be861be8f57a81480a1627a5",
+      "complete_sha256": "80ecefb81a8b55cde90bd8d66e8a80fc01db2d66088422a291f1493def05c513",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bf1c9ba1d3af4e9666b74f30",
+      "complete_sha256": "56f698796ba7df4b6e1a7373e4ba9b744a39d7deef4b86410b43a5d80cee2f14",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bf3f481ab2696d64e1cdeb1a",
+      "complete_sha256": "59dba0a6bacb1fd0b6105b17c4b0656e3fa2c9454b0b077079f05f0d0575259d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bfac06d7ff5aeee9e17de178",
+      "complete_sha256": "0c1b7b0f795563c1658ba4d59ca54b8cf443939041a57e36a20957c355a74a1f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bfb516d0f3412c2d1b90a3fc",
+      "complete_sha256": "22894c04ea011e1b12c026a5676095bcbc4023c86043ad69102d910d3ba8485e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "bfbe7359db3111f36bc46439",
+      "complete_sha256": "2b1758435ba966e4373ac777404e2dcb86e977ac04d9b909a1176fa3364501e0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c00f6132a0868b1b0a039e66",
+      "complete_sha256": "0c7be8207479f8245a6745873ca5df8f84684f1b1663195cfaf22e6ea7f4f7f9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c030d87aca0dab41e7430211",
+      "complete_sha256": "dd1abe26333c2dbf07aaff6e490053985443a29344fdef9f7a3e4e1774eee395",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c0f96f47c3affcd674bce024",
+      "complete_sha256": "2f6d5b1dae1b06dc25fcefd9e35f247f7515c1f06e9332c8737bdc02f50a154a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c1b692faa58b5c72e1230a2d",
+      "complete_sha256": "df14c9869152eb128b275733d602b6f6d103534ad68021dd1e184675d741be37",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c1c07390b0b3d6add3ffec5c",
+      "complete_sha256": "82f357473027f9fea2da95dfa7f816a8d24cb581646e1501957aa712e11782e0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c21bf1d58bba015fed5d3751",
+      "complete_sha256": "1d8e4c8a3e2342ab15f395f6cd5eff6d3a95068a378ee9e40ebe5a0484f431fd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c2386cb0bc470c5c3d146d41",
+      "complete_sha256": "f0019f6408096232e4081069288a2ed4df963ea6b56a79a2c9f5329d82cac6e1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c295695b0a3691ad8f4ddaea",
+      "complete_sha256": "56ddbc5eb94325c565d3e906491b439c36b507f533a0c51676950966ea0a078c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c3043bf7db5e7290e9471c87",
+      "complete_sha256": "f7c07868a498227a74828cded2eb49ab3a4aaa054f80b8528f5306bda05d0626",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c360b5ce515835f2780e117f",
+      "complete_sha256": "81ec696ab77b7dbf44c725e17f6356920b45e6d2152db832afb0e3afcae2994b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c3fe597186be2350540cec9d",
+      "complete_sha256": "a89ba6919e2d16ac2b77df10a4ae57714ae079d15df968578f3c106d17eb1abf",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c43dd955b468bd79cd5aca15",
+      "complete_sha256": "e9d174d12ae9c58445820cd1e65bc9c9c409aef6da1a2e97704cf8382dcc9d2a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c4b93e100b65796709e1e413",
+      "complete_sha256": "11842a6a708db08a3d606139053c1dbb623d74872e89d2308c8332e6869b8f7e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c4c0e02c8f00c41908220a03",
+      "complete_sha256": "e4bec9b5205fdb66675ebdd2c7131c931291193f6f1eb4bce538acf5cc5cbd21",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c5ba6a9255b19b2237c3a444",
+      "complete_sha256": "7ec23568cf0c5a1f37851d2781509586424488a4c1c5ba51fedc967bf86ed219",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c67657995f8818ccf0685bd8",
+      "complete_sha256": "50dd578e7a479c8e7159c62f9ff112633eace6a718f71dd73d17bb7ac7eb70e5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c68e837f6de0da53184ea3b9",
+      "complete_sha256": "248f6622a9fa1faf8edee0953cfddfc24bc3e448225c8df53210106684be9343",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c6d3a5f742d413eb94ca8eaf",
+      "complete_sha256": "ae7da8965ed1ef4559365ca9c97d4632b76583102119380f7ba69bbe6c387203",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c6dd6b723cc5a8d43e678a63",
+      "complete_sha256": "f6bee8160c9e3c5239fe88fe0930ecf34dc86d31ed49ea39ed239c4249f31b00",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c71fd8acfb63e5873253c5b4",
+      "complete_sha256": "c86d0dfbd620894a9693b60bd7b340934371222045f5e438171756a91cb19a9d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c7287e07efc22b324be68666",
+      "complete_sha256": "9738d0938e47c6f086313941842e8ca007dec7aabb143904afb0d137ac45170b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c7655c24d89a7b0b372fb779",
+      "complete_sha256": "b7a16b7705fc796a0cfa470edf7ac5204f3c1b364b0d60dae6941a16f8c28ddd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c804d1a280dd1a4449960652",
+      "complete_sha256": "6ff593e19a3cb179f26b67a517d4a1f2f2473ebf7e089c2b8fd8cea1f1fa76c1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c88bf2d27c72870e39991ae5",
+      "complete_sha256": "14921faf87d3c29b1b51ea0f3c7fcca4be4f37b284abef5d289c1b09f5143b3a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c8adc7ee7b8a8180a2a4bb19",
+      "complete_sha256": "06dfd6aa75c8823f9236cfa270761b952eefccfa7b5c6438a46d8add66e81504",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c92eafb30bdb100e4642dad6",
+      "complete_sha256": "50ac0ab6e3e32cd3f4d9b047e849353812440b9ac9a02c2c82a63006a99bce4d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c958060079518a6126eea0ec",
+      "complete_sha256": "6602fa1696343ca556ad46f1969e78a234859c65272e1b90e579bfa7ba3fe4a6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c9697e540d16f6f1a0a7a37f",
+      "complete_sha256": "37e9674fa39e62b2017ce7c0c859d2faf0b1fe1e834787bf77c862cbb9566c6b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "c9cbdd8aee8371fb745f5852",
+      "complete_sha256": "2c21dc2dfb97c96beef43cda3559740ed54ad9bb463816f1f90ac22be8fa77b5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ca2a0ab7adabe008fa315917",
+      "complete_sha256": "a0326c9ab0367d70592f28d155196d5d958fa3c3b97fb5f3c626ad845cc322b2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ca80ee2cfc083d4b4f4edecf",
+      "complete_sha256": "1e7e73bd536e6907f27f320cf0db23eea47bccf7aa89babb95e6a2d289475609",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "caa8a4a092ae95c191c518c3",
+      "complete_sha256": "52bbce56552d5f5aed0070d3533bc279ecb22bc31dc035f8a6054ca0ee9af123",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cacf6bf9514619f46a062f14",
+      "complete_sha256": "d217ab30304df2e2263aad30ea409d77816f72753c502d5db2f3bba6b0362da8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cad774d9df7c6debc07e7f49",
+      "complete_sha256": "ad3e00796157e4b9ff3eb29cfce39ca7a4fb2d12b668400b2c0d9f94e4669f2d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cae5c88d9f12dc67d9d8dc4c",
+      "complete_sha256": "915b9374c5028d5716d430238f5fee136854f23f73d7eb725a3f787621ce4c40",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cb33b586327ef03b7b42143f",
+      "complete_sha256": "eb0482df809aa8e81c9ec38c74bb4b6871bf3f72dfa63f374b612ad8d43a025d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cb88e840aab5e3786163c20e",
+      "complete_sha256": "68a50eac1c4d76aa49c9210562d857ea04b9ce9df06e05a9d359501d4dd98cfb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cbd63dff0cab226e2ed790e9",
+      "complete_sha256": "6d0a63b997eade231104f23c6e9706d7857946507664a2b9b3e069b21b29bb85",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cc75792960e9cfa74c62b6c5",
+      "complete_sha256": "63a9e781229b73e0c22f4b1827e796ff4a16ed586f757cefc5dab88329cb2307",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cc9e0831eaeafed0da19bd6a",
+      "complete_sha256": "02a5246e92f0e4938283d36ce8b4dd8bd3b5e2e11844a5b63f9a470496fbdbca",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cccb85a9e9049cd842825926",
+      "complete_sha256": "1a8aa33fee2426d0abaa681fb9b2701473a15e7c015bc88871d2ff80f5131b50",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ccd650c0135da6e0cdd98610",
+      "complete_sha256": "b729dc6f5e0bbf9232c4176c93e10d0e13c0ffce6071edd246234572d5be597a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cd8f6de1c4d7625c33bc0cf2",
+      "complete_sha256": "26709f431e2679189b30f186a8aa0300dce68af09212971f94ce657458363cf1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cde945fbfe9a2237ec0a8479",
+      "complete_sha256": "ccdf329eeb79ac257f68a3e90475505834960d1dc556cad86afcab318b565d80",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ce97b691a6191d77e3e0bb96",
+      "complete_sha256": "fe51e9e125c117ebd01aefe4d2af52b80cb209616cb84824cfaec4531a5ea5cb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "cea7ddaa007610edbb6cbdb2",
+      "complete_sha256": "46dc850ba55d840d71197166631e5c68b02adb8c7c61ad46f7ace59cfac63646",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d0319688efb109afaf766de4",
+      "complete_sha256": "bb2120d74cb366c51cd7343b73811d2d98aa77834dfcdab02f4b6ef332b554d1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d0519592191f80977cfb987f",
+      "complete_sha256": "5e91eaa6708e9f50ba2583e95d19d846f21b6887ea12e665f6122f4625b96f67",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d0839323946cf9b72dca0131",
+      "complete_sha256": "84c5daa501bd0fc6d4ad85540a63fce628b3a394bc1e580cef7ee4bf4b68ed62",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d0cb12f6e600f441d07080ad",
+      "complete_sha256": "41bd480ecab86badaec73fcd633b190687c68ae69a8a49bc61348df6e14fd7a2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d164ea3209531aa0197ec115",
+      "complete_sha256": "2b7532a793997c4b2495ed922c549c91b6adc99a91917225542b745f31ed6642",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d1afe2f6fb5a91f635f4e2fb",
+      "complete_sha256": "f1f18b31c02e0af1670482206f96050c506d05f75aecb60dd5a527dd04a84bf2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d3ccc59aa5103e6f81d4cf6f",
+      "complete_sha256": "85b9594e9be3a8adac4ecec44418e87fbb75290e52fd4ab1a5bd7a6694f4ea10",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d3e0abbfbeaad82a978b1f0e",
+      "complete_sha256": "7ab2f5b6224641cc08cfdd7366ac18aef0516e0baa18dedc5c809412a3e58cc1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d4014ef56dc83c6adf7b4c68",
+      "complete_sha256": "72cf53a8cea53faa510be65a4a54a11ca2136e637f28ed111154f0537d190d89",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d4547f13c38fc3bf3a875712",
+      "complete_sha256": "c80d92ef7b233fd32ee86a780beac35588efe1b7830182b4c05045f88ac109ed",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d4985cda03f95f6a6ec11e3e",
+      "complete_sha256": "7ccae6980069966626573acf9270fc4b3fc59612741003be486c38470099b919",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d49a1c75dbb51ac4977165c1",
+      "complete_sha256": "1706066e5a8ab3c1bcd1215409d0d6adc5229906372820c7ddef4e7c5d2e7871",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d4b43d0077c013768f08a20e",
+      "complete_sha256": "e9365d4e30f0e49ff354189e9abf9741a3689a83f4e04599431675050e7bcb46",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d4ba30f065a118210fb3c28d",
+      "complete_sha256": "a536644b7037870f383868e9cbe5f2dcb38152745c41d365f4b583db8735b116",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d4f038cbf18ef6002d1635f7",
+      "complete_sha256": "601119ad59fcba0904864d9e9ce6ca5de526f8175651e1fc5e38bde9a140119b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d52354101d1d4bc451830f66",
+      "complete_sha256": "73de917b1d5a8d7a00e04b32c02cdd9cd1316f0c6e5e6f45a3d251791dd59dd9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d53801e62b23a3d188237551",
+      "complete_sha256": "23801ed3917936ec6afdd0558ae53a451bb1d3e747b2d7df5bc03d1dd1d39876",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d56b156f98fbc38c29993a60",
+      "complete_sha256": "da6438ff80923094afb4ce9c2a78ffeb5ff45b1ca14baccb2306ce2024fe0312",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d6711e230e309b9ee528b462",
+      "complete_sha256": "fd6c6932d3dc5868e07dc17302ce9b2eaf2b4d9e46a19f01cb4ca2571057c5b4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d67e0d6cf2aadc135265cafd",
+      "complete_sha256": "bd32fec0e349cedaa449a249cc2459bb3569b8a338f6bddbc766b34286d52f5e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d9385ce2954d7a239afa9670",
+      "complete_sha256": "4f8229dbf0c8308ae99ae4a803cafff8a868f2b358c574065188b3f5569ce003",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "d983ee333f0732b0601c7ac1",
+      "complete_sha256": "075e9d338c6c9f762f264a1a78d85380bd8390322e9316fee20be16bb6aab6b3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "da6e28d36bda5e1fde65e518",
+      "complete_sha256": "30b53814c8f748ef1e48e4fd4cc91c2e4ecacb3238024f9533f4197d72ef6ebd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dac646713d2e0edfc5cec7dc",
+      "complete_sha256": "f0817b38bc8e7e011abe9381cd4b51e4f00e20fa3d2f32ad4b3c612378bec92b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dacb2b345730be9c19fdd746",
+      "complete_sha256": "480935fea9992f8e768d9a8a6d0710e5f0dbc016fa73cbec2d2d2eda86fcd6cb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "db2b329d372a07e81184b161",
+      "complete_sha256": "4b900de7abf8ebdfbd3f9fb925d7cc157e4f0d35adc5112866ae40a26a14aa81",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "db368e46921ce55e6e9a0463",
+      "complete_sha256": "3d6fa01d29c97ae33e2ccf71156e3a83febd1ad86d1375408a3904480e0991a2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "db3837208dfc98221763b714",
+      "complete_sha256": "641966f3b360de2285e092ecc6577963ac2a29c956ec30d6070aa2ad72f8e634",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "db7920178326089593747884",
+      "complete_sha256": "b46475b2336ffcef16253186b3d1db7539516a54133a5e80e5652e925b93dc7a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dcba33929751751f792a53ce",
+      "complete_sha256": "4c1b8802912d1af3a86bbdee081936b1e13cd99aea14508405205dfa57e29ceb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dd4525e686cd2ffe14b91e05",
+      "complete_sha256": "3b0e74ee7857d235f4f6a51d27649780bd92c127fdb0e899f410fc213e6c4361",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dd5a1323032db412cc038455",
+      "complete_sha256": "1f14cca0bddb4f313e2251d7b41f6e9f1b20c2d9c0cb578726d746dddb602129",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dd691638126800e3d2d0968f",
+      "complete_sha256": "8390aa8fb307143a7f11fe8652e09cc5b21a165b8c69b407e0f77d7721c48547",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dd9eec5a1c6b5cd8d84b0435",
+      "complete_sha256": "4f51f7f2b03c0a1801cf67b0f3d3eeb4191569470df1bcfb5a98476adc8be766",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dda3dcde1c7ce6bec43244ab",
+      "complete_sha256": "60322acea3b930031625224edb2383d62fdccef1b0df900391589c7ea9428847",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "de890f345a17a2750a0d3956",
+      "complete_sha256": "c6d32908ff81435ab7a33b3379cc1fffb19bba65f56a3a8e692f279f0ec0c6ef",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "dea1e5e33dad011cb300f0d9",
+      "complete_sha256": "a7b5798abae22c00f9125ec5824e1b443770ff8a112c88d260ffea5042d1e791",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "df2c6a38f4c437a57285dfa5",
+      "complete_sha256": "9babdc5d26ffe5c13dc69d06b4d158a5a7b3d2748068f649faa2765562f03f84",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "df4e3fd1a8ded0be551b38c7",
+      "complete_sha256": "5efa514d0f48d336572e83b3345873ca160d4ca817b2725831c154ddfb7ee15c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "df617b08816a2a38d95945d5",
+      "complete_sha256": "8f7bf3c864f3dfb39946288f8fa9734f9c8f60ee7afd974cc1f1b8de5a3d59c8",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e042249a63ff17e9d51058e2",
+      "complete_sha256": "f406f71822632ff466a8eed49e8fd85890f25783ca605d8c1d4a21184328bb22",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e1caf8c9a215f8de4c925dba",
+      "complete_sha256": "fcdbca20146db5f40c3d3e5fd2db0968231cdcc9f8f632414c30e0298bddb79a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e2d58fb223a191ceec3a1cec",
+      "complete_sha256": "40ba66facd3adf7d866d340d01b2b62f44ef5f16b59e10d96896d355de5f00cc",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e30a862c73f08d69da03912f",
+      "complete_sha256": "e1e3e6509612d36ddf79252506cca3e74fa3626b998cecb2d23507df47e1bb8a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e37467c75458f51f88161994",
+      "complete_sha256": "571de0f20e111fcd18ae04d88bc77ffd2d8ff3d2d3a389a184d2a2996fb9c5c6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e38f7fc20789d791b6cc8c74",
+      "complete_sha256": "20e6a760ccba75c4460489c47f7fbac9595dee9c3f2e3bfd6d10dadbdf6ea510",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e3ed59deebdcb067a12d323a",
+      "complete_sha256": "cfa9db8979cf11aa38fa8141f538dee118403ace4751b928d501ea52dcfe1d78",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e40283dba369dd6a98cba107",
+      "complete_sha256": "09f279a97dd05332e2010071dbdd1000079d87a0b038461062a415d98fbed6cd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e444b18d8873dc6c7e0f642a",
+      "complete_sha256": "b5bb38b5842c82d80fd21c944217bd4b13e6593b03ff1cee30c36ab158978921",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e4487a22ccf09ba3f055da7a",
+      "complete_sha256": "9336caf8b876d4433be4a3e883d53368e5454a6a82bf77d0dd074106c713edd9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e49576a3b6ebba71eec74a95",
+      "complete_sha256": "9e81bfb7568162986a0b26df8e0036d78dd9189c206121d5eceb931e2a332aba",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e5285bd7ad57672c4103968f",
+      "complete_sha256": "2f084f753d5124a7341650c231527f31fdd76ca33a7df6aa82751603c30f3b1a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e5dcb3beb446488f84c9aa1f",
+      "complete_sha256": "65d8b6a92edf3e167c956f165ffdf2885ea3ce95164ada6cf3544d08e9b2a54d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e5fd9d8cfd3a8db999b37a59",
+      "complete_sha256": "6ac7ee571bc014804515df876b9fdbdd58aff0f30fd9c71a5290ece62873836e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e631a7b3aab78619ff125e7a",
+      "complete_sha256": "58fd13b5ec992a23a2fd92aece53ba9280ee34124a23ac24f3be9a518a014fb6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e663146d1965187269787379",
+      "complete_sha256": "d63048dfa4af5a9b566dfc0eda7b2a7638a085f6cbe553f5e6493a0b0b3c9630",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e76a2135462035d1c2506eb8",
+      "complete_sha256": "333446d8eee806fa9b34dc94ebb7792ed32b94556d429a65d91b35943bb21e87",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e7a2c30b1c2f4351449c4d53",
+      "complete_sha256": "3ce235348a98a715c1fc0abd4a5988eea5c69209fef245e5630c36b90f7d8afc",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e7dceb253fb455c00e8c2da7",
+      "complete_sha256": "bb785aa90627f814fa468881f5da4f8aebc4b25317efb98e353675e62bb8fdc5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e81f7f36a8a8c57db1849b39",
+      "complete_sha256": "47031165d2d6cdab16f43c94bfd0ee7224b3934dbe2b2ea7ecec665a4b6ac0a9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e88b928411bc503a1a8fa7a8",
+      "complete_sha256": "034a1ae70633d9223074e85abae8d85e36d866c630dcf1ed93b2a74e29a66e60",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e8fbf9863ce5cc02c02b5128",
+      "complete_sha256": "4a5d2f823ab2a2ac1796e0b4e517a1a9aa2bb7e614ac6344c7d82175cd8ae199",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e9972b332e59d3f715fa51a2",
+      "complete_sha256": "6ac462aa94372e979f482c92c0238b3e4d8c74fffd624fb0a641ded4914612c3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e9c82d667cb498d7180597ea",
+      "complete_sha256": "80d27008c47bebdc73208c195d5e96b5fc091c656ac851ee64a1b9563c69d77d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "e9ca4b71fee63737935f8921",
+      "complete_sha256": "29d4c6688c805004ad7c5dc2210e836f2953eed42dff251b0933ada1be71c650",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ea5f0cc2ea0d32781d01da8a",
+      "complete_sha256": "573b24fef79f78b7433686d0aa2f34f63d7e68490fb23263c2603eead1af3ea6",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ea90984be9232023bf9c23a8",
+      "complete_sha256": "5c2c290d3470d4610f60217d6fbfddf410c0f27cdea96cc13bf3db6207ca44f0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "eb798c8d373f84e1aac1cccf",
+      "complete_sha256": "b7679152eefdcae6b3c256515453ad9df2563d8e7cc046c10987a3e376f32271",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "eba5859bd02a9eb25c77429c",
+      "complete_sha256": "6ad5501e5cdb9fb83f39a8b7d600b42dd04cc432ddcceaae320f866adc1d9cef",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ec2393e2735f18d89f3c542f",
+      "complete_sha256": "fe0db344f526a40590baff28ac270843a3352809e8f5d25f506895dd6975e9ac",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ecdd446fc9af825e6bf800fc",
+      "complete_sha256": "b8b326225563286919d1d0b728a855127035aa9cbbadd964199758428a82fae2",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ecf10b7b68e4011fc30bada8",
+      "complete_sha256": "4f0f8864f9fc07ed46e2789045afcbd2f79bbfc92f5255f9327c5449fef109f0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ecf7d19cf8f8ef23063257aa",
+      "complete_sha256": "525546d4171f53f27b43857607383b0b82f275dcbea09ba56dba95aa0c7c0154",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ed0219d72c61c2befeda6d73",
+      "complete_sha256": "ea8981cec5636f419de3cb5a517c7f696f7dec0e6af4255469b24fe1fdf3affe",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ed41c44582c8cf942528d0df",
+      "complete_sha256": "6f88b4028b142ebdebd6a7a06b71269b9ab2f40e4034052d7f329dbf47f59b10",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ee9c8b48a30a93fc13ba41d1",
+      "complete_sha256": "1a3e8b80151073e4c5d1d377601e0d68e2e408c9c14ef824b7ced4812980fc4f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "eeed8cb61fb40fab088b4586",
+      "complete_sha256": "1336c3eb684dd1abda7d107a3939dc78c73afe96a620d47afa2c5da387b8ca77",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ef9393f9f30dd6b2f958167c",
+      "complete_sha256": "bbf0970ce0fa6e4644ec90a1a2168e6b9cb1166aa4bfd8d18fffe7401c97ab0f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "efb6954dad784df35f8bc38a",
+      "complete_sha256": "c7f3f9d95acac80fc101457bb7c3af1cfc1bb958522c618f1e261ff881f81e48",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "efecc9b0f58f8048486fc4e6",
+      "complete_sha256": "4e50a4932a5e8873b6815b425d528b852cdee117b4227aa3c4d3fd83dc0507a1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f064d407f56cf7a533f22fb6",
+      "complete_sha256": "1dcbe01dc7e241cf108c2ac3093eef169c432692e9f7906bcf132298e13a09bd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f08b85888c46f6de340cd8bd",
+      "complete_sha256": "c38ea5c0ea7b80d25810cb630c56ca9e3b344252b5ef89b35e1edda0d2bd031d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f0e4ee07afee223886698f80",
+      "complete_sha256": "852baba8cdc4efcfb0340cbbffa64add9fb8271b85a3596e656c6a81bf4edafb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f1d42a64cee6820ab705189e",
+      "complete_sha256": "695042a1d5dea3bd78f6bae9ecd88cbed02ef2e35400b97f3896c94be612fe1a",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f27327b434f168724f993da9",
+      "complete_sha256": "8ea042497b43306bf81b9c4d4a12c2bf46a84c652303034f1534601ce57951e9",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f28682a5b9121a9d856d27cb",
+      "complete_sha256": "e3b57cb666a5aed7ac4d82e8ee58d6f5c0a0cc27bb2f01534030af5c1a729647",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f29956d403fbf00e9e6adace",
+      "complete_sha256": "2ba2981b892847c39a03bd1cd7036655ac0f03407e97606e8a94d934699eedf0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f2d90feb7b2efb9a385355b0",
+      "complete_sha256": "5b729d0d9ce3865c8e9a93412d8458941a1310ba0fd97558b1dd19a94de30985",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f2db905a82a55b390cb08d9c",
+      "complete_sha256": "2eefaef38af0821e3d3d48baad7761826291c9b96c4f9e0bfda2e5f21683b919",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f3158e347f0a293b5a589138",
+      "complete_sha256": "054fcaa905e34485bb870ba07fc20df93de41d50b5df780ccba21674d64f7380",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f3f9477f3da176edcc8cc95e",
+      "complete_sha256": "f5b542b8be696bf1eacef8a2066bf9ae4c4b6d16ddebc71cd80e4cc46647de05",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f47165292cfae6ea411031c7",
+      "complete_sha256": "75c0d670325d829e723e5618d877ea28d2f3b2fe7f5426ee8b9d1d4f92017529",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f4c9646b685a3c22626200b8",
+      "complete_sha256": "70851dafd641e952e2cd04b71a590d357ea76f11b6bc56374e6796e6b78385fa",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f4da24d9a082782b7054088d",
+      "complete_sha256": "69fd4e32be09b83fd200c71a8dc62800da65927bbada79c288a333269db44526",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f55c8f30f8cb2172a0825d8d",
+      "complete_sha256": "273bad229f78e9b1d2ca29ab8bcd4eee1469feb7ec321a5ac9c178aea3a6b73f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f5635327cfce9a5f066862be",
+      "complete_sha256": "4612582a2c3aaf0455b8d814b8526883debfbf7a4061b49279d2814c14a7e282",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f5a0bba01370f0a65c21298f",
+      "complete_sha256": "ab563404eeb6fadf3646503c2117d5f79d5f22eed83530fccfc550b97d786955",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f5c4eeeca9dffab0507c56f7",
+      "complete_sha256": "70fc2832880954bf243478d4677dd7de7ead1644536e7891718d537c820e56bd",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f669b14673d713ca0729dfc9",
+      "complete_sha256": "5e2a941db4f10e4f78e24ad60e4a8689da0d2c91608c74bc83a970010cf208c3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f8ea80584f5c06daae827eca",
+      "complete_sha256": "bb3335c81fc25d23863db10439635fdf24900ad3206ed54632d3187e878a3816",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f908cb503663fc8d4096f46c",
+      "complete_sha256": "e1ac5f7ec547067e8df6d7253a1cb2c25051e35adc788246fbf4630d59b2b351",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f943fe65fd99142994c34ae0",
+      "complete_sha256": "fc546ad1b86168abd3e1a60795808ff1845773fd8baab992afa5adfcfc21911e",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f955b114e3c4228f96af59b4",
+      "complete_sha256": "c174fa578816893eea1cac5b6737a43679b7f952890b5e11f488e6875a2f0cf1",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "f97f38f9421cb655ca84fd45",
+      "complete_sha256": "c6a3c42c5d16eece5cf4dd07b6351d0ec090f0b599b7a79fc22b8e8995f2e000",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fb0856c87aba97e8b2cdc1c6",
+      "complete_sha256": "1751a4cef0f7df0db40fba5e29ef9ef365df83cd246b0324bab239f7e70d2721",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fb19a4296b88df1e76cf57b1",
+      "complete_sha256": "022b613aa98dba5db522caeef288617ba909f148b82de4e2e00cdfb65ff5ede4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fb2679c942b2422e2b1f5402",
+      "complete_sha256": "283f49c3ab30d2a9672a5bbe48344cb2cd3fcc798e76637c5a34d915c5c59d4c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fbdf93cf94cb704d0ac606d5",
+      "complete_sha256": "1917c3f1307a5e17bcb1fde17ee068d0d2f7b46a396e75c6f3eaf47408b9ca7c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fc0ae383dcadd9c6f562a0f2",
+      "complete_sha256": "c343b7f682b3851451ec959303babbfc5fb83ca89c5571a80fe60ee9cb262c5f",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fc3b2d23f8e51232fb701ddd",
+      "complete_sha256": "40fe0c94bdb7d725d35fd385c19ecd3ae94ff8af8a4ae5ee8413bd0d20946bb0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fc437a8e50f1492598d28404",
+      "complete_sha256": "122d39bb03e92c4c72937bb7c3c41f995a060830593ca77925bf4c4b031d3f0d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fc683b381f20c29112972bd8",
+      "complete_sha256": "19e1b7c6017b3354f9026e501b3ef536e4d0d58f3011c76badd31b0ee7f76ac0",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fcb081743f133b8806d5441b",
+      "complete_sha256": "cb0bfca25a4022d0b85c7330686ec92cca897c7145e1a26cce961913abcc8f5d",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fcf590d67de3ddfdada70f95",
+      "complete_sha256": "5e1db28aa5743f791800b688540e6c27de6db3209004b8347067db366dc2028c",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fe02d3cf77449d7f865bdf9b",
+      "complete_sha256": "f3316e4d56d62127bd6e9520a6b7d148e9f204c9d0b4ee2080dd2cf71d3bfb99",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ff5ec43a2998cc1c5a2d5cfc",
+      "complete_sha256": "b4da336af5fc09698f102dec2274ea82c47f635bd491cc6b33bff0e599b64755",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ff648cbc320743dfd435ba56",
+      "complete_sha256": "d819195669c3c0810963f2cda80f8195c96b1759459048673b5ba9b055956e07",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ff691edd73454afe55775927",
+      "complete_sha256": "6982ff99a4b740f25d068cc3f838e988266ca4a43a0e648f4af11bd6fc82cb91",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ff85228b4977551d3637eb85",
+      "complete_sha256": "eb442a9d80f4f5db9a765910182a7619070272a07675585db752085767a7b8f5",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ff983da01b3a06237b96d537",
+      "complete_sha256": "cda4a8edf1b6910cb50a35623ad0939c599fe180f6b2c8e02b5e1b552c7ee9e7",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "ffc5621ac774bd731073d235",
+      "complete_sha256": "a66b0076c98e747e0e53af36183175d47bb0c7681ac375620621920524b189ce",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "search",
+      "name": "fff101ed664b0502c66e5bcc",
+      "complete_sha256": "7a41636a91aec5b18bc2f397ad015442ef9832a17bf384ef121d53eb8ff82552",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "104cc248723ef70fb0a27ff3",
+      "complete_sha256": "d97afd75e2b886feaa3e18edeac612436d6464cf76e079914fd200934be348c4",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "1d3888cb260beaa5c3ee697b",
+      "complete_sha256": "86cc7b246e0e0b2ba7723947681123acb711bcde67a2189314f3da9bbc557fbb",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "346191beb8ca45f915ffde76",
+      "complete_sha256": "0c7e4309d372aa7ff6f9a6784d499ad8ea6cc306502c60a98ed3e2386b857ac3",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "51bc21e28decf9ae0a368a7c",
+      "complete_sha256": "4397dc8619876d13c87372c715acb1c8712dbd096687b8ae8f53ca31c80188ab",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "c8cf034e4ba3eb5c3a7e627b",
+      "complete_sha256": "4fa0af2eb635d6dcf8b0e6d0384567662036ba09b988da8c92ca32728fe8ac0b",
+      "wealth_and_DD_from_saved_NAV": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "f1dc5b4749f142b40556d06e",
+      "complete_sha256": "fc759270956021064035950811c50bf1b1bec581598fad299ce963687c2e470e",
+      "wealth_and_DD_from_saved_NAV": true
+    }
+  ],
+  "compact_scope": "record hash and savedNAV KPIs, not order replay",
+  "freeze_sha256": "111f2af6655e42cf9ce07f5cd6cce7af57bd55a9c84c42423ced70d56d5f94eb",
+  "borrowed_verifier_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+  "wrapper_sha256": "c2739ff820a1280193ad753bbb14ad88a632b9e78af250e10e0df9573abe6f7b",
+  "broker_contract_or_intraday_bank_timing_certified": false,
+  "corporate_entitlements_certified": false,
+  "virgin2026": false
+}

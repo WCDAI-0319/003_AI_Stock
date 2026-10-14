@@ -1,0 +1,9 @@
+{
+  "completed_at": "2026-10-14T00:09:47.576998+00:00",
+  "cases": 10,
+  "actual_cutoff": "2026-10-12",
+  "freeze_sha256": "111f2af6655e42cf9ce07f5cd6cce7af57bd55a9c84c42423ced70d56d5f94eb",
+  "retuning": false,
+  "virgin_holdout": false,
+  "verification_pending": true
+}

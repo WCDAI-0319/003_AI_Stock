@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "scope": "two retained C1 versions2026fresh-wallet single-year-to-date evaluation",
+  "cutoff": "2026-10-12",
+  "2026_sessions": 186,
+  "wallets": 5,
+  "optimization": false,
+  "virgin_holdout": false,
+  "original_files_unchanged": true,
+  "files": {
+    "REPORT.md": "89884eeea330d4fd04932802511b83e710f77aa40eb8e9c24fdff9f370be83cb",
+    "VERIFIED.json": "9956a82e22e7974be57a342b4a5151b583171a1d576b3852244e94773fc3e96b",
+    "REVIEW.json": "35691290e4d3807251c8e690f45f52e6df3a9cebb9701189096000bf20244d57",
+    "kpi_comparison_2026.csv": "4cb7489aface943a5f12aca958294512be90db042576024d19270a664069f0ab",
+    "WALLET_TARGET_BINDINGS.json": "fecd9593df1e157185a247d5c289472afea723c070d1eab5e6ced7dc2fc3b675",
+    "reproduce_forward.py": "00b02f9c9bbff6aa96c2dc3d8573bbfd3c00ad70abd958cbd881e560da265526",
+    "reproduce.log": "43b50b96820967a6361f7ee16dffda2ad86bc3137234f4b613b91cae1258f5ea",
+    "tests_green.log": "2502101e387fccb53f84ff5f6cc01f784af1f7e410e14df00d4f1a02af2ddb2c"
+  },
+  "reviewed_code_sha256": {
+    "engine_forward.py": "a861885dc1ca7ead219f8637a03e89a394f02755e2d1f9b37b05ebde99717130",
+    "run_forward.py": "4165bb285df060b96fa50174eb549be5aaa475cbc010eb45a1eb616cceb10103",
+    "verify_forward.py": "8faf01e3ac9313366434ec02c2671aeb34715378600cb78afe086ec66592035b",
+    "test_forward.py": "2779e1bff31eb745a2bfb67e3c3398dc526aecf4772e05ca140d252ad76d18bc"
+  }
+}

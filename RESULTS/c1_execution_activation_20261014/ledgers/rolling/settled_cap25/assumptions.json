@@ -1,0 +1,13 @@
+{
+  "record_ledgers": true,
+  "decision_seam": "prior_close_only",
+  "path": "OHLC",
+  "funding": "settled",
+  "integer_tickets": true,
+  "odd_lots": true,
+  "outer_ticket_cap": 25,
+  "legacy_economic_intent_budget": 8,
+  "corporate_actions": "synthetic_return_units_NOT_certified_entitlements",
+  "net_settlement": "client_daily_netting_assumption_NOT_verified_bank_or_broker_contract",
+  "odd_lot_prices": "ordinary_OHLC_proxy_NOT_observed_odd_lot_market"
+}

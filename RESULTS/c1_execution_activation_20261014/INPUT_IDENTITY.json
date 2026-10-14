@@ -1,0 +1,13 @@
+{
+  "target_sha": "547ef0cdbcdf6b26ce8c565bef84ca6444d0d5ad6c147122825980c6e836c59e",
+  "panel_sha": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+  "engine_sha": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+  "planner_sha": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6",
+  "existing_catalog_sha256": "a6264e1534c36142e1c28df9abc60e5eef948dd8800930cb3201d02b49b9d67f",
+  "originals": {
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_corrected_20261013\\C1_FIXED_RULE.json": "dd3b71203dba09e743994d62ca946daf350b0e462dadd795ed8e7b8203d07304",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_risk_2341_20261014\\FREEZE.json": "f93d39be1bccb44766c35a8dab54374c1024056e8845128f8a1ad1c31c527c5d",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_risk_2341_20261014\\engine_risk.py": "4c7b0177f4b07c3060a1ea482ba1d8712b179c85625ea98421e38154498027e0",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\cache\\history_ca_aligned.npz": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1"
+  }
+}

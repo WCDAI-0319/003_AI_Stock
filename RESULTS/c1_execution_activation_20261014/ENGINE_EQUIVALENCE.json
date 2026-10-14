@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "anchors": [
+    {
+      "folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_diagnosis_20261013\\cases\\sell_at_prior_close_history_preopen_OHLC",
+      "asset_multiple": 219.64492279621692,
+      "daily_exact_csv_tolerance": "2e-15/1e-7"
+    },
+    {
+      "folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_risk_2341_20261014\\published\\baseline_preopen_cap20_intent8_original_OHLC_10bps",
+      "asset_multiple": 216.27601660394296,
+      "daily_exact_csv_tolerance": "2e-15/1e-7"
+    },
+    {
+      "folder": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\c1_risk_2341_20261014\\published\\baseline_settled_cap15_intent10_original_OHLC_10bps",
+      "asset_multiple": 97.39249959494984,
+      "daily_exact_csv_tolerance": "2e-15/1e-7"
+    }
+  ],
+  "new_default_preserves_oldpolicy": true
+}

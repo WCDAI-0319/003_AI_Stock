@@ -1,0 +1,97 @@
+[
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2017.zip",
+    "sha256": "d895d8d992151e52e58254c484270ce4c3be9f3653151525982edfc40cadeb9a",
+    "bytes": 8280153
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2018.zip",
+    "sha256": "41bc0410ed5882f4e2764776aae95f5f8f2bde71d0c7ce52b0eb8a149d0fe5ab",
+    "bytes": 8701219
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2019.zip",
+    "sha256": "6ff9ef9b46b359fb2ecc3a55ad95300ae09c0355c458edfc78b7aeaa9d2b2438",
+    "bytes": 9003967
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2020.zip",
+    "sha256": "108bcbb8b9da3edd15ea432110ffa435da754d79532946069f18162b8e52e94b",
+    "bytes": 9535208
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2021.zip",
+    "sha256": "ce7057ce36db38ef49075f6f15c24ebec2a1133e45947810483103197dd3623f",
+    "bytes": 9714358
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2022.zip",
+    "sha256": "223ddd94b573f2abe9660d2052163917415b43c1d0df629cc87f4cad807ca8f1",
+    "bytes": 9907809
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2023.zip",
+    "sha256": "769b63f6e722449fb69af52f5fa4a721bc81efff1f02cbf31a57465f8eae0d1a",
+    "bytes": 9904931
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2024.zip",
+    "sha256": "9192285411801b75a087fd668b855702d75b44d3ef82a398cd8aaaec35a63215",
+    "bytes": 10541237
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2025.zip",
+    "sha256": "1b19ea3e0a96b7bc0865bf4f5aec2e31c869f1dd55e527e0374f945e6ca49a99",
+    "bytes": 11020470
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2017\\TWSE_2017-2017_ex_right_events.csv",
+    "sha256": "2322db5889f1b179f015be0959075b201e3c7760f441fa7acaccf7b343a725d8",
+    "bytes": 68952
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2018\\TWSE_2018-2018_ex_right_events.csv",
+    "sha256": "fb1b67a246b642912bab09f235b7cf93eb9f8667d0c807f6daddb57107899ed2",
+    "bytes": 72880
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2019\\TWSE_2019-2019_ex_right_events.csv",
+    "sha256": "18e5e8e7e86699a64e891a3ae7211629107bf7e8e33f3144c8adb5d2968968c8",
+    "bytes": 77741
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2020\\TWSE_2020-2020_ex_right_events.csv",
+    "sha256": "fea78046ec0f33b57e7dd58a905cce4a75d05a6b311b0478176ba77ef1894788",
+    "bytes": 78534
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2021\\TWSE_2021-2021_ex_right_events.csv",
+    "sha256": "6229da24fa9c40298c9ff67330fd350fe31cd995807cf9ddb37e3d30c01a15d8",
+    "bytes": 86192
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2022\\TWSE_2022-2022_ex_right_events.csv",
+    "sha256": "c355a8ebfe898700f9099cd4da3d8165d0ef80db7ba599d8e211ff5f0ed3ff4a",
+    "bytes": 90913
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2023\\TWSE_2023-2023_ex_right_events.csv",
+    "sha256": "b9417386bd18ff89dab8ee2358a5f71c6503d65d49ed2294aafb7655662f9f08",
+    "bytes": 96262
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2024\\TWSE_2024-2024_ex_right_events.csv",
+    "sha256": "545564906cbb4d792af2a65a6f9a93372ab53067e9545042ba5f9b407f596d9b",
+    "bytes": 105134
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\monster50_pit\\TWSE\\ex_right\\2025\\TWSE_2025-2025_ex_right_events.csv",
+    "sha256": "ab95d01257389bf8419245dcfd395158ad223569d0ce2556c9546257ed841b6d",
+    "bytes": 120500
+  },
+  {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\derived\\job3_third_revision\\i_revenue_inventory_20260922\\i_mops_revenue_issuer_panel_2017_2025.csv.gz",
+    "sha256": "12f0e1de4839b9a0ed20f722a4a17f57a1cc7f9f80e8020ac47b4172a86aac82",
+    "bytes": 3330979
+  }
+]

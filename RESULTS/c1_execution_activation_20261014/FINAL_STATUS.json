@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "completed_at_utc": "2026-10-14T00:25:04.299108+00:00",
+  "historical_cases": 696,
+  "full_verified_wallets": 22,
+  "virgin2026": false,
+  "actual_forward_cutoff": "2026-10-12",
+  "parameter_changes_after2026_results": false,
+  "current_unresolved_execution_errors": false,
+  "historical_failure_file_retained": false,
+  "mainline_parameters_frozen": true,
+  "idle_cash_reduction_achieved": false,
+  "broker_or_capacity_certification": false
+}

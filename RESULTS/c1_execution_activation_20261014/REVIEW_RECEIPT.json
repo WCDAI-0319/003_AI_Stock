@@ -1,0 +1,13 @@
+{
+  "reviewer": "existing /root/strategy_validation",
+  "outcome": "PASS",
+  "scope": "read-only source/metadata/results/report consistency; no duplicated backtest or full ledger replay",
+  "resolved": [
+    "parking exact threshold and exit sort",
+    "fresh relative known-state/reentry priority disclosed",
+    "updated input actual cost/path identity and pending flags",
+    "explicit fresh start without prior anchor rejected"
+  ],
+  "source_freeze_sha256": "111f2af6655e42cf9ce07f5cd6cce7af57bd55a9c84c42423ced70d56d5f94eb",
+  "reviewed_report_sha256": "2445000ce4e248d802ca1fd1c3d0812876ce11305cae41243fa583d52e82c93f"
+}

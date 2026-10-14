@@ -1,0 +1,41 @@
+{
+  "completed_at_utc": "2026-10-13T09:22:00.060262+00:00",
+  "stage": "verified_fixed_core_C1_historical_recalculation",
+  "full_original_project_completed": false,
+  "report_sha256": "3a6ae074c3134731971ec7711bbc79c9e1068ae45ecc3cb27c89776223d54f31",
+  "verifier_sha256": "037d2bc66dae49205b6dd02fdd4afe43b4ebcbfd0249712a3408c0e292858cb3",
+  "verified_sha256": "547d87c2341640c4667980e2d23835b1f5d4cf44780dbe66b79b67eb9163ab2a",
+  "rule_sha256": "dd3b71203dba09e743994d62ca946daf350b0e462dadd795ed8e7b8203d07304",
+  "cases": [
+    "causal_fractional_OHLC_10bps",
+    "integer_conditional_OHLC_5bps",
+    "integer_conditional_OHLC_10bps",
+    "integer_conditional_OHLC_25bps",
+    "integer_preopen_OHLC_5bps",
+    "integer_preopen_OHLC_10bps",
+    "integer_preopen_OHLC_25bps",
+    "integer_settled_OHLC_10bps",
+    "board_only_conditional_OHLC_10bps",
+    "causal_fractional_OLHC_10bps",
+    "integer_conditional_OLHC_5bps",
+    "integer_conditional_OLHC_10bps",
+    "integer_conditional_OLHC_25bps",
+    "integer_preopen_OLHC_5bps",
+    "integer_preopen_OLHC_10bps",
+    "integer_preopen_OLHC_25bps",
+    "integer_settled_OLHC_10bps",
+    "board_only_conditional_OLHC_10bps",
+    "benchmark0050_5bps",
+    "benchmark0050_10bps",
+    "benchmark0050_25bps"
+  ],
+  "new_2026_values_loaded": false,
+  "G_overlay_added": false,
+  "code_hashes": {
+    "engine_corrected.py": "eed7c05204b8a7da0421c1a190ffa04ff3963968e440e21bc874ffb4595d2391",
+    "run_c1.py": "30d5d96b46edd6245f78aa2f8cb852ff4e435a8947fc00eb319393cdff9bbdde",
+    "PLAN.md": "ca06024cd9e0893438391ab3812705aa16e1685f93256c0549dae02a6abf2992",
+    "test_engine.py": "756b8f6312ea49a9ab930d35410811acf3a7fbc5250d78f59d37a7d022c212a6"
+  },
+  "next_research": "Market-risk overlays / actual rolling checks / broader optimization remain separate work"
+}
