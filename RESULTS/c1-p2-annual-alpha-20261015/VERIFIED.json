@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "new_wallets": 89,
+  "full_wallets": 14,
+  "compact_wallets": 75,
+  "daily_rows": 185226,
+  "simulations_run": 0,
+  "checks": [
+    "source hashes",
+    "prior-close orders",
+    "15 actual tickets",
+    "confirmed reservations without planned sale funding",
+    "NAV cash holdings",
+    "gross settlement/pending balances",
+    "stock attribution",
+    "actual concentration",
+    "annual compounding",
+    "independent nine-year feasibility and A/B maxima",
+    "coarse-only rolling chronology"
+  ],
+  "cli_acceptance": {
+    "daily_nav_cash_exact": true,
+    "canonical_integer_cost_reuses_existing": true
+  },
+  "historical_selection_local_sha256": "b0848337b4e4f6052df2f356e4e46f14028e89aa70ad57b6c349ef06489512c0",
+  "entry_sha256": "be15555c689bbc229521ff4d72cf4e4d30dc1aeaa444ca1543401db115d82f54",
+  "raw_inputs_in_git": false,
+  "unit_tests_passed": 69,
+  "package_pass": true,
+  "original_files_checked": false
+}

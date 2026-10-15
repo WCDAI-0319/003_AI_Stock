@@ -1,0 +1,155 @@
+{
+  "reason": "coarse25% fails while50% wins; maximize annual-qualified compound within same existing sleeve",
+  "jobs": [
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.3
+      }
+    },
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.35
+      }
+    },
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.4
+      }
+    },
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.45
+      }
+    },
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.3
+      }
+    },
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.35
+      }
+    },
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.4
+      }
+    },
+    {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.45
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.3
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.35
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.4
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.45
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.3
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.35
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.4
+      }
+    },
+    {
+      "funding": "settled",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 12,
+        "mix": 0.45
+      }
+    }
+  ],
+  "sources": {
+    "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+    "CODE/c1_p2_annual_20261015/run_research.py": "1c2ac0450b38a48261416768e74e9242db18fb7ff8708a1bcf76abe69d5497b8"
+  },
+  "driver_sha": "173cd3092c198f303df4642b4eb5270749c7cd463d552dc039ef9dfbae0f3eb7",
+  "forward_loaded": false
+}

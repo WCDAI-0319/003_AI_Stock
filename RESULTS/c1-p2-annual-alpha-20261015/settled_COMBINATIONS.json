@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "combo",
+    "components": [
+      {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.5
+      },
+      {
+        "kind": "cap",
+        "cap": 0.25
+      }
+    ]
+  },
+  {
+    "kind": "combo",
+    "components": [
+      {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.25
+      },
+      {
+        "kind": "cap",
+        "cap": 0.25
+      }
+    ]
+  }
+]

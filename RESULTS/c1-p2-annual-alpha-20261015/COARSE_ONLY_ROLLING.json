@@ -1,0 +1,2130 @@
+{
+  "evidence": {
+    "preopen": {
+      "schedule": {
+        "2017": null,
+        "2018": null,
+        "2019": null,
+        "2020": {
+          "kind": "cap",
+          "cap": 0.35
+        },
+        "2021": {
+          "kind": "weak",
+          "threshold": -0.1
+        },
+        "2022": {
+          "kind": "weak",
+          "threshold": -0.1
+        },
+        "2023": {
+          "kind": "weak",
+          "threshold": -0.1
+        },
+        "2024": {
+          "kind": "weak",
+          "threshold": -0.1
+        },
+        "2025": {
+          "kind": "slow",
+          "lookback": 240,
+          "n": 6,
+          "mix": 0.5
+        }
+      },
+      "proof": [
+        {
+          "year": 2020,
+          "training_end": "2019-12-31",
+          "picked": "4920846458d8139a3d71d6f7",
+          "recipe": {
+            "kind": "cap",
+            "cap": 0.35
+          },
+          "scores": [
+            {
+              "wins": 3,
+              "min_excess": 0.2462254529954463,
+              "multiple": 3.078935318134626,
+              "id": "reuse_92df7d103a8f359be2dc7763"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2061104626139253,
+              "multiple": 2.62333991782276,
+              "id": "f41e9a926b93d9a475716aab"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.07967376889227218,
+              "multiple": 2.17173122599607,
+              "id": "c8aa2d283ed58a38b2a8d5df"
+            },
+            {
+              "wins": 1,
+              "min_excess": -0.15174869233409827,
+              "multiple": 1.3418355694379243,
+              "id": "70d6f2efa72e3b9003a9f91e"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.1792183224376951,
+              "multiple": 2.7739979547844427,
+              "id": "a64091857da4ced22502d2e2"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.11098538501839228,
+              "multiple": 2.250084808033236,
+              "id": "9707ca7e8a85b55f24c6f114"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.1317564985320283,
+              "multiple": 1.5244679294360404,
+              "id": "7aa89d169887405a5e6d7e1e"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.15288655930337247,
+              "multiple": 2.6672948417220748,
+              "id": "422a2be39989acf5de3cf5b8"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.12000806469737701,
+              "multiple": 2.5019079982444206,
+              "id": "0ecf9e5afc0e0bb071268379"
+            },
+            {
+              "wins": 1,
+              "min_excess": -0.0810750463026606,
+              "multiple": 1.7972221328286748,
+              "id": "8fff83594b86e373949aba85"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.17574399549488395,
+              "multiple": 2.621199659937926,
+              "id": "02ba6da9f55512d5b9ccdde4"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.145080447485894,
+              "multiple": 2.5382368178289902,
+              "id": "053c012e15be3e9c04dd1039"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.0810851924041548,
+              "multiple": 1.855843615848749,
+              "id": "c43fafbcce3509b9341f6b48"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2372743219520902,
+              "multiple": 3.075910620058943,
+              "id": "361c224baf656d3a59b0e88d"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2462254529954463,
+              "multiple": 3.079073789634627,
+              "id": "e40aed98edb6372f6de1cb87"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.23194754507197213,
+              "multiple": 2.862901072099242,
+              "id": "f901588425aac955be6d3ea2"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.12707076517354055,
+              "multiple": 2.7352404560037824,
+              "id": "5e8427a03ca0ca206cb79e6a"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.18013322112132069,
+              "multiple": 2.9163736272924425,
+              "id": "93a6017456cf16187b6904ae"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.0868956123504252,
+              "multiple": 2.9923334363069043,
+              "id": "04d920969399c438da351985"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2607750473330245,
+              "multiple": 2.9455843697524826,
+              "id": "55cae51f22335bf1e7744b8a"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2452210428073508,
+              "multiple": 3.104199166112829,
+              "id": "4920846458d8139a3d71d6f7"
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "training_end": "2020-12-31",
+          "picked": "e40aed98edb6372f6de1cb87",
+          "recipe": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "scores": [
+            {
+              "wins": 4,
+              "min_excess": 0.2462254529954463,
+              "multiple": 17.340185399727442,
+              "id": "reuse_92df7d103a8f359be2dc7763"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2061104626139253,
+              "multiple": 11.801982772754725,
+              "id": "f41e9a926b93d9a475716aab"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.07967376889227218,
+              "multiple": 7.545763244399675,
+              "id": "c8aa2d283ed58a38b2a8d5df"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.15174869233409827,
+              "multiple": 3.1160459464527928,
+              "id": "70d6f2efa72e3b9003a9f91e"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.1792183224376951,
+              "multiple": 12.255330634169338,
+              "id": "a64091857da4ced22502d2e2"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.11098538501839228,
+              "multiple": 7.690473943763251,
+              "id": "9707ca7e8a85b55f24c6f114"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.1317564985320283,
+              "multiple": 3.409530428527079,
+              "id": "7aa89d169887405a5e6d7e1e"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.15288655930337247,
+              "multiple": 11.807773791386484,
+              "id": "422a2be39989acf5de3cf5b8"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.12000806469737701,
+              "multiple": 8.68736849725292,
+              "id": "0ecf9e5afc0e0bb071268379"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.0810750463026606,
+              "multiple": 3.934797427566845,
+              "id": "8fff83594b86e373949aba85"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.17574399549488395,
+              "multiple": 10.77077538793952,
+              "id": "02ba6da9f55512d5b9ccdde4"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.145080447485894,
+              "multiple": 8.653570385072564,
+              "id": "053c012e15be3e9c04dd1039"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.0810851924041548,
+              "multiple": 3.510700408480545,
+              "id": "c43fafbcce3509b9341f6b48"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2372743219520902,
+              "multiple": 16.847276688706444,
+              "id": "361c224baf656d3a59b0e88d"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2462254529954463,
+              "multiple": 17.340865472883085,
+              "id": "e40aed98edb6372f6de1cb87"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.23194754507197213,
+              "multiple": 14.912622604904543,
+              "id": "f901588425aac955be6d3ea2"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.12707076517354055,
+              "multiple": 13.157034152151258,
+              "id": "5e8427a03ca0ca206cb79e6a"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.18013322112132069,
+              "multiple": 14.884603580049516,
+              "id": "93a6017456cf16187b6904ae"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.0868956123504252,
+              "multiple": 14.713617349740618,
+              "id": "04d920969399c438da351985"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2607750473330245,
+              "multiple": 14.809948839090712,
+              "id": "55cae51f22335bf1e7744b8a"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2452210428073508,
+              "multiple": 16.650047875066395,
+              "id": "4920846458d8139a3d71d6f7"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "training_end": "2021-12-31",
+          "picked": "e40aed98edb6372f6de1cb87",
+          "recipe": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "scores": [
+            {
+              "wins": 5,
+              "min_excess": 0.2462254529954463,
+              "multiple": 73.31373230686708,
+              "id": "reuse_92df7d103a8f359be2dc7763"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2061104626139253,
+              "multiple": 45.08852880545896,
+              "id": "f41e9a926b93d9a475716aab"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.07967376889227218,
+              "multiple": 23.223478965534905,
+              "id": "c8aa2d283ed58a38b2a8d5df"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.15174869233409827,
+              "multiple": 6.387970619111834,
+              "id": "70d6f2efa72e3b9003a9f91e"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.1792183224376951,
+              "multiple": 46.079068746687085,
+              "id": "a64091857da4ced22502d2e2"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.11098538501839228,
+              "multiple": 22.537127895119735,
+              "id": "9707ca7e8a85b55f24c6f114"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.1317564985320283,
+              "multiple": 6.025505358784296,
+              "id": "7aa89d169887405a5e6d7e1e"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.15288655930337247,
+              "multiple": 40.76206801207068,
+              "id": "422a2be39989acf5de3cf5b8"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.12000806469737701,
+              "multiple": 22.47008023941012,
+              "id": "0ecf9e5afc0e0bb071268379"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.0810750463026606,
+              "multiple": 5.536607419425124,
+              "id": "8fff83594b86e373949aba85"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.17574399549488395,
+              "multiple": 38.43400032426607,
+              "id": "02ba6da9f55512d5b9ccdde4"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.145080447485894,
+              "multiple": 23.61807378698693,
+              "id": "053c012e15be3e9c04dd1039"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.0810851924041548,
+              "multiple": 5.511914296339716,
+              "id": "c43fafbcce3509b9341f6b48"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2372743219520902,
+              "multiple": 72.62443530176304,
+              "id": "361c224baf656d3a59b0e88d"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2462254529954463,
+              "multiple": 74.71968259061852,
+              "id": "e40aed98edb6372f6de1cb87"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.23194754507197213,
+              "multiple": 55.9665439667738,
+              "id": "f901588425aac955be6d3ea2"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.12707076517354055,
+              "multiple": 42.966273643380944,
+              "id": "5e8427a03ca0ca206cb79e6a"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.18013322112132069,
+              "multiple": 58.90708991470559,
+              "id": "93a6017456cf16187b6904ae"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.0868956123504252,
+              "multiple": 53.83177650831207,
+              "id": "04d920969399c438da351985"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2607750473330245,
+              "multiple": 64.13263757002886,
+              "id": "55cae51f22335bf1e7744b8a"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2452210428073508,
+              "multiple": 72.46289563582579,
+              "id": "4920846458d8139a3d71d6f7"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "training_end": "2022-12-31",
+          "picked": "e40aed98edb6372f6de1cb87",
+          "recipe": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "scores": [
+            {
+              "wins": 6,
+              "min_excess": 0.2462254529954463,
+              "multiple": 90.18486447935327,
+              "id": "reuse_92df7d103a8f359be2dc7763"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.2061104626139253,
+              "multiple": 48.87800193217589,
+              "id": "f41e9a926b93d9a475716aab"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.07967376889227218,
+              "multiple": 22.840171613257212,
+              "id": "c8aa2d283ed58a38b2a8d5df"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.15174869233409827,
+              "multiple": 5.158723199149278,
+              "id": "70d6f2efa72e3b9003a9f91e"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.1792183224376951,
+              "multiple": 50.8876385809939,
+              "id": "a64091857da4ced22502d2e2"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.11098538501839228,
+              "multiple": 22.523995145773302,
+              "id": "9707ca7e8a85b55f24c6f114"
+            },
+            {
+              "wins": 5,
+              "min_excess": -0.1317564985320283,
+              "multiple": 4.822630260542957,
+              "id": "7aa89d169887405a5e6d7e1e"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.15288655930337247,
+              "multiple": 43.656030586959986,
+              "id": "422a2be39989acf5de3cf5b8"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.12000806469737701,
+              "multiple": 21.797080060978995,
+              "id": "0ecf9e5afc0e0bb071268379"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.0810750463026606,
+              "multiple": 4.375350948521949,
+              "id": "8fff83594b86e373949aba85"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.17574399549488395,
+              "multiple": 41.76749047769091,
+              "id": "02ba6da9f55512d5b9ccdde4"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.145080447485894,
+              "multiple": 23.34804365064416,
+              "id": "053c012e15be3e9c04dd1039"
+            },
+            {
+              "wins": 5,
+              "min_excess": -0.0810851924041548,
+              "multiple": 4.510279089642308,
+              "id": "c43fafbcce3509b9341f6b48"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.2372743219520902,
+              "multiple": 89.16380637403611,
+              "id": "361c224baf656d3a59b0e88d"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.2462254529954463,
+              "multiple": 91.91278961440962,
+              "id": "e40aed98edb6372f6de1cb87"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.23194754507197213,
+              "multiple": 71.24838846052609,
+              "id": "f901588425aac955be6d3ea2"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.12707076517354055,
+              "multiple": 56.809861841017195,
+              "id": "5e8427a03ca0ca206cb79e6a"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.18013322112132069,
+              "multiple": 74.76630247589682,
+              "id": "93a6017456cf16187b6904ae"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.0868956123504252,
+              "multiple": 71.09582729186353,
+              "id": "04d920969399c438da351985"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.2607750473330245,
+              "multiple": 78.8276473676579,
+              "id": "55cae51f22335bf1e7744b8a"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.2452210428073508,
+              "multiple": 86.28746339944757,
+              "id": "4920846458d8139a3d71d6f7"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "training_end": "2023-12-31",
+          "picked": "e40aed98edb6372f6de1cb87",
+          "recipe": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "scores": [
+            {
+              "wins": 7,
+              "min_excess": 0.2462254529954463,
+              "multiple": 162.98166331962923,
+              "id": "reuse_92df7d103a8f359be2dc7763"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.2061104626139253,
+              "multiple": 84.85144282210717,
+              "id": "f41e9a926b93d9a475716aab"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.07967376889227218,
+              "multiple": 35.734704275777325,
+              "id": "c8aa2d283ed58a38b2a8d5df"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.15174869233409827,
+              "multiple": 6.2911178242503345,
+              "id": "70d6f2efa72e3b9003a9f91e"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.1792183224376951,
+              "multiple": 88.22348280996664,
+              "id": "a64091857da4ced22502d2e2"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.11098538501839228,
+              "multiple": 35.97600092353542,
+              "id": "9707ca7e8a85b55f24c6f114"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.1317564985320283,
+              "multiple": 6.215760031824421,
+              "id": "7aa89d169887405a5e6d7e1e"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.15288655930337247,
+              "multiple": 74.90421111727517,
+              "id": "422a2be39989acf5de3cf5b8"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.12000806469737701,
+              "multiple": 35.58365863718307,
+              "id": "0ecf9e5afc0e0bb071268379"
+            },
+            {
+              "wins": 5,
+              "min_excess": -0.0810750463026606,
+              "multiple": 6.035980928999371,
+              "id": "8fff83594b86e373949aba85"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.17574399549488395,
+              "multiple": 73.3352631637767,
+              "id": "02ba6da9f55512d5b9ccdde4"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.145080447485894,
+              "multiple": 38.955830950800596,
+              "id": "053c012e15be3e9c04dd1039"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.0810851924041548,
+              "multiple": 6.252985367724034,
+              "id": "c43fafbcce3509b9341f6b48"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.2372743219520902,
+              "multiple": 161.13163163894035,
+              "id": "361c224baf656d3a59b0e88d"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.2462254529954463,
+              "multiple": 166.09883754911135,
+              "id": "e40aed98edb6372f6de1cb87"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.23194754507197213,
+              "multiple": 128.271736249016,
+              "id": "f901588425aac955be6d3ea2"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.12707076517354055,
+              "multiple": 95.74944698368787,
+              "id": "5e8427a03ca0ca206cb79e6a"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.18013322112132069,
+              "multiple": 134.22892085417135,
+              "id": "93a6017456cf16187b6904ae"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.0868956123504252,
+              "multiple": 119.93304576752418,
+              "id": "04d920969399c438da351985"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.2607750473330245,
+              "multiple": 148.3527347524074,
+              "id": "55cae51f22335bf1e7744b8a"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.2452210428073508,
+              "multiple": 158.8229116333604,
+              "id": "4920846458d8139a3d71d6f7"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "training_end": "2024-12-31",
+          "picked": "0ecf9e5afc0e0bb071268379",
+          "recipe": {
+            "kind": "slow",
+            "lookback": 240,
+            "n": 6,
+            "mix": 0.5
+          },
+          "scores": [
+            {
+              "wins": 7,
+              "min_excess": -0.3023895168979862,
+              "multiple": 192.95328081625965,
+              "id": "reuse_92df7d103a8f359be2dc7763"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.3741419861965607,
+              "multiple": 94.36695276924586,
+              "id": "f41e9a926b93d9a475716aab"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.3913163427037516,
+              "multiple": 39.12838681295625,
+              "id": "c8aa2d283ed58a38b2a8d5df"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.46820331296012907,
+              "multiple": 6.404872843134157,
+              "id": "70d6f2efa72e3b9003a9f91e"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.34583169525936497,
+              "multiple": 100.61477648330913,
+              "id": "a64091857da4ced22502d2e2"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.3742336967252413,
+              "multiple": 40.007164405034466,
+              "id": "9707ca7e8a85b55f24c6f114"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.4639095253647829,
+              "multiple": 6.354841596088277,
+              "id": "7aa89d169887405a5e6d7e1e"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.01588500578521823,
+              "multiple": 110.13916344334962,
+              "id": "422a2be39989acf5de3cf5b8"
+            },
+            {
+              "wins": 8,
+              "min_excess": 0.12000806469737701,
+              "multiple": 62.85272002403886,
+              "id": "0ecf9e5afc0e0bb071268379"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.0810750463026606,
+              "multiple": 15.08701275164043,
+              "id": "8fff83594b86e373949aba85"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.12884265533564054,
+              "multiple": 99.54840317725275,
+              "id": "02ba6da9f55512d5b9ccdde4"
+            },
+            {
+              "wins": 8,
+              "min_excess": 0.10164001407068768,
+              "multiple": 61.85894457349742,
+              "id": "053c012e15be3e9c04dd1039"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.0810851924041548,
+              "multiple": 12.457764086134528,
+              "id": "c43fafbcce3509b9341f6b48"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.31229549440067195,
+              "multiple": 189.16687005523508,
+              "id": "361c224baf656d3a59b0e88d"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.3049146281199251,
+              "multiple": 196.2242717610762,
+              "id": "e40aed98edb6372f6de1cb87"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.4685747883950653,
+              "multiple": 130.54347613350578,
+              "id": "f901588425aac955be6d3ea2"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.5348052824440803,
+              "multiple": 91.10367191973637,
+              "id": "5e8427a03ca0ca206cb79e6a"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.4658797943412316,
+              "multiple": 136.96791082456915,
+              "id": "93a6017456cf16187b6904ae"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.5316838734735432,
+              "multiple": 114.48823957083428,
+              "id": "04d920969399c438da351985"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.33434796259612853,
+              "multiple": 170.89303323085164,
+              "id": "55cae51f22335bf1e7744b8a"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.30677326826187556,
+              "multiple": 187.333512666139,
+              "id": "4920846458d8139a3d71d6f7"
+            }
+          ]
+        }
+      ],
+      "agrees_with_expanded": false,
+      "excludes_adaptive_refinement": true,
+      "excludes_adaptive_combinations": true,
+      "limitation": "original core and hypothesis family still researched on exposed historical data; not virgin OOS"
+    },
+    "settled": {
+      "schedule": {
+        "2017": null,
+        "2018": null,
+        "2019": null,
+        "2020": {
+          "kind": "cap",
+          "cap": 0.25
+        },
+        "2021": {
+          "kind": "cap",
+          "cap": 0.25
+        },
+        "2022": {
+          "kind": "cap",
+          "cap": 0.25
+        },
+        "2023": {
+          "kind": "cap",
+          "cap": 0.25
+        },
+        "2024": {
+          "kind": "cap",
+          "cap": 0.25
+        },
+        "2025": {
+          "kind": "slow",
+          "lookback": 240,
+          "n": 12,
+          "mix": 0.5
+        }
+      },
+      "proof": [
+        {
+          "year": 2020,
+          "training_end": "2019-12-31",
+          "picked": "0284e030f6e67a9370c249fa",
+          "recipe": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "scores": [
+            {
+              "wins": 3,
+              "min_excess": 0.2806494055773706,
+              "multiple": 3.3696909635855357,
+              "id": "reuse_f781343616f56f83ea264de4"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.26368278677987833,
+              "multiple": 3.100314715146295,
+              "id": "4313c75f0a260ec99f0f7d6e"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.10221985105412279,
+              "multiple": 2.2426890656102962,
+              "id": "b79b84803c33b696bef0bbf1"
+            },
+            {
+              "wins": 0,
+              "min_excess": -0.118718611351458,
+              "multiple": 1.1773221030535772,
+              "id": "a35548f5ed0cc6747ddd0543"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2501727516761316,
+              "multiple": 3.0014351725207065,
+              "id": "eefe2c812ddcc1ff096e4323"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.16636584703227153,
+              "multiple": 2.467463926444534,
+              "id": "1ce225655764ea4b7f795644"
+            },
+            {
+              "wins": 1,
+              "min_excess": -0.09872223150532866,
+              "multiple": 1.419357025427101,
+              "id": "4598a7078cfaf7b55915fc12"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.20999559820697133,
+              "multiple": 2.8959233334132715,
+              "id": "a9b3664bca27d261a88d2bd5"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.1702896708316649,
+              "multiple": 2.8325797253261418,
+              "id": "028e165ea1ab38d9327cdc69"
+            },
+            {
+              "wins": 1,
+              "min_excess": -0.17671952983820094,
+              "multiple": 1.5710230580577944,
+              "id": "1b4b9c2170727f1761cc51ee"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.217016243631726,
+              "multiple": 2.9940845806909224,
+              "id": "b2b3ff0a9ccc8fdc63d9548a"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.1474807031559503,
+              "multiple": 2.6207086366312593,
+              "id": "2cf3b3433747085aba1be91f"
+            },
+            {
+              "wins": 1,
+              "min_excess": -0.15216630423553412,
+              "multiple": 1.6411070568569044,
+              "id": "62ff4fd6cee1c40591cf6953"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2809632262421037,
+              "multiple": 3.2837919078419633,
+              "id": "9c60b51b272d39e166d7d7f8"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2806494055773706,
+              "multiple": 3.2823748286355356,
+              "id": "83bb8c147b98eb74a86f0660"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.26437986177411443,
+              "multiple": 3.3233578834121276,
+              "id": "b5982c7276c3cdea850c2b19"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.15792350395475063,
+              "multiple": 3.0884275484450296,
+              "id": "a800e78b16c4f77842d7d8dc"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.19631698586510682,
+              "multiple": 3.2759930028432267,
+              "id": "cd9c93b234188d5438d2a959"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.14551660099375763,
+              "multiple": 3.543815250846483,
+              "id": "d4c78ba55fe5b6f5856c8cbe"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.33783419829063277,
+              "multiple": 3.5803353919325014,
+              "id": "0284e030f6e67a9370c249fa"
+            },
+            {
+              "wins": 3,
+              "min_excess": 0.2539355274905334,
+              "multiple": 3.3351202058811578,
+              "id": "032298957d8da930687056dc"
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "training_end": "2020-12-31",
+          "picked": "0284e030f6e67a9370c249fa",
+          "recipe": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "scores": [
+            {
+              "wins": 4,
+              "min_excess": 0.2806494055773706,
+              "multiple": 16.168850992791917,
+              "id": "reuse_f781343616f56f83ea264de4"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.26368278677987833,
+              "multiple": 14.008481420817278,
+              "id": "4313c75f0a260ec99f0f7d6e"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.10221985105412279,
+              "multiple": 8.591369421077259,
+              "id": "b79b84803c33b696bef0bbf1"
+            },
+            {
+              "wins": 1,
+              "min_excess": -0.118718611351458,
+              "multiple": 3.224444886032241,
+              "id": "a35548f5ed0cc6747ddd0543"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2501727516761316,
+              "multiple": 12.319598304291587,
+              "id": "eefe2c812ddcc1ff096e4323"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.16636584703227153,
+              "multiple": 8.525655604768586,
+              "id": "1ce225655764ea4b7f795644"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.09872223150532866,
+              "multiple": 3.4059304083333926,
+              "id": "4598a7078cfaf7b55915fc12"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.20999559820697133,
+              "multiple": 12.244732880779349,
+              "id": "a9b3664bca27d261a88d2bd5"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.1702896708316649,
+              "multiple": 9.62681156141716,
+              "id": "028e165ea1ab38d9327cdc69"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.17671952983820094,
+              "multiple": 3.145382736818692,
+              "id": "1b4b9c2170727f1761cc51ee"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.217016243631726,
+              "multiple": 12.75243004579249,
+              "id": "b2b3ff0a9ccc8fdc63d9548a"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.1474807031559503,
+              "multiple": 8.639110807927429,
+              "id": "2cf3b3433747085aba1be91f"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.15216630423553412,
+              "multiple": 3.071628297865476,
+              "id": "62ff4fd6cee1c40591cf6953"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2809632262421037,
+              "multiple": 16.26650670045783,
+              "id": "9c60b51b272d39e166d7d7f8"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2806494055773706,
+              "multiple": 16.027790865871175,
+              "id": "83bb8c147b98eb74a86f0660"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.26437986177411443,
+              "multiple": 15.153908415806113,
+              "id": "b5982c7276c3cdea850c2b19"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.15792350395475063,
+              "multiple": 13.25719440146517,
+              "id": "a800e78b16c4f77842d7d8dc"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.19631698586510682,
+              "multiple": 15.28230508103282,
+              "id": "cd9c93b234188d5438d2a959"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.14551660099375763,
+              "multiple": 15.384367753673528,
+              "id": "d4c78ba55fe5b6f5856c8cbe"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.33783419829063277,
+              "multiple": 16.312901908321592,
+              "id": "0284e030f6e67a9370c249fa"
+            },
+            {
+              "wins": 4,
+              "min_excess": 0.2539355274905334,
+              "multiple": 16.092247663069166,
+              "id": "032298957d8da930687056dc"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "training_end": "2021-12-31",
+          "picked": "0284e030f6e67a9370c249fa",
+          "recipe": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "scores": [
+            {
+              "wins": 5,
+              "min_excess": 0.2806494055773706,
+              "multiple": 53.45460015619328,
+              "id": "reuse_f781343616f56f83ea264de4"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.26368278677987833,
+              "multiple": 43.84984690560483,
+              "id": "4313c75f0a260ec99f0f7d6e"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.10221985105412279,
+              "multiple": 23.620488665096445,
+              "id": "b79b84803c33b696bef0bbf1"
+            },
+            {
+              "wins": 2,
+              "min_excess": -0.118718611351458,
+              "multiple": 8.063429902645497,
+              "id": "a35548f5ed0cc6747ddd0543"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2501727516761316,
+              "multiple": 39.65674094529083,
+              "id": "eefe2c812ddcc1ff096e4323"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.16636584703227153,
+              "multiple": 24.550349850076604,
+              "id": "1ce225655764ea4b7f795644"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.09872223150532866,
+              "multiple": 6.12034815291816,
+              "id": "4598a7078cfaf7b55915fc12"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.20999559820697133,
+              "multiple": 37.92984379442597,
+              "id": "a9b3664bca27d261a88d2bd5"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.1702896708316649,
+              "multiple": 22.65942386924718,
+              "id": "028e165ea1ab38d9327cdc69"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.17671952983820094,
+              "multiple": 4.3232200273435355,
+              "id": "1b4b9c2170727f1761cc51ee"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.217016243631726,
+              "multiple": 39.67713382776577,
+              "id": "b2b3ff0a9ccc8fdc63d9548a"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.1474807031559503,
+              "multiple": 22.836390597397248,
+              "id": "2cf3b3433747085aba1be91f"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.15216630423553412,
+              "multiple": 4.554637599387785,
+              "id": "62ff4fd6cee1c40591cf6953"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2809632262421037,
+              "multiple": 53.45395277655128,
+              "id": "9c60b51b272d39e166d7d7f8"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2806494055773706,
+              "multiple": 52.686540196259806,
+              "id": "83bb8c147b98eb74a86f0660"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.26437986177411443,
+              "multiple": 47.15225401723967,
+              "id": "b5982c7276c3cdea850c2b19"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.15792350395475063,
+              "multiple": 38.780136429267806,
+              "id": "a800e78b16c4f77842d7d8dc"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.19631698586510682,
+              "multiple": 49.75160459500113,
+              "id": "cd9c93b234188d5438d2a959"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.14551660099375763,
+              "multiple": 47.389232267444214,
+              "id": "d4c78ba55fe5b6f5856c8cbe"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.33783419829063277,
+              "multiple": 62.60906128573807,
+              "id": "0284e030f6e67a9370c249fa"
+            },
+            {
+              "wins": 5,
+              "min_excess": 0.2539355274905334,
+              "multiple": 52.57650525933168,
+              "id": "032298957d8da930687056dc"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "training_end": "2022-12-31",
+          "picked": "0284e030f6e67a9370c249fa",
+          "recipe": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "scores": [
+            {
+              "wins": 6,
+              "min_excess": 0.19210713203183294,
+              "multiple": 52.30151004533727,
+              "id": "reuse_f781343616f56f83ea264de4"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.1810412032810459,
+              "multiple": 42.41870540640067,
+              "id": "4313c75f0a260ec99f0f7d6e"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.10221985105412279,
+              "multiple": 22.116530268306672,
+              "id": "b79b84803c33b696bef0bbf1"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.118718611351458,
+              "multiple": 6.413050815195784,
+              "id": "a35548f5ed0cc6747ddd0543"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.23649389909276475,
+              "multiple": 40.56152438094982,
+              "id": "eefe2c812ddcc1ff096e4323"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.11165545861533488,
+              "multiple": 22.045647912033004,
+              "id": "1ce225655764ea4b7f795644"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.09872223150532866,
+              "multiple": 5.013475843902365,
+              "id": "4598a7078cfaf7b55915fc12"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.20999559820697133,
+              "multiple": 38.80030807457587,
+              "id": "a9b3664bca27d261a88d2bd5"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.1657709921425048,
+              "multiple": 21.573866807521288,
+              "id": "028e165ea1ab38d9327cdc69"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.17671952983820094,
+              "multiple": 3.4283748823143907,
+              "id": "1b4b9c2170727f1761cc51ee"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.217016243631726,
+              "multiple": 41.994628313619494,
+              "id": "b2b3ff0a9ccc8fdc63d9548a"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.1474807031559503,
+              "multiple": 22.919817803147836,
+              "id": "2cf3b3433747085aba1be91f"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.15216630423553412,
+              "multiple": 3.762827208035518,
+              "id": "62ff4fd6cee1c40591cf6953"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.19168578262969693,
+              "multiple": 52.278353839530816,
+              "id": "9c60b51b272d39e166d7d7f8"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.1922379201557518,
+              "multiple": 51.55690898129205,
+              "id": "83bb8c147b98eb74a86f0660"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.2197977368174151,
+              "multiple": 47.44078871345844,
+              "id": "b5982c7276c3cdea850c2b19"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.15792350395475063,
+              "multiple": 40.602599983000914,
+              "id": "a800e78b16c4f77842d7d8dc"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.19631698586510682,
+              "multiple": 50.615195103159266,
+              "id": "cd9c93b234188d5438d2a959"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.14551660099375763,
+              "multiple": 49.09715195665664,
+              "id": "d4c78ba55fe5b6f5856c8cbe"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.261227032008962,
+              "multiple": 65.58602876303316,
+              "id": "0284e030f6e67a9370c249fa"
+            },
+            {
+              "wins": 6,
+              "min_excess": 0.13837897693355705,
+              "multiple": 48.61751824822736,
+              "id": "032298957d8da930687056dc"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "training_end": "2023-12-31",
+          "picked": "0284e030f6e67a9370c249fa",
+          "recipe": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "scores": [
+            {
+              "wins": 7,
+              "min_excess": 0.02840369467427828,
+              "multiple": 68.1720934414711,
+              "id": "reuse_f781343616f56f83ea264de4"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.048371119194535295,
+              "multiple": 52.033722067124614,
+              "id": "4313c75f0a260ec99f0f7d6e"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.04952152400653409,
+              "multiple": 27.104224905249684,
+              "id": "b79b84803c33b696bef0bbf1"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.16239230263996118,
+              "multiple": 7.135468668902726,
+              "id": "a35548f5ed0cc6747ddd0543"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.0579325305634637,
+              "multiple": 49.367749768384364,
+              "id": "eefe2c812ddcc1ff096e4323"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.01787143244492273,
+              "multiple": 28.50307863065536,
+              "id": "1ce225655764ea4b7f795644"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.09872223150532866,
+              "multiple": 6.147454958974913,
+              "id": "4598a7078cfaf7b55915fc12"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.03151831610921585,
+              "multiple": 50.69487998320128,
+              "id": "a9b3664bca27d261a88d2bd5"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.01994025000529187,
+              "multiple": 27.937739661551525,
+              "id": "028e165ea1ab38d9327cdc69"
+            },
+            {
+              "wins": 5,
+              "min_excess": -0.17671952983820094,
+              "multiple": 4.671193425693626,
+              "id": "1b4b9c2170727f1761cc51ee"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.0076828994792657035,
+              "multiple": 53.22220639626469,
+              "id": "b2b3ff0a9ccc8fdc63d9548a"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.012461250118846134,
+              "multiple": 29.5093028170422,
+              "id": "2cf3b3433747085aba1be91f"
+            },
+            {
+              "wins": 5,
+              "min_excess": -0.15216630423553412,
+              "multiple": 5.269650929682928,
+              "id": "62ff4fd6cee1c40591cf6953"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.02843866580987231,
+              "multiple": 68.1437388555877,
+              "id": "9c60b51b272d39e166d7d7f8"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.02837402812348322,
+              "multiple": 67.20001807979898,
+              "id": "83bb8c147b98eb74a86f0660"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.028558150062067966,
+              "multiple": 61.84374250111203,
+              "id": "b5982c7276c3cdea850c2b19"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.13710409948982671,
+              "multiple": 57.33673747820734,
+              "id": "a800e78b16c4f77842d7d8dc"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.030091993708663223,
+              "multiple": 66.05952980461039,
+              "id": "cd9c93b234188d5438d2a959"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.1346184379298765,
+              "multiple": 69.21023326262484,
+              "id": "d4c78ba55fe5b6f5856c8cbe"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.05329253098372466,
+              "multiple": 87.12008060241622,
+              "id": "0284e030f6e67a9370c249fa"
+            },
+            {
+              "wins": 7,
+              "min_excess": 0.05913204050904519,
+              "multiple": 64.86415207136064,
+              "id": "032298957d8da930687056dc"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "training_end": "2024-12-31",
+          "picked": "2cf3b3433747085aba1be91f",
+          "recipe": {
+            "kind": "slow",
+            "lookback": 240,
+            "n": 12,
+            "mix": 0.5
+          },
+          "scores": [
+            {
+              "wins": 7,
+              "min_excess": -0.2907950428123329,
+              "multiple": 81.49906385456241,
+              "id": "reuse_f781343616f56f83ea264de4"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.3202876585279477,
+              "multiple": 60.671189828897255,
+              "id": "4313c75f0a260ec99f0f7d6e"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.41759758313967477,
+              "multiple": 28.965948387880676,
+              "id": "b79b84803c33b696bef0bbf1"
+            },
+            {
+              "wins": 3,
+              "min_excess": -0.5428129609334257,
+              "multiple": 6.732116303576379,
+              "id": "a35548f5ed0cc6747ddd0543"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.2685646048273753,
+              "multiple": 60.11612356671776,
+              "id": "eefe2c812ddcc1ff096e4323"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.3600799356124429,
+              "multiple": 32.100316013667566,
+              "id": "1ce225655764ea4b7f795644"
+            },
+            {
+              "wins": 4,
+              "min_excess": -0.4664958521310154,
+              "multiple": 6.269108826703301,
+              "id": "4598a7078cfaf7b55915fc12"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.032825612655768666,
+              "multiple": 73.68295722180255,
+              "id": "a9b3664bca27d261a88d2bd5"
+            },
+            {
+              "wins": 8,
+              "min_excess": 0.01994025000529187,
+              "multiple": 49.304706604762785,
+              "id": "028e165ea1ab38d9327cdc69"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.17671952983820094,
+              "multiple": 11.924057204057782,
+              "id": "1b4b9c2170727f1761cc51ee"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.11407306722498411,
+              "multiple": 73.03215512532168,
+              "id": "b2b3ff0a9ccc8fdc63d9548a"
+            },
+            {
+              "wins": 8,
+              "min_excess": 0.012461250118846134,
+              "multiple": 49.38525624614547,
+              "id": "2cf3b3433747085aba1be91f"
+            },
+            {
+              "wins": 6,
+              "min_excess": -0.15216630423553412,
+              "multiple": 10.517046978838849,
+              "id": "62ff4fd6cee1c40591cf6953"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.2908129163487392,
+              "multiple": 81.46394825781559,
+              "id": "9c60b51b272d39e166d7d7f8"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.29158834142891976,
+              "multiple": 80.28364768689418,
+              "id": "83bb8c147b98eb74a86f0660"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.4642082019142857,
+              "multiple": 63.20906410085341,
+              "id": "b5982c7276c3cdea850c2b19"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.6464587216378086,
+              "multiple": 48.15290792042413,
+              "id": "a800e78b16c4f77842d7d8dc"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.4428618786283065,
+              "multiple": 68.92805123568992,
+              "id": "cd9c93b234188d5438d2a959"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.6220930255863464,
+              "multiple": 59.81093908191547,
+              "id": "d4c78ba55fe5b6f5856c8cbe"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.2690294430134026,
+              "multiple": 106.04741602080726,
+              "id": "0284e030f6e67a9370c249fa"
+            },
+            {
+              "wins": 7,
+              "min_excess": -0.3152773642844444,
+              "multiple": 75.95642762128647,
+              "id": "032298957d8da930687056dc"
+            }
+          ]
+        }
+      ],
+      "agrees_with_expanded": false,
+      "excludes_adaptive_refinement": true,
+      "excludes_adaptive_combinations": true,
+      "limitation": "original core and hypothesis family still researched on exposed historical data; not virgin OOS"
+    }
+  },
+  "rows": [
+    {
+      "id": "51ab81b945cdf7d502cd2223",
+      "funding": "preopen",
+      "recipe": null,
+      "label": "P2",
+      "period": "historical",
+      "bps": 10,
+      "path": "OHLC",
+      "full": true,
+      "folder": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/51ab81b945cdf7d502cd2223",
+      "metrics": {
+        "asset_multiple": 280.6968435736359,
+        "total_return": 279.6968435736359,
+        "cagr": 0.8719558519404182,
+        "max_drawdown": -0.4511396522042902,
+        "annualized_volatility": 0.3829625280255199,
+        "volatility": 0.3829625280255199,
+        "sharpe": 1.884338650031442,
+        "calmar": 1.9327847766872182,
+        "recovery_days": 493,
+        "unrecovered": false,
+        "longest_underwater_days": 493,
+        "elapsed_calendar_days": 3284,
+        "order_count": 17141,
+        "trade_count": 12023,
+        "max_daily_orders": 15,
+        "turnover_gross": 535.9926802698278,
+        "turnover_annual": 59.61368041064391,
+        "mean_exposure": 0.784065195340146,
+        "max_single_weight": 0.543365856498604,
+        "max_top3_weight": 0.8663302524068208,
+        "mean_hhi": 0.1557316272332302,
+        "max_holdings": 75,
+        "fees_paid": 38394683.54593,
+        "top1_positive_profit_share": 0.0435464322424475,
+        "top3_positive_profit_share": 0.12156954801769271,
+        "top1_net_profit_share": 0.100814071123854,
+        "top3_net_profit_share": 0.28144489523538563,
+        "positive_contributors": 259,
+        "attribution_residual": 1.7881393432617188e-07,
+        "idle_cash_fraction_mean": 0.21593480465985404,
+        "idle_cash_fraction_median": 0.15770711930718515,
+        "idle_cash_fraction_end": 0.1780580739268578,
+        "bank_cash_end": 15685422.475570098,
+        "receivables_end": 76844377.0017,
+        "payables_end": 42549460.1532,
+        "minimum_projected_balance": 89.82145003908954,
+        "all_cash_days": 61,
+        "stale_mark_value_max": 116102439.46108295,
+        "stale_mark_fraction_max": 0.9217790772436045,
+        "fractional_residue_value_end": 6928.53956577009,
+        "action_affected_holdings_count": 317,
+        "odd_ticket_count": 9086,
+        "board_ticket_count": 8055
+      },
+      "multiple": 280.6968435736359,
+      "annual": {
+        "2017": 0.5269053601019065,
+        "2018": 0.19687242773214764,
+        "2019": 0.6847698558587527,
+        "2020": 4.297373938838966,
+        "2021": 3.3562599087811673,
+        "2022": 0.2278189424214856,
+        "2023": 0.8069167121597449,
+        "2024": 0.18113955388066172,
+        "2025": 0.5076095241416512
+      },
+      "fingerprint": {
+        "funding": "preopen",
+        "recipe": null,
+        "period": "historical",
+        "bps": 10,
+        "path": "OHLC",
+        "full": true,
+        "schedule": {
+          "2017": null,
+          "2018": null,
+          "2019": null,
+          "2020": {
+            "kind": "cap",
+            "cap": 0.35
+          },
+          "2021": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "2022": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "2023": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "2024": {
+            "kind": "weak",
+            "threshold": -0.1
+          },
+          "2025": {
+            "kind": "slow",
+            "lookback": 240,
+            "n": 6,
+            "mix": 0.5
+          }
+        },
+        "base": {
+          "cfg": {
+            "family": "mixture",
+            "mixture": "m10_20_60",
+            "lookback": 60,
+            "n": 6,
+            "period": 1,
+            "revenue": "i1_i2",
+            "trend": 60,
+            "market_trend": 60,
+            "floor": 0.95,
+            "exposure": 1.0,
+            "price_min": 5.0,
+            "liquidity_min": 20000000.0,
+            "universe": 500,
+            "weighting": "score",
+            "lifecycle": "buffer3_fixed",
+            "refill": "partial",
+            "etf_filter": "none",
+            "activity": "none",
+            "weight_power": 0.75,
+            "cash_target_buffer": 0.0,
+            "execution_buy_band": 0.99,
+            "execution_sell_band": 1.005,
+            "execution_min_error": 0.01,
+            "max_orders": 15,
+            "buy_min_error": 0.02,
+            "sell_min_error": 0.01,
+            "priority": "sell_first",
+            "allocation": "proportional",
+            "quantity_reference": "mark",
+            "cash_mode": "none",
+            "action_budget": 8,
+            "funding_mode": "contingent",
+            "intraday_assumption": "declared_sequence_touch",
+            "planned_funding": "whole_targets"
+          },
+          "funding": "preopen",
+          "policy": {
+            "exit_first": true,
+            "exit_band": 1.0,
+            "stable_gate": 0.03,
+            "parking_max": 0.2,
+            "parking_buffer": 0.02,
+            "parking_buy_band": 1.0
+          },
+          "risk": {},
+          "bps": 10,
+          "path": "OHLC"
+        },
+        "planner": "ranked_cash",
+        "sources": {
+          "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+          "CODE/c1_p2_annual_20261015/run_research.py": "1c2ac0450b38a48261416768e74e9242db18fb7ff8708a1bcf76abe69d5497b8"
+        },
+        "inputs": {
+          "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+          "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+          "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+        }
+      },
+      "seconds": 4.65386438369751,
+      "files": {
+        "annual_returns.json": "b5abd2aa8b9c457010cf0c7a6d3ccae89cf4bd62d62b96b7d3e42b81959a9cd8",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "62bcc763f329206082df95e9f4c7673ef3b496811d587ac0cd18343608c65129",
+        "controller_daily.csv": "8b1332f5c3eac7973588b0c80a928768981b597f6c6ceca476efdce652d0eb6c",
+        "daily_account.csv": "e9c3688c6fd08a75ea2d551c38082657ef0368a76c3c8761126ccc02a2767a7d",
+        "drawdown_episodes.json": "b283a353daa2bb436cf81f1b994253e559fe84c4e82f7497d2adb5fffc829ff9",
+        "EXECUTION.json": "7fa7ac91cb77b955ce2b20b8616c27e48007183cb8ce1b1e0e9da1678b6b3c94",
+        "fills.csv.gz": "ded01987ab63075fc6f95bcef4b9a9c57ae4e6968a5e916a30f4092c03673145",
+        "holdings.csv.gz": "1ced937a51f641f4d7cac549af95a7b13ec986e7f8b237df3eae23985c47a297",
+        "metrics.json": "8dcf287e89ff33e46205aa4515efb00483baeacc26d1282ad32a18ce3b0bfcd8",
+        "orders.csv.gz": "d8497ae0889b0130999ecc1e0efb22e4d552bb78b33248c5e36e08a1a6942eef",
+        "p1_diagnostics.csv": "9a7f2285e3b46e18e0d57e36d0a5d61398fb5248beeb2620dd70d2b1e0479500",
+        "pending_obligations.json": "ec083d7bf133283ac6e4ca221fe7f6164c657e83748cc05fc2445c87dd2fd680",
+        "risk_daily.csv": "8b1332f5c3eac7973588b0c80a928768981b597f6c6ceca476efdce652d0eb6c",
+        "settlements.csv": "bfbcddad876d08114acc1ff2322fd3a56bad6053ce71d30ba2e3aeccd1004070",
+        "state.npz": "d6487b049b7af9dcd99ad31da55b0df19afd3c8df91fd573df8b72c8d393a8e3",
+        "stock_attribution.csv": "7dd2dae65d135111206fd96ca702b14099dae2acd85dcf395d0ce0d737e466fb",
+        "stock_weight_distribution.csv": "221df544fd030e01ace2fc4ae000d920b5e0c2fc45ff6c3819c1fa105c58e890"
+      },
+      "excess": [
+        0.3499780136183368,
+        0.2462254529954463,
+        0.3497866307016455,
+        3.9861423799648215,
+        3.1371125696971207,
+        0.44149746601712603,
+        0.5318763306997678,
+        -0.3051456043193279,
+        0.13909968222091496
+      ],
+      "wins": 8,
+      "min_excess": -0.3051456043193279
+    },
+    {
+      "id": "734f3f7674ff6a3f51c58863",
+      "funding": "settled",
+      "recipe": null,
+      "label": "P2",
+      "period": "historical",
+      "bps": 10,
+      "path": "OHLC",
+      "full": true,
+      "folder": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/734f3f7674ff6a3f51c58863",
+      "metrics": {
+        "asset_multiple": 159.1329454473033,
+        "total_return": 158.1329454473033,
+        "cagr": 0.7574465215012292,
+        "max_drawdown": -0.4266077617858852,
+        "annualized_volatility": 0.3237806542304839,
+        "volatility": 0.3237806542304839,
+        "sharpe": 1.9623249736565394,
+        "calmar": 1.7755104087426148,
+        "recovery_days": 430,
+        "unrecovered": true,
+        "longest_underwater_days": 430,
+        "elapsed_calendar_days": 3284,
+        "order_count": 14515,
+        "trade_count": 8745,
+        "max_daily_orders": 15,
+        "turnover_gross": 380.48056793352157,
+        "turnover_annual": 42.31745658883031,
+        "mean_exposure": 0.6420811148315706,
+        "max_single_weight": 0.44507857871911377,
+        "max_top3_weight": 0.8042066788940296,
+        "mean_hhi": 0.11363016889433525,
+        "max_holdings": 69,
+        "fees_paid": 16378629.31688,
+        "top1_positive_profit_share": 0.042131611908219804,
+        "top3_positive_profit_share": 0.11607021672810612,
+        "top1_net_profit_share": 0.08702375064268855,
+        "top3_net_profit_share": 0.2397455293092848,
+        "positive_contributors": 245,
+        "attribution_residual": -2.9802322387695312e-08,
+        "idle_cash_fraction_mean": 0.35791888516842946,
+        "idle_cash_fraction_median": 0.3163126790705395,
+        "idle_cash_fraction_end": 0.1839841570255817,
+        "bank_cash_end": 9102239.684269987,
+        "receivables_end": 27028751.34285,
+        "payables_end": 6853050.204000001,
+        "minimum_projected_balance": 1468.5318899992853,
+        "all_cash_days": 61,
+        "stale_mark_value_max": 59867216.90511816,
+        "stale_mark_fraction_max": 0.7614270635820767,
+        "fractional_residue_value_end": 7454.364183343509,
+        "action_affected_holdings_count": 260,
+        "odd_ticket_count": 7725,
+        "board_ticket_count": 6790
+      },
+      "multiple": 159.1329454473033,
+      "annual": {
+        "2017": 0.5907178531077575,
+        "2018": 0.23129638031407196,
+        "2019": 0.7204193368175893,
+        "2020": 3.5084737483470825,
+        "2021": 2.827216212769965,
+        "2022": 0.051562097260273276,
+        "2023": 0.3283942207725974,
+        "2024": 0.217056122110592,
+        "2025": 0.6098483928985592
+      },
+      "fingerprint": {
+        "funding": "settled",
+        "recipe": null,
+        "period": "historical",
+        "bps": 10,
+        "path": "OHLC",
+        "full": true,
+        "schedule": {
+          "2017": null,
+          "2018": null,
+          "2019": null,
+          "2020": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "2021": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "2022": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "2023": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "2024": {
+            "kind": "cap",
+            "cap": 0.25
+          },
+          "2025": {
+            "kind": "slow",
+            "lookback": 240,
+            "n": 12,
+            "mix": 0.5
+          }
+        },
+        "base": {
+          "cfg": {
+            "family": "mixture",
+            "mixture": "m10_20_60",
+            "lookback": 60,
+            "n": 6,
+            "period": 1,
+            "revenue": "i1_i2",
+            "trend": 60,
+            "market_trend": 60,
+            "floor": 0.95,
+            "exposure": 1.0,
+            "price_min": 5.0,
+            "liquidity_min": 20000000.0,
+            "universe": 500,
+            "weighting": "score",
+            "lifecycle": "buffer3_fixed",
+            "refill": "partial",
+            "etf_filter": "none",
+            "activity": "none",
+            "weight_power": 0.75,
+            "cash_target_buffer": 0.0,
+            "execution_buy_band": 0.985,
+            "execution_sell_band": 1.015,
+            "execution_min_error": 0.01,
+            "max_orders": 15,
+            "buy_min_error": 0.02,
+            "sell_min_error": 0.01,
+            "priority": "sell_first",
+            "allocation": "proportional",
+            "quantity_reference": "mark",
+            "cash_mode": "none",
+            "action_budget": 15,
+            "funding_mode": "contingent",
+            "intraday_assumption": "declared_sequence_touch",
+            "planned_funding": "whole_targets"
+          },
+          "funding": "settled",
+          "policy": {
+            "exit_first": true,
+            "exit_band": 0.99
+          },
+          "risk": {},
+          "bps": 10,
+          "path": "OHLC"
+        },
+        "planner": "ranked_cash",
+        "sources": {
+          "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+          "CODE/c1_p2_annual_20261015/run_research.py": "1c2ac0450b38a48261416768e74e9242db18fb7ff8708a1bcf76abe69d5497b8"
+        },
+        "inputs": {
+          "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+          "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+          "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+        }
+      },
+      "seconds": 3.2424142360687256,
+      "files": {
+        "annual_returns.json": "29f3f642d90f8f2c356d879d0898ef62920dceb11537353af8e4e5e9dc018987",
+        "assumptions.json": "6d9766843800ba8e7109539985aeedb804aebb429c520b4c1523e3a4e2d932bf",
+        "COMPLETE.json": "bdb2b273fe06d8fa83c6f6b29b4b9986c69effc052ebad33841c636b29469ee2",
+        "controller_daily.csv": "eedefbf055079c8831815ba78ae1b527773f95ef1c9b03bd25518f085c0f245d",
+        "daily_account.csv": "a2fb6f318f8bfc0550fc5f7460457bf9664ba519794598b202d0581c41ac49ca",
+        "drawdown_episodes.json": "51e0b52cf7c730872e6a8dd36cfa9dfed37e68c82b534afd0ee52c087dff9ba4",
+        "EXECUTION.json": "01d7de2daae937ea6c9748d19e61bba519f9aaca0f71351eef38601663641bf0",
+        "fills.csv.gz": "c85669333cf5ca8f536de4e28e6d2490eb48c1abf4140173ad2e317e532815b1",
+        "holdings.csv.gz": "b71287e898edb5fb8c60db5817fe6efbd24239470c2efbbf8e41d9e294082493",
+        "metrics.json": "7656800e1d85a38df86c2af510a07df49ceb5fe1974a86f64c7b9dac90e1ee3c",
+        "orders.csv.gz": "c57a91c9ca0ea9dd7f13661d25afc9e2c7fa69aec086c96799b1b82e6136aad2",
+        "p1_diagnostics.csv": "7323dc0836e3e8542a1ccc13bb6e0c04c7354872c29ec7c6d2729aac44f77128",
+        "pending_obligations.json": "9f7e4f96304c08a4ee1581c777a4c8e090154eb168979da2e5326476a088cf6d",
+        "risk_daily.csv": "eedefbf055079c8831815ba78ae1b527773f95ef1c9b03bd25518f085c0f245d",
+        "settlements.csv": "c21885017199567c40fa3ed74479e7ef4fab59012e166387773c356a166bc9a2",
+        "state.npz": "06e4194c45346682ff159be796d9626d42bf64464d2776010029137a6c9a4db3",
+        "stock_attribution.csv": "9f709ddd165c050c91245f96241fe60c172d3d4a43fa7b2ff0d872f260e70772",
+        "stock_weight_distribution.csv": "1e377a893fb3b801ee866f18ca1a4a5cd7c356c9556a253fae87522fc610d23e"
+      },
+      "excess": [
+        0.4137905066241878,
+        0.2806494055773706,
+        0.3854361116604821,
+        3.197242189472938,
+        2.6080688736859186,
+        0.2652406208559137,
+        0.05335383931262028,
+        -0.26922903608939763,
+        0.24133855097782297
+      ],
+      "wins": 8,
+      "min_excess": -0.26922903608939763
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "recipes": [
+    {
+      "kind": "slow",
+      "lookback": 120,
+      "n": 6,
+      "mix": 0.25
+    },
+    {
+      "kind": "slow",
+      "lookback": 120,
+      "n": 6,
+      "mix": 0.5
+    },
+    {
+      "kind": "slow",
+      "lookback": 120,
+      "n": 6,
+      "mix": 1.0
+    },
+    {
+      "kind": "slow",
+      "lookback": 120,
+      "n": 12,
+      "mix": 0.25
+    },
+    {
+      "kind": "slow",
+      "lookback": 120,
+      "n": 12,
+      "mix": 0.5
+    },
+    {
+      "kind": "slow",
+      "lookback": 120,
+      "n": 12,
+      "mix": 1.0
+    },
+    {
+      "kind": "slow",
+      "lookback": 240,
+      "n": 6,
+      "mix": 0.25
+    },
+    {
+      "kind": "slow",
+      "lookback": 240,
+      "n": 6,
+      "mix": 0.5
+    },
+    {
+      "kind": "slow",
+      "lookback": 240,
+      "n": 6,
+      "mix": 1.0
+    },
+    {
+      "kind": "slow",
+      "lookback": 240,
+      "n": 12,
+      "mix": 0.25
+    },
+    {
+      "kind": "slow",
+      "lookback": 240,
+      "n": 12,
+      "mix": 0.5
+    },
+    {
+      "kind": "slow",
+      "lookback": 240,
+      "n": 12,
+      "mix": 1.0
+    },
+    {
+      "kind": "weak",
+      "threshold": 0.0
+    },
+    {
+      "kind": "weak",
+      "threshold": -0.1
+    },
+    {
+      "kind": "rotate",
+      "threshold": 0.0,
+      "mix": 0.5
+    },
+    {
+      "kind": "rotate",
+      "threshold": 0.0,
+      "mix": 1.0
+    },
+    {
+      "kind": "rotate",
+      "threshold": -0.05,
+      "mix": 0.5
+    },
+    {
+      "kind": "rotate",
+      "threshold": -0.05,
+      "mix": 1.0
+    },
+    {
+      "kind": "cap",
+      "cap": 0.25
+    },
+    {
+      "kind": "cap",
+      "cap": 0.35
+    }
+  ],
+  "max_combinations_per_policy": 4,
+  "sources": {
+    "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+    "CODE/c1_p2_annual_20261015/run_research.py": "1c2ac0450b38a48261416768e74e9242db18fb7ff8708a1bcf76abe69d5497b8"
+  },
+  "selection": "strict nine annual excess>1e-12, then max multiple; closest=wins,min_excess,multiple",
+  "load2026": false
+}

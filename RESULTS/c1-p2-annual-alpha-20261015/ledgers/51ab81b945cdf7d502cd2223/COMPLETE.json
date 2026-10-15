@@ -1,0 +1,119 @@
+{
+  "completed_at_utc": "2026-10-15T05:17:22.757914+00:00",
+  "fingerprint": {
+    "funding": "preopen",
+    "recipe": null,
+    "period": "historical",
+    "bps": 10,
+    "path": "OHLC",
+    "full": true,
+    "schedule": {
+      "2017": null,
+      "2018": null,
+      "2019": null,
+      "2020": {
+        "kind": "cap",
+        "cap": 0.35
+      },
+      "2021": {
+        "kind": "weak",
+        "threshold": -0.1
+      },
+      "2022": {
+        "kind": "weak",
+        "threshold": -0.1
+      },
+      "2023": {
+        "kind": "weak",
+        "threshold": -0.1
+      },
+      "2024": {
+        "kind": "weak",
+        "threshold": -0.1
+      },
+      "2025": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.5
+      }
+    },
+    "base": {
+      "cfg": {
+        "family": "mixture",
+        "mixture": "m10_20_60",
+        "lookback": 60,
+        "n": 6,
+        "period": 1,
+        "revenue": "i1_i2",
+        "trend": 60,
+        "market_trend": 60,
+        "floor": 0.95,
+        "exposure": 1.0,
+        "price_min": 5.0,
+        "liquidity_min": 20000000.0,
+        "universe": 500,
+        "weighting": "score",
+        "lifecycle": "buffer3_fixed",
+        "refill": "partial",
+        "etf_filter": "none",
+        "activity": "none",
+        "weight_power": 0.75,
+        "cash_target_buffer": 0.0,
+        "execution_buy_band": 0.99,
+        "execution_sell_band": 1.005,
+        "execution_min_error": 0.01,
+        "max_orders": 15,
+        "buy_min_error": 0.02,
+        "sell_min_error": 0.01,
+        "priority": "sell_first",
+        "allocation": "proportional",
+        "quantity_reference": "mark",
+        "cash_mode": "none",
+        "action_budget": 8,
+        "funding_mode": "contingent",
+        "intraday_assumption": "declared_sequence_touch",
+        "planned_funding": "whole_targets"
+      },
+      "funding": "preopen",
+      "policy": {
+        "exit_first": true,
+        "exit_band": 1.0,
+        "stable_gate": 0.03,
+        "parking_max": 0.2,
+        "parking_buffer": 0.02,
+        "parking_buy_band": 1.0
+      },
+      "risk": {},
+      "bps": 10,
+      "path": "OHLC"
+    },
+    "planner": "ranked_cash",
+    "sources": {
+      "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+      "CODE/c1_p2_annual_20261015/run_research.py": "1c2ac0450b38a48261416768e74e9242db18fb7ff8708a1bcf76abe69d5497b8"
+    },
+    "inputs": {
+      "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    }
+  },
+  "files": {
+    "annual_returns.json": "b5abd2aa8b9c457010cf0c7a6d3ccae89cf4bd62d62b96b7d3e42b81959a9cd8",
+    "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+    "daily_account.csv": "e9c3688c6fd08a75ea2d551c38082657ef0368a76c3c8761126ccc02a2767a7d",
+    "drawdown_episodes.json": "b283a353daa2bb436cf81f1b994253e559fe84c4e82f7497d2adb5fffc829ff9",
+    "EXECUTION.json": "7fa7ac91cb77b955ce2b20b8616c27e48007183cb8ce1b1e0e9da1678b6b3c94",
+    "fills.csv.gz": "ded01987ab63075fc6f95bcef4b9a9c57ae4e6968a5e916a30f4092c03673145",
+    "holdings.csv.gz": "1ced937a51f641f4d7cac549af95a7b13ec986e7f8b237df3eae23985c47a297",
+    "metrics.json": "8dcf287e89ff33e46205aa4515efb00483baeacc26d1282ad32a18ce3b0bfcd8",
+    "orders.csv.gz": "d8497ae0889b0130999ecc1e0efb22e4d552bb78b33248c5e36e08a1a6942eef",
+    "pending_obligations.json": "ec083d7bf133283ac6e4ca221fe7f6164c657e83748cc05fc2445c87dd2fd680",
+    "risk_daily.csv": "8b1332f5c3eac7973588b0c80a928768981b597f6c6ceca476efdce652d0eb6c",
+    "settlements.csv": "bfbcddad876d08114acc1ff2322fd3a56bad6053ce71d30ba2e3aeccd1004070",
+    "state.npz": "d6487b049b7af9dcd99ad31da55b0df19afd3c8df91fd573df8b72c8d393a8e3",
+    "stock_attribution.csv": "7dd2dae65d135111206fd96ca702b14099dae2acd85dcf395d0ce0d737e466fb",
+    "stock_weight_distribution.csv": "221df544fd030e01ace2fc4ae000d920b5e0c2fc45ff6c3819c1fa105c58e890"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "status": "RESEARCH_CANDIDATES_NOT_CHAMPION",
+  "selection_period": "2017-2025",
+  "forward_is_exposed_diagnostic": true,
+  "sources": {
+    "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+    "CODE/c1_p2_annual_20261015/run_research.py": "1c2ac0450b38a48261416768e74e9242db18fb7ff8708a1bcf76abe69d5497b8"
+  },
+  "p1_planner_sha256": "03afc758035324aa1f6381b124a3cceb294902671eccfa40ae5b8be74b2656af",
+  "baseline_catalog": "MODEL/c1_execution_activation_20261014/strategies.json",
+  "initial_capital": 1000000,
+  "cost_bps_main": 10,
+  "max_actual_tickets": 15,
+  "strategies": {
+    "preopen_A": {
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.3
+      },
+      "funding": "preopen",
+      "search_id": "47b825ea38e8c8351561c5fd",
+      "historical_ledger": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/f3a130f92dc778de6598a517",
+      "multiple": 172.06912697677217,
+      "wins": 9
+    },
+    "preopen_B": {
+      "recipe": {
+        "kind": "weak",
+        "threshold": -0.1
+      },
+      "funding": "preopen",
+      "search_id": "e40aed98edb6372f6de1cb87",
+      "historical_ledger": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/0efb2c3c4c77b6fb21f58500",
+      "multiple": 385.27643057768177,
+      "wins": 8
+    },
+    "preopen_closest": {
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.45
+      },
+      "funding": "preopen",
+      "search_id": "4c489c99a1d2e8ea14eb3ee2",
+      "historical_ledger": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/aa87f3fae92276e21ed68b8a",
+      "multiple": 116.40602612916376,
+      "wins": 9
+    },
+    "settled_A": {
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.35
+      },
+      "funding": "settled",
+      "search_id": "1c947b1a492cf41bc9ebdcac",
+      "historical_ledger": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/20721b5a2f0679912cb9524e",
+      "multiple": 110.40360775136325,
+      "wins": 9
+    },
+    "settled_B": {
+      "recipe": {
+        "kind": "cap",
+        "cap": 0.25
+      },
+      "funding": "settled",
+      "search_id": "0284e030f6e67a9370c249fa",
+      "historical_ledger": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/8355e49cc97c5331c63db980",
+      "multiple": 196.15775640609908,
+      "wins": 8
+    },
+    "settled_closest": {
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.35
+      },
+      "funding": "settled",
+      "search_id": "1c947b1a492cf41bc9ebdcac",
+      "historical_ledger": "RESULTS/c1-p2-annual-alpha-20261015/ledgers/20721b5a2f0679912cb9524e",
+      "multiple": 110.40360775136325,
+      "wins": 9
+    }
+  }
+}
