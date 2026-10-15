@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": -0.05,
+    "high": 0.75,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "n": 4
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "slow_core",
+    "threshold": 0.05,
+    "high": 0.5,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "n": 4
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": -0.05,
+    "high": 0.75,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "cadence": 10
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "slow_core",
+    "threshold": 0.05,
+    "high": 0.5,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "cadence": 10
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": -0.05,
+    "high": 0.75,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "slow_core",
+    "threshold": 0.05,
+    "high": 0.5,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  }
+]

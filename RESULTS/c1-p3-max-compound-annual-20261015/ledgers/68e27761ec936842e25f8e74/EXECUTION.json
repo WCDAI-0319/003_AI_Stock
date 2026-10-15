@@ -1,0 +1,80 @@
+{
+  "funding": "preopen",
+  "recipe": {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": -0.05,
+    "high": 0.75,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  },
+  "period": "2026",
+  "bps": 10,
+  "path": "OHLC",
+  "full": true,
+  "schedule": null,
+  "base": {
+    "cfg": {
+      "family": "mixture",
+      "mixture": "m10_20_60",
+      "lookback": 60,
+      "n": 6,
+      "period": 1,
+      "revenue": "i1_i2",
+      "trend": 60,
+      "market_trend": 60,
+      "floor": 0.95,
+      "exposure": 1.0,
+      "price_min": 5.0,
+      "liquidity_min": 20000000.0,
+      "universe": 500,
+      "weighting": "score",
+      "lifecycle": "buffer3_fixed",
+      "refill": "partial",
+      "etf_filter": "none",
+      "activity": "none",
+      "weight_power": 0.75,
+      "cash_target_buffer": 0.0,
+      "execution_buy_band": 0.99,
+      "execution_sell_band": 1.005,
+      "execution_min_error": 0.01,
+      "max_orders": 15,
+      "buy_min_error": 0.02,
+      "sell_min_error": 0.01,
+      "priority": "sell_first",
+      "allocation": "proportional",
+      "quantity_reference": "mark",
+      "cash_mode": "none",
+      "action_budget": 8,
+      "funding_mode": "contingent",
+      "intraday_assumption": "declared_sequence_touch",
+      "planned_funding": "whole_targets"
+    },
+    "funding": "preopen",
+    "policy": {
+      "exit_first": true,
+      "exit_band": 1.0,
+      "stable_gate": 0.03,
+      "parking_max": 0.2,
+      "parking_buffer": 0.02,
+      "parking_buy_band": 1.0
+    },
+    "risk": {},
+    "bps": 10,
+    "path": "OHLC"
+  },
+  "sources": {
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459"
+  },
+  "inputs": {
+    "combined_panel": "c2588ef32909f98aec82ac77d4d013969f060537939bc4c563a104b4667f90d5",
+    "combined_targets": "8bb0707aa72cedfaa3b45f22e67e3510f589402a86dbad01e1ccedb4d486329b",
+    "calendar": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9"
+  },
+  "p1_planner_sha": "03afc758035324aa1f6381b124a3cceb294902671eccfa40ae5b8be74b2656af",
+  "p2_alpha_sha": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+}

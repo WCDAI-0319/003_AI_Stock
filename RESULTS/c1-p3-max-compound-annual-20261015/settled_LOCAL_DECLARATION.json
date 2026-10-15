@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": 0.0,
+    "high": 0.7,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": 0.0,
+    "high": 0.8,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": -0.025,
+    "high": 0.75,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  },
+  {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": 0.025,
+    "high": 0.75,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  }
+]

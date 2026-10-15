@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "ee0ae9c8ecd37cf109985d3a",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/ee0ae9c8ecd37cf109985d3a",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "68156303342e1b0759e47e9878b5cae13c43449a733c98e667ab2242de47d498",
+      "controller_daily.csv": "2d2adbea35b1b59c0af3d9ce5fa2666f034b9003d5af9347d747129853855e7f",
+      "daily_account.csv": "67c9e1c908ee6962d7ec69cbe86380468f311f9a8e395b7a0cfdd4ba13ad44b4",
+      "metrics.json": "914d05097473ec5e1c2c841339fbb3f5addfb851941f06d4d29fbc79a4a14c05",
+      "p1_diagnostics.csv": "b4cb5c1c7077d93db50c36bbf3e867b88a9af81c7336209e9a58858fbcea31e1",
+      "receipt.json": "ec2f4f78e76f294c980940ec636a9bc4cdcc96e9d2aa5532a178813aa5ba9ae0"
+    }
+  },
+  {
+    "id": "e68096aca62ad972eb9cf9ed",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/e68096aca62ad972eb9cf9ed",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "746146addd3b4c92e35649c550bbb8bc73ea85ca5eebe734672654c3e6bb2e78",
+      "controller_daily.csv": "f4c3f6a4ec7a2352033e2f5ad2520e794af2be2051e5cffbf4090f19b805ce7b",
+      "daily_account.csv": "67704d6e9c7d778d2b5696eb95857277d5664934f59c3a6bc489c495c94eb658",
+      "metrics.json": "9a5b94b7a8627bb303b5660848bb346581392bf552502e8f95eb6a46ae703ea8",
+      "p1_diagnostics.csv": "8059e92425e7040332eb9c4debae1bb03dc6192bad851749801860e9c9e79876",
+      "receipt.json": "6480168a270b3eaeb11a86609993cd58ac47c48142200daec54e227eed6a6107"
+    }
+  },
+  {
+    "id": "5856274a218e66de8fe4825b",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/5856274a218e66de8fe4825b",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "e89d9ad39d3417f118744a34c51c8b3ba01a6625e90bdd2c49bdecdc139015e1",
+      "controller_daily.csv": "41a587732db880db090488c7d503a4c824baa3bd36b43ba0d8ee14145a0c68c8",
+      "daily_account.csv": "2932a54153df004ede73fdac9166ee5e17683e55a5fd28f3ee7315f0f46f7c64",
+      "metrics.json": "50782fe3aa0e02831c4056d72b2afaff101da9f37432694b2923e44218fc8004",
+      "p1_diagnostics.csv": "428873c47325e57b4926aab124d47ccc67fd386f90bda182b654a50d5bb0ede4",
+      "receipt.json": "fa3620f33e2bfd02d7229565b7d948bd76796518842a335de11b2c55be2a1f59"
+    }
+  },
+  {
+    "id": "0b8c4c357bfd4474a6035637",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/0b8c4c357bfd4474a6035637",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "f9971143a81331e0f93ea36fe6843e822b5d1e826173875478fe10f8ac1068c3",
+      "controller_daily.csv": "0b18271e3f09ba47f214f0bb6937b2f9ab9eb7a7173bf0cbe58018c28fd0a677",
+      "daily_account.csv": "bf3bfd7ac14b8b7212aa8cf1842e9af439cc856c78b1143cac5d6504766f666d",
+      "metrics.json": "fa5679ad87f4b1641d4ab251645616523668f5a86f34c56c7f2f4ef8369bf8b6",
+      "p1_diagnostics.csv": "9e082f37054dc55e0feb26f59377acc05b54b52690fca1bb68c972833b84ffcb",
+      "receipt.json": "3e927102c2651f8d93bebe041816a6cffcc99c668154ee6e04f91739a464a249"
+    }
+  },
+  {
+    "id": "989b5c13717103f7f6c41ff4",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/989b5c13717103f7f6c41ff4",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "3bafc1bef5424d78f9406fd3b49e5ccfb3088ec66f36dcf1aadbdf4b75baeaeb",
+      "controller_daily.csv": "83174af8b37981cc5687cc705696db9149fdec2b5dddd0a28ef03f80efd78420",
+      "daily_account.csv": "02d7de124f745183ee3ecf8f5a653f147d7b8e409d6ff30b5fdf12176f720871",
+      "metrics.json": "0888a308c1c56cc79d178b9481d83a16535ea1e678dab611c632f740a568107d",
+      "p1_diagnostics.csv": "743f810748f7a839528797d1a595b732714148e81b75b9ee0d4173e978df9812",
+      "receipt.json": "3ae56a5472f039b072afb415b0ea9ee44079f252f71044f0b7d3285598ebc020"
+    }
+  },
+  {
+    "id": "8603937dcafa6a651b6ba0de",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/8603937dcafa6a651b6ba0de",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "8e4bee0a4659503f07a76e5d9c2b083e33efc334bf0ac80377ee2e7f91e80dd8",
+      "controller_daily.csv": "90fbd27b4868d372d2f9b00daf38c50b563289bab6befd900d3342a7940f865f",
+      "daily_account.csv": "95a11fbd90c9d8e8c9d345670d3f595e427d4d0d57840fa7497c02e28d13acb3",
+      "metrics.json": "523a687a0b075ada82e2858bbcfc20c3decaf003b1819a859e61b19323e6354f",
+      "p1_diagnostics.csv": "ff3395139061bf9e6b8ae41eb57410eedb49ca1aa9d45333ec8a56a017a6e2dc",
+      "receipt.json": "6353ba91c1c3f3a666bbc583e4bb52de5e02598562b221db6a2feb175abec271"
+    }
+  },
+  {
+    "id": "ca4459703e294f148b2464b9",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/ca4459703e294f148b2464b9",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "eaa9a7dd353a97926271ae0761a068fdd77a22ee2300d78b1b0ce84fa0cdc766",
+      "controller_daily.csv": "c841d656bd20982fc0350363469f3d5de593d83264c711a21b0bb19644b4a186",
+      "daily_account.csv": "c726dd103a00a6df59dcc659b86257b30c88fcfd769c99a214b22c5e3a2e4f5c",
+      "metrics.json": "4acfe26f95be496ebc73ce37eb6df6da354bb9e4600434cf2817fcbfa55735f1",
+      "p1_diagnostics.csv": "020c0428143a59203c26ed129f43938cd96acd3e3fb6e0ef3767760f72686383",
+      "receipt.json": "72f79c3f915e53de1e8a8179f0ce3026466ddb29c79f826175e9d52b72b1022d"
+    }
+  },
+  {
+    "id": "e78ab25d8be0dc192f724594",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/e78ab25d8be0dc192f724594",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "00bf7a4d8b46e336f1bcd107d7c702a6ab14ba1fc6ae487f7afa662c88321cc0",
+      "controller_daily.csv": "ada4c1e0126849ec73c3e6e852ada9065896c6a86420fb282cc84155257617f3",
+      "daily_account.csv": "4bba805b380cb4eb83233235f3562ca0c93f8e16b686b3626b9ef902655e167d",
+      "metrics.json": "4f8b6d66e2d9f7ee2728680b8287e3e035782b3833a75ddc8f4eb46661d13de5",
+      "p1_diagnostics.csv": "dcee7147912581aeaa337736bde0a1ae242edb006bde81b22f846f2a78e35fca",
+      "receipt.json": "b5590f97e135912b2e2a218df8874736d8e67a369995d07e641ad6bb9c886abb"
+    }
+  },
+  {
+    "id": "a1dd1d8a4536fe4ca8dbd301",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/a1dd1d8a4536fe4ca8dbd301",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "a07021710d9f573cd85b1cfbd1d235f7d7717a0b06a20aa37df3999a38c51b30",
+      "controller_daily.csv": "b2043a0452c4e1f5a430ec6dfe8bae4637bc2dc152b718954fb86267c83ab1f9",
+      "daily_account.csv": "8e124791291546e290fbfc2b989a42e385f89121028488c9db25c8c3d8f67b85",
+      "metrics.json": "80ed08db1e78dbdfe426d7c72a4c120e7f6364fa0ede7f22704c543661e218cf",
+      "p1_diagnostics.csv": "68c7758b239eebc4b90b3f79c565536b1f20b95b64b332b338a1207f0eab0bfd",
+      "receipt.json": "557b198dcc1f8837d52638a9553b58ba7abb1ac108602ab60209dbfc89e3aaa2"
+    }
+  },
+  {
+    "id": "edd36b7317a4b5064c565903",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/edd36b7317a4b5064c565903",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "e908b3e8683a02f0fbb705b3a2cdff6c7be96cb771eb9879948d3dd3dacdbd8f",
+      "controller_daily.csv": "6c7b8f287f4e869f016596c5ce50dd041335b23d80dd7494a4a84e07edb0ab17",
+      "daily_account.csv": "ba8b3b4b0fe513d4261180cde7e6842706da283e7d33b45c5aa788b603d9d618",
+      "metrics.json": "ad97d745df75c74eb0c4c26cd47a2cbaa4175eb3a0bb5e73ca66f8455af34bc2",
+      "p1_diagnostics.csv": "2dfbb7e8d96bcd981510ab46035e8864c33f555eba963ad478c4ab97540cffe0",
+      "receipt.json": "823872b5714ca6674f653ccd43185dd6a5bf1068845f716b372b637fba3ac908"
+    }
+  },
+  {
+    "id": "b5d1597d6df28b0f00b97099",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b5d1597d6df28b0f00b97099",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "b095e56d4d80179eabbfa5062226ae3cb5ed3cd3263e53a0b6575a255accd460",
+      "controller_daily.csv": "decd11065c39c18615e98bb06bded0c15844dbbd04d2effc411bc316fefb9267",
+      "daily_account.csv": "2e8c5c228ecd9607cd4bdb62451f42334bee42eb1c309deb53450a5021c8357e",
+      "metrics.json": "b52daf1ce0b827e242ebc308fff7547d214ac21265ae644ac8e92ef2f19b2c6d",
+      "p1_diagnostics.csv": "aa673b13d88457df13f6192480f76ac61c1252e3407d3d1e7e577f60cfe85bdd",
+      "receipt.json": "2f450d5a6241e3d60510c6a72396fc9d1f35e447e23e1560eb6c5e41082b05e1"
+    }
+  },
+  {
+    "id": "e4b094beb11272aa9c9b1e0d",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/e4b094beb11272aa9c9b1e0d",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "6cc985276058051a965b61068f12a54c845dd157a64c1868201a25c8a75c4230",
+      "controller_daily.csv": "c6f44d933dacd9b05e5aee86cbcbf7aef5a237089d90b739d07243b17e644044",
+      "daily_account.csv": "b0ad90dff1356a6e05291ba1102f9a0efc00bd66cea5ba1ff1ce3678d3d8f59e",
+      "metrics.json": "bec848ea4ab59cabad09a36581a3e334c0a07d180c67c73b8b247c673df06a97",
+      "p1_diagnostics.csv": "ae018338173eeb5e7433be3710a74ba40398a76aa5a9c9aeb92cfbee959ba7a8",
+      "receipt.json": "4b751207af3db9caca981e460863747b9a8b2c28ac766f7c8678ebe884d5060e"
+    }
+  },
+  {
+    "id": "cd5534c4611b35103b49124d",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/cd5534c4611b35103b49124d",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "b856c4ea512d431500122999e232af14f414bd11b1c0c5fed7d8c58945374bba",
+      "controller_daily.csv": "b3488649bdfd51c030e1609c993baf160dc6b6d80dc9beaf90f4c9bff43cd9b1",
+      "daily_account.csv": "d971ed5032f3207511d34834e478241536896e109656671c8c44f4d954396f42",
+      "metrics.json": "a4b0ab3d04d07b482d43388637672af1f8b5cb82cf84f633624618985d9b3b79",
+      "p1_diagnostics.csv": "adbf366a159b25a3f2e3bac05c73fcfa789c0f7d2dab32f2b77cf112fe77c175",
+      "receipt.json": "2db0c0988ff3767651f8749c7a0e210b257777d0f291f7103dbb576786c8b443"
+    }
+  },
+  {
+    "id": "4fa02033e247f14c652fc14c",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4fa02033e247f14c652fc14c",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "143cb108fcb2dcf5960c629283b66729696fe1bd70f783533d962e3622aa7406",
+      "controller_daily.csv": "83aab68bd51a1f8ec48ce39ea3d579da8f0a0b94e9fad670a12fa0426186b6e1",
+      "daily_account.csv": "c4ebaf9886cf30708b2d867603c967219de60467a7a743665625ee84c312e687",
+      "metrics.json": "5345d191f2ba4de7f2505fb5d10e42fd9c2dac89887b5d4a98ccd73b6d2a69c8",
+      "p1_diagnostics.csv": "a3430e852b6f7fbb81d783e0de09b7b01506f991f7a289b6ecc778d68087b742",
+      "receipt.json": "0cb203042820b2cc7320b788b356bcc4584962f6b64126622d84deec701527ce"
+    }
+  },
+  {
+    "id": "ac3140ce47d8a1bfedf0f82a",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/ac3140ce47d8a1bfedf0f82a",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "91791a1e2bb46e49907bd0ba6f991e45e5cdc711f3199995464163e10870ce67",
+      "controller_daily.csv": "0a9ab10005b1685883f9943befdd4c42a9557763d5a676a4346c861b5f05f9bf",
+      "daily_account.csv": "0a1cfe8e8219047ca7d7dd1f083eb659699115b9ccc90b5fc006acc77a209ef1",
+      "metrics.json": "cd8a1aeddcac46a2b4900f3e929b4a7ec9e6dec95544adc774c97be3227c4d4b",
+      "p1_diagnostics.csv": "36a4dbb8bce59e95a8257abf996f9d7c9caff0a32f80dd5a47e3760cbeb367b4",
+      "receipt.json": "fa4c16e936e3745ba1f9dbabd2af208265fb51651ae0f48d2541cecf73ed32ee"
+    }
+  },
+  {
+    "id": "cf4362c254ce0457e45b9ffc",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/cf4362c254ce0457e45b9ffc",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "25a06e115908628a153de3b595bcbd8d23a62c98dc7fe2c826557712aec0048e",
+      "controller_daily.csv": "d937c899c678a7dd9ade80b9b0b6d70c6f8a41893560eb9fc7d1e12f811ce9d6",
+      "daily_account.csv": "8c0caee8365a1a673e94eac7c7e9598dd5eadd3692e17718857c7e73e19f52d7",
+      "metrics.json": "35891412ecd25ce4d202042ec5c227de321bb421bf29750e49df6b4a6f0939e5",
+      "p1_diagnostics.csv": "052ab78e401e296d1378935a761a60c7bbc88aee62b48ea88929d9cab5bf5532",
+      "receipt.json": "3b014eadbe9d81772634378c1167aced2a5d277e3c2401832681181f2dc6e2ea"
+    }
+  },
+  {
+    "id": "5ad297392c734bbf15aafa54",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/5ad297392c734bbf15aafa54",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "a880e7d1276e2e7d4109f2fca3eab01e93f1d47fea8ced7faaba4ca9cd8d2c6a",
+      "controller_daily.csv": "6340aa7123ac8af58ca5f9a0c6e9834e5037cd19a0ae8bebf484e1aa485c6c6b",
+      "daily_account.csv": "329bc1037f2072d892c099ae185634becd5ee6c6311ea581c3a67468e4991452",
+      "metrics.json": "44792047500a0d4ed59f8928a8231d87e53820083cf43dfe5e56df20a3bf035a",
+      "p1_diagnostics.csv": "c06bb80014c2db4e52bc0a3bb7f8ddb80f8f3d54290ef7f624c17052ef13586a",
+      "receipt.json": "f21bf7ded6192d4d57d99900f7006a3cf7b41c659af2efcc8fd622232d9e14fb"
+    }
+  },
+  {
+    "id": "875c89a352d97addeab5b187",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/875c89a352d97addeab5b187",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "58817349c69b069f898d54d8d46abf257e1a225d8564452030554262f5171c7e",
+      "controller_daily.csv": "c7ad5ff03dde06656b377603588e7fa8eb32ac35eaefd4e5c5ecc7f4502a6438",
+      "daily_account.csv": "265a226f5f16712f716686197991b47e05521f9a057da02d8407d0a616822320",
+      "metrics.json": "b7ea6fd9ee102f0c650ecf7524fe64a03a0a99c304181162d1d41b017c97a9ff",
+      "p1_diagnostics.csv": "7fa6f2f25233deb0b72539fa039f0b0415f10eb4d3bb980fe2b6960f463108a0",
+      "receipt.json": "cc715d43c8a70dd37e36506ae8d2b57e4a93d55d1c30cb70d344f4860cedee40"
+    }
+  },
+  {
+    "id": "b49d5389d917e936cef4f4e5",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b49d5389d917e936cef4f4e5",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "466f13bdb4910f9ee1723c7415b6b1e17f5c2fbbf56c0389775773b88b7e1856",
+      "controller_daily.csv": "17cf0a60856ff280e332d98cd03a32a73aa7130ff683c4e98e88c3fe7e536af9",
+      "daily_account.csv": "e424c04dfe2e72f655769ab00565df41a5164a4aea2ec3ecf621137c084200e1",
+      "metrics.json": "1fc630ac03df0dcea2e26f7758dab9ce5b911b4732bb2e860f366e6b73623440",
+      "p1_diagnostics.csv": "7386ab3f560a515c84fca90dcc0a7e87f37ec7ce53cd9addee6876ebad3dc34e",
+      "receipt.json": "e87da8eb5824e1594ed0255993c98e0351074261001a1a1f3de7cdc9171e5da5"
+    }
+  },
+  {
+    "id": "552132fab435252e1d4e1fdf",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/552132fab435252e1d4e1fdf",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "989559fc1cda9bcbde10afe6b0d1f669fbfec4337275d5dee3d6bb03673b9433",
+      "controller_daily.csv": "31f787ef5bd4f8f017766a830ba4da9cb8c432734d97d997687159c91a63bd7b",
+      "daily_account.csv": "344882455603f7ba9aed0fa19a980c6729e3137abf01d88e0f8ca3b559849be3",
+      "metrics.json": "a216736475887c1ec8d4899ed558c4961d304c70c7b22ba8c786c9977a044600",
+      "p1_diagnostics.csv": "9e60aef9366c2c7fc961ec837066cdffa4b0b93cb87ff2ab148babd5ca852254",
+      "receipt.json": "d58b465b0c6abff68823227ca272195a53a58dc5953f3000f731eff4f1223a3f"
+    }
+  },
+  {
+    "id": "d6d877e7a82f0183246834b6",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/d6d877e7a82f0183246834b6",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "e8cff932c308bdbeb9d427f1e8049721c85a43d619c3f5455066f2d705df038f",
+      "controller_daily.csv": "b0b698467380feae85afe1fa16ec313699032fb7a4e2a484c892f3d23a79cdf8",
+      "daily_account.csv": "e17b309a9fb49f0b3d0d17299832de8b42b582eab72bb09278baeb0f054d150e",
+      "metrics.json": "831b503939bf731d2da1d2f46caece7f0157c2feec53a86c18f944519f858782",
+      "p1_diagnostics.csv": "9514b09b96aee2d17c9e9f736895a2d16a38c5ebb4634e87c0cd82f4d8a4a6a3",
+      "receipt.json": "9601953a532ae6e68b7a2efb2a440fab2e1b494c05b30f2e8b6b0bf1819c67f5"
+    }
+  },
+  {
+    "id": "eadd0bf706307007374f8fc8",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/eadd0bf706307007374f8fc8",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "94d75b30d6373240ee13d6a01a1073429e12b5022bac52552039122e986f6b1f",
+      "controller_daily.csv": "857e234f9db4c8e1bbf0e888a56c706e387b51452c24fb2cc20b21c89a00ceb2",
+      "daily_account.csv": "6d77ab708e01f1d7c74893da5224152c8306a19e0fff2ad8e840db16c6200c50",
+      "metrics.json": "4fb08b474eb8e64aa778d05fd0b9fc2fe00b8dfb2e8209465450c360d01f1ee0",
+      "p1_diagnostics.csv": "ca22488a4d5c6977047a9fbb50b5de33640159002c7e787709860d00c2055f44",
+      "receipt.json": "1fe70546fa85bd52d2a818a5852c853611e57789be713c032aa9a1e18f38bee2"
+    }
+  },
+  {
+    "id": "a6031b7a7bb2096b8bb83b94",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/a6031b7a7bb2096b8bb83b94",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "63d3996f0e45de416c0cb6b95cab78abba8b6f0f01c84b966ec165e77be8903f",
+      "controller_daily.csv": "1a5d114e43f8d1d8ea95c57d9b52c12f664a711975d80a0301963764c5cf6413",
+      "daily_account.csv": "508c9c969e4c3a566db9abd425eaefd649e3db6d26a44ae5039556a5ad4799d9",
+      "metrics.json": "c3ca6b745dc23ecd07b4da5348def04494fa9817001e0cee8262787bc55ae1ab",
+      "p1_diagnostics.csv": "a93d7e516a73f2952c4974a301e4c6e68c7ccb30ef6efd965a6e02ba1a030483",
+      "receipt.json": "0513e0ad541acbbedc2eb93e76bff9666554ffc436960a960a4f07afd027d92f"
+    }
+  },
+  {
+    "id": "94b413ee9d39d9c88fed71c6",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/94b413ee9d39d9c88fed71c6",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "2dbde0edb5afdf1bb016e081f81d8c548f7dfcb077686693761eaec5e7857cf7",
+      "controller_daily.csv": "9c09d1d66c42662ad2abb94a15a89c742544af420fedea3eaa98cc2c1ddc6e43",
+      "daily_account.csv": "244b4490a3e62946bb9e5ea317433c54dc582b80fc03aaa76a148ae8ccb8b592",
+      "metrics.json": "7976c3879395dc18d837e35be7ff8390fafcca3b33bb3851a1f6124f2f8ea026",
+      "p1_diagnostics.csv": "3b6de3c3ca584ba34ec3291184fb2d650c99aa4aa61acdacc88066386fdbd049",
+      "receipt.json": "86394b04c34f8e77d27a59cc83de1a023b86029dcecb155f74d3f3335107c904"
+    }
+  },
+  {
+    "id": "1c347a14f20ffcf022278c70",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/1c347a14f20ffcf022278c70",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "0123cd17cd697ec47e7d242fca6235e2aa96ac1bb249e2103ff945ca425f1485",
+      "controller_daily.csv": "97871e20359a4c39cc0a25142ceb71620545a45e2a479b56154a798ce560559a",
+      "daily_account.csv": "b88c859ca4765cf60b9422f6e9940177ddbb3d3ef988b5daeef4e7ce498c937e",
+      "metrics.json": "9bf42e2252157f47253ac6bf160b5991656fd705f85ece4604302724a0d77fb6",
+      "p1_diagnostics.csv": "c7b84db107fa604f66fc2bc7fe0893190bacb63c41057134a7734c0019812267",
+      "receipt.json": "8d59b46be9fd104f3b4d8a85308fe73e8b5dcb81d37ed4b1cc1bc945b2d25d12"
+    }
+  },
+  {
+    "id": "09f18576afbefc51af908c99",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/09f18576afbefc51af908c99",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "d95bb3e30ba8b139f886a17c5338d529a527da17805d27694d87265e5e5bf4cb",
+      "controller_daily.csv": "a3012dff12f425d3795b16ca7ed443362ed015c3b323c8080fb51f9102a33c81",
+      "daily_account.csv": "e15a0d6f2efd2860c8357ba81d32db9aa2dc022fd4a9e3c79bd42d278d4a99c3",
+      "metrics.json": "20b82a8664f6c0ce42d4105466b0a3acdafb62661e00baf4c070eb05a115c396",
+      "p1_diagnostics.csv": "9715a510bae8ff0f6fa0bef2eb5244d31cb9727847878a2056d135bd0db639cc",
+      "receipt.json": "4bc18bafc40786259b57214bc14d7e7eab88695fa49c0804a6bf23eb43195e80"
+    }
+  },
+  {
+    "id": "2020a6eda414e40b8ba6b140",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/2020a6eda414e40b8ba6b140",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "ad6214f2c9785dd74ed98e7faab1f463b3fd8203feacd85d481c967bab734ade",
+      "controller_daily.csv": "532a24b740a745b31f573905c06197ac12c94a7189888978475637defb568f2f",
+      "daily_account.csv": "0cdbc8fbaf487575d594e2fcc8f2b48ba41c7456ba74fa2c3fbc0a32a5776437",
+      "metrics.json": "33bdaa6ef66ff3dd12448cf0beece6b6e157767705b58aceb653c17d49c8f243",
+      "p1_diagnostics.csv": "4a1c8c14f7433bd2384bdccfdf881d278e688619ae4bba54491120cc833f643b",
+      "receipt.json": "492247df39241420a9b1c18e51cf99358cfea3375b231d1ad4e181c73f3df33d"
+    }
+  },
+  {
+    "id": "bea6131dff38908a12c1736e",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/bea6131dff38908a12c1736e",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "26e076970df8a76dc98f74feab3811af4a08d0016ffd588b6c63fd2228dc38d7",
+      "controller_daily.csv": "ae3203113f398d40cb68295cccd00bc7861054fe1dd429ea534b5ecb946a4487",
+      "daily_account.csv": "1c869f65f25cc3303c8744ac822d6b185a68f2e128d24fea559411846ca1d85f",
+      "metrics.json": "720282492f81229dd41cdbf565dfe2d4c36584248a499b4f11ab972ef5893b23",
+      "p1_diagnostics.csv": "0724ddd523bcaec6ae3acef156ca0b8b4a102c4986a08c240a99c988b0d1ada0",
+      "receipt.json": "bff4830817b146e00e5c468402fa72b634204b74ffbf9f8c4f6c80f6f7cd9e04"
+    }
+  },
+  {
+    "id": "6d5e21082aa7124817a200f5",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/6d5e21082aa7124817a200f5",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "5a80ff314c2bc57f79c727844890c50c6f35578b3f49b4f12327caf0dd62d168",
+      "controller_daily.csv": "a19253457b2488514bd90bace71d1ab5d809c0d7c0f277ecc4c5a11acae515d1",
+      "daily_account.csv": "9607479069a38291e5693baccf137b8bb7372b34a300f2283666319df414ef8b",
+      "metrics.json": "78134737294da4c19ff13d483c2658d82f10d8cb659ba97093c431a7d96b698e",
+      "p1_diagnostics.csv": "23dfad6b22d6341dccf0663ab0554cf67b30723292bdaebbf5db71e7394b4815",
+      "receipt.json": "9f2e541804a83cac51c7c5470df25b15b9972e20b9e10ca91da4aad7aa5ae0e5"
+    }
+  },
+  {
+    "id": "f485f9dc8d3cf83af9c3dbc3",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/f485f9dc8d3cf83af9c3dbc3",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "61d13e10f96f40918be71e333b8d2bf470561ec2f172bdcbab8ba1748a9c03e7",
+      "controller_daily.csv": "5c2a4fb8378332ce53399caa44c7d7fe6aa1b062f589653e507228b1f063ade3",
+      "daily_account.csv": "cfb2174035fee6ab451f8e2b450e724d5ae40cedcd7c6c772ebd09b1ee764cc6",
+      "metrics.json": "531341561223c1e2eb3ec91f0ed22b9c44e1e93f92ca088392bec6d161da2480",
+      "p1_diagnostics.csv": "507b7bada66a696cf5dd871e70f698296e519798f4611d03fe0c3145c00827a7",
+      "receipt.json": "470a21fc9482f8dbdc2e2687ca793c86d20309bffc7b0ec6e92a1c3f673877ed"
+    }
+  },
+  {
+    "id": "91aa29c865480259d44b75b2",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/91aa29c865480259d44b75b2",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "3ff9c2c9fdfa81d36de2532120bc87947cdab434ac0294ce63bf2b68b5516fca",
+      "controller_daily.csv": "850fb41f5d7e80e260bfeef92cf7f86b175f57d792f0e23fd6d49892bb95029c",
+      "daily_account.csv": "007272523cb4f34d996944f1ee75a457b5adbdc9fdd8dc54ab6a006450035e78",
+      "metrics.json": "742def308d4ed6c3e213f10ae90df99305c12ea493d08ea17b7b890b69bea9aa",
+      "p1_diagnostics.csv": "d72d022550c3b714400714b8b0f828a1c4f9e0950ce9319188ce9be049107851",
+      "receipt.json": "f74543afdd74698eac747617d15ca76d1ae7c7470fc60427320e6d074c019c62"
+    }
+  },
+  {
+    "id": "22f162dc70f97996b73366f6",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/22f162dc70f97996b73366f6",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "5ca5170039ea910012cae15943b19b01a8b98e718737af3ac5d03af01fb4fd81",
+      "controller_daily.csv": "6c44b43e078a3e7d6f987e6c9e0154a56761f80ffb763da79271da5425b13e91",
+      "daily_account.csv": "efbd1aa6d0defc60997fe1f96d71985176f64cce0220fcfe1d0fc47d796c37a8",
+      "metrics.json": "95d48493610d21c6b8ed8cbc90e15f8811ee4aa3fb42a150d1eb746bf4a501de",
+      "p1_diagnostics.csv": "5c118190fcee850b9c8ea55f7d5b70c6053254151a89216fe517a244869b8d7d",
+      "receipt.json": "16d7f342b60b28e5fafea9105205568f060b169d91efad2f72d345921316e137"
+    }
+  },
+  {
+    "id": "e00c51f9dc4c4d3a67090549",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/e00c51f9dc4c4d3a67090549",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "ddb31b9332f2b4343edcbe24cc6673ecbd7b86699b5a445ff0755ee9af222ece",
+      "controller_daily.csv": "f8a629e8eb8da2710cfcee5c552f5493d585013378523d47e5c5af290b914c9c",
+      "daily_account.csv": "9a198b186d9a7b419860b11b4a10529ff9f15bdbc9d0cb96194cc889ea2cbc00",
+      "metrics.json": "9bc58fdb05d6165007807c425222a96db14b7a4e7e0ab45c5a513d2321b2621e",
+      "p1_diagnostics.csv": "a330729c40e63300b1b23f929445dedbb2c8ff6f809154bd8f8f543aef3fdcae",
+      "receipt.json": "81f0dbedcd1ebe45cd4350c5be36c47f234e5eed53925496f8bdd6795114a2f1"
+    }
+  },
+  {
+    "id": "1043b01e74b601aab8e479ca",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/1043b01e74b601aab8e479ca",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "6a2fcd874f97625240043ca058054d45d76ca5353905393b446d45e20994938b",
+      "controller_daily.csv": "53c5973547a300a0b5f995a191610a616a8031d5ced49db2ccc375e958c33d59",
+      "daily_account.csv": "de8d5e45783a3d74e80c7c016ad72bf2fa43bb6c78c73a0ed98239961cf587ce",
+      "metrics.json": "8ef2db0a3457571bdb4c3759c06bb24a0c5e3d29b40f174c1bf1e56a86d5e9af",
+      "p1_diagnostics.csv": "ebab727b6c320f4cba04c570ed94b07c02a2c0c8dbf38b1d93f3594aafdf21f7",
+      "receipt.json": "1867ed195caa33360af23e3d7af93b9656061d0733fd3288380bdf07a464fa1d"
+    }
+  },
+  {
+    "id": "7a0be9da8836355d9814eaf5",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/7a0be9da8836355d9814eaf5",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "68240293c308595fb4d30571bd6311e27d78b6dc3ad2da08d3c9ed6d564915b6",
+      "controller_daily.csv": "335b7a948b7e12e8bc123d5a24b2d88823280ced98b1ff087194c2998b3391c2",
+      "daily_account.csv": "3c5e2ece82e5de154cbcd623735d202b389dd3b25184a52f1aee8bc4abb160c0",
+      "metrics.json": "10f8d08f59a2e5498530686315e488abd44c579c0ed3135a3e7b0f1baa134d28",
+      "p1_diagnostics.csv": "36be781e2f598ffc50e06ae73098c9714b6fad9dac48d7287e78ec61c8f10a29",
+      "receipt.json": "d718251846607eb813fee1c97c77c2f58e8dca9da5aeb4deb720dff461fb5426"
+    }
+  },
+  {
+    "id": "2547e059d79a6a96eccbda35",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/2547e059d79a6a96eccbda35",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "a6d4563ab48b486da064963f346bbaf798d87d4be45d2eb58580c718a1bae83b",
+      "controller_daily.csv": "ac5b0092f48961fcf88a0d52969a26a51af5fb2166e291b7e3fef4eb3d7cc67d",
+      "daily_account.csv": "c7a04323cfd7eb833bee79ffdfd91886a7c9a274837f97fdd49270a745cf42e4",
+      "metrics.json": "e3c9f8557e44b4c3d0c24697c8b0f9e3b102159b9248dda0a1faa530d2226081",
+      "p1_diagnostics.csv": "c29645caa3f1bcb26317db1b0f9da613ce7fd2835bfd15323102f7fa0a067756",
+      "receipt.json": "617361757a29cc323d1267ad9ac7dc927e2cc7f9862a64020fa11e7803917b6b"
+    }
+  },
+  {
+    "id": "80dc90d5cf177bfd85b46116",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/80dc90d5cf177bfd85b46116",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "6581613b57b820dbfa5286a99092ca8c13f165b257675756028c9ebb5a0f2e30",
+      "controller_daily.csv": "669c2f64a764cabc521bc11c1d723875a210f01a149ee4cfebb9a0230156e7e0",
+      "daily_account.csv": "9c898d95b3f6eef6485a772de8607793ce04054b7376ca1f18c09499d580a301",
+      "metrics.json": "49061fcaad5dcca77e6980c49457aff444f150389303c1f2889f10d79d87fa88",
+      "p1_diagnostics.csv": "62fae041bdd897394c33618a75e28cd56100da921778170481fe6f04620c7445",
+      "receipt.json": "48f828987b35bcf3385290a74539acf70fb80860ea3103bb8f36460f42c8eb5b"
+    }
+  },
+  {
+    "id": "e91cf8157ea9aeaed4e2a233",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/e91cf8157ea9aeaed4e2a233",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "923ba881ea947c8a4a03af7fb1405ce25716623b6ecc03a367320c3b17bb94c5",
+      "controller_daily.csv": "e7f96fcb7172a2faa0bdc520c9f2ea344f3ddd92285ed78fa70b7f43bd1d3ecf",
+      "daily_account.csv": "81e76f109e205bd4bcf4635d5571a0fc34d439a6252c77190e92a8b92e05c5eb",
+      "metrics.json": "38f91394dde907265244dc94e0943ad0df0b876f9f09721b724417440c94772e",
+      "p1_diagnostics.csv": "14afe00e0fe0b030b3babc3b6f0c135984626f2cd77402e34b7da2a192c2392b",
+      "receipt.json": "fd7960181d28253f852fcb629a50afc99382138fca77314e038f53a2403591af"
+    }
+  },
+  {
+    "id": "b751356eb37524320c68c0af",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b751356eb37524320c68c0af",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "07968c2f0c68c31124749d162c85f6c09783b11e656020217fe086b0b3f1cd50",
+      "controller_daily.csv": "ea88a5685cfd28c3ed0ab43c75c85d6cc45cece851697487e41fc18ccf925acc",
+      "daily_account.csv": "a92cca65754ea87d9c06f38a86a893de5aa13dc1a97db299c99ae96959547930",
+      "metrics.json": "76bf0f22bca88ac65a9c699d2544a13063071e8fdc7eadc2eb0e6aa06ef31c3a",
+      "p1_diagnostics.csv": "b95cd3d1f52cb70e816d9c1e59d53ed8840a86553202b77a951dbec60b12ae60",
+      "receipt.json": "135ea98744b30587cd86f48d6692e9d1d7306a92f5ff11457d4a44c0a1e32140"
+    }
+  },
+  {
+    "id": "11bda304775f85fc7a029903",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/11bda304775f85fc7a029903",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "8f2b027aaf8e800bfc2c74d754581bbcce99ba50b8aef4d9de6ccd8952e84864",
+      "controller_daily.csv": "01e402d708105c4c3e6d0f7fc18c000e0eb3c02ace7f2a6787a45fc1e9a865dd",
+      "daily_account.csv": "d3de87613d4a5c0ad8bf91d7a59d53e99bfc951010e8db13ec9ffa8b3b4579df",
+      "metrics.json": "4f6a64272286c2aa39b32c8540511662cea6c0f0dadb8bb280e3af42be1767fa",
+      "p1_diagnostics.csv": "da1d42213cbaf4b4cd17bd2a1764aec740ffe55e825d7984c78501ac43ae2f84",
+      "receipt.json": "6d85baf49f5f867d8e25d049f85ab13a04bcdd51f54412a1a64ab1c1d4bc5a36"
+    }
+  },
+  {
+    "id": "2b89e6e746524bd2117b389a",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/2b89e6e746524bd2117b389a",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "695d04dd812c9ef1471f09d51e309d76331900dfa83f320a902ff036d1f19d7e",
+      "controller_daily.csv": "3250694c558060f19a5bd9f579c97f168175c532cf16462ec3a915a3657b0281",
+      "daily_account.csv": "2e47d7abc4f0679e2e899c24ab9fc8dfbd83e01de3a7b9d37e6db6afcd73e7ac",
+      "metrics.json": "20a6bee72041836c22ed8d8da08c1f236cec8bca3d580c15e593e353a8c5163e",
+      "p1_diagnostics.csv": "6c047d6cf5bcf2c572d6389b3260cde0d1f9461d44ceda889f10941ce1a472e6",
+      "receipt.json": "be4bd1e86ddd554cced39832313f429204312d94ef033abf5df4d5d72307659e"
+    }
+  },
+  {
+    "id": "c68d9b5c3bd849378caa32f2",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/c68d9b5c3bd849378caa32f2",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "f8837eed00bc6453275e6d959bd4c71914411314c54f014c61e36accd506499c",
+      "controller_daily.csv": "017f2f3056a15caf2335cf493169c3d5e5792a16c989aa1a9b233d110b873989",
+      "daily_account.csv": "c8eee66f037d309f8ecd8d42dc145d97c782300f8d30e9645772ce4ffe13dc0b",
+      "metrics.json": "696c1abeae50ec3d9a4534827fae26fc57503dff00c66dff6ec7285b40f05e97",
+      "p1_diagnostics.csv": "5c17bc6cc46f322fa505d60e627d6b76b7a90c04887cdcadb62a052ebb4280b8",
+      "receipt.json": "cd794978e84ebc52572d8a176196f6a3d50e0403165650ff9f0ec2b09ddf6985"
+    }
+  },
+  {
+    "id": "7238e8cbe784aeef86bed734",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/7238e8cbe784aeef86bed734",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "6a76712063549ac642050f70e28c38172c74d741b4efb922e21de68cde1c0876",
+      "controller_daily.csv": "8afe668a23fbdb3ceb5f31ea918c829183bb3e7b1f00e419988d13c2cfebd88d",
+      "daily_account.csv": "60721ebf6c311db22fae1529864be75120d1f62f267bab12645ae4234173abe8",
+      "metrics.json": "6b319e55ac87f2f568f70dfda9c9aa1fd16f85b01d1f1884fe05092a55759a2e",
+      "p1_diagnostics.csv": "8affac0aeeabe14ed10c6df7160d41860bbac97a96ac8c24c046b9f3a9a94977",
+      "receipt.json": "e1a39c5669c6e8f9ceaf4607829992821f0c97d64a4c7059af032f5fe3c77232"
+    }
+  },
+  {
+    "id": "72638cd9e345117e0765ab19",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/72638cd9e345117e0765ab19",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "8417d3378a342663c06cb47bed45ec1d6762a5b9f7f564dce52515aa4a94f28b",
+      "controller_daily.csv": "c6ee8db55af10d3e53c46eab93649bc0fd51bb1988e41f3a503d39a744507d7e",
+      "daily_account.csv": "a04f2f9ae7edee2dbad80d895ffabb6f529358d313d444ebfb75673b43a1758f",
+      "metrics.json": "09c924250980bc099deb8efae826cf46519d4818e46efd192cde3130315d410b",
+      "p1_diagnostics.csv": "d24fa82b58612780db3f0df106be462e3402664bf6d4ce27c284a1e2b3c01956",
+      "receipt.json": "9a30031fa30df078f36e76c975f8344c901a2e244cbfd1b470cccff0b3ae2a0c"
+    }
+  },
+  {
+    "id": "cc310725c73cd114ee9a427c",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/cc310725c73cd114ee9a427c",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "1e7d1a1be6edaaf2ca3ab2610d33b20ce4f264c20d8c6f0f93a1b1179e3dfdfd",
+      "controller_daily.csv": "420f1c7c77114ddfb1e26547569763102c4422595de91508aeae54bd2fca01ce",
+      "daily_account.csv": "c83d9af2c303399e262da61cc96e401763084b6a246d07ad3d6ffccd03b8481c",
+      "metrics.json": "ace82a5067592f1e4c5f0a5df8fe04f25b22f79a5f4ce0d7aabafccae3141938",
+      "p1_diagnostics.csv": "1af3b2cbab2803bb3e2c043a1b371ddc3435b31dfc8c0401447416d220137e48",
+      "receipt.json": "4d2c1dfb89f0e3ce6950d8aa15599b29fa29f10e369feba90eac665c237f067d"
+    }
+  },
+  {
+    "id": "681ee5e421003cb907a0589c",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/681ee5e421003cb907a0589c",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "47cc2a594b9ae9a43f492cab8f52f09ee5b548ca8172539358dd1ceb9fdd2522",
+      "controller_daily.csv": "8df66e46aab613f2d0f6b49f4ab498c99cd16f92a3c98a85ce1c9edaee3dd785",
+      "daily_account.csv": "265ae48723f0adf37e6003e969a2808eae42eb1cacaf557ca5507cbfe1593932",
+      "metrics.json": "7c4922b0668c2d5e3a886297ab4105dd0dba91fc50b1cac8cce828b1900e592c",
+      "p1_diagnostics.csv": "47e73058f0bcb0528543eb6276ad2d1d6f78112f603704f8169b2acf893683eb",
+      "receipt.json": "00d7a8f97eb1feb29e1fd7dee3ad574faa9cc2861589eb25b08912029932f5ce"
+    }
+  },
+  {
+    "id": "6af31e0a812dba4df3df6622",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/6af31e0a812dba4df3df6622",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "96f69e26eef1d0834fa3e314298ce4cbdd2fe1daf8b17f444953db4264405490",
+      "controller_daily.csv": "9ab5c8f178efdbea02ea62be90826af762eaa5750df1d7bda79a9cec51939e3b",
+      "daily_account.csv": "103ce8907eebf50651a6f31fe5014585a41b15db1872a32b9a1bab5ef0c6d936",
+      "metrics.json": "a624c4f7475e6312fd7428310230d824e165acf2696e28bbdc9a21b4f81cb5da",
+      "p1_diagnostics.csv": "55ee8a77f12b534e1835bdd6a5380821124fe387a831e64c76ebd59dfff8778b",
+      "receipt.json": "772e155930ac63fa8a40e91c4d396b29ad0e3f3935d0939279cd2eba1adee9da"
+    }
+  },
+  {
+    "id": "e574661b1a583b6ca53a59b5",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/e574661b1a583b6ca53a59b5",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "b98e1bac04c8caa424c1ad885e116c2a9405e1fd770d75edd1fb3e7ec7c3df8d",
+      "controller_daily.csv": "8334263d15e811321cb0936a28ed31eeaad8d0b79441d916869801596c6cd730",
+      "daily_account.csv": "ed04e4c4a69a84531166317f1c861c0a7df45e030377bdfa99f46078d0a3370f",
+      "metrics.json": "3ecb18806d2f2b47087c0dc6d32d49a6a64a8026a3b75f7e9d9b7ec3b66008c8",
+      "p1_diagnostics.csv": "763a88b3689daffe4d735a7282c0888a681cfb91319b50b6154d3d6f66f2ae22",
+      "receipt.json": "65b4f0fdf52004679d45fb84b9320ea8a9565e7c9434bae45dfaf475dfe02c6b"
+    }
+  },
+  {
+    "id": "11e9e00e0847bba6af15466f",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/11e9e00e0847bba6af15466f",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "c0b87fbb5a51b8aaf951ac0f01602316219982e4c37e64210ac558897b707f43",
+      "controller_daily.csv": "d66eb7b4614bee8212d7df3d67e7e78a2eeb3ff1a098058779f18b3a01e9cb87",
+      "daily_account.csv": "f8addc21771b3c75ab603a13c0f6b26f7ff25c853f5fa6633b20dddf0189b14f",
+      "metrics.json": "4cba25bf5c006fb8349268d6232bd2daaa17ad0e4054f0cc3f45834779fa80a8",
+      "p1_diagnostics.csv": "2c229989d4d62d1517cdca93941d1ceebefe2149e3d7ac166bfff0449b1e68ea",
+      "receipt.json": "557aadc64e9efe47916f9add58a5e14b2db92daea4cd19fb338e998e75106c12"
+    }
+  },
+  {
+    "id": "778650e2b6db1f43bee27ec8",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/778650e2b6db1f43bee27ec8",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "cd07e7a6b90f35ed1ad5556c76e1bf2a7879a695ff47ea8b48ad63d374d9d886",
+      "controller_daily.csv": "1048fecdf0e44b65bba7d7a078361dab86dedfd060695c3f6a8c37d77bb15648",
+      "daily_account.csv": "ea56a7690e672d525d1b4c9cf9e4ddfc19de867557b93db285367d34962d8c2c",
+      "metrics.json": "58d6d9d5ec7fd7abb658eeda16fdde2d0dfdcf9b3ee28751d332a3f6f5b3f6c7",
+      "p1_diagnostics.csv": "bd40d3fb6fca95e314c081c9fda3ec58c11dfc81cccc3c15bd6e4235e00dde36",
+      "receipt.json": "3914b58b4ba9f0f9e552950f11f9a9bd40596a59a6cbd1f8499c82f067cbdc21"
+    }
+  },
+  {
+    "id": "7ef7b48c62a5e4ee50d1e45b",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/7ef7b48c62a5e4ee50d1e45b",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "19ddca9a234a6359cab11ea2f607a03387ef6b459617c1dfc22e17dbec15364f",
+      "controller_daily.csv": "20f7e77a4bab404498a7cd64d746703105379abb0a13ef3a978e3699c7a01c67",
+      "daily_account.csv": "3d3128ce3b0629ad7c2e5357767a730ed46f4d92363e099dc42c17db6a5040b4",
+      "metrics.json": "a1e48145dfb3e85ca71c7c03462c461100a81e79084a99471d15bfc50ec8a1e8",
+      "p1_diagnostics.csv": "5841bf363f5e8c939ff57541dcff34147b95201d05b99fbd29e61fd535c2ffb6",
+      "receipt.json": "b6fd3db07f1c78a3b2167ce0356d33185ddf306d2448e24100bf6c1ba1431584"
+    }
+  },
+  {
+    "id": "2987995f0926cdeb8d2bab02",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/2987995f0926cdeb8d2bab02",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "f300bf2d7cca57135d84810c700ebd9f535b9369fe51ecab2f244a36a53353f1",
+      "controller_daily.csv": "91e995e3a48a014fa5e936ee6d99aa6c9d5ca58bd9d51628f1ce2102a6341228",
+      "daily_account.csv": "65dec8e8a5ab0e6612c362a3f4bdd916f073df8cb3f4d187edab603154ebb477",
+      "metrics.json": "bd61d1acade87e88bc3ac222f1f21730391b68d69a2a9429c5448a2c093c1c40",
+      "p1_diagnostics.csv": "8bb9e5f97e8118eaff415e044f5fa0e5e5bfef2cbe7fce99bec8c3cf0a628f38",
+      "receipt.json": "2df585eef4d32b7e61b5e82e921443d0d8ef153dfe3ffe5725c6198d2f0a50df"
+    }
+  },
+  {
+    "id": "7c9dfac9a62e5625068b2efd",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/7c9dfac9a62e5625068b2efd",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "0f424e2516193395b26bcce70f64c687092dca39a227205bd87269420c3f111d",
+      "controller_daily.csv": "5f98863bc98310367c63e3453f1ac04b135cbe6aa8a9d2255b50e62f2cb728b5",
+      "daily_account.csv": "e971843e318f01ba597b5317da6c326eae8dc39b72be9fa0fe2a6f227d618316",
+      "metrics.json": "dd358699a6bad9ba2d25cac1567f61438afd886db0a2b5b52dc25bf6647426f1",
+      "p1_diagnostics.csv": "10ac6164933312f7a67e46073ee35aecacbf230ab1b4c9525392864eb517cd17",
+      "receipt.json": "f95a4c7e702b67cf7d7f5e2dd51ccfb9e2f24875b03a61b68e48afac229d27e9"
+    }
+  },
+  {
+    "id": "669d1b550c0423e6e86788d6",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/669d1b550c0423e6e86788d6",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "5a56ce683e579976295f7a3083c08f2703c1add6de5e6f580eb1591bce078d45",
+      "controller_daily.csv": "9d39f4a3a323afb517d8647699658de3c79b6794dc0c367ff707eeefc3955d97",
+      "daily_account.csv": "c6abba76f30e4cce31a56a284fae195d69eb5e43c609e24a7de395e402b8af43",
+      "metrics.json": "ed12e0606f81f08a4be00a247329a83ce0e87f10c0fdf5170486dcf2c35e3571",
+      "p1_diagnostics.csv": "34c3af50b9b4f4a4840e6d34de9bbab8e85dab2848c78c974c0dadd2baf163ee",
+      "receipt.json": "9e83616e574d2b162e5ba48a74978995f8d283d6afe9e8c12a38b051bc3114df"
+    }
+  },
+  {
+    "id": "a8d8f1de2fff86d463aaa1cc",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/a8d8f1de2fff86d463aaa1cc",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "3b46cfe110f545f01685277507b881e7d0e62c1a9bae64e60c74992dc6c5eefe",
+      "controller_daily.csv": "f0ea5aba2c9ec3187d0d692dcea9a41693afefb4c7221377554fdc819dc902a8",
+      "daily_account.csv": "7c0ef17216a69848ae9c78bad74a5721a6d607e27a33273b90798ffc1d7f893e",
+      "metrics.json": "92d2d614527e1c1e4ea1cb98641cc21510cfb919836607ae0be02126d4b93669",
+      "p1_diagnostics.csv": "d1764745c19438f68aa1b333abd4bf6bbb0ba65f6e8f20de614b3281d328d150",
+      "receipt.json": "8085af7ca0096e2eebe68e3eb55046484011769fb98439b4e3ef97b103502031"
+    }
+  },
+  {
+    "id": "40c1a62360bd3112ea7b579e",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/40c1a62360bd3112ea7b579e",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "9672cdf789cb3e84cc966e9a9f5b14a95a11c029d8108e02d4b9751ed2239fc4",
+      "controller_daily.csv": "e9a84df86503431a00b07435362586f5c3eec9f050629548575fa749499de387",
+      "daily_account.csv": "796e1a9d4c073533362ef47264e939071eaa889d725595d0bafd82f561a205e0",
+      "metrics.json": "c9d8210ec621f208ce3b9858ec605773b845a45eac870b238b0fa01af81dfe61",
+      "p1_diagnostics.csv": "44202be9686ad8f93e26d70e8cca401367ec044563b2451d0f31bec37f2fd638",
+      "receipt.json": "9b63e6ae841662e85b2074190d6dced50f77dc6db1eb19f00706be6102fd67b6"
+    }
+  },
+  {
+    "id": "2828f341bf1deeaf2a70386b",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/2828f341bf1deeaf2a70386b",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "3e13c12bbe6bbef876d11cd133e87b85d109b411aaf5673c5b38345e6bdb4d4c",
+      "controller_daily.csv": "c7ad5ff03dde06656b377603588e7fa8eb32ac35eaefd4e5c5ecc7f4502a6438",
+      "daily_account.csv": "412408274e075ecdb01114d90fe7e4b4c22bd56db64c065fcb952c567d4abe3b",
+      "metrics.json": "2aae30fd6b5a30c2593ea74d244df983783c793d964191cfe9848339b61ac897",
+      "p1_diagnostics.csv": "5cbb63a30a316e7d2af52c133947c8b26a9cee589b56dbee9a0207011c2c94f5",
+      "receipt.json": "447f1bc20a0d84b9855ff2fb7fcd742d146d5c48b5ca311e4fb134e9c14285a3"
+    }
+  },
+  {
+    "id": "32296cabda9e4ac305bb387d",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/32296cabda9e4ac305bb387d",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "f8ffeeae0607b090fedb8ee5b2ba0a16238d59c00b8f7e3608fb0401f6785404",
+      "controller_daily.csv": "17cf0a60856ff280e332d98cd03a32a73aa7130ff683c4e98e88c3fe7e536af9",
+      "daily_account.csv": "99b5d1241f183d1b7702790b0377a12b5bacde6241410cb27426724fd3550275",
+      "metrics.json": "375d79e1790478cb4859d8b944014c270dc7e6ccb9fc2cfa80f29c0497a61a5e",
+      "p1_diagnostics.csv": "c7605fad167f103807e9bcc16a895bc0957b460b5e7fd68f7637bf2f644d57c9",
+      "receipt.json": "045100226528e14e52cdad4daa42ee39da80ec95a6b5224f0534d45a4ace0671"
+    }
+  },
+  {
+    "id": "43ec5ea0353fb5b232d568f9",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/43ec5ea0353fb5b232d568f9",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "d5f6d8ed23742b3fbff9aa0c975838bf5771575676d4b4eb3c4033f144222f78",
+      "controller_daily.csv": "31f787ef5bd4f8f017766a830ba4da9cb8c432734d97d997687159c91a63bd7b",
+      "daily_account.csv": "82cf2e47c9a3b51c7293a4b1b0403ead55cd43a8ac91e3b19cb98a0aa4285a0a",
+      "metrics.json": "7804a8692f8cec7dc53c81d6797b2872ed97f1a2291e661e18da15de9a4face7",
+      "p1_diagnostics.csv": "68c955599e3842b558e123507817599e1ab14e1e4b97a68320cd0b114e90a72b",
+      "receipt.json": "f529924622f51c28e54604a39b3b970a2a06131f418d7dd6855c0b726207aa0b"
+    }
+  },
+  {
+    "id": "b2d848f62c8dbe9e94233042",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b2d848f62c8dbe9e94233042",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "fbc8a6f403e2f696231e2a3ca0b749abbf0fd587644b62487cc9a759626a29a9",
+      "controller_daily.csv": "b0b698467380feae85afe1fa16ec313699032fb7a4e2a484c892f3d23a79cdf8",
+      "daily_account.csv": "ccde889359797f8259ccfc9451147dec29520e85e9a0909deb7f14cd568c87fd",
+      "metrics.json": "42822cb11a519b5f8084d13fb78d933a875ff9767d3098669028757c36ab0865",
+      "p1_diagnostics.csv": "8120be67cabc690319736b4e0664ddd81288ebe1dfe0202ffef01a36c077f69f",
+      "receipt.json": "20c0a304acb6e09eca8ebe83337064f53f6d9758bb515308b8388f1d083e5472"
+    }
+  },
+  {
+    "id": "388f99951e3eba96946a62f0",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/388f99951e3eba96946a62f0",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "59b2d44b60dec69f6a2e6a2674f14ea11c073c530593e21219389578c6232133",
+      "controller_daily.csv": "857e234f9db4c8e1bbf0e888a56c706e387b51452c24fb2cc20b21c89a00ceb2",
+      "daily_account.csv": "2d626a0cb569689cac4fdef883291e84e7a64d5765e06e922e85721b37cf7024",
+      "metrics.json": "99c1600e2659152751af4339c1cc3ab97c8d4aa1f492bcf939afa0117781bce4",
+      "p1_diagnostics.csv": "98f59adcecc75cd5db5ba5cd3b54b0a98efb65dd2dc77072d7635fc86f5c38df",
+      "receipt.json": "986bf8f3547ff1c1333c70486b0e0cb37df114d332b118cff12c448372e34e89"
+    }
+  },
+  {
+    "id": "1a48cf471c22dcc16bee1031",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/1a48cf471c22dcc16bee1031",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "fdc6b2959ad8c045f5b645ae6a876e5b3c28e52aa42d600cc43e1c544d1d9f94",
+      "controller_daily.csv": "1a5d114e43f8d1d8ea95c57d9b52c12f664a711975d80a0301963764c5cf6413",
+      "daily_account.csv": "d874000a76576c72feca6de1fdca2d5a1b5fb7c32f85b2792b3d6a9bc431fd4f",
+      "metrics.json": "295dcb6b8696907128eaf0559010f1838d4031be4faa4d128b89b5fe7eac40c8",
+      "p1_diagnostics.csv": "46d9d07d60181edc4e225dd6c63aa1f44b95d10b9a6d4a95eb3632a28a6874e6",
+      "receipt.json": "19d64539d0dc1ac45b4d6133ce8bee84b12229c53429549264e2809aec4e767e"
+    }
+  },
+  {
+    "id": "5533bd0d01b5e1ed684f87c0",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/5533bd0d01b5e1ed684f87c0",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "dfde7529e0545f8ce70871b1086146e0f475db3a898c52d25fca51ef8f32b0c2",
+      "controller_daily.csv": "9c09d1d66c42662ad2abb94a15a89c742544af420fedea3eaa98cc2c1ddc6e43",
+      "daily_account.csv": "b2827bdaad831a106b55cc7a5546d424623fd30cd4e3de45a59fd1f111f3981a",
+      "metrics.json": "dec6c9f8e11e6a103ca9ec76fe76470df89f3791a064ef321c75212a2bf134c1",
+      "p1_diagnostics.csv": "45b23b7eabdae9d818b9db3452f3a3cbc98401a9bb06c33c334a76ccb9d6d68b",
+      "receipt.json": "3c94bc6c1b91bd561346102b30186cfde204bd95959344b0087308847daa0e38"
+    }
+  },
+  {
+    "id": "573ecdfee3edb8a885f3063f",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/573ecdfee3edb8a885f3063f",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "44226748e96daf27ed5e05ea8daa878b8c8059693666156f84b56beff936e0fa",
+      "controller_daily.csv": "97871e20359a4c39cc0a25142ceb71620545a45e2a479b56154a798ce560559a",
+      "daily_account.csv": "0338a5a1cd5e6119a5d307f98abd3199a48326fd0c76b8cb6926ce28d48ba265",
+      "metrics.json": "9ddab4b6c38f8299c1a29a80893017ce85d3d6f90a7f44c2964e68891b25053b",
+      "p1_diagnostics.csv": "e7104e74d0b0d0246576552f50bc19ccadaa217804cf7a42d2fa1212129d2e1a",
+      "receipt.json": "548adbaef093514b26b69e7a49e9740699c7d5f70eeab2347c123db9a68c4b76"
+    }
+  },
+  {
+    "id": "18c914b76163dd4939275c45",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/18c914b76163dd4939275c45",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "6e69694ba520b7d0ca5cfb293948ebc8fd4c29a83e7d2aaf9507576e7640c3e5",
+      "controller_daily.csv": "a3012dff12f425d3795b16ca7ed443362ed015c3b323c8080fb51f9102a33c81",
+      "daily_account.csv": "eab9d4efce52b28911f8f98958861d68854fe1258bb233a25eca6da8da83577a",
+      "metrics.json": "8042937509072f6a168ab34598883c32868737af76c2b8b654be876890e35d1a",
+      "p1_diagnostics.csv": "6109e22e435fe378033ce468090dd1dad345d8ed0b09d6ca2d220c33eb885806",
+      "receipt.json": "ee63c516944d85b1c9a62579906d7d868026bf28a17e47ce35a741616cb3cfe9"
+    }
+  },
+  {
+    "id": "4c2b45b9aff70d4c0f73e495",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4c2b45b9aff70d4c0f73e495",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "72438482826510c9154bba1e686f18f982e7a37f48a6e500ef6bd10e0e6704ee",
+      "controller_daily.csv": "532a24b740a745b31f573905c06197ac12c94a7189888978475637defb568f2f",
+      "daily_account.csv": "1d5d5d614bcbc55d3238771edabf1ea32d9ffd258b8605c501ec56423f7dcd18",
+      "metrics.json": "7a558506ca51a2c9ca8445e1e9d210267f7bdf1435e4a6ad8311db7f13e8671c",
+      "p1_diagnostics.csv": "a9b4bd6b463b14ceffe6a7e74b6de9cef4970c905b3ca53a45bbd7459472f713",
+      "receipt.json": "a53b2b9fc01014476f9ff9136f2e581e0b642de56bc9859ba6d023ac8b260ff0"
+    }
+  },
+  {
+    "id": "50f33335f72c2f8980805d28",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/50f33335f72c2f8980805d28",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "6049dd3c2b634e4f7b2e43c678bd2baed981cfb5a88d8b39bdbd75c5fd243cd7",
+      "controller_daily.csv": "ae3203113f398d40cb68295cccd00bc7861054fe1dd429ea534b5ecb946a4487",
+      "daily_account.csv": "f9a87021515e41c8610f0d382ad1a2cd643f274e8c571d9f4583fc9725aa9805",
+      "metrics.json": "27e36c56e06bccedcd37c4677438f176943de1250403601735532cb4c3f01282",
+      "p1_diagnostics.csv": "1745a0091d0b35e99056aeef04052e246a189415cc7fc71994636083609a8623",
+      "receipt.json": "cd5621e60f6091f2d9172e4c70249155c9a1ea22da7925ad05d30388a04646e0"
+    }
+  },
+  {
+    "id": "0ddd4fb7040ed53a409b24a1",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/0ddd4fb7040ed53a409b24a1",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "88a32b6e33eba5fc9cb1e3160a19b89a66f3ff5d356bb2078d955f704e83a2bd",
+      "controller_daily.csv": "a19253457b2488514bd90bace71d1ab5d809c0d7c0f277ecc4c5a11acae515d1",
+      "daily_account.csv": "2311657dc90190d2c8054755b0571568417bc7c4bcc9fce151c0cce6a46a3bd6",
+      "metrics.json": "46bd70a7f40afd36a9fc6fa2af5a30243251d25a97069f4990097540455bc746",
+      "p1_diagnostics.csv": "0a29122e4695badb33336f767f4bff61e25a5f02376cb5760085e305b98527a7",
+      "receipt.json": "2acc37614838d26c2d2b0bdc8da3d2b61fb67de960958c74dcd4c7445fa24a24"
+    }
+  },
+  {
+    "id": "c1280e71592b6b730fcbba88",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/c1280e71592b6b730fcbba88",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "88a47a5a4dac58cd1cf882222bbca980401b33f62cf3556227a8be8884643ef5",
+      "controller_daily.csv": "53c5973547a300a0b5f995a191610a616a8031d5ced49db2ccc375e958c33d59",
+      "daily_account.csv": "3c69c1906cf906afb63e8743e5b2e45ee1f509b8a28c71387f00f9e63f53ec5c",
+      "metrics.json": "a2c58508545aa52f138a2027ee529cc81fadd5c9f92120b727c7340ff223213d",
+      "p1_diagnostics.csv": "cfad3e82f17dd1151a0077f5eef9817db7d70b438d667a910d34438395c8f120",
+      "receipt.json": "b05e28d24c22d52e9406105bad65cfa22974c5c3c75b5474439e2408bbefb7ec"
+    }
+  },
+  {
+    "id": "79d5667a2829907dad24e69c",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/79d5667a2829907dad24e69c",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "5987548565df7c4f3646f33e97c163dc82ae50917202fe89ceb86a8e5eedfab9",
+      "controller_daily.csv": "20ebb0048df7b7d90d4716263c69384a7a734b6587162738111e0de8654c3d5c",
+      "daily_account.csv": "916e0f6aff4fa769fe47eef2e9389bb4b18401d3dbd75b7e5da4612055a61d60",
+      "metrics.json": "0d5cdf3ff56ef0a7d0f87ceedc826838e3b5cd21f19515448de469111df569d8",
+      "p1_diagnostics.csv": "771a30fb303dc558e1723e5ab131fe965033ffc186c50d7f2222f788e983db5d",
+      "receipt.json": "ff35904f76f5f579343e652cc827e4712a4645de6877f61a100f21698e823b4d"
+    }
+  },
+  {
+    "id": "036973dd3f7815918d8fe115",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/036973dd3f7815918d8fe115",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "31067e22ae3cfb1882a73a5401fc67b980bc44490fef66f8bf28bd49d6eb97aa",
+      "controller_daily.csv": "5c2a4fb8378332ce53399caa44c7d7fe6aa1b062f589653e507228b1f063ade3",
+      "daily_account.csv": "6939bb287d7a08e07905f2a5ad4c1943a3aac0c4d9702e89f6f4903a37d32fbd",
+      "metrics.json": "33730133cdd8acc886844f480c6589717410b5aafc0d2362ddb0cf2e795a6638",
+      "p1_diagnostics.csv": "563a3f3ca4b1b8e7b39097098fffb5545572be9970b4d8cbf3c5571b464e39b1",
+      "receipt.json": "6122c1178cf4dacf7dc34ce69ed3e4ae4d95e24004076951bf3c9405d09914d4"
+    }
+  },
+  {
+    "id": "c857445828fa5a01dcf9b7f9",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/c857445828fa5a01dcf9b7f9",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "57d0cbc3212790286354c90b3464f57574a4bc3e81fd062e51a8ba7232e495f5",
+      "controller_daily.csv": "0d088987794fb25ee39f289131a2c98866b785af9caac931e7b14e61e3df98a6",
+      "daily_account.csv": "8128b68ea38254495ac368f4d7963fb64aafad0ec73d772ed1f04972644905c5",
+      "metrics.json": "fbbaf8aab22c8706e70ecc1f42a04408aff299d31d3493adfab54872c559dc4a",
+      "p1_diagnostics.csv": "4eb1313537ae968e3967dd2feea0205df56836888d7785169b36c34a4232e8c9",
+      "receipt.json": "675bab23296c316df040a50e3434c9033a16d901923da7eabecfaa1edd19fe4b"
+    }
+  },
+  {
+    "id": "9be8beb96f33715b174873cb",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/9be8beb96f33715b174873cb",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "907a0b1526953bd21bf28688f65b5bd03c0508f31124d331a602d2989c819698",
+      "controller_daily.csv": "6c44b43e078a3e7d6f987e6c9e0154a56761f80ffb763da79271da5425b13e91",
+      "daily_account.csv": "60f938db23df07d417702eb86589981184812f3fad628c671abde2a92ca29bbc",
+      "metrics.json": "90efbfe7fab87a33eb761d4cd4f1cd1feb83f5bef6236abda50b8fe5a815fd9e",
+      "p1_diagnostics.csv": "8ab1a49d3d731bae6701f4e821ca684ead0ac40a081506476dd946ac8824095a",
+      "receipt.json": "d1d40cb3efdea546d377f8154023dc5a25d496480060f17ff8c8e3f4cd5555b1"
+    }
+  },
+  {
+    "id": "da485d6ef83b91601e710a8d",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/da485d6ef83b91601e710a8d",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "3c17d0752224c14fd457191c972cea3837f2f799da772d7bbbaa14cf799f3dd4",
+      "controller_daily.csv": "2bc2886ff0c9f76ebf33fe2946276610be2f92f95c8c6891ffe4ace264c32786",
+      "daily_account.csv": "7b4ba094fa395b3c998d01fc10604cc19dfabc6b2ec18656d0e124235c0b13b2",
+      "metrics.json": "0e6df9a168212091ca4e5cc6a7df7887385f5bcb619703f4bbcf9a1ad83f3510",
+      "p1_diagnostics.csv": "48ec70d19ca87004f0855e12fdc9dc7ffc1f7f14112c2327928e7d10205578c4",
+      "receipt.json": "0a949671a1633d2140a87bb6fbe699c21dc62d32c02f0f06333060f0ae8a8e96"
+    }
+  },
+  {
+    "id": "ce41f9a3be38db9bc06c5bde",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/ce41f9a3be38db9bc06c5bde",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "10fb580a7b001a425f80b595e5503602ad1287d7c89db45f1b3af2680820bb4f",
+      "controller_daily.csv": "1c0bbc92738125f427e04846e7dd51c36daeb91153105b08d55f72ecd83ea127",
+      "daily_account.csv": "05a6e22bb7d5eccae72014d7246d76f2bd758c29ded965be89fa5229362addb1",
+      "metrics.json": "8b92c996e3c911803422c5d066bb133dd0b3132fd37fc77f414c2e8cbb18e75a",
+      "p1_diagnostics.csv": "856df2d1f0ee75330d5f4ce90316ceb186ea2fc65d38df7db7156cee5caeab3b",
+      "receipt.json": "dc3beeace248c2fae630f49dfd142e11a081df7485ef57c7f22e130c43b7222e"
+    }
+  },
+  {
+    "id": "4165089e4c297b789272188c",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4165089e4c297b789272188c",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "ae3399d13264833ca040e748cef2103dc50fb266026d5ad67849d92d0ae74c6c",
+      "controller_daily.csv": "705af83213dbbe62a4bcef88501d2912b2a7569e1ba32103608ec544d85098fd",
+      "daily_account.csv": "fec9d2bc4bae3dd3cb7c75a5a545e42e35b0b6c91b61c9e17a5cd612dc2dd24f",
+      "metrics.json": "cca971b575ea75ec871efbdd8410fedd6dd8e755dbcb218c418c2df2817b2eed",
+      "p1_diagnostics.csv": "c67281438660d1ac0449515c1450e5a4ba6eed28ca3076220fad1b5a1c7b4579",
+      "receipt.json": "a2a2071f6d681d4412b87e0824b5a645501a30821a724f220f09df8c77277560"
+    }
+  },
+  {
+    "id": "de5b766c0acb25f92aee8098",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/de5b766c0acb25f92aee8098",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "b54ffea8a58133146a9195f10eca02da9bd856e1fc1119a3fff1cf4dae4e71cc",
+      "controller_daily.csv": "ea88a5685cfd28c3ed0ab43c75c85d6cc45cece851697487e41fc18ccf925acc",
+      "daily_account.csv": "1dca5d5f6aec0fc0cd629f6c2e8401272b2a147b1700c538927d6a9d26711a50",
+      "metrics.json": "2e240a9c3b2a9d36a86227b9c2486718211256809ec408ab4ce961f00fc58bab",
+      "p1_diagnostics.csv": "0de712796eb98ef5d234cf16b8ac888395bcf1350482a4fae776e7ac23c926e6",
+      "receipt.json": "8cebdf4fcd1770e4f504510b6d6d229ba6d4412094656ac94a01101061a39fc8"
+    }
+  },
+  {
+    "id": "0c5233700ad539e40bcb4f8c",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/0c5233700ad539e40bcb4f8c",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "960b3bf5ee211bdb8e018a7d188393ba90bcb8a2583a1ead1060e04b8bc3f7cd",
+      "controller_daily.csv": "f6c8283b3ad237ebf5534b2c86207f8bdfcc69e92d0b6fc0d353b22d790213d8",
+      "daily_account.csv": "c703eeb09f2ba0cb7e9ba31583499a501a1f24fb90a2682c9306d16d103211a4",
+      "metrics.json": "abdad519d709dfc4f5a534232dfecef00c7e2b5205d895cd2520e4bbcc500262",
+      "p1_diagnostics.csv": "7495cd686e2e8d98823e2cef1b617346d5063cef89dc1e8873ba202a1888038f",
+      "receipt.json": "6e07f94d06cb57f47750540990bc91c29999a7b0134bd0929deaba7eb644675e"
+    }
+  },
+  {
+    "id": "4e8a532ba005744ecb2ad956",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4e8a532ba005744ecb2ad956",
+    "funding": "preopen",
+    "full": true,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "6a2fcd874f97625240043ca058054d45d76ca5353905393b446d45e20994938b",
+      "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+      "COMPLETE.json": "c4e839dd4db3ef47a6121a207936bcd025102dcc15be732787a0e2e34536df62",
+      "controller_daily.csv": "53c5973547a300a0b5f995a191610a616a8031d5ced49db2ccc375e958c33d59",
+      "daily_account.csv": "c839e5f4fc1552697bc7fb4c5d6c829f1f042bcc50f2a9b8070e191f3a8e5539",
+      "drawdown_episodes.json": "f502f7101404df8f91232efe572a74353c1f55f66784715c38e9c35d8337a1c4",
+      "EXECUTION.json": "1b0941b81cecdff9c3b1d0f930d135494a523ad09d53a2baa77a2d12ada5c8c8",
+      "fills.csv.gz": "5139a866a62c0377a096f53b00c666c3ef71563cd52ad0200596b1f204001b88",
+      "holdings.csv.gz": "b90ed72f8cdfb6cf2edc468ee719cc965ea59a73e07d718a33c1faad1124dc0b",
+      "metrics.json": "8ef2db0a3457571bdb4c3759c06bb24a0c5e3d29b40f174c1bf1e56a86d5e9af",
+      "orders.csv.gz": "e3087fae251075eef1341763560b455137fdacfbaeb1eb0125d232cdbd54d2cb",
+      "p1_diagnostics.csv": "ebab727b6c320f4cba04c570ed94b07c02a2c0c8dbf38b1d93f3594aafdf21f7",
+      "pending_obligations.json": "eec3bb62bd56c37dbda0999b1e5cfd38698cfca55d6ed53e9bbc9f7902177585",
+      "receipt.json": "9f55a1f6412cedf8acca744b9053fb4e71a51814b3b1224790e1661950413573",
+      "risk_daily.csv": "53c5973547a300a0b5f995a191610a616a8031d5ced49db2ccc375e958c33d59",
+      "settlements.csv": "3678cbedc526a698588ba0c8bf81c4120485415336edeb57ec4b42416066c9ca",
+      "state.npz": "300231a53794ecc52ce3a6a254582fdc743d68581e57d5b89241f3f0362e7d98",
+      "stock_attribution.csv": "249cbe093dd23cbc151a875f8fbb39f931dcfb143350f115e767c485e6c12246",
+      "stock_weight_distribution.csv": "5e7a6e47a52bf25c73f6b6b3504ff492b81b22c893e982cc7ceb313ee4e060af"
+    }
+  },
+  {
+    "id": "eda34b9e1f7405af8176e750",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/eda34b9e1f7405af8176e750",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "cf9747c18ebb09def410446282c122e7b7b1c9e8a02a80099766f619d2616b28",
+      "controller_daily.csv": "53c5973547a300a0b5f995a191610a616a8031d5ced49db2ccc375e958c33d59",
+      "daily_account.csv": "b3abafe87e0578fc8fbb831e10b71f6250531c75848614cdc4994b9e3c08b35a",
+      "metrics.json": "7fbbe7eb9f1f64cf6bc93a0f6898d823640f56fd4356b58abe4d8b427589dee5",
+      "p1_diagnostics.csv": "7431e3120048209c90df7ce7db48eba55cc1ff3e6f9466b2b43fbeb382b379f5",
+      "receipt.json": "f17ff188b0b5799cc1636e9d94c2e70b42c709824027c5ce69d9884205d06484"
+    }
+  },
+  {
+    "id": "536b11868bff6446fd9ff958",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/536b11868bff6446fd9ff958",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "97add9959046fd18f53187ab0063ff2b7bd752f1caf7ddbd9b5da561367eb92f",
+      "controller_daily.csv": "53c5973547a300a0b5f995a191610a616a8031d5ced49db2ccc375e958c33d59",
+      "daily_account.csv": "bdde5aff10e491a9b1e6e7aa627a3ca8f420c8360d8c526a31ccad5cd83c3880",
+      "metrics.json": "46a077e7ba6cb464408bf5a0ecf91dd065f1bcad605747044c3ae20546a50a9f",
+      "p1_diagnostics.csv": "5c479d655a166781dfaad6fc2ede2a312064a88fd0ad1580a9e22cb7559527a3",
+      "receipt.json": "61b33e0f2ceebb505a213eca822aa69c7645d3308a83694e404c6a039ba1fb3b"
+    }
+  },
+  {
+    "id": "2f3f8c5d3b63ef6a656f1a39",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/2f3f8c5d3b63ef6a656f1a39",
+    "funding": "preopen",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "14d1dc103721589c3b245d2e31f1af536e4f78713c65a074fdce439f8d1a22aa",
+      "controller_daily.csv": "53c5973547a300a0b5f995a191610a616a8031d5ced49db2ccc375e958c33d59",
+      "daily_account.csv": "8131ae377c53b2594a017251d08a0aeaba1516ee3ec7244aa173a9dfdf58f111",
+      "metrics.json": "5905eae90f99e0373a2d1508cb7ce9e25eb37ee50fbb4aceac7c3a32fc5184c4",
+      "p1_diagnostics.csv": "2e9936e7d6004c8caa663a54a793d8dba9bf6ce4b3a4c79b8b6386f6593afe6c",
+      "receipt.json": "995af765decba6df4424fd5840c260b47aaf45cbb18d6810fddf5099df305545"
+    }
+  },
+  {
+    "id": "b13e79c8909de1fab1eef200",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b13e79c8909de1fab1eef200",
+    "funding": "preopen",
+    "full": true,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "a9d51946087b50b051184561241c9eb521f45bfb90959bde8f5c7d7f7e99c42b",
+      "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+      "COMPLETE.json": "afcd83a22111dcc4a31db1cfe09fa6902eb5f45284a62db0a90daa2b5101eda0",
+      "controller_daily.csv": "9e01a90e13151f8df905c77e06463ed299a7e7b63209147756a87b2869367db4",
+      "daily_account.csv": "d8ebaa70bed575a1aa578b2a269adabc03e4aeaf18160acd9f6cb272813f88c4",
+      "drawdown_episodes.json": "7bfeaffccc895811e88a0a8ff14c23ac5e38adc72a589151f0b3bee1889e0fec",
+      "EXECUTION.json": "0a2c1047f868094b3602bdb8156ebabce65a83b731821c6acbef5dffe373909a",
+      "fills.csv.gz": "343f94211dcbfa202cc1f2295eb29dec2ffe825337e481a8665cd9e0f38e803c",
+      "holdings.csv.gz": "7c2366df15f98560ab7d4885ba6c8e0924e8839b615a65da14ef4d7e1c37952c",
+      "metrics.json": "656c3f835f98f689412205569cb8fd8598d622811567b2a20e18fd1c5e35ede2",
+      "orders.csv.gz": "38da9581f333d5ef8c37266215e61969a726fbaf09ed73eee1cd8172e61419bd",
+      "p1_diagnostics.csv": "57c2d56ea4ecb1b55982c42aaf0721644c2a720890bb253d4b0af355d466e839",
+      "pending_obligations.json": "99d199a0a1580ed87b5d843024cd60efb2887a8795c00772797340cf3242f59f",
+      "receipt.json": "7c97bf1098e9e4cf369960fc2acde99207357d8cb62fc95e1f33bc753a6aa0a8",
+      "risk_daily.csv": "9e01a90e13151f8df905c77e06463ed299a7e7b63209147756a87b2869367db4",
+      "settlements.csv": "610b3a20f2e511813a7b7bfe0f4b3adfd5b69538bf1efae717413059556a222f",
+      "state.npz": "322b9dadb8dcbe92555153b31d78c63e380e070cd428b6698b8893951e2b9aaf",
+      "stock_attribution.csv": "0802cd029ce92cadb99d8401aff6fb2391017f2641686026450abcc5145c03f9",
+      "stock_weight_distribution.csv": "773fe9a61640651139f3312d0190dc3a8991358170d068a0bb8c8a693262de36"
+    }
+  },
+  {
+    "id": "b3898f5b7962706cfe61d0cc",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b3898f5b7962706cfe61d0cc",
+    "funding": "settled",
+    "full": true,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "b54ffea8a58133146a9195f10eca02da9bd856e1fc1119a3fff1cf4dae4e71cc",
+      "assumptions.json": "6d9766843800ba8e7109539985aeedb804aebb429c520b4c1523e3a4e2d932bf",
+      "COMPLETE.json": "9e82c6943427caf8af349f1a52f5cc9350ab07fc356acb8561ca42d3fbb0a22d",
+      "controller_daily.csv": "ea88a5685cfd28c3ed0ab43c75c85d6cc45cece851697487e41fc18ccf925acc",
+      "daily_account.csv": "1bffa230426237f6fca27afaa57716cbc4310c7cc44ead051dd08e7865eae585",
+      "drawdown_episodes.json": "c177eee96fb1c5822143d0051e91ed06d3598f228df97e0c0bba4ab555986b69",
+      "EXECUTION.json": "017d581904aea86c59d33cc79535a964de555ac6fd95be821a539f9e90569d70",
+      "fills.csv.gz": "57a04dba3dd176a3f4e2c3c8957a370cac9319d4eb5d50b07ffc5d58b6ddc19f",
+      "holdings.csv.gz": "d86aeaff5743d145f732c62ef16c463e0433811897060bc964a3fbb23fb2dc2d",
+      "metrics.json": "2e240a9c3b2a9d36a86227b9c2486718211256809ec408ab4ce961f00fc58bab",
+      "orders.csv.gz": "532cdaf7f4c9bed0f2c58fe8896a0274351e226c5e7955ac45d2f3e6daaf5d8b",
+      "p1_diagnostics.csv": "0de712796eb98ef5d234cf16b8ac888395bcf1350482a4fae776e7ac23c926e6",
+      "pending_obligations.json": "936d7f463eddea0572fccb625add422a4a9460ba08be8316eb5258c463724a45",
+      "receipt.json": "d0547e5fced97cbd177befce716f828682d60001249ba2af8aef83f58b67df28",
+      "risk_daily.csv": "ea88a5685cfd28c3ed0ab43c75c85d6cc45cece851697487e41fc18ccf925acc",
+      "settlements.csv": "399d8cc1b178c1796c765625b9683e8a94a0e8d863dd6408478ae2a94acb878c",
+      "state.npz": "d0ca6e01df869d11e0f5a45f9837f95a98dff9bc4baa2de72e49cac7c1ddbad8",
+      "stock_attribution.csv": "34569a05807f30eecd66b4c75adcece2256af08a49589e992dd0fc314bc5549d",
+      "stock_weight_distribution.csv": "93fadebae93eab67851c40f502fb4bd26514d5ae99f0b5ba9f06eff9e9412770"
+    }
+  },
+  {
+    "id": "257f76faca623781cbacbdfa",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/257f76faca623781cbacbdfa",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "27347c539f0fe6b5f7870ccc6d1c7d7ca0b0ef6d07636c16b446600d4c5410aa",
+      "controller_daily.csv": "ea88a5685cfd28c3ed0ab43c75c85d6cc45cece851697487e41fc18ccf925acc",
+      "daily_account.csv": "3c4fd8adfecbab7c9d197ea08895bf0fcb5081078d3a508728ce65b559680f4e",
+      "metrics.json": "32f9f466099db8c79d61d61ff3c5db2afa3c2622bbede50376d44b52e10ac7d1",
+      "p1_diagnostics.csv": "48a5f636cec3e618000ab1a05dc24a31209a4a3d7de41513fccbf9c09a8e3c89",
+      "receipt.json": "beb730b18f668b8e1c1adabd38a39bc4b96481943fad262089b9a76d0f1f9dc5"
+    }
+  },
+  {
+    "id": "2f0558148fe6627afc633814",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/2f0558148fe6627afc633814",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "cd0007b7b8bdd2a3ee14c257b26bf962cab1f9247d3a785a8b0a694a9949de79",
+      "controller_daily.csv": "ea88a5685cfd28c3ed0ab43c75c85d6cc45cece851697487e41fc18ccf925acc",
+      "daily_account.csv": "cee875b553dccc46ce93300be4a3cbb879966aa32e2ffca056267cb88ef63bac",
+      "metrics.json": "3cea536d0bc8d4bfcaf0e737676ec9702742b803511c8faee60c04cf4a1b1842",
+      "p1_diagnostics.csv": "0fccd2c9ed5ae296272533d009d20551f3fd447dcefe25f53ca38099c7750a62",
+      "receipt.json": "03084258b44e52f0f6666af3fcfe6fbb70777d19aca99dec7955a1d217508714"
+    }
+  },
+  {
+    "id": "4eb74b55e61fa9cc7be5c2cf",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4eb74b55e61fa9cc7be5c2cf",
+    "funding": "settled",
+    "full": false,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "0d9b3b1313489998b7f66eff372542473ce90cc4ce374fccdd0cdd79ba956161",
+      "controller_daily.csv": "ea88a5685cfd28c3ed0ab43c75c85d6cc45cece851697487e41fc18ccf925acc",
+      "daily_account.csv": "4ae08cd5e1fef19a971c14a1c298ee1e7d3ed8927297bc49fbb3d756daf89e40",
+      "metrics.json": "7c70639523ac98bec7203478d08d96ebd3626193412582cfb1c0e70d3dee9e0e",
+      "p1_diagnostics.csv": "09cdd430be0d07b97438cbad73ead9ea41196c5a57f2cbc5ea55363b41a01a03",
+      "receipt.json": "6e2942310fda9053eb56d668ef3f92318a4dd2cffe01a4be3f253e2439d18bbf"
+    }
+  },
+  {
+    "id": "3b86f5ecfbb8341df2e59cff",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/3b86f5ecfbb8341df2e59cff",
+    "funding": "settled",
+    "full": true,
+    "period": "historical",
+    "files": {
+      "annual_returns.json": "d72f78d2d9bf12528de22b601d794ecefdec5ce2493535f4ea1a0aee2edd454c",
+      "assumptions.json": "6d9766843800ba8e7109539985aeedb804aebb429c520b4c1523e3a4e2d932bf",
+      "COMPLETE.json": "48bf31e2e4ce36b489c36ce9bdaa67099da3330f680fee4764c0b0d485e3320c",
+      "controller_daily.csv": "af95021fa4051393fe63d50ef7b42090711d2f7829c58b373e3a5dc6705f8f4b",
+      "daily_account.csv": "f7132d3638bc0c8365a3d8d22b7400f80d10800d6f12b3575ac29338cd98f83e",
+      "drawdown_episodes.json": "b1b0f0f590299f34ce88d85a9d40ed03f12c37a7170dab45a8b8c3cb0d0d403e",
+      "EXECUTION.json": "00a31a996fa0c4da73453c651e43ddd4ac6b4c469d026610297a1fe1a83de962",
+      "fills.csv.gz": "bbbadf60d63eac13d4a4d5c71f169e6e92b5d66107d9c8c9354e5ec007dfec9e",
+      "holdings.csv.gz": "763661a873f8d796346049a68e7a4cc484298462e94b0e5c1623735f9c43098c",
+      "metrics.json": "341f0fc2bfd64ab4211656301b15dd433fd8eff1f6f4915685353dfc7cd47ad4",
+      "orders.csv.gz": "7e66e3af557403df6a07c25b1e90a678f2182c438ea1c5e115126142d2ea6aa8",
+      "p1_diagnostics.csv": "1abb86e7662b6989b3d946cc63c3d2d297409086b67b2580e5b1dc9ecbbfea9f",
+      "pending_obligations.json": "4159a45e44dd447d5ef5106451520991f231f8dd0018d0cfb0d290091b001094",
+      "receipt.json": "2d89e8c3b005f3462d741451b149fe92bd97d78385c893b859d1990f2e8371fc",
+      "risk_daily.csv": "af95021fa4051393fe63d50ef7b42090711d2f7829c58b373e3a5dc6705f8f4b",
+      "settlements.csv": "0959247101abcd976a909cc1742b21ac573f9db2d0c794c3da38a00240bc25b4",
+      "state.npz": "f58a170edf8bbd5bb1fee1cd5ad6e61cd9190d5222fece37bf0b6dcab2f423bf",
+      "stock_attribution.csv": "f5acf687b786e4636a80beea99f41e39181bcce74ac03082627bd5f9dd26d133",
+      "stock_weight_distribution.csv": "414ce6ed40d95999627ee60c1b94316cf170bdb4dfd176495ff40b453999692f"
+    }
+  },
+  {
+    "id": "68e27761ec936842e25f8e74",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/68e27761ec936842e25f8e74",
+    "funding": "preopen",
+    "full": true,
+    "period": "2026",
+    "files": {
+      "annual_returns.json": "609b82c2694996e0e1c53e813b08ab301f8ca620aac255e53dd0a5049da59072",
+      "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+      "COMPLETE.json": "eb8e6ae089faa274fb730e31b1f8d6cecc5de2b6cf4db854cfcb54014ddb8ca7",
+      "controller_daily.csv": "8c2d2224b89c7d12bb005641dd8a533f03607fe9a55eabc584a0ea7a24c7d778",
+      "daily_account.csv": "aaa26b7496fe4a51ecf84bcb2d4e26a4a47717f932ad2eb2c2d9820fb27a9e0f",
+      "drawdown_episodes.json": "f4642c334956e2ef84931fe8ed55692b52f09a5e2a01d85586e17b6c17d3ba83",
+      "EXECUTION.json": "73f973eb31fbb8c17bcd757f4f12440218aa877bb9a3261cb8617d0bec1c21c7",
+      "fills.csv.gz": "ce8e8c6ab377202281fba10d649e9488aa93153f68ec48ab75a7f849a160d9b9",
+      "holdings.csv.gz": "3479e9f80447c7cb8ef3ecf7006cbb8955e8b661c173e4408c82097e2cd44216",
+      "metrics.json": "94615a94b8aae15090e9a92c0db8a80fb0c6d6f7e8e47d9ac7954bb304679bdf",
+      "metrics_2026.json": "3134b2c0734dd00135601aee1af44d0301d2f9cf267bc8f5ff489f184e6d96ae",
+      "orders.csv.gz": "2b83a85bbf5beb85a4499b171bbd9ef491b89b5c4a5da8bb79677335fdd66728",
+      "p1_diagnostics.csv": "6d215fba7f48e75a5abaa09df32f4427cf06e8cd2fa1afe22242e29b49c600a1",
+      "pending_obligations.json": "0802daa973c871709da8e58bafffaa6003ab33dfb37276f0a18227a5d70be754",
+      "receipt.json": "87cbd85e01c2eaec14158fab5c98beab4114b74201f440f798bff58edf4bca5d",
+      "risk_daily.csv": "8c2d2224b89c7d12bb005641dd8a533f03607fe9a55eabc584a0ea7a24c7d778",
+      "settlements.csv": "3faa09fb4ea1d60ac8d953dad282ab70f83c5c0c3ddfcf63f8fec28669b0130b",
+      "state.npz": "2db3852e8d4aa353be1ccd5a78e76a72ea768cc0eeb34a59219ca229707b8801",
+      "stock_attribution.csv": "05d55f989c2ed85c9e1a5109e75c5d10333968257e1a2a4bd85b1ce00981d020",
+      "stock_weight_distribution.csv": "c332b230d4d42f996281ef69864d936e851d9f2cf0dfc2f95302f3bc6b69fe89"
+    }
+  },
+  {
+    "id": "ccba784bbe58c60300b68656",
+    "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/ccba784bbe58c60300b68656",
+    "funding": "settled",
+    "full": true,
+    "period": "2026",
+    "files": {
+      "annual_returns.json": "e0ff0478007b00eded1f746996d036501e48c7e0e4ed15178efba6861929f1a8",
+      "assumptions.json": "6d9766843800ba8e7109539985aeedb804aebb429c520b4c1523e3a4e2d932bf",
+      "COMPLETE.json": "6b0fd75241e364bf86780d2906de1b3ff590f03f9167d96246d935a4546b4e41",
+      "controller_daily.csv": "2ec5d81251f9d1777f01ed694997fd77b9141c5473ee05f9c9dfc62a0e1c33d0",
+      "daily_account.csv": "12e430e178c63d6acdabe65809133a7d3a7d7b459e02a8258dbef10fc45a8a76",
+      "drawdown_episodes.json": "1d98927b99c03cc2e864b6a35612cf8ce5d4085eb7da12c13fe8c4cd1fa538fb",
+      "EXECUTION.json": "8ad463cd6a735ed28298a421958f49cdd74755ced01362c8d6eb6ae3a7b2a5ca",
+      "fills.csv.gz": "cffd617f3275c0c38390183498488a66d99f7f212228175b214e47a35b702a76",
+      "holdings.csv.gz": "c98dddbd80fb7f0148ef5a30d6265a26bab9986131c133c10a272b21221c9903",
+      "metrics.json": "7298897deca3db111ff7af4551a2c97c09ed34399bf3745a9de5dd9bc51f4f5d",
+      "metrics_2026.json": "7b3e8baea2dbcbb5209668dd6c8cbcf0834c43a0159a6efbb116ad55b51ef6d0",
+      "orders.csv.gz": "8770a94eefebedca1c987f1ac94ac00139f763565167d6f8bf30e668d18729f8",
+      "p1_diagnostics.csv": "cda6b6940d22ae73863a8bd9af3444982cbc693b20e4bcfd68e6bd94cd8ea435",
+      "pending_obligations.json": "feb125abc30546d6b3eb8c59fb228c7953f8cdace4ff27ecb79bca24d45f8d33",
+      "receipt.json": "9970d7d25db385cdc97b82564b8b39da3c016a7ca0246e8ecc91254d4edd4cb2",
+      "risk_daily.csv": "2ec5d81251f9d1777f01ed694997fd77b9141c5473ee05f9c9dfc62a0e1c33d0",
+      "settlements.csv": "2144555d3008d97d04cb2e5b7ae3c97ceed92e334ff5b805c5ce089e30317e63",
+      "state.npz": "9f48ac274af946f69d1e531786257c648bfa51f46190881b28842e5bef8538f9",
+      "stock_attribution.csv": "85da0a552100c51f59eed0883240bcb9795a36fb2d1a28c19b0b66e15cef9e91",
+      "stock_weight_distribution.csv": "43a119d932eb6cc3f6901b7d5e7894eca1d73323a4becb7bae12b9374c627b59"
+    }
+  }
+]

@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| C1 P3 九年全勝下最高複利（MDD不選優） | 464.46×／227.25×，A/B同設定、各9/9；25bps仍9/9；2026僅診斷，不改Champion | [主報告](c1-p3-max-compound-annual-20261015/REPORT.md)、[TASK](c1-p3-max-compound-annual-20261015/TASK.md) |
 | C1 P2 年度勝0050下最高複利 | A九年全勝172.07×／110.40×；B385.28×／196.16×，均為有限研究候選；不改Champion | [主報告](c1-p2-annual-alpha-20261015/REPORT.md)、[TASK](c1-p2-annual-alpha-20261015/TASK.md) |
 | C1 P1 盤前買力順位與15票配置 | 已完成新候選；378.86×／164.32×，現金／追蹤子目標未改善，不改Champion；2026僅診斷 | [主報告](c1-p1-capital-order-20261015/REPORT.md)、[TASK](c1-p1-capital-order-20261015/TASK.md) |
 | 目前 C1：執行、資金活化、15／20／25／30 與局部風控 | 已完成；目前採用版本，歷史選參數、2026 已曝光診斷 | [主報告](c1_execution_activation_20261014/REPORT.md)、[逐日明細索引](LEDGER_INDEX.json) |

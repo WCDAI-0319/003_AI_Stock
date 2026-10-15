@@ -1,6 +1,6 @@
 # 目前主線
 
-2026-10-15。C1 P2年度勝0050下最高複利有限研究已完成並發布，成果SHA31e4eb7、exact-SHA CI PASS。A九年嚴格全勝：preopen172.069127倍、settled110.403608倍；無年度限制B385.276431／196.157756倍。原Champion未替換。詳[P2報告](../RESULTS/c1-p2-annual-alpha-20261015/REPORT.md)。
+2026-10-15。C1 P3有限研究完成，待核實發布。新A／B兩政策各為同一最高倍數且九年全勝：preopen464.457499倍、settled227.247265倍；MDD／集中度未作篩選或排名。原Champion未替換。詳[P3報告](../RESULTS/c1-p3-max-compound-annual-20261015/REPORT.md)，P2原結論保持。
 
 現行Champion（保持不變）：preopen287.248952倍；settled129.580633倍。局部風控參考：219.652003／108.371222倍。原始FREEZE是MODEL/c1_execution_activation_20261014/FREEZE.json；完整報告與原22帳戶重播receipt在RESULTS/c1_execution_activation_20261014。
 
@@ -8,7 +8,7 @@
 
 仍保留的研究／實盤確認問題見 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)；數值與已測原因以主報告為準。
 
-ACTIVE：無；[c1-p2-annual-alpha-20261015](../RESULTS/c1-p2-annual-alpha-20261015/TASK.md) COMPLETE，69項測試、89帳戶及package檢查PASS，成果exact-SHA CI PASS。A在25bps下不再九年全勝，原初候選族滾動也只有8/9；2026單年至10/12 A為+70.78%／+19.78%，均輸0050。未因此調參。P1成果與61項原檢查保持；固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)。
+ACTIVE：[c1-p3-max-compound-annual-20261015](../RESULTS/c1-p3-max-compound-annual-20261015/TASK.md) 交付完成，待SHA／CI核實。78新設定、76舊設定復用；5／25bps仍9/9，但單變量族滾動只有8/9，2026+70.09%／+15.09%均輸0050，未用2026調參。P1／P2與原FREEZE全部保持，固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)。
 
 前次治理完成證據保持原檔。Jev 原先缺程序環境 key；現按忽略的本機設定自動唯讀載入既有 TW_Stock/.env，無手動注入，正常入口驗收成功。新 Python 程序可重新讀取設定；桌面 App／OS 重啟及其他服務帳戶尚未實測。上游宿主派工拒絕仍未宣稱已修復。
 

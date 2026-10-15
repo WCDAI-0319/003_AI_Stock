@@ -1,0 +1,58 @@
+{
+  "status": "RESEARCH_CANDIDATES_NOT_CHAMPION",
+  "strategies": {
+    "preopen": {
+      "funding": "preopen",
+      "recipe": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.05,
+        "high": 0.75,
+        "low": 0.0,
+        "market_gate": true,
+        "long": {
+          "power": 1.25
+        }
+      },
+      "search_id": "1043b01e74b601aab8e479ca",
+      "historical_ledger": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4e8a532ba005744ecb2ad956",
+      "multiple": 464.4574985293023,
+      "wins": 9
+    },
+    "settled": {
+      "funding": "settled",
+      "recipe": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.025,
+        "high": 0.75,
+        "low": 0.0,
+        "market_gate": true,
+        "long": {
+          "power": 1.25
+        }
+      },
+      "search_id": "de5b766c0acb25f92aee8098",
+      "historical_ledger": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b3898f5b7962706cfe61d0cc",
+      "multiple": 227.2472647822937,
+      "wins": 9
+    }
+  },
+  "roles": {
+    "preopen_A": "preopen",
+    "preopen_B": "preopen",
+    "settled_A": "settled",
+    "settled_B": "settled"
+  },
+  "sources": {
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459"
+  },
+  "p1_planner_sha": "03afc758035324aa1f6381b124a3cceb294902671eccfa40ae5b8be74b2656af",
+  "p2_alpha_sha": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+  "objective": "strict annual nine wins then maximum multiple; MDD is report-only",
+  "initial_capital": 1000000,
+  "cost_bps": 10,
+  "max_actual_tickets": 15,
+  "forward_is_exposed_diagnostic": true
+}

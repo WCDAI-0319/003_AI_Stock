@@ -1,0 +1,164 @@
+{
+  "completed_at_utc": "2026-10-15T06:02:21.781833+00:00",
+  "fingerprint": {
+    "funding": "settled",
+    "recipe": {
+      "kind": "scheduled"
+    },
+    "period": "historical",
+    "bps": 10,
+    "path": "OHLC",
+    "full": true,
+    "schedule": {
+      "2017": {
+        "kind": "legacy_p2",
+        "recipe": {
+          "kind": "slow",
+          "lookback": 240,
+          "n": 6,
+          "mix": 0.35
+        }
+      },
+      "2018": {
+        "kind": "legacy_p2",
+        "recipe": {
+          "kind": "slow",
+          "lookback": 240,
+          "n": 6,
+          "mix": 0.35
+        }
+      },
+      "2019": {
+        "kind": "legacy_p2",
+        "recipe": {
+          "kind": "slow",
+          "lookback": 240,
+          "n": 6,
+          "mix": 0.35
+        }
+      },
+      "2020": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.05,
+        "high": 0.75,
+        "low": 0.0,
+        "market_gate": true
+      },
+      "2021": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.05,
+        "high": 0.5,
+        "low": 0.0,
+        "market_gate": false
+      },
+      "2022": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.05,
+        "high": 0.5,
+        "low": 0.0,
+        "market_gate": true
+      },
+      "2023": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.05,
+        "high": 0.5,
+        "low": 0.0,
+        "market_gate": true
+      },
+      "2024": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.05,
+        "high": 0.5,
+        "low": 0.0,
+        "market_gate": true
+      },
+      "2025": {
+        "kind": "dynamic",
+        "source": "core_market",
+        "threshold": -0.05,
+        "high": 0.75,
+        "low": 0.0,
+        "market_gate": true
+      }
+    },
+    "base": {
+      "cfg": {
+        "family": "mixture",
+        "mixture": "m10_20_60",
+        "lookback": 60,
+        "n": 6,
+        "period": 1,
+        "revenue": "i1_i2",
+        "trend": 60,
+        "market_trend": 60,
+        "floor": 0.95,
+        "exposure": 1.0,
+        "price_min": 5.0,
+        "liquidity_min": 20000000.0,
+        "universe": 500,
+        "weighting": "score",
+        "lifecycle": "buffer3_fixed",
+        "refill": "partial",
+        "etf_filter": "none",
+        "activity": "none",
+        "weight_power": 0.75,
+        "cash_target_buffer": 0.0,
+        "execution_buy_band": 0.985,
+        "execution_sell_band": 1.015,
+        "execution_min_error": 0.01,
+        "max_orders": 15,
+        "buy_min_error": 0.02,
+        "sell_min_error": 0.01,
+        "priority": "sell_first",
+        "allocation": "proportional",
+        "quantity_reference": "mark",
+        "cash_mode": "none",
+        "action_budget": 15,
+        "funding_mode": "contingent",
+        "intraday_assumption": "declared_sequence_touch",
+        "planned_funding": "whole_targets"
+      },
+      "funding": "settled",
+      "policy": {
+        "exit_first": true,
+        "exit_band": 0.99
+      },
+      "risk": {},
+      "bps": 10,
+      "path": "OHLC"
+    },
+    "sources": {
+      "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+      "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459"
+    },
+    "inputs": {
+      "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "p1_planner_sha": "03afc758035324aa1f6381b124a3cceb294902671eccfa40ae5b8be74b2656af",
+    "p2_alpha_sha": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+  },
+  "files": {
+    "annual_returns.json": "d72f78d2d9bf12528de22b601d794ecefdec5ce2493535f4ea1a0aee2edd454c",
+    "assumptions.json": "6d9766843800ba8e7109539985aeedb804aebb429c520b4c1523e3a4e2d932bf",
+    "daily_account.csv": "f7132d3638bc0c8365a3d8d22b7400f80d10800d6f12b3575ac29338cd98f83e",
+    "drawdown_episodes.json": "b1b0f0f590299f34ce88d85a9d40ed03f12c37a7170dab45a8b8c3cb0d0d403e",
+    "EXECUTION.json": "00a31a996fa0c4da73453c651e43ddd4ac6b4c469d026610297a1fe1a83de962",
+    "fills.csv.gz": "bbbadf60d63eac13d4a4d5c71f169e6e92b5d66107d9c8c9354e5ec007dfec9e",
+    "holdings.csv.gz": "763661a873f8d796346049a68e7a4cc484298462e94b0e5c1623735f9c43098c",
+    "metrics.json": "341f0fc2bfd64ab4211656301b15dd433fd8eff1f6f4915685353dfc7cd47ad4",
+    "orders.csv.gz": "7e66e3af557403df6a07c25b1e90a678f2182c438ea1c5e115126142d2ea6aa8",
+    "pending_obligations.json": "4159a45e44dd447d5ef5106451520991f231f8dd0018d0cfb0d290091b001094",
+    "risk_daily.csv": "af95021fa4051393fe63d50ef7b42090711d2f7829c58b373e3a5dc6705f8f4b",
+    "settlements.csv": "0959247101abcd976a909cc1742b21ac573f9db2d0c794c3da38a00240bc25b4",
+    "state.npz": "f58a170edf8bbd5bb1fee1cd5ad6e61cd9190d5222fece37bf0b6dcab2f423bf",
+    "stock_attribution.csv": "f5acf687b786e4636a80beea99f41e39181bcce74ac03082627bd5f9dd26d133",
+    "stock_weight_distribution.csv": "414ce6ed40d95999627ee60c1b94316cf170bdb4dfd176495ff40b453999692f"
+  }
+}

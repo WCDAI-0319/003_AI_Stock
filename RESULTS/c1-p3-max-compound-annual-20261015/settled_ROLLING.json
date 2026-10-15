@@ -1,0 +1,2297 @@
+{
+  "schedule": {
+    "2017": {
+      "kind": "legacy_p2",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.35
+      }
+    },
+    "2018": {
+      "kind": "legacy_p2",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.35
+      }
+    },
+    "2019": {
+      "kind": "legacy_p2",
+      "recipe": {
+        "kind": "slow",
+        "lookback": 240,
+        "n": 6,
+        "mix": 0.35
+      }
+    },
+    "2020": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.75,
+      "low": 0.0,
+      "market_gate": true
+    },
+    "2021": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.5,
+      "low": 0.0,
+      "market_gate": false
+    },
+    "2022": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.5,
+      "low": 0.0,
+      "market_gate": true
+    },
+    "2023": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.5,
+      "low": 0.0,
+      "market_gate": true
+    },
+    "2024": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.5,
+      "low": 0.0,
+      "market_gate": true
+    },
+    "2025": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.75,
+      "low": 0.0,
+      "market_gate": true
+    }
+  },
+  "proof": [
+    {
+      "year": 2020,
+      "training_end": "2019-12-31",
+      "chosen": "1a48cf471c22dcc16bee1031",
+      "scores": [
+        {
+          "id": "1c947b1a492cf41bc9ebdcac",
+          "recipe": {
+            "kind": "legacy_p2",
+            "recipe": {
+              "kind": "slow",
+              "lookback": 240,
+              "n": 6,
+              "mix": 0.35
+            }
+          },
+          "wins": 3,
+          "multiple": 2.7599045496896353
+        },
+        {
+          "id": "11bda304775f85fc7a029903",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.31
+          },
+          "wins": 3,
+          "multiple": 2.861710764495955
+        },
+        {
+          "id": "2b89e6e746524bd2117b389a",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.32
+          },
+          "wins": 3,
+          "multiple": 2.7374575517439257
+        },
+        {
+          "id": "c68d9b5c3bd849378caa32f2",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.33
+          },
+          "wins": 3,
+          "multiple": 2.7774837857630397
+        },
+        {
+          "id": "7238e8cbe784aeef86bed734",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.34
+          },
+          "wins": 3,
+          "multiple": 2.7985913342926456
+        },
+        {
+          "id": "72638cd9e345117e0765ab19",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 180
+            }
+          },
+          "wins": 3,
+          "multiple": 2.7002629889104597
+        },
+        {
+          "id": "cc310725c73cd114ee9a427c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 300
+            }
+          },
+          "wins": 3,
+          "multiple": 2.7458862389184695
+        },
+        {
+          "id": "681ee5e421003cb907a0589c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 3
+            }
+          },
+          "wins": 3,
+          "multiple": 3.0465830385526833
+        },
+        {
+          "id": "6af31e0a812dba4df3df6622",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 10
+            }
+          },
+          "wins": 3,
+          "multiple": 2.794243617756949
+        },
+        {
+          "id": "e574661b1a583b6ca53a59b5",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 20
+            }
+          },
+          "wins": 3,
+          "multiple": 2.833602730870272
+        },
+        {
+          "id": "11e9e00e0847bba6af15466f",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 4
+            }
+          },
+          "wins": 3,
+          "multiple": 2.916764856139096
+        },
+        {
+          "id": "778650e2b6db1f43bee27ec8",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 8
+            }
+          },
+          "wins": 3,
+          "multiple": 2.9834391633085753
+        },
+        {
+          "id": "7ef7b48c62a5e4ee50d1e45b",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 10
+            }
+          },
+          "wins": 3,
+          "multiple": 2.9541785018594506
+        },
+        {
+          "id": "2987995f0926cdeb8d2bab02",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 0.25
+            }
+          },
+          "wins": 3,
+          "multiple": 2.803435034620524
+        },
+        {
+          "id": "7c9dfac9a62e5625068b2efd",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 1.25
+            }
+          },
+          "wins": 3,
+          "multiple": 3.0738307481818246
+        },
+        {
+          "id": "669d1b550c0423e6e86788d6",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "weighting": "equal"
+            }
+          },
+          "wins": 3,
+          "multiple": 2.9068751703960602
+        },
+        {
+          "id": "a8d8f1de2fff86d463aaa1cc",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "dual120240"
+            }
+          },
+          "wins": 3,
+          "multiple": 3.0456623248642924
+        },
+        {
+          "id": "40c1a62360bd3112ea7b579e",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "skip20_240"
+            }
+          },
+          "wins": 3,
+          "multiple": 2.7783291654585494
+        },
+        {
+          "id": "2828f341bf1deeaf2a70386b",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.101883794157431
+        },
+        {
+          "id": "32296cabda9e4ac305bb387d",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 2.9388483822558142
+        },
+        {
+          "id": "43ec5ea0353fb5b232d568f9",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 2.8253695740976603
+        },
+        {
+          "id": "b2d848f62c8dbe9e94233042",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.2986437415617624
+        },
+        {
+          "id": "388f99951e3eba96946a62f0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.4713911522329104
+        },
+        {
+          "id": "1a48cf471c22dcc16bee1031",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.586365813401308
+        },
+        {
+          "id": "5533bd0d01b5e1ed684f87c0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.2518844451150484
+        },
+        {
+          "id": "573ecdfee3edb8a885f3063f",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.214564944552399
+        },
+        {
+          "id": "18c914b76163dd4939275c45",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.296408100791047
+        },
+        {
+          "id": "4c2b45b9aff70d4c0f73e495",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.3920898147846983
+        },
+        {
+          "id": "50f33335f72c2f8980805d28",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.1,
+            "market_gate": true
+          },
+          "wins": 3,
+          "multiple": 3.3867897957760063
+        },
+        {
+          "id": "0ddd4fb7040ed53a409b24a1",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": false
+          },
+          "wins": 3,
+          "multiple": 3.526142883435232
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "training_end": "2020-12-31",
+      "chosen": "0ddd4fb7040ed53a409b24a1",
+      "scores": [
+        {
+          "id": "1c947b1a492cf41bc9ebdcac",
+          "recipe": {
+            "kind": "legacy_p2",
+            "recipe": {
+              "kind": "slow",
+              "lookback": 240,
+              "n": 6,
+              "mix": 0.35
+            }
+          },
+          "wins": 4,
+          "multiple": 10.669232448143951
+        },
+        {
+          "id": "11bda304775f85fc7a029903",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.31
+          },
+          "wins": 4,
+          "multiple": 11.96882446526037
+        },
+        {
+          "id": "2b89e6e746524bd2117b389a",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.32
+          },
+          "wins": 4,
+          "multiple": 11.35723426008518
+        },
+        {
+          "id": "c68d9b5c3bd849378caa32f2",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.33
+          },
+          "wins": 4,
+          "multiple": 11.267643658651352
+        },
+        {
+          "id": "7238e8cbe784aeef86bed734",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.34
+          },
+          "wins": 4,
+          "multiple": 11.278619524534838
+        },
+        {
+          "id": "72638cd9e345117e0765ab19",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 180
+            }
+          },
+          "wins": 4,
+          "multiple": 10.511154537967064
+        },
+        {
+          "id": "cc310725c73cd114ee9a427c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 300
+            }
+          },
+          "wins": 4,
+          "multiple": 10.068884651418529
+        },
+        {
+          "id": "681ee5e421003cb907a0589c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 3
+            }
+          },
+          "wins": 4,
+          "multiple": 12.293798226368901
+        },
+        {
+          "id": "6af31e0a812dba4df3df6622",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 10
+            }
+          },
+          "wins": 4,
+          "multiple": 10.992876936297723
+        },
+        {
+          "id": "e574661b1a583b6ca53a59b5",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 20
+            }
+          },
+          "wins": 4,
+          "multiple": 11.558374391142298
+        },
+        {
+          "id": "11e9e00e0847bba6af15466f",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 4
+            }
+          },
+          "wins": 4,
+          "multiple": 11.819359787820693
+        },
+        {
+          "id": "778650e2b6db1f43bee27ec8",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 8
+            }
+          },
+          "wins": 4,
+          "multiple": 12.004709402470688
+        },
+        {
+          "id": "7ef7b48c62a5e4ee50d1e45b",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 10
+            }
+          },
+          "wins": 4,
+          "multiple": 11.570200681001587
+        },
+        {
+          "id": "2987995f0926cdeb8d2bab02",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 0.25
+            }
+          },
+          "wins": 4,
+          "multiple": 9.841072353387718
+        },
+        {
+          "id": "7c9dfac9a62e5625068b2efd",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 1.25
+            }
+          },
+          "wins": 4,
+          "multiple": 12.904586857631221
+        },
+        {
+          "id": "669d1b550c0423e6e86788d6",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "weighting": "equal"
+            }
+          },
+          "wins": 4,
+          "multiple": 10.456776433339796
+        },
+        {
+          "id": "a8d8f1de2fff86d463aaa1cc",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "dual120240"
+            }
+          },
+          "wins": 4,
+          "multiple": 12.535804237552655
+        },
+        {
+          "id": "40c1a62360bd3112ea7b579e",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "skip20_240"
+            }
+          },
+          "wins": 4,
+          "multiple": 9.94746973758581
+        },
+        {
+          "id": "2828f341bf1deeaf2a70386b",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 14.226950165427267
+        },
+        {
+          "id": "32296cabda9e4ac305bb387d",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 13.50205920085943
+        },
+        {
+          "id": "43ec5ea0353fb5b232d568f9",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 12.447296490913855
+        },
+        {
+          "id": "b2d848f62c8dbe9e94233042",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 15.16420753119996
+        },
+        {
+          "id": "388f99951e3eba96946a62f0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 16.11929231758232
+        },
+        {
+          "id": "1a48cf471c22dcc16bee1031",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 16.307713043104105
+        },
+        {
+          "id": "5533bd0d01b5e1ed684f87c0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 13.972234681161934
+        },
+        {
+          "id": "573ecdfee3edb8a885f3063f",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 13.30427432530739
+        },
+        {
+          "id": "18c914b76163dd4939275c45",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 14.008509523045081
+        },
+        {
+          "id": "4c2b45b9aff70d4c0f73e495",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 13.971974710045902
+        },
+        {
+          "id": "50f33335f72c2f8980805d28",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.1,
+            "market_gate": true
+          },
+          "wins": 4,
+          "multiple": 15.128682230341528
+        },
+        {
+          "id": "0ddd4fb7040ed53a409b24a1",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": false
+          },
+          "wins": 4,
+          "multiple": 16.43686223759668
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "training_end": "2021-12-31",
+      "chosen": "388f99951e3eba96946a62f0",
+      "scores": [
+        {
+          "id": "1c947b1a492cf41bc9ebdcac",
+          "recipe": {
+            "kind": "legacy_p2",
+            "recipe": {
+              "kind": "slow",
+              "lookback": 240,
+              "n": 6,
+              "mix": 0.35
+            }
+          },
+          "wins": 5,
+          "multiple": 31.0946435892565
+        },
+        {
+          "id": "11bda304775f85fc7a029903",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.31
+          },
+          "wins": 5,
+          "multiple": 35.185444067506424
+        },
+        {
+          "id": "2b89e6e746524bd2117b389a",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.32
+          },
+          "wins": 5,
+          "multiple": 33.48232676188722
+        },
+        {
+          "id": "c68d9b5c3bd849378caa32f2",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.33
+          },
+          "wins": 5,
+          "multiple": 32.8102308098831
+        },
+        {
+          "id": "7238e8cbe784aeef86bed734",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.34
+          },
+          "wins": 5,
+          "multiple": 31.75627555649893
+        },
+        {
+          "id": "72638cd9e345117e0765ab19",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 180
+            }
+          },
+          "wins": 5,
+          "multiple": 32.9720315912062
+        },
+        {
+          "id": "cc310725c73cd114ee9a427c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 300
+            }
+          },
+          "wins": 5,
+          "multiple": 26.925483476561237
+        },
+        {
+          "id": "681ee5e421003cb907a0589c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 3
+            }
+          },
+          "wins": 5,
+          "multiple": 36.344065373040294
+        },
+        {
+          "id": "6af31e0a812dba4df3df6622",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 10
+            }
+          },
+          "wins": 5,
+          "multiple": 33.60577657322542
+        },
+        {
+          "id": "e574661b1a583b6ca53a59b5",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 20
+            }
+          },
+          "wins": 5,
+          "multiple": 33.5176605263879
+        },
+        {
+          "id": "11e9e00e0847bba6af15466f",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 4
+            }
+          },
+          "wins": 5,
+          "multiple": 30.83221015622129
+        },
+        {
+          "id": "778650e2b6db1f43bee27ec8",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 8
+            }
+          },
+          "wins": 5,
+          "multiple": 34.72873325851823
+        },
+        {
+          "id": "7ef7b48c62a5e4ee50d1e45b",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 10
+            }
+          },
+          "wins": 5,
+          "multiple": 34.80915900626761
+        },
+        {
+          "id": "2987995f0926cdeb8d2bab02",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 0.25
+            }
+          },
+          "wins": 5,
+          "multiple": 30.16289341593806
+        },
+        {
+          "id": "7c9dfac9a62e5625068b2efd",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 1.25
+            }
+          },
+          "wins": 5,
+          "multiple": 35.40827607310387
+        },
+        {
+          "id": "669d1b550c0423e6e86788d6",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "weighting": "equal"
+            }
+          },
+          "wins": 5,
+          "multiple": 32.85488880601679
+        },
+        {
+          "id": "a8d8f1de2fff86d463aaa1cc",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "dual120240"
+            }
+          },
+          "wins": 5,
+          "multiple": 37.1487191784153
+        },
+        {
+          "id": "40c1a62360bd3112ea7b579e",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "skip20_240"
+            }
+          },
+          "wins": 5,
+          "multiple": 29.081735690891183
+        },
+        {
+          "id": "2828f341bf1deeaf2a70386b",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 47.48098135659186
+        },
+        {
+          "id": "32296cabda9e4ac305bb387d",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 44.13955697716972
+        },
+        {
+          "id": "43ec5ea0353fb5b232d568f9",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 37.37416992996501
+        },
+        {
+          "id": "b2d848f62c8dbe9e94233042",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 49.91787678362186
+        },
+        {
+          "id": "388f99951e3eba96946a62f0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 50.443845981388996
+        },
+        {
+          "id": "1a48cf471c22dcc16bee1031",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 47.552648217416866
+        },
+        {
+          "id": "5533bd0d01b5e1ed684f87c0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 43.3696551158956
+        },
+        {
+          "id": "573ecdfee3edb8a885f3063f",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 39.124314062170775
+        },
+        {
+          "id": "18c914b76163dd4939275c45",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 44.3066830485674
+        },
+        {
+          "id": "4c2b45b9aff70d4c0f73e495",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 42.35552469108439
+        },
+        {
+          "id": "50f33335f72c2f8980805d28",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.1,
+            "market_gate": true
+          },
+          "wins": 5,
+          "multiple": 47.48785969046066
+        },
+        {
+          "id": "0ddd4fb7040ed53a409b24a1",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": false
+          },
+          "wins": 5,
+          "multiple": 49.727633531929456
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "training_end": "2022-12-31",
+      "chosen": "388f99951e3eba96946a62f0",
+      "scores": [
+        {
+          "id": "1c947b1a492cf41bc9ebdcac",
+          "recipe": {
+            "kind": "legacy_p2",
+            "recipe": {
+              "kind": "slow",
+              "lookback": 240,
+              "n": 6,
+              "mix": 0.35
+            }
+          },
+          "wins": 6,
+          "multiple": 30.727762072099207
+        },
+        {
+          "id": "11bda304775f85fc7a029903",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.31
+          },
+          "wins": 6,
+          "multiple": 35.03301941502559
+        },
+        {
+          "id": "2b89e6e746524bd2117b389a",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.32
+          },
+          "wins": 6,
+          "multiple": 33.97205152009542
+        },
+        {
+          "id": "c68d9b5c3bd849378caa32f2",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.33
+          },
+          "wins": 6,
+          "multiple": 32.87449541941553
+        },
+        {
+          "id": "7238e8cbe784aeef86bed734",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.34
+          },
+          "wins": 6,
+          "multiple": 31.675264091463163
+        },
+        {
+          "id": "72638cd9e345117e0765ab19",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 180
+            }
+          },
+          "wins": 6,
+          "multiple": 32.019676520255935
+        },
+        {
+          "id": "cc310725c73cd114ee9a427c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 300
+            }
+          },
+          "wins": 6,
+          "multiple": 29.80409914083952
+        },
+        {
+          "id": "681ee5e421003cb907a0589c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 3
+            }
+          },
+          "wins": 6,
+          "multiple": 34.484133848999164
+        },
+        {
+          "id": "6af31e0a812dba4df3df6622",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 10
+            }
+          },
+          "wins": 6,
+          "multiple": 34.22340675872103
+        },
+        {
+          "id": "e574661b1a583b6ca53a59b5",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 20
+            }
+          },
+          "wins": 6,
+          "multiple": 34.08396498178865
+        },
+        {
+          "id": "11e9e00e0847bba6af15466f",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 4
+            }
+          },
+          "wins": 6,
+          "multiple": 31.890223603383053
+        },
+        {
+          "id": "778650e2b6db1f43bee27ec8",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 8
+            }
+          },
+          "wins": 6,
+          "multiple": 32.28997068329417
+        },
+        {
+          "id": "7ef7b48c62a5e4ee50d1e45b",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 10
+            }
+          },
+          "wins": 6,
+          "multiple": 33.29527593639167
+        },
+        {
+          "id": "2987995f0926cdeb8d2bab02",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 0.25
+            }
+          },
+          "wins": 6,
+          "multiple": 28.29296611930848
+        },
+        {
+          "id": "7c9dfac9a62e5625068b2efd",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 1.25
+            }
+          },
+          "wins": 6,
+          "multiple": 35.78035766488423
+        },
+        {
+          "id": "669d1b550c0423e6e86788d6",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "weighting": "equal"
+            }
+          },
+          "wins": 6,
+          "multiple": 30.791330982727274
+        },
+        {
+          "id": "a8d8f1de2fff86d463aaa1cc",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "dual120240"
+            }
+          },
+          "wins": 6,
+          "multiple": 36.27953314663155
+        },
+        {
+          "id": "40c1a62360bd3112ea7b579e",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "skip20_240"
+            }
+          },
+          "wins": 6,
+          "multiple": 28.897706732853173
+        },
+        {
+          "id": "2828f341bf1deeaf2a70386b",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 46.79892272823256
+        },
+        {
+          "id": "32296cabda9e4ac305bb387d",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 44.0849241669876
+        },
+        {
+          "id": "43ec5ea0353fb5b232d568f9",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 38.139202620916954
+        },
+        {
+          "id": "b2d848f62c8dbe9e94233042",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 49.233482430104786
+        },
+        {
+          "id": "388f99951e3eba96946a62f0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 50.40089765591845
+        },
+        {
+          "id": "1a48cf471c22dcc16bee1031",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 48.34969690154006
+        },
+        {
+          "id": "5533bd0d01b5e1ed684f87c0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 40.886049771341064
+        },
+        {
+          "id": "573ecdfee3edb8a885f3063f",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 37.040578317178465
+        },
+        {
+          "id": "18c914b76163dd4939275c45",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 42.27028369971503
+        },
+        {
+          "id": "4c2b45b9aff70d4c0f73e495",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 40.31284672958475
+        },
+        {
+          "id": "50f33335f72c2f8980805d28",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.1,
+            "market_gate": true
+          },
+          "wins": 6,
+          "multiple": 48.79365310335209
+        },
+        {
+          "id": "0ddd4fb7040ed53a409b24a1",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": false
+          },
+          "wins": 6,
+          "multiple": 44.931119187467864
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "training_end": "2023-12-31",
+      "chosen": "388f99951e3eba96946a62f0",
+      "scores": [
+        {
+          "id": "1c947b1a492cf41bc9ebdcac",
+          "recipe": {
+            "kind": "legacy_p2",
+            "recipe": {
+              "kind": "slow",
+              "lookback": 240,
+              "n": 6,
+              "mix": 0.35
+            }
+          },
+          "wins": 7,
+          "multiple": 40.78836926394474
+        },
+        {
+          "id": "11bda304775f85fc7a029903",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.31
+          },
+          "wins": 7,
+          "multiple": 46.11270530960522
+        },
+        {
+          "id": "2b89e6e746524bd2117b389a",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.32
+          },
+          "wins": 7,
+          "multiple": 44.6872571240418
+        },
+        {
+          "id": "c68d9b5c3bd849378caa32f2",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.33
+          },
+          "wins": 7,
+          "multiple": 43.79548331655875
+        },
+        {
+          "id": "7238e8cbe784aeef86bed734",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.34
+          },
+          "wins": 7,
+          "multiple": 41.88240466604401
+        },
+        {
+          "id": "72638cd9e345117e0765ab19",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 180
+            }
+          },
+          "wins": 6,
+          "multiple": 38.2762997695529
+        },
+        {
+          "id": "cc310725c73cd114ee9a427c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 300
+            }
+          },
+          "wins": 6,
+          "multiple": 35.451034095564374
+        },
+        {
+          "id": "681ee5e421003cb907a0589c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 3
+            }
+          },
+          "wins": 6,
+          "multiple": 41.549564718792865
+        },
+        {
+          "id": "6af31e0a812dba4df3df6622",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 10
+            }
+          },
+          "wins": 7,
+          "multiple": 43.704223420326954
+        },
+        {
+          "id": "e574661b1a583b6ca53a59b5",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 20
+            }
+          },
+          "wins": 6,
+          "multiple": 39.684295293097165
+        },
+        {
+          "id": "11e9e00e0847bba6af15466f",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 4
+            }
+          },
+          "wins": 7,
+          "multiple": 42.167128391092625
+        },
+        {
+          "id": "778650e2b6db1f43bee27ec8",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 8
+            }
+          },
+          "wins": 7,
+          "multiple": 41.72227391396815
+        },
+        {
+          "id": "7ef7b48c62a5e4ee50d1e45b",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 10
+            }
+          },
+          "wins": 6,
+          "multiple": 40.70709271589489
+        },
+        {
+          "id": "2987995f0926cdeb8d2bab02",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 0.25
+            }
+          },
+          "wins": 7,
+          "multiple": 37.058820977697636
+        },
+        {
+          "id": "7c9dfac9a62e5625068b2efd",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 1.25
+            }
+          },
+          "wins": 7,
+          "multiple": 46.79202227337183
+        },
+        {
+          "id": "669d1b550c0423e6e86788d6",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "weighting": "equal"
+            }
+          },
+          "wins": 7,
+          "multiple": 40.85014961725536
+        },
+        {
+          "id": "a8d8f1de2fff86d463aaa1cc",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "dual120240"
+            }
+          },
+          "wins": 6,
+          "multiple": 45.099774428627065
+        },
+        {
+          "id": "40c1a62360bd3112ea7b579e",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "skip20_240"
+            }
+          },
+          "wins": 7,
+          "multiple": 38.76246749111923
+        },
+        {
+          "id": "2828f341bf1deeaf2a70386b",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 64.9909430076325
+        },
+        {
+          "id": "32296cabda9e4ac305bb387d",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 64.31487926135743
+        },
+        {
+          "id": "43ec5ea0353fb5b232d568f9",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 56.83209602830706
+        },
+        {
+          "id": "b2d848f62c8dbe9e94233042",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 68.55980505779398
+        },
+        {
+          "id": "388f99951e3eba96946a62f0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 73.72538072144138
+        },
+        {
+          "id": "1a48cf471c22dcc16bee1031",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 72.93158720024702
+        },
+        {
+          "id": "5533bd0d01b5e1ed684f87c0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 57.74377085582052
+        },
+        {
+          "id": "573ecdfee3edb8a885f3063f",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 54.48716779716298
+        },
+        {
+          "id": "18c914b76163dd4939275c45",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 58.997688391344894
+        },
+        {
+          "id": "4c2b45b9aff70d4c0f73e495",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 56.94768491868938
+        },
+        {
+          "id": "50f33335f72c2f8980805d28",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.1,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 65.81459810552765
+        },
+        {
+          "id": "0ddd4fb7040ed53a409b24a1",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": false
+          },
+          "wins": 7,
+          "multiple": 65.7281822625128
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "training_end": "2024-12-31",
+      "chosen": "1a48cf471c22dcc16bee1031",
+      "scores": [
+        {
+          "id": "1c947b1a492cf41bc9ebdcac",
+          "recipe": {
+            "kind": "legacy_p2",
+            "recipe": {
+              "kind": "slow",
+              "lookback": 240,
+              "n": 6,
+              "mix": 0.35
+            }
+          },
+          "wins": 8,
+          "multiple": 63.57322801568331
+        },
+        {
+          "id": "11bda304775f85fc7a029903",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.31
+          },
+          "wins": 8,
+          "multiple": 69.87787824097614
+        },
+        {
+          "id": "2b89e6e746524bd2117b389a",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.32
+          },
+          "wins": 8,
+          "multiple": 68.7103587531164
+        },
+        {
+          "id": "c68d9b5c3bd849378caa32f2",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.33
+          },
+          "wins": 8,
+          "multiple": 67.01178109162815
+        },
+        {
+          "id": "7238e8cbe784aeef86bed734",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.34
+          },
+          "wins": 8,
+          "multiple": 64.51950371821555
+        },
+        {
+          "id": "72638cd9e345117e0765ab19",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 180
+            }
+          },
+          "wins": 6,
+          "multiple": 42.1272458978697
+        },
+        {
+          "id": "cc310725c73cd114ee9a427c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "lookback": 300
+            }
+          },
+          "wins": 6,
+          "multiple": 51.32127460847936
+        },
+        {
+          "id": "681ee5e421003cb907a0589c",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 3
+            }
+          },
+          "wins": 7,
+          "multiple": 67.11220895739962
+        },
+        {
+          "id": "6af31e0a812dba4df3df6622",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 10
+            }
+          },
+          "wins": 8,
+          "multiple": 67.22880740748947
+        },
+        {
+          "id": "e574661b1a583b6ca53a59b5",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "cadence": 20
+            }
+          },
+          "wins": 6,
+          "multiple": 58.12535850467758
+        },
+        {
+          "id": "11e9e00e0847bba6af15466f",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 4
+            }
+          },
+          "wins": 8,
+          "multiple": 70.59670477362698
+        },
+        {
+          "id": "778650e2b6db1f43bee27ec8",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 8
+            }
+          },
+          "wins": 8,
+          "multiple": 63.88619430242685
+        },
+        {
+          "id": "7ef7b48c62a5e4ee50d1e45b",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "n": 10
+            }
+          },
+          "wins": 6,
+          "multiple": 60.156840424487655
+        },
+        {
+          "id": "2987995f0926cdeb8d2bab02",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 0.25
+            }
+          },
+          "wins": 7,
+          "multiple": 47.542743421048314
+        },
+        {
+          "id": "7c9dfac9a62e5625068b2efd",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "power": 1.25
+            }
+          },
+          "wins": 8,
+          "multiple": 81.22113900226503
+        },
+        {
+          "id": "669d1b550c0423e6e86788d6",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "weighting": "equal"
+            }
+          },
+          "wins": 7,
+          "multiple": 50.17075187464679
+        },
+        {
+          "id": "a8d8f1de2fff86d463aaa1cc",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "dual120240"
+            }
+          },
+          "wins": 6,
+          "multiple": 57.726081796784506
+        },
+        {
+          "id": "40c1a62360bd3112ea7b579e",
+          "recipe": {
+            "kind": "fixed",
+            "mix": 0.35,
+            "long": {
+              "score": "skip20_240"
+            }
+          },
+          "wins": 7,
+          "multiple": 54.17275589853126
+        },
+        {
+          "id": "2828f341bf1deeaf2a70386b",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 84.59238021653971
+        },
+        {
+          "id": "32296cabda9e4ac305bb387d",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 92.34528816488171
+        },
+        {
+          "id": "43ec5ea0353fb5b232d568f9",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": 0.0,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 8,
+          "multiple": 103.11940043810637
+        },
+        {
+          "id": "b2d848f62c8dbe9e94233042",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 85.44949561206509
+        },
+        {
+          "id": "388f99951e3eba96946a62f0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 102.75462918221376
+        },
+        {
+          "id": "1a48cf471c22dcc16bee1031",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.75,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 8,
+          "multiple": 122.03848282378101
+        },
+        {
+          "id": "5533bd0d01b5e1ed684f87c0",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 73.18942184943418
+        },
+        {
+          "id": "573ecdfee3edb8a885f3063f",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.0,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 8,
+          "multiple": 81.39015377176479
+        },
+        {
+          "id": "18c914b76163dd4939275c45",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.3,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 76.1352900362014
+        },
+        {
+          "id": "4c2b45b9aff70d4c0f73e495",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "slow_core",
+            "threshold": 0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": true
+          },
+          "wins": 8,
+          "multiple": 85.90802430084567
+        },
+        {
+          "id": "50f33335f72c2f8980805d28",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.1,
+            "market_gate": true
+          },
+          "wins": 7,
+          "multiple": 96.75079106279233
+        },
+        {
+          "id": "0ddd4fb7040ed53a409b24a1",
+          "recipe": {
+            "kind": "dynamic",
+            "source": "core_market",
+            "threshold": -0.05,
+            "high": 0.5,
+            "low": 0.0,
+            "market_gate": false
+          },
+          "wins": 7,
+          "multiple": 92.28165372672478
+        }
+      ]
+    }
+  ],
+  "excludes_adaptive_combinations_and_local": true,
+  "no_MDD_selection": true
+}

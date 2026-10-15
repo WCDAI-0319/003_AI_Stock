@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "new_wallets": 90,
+  "full_wallets": 6,
+  "compact_wallets": 84,
+  "daily_rows": 193444,
+  "simulations_run": 0,
+  "checks": [
+    "sources and immutable P1/P2 identity",
+    "prior-close orders",
+    "15 actual tickets",
+    "confirmed cash reservations",
+    "NAV bank gross pending cash holdings",
+    "stock attribution",
+    "actual concentration",
+    "annual compounding",
+    "all nine feasibility then MAX multiple only; no MDD or margin rank",
+    "past-only single-family continuous rolling"
+  ],
+  "cli_exact_reuse": "preopen historical10bps full reused 4e8a532ba005744ecb2ad956, no simulation",
+  "historical_selection_local_sha256": "5481e42c855ef751a4cbf194f554a6ed0e50ee810dabe4abff22bd1c1b05872d",
+  "entry_sha256": "df7d414d07201937b6e64855a966c380635e10f2cbefc011db397bcb42bfe0e9",
+  "test_count": 75,
+  "package_pass": true,
+  "originals_checked": false
+}
