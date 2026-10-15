@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "wallets": 24,
+  "full_wallets": 6,
+  "compact_wallets": 18,
+  "daily_rows": 48640,
+  "checks": [
+    "source and exported bytes",
+    "actual tickets",
+    "prior signal date",
+    "preopen confirmed reservation",
+    "nonnegative projected settlements",
+    "NAV holdings cash reconciliation",
+    "stock attribution",
+    "settled bank and pending gross flows",
+    "annual compounded identity",
+    "rolling predeclared-universe equivalence and unchanged first3years"
+  ],
+  "simulations_run": 0,
+  "cli_replay": {
+    "strategy": "preopen",
+    "period": "historical",
+    "daily_nav_and_cash_exact_match": true,
+    "asset_multiple": 378.8623984086919
+  },
+  "fixed_selection_before_forward": true,
+  "source_manifest_sha256": "6ffdd9c1ebf169a6204d4c67e33b34f2d6a3764c214832af9f3e65b13f03201f"
+}

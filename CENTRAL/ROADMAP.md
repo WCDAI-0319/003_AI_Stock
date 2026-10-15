@@ -7,7 +7,8 @@
 | C1 共同帳務修正、訂單上限／資金活化／局部風控研究 | 已完成 | [研究索引](../RESULTS/RESEARCH_INDEX.md)，精確設定直接復用 |
 | 003 程式、資料與結果移存 | 已完成 | [搬遷紀錄](../HISTORY/repository_setup_20261014/STRUCTURE.md) |
 | 文件合併、精簡派工、AI／Skill／Jev routing | 已完成 | [唯一任務](../RESULTS/project_structure_20261014/TASK.md)，43 項合成檢查與獨立審查通過 |
-| C1 後續改善 | 尚未啟動 | 從 [OPEN_PROBLEMS](OPEN_PROBLEMS.md) 選有新差異的假說，保持共同帳戶比較 |
+| C1 P1 盤前預留／順位／15票配置 | 已完成 | [報告](../RESULTS/c1-p1-capital-order-20261015/REPORT.md)；歷史新高候選378.86×／164.32×，現金／追蹤未解決，不改Champion |
+| C1 後續改善 | 待後續指示 | P1集中度／回撤取捨；維持既有 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)，不為2026追參數 |
 | C2／C3 | 暫緩 | 當前優先 C1；不為此重跑舊研究 |
 
 下一輪若獲指示，先復用資料／已完成設定，再測實際新差異。優先評估預留買力、集中度與少量中長周期訊號的投報取捨；不因文件整理自動啟動研究。

@@ -1,0 +1,100 @@
+{
+  "schedule": {
+    "2017": "",
+    "2018": "",
+    "2019": "",
+    "2020": "ranked_cash",
+    "2021": "ranked_cash",
+    "2022": "ranked_cash",
+    "2023": "ranked_cash",
+    "2024": "ranked_cash",
+    "2025": "ranked_cash"
+  },
+  "evidence": [
+    {
+      "year": 2020,
+      "training_end": "2019-12-31",
+      "scores": {
+        "": 3.067152470045093,
+        "ranked_cash": 3.369690963585535,
+        "backfill": 3.072819820429245,
+        "ticket_value": 3.0933632743099753,
+        "board_only": 2.907797516662432,
+        "aged_exit": 3.067152470045093,
+        "ranked_cash+ticket_value": 3.3122803591925707
+      },
+      "winner": "ranked_cash"
+    },
+    {
+      "year": 2021,
+      "training_end": "2020-12-31",
+      "scores": {
+        "": 14.09834354263635,
+        "ranked_cash": 16.168850992791917,
+        "backfill": 14.091141971559097,
+        "ticket_value": 14.24443555941267,
+        "board_only": 13.175997070538923,
+        "aged_exit": 14.09834354263635,
+        "ranked_cash+ticket_value": 16.102305452136804
+      },
+      "winner": "ranked_cash"
+    },
+    {
+      "year": 2022,
+      "training_end": "2021-12-31",
+      "scores": {
+        "": 46.251570699350935,
+        "ranked_cash": 53.45460015619327,
+        "backfill": 46.02594244064902,
+        "ticket_value": 46.754421880726426,
+        "board_only": 42.94925188943223,
+        "aged_exit": 46.251570699350935,
+        "ranked_cash+ticket_value": 53.24993338025755
+      },
+      "winner": "ranked_cash"
+    },
+    {
+      "year": 2023,
+      "training_end": "2022-12-31",
+      "scores": {
+        "": 47.92969248506649,
+        "ranked_cash": 52.30151004533726,
+        "backfill": 47.78236176275532,
+        "ticket_value": 48.82728059052915,
+        "board_only": 45.11078966646108,
+        "aged_exit": 47.92969248506649,
+        "ranked_cash+ticket_value": 52.096402574758386
+      },
+      "winner": "ranked_cash"
+    },
+    {
+      "year": 2024,
+      "training_end": "2023-12-31",
+      "scores": {
+        "": 58.07353401509936,
+        "ranked_cash": 68.1720934414711,
+        "backfill": 57.882858327251824,
+        "ticket_value": 61.1060911471688,
+        "board_only": 54.23826057981682,
+        "aged_exit": 58.07353401509936,
+        "ranked_cash+ticket_value": 67.91053653492
+      },
+      "winner": "ranked_cash"
+    },
+    {
+      "year": 2025,
+      "training_end": "2024-12-31",
+      "scores": {
+        "": 67.76067387920523,
+        "ranked_cash": 81.49906385456241,
+        "backfill": 68.2381797187983,
+        "ticket_value": 71.41468261318154,
+        "board_only": 62.76661786069841,
+        "aged_exit": 67.76067387920523,
+        "ranked_cash+ticket_value": 81.14630809508252
+      },
+      "winner": "ranked_cash"
+    }
+  ],
+  "limitation": "stock core and original baseline selected using full history; only new execution selection is causal"
+}

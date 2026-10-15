@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| C1 P1 盤前買力順位與15票配置 | 已完成新候選；378.86×／164.32×，現金／追蹤子目標未改善，不改Champion；2026僅診斷 | [主報告](c1-p1-capital-order-20261015/REPORT.md)、[TASK](c1-p1-capital-order-20261015/TASK.md) |
 | 目前 C1：執行、資金活化、15／20／25／30 與局部風控 | 已完成；目前採用版本，歷史選參數、2026 已曝光診斷 | [主報告](c1_execution_activation_20261014/REPORT.md)、[逐日明細索引](LEDGER_INDEX.json) |
 | 初始三候選 | 舊研究，當前僅 C1；不能直接當目前版本 | [原封存報告](../HISTORY/research_snapshots/initial_three_candidates/REPORT.md) |
 | C1 訂單上限初次比較 | 舊搜尋；實際限制／資金口徑須看原文 | [原封存報告](../HISTORY/research_snapshots/c1_action_limits/REPORT.md) |
