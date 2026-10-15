@@ -57,3 +57,10 @@ ADMITTED／IN_PROGRESS：已讀固定版本與本地；計畫已記錄。下一�
 - 發布工具曾指向P1 compact而找不到訂單，改為引用已存在P1完整帳戶；僅修匯出，無新回測／舊檔改動。
 - 主報告列出全部年報酬／超額、P1基準、費用／修復／集中／cash／未成交／Pareto、2026及stale持續時間；可重現入口CODE/run_c1_p2.py，完整修改檔清單CHANGED_FILES.txt。
 - 研究範圍已完成；只剩Push main與exact-SHA CI／最終回執。來源串工具之前拒絕active writer，未重送，未貼主頻道；本正式回合結果與TASK供來源派工回執取回，不把工具送達宣稱完成。
+
+### COMPLETE／發布回執
+- 成果Push main：`31e4eb7b9e14113f506401a543d354c6b03effd7`。exact-SHA CI PASS／success，[run38686687996](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38686687996)。
+- 所有必要研究、影響範圍測試與89帳戶核對完成；未重新開P1、未引用002／Job4、無新Agent／writer／鎖／ACK，Champion與FREEZE保持原樣。
+- 後續本回執提交僅TASK／中央狀態，沒有程式或績效更動；其HEAD與CI在正式回合最終答覆另外核實。
+- 來源串工具先前回already has an active writer，未重送、未貼主頻道、未另建派工；本正式native回合完工結果及本TASK供原來源串取回，沒有把訊息送達當完成。
+- 下一步只保留REPORT所列年度條件／成本／MDD取捨建議，不自動展開新研究。
