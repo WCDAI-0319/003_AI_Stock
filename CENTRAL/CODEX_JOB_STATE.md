@@ -1,17 +1,15 @@
 # CODEX_JOB_STATE — 目前派工
 
-task_id: c1-p1-capital-order-20261015
+task_id: c1-p2-annual-alpha-20261015
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 5b25d267dca20cf6d7ebf310efc25dad3770ff3d
-dispatch_commit: f0655bba8221ac252f56db936003ea7a0ab74617
-base_sha: 94cf5b8c99d9e11cc9c10da71aa2f5309ffe48ca
-status: COMPLETE
-native_codex_started: true
-executor: 原 Codex，本對話 Do job 直接接續；正式成果唯一 Writer
-report_path: RESULTS/c1-p1-capital-order-20261015/TASK.md
-completion_sha: 06b43de2e9b352834d93b5a1f773ad21071d48e5
-ci_result: PASS; exact source SHA 06b43de2e9b352834d93b5a1f773ad21071d48e5; https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38676419401
+input_blob_sha: bedb6826b041810bc758da9d50906817dd161488
+dispatch_commit: 6490a911998cc7233c4726fa1626a4c17636b7bb
+base_sha: 14c13d9addcbd43f94b00c711ca5a56dfd411e7a
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+executor: 原 Codex 單一正式 Writer，須以實際宿主受理為準
+report_path: RESULTS/c1-p2-annual-alpha-20261015/TASK.md（Codex建立）
+completion_sha: NONE
+ci_result: NOT_RUN_FOR_TASK
 
-上次 jev-existing-key-autoload-20261015 已 COMPLETE（94cf5b8）；詳原 TASK。此檔只記本次派工指標，非鎖、ACK 或自動喚醒憑證。Slack 通知及 GitHub 進版不等於 Codex 已啟動。
-
-completion_sha 是已驗證成果提交；其後只有本 TASK／中央狀態回執提交，無程式或績效變更。原 Champion 不變；新候選與未達現金／追蹤子目標詳主報告。
+前一任務 c1-p1-capital-order-20261015 已 COMPLETE：成果06b43de、收尾14c13d9、CI PASS。不得重跑或改動原研究成果。此狀態不是鎖/ACK；Slack成功不代表Codex已接單。
