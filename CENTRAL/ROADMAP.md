@@ -9,7 +9,7 @@
 | 文件合併、精簡派工、AI／Skill／Jev routing | 已完成 | [唯一任務](../RESULTS/project_structure_20261014/TASK.md)，43 項合成檢查與獨立審查通過 |
 | C1 P1 盤前預留／順位／15票配置 | 已完成 | [報告](../RESULTS/c1-p1-capital-order-20261015/REPORT.md)；歷史新高候選378.86×／164.32×，現金／追蹤未解決，不改Champion |
 | C1 P2 年度超額條件／最高複利 | 已完成／CI PASS | [報告](../RESULTS/c1-p2-annual-alpha-20261015/REPORT.md)；A九年全勝但25bps不穩健，2026只診斷；不改Champion |
-| C1 P3 最大化九年全勝複利 | 已完成，待核實發布 | [報告](../RESULTS/c1-p3-max-compound-annual-20261015/REPORT.md)；464.46×／227.25×，MDD不篩選，原Champion保持 |
+| C1 P3 最大化九年全勝複利 | 已完成／CI PASS | [報告](../RESULTS/c1-p3-max-compound-annual-20261015/REPORT.md)；464.46×／227.25×，MDD不篩選，原Champion保持 |
 | C1 後續改善 | 待後續指示 | P3規則保持固定；新前瞻驗證需未見期間，不為2026追參數；未自動啟動新研究 |
 | C2／C3 | 暫緩 | 當前優先 C1；不為此重跑舊研究 |
 

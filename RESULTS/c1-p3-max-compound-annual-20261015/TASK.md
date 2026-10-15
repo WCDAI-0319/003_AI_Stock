@@ -55,3 +55,9 @@ ADMITTED／IN_PROGRESS：身分、版本、乾淨目錄及正文均核對完成�
 - 75項測試PASS；既有package726封存身份、17計算檔、4profiles與原帳戶PASS，未查002 originals。新90帳戶來源／盤前／票數／預留／交割／NAV／集中／歸因／年度MAX倍數／過去資料滾動核對PASS；原P1/P2 receipt檢查同時PASS。
 - 報告量化3018殘留carry最長225日、292股2154.96、超20日最高權重0.0028%，沒有刪股或核銷修改。stale單日峰值及平均、實盤假設完整揭露，不追加raw門檻。
 - REPORT、MODEL候選、程式入口、年度／成本／2026／貢獻／cash／未成交及CHANGED_FILES已存；原Champion／FREEZE未動。下一步僅授權Push main與exact-SHA CI，按使用者要求對話只回啟動／結束／卡關。
+
+### COMPLETE／發布回執
+- 成果已Push main：`a18f44c8ecfb338e4331240d254edbf9a68cb874`，exact-SHA GitHub CI success／PASS，[run38690845026](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38690845026)。本地75項測試、90帳戶核對與package全PASS。
+- 後續本回執提交只TASK／中央狀態，程式與研究結果不改；最終HEAD的CI在正式回合結束前另核實。
+- 固定歷史最優A/B、完整年表、成本／價格路徑／滾動／2026診斷及限制已交付；新規則未因2026改動。無待執行研究，未擴大治理／權限，未引用002或重播P2。
+- 原native正式回合提供完工回執，按使用者要求對外只報已結束；不另重送request、不貼主頻道、不擅自改Champion。
