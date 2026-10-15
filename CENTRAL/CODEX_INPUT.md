@@ -1,24 +1,20 @@
-# CODEX_INPUT — Jev 沿用既有金鑰（最小修正）
+# CODEX_INPUT — C1 P1 資金與盤前配票優化
 
-task_id: jev-existing-key-autoload-20261015
+task_id: c1-p1-capital-order-20261015
 status: PUBLISHED_NOT_ADMITTED
-repo: WCDAI-0319/003_AI_Stock
-target_branch: main
-dispatch_base_sha: 2c51437e88662b8fea83bd0d2c220c07303ade7a
-executor: original Codex single writer
-authorization: 使用者明確要求「沿用」已在 TW_Stock/.env 驗證成功的既有 TypeSafe Key
-input_owner: GPT only CENTRAL/CODEX_INPUT.md and CENTRAL/CODEX_JOB_STATE.md
-execution_owner: Codex for formal changes
+target: WCDAI-0319/003_AI_Stock/main
+base_sha: 94cf5b8c99d9e11cc9c10da71aa2f5309ffe48ca
+authorization: 使用者 GO；GPT 派工、原 Codex 唯一正式 Writer
 
-## Objective
-Jev 使用先前已驗證有效的 TW_Stock/.env 既有 TypeSafe API Key，不建立新金鑰。前次單次 live 測試已成功（jev-1.13.0、confidence 0.98、約 344 ms），但只是注入測試子程序；這次要解決 **003 後續 Jev 執行自動安全載入**，一次實作、驗證、提交。
+## 目標
+以現有 C1 287.25×（2017–2025）為基準，研究盤前買力預留、重要退場優先、未成交委託與 15 票配額配置；優先改善閒置資金及持倉追蹤落差，主目標為最大化最終複利。
 
-## Instructions
-1. 先讀 README、CURRENT_STATUS、CODEX_INPUT、CODEX_JOB_STATE、DISPATCH_CONTRACT，核 main 最新 HEAD；原治理任務 gov-003-lean-dispatch-jev-20261014 已 COMPLETE，勿重開、勿改動原完成證據。本任務只處理 key reuse，沿既有精簡 TASK 慣例記錄。
-2. 在 *本機 003 執行環境* 建立最小、可維護的 Jev credentials loading：若 `TYPESAFE_API_KEY`／`JEV_API_KEY` 已由環境提供則優先使用；否則在**已授權的本機**安全讀取既有 `TW_Stock/.env`（唯讀），把值僅用於當次 Jev 程序；不要把真實 key 複製到 003、程式碼、TASK、日誌、Commit、GitHub Actions、Slack 或其他 Agent。避免讓非 Jev 的普通 dispatch 不必要讀取 credentials。尊重 sandbox/服務帳戶權限；遇到無權限則回報，不繞過。
-3. 路徑透過 003 的 gitignored 本機設定或既有外部資料路徑慣例定位，不在 committed source 寫死使用者名稱或唯一機器路徑；保持 portability。避免全域永久暴露環境變數或 GitHub Actions 密鑰轉存。必要才做最小程式/測試變更。
-4. 為 env 優先級、缺檔、無權限、缺 key、key 不洩露、既有合成 Jev 流程跑針對性測試；再以正常 003 Jev 入口（不手動注入 key）跑一次真實 Choice 驗收，回報 success/選路/版本/延遲，勿顯示 key。若環境僅能在本機執行而 CI 不可讀舊檔，保持 CI 的無 key deterministic fallback。
-5. 原 002 完全唯讀，正式成果單一 Codex writer 提交 003 main；不改策略/FREEZE/來源/已完成研究、不啟用新 gate/Branch/PR/鎖/ACK、不進行無關治理。報告提交 SHA、CI、測試和重啟後載入行為；如無法證明重啟持續有效，明言限制。
+## 執行
+讀 README → CURRENT_STATUS → ROADMAP／OPEN_PROBLEMS → SPEC／MODEL，依 DISPATCH_CONTRACT、Skills、RESEARCH_INDEX 與既有 C1 主報告執行；2024／2026 失分假說參照 `HISTORY/research_snapshots/c1_2024_2026_plan_20261013/FINDINGS_AND_IMPROVEMENT_PLAN.md`。原 Jev 與治理任務均已結案，不重開。
 
-## Acceptance
-Existing key automatically available to Jev when running in authorized 003 local environment, no manual per-call injection; successful real API test; no credential disclosure; CI remains green; preserve original immutable research. This dispatch file publication does NOT itself start Codex.
+固定既有選股核心及公平比較口徑；只測新的盤前訂單／預留／排序差異，先小批次單變量、再必要組合。復用已完成研究、輸入、帳務與測試，不重跑舊696格。兩種資金政策分開比較，不挪用未成交賣款；每日開盤前一次定價／定量，買賣實際委託合計≤15（非持股數）。2017–2025 為研究／滾動檢查；2026 已曝光，僅診斷不選參數；禁止未來資訊與年份特例。
+
+## 交付
+同一 TASK、必要新版本／可重現結果，與基準並列倍數、CAGR、MDD、年度（含2024）、0050、現金拆解、成交／未成交、委託票數、換手、集中度及成本代價。結果不佳如實保留，不擅自改現行 Champion／FREEZE。
+
+使用既有 Planner／routing／Skills、最小受影響驗證；完成已授權範圍再 Push main，回報 SHA、CI、績效與下一步。Slack 送達≠Codex 受理；宿主拒絕時回報原錯誤，不重送、不新增 writer、也不擴建治理。
