@@ -1,6 +1,6 @@
 # L級引用、接受快照與低重讀交付
 
-狀態：RUNNING，未構成完成回執。固定INPUT aed4c33fb85215beb74c92c41f8511509b76ca03；先push受理e6754e2e6094f2691bacead51efae4c792dd5d30，再實質工作。唯一正式Writer原/root；只有1位既有L1唯讀helper，無新agent／第二輪治理review／API／研究。
+狀態：COMPLETE，原Writer已停止，供Read。固定INPUT aed4c33fb85215beb74c92c41f8511509b76ca03；先push受理e6754e2e6094f2691bacead51efae4c792dd5d30，再實質工作。唯一正式Writer原/root；只有1位既有L1唯讀helper，無新agent／第二輪治理review／API／研究。
 
 | 已滿足、直接沿用 | 來源／處理 |
 |---|---|
@@ -40,4 +40,4 @@ root／helper實際model／effort／token、有效agent config優先序、LLM ca
 
 ## 驗證與發布
 
-本機受影響46項PASS；package PASS（726來源身分／17計算檔／4凍結profile，無simulation）；一次文件／scope一致性及119個相對連結PASS，普通規範無可變profile/model字串，原映射blob4f56db0...及skill policy未改。詳[CHECKS](CHECKS.json)。成果source SHA／一次exact-SHA CI待本次發布後核實。純文件closure skip；本輪無策略／回測／候選／Champion／FREEZE／002修改，後續市場／個股狀態×入場品質×退出研究未啟動。
+本機受影響46項PASS；package PASS（726來源身分／17計算檔／4凍結profile，無simulation）；一次文件／scope一致性及119個相對連結PASS，普通規範無可變profile/model字串，原映射blob4f56db0...及skill policy未改。詳[CHECKS](CHECKS.json)。成果source **ec6052cefcd3aed9ba793d2f99c353ec0966f71b** 已Push main並核remote相同；[exact-SHA CI 38932130368](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38932130368) completed/success。CHECKS為source發布前快照，最後CI以本段／STATE為準。正式工作已停止；最後敘事closure引用source CI並skip，不稱closure自身跑過CI。純文件closure skip；本輪無策略／回測／候選／Champion／FREEZE／002修改，後續市場／個股狀態×入場品質×退出研究未啟動。
