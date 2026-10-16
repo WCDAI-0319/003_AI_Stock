@@ -46,3 +46,16 @@ F1：所有盤前首次建倉BUY限價＝原盤前參考價×1.00，其他加碼
 原Writer單線、唯一價格/帳務計算者；共用面板不分派。Jev依policy按需，固定明示研究SOL_HIGH請求不為展示呼叫；實際host不可觀測記UNKNOWN。沿既有routing/Skills，不引入鎖/ACK/新治理或額外審批。
 同一TASK持續到結果/驗證/main發布與CI核實，不在每checkpoint停。若原本機關鍵資料確實不可得，先核最小既有來源，明列真實阻擋，不編造KPI、不稱部分結果已完成；不為可復用缺口重跑舊研究。無法跨越的資料/語意問題如實回報。
 完成本輪交付後停止於決策點；未授權下一優化、LIVE/FORWARD/C2/C3、放空/槓桿或券商操作。不走Slack。GitHub發布不代表宿主啟動，接手看STATE實際回執。
+
+## 22:05使用者補充：002已停，003節省Actions（本節優先於重複CI收尾要求）
+使用者指示「002 已停 要想辦法精進003」。本輪同一Writer先做最小CI省額修補，再連續完成原研究到決策點；不另建研究Task、不改002。本次增加寫入範圍 .github/workflows/checks.yml 及必要現有工作規則一句，其他研究範圍不變。
+已核main現況：唯一checks.yml為main每次push及pull_request無路徑篩選、Ubuntu/Python3.12、pip install、run_tests、verify_package，timeout10；每份派工/回執單獨提交皆會觸發。截圖22:04剩54/2000分鐘、重置16天，此為當時快照非即時餘額。
+
+修補規格：
+- push與pull_request加入精確純文件paths-ignore，至少README.md、CENTRAL/CODEX_INPUT.md、CENTRAL/CODEX_JOB_STATE.md、CENTRAL/CURRENT_STATUS.md、CENTRAL/ROADMAP.md、RESULTS/**/TASK.md、RESULTS/**/REPORT.md、RESULTS/RESEARCH_INDEX.md；先確認這些是敘事/導航。不要籠統忽略整個RESULTS、MODEL、DATA、所有JSON/CSV或全部Markdown：策略/來源/帳戶資料、程式、tests、依賴或workflow變動仍須觸發。混合文件＋程式提交仍觸發。
+- 保留現有jobs/測試/verify_package與固定action SHA及最小read權限，新增workflow_dispatch作手動驗證入口；同workflow/ref的concurrency取消過期跑次，不新增job/matrix/排程或上傳完整帳戶artifact。
+- setup-python可用現有requirements的pip cache減下載，先做最小明確改動，不為小幅省額升級依賴/action或建立self-hosted runner。
+- 本機必要測試/帳務核對先完成；checkpoint在同TASK本機更新、合理批次提交，不為湊回執反覆push。只有新修改/失敗/未解疑慮才重跑適用檢查，不為每份CSV/每個candidate另開同一整套CI。
+- 最終研究成果提交保留一次exact-SHA CI。該CI含CI修補亦可驗，不為修補先空跑一輪；若需分開提交，後續新版取消過期跑次。最後只補狀態/報告文字提交可跳過，驗收記「成果source SHA CI PASS＋closure只文件」，不再要求closure自身完整CI，也不冒稱closure已CI通過。文件commit明示[skip ci]可作補充，不能用來跳過程式/模型/帳戶證據檢查；若有required checks限制，勿留下假PASS。
+- 若額度確已耗盡/服務因billing拒跑：本機研究/核驗/發布仍完成，不購買方案、不提高預算、不反覆重試；CI標BLOCKED_BILLING或實際狀態，與本機PASS分開，交付完整結果供Read，不假報COMPLETE_CI_PASS。不因雲端額度把研究計算中途停住，也不暗免必要驗證。
+驗收一次核workflow YAML、路徑情境（純INPUT/STATE/文件不跑；程式/依賴/帳戶/混合變更要跑）、concurrency/手動入口、修改範圍；無需建立鏡像測試或空耗CI。報告列CI改了什麼、本輪實際run/失敗原因，不杜撰節省百分比。此補充仍不擴大市場狀態/訊號/出場等下一研究。
