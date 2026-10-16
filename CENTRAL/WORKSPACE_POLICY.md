@@ -12,7 +12,7 @@
 
 外部GPT僅在前案實際交付並停止後，依剛讀取blob SHA條件發布新的INPUT／初始STATE；發布後INPUT固定，新增需求留對話至決策點，不覆寫執行中回執。PUBLISHED_NOT_ADMITTED／native=false不證明沒有執行者。原Codex接手先把已接受INPUT身分／RUNNING及初始TASK一次push，再實質修改；失敗如實記本機受理／遠端未同步。固定流程、停止證據與本機guard邊界以DISPATCH_CONTRACT為單一規範；主Agent角色不擴大外部GPT權限。
 
-依 DISPATCH_CONTRACT 沿用已發布任務的 task_id／TASK；新工作尚無記錄時才準備一份。主Agent負責協調、整合與必要驗證；每次派工記主Agent建議及各子工作唯一class/profile，實際觀測分開。同範圍一位Writer；Planner依DISPATCH_CONTRACT的「可安全並行 OR 子profile異於當前主Agent請求配置」外派，有依賴則順序，適任既有agent優先；不以未量化省費判斷覆蓋此OR條件。
+依 DISPATCH_CONTRACT 沿用已發布任務的 task_id／TASK；新工作尚無記錄時才準備一份。主Agent負責協調、整合與必要驗證；每次派工記主Agent建議及各子工作唯一class/profile，實際觀測分開。同範圍一位Writer；Planner依DISPATCH_CONTRACT的「可安全並行 OR 子工作所需解析配置異於主Agent已接受請求快照」外派，有依賴則順序，適任既有agent優先；不以未量化省費判斷覆蓋此OR條件。
 
 共用資料與回測由指定執行者處理一次；其他人讀成果／明細。已完成且输入／設定相同的工作直接復用。更換執行者先保存進度並停止原修改者，收到宿主受理再記錄新執行者；訊息送達不等於執行或完成。
 
@@ -22,7 +22,7 @@
 
 ## Routing 與檢查
 
-模型唯一映射／使用權限由AI_RUNTIME_LEVELS.json管，kind只從SKILL_ROUTING_POLICY.json選Skills；治理按規則影響分類，fix_priority與模型難度分列。ASTRA_MEDIUM已授權自動，ASTRA_XHIGH仍需具體問題／已試不足／預期交付／可得成本的Codex建議及使用者對本scope明示同意；Jev／override／其他舊同意不解封，Max／Pro維持受限。Skills與runtime可用性都不擴任務權限。
+規範意圖引用L級，模型唯一映射／使用權限由AI_RUNTIME_LEVELS.json管；每批用同TASK映射指紋與接受快照，kind只從SKILL_ROUTING_POLICY.json選Skills；治理按規則影響分類，fix_priority與模型難度分列。L1～L5依現行映射授權自動，L6仍需具體問題／已試不足／預期交付／可得成本的Codex建議及使用者對本task/subtask/scope與當時解析配置明示同意；換映射不繼承授權；Jev／override／其他舊同意不解封，Max／Pro維持受限。Skills與runtime可用性都不擴任務權限。
 
 一般診斷／程式只驗受影響行為；治理文件做一次權責、連結及修改範圍一致性檢查。研究成果或 Champion 定版再核來源身分、PIT、資金帳務與 KPI；已完成且適用的驗證直接复用，不為文書重跑研究或全面 audit。只有實際影響交付的問題才修，reviewer 並非每張任務的必要條件。保留現有輕量 CI，不加 Job／dispatch 狀態／ACK、preflight、Terminal 或反覆審批門檻。
 

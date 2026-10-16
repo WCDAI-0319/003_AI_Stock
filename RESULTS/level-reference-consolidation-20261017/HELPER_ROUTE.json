@@ -1,0 +1,151 @@
+{
+  "kind": "organize",
+  "profile": "LUNA_HIGH",
+  "requested_model": "gpt-6-luna",
+  "requested_reasoning": "high",
+  "reason": "Literal reference location only",
+  "skills": [
+    "cleanup"
+  ],
+  "automatic": true,
+  "work_class": "L1",
+  "eligible_profiles": [
+    "LUNA_HIGH"
+  ],
+  "recommended_main_work_class": "L3",
+  "recommended_main_profile": "SOL_HIGH",
+  "recommended_main_model": "gpt-6.1-sol",
+  "recommended_main_effort": "high",
+  "main_recommendation_reason": "Parent owns level authority/version compatibility",
+  "fix_priority": "必修",
+  "fix_reason": "User requested remaining mutable model references",
+  "governance_impact": "format",
+  "requires_user_decision": false,
+  "execution_allowed": true,
+  "authorization_changed": false,
+  "task_id": "level-reference-consolidation-20261017",
+  "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+  "runtime_plan_digest": "b6b5f0ba909a769b097677ffb18a23700bf008d51457570ca0c7ccece0294085",
+  "configuration_source": "accepted_snapshot",
+  "resolution_reused": true,
+  "native_work_started": false,
+  "observed_runtime": null,
+  "jev": {
+    "status": "not_requested"
+  },
+  "jev_triggers": [],
+  "note": "Runtime request only; task scope and actual host admission remain separate.",
+  "subtask": {
+    "task_id": "level-reference-consolidation-20261017",
+    "subtask_id": "mutable-level-reference-inventory",
+    "role": "read_only_reviewer",
+    "work_class": "L1",
+    "objective": "Locate current governance lines using concrete mutable profile names or only-profile reuse checks; literal matches only",
+    "read_scopes": [
+      "AGENTS.md",
+      "CENTRAL/DISPATCH_CONTRACT.md",
+      "CENTRAL/WORKSPACE_POLICY.md",
+      "SKILLS/execution-planner/SKILL.md"
+    ],
+    "write_scopes": [],
+    "dependencies": [
+      "snapshot_fixture_green"
+    ],
+    "completed_dependencies": [
+      "snapshot_fixture_green"
+    ],
+    "parallel_independent": true,
+    "current_main_work_class": "L3",
+    "current_main_profile": "SOL_HIGH",
+    "current_main_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "main_configuration_source": "accepted task baseline resolved from runtime blob4f56db0; effective host UNKNOWN",
+    "existing_agent": {
+      "agent_id": "/root/routing_inventory",
+      "status": "completed",
+      "saved": true,
+      "context_fit": true,
+      "requested_profile": "LUNA_HIGH",
+      "requested_configuration": {
+        "profile": "LUNA_HIGH",
+        "model": "gpt-6-luna",
+        "reasoning": "high"
+      },
+      "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+      "configuration_source": "prior INVENTORY_ROUTE/spawn plus unchanged runtime git blob4f56db0",
+      "can_reconfigure": false
+    },
+    "deliverable": "At most8 matching lines file/line/exact text; no recommendations or full review",
+    "completion_criteria": [
+      "Only4 specified files",
+      "Literal ASTRA_MEDIUM/ASTRA_XHIGH or profile-only comparison matches",
+      "No writes, tests, other files, API, credentials, research or delegation"
+    ],
+    "decomposition_reason": "L1 differs from accepted main L3 and safely parallel while parent records fixture evidence; one batch",
+    "reuse": "Original L1 requested model/effort matches unchanged accepted source snapshot; prior result saved and context applicable; no reconfiguration or effective-host claim",
+    "expected_wall_seconds": 60,
+    "expected_tokens": "UNKNOWN",
+    "scope_sha256": {
+      "AGENTS.md": "3e773f687fea84c16b57dc12067f224494ff64969fd767fad6f42f39c80b4638",
+      "CENTRAL/DISPATCH_CONTRACT.md": "52a7c1990dded6529ac06bcefffc7f7997efdf6f31f66257df9d35bb80643a6e",
+      "CENTRAL/WORKSPACE_POLICY.md": "4ada120ab570b6197b7d215ca41731eeae0606b394ddca3ec4543d8a9f3730c6",
+      "SKILLS/execution-planner/SKILL.md": "6d68fbc6b4d5673b8d34ea1e278bb2ddf39361d0f363ca9e36079b9c6f831126"
+    },
+    "route": {
+      "kind": "organize",
+      "profile": "LUNA_HIGH",
+      "requested_model": "gpt-6-luna",
+      "requested_reasoning": "high",
+      "reason": "Literal reference location only",
+      "skills": [
+        "cleanup"
+      ],
+      "automatic": true,
+      "work_class": "L1",
+      "eligible_profiles": [
+        "LUNA_HIGH"
+      ],
+      "recommended_main_work_class": "L3",
+      "recommended_main_profile": "SOL_HIGH",
+      "recommended_main_model": "gpt-6.1-sol",
+      "recommended_main_effort": "high",
+      "main_recommendation_reason": "Parent owns level authority/version compatibility",
+      "fix_priority": "必修",
+      "fix_reason": "User requested remaining mutable model references",
+      "governance_impact": "format",
+      "requires_user_decision": false,
+      "execution_allowed": true,
+      "authorization_changed": false,
+      "task_id": "level-reference-consolidation-20261017",
+      "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+      "runtime_plan_digest": "b6b5f0ba909a769b097677ffb18a23700bf008d51457570ca0c7ccece0294085",
+      "configuration_source": "accepted_snapshot",
+      "resolution_reused": true,
+      "native_work_started": false,
+      "observed_runtime": null,
+      "jev": {
+        "status": "not_requested"
+      },
+      "jev_triggers": [],
+      "note": "Runtime request only; task scope and actual host admission remain separate."
+    },
+    "dispatch_required": true,
+    "ready_to_dispatch": true,
+    "schedule": "parallel",
+    "reuse_decision": "reuse_requested_configuration",
+    "runtime_configuration_certification": "UNKNOWN",
+    "delegation_triggers": {
+      "parallel_independent": true,
+      "different_requested_configuration": true
+    },
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_agent_id": null,
+    "host_scope_enforcement": "read/write contract; host sandbox not certified",
+    "packet_sha256": "c3beef7066ac46bc9e3a77dce7660f1461a6af0f6a0548676499258364d29161"
+  }
+}

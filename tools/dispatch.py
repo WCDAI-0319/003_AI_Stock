@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import hashlib
 import json
 import re
@@ -19,6 +20,49 @@ def _policies():
         'CENTRAL/AI_RUNTIME_LEVELS.json', 'CENTRAL/SKILL_ROUTING_POLICY.json'])
 
 
+def _digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+
+
+def _automatic(work_class, runtime):
+    # The sealed level survives a change of its mapped profile or model.
+    return work_class != 'L6' and runtime['automatic'] and not runtime.get('legacy', False)
+
+
+def _validate_runtime_plan(plan):
+    body = {k: v for k, v in plan.items() if k not in ['plan_digest', 'resolution_reused']}
+    if (_digest(body) != plan.get('plan_digest')
+            or _digest(plan.get('runtime_snapshot')) != plan.get('mapping_digest')):
+        raise ValueError('RUNTIME_PLAN_CHANGED')
+
+
+def resolve_runtime_plan(task_id, work_classes, *, previous=None, accepted_snapshot=None):
+    """One task-local batch; explicit accepted snapshots resume without remapping.
+
+    No global cache, authorization grant, model call or host configuration claim.
+    """
+    if not isinstance(task_id, str) or not re.fullmatch(r'[a-z][a-z0-9_-]{1,63}', task_id):
+        raise ValueError('RUNTIME_TASK_ID_REQUIRED')
+    runtimes = copy.deepcopy(accepted_snapshot if accepted_snapshot is not None else _policies()[0])
+    if (not isinstance(work_classes, list) or not work_classes
+            or any(not isinstance(c, str) or c not in runtimes['work_classes'] for c in work_classes)):
+        raise ValueError('EXPLICIT_UNIQUE_WORK_CLASS_REQUIRED')
+    classes = sorted(set(work_classes)); fingerprint = _digest(runtimes)
+    if previous is not None:
+        _validate_runtime_plan(previous)
+        if (previous['task_id'] == task_id and previous['mapping_digest'] == fingerprint
+                and sorted(previous['resolved_classes']) == classes):
+            return dict(copy.deepcopy(previous), resolution_reused=True)
+    resolved = {}
+    for cls in classes:
+        profile = runtimes['work_classes'][cls]['profile']; runtime = runtimes['profiles'][profile]
+        resolved[cls] = dict(profile=profile, model=runtime['model'], reasoning=runtime['reasoning'],
+                             automatic=_automatic(cls, runtime))
+    plan = dict(task_id=task_id, mapping_digest=fingerprint, runtime_snapshot=runtimes,
+                resolved_classes=resolved)
+    return dict(plan, plan_digest=_digest(plan), resolution_reused=False)
+
+
 def _class_profile(work_class, runtimes, reason=None):
     if not isinstance(work_class, str) or work_class not in runtimes['work_classes']:
         raise ValueError('EXPLICIT_UNIQUE_WORK_CLASS_REQUIRED')
@@ -30,11 +74,24 @@ def _class_profile(work_class, runtimes, reason=None):
 
 def route_task(kind, *, work_class=None, main_work_class=None, main_reason=None,
                fix_priority=None, fix_reason=None, governance_impact=None,
+               runtime_plan=None, task_id=None, accepted_mapping_digest=None,
                deep=False, reason=None, profile=None, adviser=None, objective='',
                request_jev=False, material_change=False, uncertain=False, sensitive_inputs=None):
     reject_credentials({'objective': objective, 'reason': reason, 'main_reason': main_reason,
                         'fix_reason': fix_reason})
     runtimes, policy = _policies()
+    if runtime_plan is not None:
+        _validate_runtime_plan(runtime_plan)
+        if task_id != runtime_plan['task_id']:
+            raise ValueError('RUNTIME_TASK_IDENTITY_MISMATCH')
+        expected = accepted_mapping_digest or _digest(runtimes)
+        if runtime_plan['mapping_digest'] != expected:
+            raise ValueError('STALE_RUNTIME_PLAN')
+        if any(c not in runtime_plan['resolved_classes'] for c in [work_class, main_work_class] if c is not None):
+            raise ValueError('WORK_CLASS_NOT_IN_BATCH_PLAN')
+        runtimes = runtime_plan['runtime_snapshot']
+    elif accepted_mapping_digest is not None:
+        raise ValueError('ACCEPTED_RUNTIME_PLAN_REQUIRED')
     if kind not in policy['tasks']:
         raise ValueError('unknown task kind')
     task = policy['tasks'][kind]
@@ -62,7 +119,8 @@ def route_task(kind, *, work_class=None, main_work_class=None, main_reason=None,
         if not isinstance(main_reason, str) or not main_reason.strip():
             raise ValueError('MAIN_RECOMMENDATION_REASON_REQUIRED')
         main_profile = _class_profile(main_work_class, runtimes, main_reason)
-        entry = runtimes['profiles'][main_profile]
+        entry = (runtime_plan['resolved_classes'][main_work_class] if runtime_plan is not None
+                 else runtimes['profiles'][main_profile])
         main.update(recommended_main_work_class=main_work_class, recommended_main_profile=main_profile,
                     recommended_main_model=entry['model'], recommended_main_effort=entry['reasoning'])
     # Metadata or a narrow change+domain description establishes need. A task
@@ -77,7 +135,7 @@ def route_task(kind, *, work_class=None, main_work_class=None, main_reason=None,
     triggers = [n for n in need if n in policy['jev']['triggers']]
     adapter = None
     advice = {'status': 'not_requested'}
-    automatic = runtimes['profiles'][selected]['automatic']
+    automatic = _automatic(work_class, runtimes['profiles'][selected])
     if triggers:
         if profile is not None:
             advice = {'status': 'skipped', 'reason': 'EXPLICIT_PROFILE'}
@@ -115,14 +173,19 @@ def route_task(kind, *, work_class=None, main_work_class=None, main_reason=None,
                     advice = {'status': 'invalid', 'reason': 'INELIGIBLE_OR_INVALID_ADVICE'}
             except Exception:
                 advice = {'status': 'unavailable', 'reason': 'ADVISER_FAILED'}
-    runtime = runtimes['profiles'][selected]
+    runtime = (runtime_plan['resolved_classes'][work_class] if runtime_plan is not None and selected == eligible[0]
+               else runtimes['profiles'][selected])
     result = {'kind': kind, 'profile': selected, 'requested_model': runtime['model'],
             'requested_reasoning': runtime['reasoning'], 'reason': reason,
-            'skills': list(task['skills']), 'automatic': runtime['automatic'],
+            'skills': list(task['skills']), 'automatic': automatic,
             'work_class': work_class, 'eligible_profiles': eligible, **main,
             'fix_priority': fix_priority, 'fix_reason': fix_reason, 'governance_impact': governance_impact,
-            'requires_user_decision': not runtime['automatic'],
-            'execution_allowed': runtime['automatic'], 'authorization_changed': False,
+            'requires_user_decision': not automatic,
+            'execution_allowed': automatic, 'authorization_changed': False,
+            'task_id': task_id, 'mapping_digest': _digest(runtimes),
+            'runtime_plan_digest': runtime_plan['plan_digest'] if runtime_plan is not None else None,
+            'configuration_source': 'accepted_snapshot' if accepted_mapping_digest else 'current_mapping',
+            'resolution_reused': runtime_plan.get('resolution_reused', False) if runtime_plan is not None else False,
             'native_work_started': False, 'observed_runtime': None, 'jev': advice, 'jev_triggers': triggers,
             'note': 'Runtime request only; task scope and actual host admission remain separate.'}
     if adapter is not None:
@@ -135,6 +198,14 @@ def _reserved(name):
     return name.split('.')[0].casefold() in {
         'con', 'prn', 'aux', 'nul', *(f'com{x}' for x in range(1, 10)),
         *(f'lpt{x}' for x in range(1, 10))}
+
+
+def _check_route_identity(route, task_id):
+    if route.get('task_id') is not None and route['task_id'] != task_id:
+        raise ValueError('RUNTIME_TASK_IDENTITY_MISMATCH')
+    if (route.get('configuration_source') != 'accepted_snapshot'
+            and route.get('mapping_digest') != _digest(_policies()[0])):
+        raise ValueError('STALE_RUNTIME_ROUTE')
 
 
 def _write_scopes(scopes, root):
@@ -238,6 +309,7 @@ def prepare_subtask(spec, route, *, root=ROOT):
         raise ValueError('EXPLICIT_ROLE_REQUIRED')
     if not route.get('execution_allowed'):
         raise ValueError('RUNTIME_USER_DECISION_REQUIRED')
+    _check_route_identity(route, spec['task_id'])
     if route.get('recommended_main_profile', 'UNKNOWN') == 'UNKNOWN':
         raise ValueError('MAIN_RECOMMENDATION_REQUIRED')
     root = Path(root).resolve()
@@ -267,19 +339,31 @@ def prepare_subtask(spec, route, *, root=ROOT):
         if value != 'UNKNOWN' and (not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0):
             raise ValueError('ESTIMATE_OR_UNKNOWN_REQUIRED')
     independent = spec.get('parallel_independent')
-    current = spec.get('current_main_profile')
-    if not isinstance(independent, bool) or current not in _policies()[0]['profiles']:
-        raise ValueError('EXPLICIT_PARALLEL_AND_CURRENT_REQUESTED_PROFILE_REQUIRED')
+    current = spec.get('current_main_configuration')
+    def identity(config):
+        if not isinstance(config, dict) or any(not isinstance(config.get(k), str) or not config[k]
+                                               for k in ['profile', 'model', 'reasoning']):
+            return None
+        return tuple(config[k] for k in ['profile', 'model', 'reasoning'])
+    target = (route['profile'], route['requested_model'], route['requested_reasoning'])
+    known_current = identity(current)
+    if not isinstance(independent, bool):
+        raise ValueError('EXPLICIT_PARALLEL_REQUIRED')
+    if known_current and spec.get('current_main_profile', known_current[0]) != known_current[0]:
+        raise ValueError('CURRENT_CONFIGURATION_CONFLICT')
     done = spec.get('completed_dependencies', [])
     if not isinstance(done, list) or any(not isinstance(x, str) for x in done):
         raise ValueError('COMPLETED_DEPENDENCIES_REQUIRED')
-    required = independent or current != route['profile']
+    different = known_current != target if known_current else None
+    required = independent or different is True
     ready = set(deps).issubset(done)
     schedule = 'parallel' if independent else 'sequential'
     if not ready:
         schedule = 'after_dependencies'
     elif not required:
         schedule = 'parent_inline'
+    if known_current is None and not independent:
+        ready, schedule = False, 'blocked_current_configuration_unknown'
     active = spec.get('active_write_scopes', [])
     if active:
         active = _write_scopes(active, root)
@@ -294,14 +378,14 @@ def prepare_subtask(spec, route, *, root=ROOT):
     reuse = 'new_agent_required'
     if (existing.get('status') in ['idle', 'completed'] and existing.get('saved') is True
             and existing.get('context_fit') is True and existing.get('agent_id')):
-        if existing.get('requested_profile') == route['profile']:
+        if identity(existing.get('requested_configuration')) == target:
             reuse = 'reuse_requested_configuration'
         elif existing.get('can_reconfigure') is True:
             reuse = 'requires_host_reconfiguration'
     plan = dict(dispatch_required=required, ready_to_dispatch=required and ready, schedule=schedule,
                 reuse_decision=reuse, runtime_configuration_certification='UNKNOWN',
                 delegation_triggers=dict(parallel_independent=independent,
-                                         different_requested_profile=current != route['profile']))
+                                         different_requested_configuration=different))
     packet = dict(spec, read_scopes=reads, write_scopes=writes, route=route, **plan, native_work_started=False,
                   observed_model='UNKNOWN', observed_effort='UNKNOWN', native_agent_id=None,
                   host_scope_enforcement='read/write contract; host sandbox not certified')
@@ -345,6 +429,7 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
         raise ValueError('valid task id, objective, deliverable and responsible agent required')
     if not route.get('execution_allowed'):
         raise ValueError('manual runtime requires direct user choice; no task auto-prepared')
+    _check_route_identity(route, task_id)
     published = root / 'CENTRAL/CODEX_INPUT.md'
     if published.exists() and _header(published).get('task_id') == task_id:
         raise FileExistsError('PUBLISHED_INPUT_IMMUTABLE: resume the original task')
@@ -357,6 +442,8 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
     skill_links = ', '.join(f'[{s}](../../SKILLS/{s}/SKILL.md)' for s in route['skills'])
     stamp = datetime.now(timezone.utc).isoformat()
     text = (f'# {task_id}\n\n'
+            f'recommended_main_work_class: {route.get("recommended_main_work_class", "UNKNOWN")}\n'
+            f'mapping_digest: {route.get("mapping_digest", "UNKNOWN")}\n'
             f'recommended_main_profile: {route["recommended_main_profile"]}\n'
             f'recommended_main_model: {route["recommended_main_model"]}\n'
             f'recommended_main_effort: {route["recommended_main_effort"]}\n'
@@ -417,6 +504,8 @@ def main():
     parser.add_argument('--remote-state-sha')
     parser.add_argument('--user-says-running', action='store_true')
     parser.add_argument('--subtask-spec', type=Path)
+    parser.add_argument('--runtime-plan', type=Path)
+    parser.add_argument('--accepted-mapping-digest')
     args = parser.parse_args()
     try:
         if args.publication_check:
@@ -427,7 +516,11 @@ def main():
             return
         if not args.kind:
             raise ValueError('kind or publication-check required')
+        spec = json.loads(args.subtask_spec.read_text(encoding='utf-8')) if args.subtask_spec else None
+        plan = json.loads(args.runtime_plan.read_text(encoding='utf-8')) if args.runtime_plan else None
         route = route_task(args.kind, work_class=args.work_class, main_work_class=args.main_work_class,
+                           runtime_plan=plan, task_id=args.task_id or (spec['task_id'] if spec else None),
+                           accepted_mapping_digest=args.accepted_mapping_digest,
                            main_reason=args.main_reason, fix_priority=args.fix_priority, fix_reason=args.fix_reason,
                            governance_impact=args.governance_impact, deep=args.deep, reason=args.reason, profile=args.profile,
                            objective=args.objective, request_jev=args.jev,
@@ -436,7 +529,6 @@ def main():
         if args.subtask_spec:
             if args.task_id:
                 raise ValueError('subtask belongs in the existing TASK, not a new TASK')
-            spec = json.loads(args.subtask_spec.read_text(encoding='utf-8'))
             route['subtask'] = prepare_subtask(spec, dict(route))
         if args.task_id:
             if not args.deliverable or not args.agent:

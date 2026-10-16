@@ -24,4 +24,4 @@ ci_result: PENDING_SOURCE_VALIDATION
 
 ## 最新回執
 
-原對話Do受理，固定原INPUT與當前runtime來源身份；先push本RUNNING／初始TASK，核remote後才稱遠端受理。尚未實質修改／新API／研究，詳細checkpoint留同TASK；前案完成與停止證據留原TASK，不混為本輪回執。
+先push受理e6754e2並核remote同SHA，接受INPUT／runtime來源固定。L級語意／版本化批次解析／L6封印／完整配置復用已補；僅1位既有L1唯讀helper回收7位置並整合。46受影響tests PASS；本機未重跑148項、無新API或研究。待package／一次文件一致性／source CI，不宣稱完成；詳細checkpoint在同TASK。

@@ -22,7 +22,7 @@ push成功並核遠端head才稱遠端已受理；失敗則明記「本機受理
 
 ## Planner → routing → 原生執行 → 整合
 
-先用[execution-planner](../SKILLS/execution-planner/SKILL.md)列已完成可復用成果、新差異與依賴，再比較單線／可行拆法的共享讀取、寫入衝突、計算依賴、轉述整合、牆鐘與token成本。估計與實測分列，未知記UNKNOWN；不按步驟數硬拆。先按可驗收範圍切工作，給每項唯一work_class/profile；工作可安全並行，OR子profile與當前主Agent請求配置不同，就由主Agent原生外派。不同profile有依賴則順序派，不強行並行。適任現存agent先復用；不另設「感覺不省所以全自己做」否決。不可隔離的寫入／權限／宿主阻擋明記並重切，不虛構外派。
+先用[execution-planner](../SKILLS/execution-planner/SKILL.md)列已完成可復用成果、新差異與依賴，再比較單線／可行拆法的共享讀取、寫入衝突、計算依賴、轉述整合、牆鐘與token成本。估計與實測分列，未知記UNKNOWN；不按步驟數硬拆。先按可驗收範圍切工作，給每項唯一work_class，從同批映射快照解析請求配置；工作可安全並行，OR子工作所需解析配置與當前主Agent已知請求快照不同，就由主Agent原生外派。不同所需配置有依賴則順序派，不強行並行。適任現存agent先復用；不另設「感覺不省所以全自己做」否決。不可隔離的寫入／權限／宿主阻擋明記並重切，不虛構外派。
 
 同一TASK用一張小表保存步驟／依賴／角色與agent／精確範圍／交付驗收／選路理由／實際結果。`tools/dispatch.py --kind ... --work-class Lx --main-work-class Ly --main-reason ... --subtask-spec SAME_TASK_SPEC.json`把一個可驗收子任務接既有route，僅輸出packet，沒有新TASK／registry／自動執行。spec包含task_id/subtask_id、role、objective、read_scopes/write_scopes、dependencies、deliverable、completion_criteria、decomposition_reason、reuse與expected_wall_seconds/expected_tokens（可UNKNOWN）。另記parallel_independent、current_main_profile（當前請求配置來源，未認證effective不回填）、completed_dependencies及必要active_write_scopes／existing_agent。工具依OR算dispatch_required；未完成依賴記after_dependencies，同scope衝突記blocked_scope_conflict，不能當可並行。唯讀拒非空write scope；同級零碎工作批次一份packet，read_scopes去重，避免重讀。
 
@@ -36,11 +36,21 @@ route.execution_allowed只表示該runtime可自動請求，不代表任務權�
 
 治理每工作包附fix_priority（必修／順手修／暫不修）、fix_reason及governance_impact，與class/profile分列；依規則影響而非副檔名。format僅字面定位／整理與無語意變更，local為已核准一般局部落實，boundary含INPUT／狀態／授權／寫入及外派相容性；其餘對應見runtime policy。必修錯字可L1；AGENTS中的授權變更不能叫格式L1。暫不修只留理由，不啟動工作。
 
-每次準備派工須有recommended_main_profile/model/effort及main_recommendation_reason；用--main-work-class／--main-reason，依主Agent親自負責的判斷選，不機械取子項最高。子target獨立；這不是主Agent熱切，requested與observed仍分開。舊receipt／profile保留原model/effort語意，相容讀取不暗轉新配置；legacy profiles不作常態自動eligible。新工作缺／衝突class即拒絕，不按research/code默認High；--deep只可和明示L4及理由共用。
+每次準備派工以recommended_main_work_class、child work_class及原因為意圖；recommended_main_profile/model/effort是同一映射解析產物與快照；用--main-work-class／--main-reason，依主Agent親自負責的判斷選，不機械取子項最高。子target獨立；這不是主Agent熱切，requested與observed仍分開。舊receipt／profile保留原model/effort語意，相容讀取不暗轉新配置；legacy profiles不作常態自動eligible。新工作缺／衝突class即拒絕，不按research/code默認High；--deep只可和明示L4及理由共用。
 
-ASTRA_MEDIUM在本表授權自動；ASTRA_XHIGH為封印runtime。要用XH，Codex先提出具體問題、已試方案及不足、預期交付、可得產品成本資訊，由user對本次具體scope同意，再由宿主在該範圍執行；工具保持automatic=false，沒有永久解封flag，Jev／override／helper或別次同意不能擴權。原Max／Pro及舊manual項維持受限。
+L1～L5沿現行映射授權自動，L6為封印級別。要用L6，Codex先提出具體問題、已試方案及不足、預期交付、可得產品成本資訊，由user明示同意本次task/subtask/scope及當時解析的mapping digest、profile/model/effort，再由宿主在該範圍執行；映射改變後不繼承成新配置授權；工具保持automatic=false，沒有永久解封flag，Jev／override／helper或別次同意不能擴權。原Max／Pro及舊manual項維持受限。
 
-復用須閒置／完成、前作已保存且上下文適用，請求配置對得上；不同配置只能記requires_host_reconfiguration或new_agent_required，沒有宿主更配能力就不冒充。有效agent config優先序無宿主證據仍UNKNOWN；requested配置匹配不等於effective已認證。預設coordinator＋2～3helper，超過4角色另給理由；同級小工作批次、最小背景，不讓全history逐人fork。根／child的輸入（含重讀與可驗cache）、輸出／推理、回收／重試、牆鐘與產品費率／訂閱credit分開估計；缺數字記UNKNOWN，不拿API價當訂閱實付或虛稱省X%。
+復用須閒置／完成、前作已保存且上下文適用，核當時映射身份與完整requested_configuration（profile/model/reasoning）對得上；同L或profile字面不能補出未知配置。不同配置只能記requires_host_reconfiguration或new_agent_required，沒有宿主更配能力就不冒充。有效agent config優先序無宿主證據仍UNKNOWN；requested配置匹配不等於effective已認證。預設coordinator＋2～3helper，超過4角色另給理由；同級小工作批次、最小背景，不讓全history逐人fork。根／child的輸入（含重讀與可驗cache）、輸出／推理、回收／重試、牆鐘與產品費率／訂閱credit分開估計；缺數字記UNKNOWN，不拿API價當訂閱實付或虛稱省X%。
+
+## 一批規劃與映射快照
+
+同批已定義工作一次分類，同級零碎工作合成包；不為每個grep／檔案／小步驟重新問模型或Jev。只有工作性質改變、證據支持升降級或新任務採新映射才重分類並記原因，已發布INPUT保持原文。
+
+`resolve_runtime_plan(task_id, levels, previous=...)`在同TASK保存一份runtime_snapshot／mapping_digest、各L解析結果及plan_digest；同task／同指紋／同級別批次可復用。新派工預設用現行單一來源，改映射使舊解析失效；route／prepare拒跨task或過期解析。這是task-local資料，不建全程序永久cache／服務；Python多讀JSON不是LLM Token節省證據。
+
+接受快照續作由原Writer明示原task及accepted_mapping_digest，route沿原runtime_plan解析，不讀新映射改寫既有請求。CLI可用--runtime-plan及--accepted-mapping-digest接既有--subtask-spec；這兩個欄位只釘住版本，不是任務授權或L6解封。方法內需重新分類，沿原接受的runtime_snapshot產生同task新批次並記原因，保留原接受plan再具名保存新批次；另授權的新映射工作重新解析，原TASK／receipt／accepted INPUT原位保留。校驗碼只驗內容／關聯，不認證宿主或user同意。
+
+主Agent當前配置與existing_agent的requested_configuration保留原解析快照；不能從最新L級重解舊agent。新舊指紋不同時核完整配置是否仍相符；配置已變而宿主不能更配就依原規範記限制，不冒充effective已更換。profile-only未知配置且無獨立並行條件時記blocked_current_configuration_unknown。配置差異仍觸發OR，有前置依賴先等待，單Writer／唯一計算者保持。
 
 ## Jev：runtime advisory與研究選優分開
 

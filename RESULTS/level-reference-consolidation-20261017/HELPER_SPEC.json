@@ -1,0 +1,60 @@
+{
+  "task_id": "level-reference-consolidation-20261017",
+  "subtask_id": "mutable-level-reference-inventory",
+  "role": "read_only_reviewer",
+  "work_class": "L1",
+  "objective": "Locate current governance lines using concrete mutable profile names or only-profile reuse checks; literal matches only",
+  "read_scopes": [
+    "AGENTS.md",
+    "CENTRAL/DISPATCH_CONTRACT.md",
+    "CENTRAL/WORKSPACE_POLICY.md",
+    "SKILLS/execution-planner/SKILL.md"
+  ],
+  "write_scopes": [],
+  "dependencies": [
+    "snapshot_fixture_green"
+  ],
+  "completed_dependencies": [
+    "snapshot_fixture_green"
+  ],
+  "parallel_independent": true,
+  "current_main_work_class": "L3",
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "main_configuration_source": "accepted task baseline resolved from runtime blob4f56db0; effective host UNKNOWN",
+  "existing_agent": {
+    "agent_id": "/root/routing_inventory",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_profile": "LUNA_HIGH",
+    "requested_configuration": {
+      "profile": "LUNA_HIGH",
+      "model": "gpt-6-luna",
+      "reasoning": "high"
+    },
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "configuration_source": "prior INVENTORY_ROUTE/spawn plus unchanged runtime git blob4f56db0",
+    "can_reconfigure": false
+  },
+  "deliverable": "At most8 matching lines file/line/exact text; no recommendations or full review",
+  "completion_criteria": [
+    "Only4 specified files",
+    "Literal ASTRA_MEDIUM/ASTRA_XHIGH or profile-only comparison matches",
+    "No writes, tests, other files, API, credentials, research or delegation"
+  ],
+  "decomposition_reason": "L1 differs from accepted main L3 and safely parallel while parent records fixture evidence; one batch",
+  "reuse": "Original L1 requested model/effort matches unchanged accepted source snapshot; prior result saved and context applicable; no reconfiguration or effective-host claim",
+  "expected_wall_seconds": 60,
+  "expected_tokens": "UNKNOWN",
+  "scope_sha256": {
+    "AGENTS.md": "3e773f687fea84c16b57dc12067f224494ff64969fd767fad6f42f39c80b4638",
+    "CENTRAL/DISPATCH_CONTRACT.md": "52a7c1990dded6529ac06bcefffc7f7997efdf6f31f66257df9d35bb80643a6e",
+    "CENTRAL/WORKSPACE_POLICY.md": "4ada120ab570b6197b7d215ca41731eeae0606b394ddca3ec4543d8a9f3730c6",
+    "SKILLS/execution-planner/SKILL.md": "6d68fbc6b4d5673b8d34ea1e278bb2ddf39361d0f363ca9e36079b9c6f831126"
+  }
+}

@@ -1,5 +1,7 @@
 # 目前主線
 
+level-reference-consolidation-20261017 RUNNING（僅治理增量）；先push受理e6754e2，L級引用／映射快照／L6封印／完整配置復用已補，46受影響測試PASS；原模型表未改、無新研究。[本報告](../RESULTS/level-reference-consolidation-20261017/REPORT.md)、[本TASK](../RESULTS/level-reference-consolidation-20261017/TASK.md)。
+
 cost-aware-agent-routing-20261016 COMPLETE／原Writer停止；成果ef6b60c32ae235bd6bd4e91894d30a46fda027e0／exact-SHA CI38928567433 PASS。本機148測試／package／一次114連結一致性PASS；5自動＋1封印、主／子建議、priority與class分離、Planner OR／依賴／scope／復用已落實。1新Luna定位＋1既有Sol審查實際回收；observed runtime/token UNKNOWN；Jev API0、研究0。[本報告](../RESULTS/cost-aware-agent-routing-20261016/REPORT.md)、[本TASK](../RESULTS/cost-aware-agent-routing-20261016/TASK.md)。純敘事closure skip，停Read。
 
 2026-10-16。governance-routing-handoff-20261016 COMPLETE／原Writer停止；成果0bb3b670adaa2eed924e5e8e556716559444fef9／exact-SHA CI38922814709 PASS。先push受理96a365e；發布guard／Planner接原生唯讀helper／2項P2修正已交付，137測試／package／一次一致性PASS。Jev本輪0calls、既有API證據復用，實際root/helper模型與token UNKNOWN；沒有新研究、Champion／FREEZE變更。[本報告](../RESULTS/governance-routing-handoff-20261016/REPORT.md)、[本TASK](../RESULTS/governance-routing-handoff-20261016/TASK.md)；[STATE](CODEX_JOB_STATE.md)保存唯一目前回執。純敘事closure skip，停Read。

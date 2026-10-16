@@ -1,0 +1,44 @@
+{
+  "document_consistency": "PASS",
+  "relative_links_checked": 119,
+  "scope_files_checked": 17,
+  "accepted_input_blob_unchanged": "aed4c33fb85215beb74c92c41f8511509b76ca03",
+  "runtime_mapping_blob_unchanged": "4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c",
+  "skill_policy_unchanged": true,
+  "local_affected_tests": {
+    "status": "PASS",
+    "tests": 46,
+    "seconds": 0.181,
+    "modules": [
+      "test_routing_plan.py",
+      "test_dispatch.py",
+      "test_handoff.py",
+      "test_jev_auto.py"
+    ]
+  },
+  "new_tests": {
+    "methods_added": 4,
+    "first_red_failures": 4,
+    "initial_green_pass": 15,
+    "task_binding_red": 1,
+    "final_green_pass": 15
+  },
+  "package": {
+    "status": "PASS",
+    "copied_sources": 726,
+    "unchanged_calculation_files": 17,
+    "frozen_profiles": 4,
+    "simulation": 0,
+    "originals_checked": false
+  },
+  "previous_full_local_suite_not_repeated": true,
+  "native_helpers_reused": 1,
+  "new_agents": 0,
+  "native_smoke_repeated": false,
+  "jev_api_calls": 0,
+  "research_simulations": 0,
+  "fixture_assertions": "mapping changes update new parent/child; accepted snapshot stable; digest/task invalidation; L6 remap still sealed; same-profile model change refuses old agent reuse",
+  "observed_model_effort_token": "UNKNOWN",
+  "cache_hit_or_cost_saving": "UNKNOWN",
+  "source_ci": "PENDING"
+}
