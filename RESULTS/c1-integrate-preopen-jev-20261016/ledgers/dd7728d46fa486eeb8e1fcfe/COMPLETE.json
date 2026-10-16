@@ -1,0 +1,117 @@
+{
+  "completed_at_utc": "2026-10-16T08:42:27.897569+00:00",
+  "fingerprint": {
+    "funding": "preopen",
+    "job": "INTEGRATE",
+    "params": {
+      "risk": "latched",
+      "capital": "p3"
+    },
+    "period": "historical",
+    "bps": 10,
+    "path": "OHLC",
+    "full": true,
+    "plan": null,
+    "baseline_recipe": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.75,
+      "low": 0.0,
+      "market_gate": true,
+      "long": {
+        "power": 1.25
+      }
+    },
+    "settings": {
+      "cfg": {
+        "family": "mixture",
+        "mixture": "m10_20_60",
+        "lookback": 60,
+        "n": 6,
+        "period": 1,
+        "revenue": "i1_i2",
+        "trend": 60,
+        "market_trend": 60,
+        "floor": 0.95,
+        "exposure": 1.0,
+        "price_min": 5.0,
+        "liquidity_min": 20000000.0,
+        "universe": 500,
+        "weighting": "score",
+        "lifecycle": "buffer3_fixed",
+        "refill": "partial",
+        "etf_filter": "none",
+        "activity": "none",
+        "weight_power": 0.75,
+        "cash_target_buffer": 0.0,
+        "execution_buy_band": 0.99,
+        "execution_sell_band": 1.005,
+        "execution_min_error": 0.01,
+        "max_orders": 15,
+        "buy_min_error": 0.02,
+        "sell_min_error": 0.01,
+        "priority": "sell_first",
+        "allocation": "proportional",
+        "quantity_reference": "mark",
+        "cash_mode": "none",
+        "action_budget": 8,
+        "funding_mode": "contingent",
+        "intraday_assumption": "declared_sequence_touch",
+        "planned_funding": "whole_targets"
+      },
+      "funding": "preopen",
+      "policy": {
+        "exit_first": true,
+        "exit_band": 1.0,
+        "stable_gate": 0.03,
+        "parking_max": 0.2,
+        "parking_buffer": 0.02,
+        "parking_buy_band": 1.0
+      },
+      "risk": {},
+      "bps": 10,
+      "path": "OHLC"
+    },
+    "sources": {
+      "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+      "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+      "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+      "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+      "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0",
+      "CODE/c1_frcs_20261016/planner_new.py": "0f7e601dc6fda7d10363a9dead1d3642c2eae37e6a064660a067409503c38595",
+      "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+      "CODE/c1_frcs_20261016/study.py": "13fd6bc2899185eaa27d511eb2db61b1473c1180717cba3a6c0c987e3becabe9",
+      "CODE/run_c1_frcs.py": "f78696e625a557188b7d9c27ed512ef71b2926bfc851898bd98f657fbd9f3765",
+      "CODE/c1_integrate_20261016/integrate_engine.py": "ae1c337a9b8ddf7dc82b9635df5e87fa31465d3e5a190b4d3f6dfad03a2c5f6a",
+      "CODE/c1_integrate_20261016/integrate_study.py": "c63a40c3b4df18f582ab08aba957ca1bb11c04fcbb0d89b83055aaaf3c200105",
+      "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+      "CODE/run_c1_integrate.py": "46bb153104072029ae5a261507afc28072a82f889ff3db0e0c9beffd88c144b1"
+    },
+    "inputs": {
+      "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "declaration_sha": "6df66a52041f8aa76ababf483b6a598f570e5871b68173624c49e9412918112b",
+    "p1_planner_sha": "03afc758035324aa1f6381b124a3cceb294902671eccfa40ae5b8be74b2656af",
+    "p2_alpha_sha": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+  },
+  "files": {
+    "annual_returns.json": "556a0f668b4ed6a4441e4093eb833e8a6b3a91e242f26e6d5da901f68e84fa43",
+    "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+    "daily_account.csv": "3edb3c76f4ed00a9104beba51b598b352ad597dce2774fd72f247da8ae31f8a7",
+    "drawdown_episodes.json": "8a2aba9d503cf022434be96477beead513f05172e7f1287f774e360abb551492",
+    "EXECUTION.json": "2f21bf38a1e0bd2bd98f681b2e6819276db623d0a3dbfc383699ce8f857af8a8",
+    "fills.csv.gz": "f0aee09457955d1635dce4693358bb61bbd9045faa46ac1f414da7d0a8523f0c",
+    "holdings.csv.gz": "e29787a1922abccba888e83c4a637ec8b2c2fd5831325bafa615b59cc33bdf9e",
+    "metrics.json": "0254a7e5258356218507f1c203ea09b1d445671527d9082d46ff8bef78b4b759",
+    "orders.csv.gz": "b64bd25e319c925b6cd3ad8f7d0ef2683f0fdf13d29a6143b7d27d7ab73fabb7",
+    "pending_obligations.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+    "risk_daily.csv": "83d74b355c6ab1f8844ae80d72b33667a763eb4bcbf2adfb76b3abf2e1e049a8",
+    "settlements.csv": "c41d66dc91a0242f7a52386d4b1aaa9f3f1f0b11b9652e3a54c9bb3b23dffee2",
+    "state.npz": "8fdf88c39f8748ed969295b007651e87112b4a57dc65b1ac40a3afd5021f9ddf",
+    "stock_attribution.csv": "b11fc6ef502c01d02b21265758407d31deba775b1a150e572dc0179501879a57",
+    "stock_weight_distribution.csv": "0c2ff4dce6b65ce38027b8718789bbd06260cf79f1ce1c9b5f5c994f129909b4"
+  }
+}

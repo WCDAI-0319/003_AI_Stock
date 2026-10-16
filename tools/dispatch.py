@@ -10,7 +10,7 @@ from pathlib import Path, PureWindowsPath
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.pycache_prefix = str(ROOT / 'DATA/local/pycache')
-from jev_adapter import reject_credentials
+from jev_adapter import JevAdapter, reject_credentials
 
 
 def _policies():
@@ -18,7 +18,8 @@ def _policies():
         'CENTRAL/AI_RUNTIME_LEVELS.json', 'CENTRAL/SKILL_ROUTING_POLICY.json'])
 
 
-def route_task(kind, *, deep=False, reason=None, profile=None, adviser=None, objective=''):
+def route_task(kind, *, deep=False, reason=None, profile=None, adviser=None, objective='',
+               request_jev=False, material_change=False, uncertain=False, sensitive_inputs=None):
     reject_credentials({'objective': objective, 'reason': reason})
     runtimes, policy = _policies()
     if kind not in policy['tasks']:
@@ -37,14 +38,32 @@ def route_task(kind, *, deep=False, reason=None, profile=None, adviser=None, obj
         if runtimes['profiles'][profile]['automatic'] and profile not in eligible:
             raise ValueError('profile is below task floor or outside eligible routing')
         selected = profile
+    # Metadata or a narrow change+domain description establishes need. A task
+    # kind alone never loads credentials; ordinary read/status remains local.
+    change = re.search(r'integrat|modif|chang|fix|optimiz|整合|修改|修補|優化', objective, re.I)
+    domain = re.search(r'account|settle|funding|reservation|capital|跨策略|帳務|交割|買力|預留', objective, re.I)
+    read_only = re.match(r'^\s*(?:(?:read|check|inspect|show|list|status)\b|dispatch\s+status\b|查看|查詢|讀取|檢查|列出)', objective, re.I)
+    need = []
+    if request_jev or adviser is not None: need.append('explicit_request')
+    if uncertain: need.append('uncertain_runtime_choice')
+    if material_change or (change and domain and not read_only): need.append('material_interface_or_accounting_change')
+    triggers = [n for n in need if n in policy['jev']['triggers']]
+    adapter = None
     advice = {'status': 'not_requested'}
     automatic = runtimes['profiles'][selected]['automatic']
-    if adviser is not None and automatic:
+    if triggers:
         if profile is not None:
             advice = {'status': 'skipped', 'reason': 'EXPLICIT_PROFILE'}
+        elif not automatic:
+            advice = {'status': 'skipped', 'reason': 'MANUAL_PROFILE'}
         elif len(eligible) == 1:
             advice = {'status': 'skipped', 'reason': 'UNIQUE_ROUTE'}
         else:
+            if adviser is None:
+                settings = policy['jev']
+                adapter = JevAdapter(model=settings['model'], timeout=settings['timeout_seconds'],
+                                     max_payload_bytes=settings['max_payload_bytes'])
+                adviser = adapter.choose
             state = {'kind': kind, 'objective_summary': objective[:1500],
                      'deep_reason': reason, 'default_profile': selected, 'skills': task['skills']}
             options = {p: ' / '.join([runtimes['profiles'][p]['model'],
@@ -70,13 +89,17 @@ def route_task(kind, *, deep=False, reason=None, profile=None, adviser=None, obj
             except Exception:
                 advice = {'status': 'unavailable', 'reason': 'ADVISER_FAILED'}
     runtime = runtimes['profiles'][selected]
-    return {'kind': kind, 'profile': selected, 'requested_model': runtime['model'],
+    result = {'kind': kind, 'profile': selected, 'requested_model': runtime['model'],
             'requested_reasoning': runtime['reasoning'], 'reason': reason,
             'skills': list(task['skills']), 'automatic': runtime['automatic'],
             'requires_user_decision': not runtime['automatic'],
             'execution_allowed': runtime['automatic'], 'authorization_changed': False,
-            'native_work_started': False, 'observed_runtime': None, 'jev': advice,
+            'native_work_started': False, 'observed_runtime': None, 'jev': advice, 'jev_triggers': triggers,
             'note': 'Runtime request only; task scope and actual host admission remain separate.'}
+    if adapter is not None:
+        adapter.check_sensitive({'objective': objective, 'reason': reason,
+                                 'inputs': sensitive_inputs, 'route': result})
+    return result
 
 
 def _reserved(name):
@@ -164,6 +187,8 @@ def main():
     parser.add_argument('--reason')
     parser.add_argument('--profile')
     parser.add_argument('--jev', action='store_true', help='one optional call with environment credentials')
+    parser.add_argument('--material-interface-change', action='store_true')
+    parser.add_argument('--uncertain-runtime-choice', action='store_true')
     parser.add_argument('--task-id')
     parser.add_argument('--objective', default='')
     parser.add_argument('--deliverable')
@@ -171,19 +196,11 @@ def main():
     parser.add_argument('--write-scope', action='append', default=[])
     parser.add_argument('--input', action='append', default=[])
     args = parser.parse_args()
-    adviser = None
-    adapter = None
-    if args.jev:
-        from jev_adapter import JevAdapter
-        settings = _policies()[1]['jev']
-        adapter = JevAdapter(model=settings['model'], timeout=settings['timeout_seconds'],
-                             max_payload_bytes=settings['max_payload_bytes'])
-        adviser = adapter.choose
     try:
         route = route_task(args.kind, deep=args.deep, reason=args.reason, profile=args.profile,
-                           adviser=adviser, objective=args.objective)
-        if adapter is not None:
-            adapter.check_sensitive({'arguments':vars(args),'route':route})
+                           objective=args.objective, request_jev=args.jev,
+                           material_change=args.material_interface_change,
+                           uncertain=args.uncertain_runtime_choice, sensitive_inputs=vars(args))
         if args.task_id:
             if not args.deliverable or not args.agent:
                 raise ValueError('task preparation requires deliverable and agent')

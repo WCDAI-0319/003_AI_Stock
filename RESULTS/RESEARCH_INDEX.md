@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| C1 INTEGRATE preopen＋Jev auto | 514.44×／9勝、前綴476.51×；2026+64.58%未改善，集中／cash仍在；非Champion | [報告](c1-integrate-preopen-jev-20261016/REPORT.md)、[TASK](c1-integrate-preopen-jev-20261016/TASK.md) |
 | FORWARD.1→RISK→CAPITAL→SELECT（16階段） | RISK492.83×／243.05×各9/9；CAPITAL僅盤前增益，SELECT無；2026未改善，不改Champion、不整合 | [報告](c1-forward-risk-capital-select-20261016/REPORT.md)、[TASK](c1-forward-risk-capital-select-20261016/TASK.md) |
 | C1 P4 前綴泛化與可執行候選 | 360.04×／160.52×各9/9，含事後研究族偏誤；2026同P3、未改善；不改Champion | [主報告](c1-p4-walkforward-20261016/REPORT.md)、[TASK](c1-p4-walkforward-20261016/TASK.md) |
 | C1 P3 九年全勝下最高複利（MDD不選優） | 464.46×／227.25×，A/B同設定、各9/9；25bps仍9/9；2026僅診斷，不改Champion | [主報告](c1-p3-max-compound-annual-20261015/REPORT.md)、[TASK](c1-p3-max-compound-annual-20261015/TASK.md) |

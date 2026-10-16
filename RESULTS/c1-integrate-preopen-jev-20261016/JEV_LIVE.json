@@ -1,0 +1,56 @@
+{
+  "entry": "tools/dispatch.py, no --jev",
+  "task": "c1-integrate-preopen-jev-20261016",
+  "maximum_requests": 1,
+  "attempted_once": true,
+  "retry": false,
+  "timeout_seconds": 15,
+  "route": {
+    "kind": "optimize",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "research",
+      "optimize",
+      "performance"
+    ],
+    "automatic": true,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "success",
+      "choice": "SOL_HIGH",
+      "confidence": 0.78,
+      "probabilities": {
+        "SOL_HIGH": 0.89,
+        "SOL_XHIGH": 0.11
+      },
+      "model": "jev-1.13.0",
+      "usage": {
+        "input_tokens": 459,
+        "output_tokens": 36
+      },
+      "latency_ms": 672.0,
+      "credential_source": "local_file"
+    },
+    "jev_triggers": [
+      "material_interface_or_accounting_change"
+    ],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "observed_host_model": "UNKNOWN",
+  "observed_host_effort": "UNKNOWN",
+  "root_tokens": "UNKNOWN",
+  "helper_count": 0,
+  "helper_tokens": 0,
+  "docs": [
+    "https://docs.typesafe.ai/api",
+    "https://docs.typesafe.ai/primitives/choice",
+    "https://docs.typesafe.ai/patterns/intent-routing"
+  ]
+}

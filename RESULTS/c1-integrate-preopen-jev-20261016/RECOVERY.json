@@ -1,0 +1,9 @@
+{
+  "folder": "DATA/local/outputs/c1-integrate-preopen-jev-20261016/de013f437603c215ac13900b",
+  "old_source_sha256": "49588638b5fb9793bb0ccacee984b4f675474abb34d33643f0968f43a3a1099d",
+  "new_source_sha256": "c63a40c3b4df18f582ab08aba957ca1bb11c04fcbb0d89b83055aaaf3c200105",
+  "change": "post-simulation scoring reference p4 -> frcs.p4 plus exact orphan receipt reuse; strategy/planner/ledger unchanged",
+  "simulation_completed": true,
+  "simulation_repeated": false,
+  "forward_loaded": false
+}

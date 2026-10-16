@@ -1,0 +1,27 @@
+[
+  {
+    "stage": "C1-INTEGRATE.1",
+    "status": "COMPLETE",
+    "evidence": "DECLARATION.json + REFERENCES.json"
+  },
+  {
+    "stage": "C1-INTEGRATE.2",
+    "status": "COMPLETE",
+    "evidence": "HISTORICAL.json + all_cases.csv + RECOVERY.json"
+  },
+  {
+    "stage": "C1-INTEGRATE.3",
+    "status": "COMPLETE",
+    "evidence": "interaction_matrix.csv + HISTORICAL_FREEZE.json"
+  },
+  {
+    "stage": "C1-INTEGRATE.4",
+    "status": "COMPLETE",
+    "evidence": "VALIDATION.json + VERIFIED.json + UNSEEN_IDENTITY.json"
+  },
+  {
+    "stage": "C1-INTEGRATE.5",
+    "status": "COMPLETE",
+    "evidence": "MODEL/c1_integrate_20261016 + REPORT.md + LEDGER_INDEX.json; exact-SHA publication pending"
+  }
+]

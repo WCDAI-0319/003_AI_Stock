@@ -1,0 +1,27 @@
+{
+  "test": "material interface objective without --jev",
+  "route": {
+    "kind": "optimize",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "research",
+      "optimize",
+      "performance"
+    ],
+    "automatic": true,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "live_requests": 0,
+  "gap_confirmed": true
+}

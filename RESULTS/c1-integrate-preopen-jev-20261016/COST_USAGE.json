@@ -1,0 +1,39 @@
+{
+  "jev": {
+    "status": "success",
+    "choice": "SOL_HIGH",
+    "confidence": 0.78,
+    "probabilities": {
+      "SOL_HIGH": 0.89,
+      "SOL_XHIGH": 0.11
+    },
+    "model": "jev-1.13.0",
+    "usage": {
+      "input_tokens": 459,
+      "output_tokens": 36
+    },
+    "latency_ms": 672.0,
+    "credential_source": "local_file"
+  },
+  "root_tokens": "UNKNOWN",
+  "helper_count": 0,
+  "helper_tokens": 0,
+  "actual_host_model": "UNKNOWN",
+  "actual_host_effort": "UNKNOWN",
+  "ci_runs_for_task": 0,
+  "ci_phase": "BEFORE_PUBLICATION",
+  "reused_historical_wallets": 4,
+  "reused_exposed_forward_wallets": 3,
+  "reused_benchmarks": 2,
+  "new_feature_caches": 0,
+  "new_wallets": 13,
+  "full_wallets": 10,
+  "compact_wallets": 3,
+  "daily_rows": 24506,
+  "new_result_bytes": 48470469,
+  "new_result_files": 237,
+  "largest_result_file": "RESULTS/c1-integrate-preopen-jev-20261016/ledgers/9d83a5dffb8937c65e94732b/holdings.csv.gz",
+  "largest_result_bytes": 2366390,
+  "rerun_prior_studies": false,
+  "post_simulation_recovery_reused": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "FROZEN_RESEARCH_NO_NEW_FORWARD_DATA",
+  "freeze_sha256": "1abec6f8608b7d790147dd4462b0be47590f3d922829f68793a7ecba53ef7b71",
+  "sources": {
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+    "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+    "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+    "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0",
+    "CODE/c1_frcs_20261016/planner_new.py": "0f7e601dc6fda7d10363a9dead1d3642c2eae37e6a064660a067409503c38595",
+    "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+    "CODE/c1_frcs_20261016/study.py": "13fd6bc2899185eaa27d511eb2db61b1473c1180717cba3a6c0c987e3becabe9",
+    "CODE/run_c1_frcs.py": "f78696e625a557188b7d9c27ed512ef71b2926bfc851898bd98f657fbd9f3765",
+    "CODE/c1_integrate_20261016/integrate_engine.py": "ae1c337a9b8ddf7dc82b9635df5e87fa31465d3e5a190b4d3f6dfad03a2c5f6a",
+    "CODE/c1_integrate_20261016/integrate_study.py": "c63a40c3b4df18f582ab08aba957ca1bb11c04fcbb0d89b83055aaaf3c200105",
+    "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+    "CODE/run_c1_integrate.py": "46bb153104072029ae5a261507afc28072a82f889ff3db0e0c9beffd88c144b1"
+  },
+  "declaration_sha256": "6df66a52041f8aa76ababf483b6a598f570e5871b68173624c49e9412918112b",
+  "already_exposed_through": "2026-10-12",
+  "new_unseen_observations": 0,
+  "champion_changed": false,
+  "protocol": "Reuse P4 PROSPECTIVE.json: distinct new manifest, unchanged old prefix, same account state; no new-data/LIVE stage executed"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "new_wallets": 13,
+  "full_wallets": 10,
+  "compact_wallets": 3,
+  "reused_baselines": 4,
+  "daily_rows": 24506,
+  "stages_complete": 5,
+  "simulations_run": 0,
+  "checks": [
+    "unchanged original calc/FREEZE and PIT inputs",
+    "new source fingerprints and post-simulation recovery",
+    "finite matrix/annual-first ranking/MDD report-only",
+    "prior-year prefix scores/P3 cold-start/one account",
+    "exposed2026 after historical freeze",
+    "prior-close decisions/15 actual tickets",
+    "no planned unfilled sale credit/reservations",
+    "NAV/holdings/fills/fees/settlements/pending",
+    "concentration/profit attribution",
+    "quota6 off exact account equivalence",
+    "Jev one call/host UNKNOWN"
+  ],
+  "synthetic_and_receipt_tests": 106,
+  "package": "PASS",
+  "originals_checked": false,
+  "research_simulations_repeated": 0,
+  "jev_live_requests": 1,
+  "root_tokens": "UNKNOWN",
+  "helper_tokens": 0,
+  "actual_host_model": "UNKNOWN",
+  "actual_host_effort": "UNKNOWN"
+}

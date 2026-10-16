@@ -101,11 +101,13 @@ P4已完成條件式前綴協定及凍結方法；下面缺的是新候選固定
 
 | 階段ID | 狀態 | 目標／新增缺口 | 已完成來源 | 前置依賴 | 成果驗收 |
 |---|---|---|---|---|---|
-| C1-INTEGRATE.1 | PLANNED | 少量可整合機制與接口／來源，固定P3/P4與Champion對照 | P1～P4、增量Job原報告 | 至少一項增量結果＋FORWARD.1 | 每機制列新／否定證據，不要求全分支或新raw完成 |
-| C1-INTEGRATE.2 | PLANNED | 同基準單機制消融，確認效果來自哪個變更 | 各Job單變量帳戶 | INTEGRATE.1 | 相同輸入／設定直接引用，只算真正差異，不重跑舊研究 |
-| C1-INTEGRATE.3 | PLANNED | 少量必要組合，風險／選股／預留／票位只在一帳戶發生 | 單機制有效結果與負例 | INTEGRATE.2 | 無雙帳戶／各給15票／重複預留，含未成成本，不拼接年度冠軍 |
-| C1-INTEGRATE.4 | PLANNED | 2017–2025／前綴、5/10/25bps、倍數／年超額及集中 | P3/P4 KPI與驗證方法 | INTEGRATE.3 | 近期C1偏好選優、MDD只報，全KPI／修復／cash／主要股貢獻，2026只凍結後診斷 |
-| C1-INTEGRATE.5 | PLANNED | 凍結可重現新版本／未見邊界，說明是否值得換候選 | INTEGRATE.4、FORWARD規格 | INTEGRATE.4 | 無增量保留P3／原版與否定結果，研究發布非Champion或實盤啟用 |
+| C1-INTEGRATE.1 | COMPLETE | 少量可整合機制與接口／來源，固定P3/P4與Champion對照 | P1～P4、增量Job原報告 | 至少一項增量結果＋FORWARD.1 | 每機制列新／否定證據，不要求全分支或新raw完成 |
+| C1-INTEGRATE.2 | COMPLETE | 同基準單機制消融，確認效果來自哪個變更 | 各Job單變量帳戶 | INTEGRATE.1 | 相同輸入／設定直接引用，只算真正差異，不重跑舊研究 |
+| C1-INTEGRATE.3 | COMPLETE | 少量必要組合，風險／選股／預留／票位只在一帳戶發生 | 單機制有效結果與負例 | INTEGRATE.2 | 無雙帳戶／各給15票／重複預留，含未成成本，不拼接年度冠軍 |
+| C1-INTEGRATE.4 | COMPLETE | 2017–2025／前綴、5/10/25bps、倍數／年超額及集中 | P3/P4 KPI與驗證方法 | INTEGRATE.3 | 近期C1偏好選優、MDD只報，全KPI／修復／cash／主要股貢獻，2026只凍結後診斷 |
+| C1-INTEGRATE.5 | COMPLETE | 凍結可重現新版本／未見邊界，說明是否值得換候選 | INTEGRATE.4、FORWARD規格 | INTEGRATE.4 | 無增量保留P3／原版與否定結果，研究發布非Champion或實盤啟用 |
+
+本輪整合514.436168×／9勝、前綴476.510476×／9勝，2026+64.5827%未改善。有限消融與兩組交互、13新wallet及Jev最小auto驗證見[c1-integrate報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)。僅preopen，原Champion保持。
 
 ## C1-LIVE：實盤待確認，不阻斷研究
 
@@ -134,4 +136,4 @@ P4已完成條件式前綴協定及凍結方法；下面缺的是新候選固定
 | 依賴 | 前置欄研究先後，跨Job讀已完成成果，共用資料／回測只處理一次 | **不得把原生parent的阻擋依賴語意當Project→Job→階段的包含關係**；將來按真實原生schema分開映射，本輪不呼叫Workboard |
 | 狀態／來源 | COMPLETE連原RESULTS／HISTORY，未做為PLANNED/DEFERRED | 非已安裝、同步、啟用看板或RUNNING受理 |
 
-本輪授權已完成至SELECT.5。下一輪若獲指示，可從C1-INTEGRATE的有限消融／必要組合研究接續；本輪未執行INTEGRATE、FORWARD.2～.5、LIVE或C2/C3。研究身份已固定，新資料不足不阻斷歷史工作；同範圍單一Writer、同案只算一次。**本任務結束即停止，不自行發布或啟動下一Job。**
+最新同任務授權已完成INTEGRATE.1～.5與Jev最小自動選路驗證；前輪FORWARD.1／RISK／CAPITAL／SELECT仍保持原成果，不重跑。FORWARD.2～.5、LIVE、C2/C3未啟動，沒有新資料、看板、下一研究Task或實盤授權。本任務發布／CI驗證後停止，不自行啟動下一Job。

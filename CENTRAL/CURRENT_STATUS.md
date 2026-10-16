@@ -1,21 +1,13 @@
 # 目前主線
 
-2026-10-16。FORWARD.1→RISK→CAPITAL→SELECT共16階段已完成發布，成果6941b60、exact-SHA CI PASS。[本輪報告](../RESULTS/c1-forward-risk-capital-select-20261016/REPORT.md)：RISK漸進再進場492.827168×／243.049974×各9/9，較P3+6.11%／+6.95%；CAPITAL僅盤前480.836293×有增益，SELECT無增益。2026 RISK+64.36%／+6.01%反低於P3，不認定真OOS改善。原Champion／FREEZE保持，未跨Job整合。
+2026-10-16。c1-integrate-preopen-jev-20261016 完成研究與本地驗證，交付／exact-SHA CI進行中；同一原Writer、helper=0。[報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)、[TASK](../RESULTS/c1-integrate-preopen-jev-20261016/TASK.md)。
 
-現行Champion（保持不變）：preopen287.248952倍；settled129.580633倍。局部風控參考：219.652003／108.371222倍。原始FREEZE是MODEL/c1_execution_activation_20261014/FREEZE.json；完整報告與原22帳戶重播receipt在RESULTS/c1_execution_activation_20261014。
+最新歷史研究候選（非Champion）：preopen RISK probe＋quota6＋原parking gate，2017–2025 **514.436168倍／CAGR100.24%／9/9勝0050**；MDD42.64%、平均經濟現金22.05%。比P3最終資產+10.76%、比RISK+4.38%；25bps245.006982倍／9勝，條件式前綴476.510476倍／9勝，仍有族／冷啟動回看偏誤。
 
-2017–2025研究與滾動驗證；2026单年至10/12、186交易日、fresh1m，为已曝光诊断。最大投报按历史选择，未因2026更换winner。15／20／25／30上限已有實測，最後均可沿用實際15票設定；持股數没有15限制。
+2026單年截至10/12、186日、fresh1m、已曝光診斷：最新歷史候選+64.5827%，原RISK+64.3563%、P3+70.0926%、0050+76.7285%；沒有用2026換winner。原Champion保持preopen287.248952／settled129.580633倍及其FREEZE；本輪沒有新settled搜尋或新前瞻資料。集中仍高：最高單股62.66%、前三淨獲利42.33%；現金／2026未改善。
 
-仍保留的研究／實盤確認問題見 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)；數值與已測原因以主報告為準。
+INTEGRATE.1～.5共7新歷史、3compact敏感度、1連續前綴、2個2026診斷，13wallet／24,506日列；4歷史基準按SHA引用，原44／696格均未重跑。消融顯示舊quota6同時改了parking gate，不能把全部增益歸因票位；本輪保留原gate的交互更佳。缺價carry共同代理曾單日超92%NAV，盤前券商買力／銀行時序／公司行動／容量與PIT vintage仍未實盤認證，見[OPEN_PROBLEMS](OPEN_PROBLEMS.md)。
 
-ACTIVE：無；[c1-forward-risk-capital-select-20261016](../RESULTS/c1-forward-risk-capital-select-20261016/TASK.md) COMPLETE；95測試、74新帳戶／150,308日列與package PASS。16階段checkpoint已存；INTEGRATE、FORWARD.2～.5、LIVE、C2/C3保持未執行，無下一派工。
+Jev既有入口已補policy按需auto-trigger；普通read/status、明示profile、唯一選項不讀憑證／不呼叫。正常入口無--jev一次真API SUCCESS，jev-1.13.0建議SOL_HIGH，459input/36output、672ms，無重試。既有gitignored本機.env來源loader保持；實際宿主model/effort/root token UNKNOWN，helper=0/token=0。普通缺key／服務失敗仍確定性fallback；App／OS重啟、服務帳戶及上游宿主控制未宣稱修復。
 
-既有研究[c1-p4-walkforward-20261016](../RESULTS/c1-p4-walkforward-20261016/TASK.md) COMPLETE；82項測試、14新帳戶（10完整／4compact）、26,700日列及package PASS。4有限協定×2買力，未重跑舊網格；歷史凍結後5/25bps均9/9，2026不調參，沒有改善2026失分。P1/P2/P3與原FREEZE全部保持，固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)。
-
-前次治理完成證據保持原檔。Jev 原先缺程序環境 key；現按忽略的本機設定自動唯讀載入既有 TW_Stock/.env，無手動注入，正常入口驗收成功。新 Python 程序可重新讀取設定；桌面 App／OS 重啟及其他服務帳戶尚未實測。上游宿主派工拒絕仍未宣稱已修復。
-
-派工由 tools/dispatch.py 準備唯一 TASK，再使用宿主 Agent 工具；準備不等於受理。實際宿主模型須另記觀測證據，未觀測就記未知。
-
-NEXT／DEFERRED 的工作顺序由 [ROADMAP](ROADMAP.md) 管。未增加 raw 補齊或治理作完成條件。Jev 無可用環境 key 或授權本機來源時採確定性 routing；CI 無本機設定正常 fallback。
-
-新repo的本機入口：CODE/run_c1.py；資料來源DATA/SOURCE_MANIFEST.json，執行輸出DATA/local。舊4.8GiB左右研究、原始資料與cache留在原位，回查HISTORY/LOCAL_EVIDENCE_INDEX.json；勿把早期三候選README當目前主線。
+執行入口：[可攜候選重播](../CODE/replay_c1_integrate.py)、原Champion CODE/run_c1.py；新MODEL/c1_integrate_20261016只是研究身份。ROADMAP中FORWARD.2～.5仍PLANNED、LIVE/C2/C3仍DEFERRED；INTEGRATE.5結束後停止，沒有下一派工、券商操作、Slack或Champion替換。精確SHA/CI與檢查見JOB_STATE／TASK。

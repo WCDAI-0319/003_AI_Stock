@@ -1,0 +1,101 @@
+{
+  "task": "c1-integrate-preopen-jev-20261016",
+  "funding": "preopen",
+  "new_cases": [
+    {
+      "name": "parking_off",
+      "params": {
+        "risk": "base",
+        "capital": "p3_off"
+      },
+      "eligible": true
+    },
+    {
+      "name": "expanded_original",
+      "params": {
+        "risk": "base",
+        "capital": "expanded_original"
+      },
+      "eligible": true
+    },
+    {
+      "name": "quota6_original",
+      "params": {
+        "risk": "base",
+        "capital": "quota6_original"
+      },
+      "eligible": true
+    },
+    {
+      "name": "quota6_off",
+      "params": {
+        "risk": "base",
+        "capital": "quota6_off"
+      },
+      "eligible": true
+    },
+    {
+      "name": "risk_latched",
+      "params": {
+        "risk": "latched",
+        "capital": "p3"
+      },
+      "eligible": false
+    },
+    {
+      "name": "risk_quota6",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "eligible": true
+    },
+    {
+      "name": "risk_quota6_original",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "eligible": true
+    }
+  ],
+  "objective": [
+    "annual wins >0050 2017-2025",
+    "continuous final wealth"
+  ],
+  "risk_report_only": true,
+  "main_cost_bps": 10,
+  "initial_capital": 1000000,
+  "path": "OHLC",
+  "max_actual_tickets": 15,
+  "reused": [
+    "P3",
+    "RISK_full",
+    "RISK_probe",
+    "CAPITAL_quota6"
+  ],
+  "ablation_ladder": [
+    "P3 -> expanded_original: intent cap only, original parking gate",
+    "expanded_original -> quota6_original: sell ticket quota/reordering only",
+    "quota6_original -> CAPITAL_quota6: parking eligibility gate only",
+    "P3 -> parking_off and quota6_original -> quota6_off: parking feature removal under each execution setting",
+    "P3 / RISK_latched / RISK_full / RISK_probe: exit and recovery contrasts; interactions explicitly not additive"
+  ],
+  "cross": [
+    "risk_quota6",
+    "risk_quota6_original"
+  ],
+  "not_tested": {
+    "RISKxSELECT": "all SELECT increments failed P3; overlapping entry confirmation risks delay; no evidence warrants extra search",
+    "CAPITALxSELECT": "no positive SELECT mechanism; avoid unbounded grid",
+    "settled": "reference only, no new search"
+  },
+  "validation": [
+    "historical selection then freeze",
+    "winner 5/25bps and OLHC; reuse exact prior if retained",
+    "one expanding-prefix continuous account, 2017-19 P3 cold start; existing family exposed",
+    "two crossed fixed cases 2026 fresh1m diagnostic only after freeze"
+  ],
+  "new_unseen_observations": 0,
+  "helpers": 0
+}

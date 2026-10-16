@@ -1,0 +1,6 @@
+strategy,period,reduced_target_days,market_up_reduced_days,daily_return_difference_sum
+RISK_probe,historical,639,315,-0.06157373904683028
+risk_quota6,historical,639,315,-0.09555272275698534
+risk_quota6_original,historical,639,315,-0.05632681381732618
+risk_quota6,2026,59,27,0.0014199307081228518
+risk_quota6_original,2026,59,27,0.0026983032235389226
