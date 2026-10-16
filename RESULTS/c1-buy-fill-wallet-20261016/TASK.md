@@ -1,6 +1,6 @@
 # c1-buy-fill-wallet-20261016
 
-狀態：RUNNING；2026-10-16本對話Do原C_AIStock_1受理，唯一Writer／價格與帳務計算者。INPUT blob20995bb48b3a8062ee4a7d98f40be5d68fd4c88a，dispatch0f0c56e8eab2637bb317457954cef6cf050f3183，base39fe5206402fa23ab390365782471f427cb3c9a1；乾淨ff-only至bb522cbd57d5b67b758b887901d448b53e8985fd，遠端僅INPUT/STATE更新。
+狀態：COMPLETE；2026-10-16本對話Do原C_AIStock_1受理，唯一Writer／價格與帳務計算者。INPUT blob20995bb48b3a8062ee4a7d98f40be5d68fd4c88a，dispatch0f0c56e8eab2637bb317457954cef6cf050f3183，base39fe5206402fa23ab390365782471f427cb3c9a1；乾淨ff-only至bb522cbd57d5b67b758b887901d448b53e8985fd，遠端僅INPUT/STATE更新。
 
 目的／停止：五固定Preopen候選F0精確復用、IDEAL與F1完整連續帳戶；2017–2025最多10新帳戶，固定後2026 fresh1m至10/12最多10個已曝光診斷。35bps每邊總摩擦、同1m、15票、9/9勝同成本0050優先再複利；MDD／集中只報。交付績效／瓶頸與最多2–3後續假說即停，不啟動M/I/MI、H2、牛熊分類、訊號／出場優化、LIVE/FORWARD/C2/C3或替換Champion。
 
@@ -24,7 +24,7 @@ IDEAL只在原成交function合成事件中，對已預留BUY、原有效bar/vol
 4. 新完整帳戶發布、KPI／年報酬／現金預留／場景與股貢獻對照、機制差異與不可加總歸因、最多三後續假說。
 5. 獨立來源／帳務／預留／持倉／交割／KPI驗證、合成／package與exact-SHA既有CI，main發布、完成後停。
 
-目前：1 RUNNING，其他PENDING；尚無新歷史或2026績效結果。既有Roadmap／診斷／35bps evidence按原身份引用。
+起始checkpoint當時：1 RUNNING，其餘PENDING；實際完成證據依下方紀錄。既有Roadmap／診斷／35bps evidence按原身份引用。
 
 執行前排錯：IDEAL首案至2025-04-30在舊validation-only函式失敗，reserved768384548.1142328比cash768384548.1142325多2.384e-7，僅2 ULP，原絕對1e-7容差不足；尚無完成receipt或輸出帳戶。隔離副本將此被丟棄的舊驗證結果容差改max(1e-7,8 ULP)，實際Planner預留／SettlementBook／成交與金額不變，舊檔bytes不改。新增合成回歸先RED，允許2ULP、0.01元超支仍拒絕；其餘六案例已PASS。此屬既有授權最小排錯，不增加策略參數或研究情境。
 
@@ -79,3 +79,9 @@ Checkpoint3 COMPLETE：相同來源/情境10個2026 fresh1m診斷完成；先歷
 22:05同任務補充已受理：發布前遠端dcca45a加入CI省額規格（最新INPUT blob bb3a8c27511ca6c4bca60204d795aab17df81698／補充dispatch6addbfd978b78295341ecd0fef21460bf5798792），原研究範圍／20完成帳戶及source hashes保持。首次push因遠端前進被拒，未觸發本輪CI；rebase只在STATE尾段衝突，依resolving-merge-conflicts保留遠端補充與本機實際RUNNING兩種意圖，未重播策略。
 
 CI最小修補完成並核對：push/PR八個指定敘事paths-ignore、workflow_dispatch、同workflow/ref取消過期、setup-python pip cache；單job／原固定action SHA／read權限／測試／package／timeout均保持。YAML區塊與縮排靜態核對、15個純文件／程式／依賴／模型／帳戶／混合情境PASS；無新增測試／依賴／job／matrix／排程或artifact上傳。WORKSPACE_POLICY只補一句source CI＋純文件closure規則。126本機測試、帳務、package成果復用。首次成果source包含本修補，只跑一輪exact-SHA CI；closure只改已忽略敘事並標[skip ci]，不再要求其自身CI。若billing拒跑只記真實BLOCKED_BILLING，不加購或重試。54分鐘快照非即時餘額、不宣稱節省比例。
+
+Checkpoint5 COMPLETE：成果47cc8614f00b7893a645819b3b18cb9570941b4c已push main；exact-SHA CI 38915049036 completed/success，URL https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38915049036 。既有CI含本次workflow變更及126測試／package均PASS；本機20新帳戶獨立核對／來源／126測試／package證據保留，不再重跑研究或測試。
+
+本輪總計：20成功新wallet，12原F0/0050 receipt復用，2個完成前浮點排錯中止嘗試，原研究重播0，helper0、Jev API0；宿主model/effort/root token UNKNOWN。保存全日訂單／成交／持倉／現金／NAV／貢獻、KPI／逐年／場景／次決策；沒有新9/9可執行研究候選，不以2026反選、不改Champion。最多兩個後續問題僅供Read，未啟動下一研究。
+
+CI節流驗收：本輪唯一成果source run成功，未分修補另跑CI；純文件closure只修改paths-ignore涵蓋的TASK/STATE/CURRENT/ROADMAP並標[skip ci]，因此不要求／宣稱closure自身完整CI PASS。VERIFIED是來源提交前本機驗證快照，其中PENDING指當時；此TASK與STATE記實際雲端完成。最終只核remote HEAD／乾淨工作樹，停止。

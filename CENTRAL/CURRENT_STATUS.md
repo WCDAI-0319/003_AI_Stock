@@ -1,6 +1,6 @@
 # 目前主線
 
-2026-10-16。c1-buy-fill-wallet-20261016 計算／報告及首次獨立核對完成，待完整測試／發布CI。[報告](../RESULTS/c1-buy-fill-wallet-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-wallet-20261016/TASK.md)。20新完整帳戶、12份F0/0050精確復用；35bps、Preopen、15票。F1首次建倉1.00歷史97.22～125.38倍，五套均低於各自F0、仍8/9、2025失敗；2026單年F1+79.90%～+83.88%，高於同成本0050+76.29%，只作已曝光診斷、不反選。
+2026-10-16。c1-buy-fill-wallet-20261016 COMPLETE，成果47cc861／exact-SHA CI 38915049036 PASS；126測試、package與23,800日帳獨立核對PASS。[報告](../RESULTS/c1-buy-fill-wallet-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-wallet-20261016/TASK.md)。20新完整帳戶、12份F0/0050精確復用；35bps、Preopen、15票。F1首次建倉1.00歷史97.22～125.38倍，五套均低於各自F0、仍8/9、2025失敗；2026單年F1+79.90%～+83.88%，高於同成本0050+76.29%，只作已曝光診斷、不反選。
 
 IDEAL歷史約12,977～14,364倍包含當日低價以上仍按更低原限價買入的反事實，**不是可執行績效或可追回收益上界**。F1未成／經濟現金改善但複利降，優先待決策為入場定價／品質，其次資金×持有退出鏈。未改Champion／FREEZE，未跑M/I/MI、H2、牛熊分類或新優化；完成本輪後停在使用者決策點。
 
@@ -27,3 +27,5 @@ INTEGRATE.1～.5共7新歷史、3compact敏感度、1連續前綴、2個2026診�
 前輪Jev既有入口已補policy按需auto-trigger；普通read/status、明示profile、唯一選項不讀憑證／不呼叫。正常入口無--jev一次真API SUCCESS，jev-1.13.0建議SOL_HIGH，459input/36output、672ms，無重試。既有gitignored本機.env來源loader保持；實際宿主model/effort/root token UNKNOWN，helper=0/token=0。普通缺key／服務失敗仍確定性fallback；App／OS重啟、服務帳戶及上游宿主控制未宣稱修復。
 
 執行入口：[可攜候選重播](../CODE/replay_c1_integrate.py)、原Champion CODE/run_c1.py；新MODEL/c1_integrate_20261016只是研究身份。ROADMAP中FORWARD.2～.5仍PLANNED、LIVE/C2/C3仍DEFERRED；INTEGRATE.5當時已交付停止，後續成本／根因成果及本次文件規劃另列，未有新研究啟動、券商操作、Slack或Champion替換。精確SHA/CI與檢查見JOB_STATE／TASK。
+
+Actions本輪同源修補已生效：指定純文件paths-ignore、手動入口、同workflow/ref取消過期及pip cache；本輪僅一次成果source CI，敘事收尾跳過且不冒稱其自身CI PASS。沒有加購或改預算。

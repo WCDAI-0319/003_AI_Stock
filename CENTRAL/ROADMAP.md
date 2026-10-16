@@ -14,8 +14,8 @@
 | 基礎：P1～P4、RISK／CAPITAL／SELECT | 既有階段COMPLETE | 局部增益、現金／集中及泛化問題已辨識 | 下方原成果表與階段表 | 保留正負結果／原任務ID | 只做與已完成案例不同的增量 |
 | 基礎：C1-INTEGRATE、35bps驗證 | INTEGRATE.1～.5與成本輪COMPLETE | 10bps候選9/9，35bps五套皆8/9、2025失敗 | [整合](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)、[35bps](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md) | 同成本0050／完整帳戶 | 以35bps作新主比較，原數字不改寫 |
 | 基礎：BUY根因，C1-CAPITAL | 診斷COMPLETE | 未成主要是模型限價未觸；shadow不是策略收益 | [根因報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)／[VERIFIED](../RESULTS/c1-buy-fill-rootcause-20261016/VERIFIED.json) | 原因、預留、去重分布與兩假說 | 近期先回答「買到後依原出場規則，整體賺多少」 |
-| 1．完整帳戶對照，C1-CAPITAL×INTEGRATE | 計算完成；驗證／發布中 | 原版／理想成交診斷／首次建倉1.00，最終複利差多少 | 五固定候選、既有35bps帳戶與同成本0050 | 同一連續帳戶全KPI、逐日帳務與訂單 | 結果支持調買法、資金、訊號或出場哪個瓶頸 |
-| 2．結果Read與歸因，C1-CAPITAL×RISK×SELECT | 本輪報告已落地；待發布核實 | 新增買到、原已成變貴／縮量、資金排擠、持有／退出的效果 | 完整帳戶對照 | 全期／逐年差異與機制分解，不能僅看標記收益 | 確定下一項少量增量，不預定根因 |
+| 1．完整帳戶對照，C1-CAPITAL×INTEGRATE | COMPLETE；本輪已交付 | 原版／理想成交診斷／首次建倉1.00，最終複利差多少 | 五固定候選、既有35bps帳戶與同成本0050 | 同一連續帳戶全KPI、逐日帳務與訂單 | 結果支持調買法、資金、訊號或出場哪個瓶頸 |
+| 2．結果Read與歸因，C1-CAPITAL×RISK×SELECT | COMPLETE；停在下一決策點 | 新增買到、原已成變貴／縮量、資金排擠、持有／退出的效果 | 完整帳戶對照 | 全期／逐年差異與機制分解，不能僅看標記收益 | 確定下一項少量增量，不預定根因 |
 | 3．事前市場×個股狀態，C1-RISK×SELECT | PLANNED | 上行／下行／震盪／轉折／UNKNOWN能否事前辨識 | 先Read，再用既有可重現訊號／原G可得部分 | 定義、覆蓋、切換／延遲、稀疏格／集中與誤判 | 狀態是否足以支持條件規則；不逐格選最佳 |
 | 4．條件化單機制，C1-SELECT／CAPITAL／RISK | PLANNED | 選股、配置、買法、持有停利、認賠與恢復，哪項有增量 | 固定狀態與瓶頸；下方假說矩陣 | 每次只改一項、固定原策略對照 | 無改善留否定結果；不要求每候選各一套規則 |
 | 5．必要交互及連續帳戶整合，C1-INTEGRATE | 新增PLANNED；舊五階段COMPLETE | 局部優點能否合起來，切換有何代價 | 至少一項支持的單機制，不要求全分支完成 | 少量兩兩交互、消融、同一帳戶整合 | 是否保留新研究候選；不自動替換Champion |
@@ -38,7 +38,7 @@
 
 ## 第一優先：成交後按原出場規則的完整績效
 
-本節已由使用者另行授權c1-buy-fill-wallet-20261016，20個新帳戶與Read報告已落地，待發布核實；其他後續研究仍PLANNED。固定五個Preopen候選：`P3`、`CAPITAL_quota6`、`RISK_probe`、`risk_quota6`、`risk_quota6_original`。問題是買到後依原選股、風險、獲利、持有及退出規則走完，整體最終報酬是多少；5／10／20D標記收益只提供線索。
+本節已由使用者另行授權c1-buy-fill-wallet-20261016，20個新帳戶與Read報告已完成核驗／發布；其他後續研究仍PLANNED。固定五個Preopen候選：`P3`、`CAPITAL_quota6`、`RISK_probe`、`risk_quota6`、`risk_quota6_original`。問題是買到後依原選股、風險、獲利、持有及退出規則走完，整體最終報酬是多少；5／10／20D標記收益只提供線索。
 
 | 對照 | 固定與改動 | 成交／資金界線 | 結果用途 |
 |---|---|---|---|

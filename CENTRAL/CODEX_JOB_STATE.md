@@ -5,13 +5,13 @@ input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: bb3a8c27511ca6c4bca60204d795aab17df81698
 dispatch_commit: 6addbfd978b78295341ecd0fef21460bf5798792
 dispatch_base_main: 39fe5206402fa23ab390365782471f427cb3c9a1
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 executor: 原 C_AIStock_1 Codex；唯一Writer／價格與帳務計算者；原對話Do job，不走Slack
-report_path: RESULTS/c1-buy-fill-wallet-20261016/REPORT.md（受理後由原Codex建立）
-task_path: RESULTS/c1-buy-fill-wallet-20261016/TASK.md（受理後建立）
-completion_sha: NONE
-ci_result: NOT_RUN_FOR_TASK
+report_path: RESULTS/c1-buy-fill-wallet-20261016/REPORT.md
+task_path: RESULTS/c1-buy-fill-wallet-20261016/TASK.md
+completion_sha: 47cc8614f00b7893a645819b3b18cb9570941b4c
+ci_result: PASS — 38915049036 exact source SHA;126 tests/package; closure documentation skipped, not independently CI passed
 
 使用者2026-10-16 21:48「Go 做到下一個決策點」授權本輪完整帳戶研究。五固定Preopen候選，原35bps基準精確復用；新增IDEAL只放寬合格BUY限價未觸、F1首次建倉1.00，按原獲利／出場／風控規則逐日重算同一帳戶。2017–2025歷史最多10新情境；固定方案後2026至10/12相同最多10新情境只診斷。單邊35bps、實際≤15票、9/9勝同成本0050優先再複利。必要新adapter／完整新帳戶／獨立核對／main發布／exact-SHA CI連續完成。
 停止點＝完整績效與瓶頸歸因交付，讓使用者決定後續調買法、資金、訊號或出場；不自行跑M/I/MI、牛熊分類、H2、新價位／出場網格、下一研究，不改Champion/FREEZE、不啟動LIVE/FORWARD/C2/C3。原Writer單線；Jev按policy按需。已發布不等於原宿主受理或執行，需原Codex對話Do job。
@@ -26,3 +26,7 @@ ci_result: NOT_RUN_FOR_TASK
 實際受理：2026-10-16本對話Do，原Writer同TASK已開始；結果前場景／有限hook／計畫已保存TASK。helper0、Jev0，未重跑原基準。
 
 22:05補充實際已接續：CI最小修補／15情境核對完成，研究與本機PASS成果復用；接續一次成果source CI，純文件closure跳過。遠端更新引起的STATE衝突已保留雙方意圖，不重新派工或啟動下一研究。
+
+本任務COMPLETE：成果47cc8614f00b7893a645819b3b18cb9570941b4c／CI https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38915049036 completed/success，精確head_sha已核；20新wallet／12原基準復用，獨立23,800日帳與126測試／package PASS，CI修補同輪通過。本輪唯一成果CI，未重送；純文件closure採[skip ci]，不稱其自身CI PASS。VERIFIED保存本機核對時狀態，實際雲端結果以此回執及TASK為準。
+
+決策點：F1五套歷史均低於F0、仍8/9，2026改善不反選；IDEAL包含普通low之下假設成交，不能當可執行上界。REPORT/next_decision已交付，後續M/I/MI、H2、牛熊分類、訊號/出場優化與LIVE/FORWARD/C2/C3未啟動，Champion/FREEZE不變；原Writer停止，helper0、Jev API0。
