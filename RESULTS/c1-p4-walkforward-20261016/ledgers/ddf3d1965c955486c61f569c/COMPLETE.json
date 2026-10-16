@@ -1,0 +1,1196 @@
+{
+  "completed_at_utc": "2026-10-16T04:25:09.607736+00:00",
+  "fingerprint": {
+    "funding": "settled",
+    "plan": {
+      "method": "recent3",
+      "schedule": {
+        "2017": {
+          "kind": "legacy_p2",
+          "recipe": {
+            "kind": "slow",
+            "lookback": 240,
+            "n": 6,
+            "mix": 0.35
+          }
+        },
+        "2018": {
+          "kind": "legacy_p2",
+          "recipe": {
+            "kind": "slow",
+            "lookback": 240,
+            "n": 6,
+            "mix": 0.35
+          }
+        },
+        "2019": {
+          "kind": "legacy_p2",
+          "recipe": {
+            "kind": "slow",
+            "lookback": 240,
+            "n": 6,
+            "mix": 0.35
+          }
+        },
+        "2020": {
+          "kind": "dynamic",
+          "source": "core_market",
+          "threshold": -0.05,
+          "high": 0.75,
+          "low": 0.0,
+          "market_gate": true
+        },
+        "2021": {
+          "kind": "dynamic",
+          "source": "core_market",
+          "threshold": -0.025,
+          "high": 0.75,
+          "low": 0.0,
+          "market_gate": true,
+          "long": {
+            "power": 1.25
+          }
+        },
+        "2022": {
+          "kind": "dynamic",
+          "source": "core_market",
+          "threshold": -0.05,
+          "high": 0.3,
+          "low": 0.0,
+          "market_gate": true
+        },
+        "2023": {
+          "kind": "dynamic",
+          "source": "core_market",
+          "threshold": 0.0,
+          "high": 0.3,
+          "low": 0.0,
+          "market_gate": true
+        },
+        "2024": {
+          "kind": "dynamic",
+          "source": "core_market",
+          "threshold": 0.0,
+          "high": 0.5,
+          "low": 0.0,
+          "market_gate": true
+        },
+        "2025": {
+          "kind": "dynamic",
+          "source": "core_market",
+          "threshold": -0.025,
+          "high": 0.75,
+          "low": 0.0,
+          "market_gate": true,
+          "long": {
+            "power": 1.25
+          }
+        }
+      },
+      "selected": {
+        "2017": "1c947b1a492cf41bc9ebdcac",
+        "2018": "1c947b1a492cf41bc9ebdcac",
+        "2019": "1c947b1a492cf41bc9ebdcac",
+        "2020": "1a48cf471c22dcc16bee1031",
+        "2021": "de5b766c0acb25f92aee8098",
+        "2022": "b2d848f62c8dbe9e94233042",
+        "2023": "2828f341bf1deeaf2a70386b",
+        "2024": "32296cabda9e4ac305bb387d",
+        "2025": "de5b766c0acb25f92aee8098"
+      },
+      "proof": [
+        {
+          "year": 2020,
+          "train_years": [
+            "2017",
+            "2018",
+            "2019"
+          ],
+          "training_end": "2019-12-31",
+          "chosen": "1a48cf471c22dcc16bee1031",
+          "scores": [
+            {
+              "id": "0ddd4fb7040ed53a409b24a1",
+              "wins": 3,
+              "multiple": 3.526142883435232
+            },
+            {
+              "id": "11bda304775f85fc7a029903",
+              "wins": 3,
+              "multiple": 2.861710764495955
+            },
+            {
+              "id": "11e9e00e0847bba6af15466f",
+              "wins": 3,
+              "multiple": 2.916764856139096
+            },
+            {
+              "id": "18c914b76163dd4939275c45",
+              "wins": 3,
+              "multiple": 3.296408100791047
+            },
+            {
+              "id": "1a48cf471c22dcc16bee1031",
+              "wins": 3,
+              "multiple": 3.586365813401308
+            },
+            {
+              "id": "1c947b1a492cf41bc9ebdcac",
+              "wins": 3,
+              "multiple": 2.7599045496896353
+            },
+            {
+              "id": "2828f341bf1deeaf2a70386b",
+              "wins": 3,
+              "multiple": 3.101883794157431
+            },
+            {
+              "id": "2987995f0926cdeb8d2bab02",
+              "wins": 3,
+              "multiple": 2.803435034620524
+            },
+            {
+              "id": "2b89e6e746524bd2117b389a",
+              "wins": 3,
+              "multiple": 2.7374575517439257
+            },
+            {
+              "id": "32296cabda9e4ac305bb387d",
+              "wins": 3,
+              "multiple": 2.9388483822558142
+            },
+            {
+              "id": "388f99951e3eba96946a62f0",
+              "wins": 3,
+              "multiple": 3.4713911522329104
+            },
+            {
+              "id": "40c1a62360bd3112ea7b579e",
+              "wins": 3,
+              "multiple": 2.7783291654585494
+            },
+            {
+              "id": "43ec5ea0353fb5b232d568f9",
+              "wins": 3,
+              "multiple": 2.8253695740976603
+            },
+            {
+              "id": "4c2b45b9aff70d4c0f73e495",
+              "wins": 3,
+              "multiple": 3.3920898147846983
+            },
+            {
+              "id": "50f33335f72c2f8980805d28",
+              "wins": 3,
+              "multiple": 3.3867897957760063
+            },
+            {
+              "id": "5533bd0d01b5e1ed684f87c0",
+              "wins": 3,
+              "multiple": 3.2518844451150484
+            },
+            {
+              "id": "573ecdfee3edb8a885f3063f",
+              "wins": 3,
+              "multiple": 3.214564944552399
+            },
+            {
+              "id": "669d1b550c0423e6e86788d6",
+              "wins": 3,
+              "multiple": 2.9068751703960602
+            },
+            {
+              "id": "681ee5e421003cb907a0589c",
+              "wins": 3,
+              "multiple": 3.0465830385526833
+            },
+            {
+              "id": "6af31e0a812dba4df3df6622",
+              "wins": 3,
+              "multiple": 2.794243617756949
+            },
+            {
+              "id": "7238e8cbe784aeef86bed734",
+              "wins": 3,
+              "multiple": 2.7985913342926456
+            },
+            {
+              "id": "72638cd9e345117e0765ab19",
+              "wins": 3,
+              "multiple": 2.7002629889104597
+            },
+            {
+              "id": "778650e2b6db1f43bee27ec8",
+              "wins": 3,
+              "multiple": 2.9834391633085753
+            },
+            {
+              "id": "7c9dfac9a62e5625068b2efd",
+              "wins": 3,
+              "multiple": 3.0738307481818246
+            },
+            {
+              "id": "7ef7b48c62a5e4ee50d1e45b",
+              "wins": 3,
+              "multiple": 2.9541785018594506
+            },
+            {
+              "id": "a8d8f1de2fff86d463aaa1cc",
+              "wins": 3,
+              "multiple": 3.0456623248642924
+            },
+            {
+              "id": "b2d848f62c8dbe9e94233042",
+              "wins": 3,
+              "multiple": 3.2986437415617624
+            },
+            {
+              "id": "c68d9b5c3bd849378caa32f2",
+              "wins": 3,
+              "multiple": 2.7774837857630397
+            },
+            {
+              "id": "cc310725c73cd114ee9a427c",
+              "wins": 3,
+              "multiple": 2.7458862389184695
+            },
+            {
+              "id": "de5b766c0acb25f92aee8098",
+              "wins": 3,
+              "multiple": 3.5690042216659412
+            },
+            {
+              "id": "e574661b1a583b6ca53a59b5",
+              "wins": 3,
+              "multiple": 2.833602730870272
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "train_years": [
+            "2018",
+            "2019",
+            "2020"
+          ],
+          "training_end": "2020-12-31",
+          "chosen": "de5b766c0acb25f92aee8098",
+          "scores": [
+            {
+              "id": "0ddd4fb7040ed53a409b24a1",
+              "wins": 3,
+              "multiple": 10.33298407098674
+            },
+            {
+              "id": "11bda304775f85fc7a029903",
+              "wins": 3,
+              "multiple": 7.454747884335202
+            },
+            {
+              "id": "11e9e00e0847bba6af15466f",
+              "wins": 3,
+              "multiple": 7.35716340667327
+            },
+            {
+              "id": "18c914b76163dd4939275c45",
+              "wins": 3,
+              "multiple": 8.806407431510813
+            },
+            {
+              "id": "1a48cf471c22dcc16bee1031",
+              "wins": 3,
+              "multiple": 10.251794817820153
+            },
+            {
+              "id": "1c947b1a492cf41bc9ebdcac",
+              "wins": 3,
+              "multiple": 6.641422872691592
+            },
+            {
+              "id": "2828f341bf1deeaf2a70386b",
+              "wins": 3,
+              "multiple": 8.943729485170689
+            },
+            {
+              "id": "2987995f0926cdeb8d2bab02",
+              "wins": 3,
+              "multiple": 6.204047800779377
+            },
+            {
+              "id": "2b89e6e746524bd2117b389a",
+              "wins": 3,
+              "multiple": 7.070523252282764
+            },
+            {
+              "id": "32296cabda9e4ac305bb387d",
+              "wins": 3,
+              "multiple": 8.488028957794555
+            },
+            {
+              "id": "388f99951e3eba96946a62f0",
+              "wins": 3,
+              "multiple": 10.13334469471776
+            },
+            {
+              "id": "40c1a62360bd3112ea7b579e",
+              "wins": 3,
+              "multiple": 6.191973309567074
+            },
+            {
+              "id": "43ec5ea0353fb5b232d568f9",
+              "wins": 3,
+              "multiple": 7.824955548588199
+            },
+            {
+              "id": "4c2b45b9aff70d4c0f73e495",
+              "wins": 3,
+              "multiple": 8.783439931065777
+            },
+            {
+              "id": "50f33335f72c2f8980805d28",
+              "wins": 3,
+              "multiple": 9.56257322253759
+            },
+            {
+              "id": "5533bd0d01b5e1ed684f87c0",
+              "wins": 3,
+              "multiple": 8.783603361126945
+            },
+            {
+              "id": "573ecdfee3edb8a885f3063f",
+              "wins": 3,
+              "multiple": 8.363692089904609
+            },
+            {
+              "id": "669d1b550c0423e6e86788d6",
+              "wins": 3,
+              "multiple": 6.58808593985891
+            },
+            {
+              "id": "681ee5e421003cb907a0589c",
+              "wins": 3,
+              "multiple": 7.6817009379690075
+            },
+            {
+              "id": "6af31e0a812dba4df3df6622",
+              "wins": 3,
+              "multiple": 6.842886278488786
+            },
+            {
+              "id": "7238e8cbe784aeef86bed734",
+              "wins": 3,
+              "multiple": 7.022788579653634
+            },
+            {
+              "id": "72638cd9e345117e0765ab19",
+              "wins": 3,
+              "multiple": 6.829001111979928
+            },
+            {
+              "id": "778650e2b6db1f43bee27ec8",
+              "wins": 3,
+              "multiple": 7.472789294841835
+            },
+            {
+              "id": "7c9dfac9a62e5625068b2efd",
+              "wins": 3,
+              "multiple": 8.032681626718373
+            },
+            {
+              "id": "7ef7b48c62a5e4ee50d1e45b",
+              "wins": 3,
+              "multiple": 7.212100338729605
+            },
+            {
+              "id": "a8d8f1de2fff86d463aaa1cc",
+              "wins": 3,
+              "multiple": 7.805293713451589
+            },
+            {
+              "id": "b2d848f62c8dbe9e94233042",
+              "wins": 3,
+              "multiple": 9.53293351273698
+            },
+            {
+              "id": "c68d9b5c3bd849378caa32f2",
+              "wins": 3,
+              "multiple": 7.0140907456234025
+            },
+            {
+              "id": "cc310725c73cd114ee9a427c",
+              "wins": 3,
+              "multiple": 6.329774090199042
+            },
+            {
+              "id": "de5b766c0acb25f92aee8098",
+              "wins": 3,
+              "multiple": 10.334614360449637
+            },
+            {
+              "id": "e574661b1a583b6ca53a59b5",
+              "wins": 3,
+              "multiple": 7.194899204377096
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "train_years": [
+            "2019",
+            "2020",
+            "2021"
+          ],
+          "training_end": "2021-12-31",
+          "chosen": "b2d848f62c8dbe9e94233042",
+          "scores": [
+            {
+              "id": "0ddd4fb7040ed53a409b24a1",
+              "wins": 3,
+              "multiple": 24.299664558703807
+            },
+            {
+              "id": "11bda304775f85fc7a029903",
+              "wins": 3,
+              "multiple": 18.497640588498673
+            },
+            {
+              "id": "11e9e00e0847bba6af15466f",
+              "wins": 3,
+              "multiple": 17.421898898973982
+            },
+            {
+              "id": "18c914b76163dd4939275c45",
+              "wins": 3,
+              "multiple": 23.241197250074773
+            },
+            {
+              "id": "1a48cf471c22dcc16bee1031",
+              "wins": 3,
+              "multiple": 22.092391695322444
+            },
+            {
+              "id": "1c947b1a492cf41bc9ebdcac",
+              "wins": 3,
+              "multiple": 17.654962553894592
+            },
+            {
+              "id": "2828f341bf1deeaf2a70386b",
+              "wins": 3,
+              "multiple": 25.07642420934857
+            },
+            {
+              "id": "2987995f0926cdeb8d2bab02",
+              "wins": 3,
+              "multiple": 16.27968827077873
+            },
+            {
+              "id": "2b89e6e746524bd2117b389a",
+              "wins": 3,
+              "multiple": 18.383417799092157
+            },
+            {
+              "id": "32296cabda9e4ac305bb387d",
+              "wins": 3,
+              "multiple": 22.946509721748313
+            },
+            {
+              "id": "388f99951e3eba96946a62f0",
+              "wins": 3,
+              "multiple": 24.52352706674639
+            },
+            {
+              "id": "40c1a62360bd3112ea7b579e",
+              "wins": 3,
+              "multiple": 16.13985178597446
+            },
+            {
+              "id": "43ec5ea0353fb5b232d568f9",
+              "wins": 3,
+              "multiple": 19.226494198926083
+            },
+            {
+              "id": "4c2b45b9aff70d4c0f73e495",
+              "wins": 3,
+              "multiple": 21.36906716027447
+            },
+            {
+              "id": "50f33335f72c2f8980805d28",
+              "wins": 3,
+              "multiple": 23.626496933585514
+            },
+            {
+              "id": "5533bd0d01b5e1ed684f87c0",
+              "wins": 3,
+              "multiple": 22.749676569364297
+            },
+            {
+              "id": "573ecdfee3edb8a885f3063f",
+              "wins": 3,
+              "multiple": 19.73886761861274
+            },
+            {
+              "id": "669d1b550c0423e6e86788d6",
+              "wins": 3,
+              "multiple": 17.182315695633804
+            },
+            {
+              "id": "681ee5e421003cb907a0589c",
+              "wins": 3,
+              "multiple": 18.210867263209494
+            },
+            {
+              "id": "6af31e0a812dba4df3df6622",
+              "wins": 3,
+              "multiple": 18.473769287653216
+            },
+            {
+              "id": "7238e8cbe784aeef86bed734",
+              "wins": 3,
+              "multiple": 17.156147612552935
+            },
+            {
+              "id": "72638cd9e345117e0765ab19",
+              "wins": 3,
+              "multiple": 18.66395060254296
+            },
+            {
+              "id": "778650e2b6db1f43bee27ec8",
+              "wins": 3,
+              "multiple": 17.93905921099433
+            },
+            {
+              "id": "7c9dfac9a62e5625068b2efd",
+              "wins": 3,
+              "multiple": 19.198281133911937
+            },
+            {
+              "id": "7ef7b48c62a5e4ee50d1e45b",
+              "wins": 3,
+              "multiple": 18.201895723479904
+            },
+            {
+              "id": "a8d8f1de2fff86d463aaa1cc",
+              "wins": 3,
+              "multiple": 19.84316615909906
+            },
+            {
+              "id": "b2d848f62c8dbe9e94233042",
+              "wins": 3,
+              "multiple": 25.746376014250938
+            },
+            {
+              "id": "c68d9b5c3bd849378caa32f2",
+              "wins": 3,
+              "multiple": 18.17422767945651
+            },
+            {
+              "id": "cc310725c73cd114ee9a427c",
+              "wins": 3,
+              "multiple": 15.359362585227844
+            },
+            {
+              "id": "de5b766c0acb25f92aee8098",
+              "wins": 3,
+              "multiple": 24.308969558652176
+            },
+            {
+              "id": "e574661b1a583b6ca53a59b5",
+              "wins": 3,
+              "multiple": 17.337711957621774
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "train_years": [
+            "2020",
+            "2021",
+            "2022"
+          ],
+          "training_end": "2022-12-31",
+          "chosen": "2828f341bf1deeaf2a70386b",
+          "scores": [
+            {
+              "id": "0ddd4fb7040ed53a409b24a1",
+              "wins": 3,
+              "multiple": 12.742285458295202
+            },
+            {
+              "id": "11bda304775f85fc7a029903",
+              "wins": 3,
+              "multiple": 12.241984707072975
+            },
+            {
+              "id": "11e9e00e0847bba6af15466f",
+              "wins": 3,
+              "multiple": 10.93342287646593
+            },
+            {
+              "id": "18c914b76163dd4939275c45",
+              "wins": 3,
+              "multiple": 12.823134274415636
+            },
+            {
+              "id": "1a48cf471c22dcc16bee1031",
+              "wins": 3,
+              "multiple": 13.481529608850812
+            },
+            {
+              "id": "1c947b1a492cf41bc9ebdcac",
+              "wins": 3,
+              "multiple": 11.133632166936604
+            },
+            {
+              "id": "2828f341bf1deeaf2a70386b",
+              "wins": 3,
+              "multiple": 15.087258528633765
+            },
+            {
+              "id": "2987995f0926cdeb8d2bab02",
+              "wins": 3,
+              "multiple": 10.09224960447077
+            },
+            {
+              "id": "2b89e6e746524bd2117b389a",
+              "wins": 3,
+              "multiple": 12.410074267070614
+            },
+            {
+              "id": "32296cabda9e4ac305bb387d",
+              "wins": 3,
+              "multiple": 15.00074805939757
+            },
+            {
+              "id": "388f99951e3eba96946a62f0",
+              "wins": 3,
+              "multiple": 14.518933604903316
+            },
+            {
+              "id": "40c1a62360bd3112ea7b579e",
+              "wins": 3,
+              "multiple": 10.401109808053919
+            },
+            {
+              "id": "43ec5ea0353fb5b232d568f9",
+              "wins": 3,
+              "multiple": 13.498836743542654
+            },
+            {
+              "id": "4c2b45b9aff70d4c0f73e495",
+              "wins": 3,
+              "multiple": 11.884368908475814
+            },
+            {
+              "id": "50f33335f72c2f8980805d28",
+              "wins": 3,
+              "multiple": 14.407050937795837
+            },
+            {
+              "id": "5533bd0d01b5e1ed684f87c0",
+              "wins": 3,
+              "multiple": 12.573032794187911
+            },
+            {
+              "id": "573ecdfee3edb8a885f3063f",
+              "wins": 3,
+              "multiple": 11.52273447763117
+            },
+            {
+              "id": "669d1b550c0423e6e86788d6",
+              "wins": 3,
+              "multiple": 10.592587977739674
+            },
+            {
+              "id": "681ee5e421003cb907a0589c",
+              "wins": 3,
+              "multiple": 11.318954189865535
+            },
+            {
+              "id": "6af31e0a812dba4df3df6622",
+              "wins": 3,
+              "multiple": 12.247824971751578
+            },
+            {
+              "id": "7238e8cbe784aeef86bed734",
+              "wins": 3,
+              "multiple": 11.31828849154541
+            },
+            {
+              "id": "72638cd9e345117e0765ab19",
+              "wins": 3,
+              "multiple": 11.85798444512832
+            },
+            {
+              "id": "778650e2b6db1f43bee27ec8",
+              "wins": 3,
+              "multiple": 10.823069925610694
+            },
+            {
+              "id": "7c9dfac9a62e5625068b2efd",
+              "wins": 3,
+              "multiple": 11.640314837128999
+            },
+            {
+              "id": "7ef7b48c62a5e4ee50d1e45b",
+              "wins": 3,
+              "multiple": 11.27057011464764
+            },
+            {
+              "id": "a8d8f1de2fff86d463aaa1cc",
+              "wins": 3,
+              "multiple": 11.911869825637377
+            },
+            {
+              "id": "b2d848f62c8dbe9e94233042",
+              "wins": 3,
+              "multiple": 14.92537123963405
+            },
+            {
+              "id": "c68d9b5c3bd849378caa32f2",
+              "wins": 3,
+              "multiple": 11.83607104672409
+            },
+            {
+              "id": "cc310725c73cd114ee9a427c",
+              "wins": 3,
+              "multiple": 10.854091010186405
+            },
+            {
+              "id": "de5b766c0acb25f92aee8098",
+              "wins": 3,
+              "multiple": 13.891642342307868
+            },
+            {
+              "id": "e574661b1a583b6ca53a59b5",
+              "wins": 3,
+              "multiple": 12.028491012683558
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "train_years": [
+            "2021",
+            "2022",
+            "2023"
+          ],
+          "training_end": "2023-12-31",
+          "chosen": "32296cabda9e4ac305bb387d",
+          "scores": [
+            {
+              "id": "0ddd4fb7040ed53a409b24a1",
+              "wins": 3,
+              "multiple": 3.998827836627489
+            },
+            {
+              "id": "11bda304775f85fc7a029903",
+              "wins": 3,
+              "multiple": 3.8527346978350128
+            },
+            {
+              "id": "11e9e00e0847bba6af15466f",
+              "wins": 3,
+              "multiple": 3.5676321855049977
+            },
+            {
+              "id": "18c914b76163dd4939275c45",
+              "wins": 3,
+              "multiple": 4.211560715598553
+            },
+            {
+              "id": "1a48cf471c22dcc16bee1031",
+              "wins": 3,
+              "multiple": 4.4722142833563625
+            },
+            {
+              "id": "1c947b1a492cf41bc9ebdcac",
+              "wins": 3,
+              "multiple": 3.8229900287757244
+            },
+            {
+              "id": "2828f341bf1deeaf2a70386b",
+              "wins": 3,
+              "multiple": 4.568157071750076
+            },
+            {
+              "id": "2987995f0926cdeb8d2bab02",
+              "wins": 3,
+              "multiple": 3.7657299577662795
+            },
+            {
+              "id": "2b89e6e746524bd2117b389a",
+              "wins": 3,
+              "multiple": 3.9346953757125935
+            },
+            {
+              "id": "32296cabda9e4ac305bb387d",
+              "wins": 3,
+              "multiple": 4.7633385622589826
+            },
+            {
+              "id": "388f99951e3eba96946a62f0",
+              "wins": 3,
+              "multiple": 4.573735575291013
+            },
+            {
+              "id": "40c1a62360bd3112ea7b579e",
+              "wins": 3,
+              "multiple": 3.8967163021022317
+            },
+            {
+              "id": "43ec5ea0353fb5b232d568f9",
+              "wins": 3,
+              "multiple": 4.565818454617253
+            },
+            {
+              "id": "4c2b45b9aff70d4c0f73e495",
+              "wins": 3,
+              "multiple": 4.075850844315069
+            },
+            {
+              "id": "50f33335f72c2f8980805d28",
+              "wins": 3,
+              "multiple": 4.350319287791789
+            },
+            {
+              "id": "5533bd0d01b5e1ed684f87c0",
+              "wins": 3,
+              "multiple": 4.132751286640895
+            },
+            {
+              "id": "573ecdfee3edb8a885f3063f",
+              "wins": 3,
+              "multiple": 4.095463342447584
+            },
+            {
+              "id": "669d1b550c0423e6e86788d6",
+              "wins": 3,
+              "multiple": 3.906571961031035
+            },
+            {
+              "id": "681ee5e421003cb907a0589c",
+              "wins": 2,
+              "multiple": 3.3797174765462987
+            },
+            {
+              "id": "6af31e0a812dba4df3df6622",
+              "wins": 3,
+              "multiple": 3.975685680244324
+            },
+            {
+              "id": "7238e8cbe784aeef86bed734",
+              "wins": 3,
+              "multiple": 3.713433596632595
+            },
+            {
+              "id": "72638cd9e345117e0765ab19",
+              "wins": 2,
+              "multiple": 3.6414933898361097
+            },
+            {
+              "id": "778650e2b6db1f43bee27ec8",
+              "wins": 3,
+              "multiple": 3.4754922018671524
+            },
+            {
+              "id": "7c9dfac9a62e5625068b2efd",
+              "wins": 3,
+              "multiple": 3.6259992504681406
+            },
+            {
+              "id": "7ef7b48c62a5e4ee50d1e45b",
+              "wins": 2,
+              "multiple": 3.5182702390578613
+            },
+            {
+              "id": "a8d8f1de2fff86d463aaa1cc",
+              "wins": 2,
+              "multiple": 3.597676987769539
+            },
+            {
+              "id": "b2d848f62c8dbe9e94233042",
+              "wins": 3,
+              "multiple": 4.5211597715695975
+            },
+            {
+              "id": "c68d9b5c3bd849378caa32f2",
+              "wins": 3,
+              "multiple": 3.886836027418418
+            },
+            {
+              "id": "cc310725c73cd114ee9a427c",
+              "wins": 2,
+              "multiple": 3.5208501559872327
+            },
+            {
+              "id": "de5b766c0acb25f92aee8098",
+              "wins": 3,
+              "multiple": 4.5781263641688215
+            },
+            {
+              "id": "e574661b1a583b6ca53a59b5",
+              "wins": 2,
+              "multiple": 3.4333803310186104
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "train_years": [
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "training_end": "2024-12-31",
+          "chosen": "de5b766c0acb25f92aee8098",
+          "scores": [
+            {
+              "id": "0ddd4fb7040ed53a409b24a1",
+              "wins": 2,
+              "multiple": 1.8557419119385998
+            },
+            {
+              "id": "11bda304775f85fc7a029903",
+              "wins": 3,
+              "multiple": 1.9859882429481115
+            },
+            {
+              "id": "11e9e00e0847bba6af15466f",
+              "wins": 3,
+              "multiple": 2.289706265490736
+            },
+            {
+              "id": "18c914b76163dd4939275c45",
+              "wins": 2,
+              "multiple": 1.718370340491176
+            },
+            {
+              "id": "1a48cf471c22dcc16bee1031",
+              "wins": 3,
+              "multiple": 2.566386676632714
+            },
+            {
+              "id": "1c947b1a492cf41bc9ebdcac",
+              "wins": 3,
+              "multiple": 2.0445073709623895
+            },
+            {
+              "id": "2828f341bf1deeaf2a70386b",
+              "wins": 2,
+              "multiple": 1.7816055565750348
+            },
+            {
+              "id": "2987995f0926cdeb8d2bab02",
+              "wins": 2,
+              "multiple": 1.5761996956143054
+            },
+            {
+              "id": "2b89e6e746524bd2117b389a",
+              "wins": 3,
+              "multiple": 2.0521381098080997
+            },
+            {
+              "id": "32296cabda9e4ac305bb387d",
+              "wins": 2,
+              "multiple": 2.0921208659308794
+            },
+            {
+              "id": "388f99951e3eba96946a62f0",
+              "wins": 2,
+              "multiple": 2.037010207749119
+            },
+            {
+              "id": "40c1a62360bd3112ea7b579e",
+              "wins": 2,
+              "multiple": 1.8627758836106518
+            },
+            {
+              "id": "43ec5ea0353fb5b232d568f9",
+              "wins": 3,
+              "multiple": 2.7591087810469244
+            },
+            {
+              "id": "4c2b45b9aff70d4c0f73e495",
+              "wins": 3,
+              "multiple": 2.0282601839407466
+            },
+            {
+              "id": "50f33335f72c2f8980805d28",
+              "wins": 2,
+              "multiple": 2.0373794837973627
+            },
+            {
+              "id": "5533bd0d01b5e1ed684f87c0",
+              "wins": 2,
+              "multiple": 1.6875721435610223
+            },
+            {
+              "id": "573ecdfee3edb8a885f3063f",
+              "wins": 3,
+              "multiple": 2.0802959929835745
+            },
+            {
+              "id": "669d1b550c0423e6e86788d6",
+              "wins": 2,
+              "multiple": 1.5270406839866983
+            },
+            {
+              "id": "681ee5e421003cb907a0589c",
+              "wins": 2,
+              "multiple": 1.846579579597137
+            },
+            {
+              "id": "6af31e0a812dba4df3df6622",
+              "wins": 3,
+              "multiple": 2.0005134314037063
+            },
+            {
+              "id": "7238e8cbe784aeef86bed734",
+              "wins": 3,
+              "multiple": 2.031708775275809
+            },
+            {
+              "id": "72638cd9e345117e0765ab19",
+              "wins": 1,
+              "multiple": 1.2776660662033708
+            },
+            {
+              "id": "778650e2b6db1f43bee27ec8",
+              "wins": 3,
+              "multiple": 1.8395774423116025
+            },
+            {
+              "id": "7c9dfac9a62e5625068b2efd",
+              "wins": 3,
+              "multiple": 2.293846185410891
+            },
+            {
+              "id": "7ef7b48c62a5e4ee50d1e45b",
+              "wins": 1,
+              "multiple": 1.7281899977432957
+            },
+            {
+              "id": "a8d8f1de2fff86d463aaa1cc",
+              "wins": 1,
+              "multiple": 1.553918494996871
+            },
+            {
+              "id": "b2d848f62c8dbe9e94233042",
+              "wins": 2,
+              "multiple": 1.711801485116475
+            },
+            {
+              "id": "c68d9b5c3bd849378caa32f2",
+              "wins": 3,
+              "multiple": 2.0424050498127815
+            },
+            {
+              "id": "cc310725c73cd114ee9a427c",
+              "wins": 1,
+              "multiple": 1.9060483966111426
+            },
+            {
+              "id": "de5b766c0acb25f92aee8098",
+              "wins": 3,
+              "multiple": 3.000658471543604
+            },
+            {
+              "id": "e574661b1a583b6ca53a59b5",
+              "wins": 1,
+              "multiple": 1.7341711083599183
+            }
+          ]
+        }
+      ],
+      "cold_start_years": [
+        2017,
+        2018,
+        2019
+      ],
+      "family_is_retrospective": true,
+      "genuine_system_OOS": false
+    },
+    "period": "historical",
+    "bps": 10,
+    "path": "OHLC",
+    "full": true,
+    "base": {
+      "cfg": {
+        "family": "mixture",
+        "mixture": "m10_20_60",
+        "lookback": 60,
+        "n": 6,
+        "period": 1,
+        "revenue": "i1_i2",
+        "trend": 60,
+        "market_trend": 60,
+        "floor": 0.95,
+        "exposure": 1.0,
+        "price_min": 5.0,
+        "liquidity_min": 20000000.0,
+        "universe": 500,
+        "weighting": "score",
+        "lifecycle": "buffer3_fixed",
+        "refill": "partial",
+        "etf_filter": "none",
+        "activity": "none",
+        "weight_power": 0.75,
+        "cash_target_buffer": 0.0,
+        "execution_buy_band": 0.985,
+        "execution_sell_band": 1.015,
+        "execution_min_error": 0.01,
+        "max_orders": 15,
+        "buy_min_error": 0.02,
+        "sell_min_error": 0.01,
+        "priority": "sell_first",
+        "allocation": "proportional",
+        "quantity_reference": "mark",
+        "cash_mode": "none",
+        "action_budget": 15,
+        "funding_mode": "contingent",
+        "intraday_assumption": "declared_sequence_touch",
+        "planned_funding": "whole_targets"
+      },
+      "funding": "settled",
+      "policy": {
+        "exit_first": true,
+        "exit_band": 0.99
+      },
+      "risk": {},
+      "bps": 10,
+      "path": "OHLC"
+    },
+    "sources": {
+      "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+      "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+      "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+      "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+      "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0"
+    },
+    "inputs": {
+      "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "declaration_sha": "e500c48c8200e0f397ec8fffafe9c57f5da464b668100f44d7c26ddc16614cbe",
+    "p1_planner_sha": "03afc758035324aa1f6381b124a3cceb294902671eccfa40ae5b8be74b2656af",
+    "p2_alpha_sha": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+  },
+  "files": {
+    "annual_returns.json": "02de203ec7e4ae35daf75d72f868764eac9b1c72b6687ea7e982f7b29eb69b6c",
+    "assumptions.json": "6d9766843800ba8e7109539985aeedb804aebb429c520b4c1523e3a4e2d932bf",
+    "daily_account.csv": "258ed81250afd5af3b7e0c57984ecc9fffe8a80730b1a209fce4a51537b0dca6",
+    "drawdown_episodes.json": "86560ad2bfd7beb54da38cdaa7505eb21aa45d1450d307833981e27f43b90f86",
+    "EXECUTION.json": "f0231fd4f9b2001be96e17edb30a2d6ee5f7cf38713e9ba2905ffa4757134451",
+    "fills.csv.gz": "87c2d2959074c0a4dcc43eaa19f3c07a13fcb60bfd0611c62ae29c70f2346668",
+    "holdings.csv.gz": "05c7b5e4c29ac6c4c58b52f335fb58ba0423d7d15e49a52268bb6000705175ae",
+    "metrics.json": "46281848f08ed841aff722d4c38dc980078f46821d74912237e5ee3b079abd48",
+    "orders.csv.gz": "a0f3ab360a6bdce3f96ba2b2201adef4f3d7fc47276e5771ae5cac0f0b3cac6e",
+    "pending_obligations.json": "a078f2305d44f86911e92eb8dd5317f5e6103306c398d6202268f838bde9317c",
+    "risk_daily.csv": "9c26450124965f604135e8996586f2bb4a5783c7cbdfc14a7c3b5f7929d58a3b",
+    "settlements.csv": "f05ef642826d76d552b09cc9912ea6e909ac06b604b060156bbb9dc80de48b83",
+    "state.npz": "4877f0bfaa9bef675a98e7830ce60565d4a44dac776bc3ac8ad90730edc50245",
+    "stock_attribution.csv": "14197f949691ac7871a9a888cb0ea60322d0d9eb5468f0e30b1c075fab005039",
+    "stock_weight_distribution.csv": "7e5806b58a3d8b3f2888417e5ed217000d33bd705e1e47b895bed60125a2e82a"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "new_wallets": 14,
+  "full_wallets": 10,
+  "compact_wallets": 4,
+  "daily_rows": 26700,
+  "simulations_run": 0,
+  "checks": [
+    "source hashes",
+    "historical freeze precedes P4 diagnostic",
+    "independent chronological prefix ranking and hysteresis",
+    "frozen 2026 choice through 2025 only",
+    "15 tickets and prior-close decisions",
+    "confirmed reservations without unfilled credit",
+    "NAV and gross receivables/payables",
+    "stock attribution and settlements",
+    "continuous annual compound and MDD report-only"
+  ]
+}

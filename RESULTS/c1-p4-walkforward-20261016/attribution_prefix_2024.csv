@@ -1,0 +1,5 @@
+funding,role,id,recipe,in_original_rolling_family,train_wins,train_multiple,return_2024
+preopen,P3_fixed,1043b01e74b601aab8e479ca,"{""high"": 0.75, ""kind"": ""dynamic"", ""long"": {""power"": 1.25}, ""low"": 0.0, ""market_gate"": true, ""source"": ""core_market"", ""threshold"": -0.05}",False,7,161.45571808778632,0.8397582569430206
+preopen,P3_prefix_2024,eadd0bf706307007374f8fc8,"{""high"": 0.5, ""kind"": ""dynamic"", ""low"": 0.0, ""market_gate"": true, ""source"": ""core_market"", ""threshold"": -0.05}",True,7,153.81496291248237,0.38913962454908635
+settled,P3_fixed,de5b766c0acb25f92aee8098,"{""high"": 0.75, ""kind"": ""dynamic"", ""long"": {""power"": 1.25}, ""low"": 0.0, ""market_gate"": true, ""source"": ""core_market"", ""threshold"": -0.025}",False,7,75.26190494913426,0.9256801393680401
+settled,P3_prefix_2024,388f99951e3eba96946a62f0,"{""high"": 0.5, ""kind"": ""dynamic"", ""low"": 0.0, ""market_gate"": true, ""source"": ""core_market"", ""threshold"": -0.05}",True,7,73.72538072144138,0.3937483696483628

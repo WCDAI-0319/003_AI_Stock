@@ -1,0 +1,28 @@
+{
+  "task": "c1-p4-walkforward-20261016",
+  "declared_before_new_simulations": true,
+  "attribution_only_used_existing_2026": true,
+  "family": "P3 original 29 singles per policy plus P2 A plus fixed P3 winner; deduplicate recipe; no new stock or alpha parameter search",
+  "family_bias": "All core, P2 and P3 definitions were developed with full historical exposure. Adding P3 winner diagnoses family exclusion but cannot erase retrospective family selection. No genuine historical system OOS claim.",
+  "cold_start": "2017-2019 fixed P2 A, retrospective baseline, not out-of-sample",
+  "protocols": {
+    "expanding": {"lag_years": 1, "training": "2017 through year-1", "switch_improvement": 0.0},
+    "delayed": {"lag_years": 2, "training": "2017 through year-2; at least two completed years from 2020", "switch_improvement": 0.0},
+    "stable": {"lag_years": 1, "training": "2017 through year-1", "switch_improvement": 0.10},
+    "recent3": {"lag_years": 1, "training": "last three completed years", "switch_improvement": 0.0}
+  },
+  "selection": "Within each training window require all annual returns strictly greater than same 0050 annual returns, then maximum compounded multiple, stable id tie. If none qualify: most annual wins then maximum multiple. Stable retains incumbent at equal annual wins unless challenger multiple exceeds incumbent by 10 percent; fewer incumbent wins permits replacement.",
+  "hypotheses": [
+    "Adding fixed P3 candidate tests family exclusion identified in 2024 attribution, distinct from prefix ranking.",
+    "Two-year lag tests robustness to newest-year information rather than using current-year results.",
+    "Ten-percent hysteresis tests whether small prefix score differences warrant trading to a new rule.",
+    "Last-three-years reduces domination by older boom years; three-year window matches existing initial training convention."
+  ],
+  "historical_account": "1m continuous 2017-2025, P1 ranked_cash planner, existing accounting, OHLC, 10bps, max 15 actual tickets, no unfilled sale credit",
+  "maximum_new_main_wallets": 8,
+  "historical_final_choice": "all nine annual wins then largest multiple, otherwise most wins then largest multiple, no MDD or concentration selection",
+  "post_freeze": "Selected protocol per funding gets 5 and 25 bps fixed-schedule sensitivity and one 2026 fresh1m diagnostic through existing cutoff; do not reselect",
+  "2026_rule": "Next-year choice uses only historical annual results through 2025; freeze selection and schedule before loading 2026 raw data for new P4 simulation",
+  "prospective": "No auto data collection. Existing source index cutoff 2026-10-12. If no indexed later input, report not available; freeze exact rule/source hashes now and require a new bound manifest before viewing future performance.",
+  "MDD_and_concentration": "report only"
+}

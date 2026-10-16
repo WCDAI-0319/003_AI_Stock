@@ -34,3 +34,5 @@ PIT 資料／固定 targets
 原 FREEZE、C1_FIXED_RULE、strategies.json 均保持身分，不因文件合併重新選參數。版本的輸入／來源綁定與舊 hash 保留；新研究另建版本，不改既有數字。
 
 2026 至 10/12 已曝光，屬診斷期間；完整研究沿革與相異口徑從 [研究索引](../RESULTS/RESEARCH_INDEX.md) 進入。
+
+P4前綴研究候選另存[c1_p4_walkforward_20261016](c1_p4_walkforward_20261016/strategies.json)，不替換上述目前版本。新增prefix選擇器只讀完成年度分數；沿用P3 Controller、P1 Planner及共同連續帳戶，沒有預建新架構。固定P3仍是歷史最高複利；P4只是明示冷啟動／族偏誤的前綴協定，2026同規則診斷不能稱新OOS。更新資料與未見區間比較方式見[PROSPECTIVE](../RESULTS/c1-p4-walkforward-20261016/PROSPECTIVE.json)。
