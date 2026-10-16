@@ -1,61 +1,46 @@
-# CODEX_INPUT — C1 成交後完整帳戶對照
-task_id: c1-buy-fill-wallet-20261016
+# CODEX_INPUT — 003派工保護、接手回執與AI外派routing落實
+task_id: governance-routing-handoff-20261016
 status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
-base_sha: 39fe5206402fa23ab390365782471f427cb3c9a1
-executor: 原 C_AIStock_1 Codex；單一Writer／唯一價格與帳務計算者
-authorization: 使用者2026-10-16 21:48「Go 做到下一個決策點」
-delivery: 固定INPUT/STATE；原Codex對話Do job；不走Slack
+base_sha: 7eba4cb4ad3cbb6a788163af8b762d4986c546f0
+executor: 原 C_AIStock_1 Codex，唯一正式Writer
+authorization: 使用者22:50「上面說的治理也要落實啊，整理一下，派工出去」
+delivery: 原Codex對話Do job；不走Slack
+predecessor: c1-buy-fill-wallet-20261016 COMPLETE／原Writer停止；47cc8614f00b7893a645819b3b18cb9570941b4c／CI38915049036 PASS
 
-## 目標／停止點
-沿已完成完整ROADMAP第一優先，一次連續完成五個固定Preopen候選的「原版F0／理想成交診斷／首次建倉1.00 F1」完整連續帳戶、驗證、報告、main發布與exact-SHA CI。回答：這些股票若買到，依原獲利／持有／出場規則走完，整體報酬與代價是多少？
-下一決策點＝可驗收完整結果及瓶頸，供使用者決定後續市場狀態條件化應先調買法、資金、訊號或出場。完成到這裡停止；不自動執行M/I/MI條件掛價、牛熊分類、訊號提前、選股／停利／停損優化、下一研究或Champion替換。
+## 目的與範圍
+一次完成已暴露的治理缺口，保持薄派工、不重建002治理。僅治理/選路工具/必要測試及實際外派核驗，不做新策略研究、不改候選/Champion/FREEZE、不重跑舊帳戶。
+增量讀README→CURRENT_STATUS→本INPUT/STATE→同一TASK，必要DISPATCH_CONTRACT/WORKSPACE_POLICY/AGENTS、AI_RUNTIME_LEVELS/SKILL_ROUTING_POLICY、tools/dispatch.py/jev_adapter.py及既有測試。精確引用project_structure_20261014 TASK的原生followup_task審查證據、INTEGRATE的JEV_LIVE.json及本輪前案TASK的STATE衝突紀錄。不要重讀價格面板/整樹。
 
-## 增量讀與原成果復用
-README→CURRENT_STATUS→ROADMAP→INPUT/STATE→同task_id唯一TASK；必要讀SPEC、DISPATCH_CONTRACT／WORKSPACE_POLICY與選用Skills。精確引用：
-- RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md及原五候選receipt／wallet（成果8af323b2ff37cdb7b886579e7e427dd13f40703c）。
-- RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md／VERIFIED.json、來源hash及先驗H1定義（成果7c9e9c083fe9e929fedf40a12d658cb827501588）。
-- 原候選程式／manifest／cache及INTEGRATE身份，只讀必要差異；MODEL/LATEST_MODEL作版本指標。
-原696／44格、35bps12wallet、20診斷及已完成Roadmap不重跑；精確相同來源／規則／成本的基準直接REUSE，不複製整套舊帳戶／價格面板。
+## A 接手與遠端回執：修時點，不造鎖
+1. 本任務就實踐：讀定task/input blob後、實質修改或長時間計算前，原Writer把同一STATE更新為RUNNING、native_codex_started=true、accepted_input_blob_sha/受理時間/同一TASK路徑，單次commit/push（純狀態/初始TASK skip CI）。記錄input hash的是已接受原文，不事後套用新版本；詳細checkpoint留原TASK，不每階段push。
+2. push失敗/遠端前進不能宣稱遠端已受理：辨識真實衝突，保留本機進度與已接受input身份，不以他人新增範圍重寫原任務。網路/push不可用則明示「本機受理/遠端未同步」，先解決或回報，不能靠舊STATE當安全證明。不新增服務、ACK/lock、授權鏈、輪詢watcher或反覆審批。
+3. 完成/中止時發布一次真實狀態與source SHA/必要CI；成果CI與純文件closure區分。read者不得只看STATE中的過期發布敘事，最新實際受理/完成證據須無歧義；狀態摘要不堆歷史矛盾，不刪原TASK證據。
 
-## 固定比較與研究口徑
-五候選：P3、CAPITAL_quota6、RISK_probe、risk_quota6、risk_quota6_original；只Preopen，不加settled搜尋。
-NT$1m，2017–2025同一不中斷帳戶，不每年重設；單邊35bps總摩擦、不另疊稅費。此為使用者目前指定口徑，SPEC原10bps數字是舊口徑，不拿來取代本輪35bps。不改SPEC擴治理。
-相同來源、PIT／公司行動／缺價代理、原合法tick／venue／交易日與交割，盤前一次決定股數／價格／配置；實際所有委託含未成、ETF、整零拆票合計≤15，不是持倉最多15檔。不重複預留、不預支當日未成賣款。
-近期選優先2017–2025九年逐年嚴格勝同成本0050，再最大化複利；MDD與集中只報，不作新增篩選。未達9/9如實保留，不降門檻、加年份／股票例外或以2026挑winner。
+## B 外部GPT發布後不可原地追加
+1. 明文規定外部GPT發布前讀STATE/同task證據；RUNNING/INTERRUPTED/狀態不明或使用者已說正在跑一律不覆寫INPUT/STATE。PUBLISHED_NOT_ADMITTED或native=false也不能當「沒在跑」證據。
+2. INPUT一經發布即固定，不因還沒有RUNNING回執而追加或更換範圍。新增需求留對話待決策點，不往執行中的兩檔塞附件/補充。只有原Job實際交付且已停止（或使用者明確取消並有停止證據）後，才發布下一個task及新初始STATE；保留前案TASK/成果指標。明示改派需先停舊Writer，不並行寫同範圍。
+3. 發布時使用讀到的blob SHA作樂觀衝突檢查；被拒就重讀核對，不盲目重送/merge新授權。既有工具能低成本加「拒絕覆寫已發布/已受理task、拒絕hash變動」的guard就補最小入口/回歸；不建立新派工平台/鎖。外部GitHub connector可繞過本機guard須如實寫明，不能聲稱JSON能約束所有客戶端。
+4. 回顧前案：GPT在本機Job執行時重寫INPUT/STATE屬錯誤；原Writer本機RUNNING至發布時才遠端同步導致盲窗。兩側分別修，不推責或把rebase成功當衝突已預防。
 
-## 三種對照：各候選同帳戶比較
-F0：原35bps帳戶、同成本0050按精確身份復用，對齊期間／成本與0050模型差異；原10bps僅來源參照，不新增成本掃描。
-IDEAL：原選股／風險／獲利／出場／Planner規則保持，對新帳戶當日重新產生且已獲預留／票位的合格BUY，僅放寬普通「限價未觸」條件、假設按該單原限價成交。事前統一適用於所有合格BUY，不從F0事後UNFILLED或未來贏家挑單；不額外補未排入需求。事件/資料失效、停牌/鎖價、venue不符與其他原資格排除照舊，SELL成交完全照原引擎。已可成交BUY保留原成交定價，不把本可更便宜的fill無故改成limit。對僅放寬條件的BUY逐筆標記assumed_fill與實際OHLC價差／金額、排除者分列，顯示理想假設來源。不是實盤成交策略，也不是保證收益上界；新買到虧損股可能更差。
-F1：所有盤前首次建倉BUY限價＝原盤前參考價×1.00，其他加碼／已知恢復／parking依先驗H1場景互斥定義保持原規則，不只對事後未成單改價。先沿原診斷檢查first_entry/risk_recovery/add_existing/parking定義，於新結果前在TASK宣告可依當時帳戶重現的分類與零持股/殘留處理，不以未來狀態分類；若語意與H1不一致先明列差異，不悄改成新假說。限價在股數計算／買力分配前設定，合法tick、重新預留／取整拆票／排票，不可事後改票面價而保留原數量。沿原OHLC/venue合成路徑判斷，未觸仍未成；不稱實盤已可成交。不掃1.005/1.01或新增H2。
+## C 釐清並落實「AI routing＝外派智慧體」鏈路
+原設計是主Agent判斷工作/選既有適任agent→工具依任務選profile/Skills並準備範圍→宿主原生spawn/followup→實際回執/成果→主Agent整合。保留這一架構；dispatch.py只準備不能啟動屬正確邊界，補主Agent操作承接，不重寫自動supervisor。
+- 清楚區分：是否值得外派/角色與讀寫範圍、模型/effort建議、真正宿主啟動、執行成果/觀測模型；route execution_allowed不等於任務權限或已啟動。主Agent/子agent模型與token分開，不要求routing改主Agent模型。
+- 外派按依賴/寫入衝突/共享資料/轉述成本評估，不為每任務派人。預設單Writer；可獨立審查才用唯讀helper，復用適任既有agent優先。研究共用帳戶唯一計算者，不分人重算。
+- 既有routing輸出若缺role/input scope/output/選路理由/原生agent_id/派出與回收證據，以同TASK或最小既有schema補齊，避免兩份平行registry。請求profile/requested_model與實際observed_model/effort、證據來源分開；native_call成功不代表模型已驗。無法觀測就UNKNOWN，不能用請求值回填實際值。
+- 本輪最多1位原生唯讀helper，真正做有價值的獨立審查：主Writer修A/B後，helper核「發布後INPUT保護／遠端狀態盲窗／CI是否誤觸」的指定小diff，不讀面板、不寫Repo、不重算。用實際route配置接到宿主spawn/followup，保存實際API/agent_id/task邊界/返回結論/修正採納及主Agent整合。若復用agent無法改模型，記實際限制，不假稱已切profile。
+- 宿主無原生agent功能/拒絕時記BLOCKED_NATIVE及具體缺口；合成測試只能證明準備層，不假造agent_id或本機Python輸出當外派。完成可做部分與清楚能力矩陣，到真實能力決策點回報，不能宣稱整鏈PASS。
 
-固定的是策略規則，不是F0未來交易清單。新成交後逐日依新帳戶持倉、現金、待交割、prior NAV重新產生依賴目標／加碼／風控／獲利出場／配票；純外生來源精確復用。不把漏買收益直接加回NAV、不沿用已不適用的原SELL，不改成5/10/20日固定賣出。不拼年度或candidate最佳段落。
-舊程式/FREEZE保持原bytes；新實作放新工作副本或最小adapter，只改本任務所需BUY成交條件／定價hook，保留SELL與帳務語意。執行前綁本輪程式/候選/來源/情境身份與明確假設。
+## D Jev用途與選路不得混淆
+1. 現有真實證據JEV_LIVE是runtime advisory：選SOL_HIGH/ SOL_XHIGH，不是Candidate選擇/智慧體啟動。明示profile跳過是合理的覆寫語意，不粗暴刪除；普通read/status/唯一選項/既有精確結果仍skip。
+2. 本輪不要先把所有子任務profile寫死再宣稱Jev有空間；依既有eligible、任務下限與成本/獨立性決定。Jev可協助多個合法外派runtime選項，但agent數/權限/任務可拆由主Agent負責。不是整個主Agent模型熱切換。
+3. 若對本輪具體外派runtime仍有真實選路需求，允許一次正常入口Jev live，最多1次/15秒/不重試，摘要不送key/raw/完整帳戶；如固定/唯一/缺key則記原因，復用已成功API證據，不為展示再呼叫。保留合法回覆採用/拒絕、fallback與不擴權測試。
+4. 研究Candidate/假說輔助與runtime advisory是不同用途。明文列目前candidate仍由歷史規則/回測程式選，Jev無此已驗證能力；如補研究建議的使用契約，只能在已授權/可證據支持的有限假說內提供可拒絕建議，不能替代回測/選優、憑2026挑winner。本治理任務不啟動這類研究API或候選重選。
+5. 報告能力矩陣：確定性route/skills、Jev API、外派決策/原生啟動、回收整合、子agent實際model/effort，各自列PASS/合成證據/UNKNOWN/BLOCKED，禁止用其中一項包裝全鏈已驗證。
 
-## 一次執行到交付
-1. 綁原五候選／來源／原0050／成本身份，確認新情境相對F0真正差異與場景定義。直接驗原receipt，不為基準開完整重播。
-2. 五候選IDEAL與F1歷史完整連續帳戶（最多10個真正新情境，已有精確receipt則REUSE）；有限合成測試先核hook／盤前分類／預留股數／15票／SELL未變／不含事件強制成交，最小修補後續跑同TASK。中途正常排錯／驗證不用逐次請示。
-3. 歷史結果／方案身份先固定，之後相同五候選兩情境做2026-01-02至既有2026-10-12 fresh1m已曝光診斷（最多10個新情境），與2017連續倍數分開；不用2026改規則、排序或補測新價位，不稱新OOS。沒有新前瞻資料抓取。
-4. 每候選F0/IDEAL/F1列全期倍數、總投報率、CAGR、逐年報酬／0050超額／勝出年數、MDD與修復、波動/Sharpe/Calmar、成交/未成、換手/費用、曝險/經濟現金/已交割/預留未成/未預留買力、實際權重峰值/主要股淨利及正獲利貢獻。2025特列但不只為補0.2843pp選方案。2026另表。
-5. 按candidate×first_entry/add_existing/risk_recovery/parking作最小交互歸因：新增買到、原已成變貴／縮量、後續資金/票位排擠、持有/退出/再進場與費用。交易路徑改變的描述與可精確帳務分解分開，非可識別因果項不硬拆可加總pp；不要為漂亮歸因再開全套消融網格。全期/逐年結果與逐股集中一起看，不以成交率或標記收益作改善結論。
-6. 一份REPORT＋compact比較CSV／必要完整新帳戶訂單/模擬成交/持倉/現金/NAV／來源hash與可重現入口、獨立帳務/來源核對及必要測試／package/exact-SHA既有CI。一張「下個決策」表：各候選是否達9/9及複利變化；IDEAL與F1差距；支持先研究買法/資金/訊號/出場的證據與未知，最多2–3項後續假說，非預選winner或直接切Champion。若無增益保留否定結論，不自行擴搜。
-
-## 寫入、協作與停止
-寫新CODE/c1_buy_wallet_20261016/或最小入口/tools/tests、RESULTS/c1-buy-fill-wallet-20261016/唯一TASK/REPORT/身份/新帳戶，必要CURRENT_STATUS/ROADMAP/RESEARCH_INDEX/STATE導航；runtime/cache用DATA/local既有規範。不改舊RESULTS/CODE/MODEL/Champion/FREEZE；002/TW_Stock/DATA/Initial_Files遞迴唯讀，只向003提交。
-原Writer單線、唯一價格/帳務計算者；共用面板不分派。Jev依policy按需，固定明示研究SOL_HIGH請求不為展示呼叫；實際host不可觀測記UNKNOWN。沿既有routing/Skills，不引入鎖/ACK/新治理或額外審批。
-同一TASK持續到結果/驗證/main發布與CI核實，不在每checkpoint停。若原本機關鍵資料確實不可得，先核最小既有來源，明列真實阻擋，不編造KPI、不稱部分結果已完成；不為可復用缺口重跑舊研究。無法跨越的資料/語意問題如實回報。
-完成本輪交付後停止於決策點；未授權下一優化、LIVE/FORWARD/C2/C3、放空/槓桿或券商操作。不走Slack。GitHub發布不代表宿主啟動，接手看STATE實際回執。
-
-## 22:05使用者補充：002已停，003節省Actions（本節優先於重複CI收尾要求）
-使用者指示「002 已停 要想辦法精進003」。本輪同一Writer先做最小CI省額修補，再連續完成原研究到決策點；不另建研究Task、不改002。本次增加寫入範圍 .github/workflows/checks.yml 及必要現有工作規則一句，其他研究範圍不變。
-已核main現況：唯一checks.yml為main每次push及pull_request無路徑篩選、Ubuntu/Python3.12、pip install、run_tests、verify_package，timeout10；每份派工/回執單獨提交皆會觸發。截圖22:04剩54/2000分鐘、重置16天，此為當時快照非即時餘額。
-
-修補規格：
-- push與pull_request加入精確純文件paths-ignore，至少README.md、CENTRAL/CODEX_INPUT.md、CENTRAL/CODEX_JOB_STATE.md、CENTRAL/CURRENT_STATUS.md、CENTRAL/ROADMAP.md、RESULTS/**/TASK.md、RESULTS/**/REPORT.md、RESULTS/RESEARCH_INDEX.md；先確認這些是敘事/導航。不要籠統忽略整個RESULTS、MODEL、DATA、所有JSON/CSV或全部Markdown：策略/來源/帳戶資料、程式、tests、依賴或workflow變動仍須觸發。混合文件＋程式提交仍觸發。
-- 保留現有jobs/測試/verify_package與固定action SHA及最小read權限，新增workflow_dispatch作手動驗證入口；同workflow/ref的concurrency取消過期跑次，不新增job/matrix/排程或上傳完整帳戶artifact。
-- setup-python可用現有requirements的pip cache減下載，先做最小明確改動，不為小幅省額升級依賴/action或建立self-hosted runner。
-- 本機必要測試/帳務核對先完成；checkpoint在同TASK本機更新、合理批次提交，不為湊回執反覆push。只有新修改/失敗/未解疑慮才重跑適用檢查，不為每份CSV/每個candidate另開同一整套CI。
-- 最終研究成果提交保留一次exact-SHA CI。該CI含CI修補亦可驗，不為修補先空跑一輪；若需分開提交，後續新版取消過期跑次。最後只補狀態/報告文字提交可跳過，驗收記「成果source SHA CI PASS＋closure只文件」，不再要求closure自身完整CI，也不冒稱closure已CI通過。文件commit明示[skip ci]可作補充，不能用來跳過程式/模型/帳戶證據檢查；若有required checks限制，勿留下假PASS。
-- 若額度確已耗盡/服務因billing拒跑：本機研究/核驗/發布仍完成，不購買方案、不提高預算、不反覆重試；CI標BLOCKED_BILLING或實際狀態，與本機PASS分開，交付完整結果供Read，不假報COMPLETE_CI_PASS。不因雲端額度把研究計算中途停住，也不暗免必要驗證。
-驗收一次核workflow YAML、路徑情境（純INPUT/STATE/文件不跑；程式/依賴/帳戶/混合變更要跑）、concurrency/手動入口、修改範圍；無需建立鏡像測試或空耗CI。報告列CI改了什麼、本輪實際run/失敗原因，不杜撰節省百分比。此補充仍不擴大市場狀態/訊號/出場等下一研究。
+## E 最小驗證、寫入與交付
+寫入：CENTRAL/DISPATCH_CONTRACT.md、WORKSPACE_POLICY.md、AI_RUNTIME_LEVELS/SKILL_ROUTING_POLICY必要欄位、AGENTS.md/README必要導航、既有tools/dispatch/jev必要最小修補及相關tests、新RESULTS/governance-routing-handoff-20261016/唯一TASK/REPORT/compact evidence、CURRENT_STATUS/ROADMAP/INDEX/STATE必要導航。不得改策略/engine/舊研究/FREEZE/002。不新增平行知識庫、排程、服務、lock/ACK/approval/preflight鏈，不把治理擴成大平台。
+先故障情境再最小修補：發布後未受理也拒改、正在跑/使用者通知優先、hash不符/遠端未同步、已終止前案才能換task、原回執不可覆寫、明示profile/合法adviser/fallback、native已啟動與觀測模型分離。只做針對行為有意義的合成/回歸；文書一致性一次、原生唯讀review一次、Jev按需最多一次，不反覆重測舊API/舊研究。
+CI節流成果沿用47cc8614規則，接手與closure純文件skip；本機必要檢查後一次成果source CI，純文件closure不另跑。billing拒跑記真實狀態、不加購/不重試；不為可修文字新增多輪CI。
+一份REPORT用「原規定→已修改行為→測試/原生證據→剩餘限制」交付；TASK保留實際時間/已接受INPUT SHA/主要及helper角色/請求與可觀測模型/根與helper token未知分開。提出最少固定接手/發布操作，證明不是只改文字。原Writer直接main完成，合理批次commit/push，交付後停止等Read；不啟動下一策略研究。
