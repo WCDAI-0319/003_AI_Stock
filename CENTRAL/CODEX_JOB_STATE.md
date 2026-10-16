@@ -1,19 +1,28 @@
 # CODEX_JOB_STATE — 唯一派工狀態
 
-task_id: c1-buy-fill-rootcause-20261016
+task_id: c1-roadmap-refresh-20261016
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: cb60322acadcf23d1892a3bc3eab39214155bffb
-dispatch_commit: d66821fcfdb6bb424998f7c3f34e261c93d1da0f
-dispatch_base_main: eb8293b91c2600cb03f8367c354cd9accc9694be
+input_blob_sha: 4505222ddfd7575de1026b2c1a57c97fd9015fda
+dispatch_commit: f7cb7b37c39ad627eda59de1b6e5de660edfc403
+dispatch_base_main: 927cfff8d2b5e31d87298ad8859d4b4b143ccf6e
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+executor: 原 C_AIStock_1 Codex，唯一正式Writer；原對話Do job，不走Slack
+deliverable_path: CENTRAL/ROADMAP.md
+task_path: RESULTS/c1-roadmap-refresh-20261016/TASK.md（受理後由Codex建立）
+completion_sha: NONE
+ci_result: NOT_RUN_FOR_TASK
+
+使用者授權「綜合上面討論的 翻新 roadmap」。本次僅文件更新：主線改為先看五候選買到後沿原獲利／出場規則的完整連續帳戶績效，再驗收歸因，後續依證據研究買法／訊號提前／出場及小型交互。原帳戶復用；理想成交只為機制反事實，可執行H1首次建倉1.00另列。所有新增研究PLANNED，本次不跑回測、不改策略／Champion／FREEZE、不啟動LIVE/FORWARD/C2/C3。單邊35bps、2017–2025研究、2026只診斷、9/9勝0050優先再最大化複利；原Writer單線、Jev按需。發布不等於原宿主受理。
+
+## 前案已完成證據（不是本次執行回執）
+task_id: c1-buy-fill-rootcause-20261016
 status: COMPLETE
-native_codex_started: true
-executor: 原 C_AIStock_1 Codex，唯一Writer／計算者；原對話Do job，不走Slack
-report_path: RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md
 completion_sha: 7c9e9c083fe9e929fedf40a12d658cb827501588
-ci_result: PASS — 38900926034 exact source SHA; tests116/package/diagnostic verifier PASS
+closure_commit: 927cfff8d2b5e31d87298ad8859d4b4b143ccf6e
+ci_result: PASS — 38900926034 exact source SHA；116 tests／package／diagnostic verifier PASS
+task_path: RESULTS/c1-buy-fill-rootcause-20261016/TASK.md
+report_path: RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md
+verification_path: RESULTS/c1-buy-fill-rootcause-20261016/VERIFIED.json
 
-使用者Go授權本輪「買單未成交根因＋機會成本」診斷階段，五個固定Preopen candidate，2017–2025與已曝光2026至10/12，優先復用35bps帳戶，檢查限價0.99/1.00/1.005/1.01影子觸價及後續5/10/20日收益、買力與場景交互。此輪只讀策略／引擎與舊帳戶，可新寫分析程式/報告，不正式重播新策略、不選winner、不改Champion/FREEZE、不派下一Job。原任務 c1-preopen-35bps-candidates-20261016 COMPLETE，成果8af323b2ff37cdb7b886579e7e427dd13f40703c／CI38881309260 PASS。發布不等於宿主受理。
-
-實際受理：2026-10-16本對話Do，原Writer已開始同TASK；無helper，Jev跳過。
-
-完成：20份診斷、11,900日原批次重建0差異，REPORT／compact CSV／來源hash及VERIFIED已發布；新策略wallet0、simulate0。H1首次建倉1.00、H2已知風險恢復1.00僅為兩個歷史假說；2026已曝光診斷，不選winner。第二階段未啟動，停止等待使用者決定。文件收尾commit的自身CI另於交付時核實，completion_sha保留可查的成果SHA，不自填自身SHA。
+20份原BUY診斷、11,900日原批次0差異；新策略wallet0／simulate0／helper0／Jev0。前案正式結果及實際受理／完成回執保留於其原TASK／VERIFIED及closure commit下的STATE。本次新初始指標不撤銷或偽造前案完成，亦不宣稱Roadmap已更新。
