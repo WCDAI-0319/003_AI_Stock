@@ -1,6 +1,6 @@
 # 目前主線
 
-2026-10-16。c1-preopen-35bps-candidates-20261016 已完成固定成本驗證與帳務檢查，交付／exact-SHA CI進行中。ACTIVE：同一原Writer；helper0、Jev0。[報告](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md)、[TASK](../RESULTS/c1-preopen-35bps-candidates-20261016/TASK.md)。
+2026-10-16。c1-preopen-35bps-candidates-20261016 COMPLETE，成果8af323b／exact-SHA CI 38881309260 PASS；110測試、package及12新帳戶核對PASS。ACTIVE：無；原Writer、helper0、Jev0。[報告](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md)、[TASK](../RESULTS/c1-preopen-35bps-candidates-20261016/TASK.md)。
 
 單邊35bps（不另疊稅費）固定五候選皆8/9勝0050，全部2025失敗；同35bps與原10bps兩基準結論一致，沒有9/9合格候選。最高倍數失敗案例risk_quota6為151.591241倍／CAGR74.80%，原parking gate版本141.551414倍；10bps最高候選排名反轉。2025前者+36.5664%低於同成本0050+36.8507%。不降低門檻或更改Champion。
 

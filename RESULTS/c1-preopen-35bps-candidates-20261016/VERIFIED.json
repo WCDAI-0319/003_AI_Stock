@@ -31,5 +31,10 @@
   "requested_runtime": "SOL_HIGH",
   "actual_host_model": "UNKNOWN",
   "root_tokens": "UNKNOWN",
-  "helper_tokens": 0
+  "helper_tokens": 0,
+  "source_sha": "8af323b2ff37cdb7b886579e7e427dd13f40703c",
+  "source_ci_run": 38881309260,
+  "source_ci": "PASS",
+  "ci_runs_observed_before_closing": 1,
+  "closing_ci": "verify after docs-only closing push and report in final reply"
 }
