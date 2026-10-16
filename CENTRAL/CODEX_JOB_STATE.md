@@ -2,8 +2,8 @@
 
 task_id: c1-roadmap-refresh-20261016
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 4505222ddfd7575de1026b2c1a57c97fd9015fda
-dispatch_commit: f7cb7b37c39ad627eda59de1b6e5de660edfc403
+input_blob_sha: 934383fb1ebc868981bd80196994a18f992bf937
+dispatch_commit: 549d186303c881691b096ae284a0716c4103c102
 dispatch_base_main: 927cfff8d2b5e31d87298ad8859d4b4b143ccf6e
 status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
@@ -26,3 +26,5 @@ report_path: RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md
 verification_path: RESULTS/c1-buy-fill-rootcause-20261016/VERIFIED.json
 
 20份原BUY診斷、11,900日原批次0差異；新策略wallet0／simulate0／helper0／Jev0。前案正式結果及實際受理／完成回執保留於其原TASK／VERIFIED及closure commit下的STATE。本次新初始指標不撤銷或偽造前案完成，亦不宣稱Roadmap已更新。
+
+21:06使用者補充已合併同一INPUT：須呈現完整專案Roadmap（已完成基礎、近期完整帳戶對照、定價/訊號/出場增量、整合、穩健性/前瞻、LIVE與C2/C3擱置），非僅局部成交流程。新增總體×個股風險條件掛價的待驗證族：原固定價／固定首次1.00／僅市場／僅個股／聯合條件；同場景比較、先隔離改價，盤前可得風險、UNKNOWN沿原價、不以成交率代替績效。不新增TASK、不啟動計算；原Writer尚未受理。
