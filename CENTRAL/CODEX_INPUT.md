@@ -1,23 +1,40 @@
-# CODEX_INPUT — C1 買單未成交根因與機會成本診斷
-
-task_id: c1-buy-fill-rootcause-20261016
+# CODEX_INPUT — 翻新 C1 Roadmap（僅文件）
+task_id: c1-roadmap-refresh-20261016
 status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
-base_sha: eb8293b91c2600cb03f8367c354cd9accc9694be
-executor: 原 C_AIStock_1 Codex；唯一Writer／唯一價格與帳務分析者
-authorization: 使用者對「先做未成交根因及機會成本歸因，再決定條件式掛單」回覆 Go
-delivery: 固定CENTRAL/CODEX_INPUT＋CODEX_JOB_STATE；原Codex對話Do job；不透過Slack
+base_sha: 927cfff8d2b5e31d87298ad8859d4b4b143ccf6e
+executor: 原 C_AIStock_1 Codex；唯一正式Writer
+authorization: 使用者「綜合上面討論的 翻新 roadmap」
+delivery: 固定INPUT/STATE，原Codex對話Do job；不走Slack
 
-## 本輪界線
-**只完成診斷階段，一次跑完並給下一階段可決策證據。** 研究五個固定Preopen candidate：P3、CAPITAL_quota6、RISK_probe、risk_quota6、risk_quota6_original；優先用已發布35bps單邊原始wallet/order/receipt，10bps僅做口徑驗證與敏感度參照。2017–2025為研究期，特別列2025；2026至10/12已曝光，**只診斷、不得按2026選參數**。不改任何選股／風險／資金／買賣價／成交引擎／Champion／FREEZE，不做正式新策略回測、不啟動LIVE或FORWARD、不新增年度特例。
+## 範圍與讀取
+只翻新CENTRAL/ROADMAP.md及必要CURRENT_STATUS導航／本TASK／STATE，不執行新診斷、回測或改策略。不把本次文件授權當成後續研究授權。
+增量讀README→CURRENT_STATUS→ROADMAP→INPUT/STATE→本TASK（若已建立），必要參照DISPATCH_CONTRACT、WORKSPACE_POLICY及c1-buy-fill-rootcause-20261016 REPORT/VERIFIED。舊P1～P4、INTEGRATE、35bps結果直接引用，不讀整樹／價格面板。
+前案已完成：c1-buy-fill-rootcause-20261016，成果7c9e9c083fe9e929fedf40a12d658cb827501588，CI38900926034 PASS；舊TASK/REPORT/VERIFIED原位保留，不覆寫其完成證據。
 
-## 一次執行的檢查
-1. **增量讀與口徑稽核**：README→CURRENT_STATUS→ROADMAP→CODEX_INPUT/STATE→已發布P1/P3/INTEGRATE/35bps原REPORT與精確receipt。先復用舊帳戶及價格cache；不要重跑舊696/44/35bps 12 wallet。核定BUY ticket、parent intent、委託金額、實際成交金額、資金預留、board/odd venue、未排入意圖的去重口徑；UNFILLED不可直接等於未觸價。復核2026 35bps P3約42.64%、INTEGRATE原parking約42.52%買進委託名目金額未成交的既有發現。
-2. **精確分類**：每筆未成交BUY與當日原始OHLC／時間代理／合法tick／前日參考價／漲跌停／有效委託時段／零股時段／盤前買力對照，分為(甲)限價未觸及，(乙)觸價但時段/零股條件不符，(丙)漲跌停或資料失效，(丁)觸價但資金/委託資格/路徑限制，(戊)其他/無法判定。引擎OHLC與OLHC為合成日內路徑，不冒稱真實委託簿；如無法精確證明真因，標示PROXY/UNKNOWN，提供上下界。按票數、parent、**名目金額**、日數與候選分組；拆開已預留未成交、未預留可用買力及未排入委託，避免重複計算。
-3. **反事實觸價及機會成本**：保持原始盤前訊號/目標/委託日與原參考價，僅對原BUY intents測試限價係數0.99、1.00、1.005、1.01；先做「在既有當日價格路徑是否可觸價」的**shadow diagnostic**，不是直接補入原帳戶或聲稱實盤可成交。必須用更高限價重新算單筆買力預留與可買股數、tick、交易時段及15票約束；無法在固定原帳戶下重建者明列「僅價格可觸／資金未驗」而非假FILLED。使用當時可得的正確調整價格，計算所有原未成意圖在候選成交價後的5/10/20交易日報酬分布（正負、加權、有效樣本、缺價/停牌/公司行動），並對已成交意圖做匹配基準；避免存活者偏誤、反覆委託重複計收益。35bps單邊已含總交易摩擦，不重複加稅；報酬與機會成本須分清「毛報酬／單次交易摩擦／未考慮賣出時間」。
-4. **交互歸因而非單點調價**：對每個candidate比較「訊號強度/動能、首次建倉vs加碼vs風險解除回補、資金預留、0050停泊、quota6配票、股票/零股時段 × 未觸價/後續報酬」矩陣。找出差異是否在所有候選共通，或只對某個candidate有效；2025落後0050約0.28pp、2026約20+pp的缺口只作**解釋性對照**，不可把未成交累計名目金額直接換成績效pp。任何需要完整帳戶重播才能量化的效果標明NOT_ESTIMATED。
-5. **輸出最小結論**：一份REPORT＋必要compact CSV與可重現唯讀分析程式／來源hash；列五candidate的未成交原因佔比(票/金額)、不同價位可能新增觸價筆數/金額、後續5/10/20D正負收益、分場景交叉矩陣、主要偏誤/不確定性、建議進入下一階段的最多2–3個有因果根據的「candidate × entry情境 × 限價」假說。**本任務只診斷，不選winner、不修改執行策略**。若本機原始面板不可得，先交付既有訂單能核實的結果，明確標示缺資料及其最小來源，不編造未來報酬。
+## Roadmap新主線（按此意思改寫為精簡可決策文件）
+使用者核心問題：這些股票若買到，依既有獲利、持有與出場規則走完，完整投資組合最終報酬是多少？先得到答案，再決定利益最大化應調買法、訊號提前或出場；5/10/20D標記收益只是線索，不取代策略收益。
 
-## 治理／驗收
-預設單線Sol High，唯獨有可獨立審查且不重讀價格面板的明確價值才啟動最多1位唯讀helper；Jev依現有policy按需觸發，不能為展示額外呼叫。Codex唯一正式Writer；不修改舊MODEL/engine/RESULTS，003內新RESULTS/c1-buy-fill-rootcause-20261016/與最小CODE/tools，必要更新CURRENT_STATUS/ROADMAP/RESEARCH_INDEX/STATE。沿用既有資料hash與price panel，不複製整套帳戶；必要合成測試與exact-SHA CI。一次連續完成診斷與交付；結果出來後停止等待使用者決定是否授權第二階段完整策略回測。不透過Slack。GitHub發布不代表原Codex已啟動。
+1. 已完成基礎與根因診斷 COMPLETE：保留既有任務ID、證據連結與正負結論。35bps五候選皆8/9、2025失敗；未成主要為模型限價未觸。原始帳戶／名目流量、shadow觸價與實際策略績效嚴格分開。
+2. 下一研究優先：成交後完整帳戶對照 PLANNED（本次不跑）。
+   - 五固定Preopen候選：P3、CAPITAL_quota6、RISK_probe、risk_quota6、risk_quota6_original。
+   - 基準：按精確來源身份復用既有35bps帳戶／同成本0050，不重算相同情境。
+   - 理想成交診斷：原策略規則不變，在新連續帳戶對每天重新產生且已獲買力／票位的合格BUY，僅放寬「限價未觸」條件，假設按該單原限價成交；事前統一套用所有符合資格BUY，不依原帳戶事後UNFILLED／未來贏家挑單。資料失效／事件、停牌／鎖價等原排除、資金與15票仍保留，未能納入部分分列；不是憑空補原全體訂單／無限資金。明示價格可能不在當日可成交範圍，僅為理想化機制反事實，不是實盤策略，也不是保證收益上界；強制買到虧損股可能更差。
+   - 可執行研究假說：先驗H1「所有盤前首次建倉BUY用原盤前參考價×1.00」，其他買法／parking不動，沿既有OHLC/venue代理引擎判斷成交，合法tick與較高限價重新算股數／預留／拆票；不是保證真券商可成交。原.99基準復用，1.005/1.01不預設全面掃。
+   - 固定的是選股／風險／獲利／出場規則，不是原帳戶未來交易清單。新成交改變持倉與資金後，逐日用原規則重新產生目標、加減碼／賣單與票位，承接同一帳戶，不能把漏買單收益加回原NAV、沿用不再適用的原賣單或重複花錢。原目標若含持倉依賴亦須按新狀態重算，純外生訊號可精確復用。
+   - 同本金NT$1m，2017–2025不中斷連續帳戶，單邊35bps已含總摩擦不另疊稅費；開盤前一次固定價格／股數／資金，所有實際委託含未成、ETF、整零拆票≤15。不預支當日未成賣款、不可重複預留。報逐年／0050超額與勝出年數、總投報率／期末倍數／CAGR、MDD（只報）、現金／未預留買力／未成預留、成本／換手、集中及主要股貢獻。主要回答整體績效，不能只挑2025或局部成功案例。
+   - 歷史方案／假說固定後才看已曝光2026診斷，不用它挑winner／閾值，不稱新OOS。是否改善須由完整結果判斷，不預填結果。
+3. 完整結果Read驗收與瓶頸歸因 PLANNED：理想診斷、可執行情境相對原版的全帳戶增量，拆新增與原已成變貴／縮量、資金排擠／配票、持有／退出效果；理想好且可執行好→優先買法，理想好但可執行弱→買價/預留/資金交互，理想也弱→再查訊號/持有/出場，不把分支當已證實根因。
+4. 有證據才做Candidate差異化優化 PLANNED：按candidate×首次建倉/加碼/已知風險恢復/parking分場景，有限新增假說，非每套強迫使用不同規則。H2三risk已知恢復1.00列次要、小樣本集中限制；加碼及全面高價無充分支持。訊號提前要先區分入池／確認／風險解除延遲與掛價未成，量化誤判、換手和35bps成本。出場側查持有回吐、退出延遲／未成、錯失後續漲幅及再進場配對，不預設一律提早賣出。
+5. 小型交互驗證與整合 PLANNED：先單機制，僅有歷史證據時比較「原/提早訊號×原/新買法」，以及「原/新買法×原/新出場」；復用共有基準，報交互增量，不先開3維大網格、拼接年度最佳或重跑舊696/44格。最後保留可重現候選與否定結果，Read後再決策；研究候選不自動替換Champion。
+
+## 一致性與精簡
+- 本輪只有文件更新是已授權；上述新增研究全部PLANNED，不建立研究TASK／啟動計算。保留原穩定Job ID與已完成階段，可將新順序作C1-CAPITAL/SELECT/RISK/INTEGRATE後續增量，不把舊COMPLETE改成未完成。同文件修正舊主卡INTEGRATE PLANNED與已完成五階段矛盾、以及「INTEGRATE未執行／無下一規劃」等過期現況敘述；歷史當時界線保留歷史語境。
+- 新主線置前，舊成果簡短索引／既有分節承接，不另建平行Roadmap、Plan或知識庫。現行主比較35bps，10/5/25bps明列舊研究口徑／按需敏感度，不暗改歷史數字。
+- 近期選優順序維持2017–2025逐年嚴格勝0050（9/9）優先，再最大化複利；未達保留失敗結論、不降門檻，MDD不選優。2026只診斷、無年份／股票例外，Champion/FREEZE不變。LIVE/C2/C3擱置，FORWARD未見分支原狀，不恢復002治理。
+- 一位原Writer／唯一計算者；文書與共用帳戶不分派helper，Jev依policy按需、不展示呼叫、不讀無關key。未來只有獨立且有淨效益的唯讀審查才考慮helper。
+
+## 交付與驗證
+寫入限CENTRAL/ROADMAP.md、必要CURRENT_STATUS.md／CODEX_JOB_STATE.md及RESULTS/c1-roadmap-refresh-20261016/TASK.md最小記錄；如README直接有過期現況，只修必要導航句。不改舊研究結果／MODEL／engine／FREEZE／治理規則；不新增分析程式或測試。
+一次完成文件權責、狀態、連結與diff範圍一致性檢查，直接main提交／push，核實既有CI及精確SHA；不為文書重跑研究或另增全面audit。交付說清Roadmap已改、研究未啟動。發布不等於宿主受理；完成本次文件後停止。
