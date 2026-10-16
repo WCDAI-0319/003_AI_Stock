@@ -5,7 +5,7 @@ repo: WCDAI-0319/003_AI_Stock
 branch: main
 base_sha: 1a0afe996411643425417c315bff6bd02c6bf0e2
 executor: 原 C_AIStock_1 Codex，唯一正式Writer
-authorization: 使用者23:21要求納入Token成本、工作唯一對應等級、未來派工附主Agent等級建議；Planner拆工後可無衝突並行或子工作等級不同於主Agent時外派，優先復用既有智慧體
+authorization: 使用者23:21授權成本選路/主Agent建議/Planner外派；23:36定稿5自動＋Astra XH需Codex建議及user同意；23:40明確確認本Job未啟動，授權同task合併替換後一起派
 delivery: 原Codex對話Do job；不走Slack
 predecessor: governance-routing-handoff-20261016 COMPLETE／writer_stopped=true；source0bb3b670adaa2eed924e5e8e556716559444fef9／CI38922814709 PASS
 
@@ -13,20 +13,24 @@ predecessor: governance-routing-handoff-20261016 COMPLETE／writer_stopped=true�
 承接剛完成治理，不覆寫前案INPUT/TASK或重新驗整條已成功鏈路。先依新規讀定本INPUT，實質修改前push同TASK/RUNNING/accepted_input_blob_sha/時間，之後本INPUT固定；正式工作只沿唯一TASK。
 本輪落實唯一工作等級表、主Agent建議與成本/依賴導向外派。不是換主Agent熱切模型，不做策略研究/回測或改Candidate/Champion/FREEZE/002。增量讀README/CURRENT/INPUT/STATE/本TASK，必要原REPORT、DISPATCH_CONTRACT、runtime/skill policy、execution-planner、dispatch/packet/相關tests。
 
-## 唯一對應：採六個常態級別，固定模型與effort，不用A或B範圍
-以下是針對003成本的任務分類，不是宣稱官方Power六檔的效能排名；Sol保留本repo已使用且宿主可用的gpt-6.1-sol，不退回gpt-6-sol。
-L1／LUNA_HIGH：gpt-6-luna high。明確抽取/定位/格式/對照/敘事整理，無新邏輯判斷的工作。
-L2／SOL_LOW：gpt-6.1-sol low。已診斷原因與解法、範圍小、低影響的程式/工具修改。
-L3／SOL_MEDIUM：gpt-6.1-sol medium。一般獨立實作/測試/有固定方法的分析與成果整理。
-L4／SOL_HIGH：gpt-6.1-sol high。PIT/成交/交割/買力/帳務正確性、複雜跨模組debug及重大研究實作/驗證。
-L5／ASTRA_MEDIUM：gpt-6-astra medium。歧義高的新架構/研究設計、多來源衝突及高影響取捨。
-L6／ASTRA_XHIGH：gpt-6-astra xhigh。既有方法無法解決的最難跨層推理/多假說根因；需具體升級理由。
-每個分類恰好一profile；同一task kind可由影響/歧義/已診斷程度細分到唯一級別，不要保留research必定High、code必定High這種粗分法。若資訊不足須先由Planner釐清，不隨機挑模型；既有固定級別明示覆寫須記理由與已授權邊界。舊profile/歷史receipt保持身份，必要相容別名不暗改語意；非六級不列日常自動候選，Max/Pro不新增。
-L1～L4自動選用；Astra/受限檔維持既有需使用者決策的權限，不因表格自行擴權。派工須建議L5/L6時記needs_user_decision，不能假稱已啟動或偷偷降級。此次先做L1～L4所需工具與測試，若某一子任務確需受限檔才回報具體決策，不以假設風險中斷一般治理工作。
+## 最終唯一對應：5個自動配置＋1個封印配置
+本節為使用者23:36最終定稿，完整取代先前Sol Low及Astra Medium受限的草案。分類是工作適配而非跨模型能力排名；Sol固定gpt-6.1-sol，不退回gpt-6-sol。
+| 工作分類 | 唯一profile | 模型/effort | 使用權限 |
+|---|---|---|---|
+| L1 明確抽取/定位/格式整理/逐項對照，無新邏輯判斷 | LUNA_HIGH | gpt-6-luna / high | automatic=true |
+| L2 一般實作/測試/固定方法分析/小範圍修補 | SOL_MEDIUM | gpt-6.1-sol / medium | automatic=true |
+| L3 帳務/PIT/成交/交割/買力、重要研究實作與驗證 | SOL_HIGH | gpt-6.1-sol / high | automatic=true |
+| L4 範圍已定位、既有一般方法不足、需要深入技術推理的複雜debug | SOL_XHIGH | gpt-6.1-sol / xhigh | automatic=true，記升級理由 |
+| L5 模糊需求/新架構或研究設計/衝突證據及重大取捨 | ASTRA_MEDIUM | gpt-6-astra / medium | automatic=true，記選用理由 |
+| L6 最高難度、其他適配方案仍不足的跨層問題 | ASTRA_XHIGH | gpt-6-astra / xhigh | automatic=false，封印 |
+每個子任務恰好一個分類/profile，不保留A或B範圍，不因task kind標research/code就全套High。L4重點是已定位的深入技術問題；L5重點是未定義清楚的方向與取捨，不能混成單一直線高低順位。有混合責任先按可驗收邊界拆工作；無法拆則主Agent依主要未解風險選唯一分類並記理由，不偷偷啟動多模型同算。
+ASTRA_MEDIUM本次已由使用者明確同意自動使用，更新原Astra一律受限的矛盾條文，但只限本表授權；ASTRA_XHIGH仍嚴格封印。Codex欲用XH須先給具體問題、已嘗試方案/不足、預期交付及可得成本資訊，由使用者明確同意本次具體scope才解封；Jev、profile override、工具、helper或曾經的其他同意不得自行解封/擴scope/永久放行。未同意前只保留建議，不能先派後報，亦不得假報已用XH。延用最小現有user-choice機制，不建立新審批鏈。
+SOL_LOW取消常態路由，Luna Low/Medium、Astra High、Max/Pro等亦不列新任務常態eligible；舊profile/歷史receipt保留原模型/effort語意，必要相容讀取不能將舊profile暗轉成新配置。受限項仍受原授權規則約束，不加Max/Pro。請求與實際觀測分開。
+本輪採用5自動＋1封印的規範/工具/相關測試，不作六模型live benchmark；日後依實測品質/成本判斷是否另提適配修正，不在執行中追改本INPUT。
 
 ## 每次派工同時給主Agent等級建議
 INPUT/同TASK既有schema最小補recommended_main_profile/model/effort、原因與任務分類；主Agent角色是協調/規劃/整合，與各子任務等級分開。主Agent建議取決於需要親自處理的判斷，不按全部子任務最高級機械套用；高難子任務可給適任外派agent處理，主Agent核驗整合仍需勝任。
-本任務建議主Agent L3 SOL_MEDIUM（常規routing/schema/測試治理）；若現行主Agent實際固定SOL_HIGH，記此為已觀測請求/宿主限制，不要求重啟換人或熱切，原Writer續做。新的建議不等於當前宿主已切換，observed仍需證據。
+本任務建議主Agent L2 SOL_MEDIUM（常規routing/schema/測試治理）；若現行主Agent實際固定SOL_HIGH，記此為已觀測請求/宿主限制，不要求重啟換人或熱切，原Writer續做。新的建議不等於當前宿主已切換，observed仍需證據。
 新派工記root recommendation、current requested/observed、每個subtask target profile，格式精簡；不另建registry/看板/多份Plan。
 
 ## Planner拆工與外派規則（依使用者OR條件）
