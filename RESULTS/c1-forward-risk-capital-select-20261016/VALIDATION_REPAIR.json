@@ -1,0 +1,12 @@
+{
+  "reason": "ScheduledPlanner self.plan dict shadowed callable plan method; rename adapter state to schedule",
+  "supplemental_sources": {
+    "CODE/continue_frcs_validation.py": "4a17e9c19e95138c34d18bebf4cb1f387f7fdb466d6b7b69fb9082fa9c52559c"
+  },
+  "affected": "CAPITAL historical scheduled wallets only",
+  "historical44_reused": true,
+  "completed_validation11_reused": true,
+  "rules_parameters_changed": false,
+  "new2026_loaded_before_repair": false,
+  "original_calculation_sources_unchanged": true
+}

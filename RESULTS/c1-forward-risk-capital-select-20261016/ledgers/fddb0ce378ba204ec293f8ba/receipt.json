@@ -1,0 +1,639 @@
+{
+  "id": "fddb0ce378ba204ec293f8ba",
+  "funding": "preopen",
+  "job": "RISK",
+  "params": {
+    "kind": "scheduled"
+  },
+  "period": "historical",
+  "bps": 10,
+  "path": "OHLC",
+  "full": true,
+  "folder": "DATA/local/outputs/c1-forward-risk-capital-select-20261016/fddb0ce378ba204ec293f8ba",
+  "fingerprint": {
+    "funding": "preopen",
+    "job": "RISK",
+    "params": {
+      "kind": "scheduled"
+    },
+    "period": "historical",
+    "bps": 10,
+    "path": "OHLC",
+    "full": true,
+    "plan": {
+      "job": "RISK",
+      "schedule": {
+        "2017": {
+          "kind": "baseline"
+        },
+        "2018": {
+          "kind": "baseline"
+        },
+        "2019": {
+          "kind": "baseline"
+        },
+        "2020": {
+          "kind": "probe",
+          "destination": "cash"
+        },
+        "2021": {
+          "kind": "giveback",
+          "trigger": 0.12
+        },
+        "2022": {
+          "kind": "probe",
+          "destination": "cash"
+        },
+        "2023": {
+          "kind": "probe",
+          "destination": "cash"
+        },
+        "2024": {
+          "kind": "probe",
+          "destination": "cash"
+        },
+        "2025": {
+          "kind": "probe",
+          "destination": "cash"
+        }
+      },
+      "selected": {
+        "2017": "4e8a532ba005744ecb2ad956",
+        "2018": "4e8a532ba005744ecb2ad956",
+        "2019": "4e8a532ba005744ecb2ad956",
+        "2020": "04185d16c870a0008f79b42d",
+        "2021": "4b27a697c822f7c5acbcc2f5",
+        "2022": "04185d16c870a0008f79b42d",
+        "2023": "04185d16c870a0008f79b42d",
+        "2024": "04185d16c870a0008f79b42d",
+        "2025": "04185d16c870a0008f79b42d"
+      },
+      "proof": [
+        {
+          "year": 2020,
+          "training_end": "2019-12-31",
+          "train_years": [
+            "2017",
+            "2018",
+            "2019"
+          ],
+          "chosen": "04185d16c870a0008f79b42d",
+          "scores": [
+            {
+              "id": "4e8a532ba005744ecb2ad956",
+              "wins": 3,
+              "multiple": 3.5232810025453336
+            },
+            {
+              "id": "88092c84804d059efaf234e8",
+              "wins": 3,
+              "multiple": 3.2459027662947806
+            },
+            {
+              "id": "6d51eae3a839c4d9afebd118",
+              "wins": 3,
+              "multiple": 3.4702941471476083
+            },
+            {
+              "id": "494fda2a004341a23905e205",
+              "wins": 3,
+              "multiple": 3.5606853251469466
+            },
+            {
+              "id": "778f131c7a6d90ae0369ee28",
+              "wins": 3,
+              "multiple": 3.5619311957551196
+            },
+            {
+              "id": "b762aec4c6f25cc5aca596f1",
+              "wins": 3,
+              "multiple": 3.553729031334375
+            },
+            {
+              "id": "4b27a697c822f7c5acbcc2f5",
+              "wins": 3,
+              "multiple": 3.6464612674296712
+            },
+            {
+              "id": "76a7158f855a47fd15e1a9ac",
+              "wins": 3,
+              "multiple": 3.183396206614413
+            },
+            {
+              "id": "06368dade8f83140af8d5077",
+              "wins": 3,
+              "multiple": 3.372167571414435
+            },
+            {
+              "id": "04185d16c870a0008f79b42d",
+              "wins": 3,
+              "multiple": 3.647365268350095
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "training_end": "2020-12-31",
+          "train_years": [
+            "2017",
+            "2018",
+            "2019",
+            "2020"
+          ],
+          "chosen": "4b27a697c822f7c5acbcc2f5",
+          "scores": [
+            {
+              "id": "4e8a532ba005744ecb2ad956",
+              "wins": 4,
+              "multiple": 18.28782126894402
+            },
+            {
+              "id": "88092c84804d059efaf234e8",
+              "wins": 4,
+              "multiple": 15.692292369062674
+            },
+            {
+              "id": "6d51eae3a839c4d9afebd118",
+              "wins": 4,
+              "multiple": 17.359341387186983
+            },
+            {
+              "id": "494fda2a004341a23905e205",
+              "wins": 4,
+              "multiple": 18.42238498261439
+            },
+            {
+              "id": "778f131c7a6d90ae0369ee28",
+              "wins": 4,
+              "multiple": 18.447846664740705
+            },
+            {
+              "id": "b762aec4c6f25cc5aca596f1",
+              "wins": 4,
+              "multiple": 16.377322735666112
+            },
+            {
+              "id": "4b27a697c822f7c5acbcc2f5",
+              "wins": 4,
+              "multiple": 18.934938792382592
+            },
+            {
+              "id": "76a7158f855a47fd15e1a9ac",
+              "wins": 4,
+              "multiple": 14.87496396383205
+            },
+            {
+              "id": "06368dade8f83140af8d5077",
+              "wins": 4,
+              "multiple": 17.186978480064127
+            },
+            {
+              "id": "04185d16c870a0008f79b42d",
+              "wins": 4,
+              "multiple": 18.709618254533005
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "training_end": "2021-12-31",
+          "train_years": [
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021"
+          ],
+          "chosen": "04185d16c870a0008f79b42d",
+          "scores": [
+            {
+              "id": "4e8a532ba005744ecb2ad956",
+              "wins": 5,
+              "multiple": 64.15637256484126
+            },
+            {
+              "id": "88092c84804d059efaf234e8",
+              "wins": 5,
+              "multiple": 51.40253877011774
+            },
+            {
+              "id": "6d51eae3a839c4d9afebd118",
+              "wins": 5,
+              "multiple": 61.725631883311046
+            },
+            {
+              "id": "494fda2a004341a23905e205",
+              "wins": 5,
+              "multiple": 64.14119882862023
+            },
+            {
+              "id": "778f131c7a6d90ae0369ee28",
+              "wins": 5,
+              "multiple": 64.09105710326125
+            },
+            {
+              "id": "b762aec4c6f25cc5aca596f1",
+              "wins": 5,
+              "multiple": 58.033544751328066
+            },
+            {
+              "id": "4b27a697c822f7c5acbcc2f5",
+              "wins": 5,
+              "multiple": 66.63288722293196
+            },
+            {
+              "id": "76a7158f855a47fd15e1a9ac",
+              "wins": 5,
+              "multiple": 49.94554399479277
+            },
+            {
+              "id": "06368dade8f83140af8d5077",
+              "wins": 5,
+              "multiple": 59.87619057440781
+            },
+            {
+              "id": "04185d16c870a0008f79b42d",
+              "wins": 5,
+              "multiple": 71.41229343756677
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "training_end": "2022-12-31",
+          "train_years": [
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022"
+          ],
+          "chosen": "04185d16c870a0008f79b42d",
+          "scores": [
+            {
+              "id": "4e8a532ba005744ecb2ad956",
+              "wins": 6,
+              "multiple": 81.56967202156146
+            },
+            {
+              "id": "88092c84804d059efaf234e8",
+              "wins": 6,
+              "multiple": 56.42533460083625
+            },
+            {
+              "id": "6d51eae3a839c4d9afebd118",
+              "wins": 6,
+              "multiple": 75.38249764809852
+            },
+            {
+              "id": "494fda2a004341a23905e205",
+              "wins": 6,
+              "multiple": 81.97032686064718
+            },
+            {
+              "id": "778f131c7a6d90ae0369ee28",
+              "wins": 6,
+              "multiple": 81.92427688738246
+            },
+            {
+              "id": "b762aec4c6f25cc5aca596f1",
+              "wins": 6,
+              "multiple": 67.1682491828971
+            },
+            {
+              "id": "4b27a697c822f7c5acbcc2f5",
+              "wins": 6,
+              "multiple": 88.71297456762208
+            },
+            {
+              "id": "76a7158f855a47fd15e1a9ac",
+              "wins": 6,
+              "multiple": 62.64478209751794
+            },
+            {
+              "id": "06368dade8f83140af8d5077",
+              "wins": 6,
+              "multiple": 74.63409597707681
+            },
+            {
+              "id": "04185d16c870a0008f79b42d",
+              "wins": 6,
+              "multiple": 89.06254188935958
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "training_end": "2023-12-31",
+          "train_years": [
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022",
+            "2023"
+          ],
+          "chosen": "04185d16c870a0008f79b42d",
+          "scores": [
+            {
+              "id": "4e8a532ba005744ecb2ad956",
+              "wins": 7,
+              "multiple": 161.45571808778632
+            },
+            {
+              "id": "88092c84804d059efaf234e8",
+              "wins": 7,
+              "multiple": 110.70888035255946
+            },
+            {
+              "id": "6d51eae3a839c4d9afebd118",
+              "wins": 7,
+              "multiple": 148.8861343086274
+            },
+            {
+              "id": "494fda2a004341a23905e205",
+              "wins": 7,
+              "multiple": 159.5291678575708
+            },
+            {
+              "id": "778f131c7a6d90ae0369ee28",
+              "wins": 7,
+              "multiple": 159.67032368527697
+            },
+            {
+              "id": "b762aec4c6f25cc5aca596f1",
+              "wins": 7,
+              "multiple": 120.74789003196331
+            },
+            {
+              "id": "4b27a697c822f7c5acbcc2f5",
+              "wins": 7,
+              "multiple": 157.3377325269276
+            },
+            {
+              "id": "76a7158f855a47fd15e1a9ac",
+              "wins": 7,
+              "multiple": 118.93685841731224
+            },
+            {
+              "id": "06368dade8f83140af8d5077",
+              "wins": 7,
+              "multiple": 142.67599297705934
+            },
+            {
+              "id": "04185d16c870a0008f79b42d",
+              "wins": 7,
+              "multiple": 175.83546873118715
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "training_end": "2024-12-31",
+          "train_years": [
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "chosen": "04185d16c870a0008f79b42d",
+          "scores": [
+            {
+              "id": "4e8a532ba005744ecb2ad956",
+              "wins": 8,
+              "multiple": 297.0394904826695
+            },
+            {
+              "id": "88092c84804d059efaf234e8",
+              "wins": 8,
+              "multiple": 205.38591757733153
+            },
+            {
+              "id": "6d51eae3a839c4d9afebd118",
+              "wins": 8,
+              "multiple": 277.38879694598864
+            },
+            {
+              "id": "494fda2a004341a23905e205",
+              "wins": 8,
+              "multiple": 297.96507883028676
+            },
+            {
+              "id": "778f131c7a6d90ae0369ee28",
+              "wins": 8,
+              "multiple": 296.5956591179655
+            },
+            {
+              "id": "b762aec4c6f25cc5aca596f1",
+              "wins": 8,
+              "multiple": 181.04614691026
+            },
+            {
+              "id": "4b27a697c822f7c5acbcc2f5",
+              "wins": 8,
+              "multiple": 258.5552496698225
+            },
+            {
+              "id": "76a7158f855a47fd15e1a9ac",
+              "wins": 8,
+              "multiple": 201.32139742588683
+            },
+            {
+              "id": "06368dade8f83140af8d5077",
+              "wins": 8,
+              "multiple": 233.66614247286432
+            },
+            {
+              "id": "04185d16c870a0008f79b42d",
+              "wins": 8,
+              "multiple": 311.7199794556463
+            }
+          ]
+        }
+      ],
+      "cold_start": [
+        2017,
+        2018,
+        2019
+      ],
+      "genuine_system_OOS": false
+    },
+    "baseline_recipe": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.75,
+      "low": 0.0,
+      "market_gate": true,
+      "long": {
+        "power": 1.25
+      }
+    },
+    "settings": {
+      "cfg": {
+        "family": "mixture",
+        "mixture": "m10_20_60",
+        "lookback": 60,
+        "n": 6,
+        "period": 1,
+        "revenue": "i1_i2",
+        "trend": 60,
+        "market_trend": 60,
+        "floor": 0.95,
+        "exposure": 1.0,
+        "price_min": 5.0,
+        "liquidity_min": 20000000.0,
+        "universe": 500,
+        "weighting": "score",
+        "lifecycle": "buffer3_fixed",
+        "refill": "partial",
+        "etf_filter": "none",
+        "activity": "none",
+        "weight_power": 0.75,
+        "cash_target_buffer": 0.0,
+        "execution_buy_band": 0.99,
+        "execution_sell_band": 1.005,
+        "execution_min_error": 0.01,
+        "max_orders": 15,
+        "buy_min_error": 0.02,
+        "sell_min_error": 0.01,
+        "priority": "sell_first",
+        "allocation": "proportional",
+        "quantity_reference": "mark",
+        "cash_mode": "none",
+        "action_budget": 8,
+        "funding_mode": "contingent",
+        "intraday_assumption": "declared_sequence_touch",
+        "planned_funding": "whole_targets"
+      },
+      "funding": "preopen",
+      "policy": {
+        "exit_first": true,
+        "exit_band": 1.0,
+        "stable_gate": 0.03,
+        "parking_max": 0.2,
+        "parking_buffer": 0.02,
+        "parking_buy_band": 1.0
+      },
+      "risk": {},
+      "bps": 10,
+      "path": "OHLC"
+    },
+    "sources": {
+      "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+      "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+      "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+      "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+      "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0",
+      "CODE/c1_frcs_20261016/planner_new.py": "0f7e601dc6fda7d10363a9dead1d3642c2eae37e6a064660a067409503c38595",
+      "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+      "CODE/c1_frcs_20261016/study.py": "13fd6bc2899185eaa27d511eb2db61b1473c1180717cba3a6c0c987e3becabe9",
+      "CODE/run_c1_frcs.py": "f78696e625a557188b7d9c27ed512ef71b2926bfc851898bd98f657fbd9f3765"
+    },
+    "inputs": {
+      "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "declaration_sha": "fe723e311c1da75cf73a5bd4fc1ce917515c4a8983b4bee05bc8cfd453ce9245",
+    "p1_planner_sha": "03afc758035324aa1f6381b124a3cceb294902671eccfa40ae5b8be74b2656af",
+    "p2_alpha_sha": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+  },
+  "metrics": {
+    "asset_multiple": 423.14508883204985,
+    "total_return": 422.14508883204985,
+    "cagr": 0.9593903088817226,
+    "max_drawdown": -0.4380039621154931,
+    "annualized_volatility": 0.3853364959815244,
+    "volatility": 0.3853364959815244,
+    "sharpe": 1.9976922979739562,
+    "calmar": 2.1903690191477083,
+    "recovery_days": 489,
+    "unrecovered": true,
+    "longest_underwater_days": 489,
+    "elapsed_calendar_days": 3284,
+    "order_count": 17322,
+    "trade_count": 12123,
+    "max_daily_orders": 15,
+    "turnover_gross": 508.85070505654346,
+    "turnover_annual": 56.59492083492768,
+    "mean_exposure": 0.7783940655502882,
+    "max_single_weight": 0.6264881400548544,
+    "max_top3_weight": 0.8559365114026791,
+    "mean_hhi": 0.16631948646248668,
+    "max_holdings": 70,
+    "fees_paid": 43449438.996549994,
+    "top1_positive_profit_share": 0.1055325652697079,
+    "top3_positive_profit_share": 0.2226801682481738,
+    "top1_net_profit_share": 0.20118922125655656,
+    "top3_net_profit_share": 0.4245215637905916,
+    "positive_contributors": 261,
+    "attribution_residual": 0.0,
+    "idle_cash_fraction_mean": 0.22160593444971174,
+    "idle_cash_fraction_median": 0.15897530888391193,
+    "idle_cash_fraction_end": 0.4063143202441621,
+    "bank_cash_end": 983759.2681498975,
+    "receivables_end": 243169061.42610002,
+    "payables_end": 72222911.5608,
+    "minimum_projected_balance": 167.6877700445766,
+    "all_cash_days": 61,
+    "stale_mark_value_max": 118986484.27095392,
+    "stale_mark_fraction_max": 0.9211650040819532,
+    "fractional_residue_value_end": 5188.24859989434,
+    "action_affected_holdings_count": 309,
+    "odd_ticket_count": 9254,
+    "board_ticket_count": 8068
+  },
+  "annual": {
+    "2017": 0.5269053601019065,
+    "2018": 0.2557749008111898,
+    "2019": 0.8374831443762385,
+    "2020": 4.012685359352663,
+    "2021": 2.4609654964672347,
+    "2022": 0.2492217036725881,
+    "2023": 0.9739392177467179,
+    "2024": 0.7730168790724472,
+    "2025": 0.5833908864720483
+  },
+  "multiple": 423.14508883204985,
+  "seconds": 4.36115837097168,
+  "files": {
+    "annual_returns.json": "27d3d5fe6621ab727140462947f7499655b9d3fcdf1257bb0267e438dec5e57c",
+    "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+    "COMPLETE.json": "aee9cceda7a963b18df5b693f64ed226dc025d85c8959ebd16aea1b3f42e498c",
+    "controller_daily.csv": "f812cf8d3faa18c1d26703bf98857d53104a0ddd50318418489c9c97f66ff8be",
+    "daily_account.csv": "dd7308aff4ec62162061199e0073de757193589595d06b7eaf47b5a3a0f0cb08",
+    "drawdown_episodes.json": "2ab66a9f76b3c5deb964b67a81f650a74c6a77f3d2eb4c404272787f355e1eb1",
+    "EXECUTION.json": "fd5c28bf7c06ca9b4723d6fc741d8b525e10b4b1a0f2d615510522a991bfc1f4",
+    "fills.csv.gz": "5844d71dee3523bb8ffe2471bbe5272cc30fe6cbcf835de4e737471ad009df5c",
+    "holdings.csv.gz": "5d2d5f4a45eb71f10d35f80797cc67f6e37df4d060e9a81e09ea67cea2b84077",
+    "metrics.json": "8e9371a952c8b13636d5e3df75756b4b4ed2a6e78b4c80b73214e58594bd4703",
+    "orders.csv.gz": "cf0433017c30669d87ddac2d7cb2a045f6b945a4dcf810e1d83394bf299369e7",
+    "pending_obligations.json": "b4df9fc364aa870283f7df37eb465dac7e75777b2fdf26334cd87aa3206e02e5",
+    "planner_daily.csv": "a3e621d32bca10cd09f920435c04bea2c6ce07aae230523e809a9229f31f3433",
+    "risk_daily.csv": "f812cf8d3faa18c1d26703bf98857d53104a0ddd50318418489c9c97f66ff8be",
+    "settlements.csv": "614ac0719018d8f6fbf7b8b339eae15cade7f918965f7bf3586e15ada9fe2d3a",
+    "state.npz": "7f147bfaf78d23def2fdc6c99c0694406ee88261eb4c4923f4accebd5a82f7d8",
+    "stock_attribution.csv": "9f541cf6ac0c3222105c5173d43bf3d9d3504ff5c5308e546a9e3cd6a9eee2b7",
+    "stock_weight_distribution.csv": "892c507c4fdeed7fec8c9858a3c2268d3de72c17b3f572e4013466e4b2f16cd0"
+  },
+  "excess": [
+    0.3499780136183368,
+    0.30512792607448846,
+    0.5024999192191313,
+    3.701453800478518,
+    2.241818157383188,
+    0.46290022726822855,
+    0.6988988362867408,
+    0.2867317208724576,
+    0.21488104455131207
+  ],
+  "wins": 9,
+  "min_excess": 0.21488104455131207
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "new_wallets": 74,
+  "full_wallets": 56,
+  "compact_wallets": 18,
+  "daily_rows": 150308,
+  "stages_complete": 16,
+  "unit_tests": 95,
+  "tests_log_sha256": "3ba16d84dcc91569329504663284f4ca8102c7e3db4e021b4634411fba88959f",
+  "account_verifier": "tools/verify_frcs.py invoked by test_frcs_receipts in passing95-test suite",
+  "package": "PASS;726 copied identities,17 unchanged calculation files,4 frozenprofiles,originals_checked=False; no simulation",
+  "replay_cli": "RISK historical/SELECT2026 both REUSE",
+  "new_unseen_forward_observations": 0,
+  "integration_run": false
+}

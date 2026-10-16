@@ -1,0 +1,112 @@
+{
+  "task": "c1-forward-risk-capital-select-20261016",
+  "before_new_results": true,
+  "baseline": "P3 fixed winner per funding; P4 conditional references reused",
+  "account": "1m continuous historical 2017-2025,10bps OHLC,preopen/settled,max15 actual tickets,no unfilled sale credit",
+  "selection": "strict all9 wins then MAX multiple; if none most wins then MAX multiple, stable ID tie. MDD/concentration/minimum margin are report only",
+  "risk": {
+    "market": [
+      {
+        "cap": 0.7
+      },
+      {
+        "cap": 0.85
+      }
+    ],
+    "stock": [
+      {
+        "destination": "cash"
+      },
+      {
+        "destination": "etf"
+      }
+    ],
+    "giveback": [
+      {
+        "trigger": 0.08
+      },
+      {
+        "trigger": 0.12
+      }
+    ],
+    "concentration": [
+      {
+        "top3": 0.65
+      },
+      {
+        "top3": 0.8
+      }
+    ],
+    "paired_probe": "one per funding: best NEW stock recipe by historical selection, change recovery from full after3 confirmations to25 percent steps each3; no extra search"
+  },
+  "risk_semantics": "market enter belowMA20 and r20<-5pct,cap then recover MA20 and r20>0 with3 confirmations,+20pp steps; stock enter relative20<-15pp and belowMA20,recover aboveMA20 and relative5>0 for3 confirmations; giveback trailing60 known account drawdown8/12pct AND own20<0050_20,cap75pct,recover own20>0050_20 and core shadow>=MA20 for3,+25pp; concentration single35pct/top3cap65or80pct,freedweight ETF only market>=MA20 elsecash; concentration target caps include ETF too,freed weight may enter ETF only while all target caps still hold,otherwise cash",
+  "capital": {
+    "ticket_quota": [
+      {
+        "sell_tickets": 6
+      },
+      {
+        "sell_tickets": 10
+      }
+    ],
+    "aged_exit": [
+      {
+        "bands": [
+          0.995,
+          0.985
+        ]
+      },
+      {
+        "bands": [
+          0.99,
+          0.98
+        ]
+      }
+    ],
+    "slot_sweep": [
+      {
+        "parking_max": 0.1
+      },
+      {
+        "parking_max": 0.2
+      }
+    ],
+    "relative_priority": [
+      {}
+    ]
+  },
+  "capital_semantics": "quota uses actual child-ticket capacity with buys funded only confirmed cash,unused buy quota can return to sells; aged exit uses remaining unwanted inventory prior-known age2/4days and fixed preopen limit,not retry intraday; slot_sweep same original primary planner then only unused confirmed reservation/actual empty slots forETF with1pctNAVbuffer,never intentional target cash; relative_priority same target buys,positive prior20 relative to0050 first then dollar error,existing limits/sell logic remain",
+  "select": {
+    "PIT": "source audit and negative identifiability conclusion; registered riskfeatures lack revenue age/YoY/vintage,do not claim new fundamentals experiment",
+    "entry_gate": [
+      {
+        "gate": "momentum10"
+      },
+      {
+        "gate": "relative10"
+      }
+    ],
+    "membership": [
+      {
+        "kind": "entry_ramp3"
+      },
+      {
+        "kind": "basket_confirm2"
+      }
+    ],
+    "bridge": [
+      {
+        "mix": 0.25
+      },
+      {
+        "mix": 0.4
+      }
+    ]
+  },
+  "select_semantics": "entrygate only new P3 long-sleeve names,incumbents retained if original safe,failed allocation cash; ramp3 gradually1/3,2/3,full on consecutive known membership; basketconfirm2 waits2 identical long name sets,unsafe original removed immediately; bridge when originalP3 long fractionzero,market>=MA20 and core20-relative<-3pp,add25or40pct long until3 known core20 recovery confirmations,originalP3 active overrides bridge. Original core/PIT,planner and reference shadow held fixed to isolate incremental selection",
+  "maximum_main_new": 44,
+  "no_cross_job_integration": true,
+  "post_historical_freeze": "best NEW per job/funding:5/25bps and10OLHC sensitivities,one chronological continuous rolling with candidate+P3 family,one2026 fresh1m diagnostic after all three job selections frozen. P3 retained when no new feasible higher multiple",
+  "rolling": "2017-2019 P3 baseline conditional coldstart;2020+ only prior completed annuals,candidate state warm on same actual NAV,no annual wallet reset. Entire family/core historical exposure disclosed",
+  "stopping_boundary": "SELECT.5; no INTEGRATE,FORWARD.2-5,LIVE,C2/C3,Champion or originalFREEZE changes"
+}

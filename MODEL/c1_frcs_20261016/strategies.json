@@ -1,0 +1,181 @@
+{
+  "status": "INDEPENDENT_RESEARCH_CANDIDATES_NOT_CHAMPION",
+  "profiles": {
+    "RISK": {
+      "preopen": {
+        "best_new": {
+          "params": {
+            "kind": "probe",
+            "destination": "cash"
+          },
+          "id": "04185d16c870a0008f79b42d",
+          "historical_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/04185d16c870a0008f79b42d",
+          "multiple": 492.82716796829567,
+          "wins": 9,
+          "forward_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/9f33658fc6885e697681a814"
+        },
+        "retained": {
+          "id": "04185d16c870a0008f79b42d",
+          "params": {
+            "kind": "probe",
+            "destination": "cash"
+          },
+          "folder": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/04185d16c870a0008f79b42d",
+          "multiple": 492.82716796829567
+        },
+        "rolling_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/fddb0ce378ba204ec293f8ba"
+      },
+      "settled": {
+        "best_new": {
+          "params": {
+            "kind": "probe",
+            "destination": "cash"
+          },
+          "id": "d5f5dae24c45ff4ce3b6533d",
+          "historical_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/d5f5dae24c45ff4ce3b6533d",
+          "multiple": 243.04997368439072,
+          "wins": 9,
+          "forward_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/a9d1b48108aa5c8161f69f50"
+        },
+        "retained": {
+          "id": "d5f5dae24c45ff4ce3b6533d",
+          "params": {
+            "kind": "probe",
+            "destination": "cash"
+          },
+          "folder": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/d5f5dae24c45ff4ce3b6533d",
+          "multiple": 243.04997368439072
+        },
+        "rolling_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/ecf0cfb37c83a921f9100d75"
+      }
+    },
+    "CAPITAL": {
+      "preopen": {
+        "best_new": {
+          "params": {
+            "kind": "ticket_quota",
+            "sell_tickets": 6
+          },
+          "id": "811d52c976c66c82f6f79abc",
+          "historical_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/811d52c976c66c82f6f79abc",
+          "multiple": 480.83629333393253,
+          "wins": 9,
+          "forward_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/eb9d0758a92884bee4f43e1b"
+        },
+        "retained": {
+          "id": "811d52c976c66c82f6f79abc",
+          "params": {
+            "kind": "ticket_quota",
+            "sell_tickets": 6
+          },
+          "folder": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/811d52c976c66c82f6f79abc",
+          "multiple": 480.83629333393253
+        },
+        "rolling_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/d17e7d4d1ba1522029c9d76c"
+      },
+      "settled": {
+        "best_new": {
+          "params": {
+            "kind": "slot_sweep",
+            "parking_max": 0.1
+          },
+          "id": "11037f384e9b26b47db7dc3b",
+          "historical_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/11037f384e9b26b47db7dc3b",
+          "multiple": 227.03829694425505,
+          "wins": 9,
+          "forward_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/cef9d3f4c581e471e8b9567c"
+        },
+        "retained": {
+          "id": "b3898f5b7962706cfe61d0cc",
+          "params": {
+            "kind": "baseline"
+          },
+          "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b3898f5b7962706cfe61d0cc",
+          "multiple": 227.2472647822937
+        },
+        "rolling_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/a8207b3726a39f0b1fea7d76"
+      }
+    },
+    "SELECT": {
+      "preopen": {
+        "best_new": {
+          "params": {
+            "kind": "entry_gate",
+            "gate": "relative10"
+          },
+          "id": "2618011afe38e1fa2eb37df2",
+          "historical_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/2618011afe38e1fa2eb37df2",
+          "multiple": 461.1003433607322,
+          "wins": 9,
+          "forward_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/82a0d7c3c0d04281a5e0031d"
+        },
+        "retained": {
+          "id": "4e8a532ba005744ecb2ad956",
+          "params": {
+            "kind": "baseline"
+          },
+          "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4e8a532ba005744ecb2ad956",
+          "multiple": 464.4574985293023
+        },
+        "rolling_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/e2b11d100c97cf87d378683c"
+      },
+      "settled": {
+        "best_new": {
+          "params": {
+            "kind": "entry_gate",
+            "gate": "momentum10"
+          },
+          "id": "b9a5d9bcda7fa2d9583455a3",
+          "historical_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/b9a5d9bcda7fa2d9583455a3",
+          "multiple": 215.8193238160079,
+          "wins": 9,
+          "forward_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/540386d8b3f5fb0b29e3fa9e"
+        },
+        "retained": {
+          "id": "b3898f5b7962706cfe61d0cc",
+          "params": {
+            "kind": "baseline"
+          },
+          "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/b3898f5b7962706cfe61d0cc",
+          "multiple": 227.2472647822937
+        },
+        "rolling_ledger": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/bc2dcc94e4bb665aebfa281c"
+      }
+    }
+  },
+  "sources": {
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+    "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+    "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+    "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0",
+    "CODE/c1_frcs_20261016/planner_new.py": "0f7e601dc6fda7d10363a9dead1d3642c2eae37e6a064660a067409503c38595",
+    "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+    "CODE/c1_frcs_20261016/study.py": "13fd6bc2899185eaa27d511eb2db61b1473c1180717cba3a6c0c987e3becabe9",
+    "CODE/run_c1_frcs.py": "f78696e625a557188b7d9c27ed512ef71b2926bfc851898bd98f657fbd9f3765"
+  },
+  "validation_repair": {
+    "reason": "ScheduledPlanner self.plan dict shadowed callable plan method; rename adapter state to schedule",
+    "supplemental_sources": {
+      "CODE/continue_frcs_validation.py": "4a17e9c19e95138c34d18bebf4cb1f387f7fdb466d6b7b69fb9082fa9c52559c"
+    },
+    "affected": "CAPITAL historical scheduled wallets only",
+    "historical44_reused": true,
+    "completed_validation11_reused": true,
+    "rules_parameters_changed": false,
+    "new2026_loaded_before_repair": false,
+    "original_calculation_sources_unchanged": true
+  },
+  "historical_freeze_sha256": "32622899457574bc76aba72a4c9e8b41144f5d420b46e1d362e97f87a607e2d2",
+  "declaration_sha256": "fe723e311c1da75cf73a5bd4fc1ce917515c4a8983b4bee05bc8cfd453ce9245",
+  "funding_policies": [
+    "preopen",
+    "settled"
+  ],
+  "initial_capital": 1000000,
+  "cost_bps": 10,
+  "max_actual_tickets": 15,
+  "exposed_2026_cutoff": "2026-10-12",
+  "integration_run": false,
+  "new_unseen_observations": 0
+}

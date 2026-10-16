@@ -1,0 +1,584 @@
+[
+  {
+    "stage": "FORWARD.1",
+    "status": "COMPLETE",
+    "cases": [],
+    "evidence": "FORWARD_IDENTITY.json",
+    "summary": []
+  },
+  {
+    "stage": "RISK.1",
+    "status": "COMPLETE",
+    "cases": [
+      "88092c84804d059efaf234e8",
+      "6d51eae3a839c4d9afebd118",
+      "e0276d1be3ff6c60535f0f39",
+      "8dd6c699dbc76f50f4a74902"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "market",
+          "cap": 0.7
+        },
+        "multiple": 314.8128918084447,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "market",
+          "cap": 0.85
+        },
+        "multiple": 429.30874175738165,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "market",
+          "cap": 0.7
+        },
+        "multiple": 226.5530951489058,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "market",
+          "cap": 0.85
+        },
+        "multiple": 236.95764807368948,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "RISK.2",
+    "status": "COMPLETE",
+    "cases": [
+      "494fda2a004341a23905e205",
+      "778f131c7a6d90ae0369ee28",
+      "59d80c6def37f220675b78bf",
+      "8997ea04a55c120ca452bb41"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "stock",
+          "destination": "cash"
+        },
+        "multiple": 464.74924942876197,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "stock",
+          "destination": "etf"
+        },
+        "multiple": 463.89229012629323,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "stock",
+          "destination": "cash"
+        },
+        "multiple": 240.75994125603506,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "stock",
+          "destination": "etf"
+        },
+        "multiple": 228.7131348979343,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "RISK.3",
+    "status": "COMPLETE",
+    "cases": [
+      "b762aec4c6f25cc5aca596f1",
+      "4b27a697c822f7c5acbcc2f5",
+      "c02d64cd2a9a7d9c2d5a07be",
+      "a0479ba53fcfa9d11b8fd0b7"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "giveback",
+          "trigger": 0.08
+        },
+        "multiple": 256.04212736352787,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "giveback",
+          "trigger": 0.12
+        },
+        "multiple": 395.3282423227825,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "giveback",
+          "trigger": 0.08
+        },
+        "multiple": 164.07509762082492,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "giveback",
+          "trigger": 0.12
+        },
+        "multiple": 186.3043089130221,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "RISK.4",
+    "status": "COMPLETE",
+    "cases": [
+      "76a7158f855a47fd15e1a9ac",
+      "06368dade8f83140af8d5077",
+      "2326d1cacc0828b1eafec721",
+      "ed3e3fc2202a6d67aaefa535"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "concentration",
+          "top3": 0.65
+        },
+        "multiple": 305.82786416612385,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "concentration",
+          "top3": 0.8
+        },
+        "multiple": 353.157399638862,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "concentration",
+          "top3": 0.65
+        },
+        "multiple": 172.6642543665987,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "concentration",
+          "top3": 0.8
+        },
+        "multiple": 170.0979240732081,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "RISK.5",
+    "status": "COMPLETE",
+    "cases": [
+      "04185d16c870a0008f79b42d",
+      "d5f5dae24c45ff4ce3b6533d"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "probe",
+          "destination": "cash"
+        },
+        "multiple": 492.82716796829567,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "probe",
+          "destination": "cash"
+        },
+        "multiple": 243.04997368439072,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "CAPITAL.1",
+    "status": "COMPLETE",
+    "cases": [],
+    "evidence": "BASELINE_CASH.csv",
+    "summary": []
+  },
+  {
+    "stage": "CAPITAL.2",
+    "status": "COMPLETE",
+    "cases": [
+      "811d52c976c66c82f6f79abc",
+      "b0f6fc4907d12fceb7bd54b4",
+      "b1f257af278dfb24a8de388c",
+      "2ed088a7d44d8af728fa04d8"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "ticket_quota",
+          "sell_tickets": 6
+        },
+        "multiple": 480.83629333393253,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "ticket_quota",
+          "sell_tickets": 10
+        },
+        "multiple": 472.32146419154236,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "ticket_quota",
+          "sell_tickets": 6
+        },
+        "multiple": 224.36589798928313,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "ticket_quota",
+          "sell_tickets": 10
+        },
+        "multiple": 224.34782085916555,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "CAPITAL.3",
+    "status": "COMPLETE",
+    "cases": [
+      "a3de744b58d5e82502b98e59",
+      "281f5395afef9c0e3cb5ac47",
+      "5864a3abbfa2192e2152df92",
+      "7aa07b918e4510c4cecce38d"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "aged_exit",
+          "bands": [
+            0.995,
+            0.985
+          ]
+        },
+        "multiple": 438.8192383096625,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "aged_exit",
+          "bands": [
+            0.99,
+            0.98
+          ]
+        },
+        "multiple": 456.05768715006735,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "aged_exit",
+          "bands": [
+            0.995,
+            0.985
+          ]
+        },
+        "multiple": 227.00934733214157,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "aged_exit",
+          "bands": [
+            0.99,
+            0.98
+          ]
+        },
+        "multiple": 226.64567429849666,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "CAPITAL.4",
+    "status": "COMPLETE",
+    "cases": [
+      "2fac60a3993255204dff88ce",
+      "a59635e601fe8b0913e8cfb4",
+      "11037f384e9b26b47db7dc3b",
+      "e4af77d4f05398956506bcce"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "slot_sweep",
+          "parking_max": 0.1
+        },
+        "multiple": 452.2929686221071,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "slot_sweep",
+          "parking_max": 0.2
+        },
+        "multiple": 453.0453376226163,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "slot_sweep",
+          "parking_max": 0.1
+        },
+        "multiple": 227.03829694425505,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "slot_sweep",
+          "parking_max": 0.2
+        },
+        "multiple": 227.03829694425505,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "CAPITAL.5",
+    "status": "COMPLETE",
+    "cases": [
+      "18319d3a1213e03840f0dd3c",
+      "3db3f7293cc65db96569e863"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "relative_priority"
+        },
+        "multiple": 448.17122367954255,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "relative_priority"
+        },
+        "multiple": 215.231367765478,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "SELECT.1",
+    "status": "COMPLETE",
+    "cases": [],
+    "evidence": "PIT_AUDIT.md",
+    "summary": []
+  },
+  {
+    "stage": "SELECT.2",
+    "status": "COMPLETE",
+    "cases": [
+      "a8f32c3d8514bc9414eea65c",
+      "2618011afe38e1fa2eb37df2",
+      "b9a5d9bcda7fa2d9583455a3",
+      "113c9fdbb3e84709c0f186e1"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "entry_gate",
+          "gate": "momentum10"
+        },
+        "multiple": 447.0886583588734,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "entry_gate",
+          "gate": "relative10"
+        },
+        "multiple": 461.1003433607322,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "entry_gate",
+          "gate": "momentum10"
+        },
+        "multiple": 215.8193238160079,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "entry_gate",
+          "gate": "relative10"
+        },
+        "multiple": 214.61707314594148,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "SELECT.3",
+    "status": "COMPLETE",
+    "cases": [
+      "533e31313a7ab667412856e0",
+      "3fbf51ed04f15c20fdd128c2",
+      "cf6f7fe06724e51dd7c0e47c",
+      "e364662d4c53806f373ea11c"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "entry_ramp3"
+        },
+        "multiple": 451.46882639827766,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "basket_confirm2"
+        },
+        "multiple": 402.4451237884231,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "entry_ramp3"
+        },
+        "multiple": 211.95020966225928,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "basket_confirm2"
+        },
+        "multiple": 197.9784698850881,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "SELECT.4",
+    "status": "COMPLETE",
+    "cases": [
+      "f7c97a5fed1d9f535d0c2ca3",
+      "b5ffa9aa502f48a8e5744b4f",
+      "50511ef7fe2cd7b5dab7e06a",
+      "74b6b1c65df83f1197641094"
+    ],
+    "evidence": "HISTORICAL.json",
+    "summary": [
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "bridge",
+          "mix": 0.25
+        },
+        "multiple": 427.5453369090992,
+        "wins": 9
+      },
+      {
+        "funding": "preopen",
+        "params": {
+          "kind": "bridge",
+          "mix": 0.4
+        },
+        "multiple": 371.92304101526895,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "bridge",
+          "mix": 0.25
+        },
+        "multiple": 205.97166173320915,
+        "wins": 9
+      },
+      {
+        "funding": "settled",
+        "params": {
+          "kind": "bridge",
+          "mix": 0.4
+        },
+        "multiple": 201.45835162799943,
+        "wins": 9
+      }
+    ]
+  },
+  {
+    "stage": "SELECT.5",
+    "status": "COMPLETE",
+    "cases": [],
+    "evidence": "VALIDATION.json",
+    "summary": []
+  }
+]

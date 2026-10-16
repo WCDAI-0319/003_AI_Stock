@@ -1,0 +1,16 @@
+{
+  "status": "FORWARD.1_COMPLETE",
+  "utc": "2026-10-16T07:22:46.302600+00:00",
+  "identity": {
+    "DATA/SOURCE_MANIFEST.json": "6ffdd9c1ebf169a6204d4c67e33b34f2d6a3764c214832af9f3e65b13f03201f",
+    "MODEL/c1_execution_activation_20261014/FREEZE.json": "111f2af6655e42cf9ce07f5cd6cce7af57bd55a9c84c42423ced70d56d5f94eb",
+    "MODEL/c1_p3_annual_20261015/strategies.json": "a78be9b75c13af4bf19c518ab29400d7c7a8adb91037a1f4b1585137c5e45bfb",
+    "MODEL/c1_p4_walkforward_20261016/strategies.json": "7bdd43d7a15853761a91527c51dde6641f4997de5a3d291e7bcc1e6fe12dc3c7",
+    "RESULTS/c1-p4-walkforward-20261016/HISTORICAL_FREEZE.json": "c435dc878bdfaeae0783264dc7798c4bcf8c9c1e4d0fa7aaca2dbfef8dc4b7ce",
+    "RESULTS/c1-p4-walkforward-20261016/PROSPECTIVE.json": "22f31bc2a7c46fc415e9ec1ea8b35c9ab4d2a63314c283cf7d5ba86a8ad5ab73"
+  },
+  "exposed_2026_cutoff": "2026-10-12",
+  "new_forward_data_read": false,
+  "champion_changed": false,
+  "declaration_sha": "fe723e311c1da75cf73a5bd4fc1ce917515c4a8983b4bee05bc8cfd453ce9245"
+}

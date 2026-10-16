@@ -1,0 +1,8 @@
+{
+  "parent": "494fda2a004341a23905e205",
+  "params": {
+    "kind": "probe",
+    "destination": "cash"
+  },
+  "selection": "historical all9 then MAX multiple,no MDD"
+}
