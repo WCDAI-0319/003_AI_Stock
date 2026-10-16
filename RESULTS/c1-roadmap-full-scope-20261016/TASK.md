@@ -1,7 +1,7 @@
 # C1 全面研究 Roadmap 補全
 
 task_id: c1-roadmap-full-scope-20261016
-status: RUNNING
+status: COMPLETE
 
 2026-10-16原對話使用者直接Do，原C_AIStock_1唯一Writer已受理；沿用INPUT blob23a0c1bb396fdaef9c6affe0fb4c9fd534fa72d7、發布main aa3a286。不另派工、無Slack、無新增Agent。
 
@@ -28,3 +28,9 @@ status: RUNNING
 - CURRENT_STATUS只補本文件任務指標；OPEN_PROBLEMS極小修正過時的2024全落後說法及後續歸屬，不改研究事實。Workboard只準備文字包含關係，與原生parent阻擋依賴分清，未安裝／開發／啟用／同步。
 - 一次文件一致性檢查PASS：6主卡／30唯一階段／25 PLANNED／5 DEFERRED、原P1～P4 ID及COMPLETE、依賴先後、目標／SPEC區分、內鏈及修改範圍；git diff whitespace PASS。沒有本地策略／單元測試重跑或新回測、行情讀取、資料抓取、API／Workboard操作。
 - 正式變更只有ROADMAP、必要CURRENT_STATUS／OPEN_PROBLEMS指標、固定JOB_STATE回執及本TASK。計算碼、MODEL、SPEC、舊報告／FREEZE／002未變；下一步僅Push及核對exact-SHA CI，不啟動任何研究Job。
+
+## COMPLETE／發布回執
+
+- 文件成果已Push003 main：`c9e6baca1dfce7e56b5aedc9b3c07b1647eababd`；exact-SHA GitHub CI success／PASS：[run38854445289](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38854445289)。沿用既有CI，未增加測試或工作流程。
+- 實際正式變更限ROADMAP、必要CURRENT_STATUS／OPEN_PROBLEMS、本TASK與固定JOB_STATE；計算碼、SPEC、MODEL、舊研究與FREEZE均未變。未啟動新研究、資料抓取、Workboard、券商操作或下一Job。
+- 後續僅本TASK／中央完工回執提交；最終HEAD的CI於原正式回合結束前核實。Roadmap之後所有PLANNED/DEFERRED維持未授權狀態，本任務無待執行工作。

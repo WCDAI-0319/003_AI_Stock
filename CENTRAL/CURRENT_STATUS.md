@@ -8,7 +8,7 @@
 
 仍保留的研究／實盤確認問題見 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)；數值與已測原因以主報告為準。
 
-ACTIVE：[c1-roadmap-full-scope-20261016](../RESULTS/c1-roadmap-full-scope-20261016/TASK.md)，僅補全Roadmap文件；未啟動新研究或Workboard。六條C1主線／30階段及C2/C3擱置分支見[ROADMAP](ROADMAP.md)，未授權研究均PLANNED/DEFERRED。
+ACTIVE：無；[c1-roadmap-full-scope-20261016](../RESULTS/c1-roadmap-full-scope-20261016/TASK.md) COMPLETE，文件成果c9e6bac、exact-SHA CI PASS；未啟動新研究或Workboard。六條C1主線／30階段及C2/C3擱置分支見[ROADMAP](ROADMAP.md)，未授權研究均PLANNED/DEFERRED。
 
 最近研究[c1-p4-walkforward-20261016](../RESULTS/c1-p4-walkforward-20261016/TASK.md) COMPLETE；82項測試、14新帳戶（10完整／4compact）、26,700日列及package PASS。4有限協定×2買力，未重跑舊網格；歷史凍結後5/25bps均9/9，2026不調參，沒有改善2026失分。P1/P2/P3與原FREEZE全部保持，固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)。
 
