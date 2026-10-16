@@ -1,6 +1,6 @@
 # 成本導向唯一配置與Planner外派
 
-狀態：RUNNING，非完成回執。固定task cost-aware-agent-routing-20261016；accepted INPUT862264fa54544cc1f2364c9745fc0d1cae86a1e9，受理99a3f31e5b734676b3e05e7b7ebfcee3db0b687b已先push／核remote，再實質修改。原Writer單獨改正式檔，沒有新策略／回測／Candidate／Champion／FREEZE／002變更。
+狀態：COMPLETE，原Writer已停止，供Read。固定task cost-aware-agent-routing-20261016；accepted INPUT862264fa54544cc1f2364c9745fc0d1cae86a1e9，受理99a3f31e5b734676b3e05e7b7ebfcee3db0b687b已先push／核remote，再實質修改。原Writer單獨改正式檔，沒有新策略／回測／Candidate／Champion／FREEZE／002變更。
 
 ## 唯一對應與權限
 
@@ -52,6 +52,6 @@ Jev依既有loader／fallback／不擴權邊界保留，唯一class下explicit/a
 
 最後本機門檻PASS：148 tests in133.894s；package核726來源身分／17計算檔／4凍結profile及既有receipt（無simulation）；一次文件一致性114相對連結及修改範圍PASS。詳細[CHECKS](CHECKS.json)。既有137測試的前案成功事實保留，這次同一既定套件入口跑新source相容性，沒有重跑策略帳戶／研究。
 
-成果source SHA／exact-SHA CI待本次commit/push後核實；純敘事closure skip。
+成果source **ef6b60c32ae235bd6bd4e91894d30a46fda027e0** 已Push main並核remote相同；[exact-SHA CI 38928567433](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38928567433) completed/success。本輪正式工作已停止；最後只有STATE／TASK／REPORT／導航的敘事closure，[skip ci]引用source CI，不宣稱closure自身跑過CI。沒有新研究啟動。
 
 工具可強制唯一映射、metadata一致、OR與依賴／scope衝突、packet digest與回執關聯；主Agent負責正確語意分類、scope授權、實際原生呼叫與交付整合。呼叫者提供的config／receipt不等於宿主認證，未讀到effective configuration就UNKNOWN；它不是新排程平台、授權鏈或OS sandbox。
