@@ -5,11 +5,11 @@ input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 3b90625317d146cda9874ba7ff219ba13eaf0d16
 dispatch_commit: 29acca766fb0995bdafba897fa75b8b8313dd4de
 dispatch_base_main: 927cfff8d2b5e31d87298ad8859d4b4b143ccf6e
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+native_codex_started: true
 executor: 原 C_AIStock_1 Codex，唯一正式Writer；原對話Do job，不走Slack
 deliverable_path: CENTRAL/ROADMAP.md
-task_path: RESULTS/c1-roadmap-refresh-20261016/TASK.md（受理後由Codex建立）
+task_path: RESULTS/c1-roadmap-refresh-20261016/TASK.md
 completion_sha: NONE
 ci_result: NOT_RUN_FOR_TASK
 
@@ -30,3 +30,5 @@ verification_path: RESULTS/c1-buy-fill-rootcause-20261016/VERIFIED.json
 21:06使用者補充已合併同一INPUT：須呈現完整專案Roadmap（已完成基礎、近期完整帳戶對照、定價/訊號/出場增量、整合、穩健性/前瞻、LIVE與C2/C3擱置），非僅局部成交流程。新增總體×個股風險條件掛價的待驗證族：原固定價／固定首次1.00／僅市場／僅個股／聯合條件；同場景比較、先隔離改價，盤前可得風險、UNKNOWN沿原價、不以成交率代替績效。不新增TASK、不啟動計算；原Writer尚未受理。
 
 21:14使用者進一步定義全局主旨：依市場狀態調整選股/配置/入場/停利/認賠/恢復，以牛市複利及熊市抗跌/探索翻正為研究方向；條件定價僅一子項。已併同一文件INPUT。先成交後完整績效，再事前狀態分類、單機制與小型交互，檢查防禦/牛市/轉折成本。熊市翻正不冒稱保證或新增硬門檻，不擅引放空/槓桿。文件任務仍未受理、研究未啟動。
+
+本任務實際受理：2026-10-16本對話Do，原Writer同TASK已開始文件修整；helper0、Jev0、研究計算0。上方「尚未受理」為發布時歷史紀錄，本行為最新執行回執。

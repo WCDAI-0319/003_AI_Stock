@@ -1,5 +1,7 @@
 # 目前主線
 
+2026-10-16。c1-roadmap-refresh-20261016 文件修整中（研究未啟動）；[完整Roadmap](ROADMAP.md)已以市場狀態驅動整套策略為主旨，含全專案總表／原成果與Job承接。近期第一優先仍是五候選買到後沿原出場規則的完整帳戶對照，再Read與歸因、固定事前市場／個股狀態、單機制／少量交互與整合。條件掛價只是其中一項；所有新增研究PLANNED，FORWARD未見分支原狀、LIVE／C2／C3／看板擱置。[本TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。
+
 2026-10-16。c1-buy-fill-rootcause-20261016 COMPLETE，成果7c9e9c0／exact-SHA CI 38900926034 PASS；116測試、package及獨立診斷核對PASS。[報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-rootcause-20261016/TASK.md)。20份原BUY診斷、11,900日原批次精確重建0差異，新策略wallet0；原Writer、helper0、Jev0。歷史未成名目92.34%～93.10%為模型限價未觸；2026約86.07%～87.20%。2026 P3／original未成占BUY名目42.6374%／42.5164%，不是本金或可追回報酬比例。
 
 僅保留兩個歷史形成假說：五候選首次建倉1.00；三risk候選已知恢復1.00（樣本小且集中）。2026首次建倉乾淨非重疊10D僅6～7例，恢復1例負收益，不足證明可補回0050落差。整體績效影響NOT_ESTIMATED；未啟動第二階段、改策略或選winner。
@@ -20,4 +22,4 @@ INTEGRATE.1～.5共7新歷史、3compact敏感度、1連續前綴、2個2026診�
 
 前輪Jev既有入口已補policy按需auto-trigger；普通read/status、明示profile、唯一選項不讀憑證／不呼叫。正常入口無--jev一次真API SUCCESS，jev-1.13.0建議SOL_HIGH，459input/36output、672ms，無重試。既有gitignored本機.env來源loader保持；實際宿主model/effort/root token UNKNOWN，helper=0/token=0。普通缺key／服務失敗仍確定性fallback；App／OS重啟、服務帳戶及上游宿主控制未宣稱修復。
 
-執行入口：[可攜候選重播](../CODE/replay_c1_integrate.py)、原Champion CODE/run_c1.py；新MODEL/c1_integrate_20261016只是研究身份。ROADMAP中FORWARD.2～.5仍PLANNED、LIVE/C2/C3仍DEFERRED；INTEGRATE.5結束後停止，沒有下一派工、券商操作、Slack或Champion替換。精確SHA/CI與檢查見JOB_STATE／TASK。
+執行入口：[可攜候選重播](../CODE/replay_c1_integrate.py)、原Champion CODE/run_c1.py；新MODEL/c1_integrate_20261016只是研究身份。ROADMAP中FORWARD.2～.5仍PLANNED、LIVE/C2/C3仍DEFERRED；INTEGRATE.5當時已交付停止，後續成本／根因成果及本次文件規劃另列，未有新研究啟動、券商操作、Slack或Champion替換。精確SHA/CI與檢查見JOB_STATE／TASK。
