@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "diagnostic_bundles": 20,
+  "original_buy_tickets": 81215,
+  "parents35": 22224,
+  "shadow_parent_rows": 88896,
+  "episode_return_rows": 252258,
+  "reconstructed_days": 11900,
+  "batch_mismatches": 0,
+  "hypotheses": 2,
+  "new_strategy_wallets": 0,
+  "simulations_run": 0,
+  "jev_calls": 0,
+  "helper_count": 0,
+  "portfolio_pp": "NOT_ESTIMATED",
+  "checks": [
+    "source/receipt/price-input identity",
+    "20 original BUY population and nominal/reservation/actual-price distinction",
+    "all35 original batches exactly reconstructed",
+    "parent/episode/nonoverlap and all missing/censored denominators",
+    "A/B/C model causes and ordinary/odd proxy labels",
+    "reprice/integer resize/per-parent budget/15 tickets",
+    "no planned sell credit/no duplicated unposted cash",
+    "5/10/20 adjusted marks and single buy cost; no exit assumed",
+    "matched controls only observed covariates",
+    "historical hypotheses before2026 diagnostics; no winner or new account"
+  ],
+  "verification_command": "python tools/verify_buy_diagnostic.py",
+  "requested_profile": "SOL_HIGH",
+  "host_model": "UNKNOWN",
+  "host_effort": "UNKNOWN",
+  "root_tokens": "UNKNOWN",
+  "phase": "diagnostic_complete_pending_publication",
+  "published_artifact_files_before_verification": 130,
+  "published_artifact_bytes_before_verification": 16280650,
+  "unit_tests": {
+    "command": "python tools/run_tests.py",
+    "tests": 116,
+    "seconds": 33.185,
+    "status": "PASS"
+  },
+  "package": {
+    "command": "python tools/verify_package.py",
+    "status": "PASS",
+    "originals_checked": false,
+    "simulations": 0
+  }
+}

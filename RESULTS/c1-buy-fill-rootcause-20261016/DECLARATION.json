@@ -1,0 +1,264 @@
+{
+  "task": "c1-buy-fill-rootcause-20261016",
+  "references": [
+    {
+      "name": "P3",
+      "bps": 35,
+      "period": "historical",
+      "params": {
+        "risk": "base",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7eef3b290601ae2f5556a5fa",
+      "receipt_sha256": "d04137db2dfd5eef0d67da027459526380e60f160c2000e02835c6f8e147bbee"
+    },
+    {
+      "name": "P3",
+      "bps": 10,
+      "period": "historical",
+      "params": {
+        "risk": "base",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/4e8a532ba005744ecb2ad956",
+      "receipt_sha256": "9f55a1f6412cedf8acca744b9053fb4e71a51814b3b1224790e1661950413573"
+    },
+    {
+      "name": "CAPITAL_quota6",
+      "bps": 35,
+      "period": "historical",
+      "params": {
+        "risk": "base",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/abc8a246d3f23a468375280c",
+      "receipt_sha256": "187d447187e6e5f544bfabfc71097e1c5ae5b4ee85c433395796ead50d753c8f"
+    },
+    {
+      "name": "CAPITAL_quota6",
+      "bps": 10,
+      "period": "historical",
+      "params": {
+        "risk": "base",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/811d52c976c66c82f6f79abc",
+      "receipt_sha256": "ef02b393375cd08691529caa6b3e1d9452c7dfbca9334741c76f61fd117003a9"
+    },
+    {
+      "name": "RISK_probe",
+      "bps": 35,
+      "period": "historical",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531",
+      "receipt_sha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6"
+    },
+    {
+      "name": "RISK_probe",
+      "bps": 10,
+      "period": "historical",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/04185d16c870a0008f79b42d",
+      "receipt_sha256": "44c0b600c8a637a32300791d52d7e9a411b21ec8e7c5540086527100ae4697cc"
+    },
+    {
+      "name": "risk_quota6",
+      "bps": 35,
+      "period": "historical",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5",
+      "receipt_sha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f"
+    },
+    {
+      "name": "risk_quota6",
+      "bps": 10,
+      "period": "historical",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-integrate-preopen-jev-20261016/ledgers/cacf41a49a6ef6d17a5db068",
+      "receipt_sha256": "e801e1adff4128f708656329373072c9296916f754eb905327ae7e1222b993e1"
+    },
+    {
+      "name": "risk_quota6_original",
+      "bps": 35,
+      "period": "historical",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c",
+      "receipt_sha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac"
+    },
+    {
+      "name": "risk_quota6_original",
+      "bps": 10,
+      "period": "historical",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "folder": "RESULTS/c1-integrate-preopen-jev-20261016/ledgers/69d4b9ceea6fd10d79354ed4",
+      "receipt_sha256": "c88cd1165e63072d0420122567f602c8b4f8248fd76d33c5348a95a10c73c939"
+    },
+    {
+      "name": "P3",
+      "bps": 35,
+      "period": "2026",
+      "params": {
+        "risk": "base",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7138ce9507452b5e75e926b8",
+      "receipt_sha256": "58fedbbb6adb40eaafb52685d11eb7d0e7f6ae94ec8d126cf275dbbfd0eb4dcd"
+    },
+    {
+      "name": "P3",
+      "bps": 10,
+      "period": "2026",
+      "params": {
+        "risk": "base",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-p3-max-compound-annual-20261015/ledgers/68e27761ec936842e25f8e74",
+      "receipt_sha256": "87cbd85e01c2eaec14158fab5c98beab4114b74201f440f798bff58edf4bca5d"
+    },
+    {
+      "name": "CAPITAL_quota6",
+      "bps": 35,
+      "period": "2026",
+      "params": {
+        "risk": "base",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/fb6372303664a816343ffd5d",
+      "receipt_sha256": "96b8c679025636795d0ce43cffa916db4e5d4bc32fbed2df0feff2784c92cc9e"
+    },
+    {
+      "name": "CAPITAL_quota6",
+      "bps": 10,
+      "period": "2026",
+      "params": {
+        "risk": "base",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/eb9d0758a92884bee4f43e1b",
+      "receipt_sha256": "4cdb42ad9f93c12f6523003bb21bcbabb732054685387c2b20e5ae1d5641f554"
+    },
+    {
+      "name": "RISK_probe",
+      "bps": 35,
+      "period": "2026",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f",
+      "receipt_sha256": "d19c4bf840e3671f596d7efe2b32a455ede6d131fdbeb772677402535ba0dbff"
+    },
+    {
+      "name": "RISK_probe",
+      "bps": 10,
+      "period": "2026",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      },
+      "folder": "RESULTS/c1-forward-risk-capital-select-20261016/ledgers/9f33658fc6885e697681a814",
+      "receipt_sha256": "f2ddb3ffc61faaf045bfc456d24bef200d36ad0f68556bc3cbf1563634063b92"
+    },
+    {
+      "name": "risk_quota6",
+      "bps": 35,
+      "period": "2026",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c",
+      "receipt_sha256": "4a1a7c2a6b972ff3b753b85c29d4ae7442794f1dc5b9b6a6613451accf5a2fc0"
+    },
+    {
+      "name": "risk_quota6",
+      "bps": 10,
+      "period": "2026",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "folder": "RESULTS/c1-integrate-preopen-jev-20261016/ledgers/df92f7a659baf2a85a98425b",
+      "receipt_sha256": "b125c632d005c689525db94ea8cf5f51a0545db9e87c7e3cda9e59b9c8442e7a"
+    },
+    {
+      "name": "risk_quota6_original",
+      "bps": 35,
+      "period": "2026",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558",
+      "receipt_sha256": "b16b88072f6f11105ef8accea094d762da05d992013e82ce20a9964cd312a41e"
+    },
+    {
+      "name": "risk_quota6_original",
+      "bps": 10,
+      "period": "2026",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "folder": "RESULTS/c1-integrate-preopen-jev-20261016/ledgers/49212f593677e8ea2f86c6a3",
+      "receipt_sha256": "a93fc1f57eec8e100e3f2b37f79db2b23351dfb7120256512b7d57ba3bc2ba87"
+    }
+  ],
+  "coefficients": [
+    0.99,
+    1.0,
+    1.005,
+    1.01
+  ],
+  "horizons": [
+    5,
+    10,
+    20
+  ],
+  "episode": "first BUY attempt until any original BUY fill or target loss; repeated attempts only one opportunity sample",
+  "nonoverlap": "chronological first episode, next decision index strictly beyond last+h; before checking outcomes",
+  "funding": "per submitted original parent reservation, qty<=original submitted; no reallocation or unfilled sell credit",
+  "paths": [
+    "OHLC",
+    "OLHC"
+  ],
+  "primary_path": "OHLC",
+  "momentum_bins": [
+    "negative",
+    "0to10pp",
+    "above10pp",
+    "UNKNOWN"
+  ],
+  "matching_strata": [
+    "candidate",
+    "year_quarter",
+    "scene",
+    "venues",
+    "momentum_bucket"
+  ],
+  "only_diagnostic": true,
+  "new_strategy_wallets": 0,
+  "portfolio_pp": "NOT_ESTIMATED",
+  "exposed_2026_cutoff": "2026-10-12",
+  "new_unseen_observations": 0,
+  "helper_count": 0,
+  "jev_calls": 0
+}

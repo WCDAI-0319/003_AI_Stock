@@ -1,6 +1,10 @@
 # 目前主線
 
-2026-10-16。c1-preopen-35bps-candidates-20261016 COMPLETE，成果8af323b／exact-SHA CI 38881309260 PASS；110測試、package及12新帳戶核對PASS。ACTIVE：無；原Writer、helper0、Jev0。[報告](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md)、[TASK](../RESULTS/c1-preopen-35bps-candidates-20261016/TASK.md)。
+2026-10-16。c1-buy-fill-rootcause-20261016 診斷計算與獨立核對完成，待本任務測試／exact-SHA CI／發布收尾。[報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-rootcause-20261016/TASK.md)。20份原BUY診斷、11,900日原批次精確重建0差異，新策略wallet0；原Writer、helper0、Jev0。歷史未成名目92.34%～93.10%為模型限價未觸；2026約86.07%～87.20%。2026 P3／original未成占BUY名目42.6374%／42.5164%，不是本金或可追回報酬比例。
+
+僅保留兩個歷史形成假說：五候選首次建倉1.00；三risk候選已知恢復1.00（樣本小且集中）。2026首次建倉乾淨非重疊10D僅6～7例，恢復1例負收益，不足證明可補回0050落差。整體績效影響NOT_ESTIMATED；未啟動第二階段、改策略或選winner。
+
+2026-10-16。c1-preopen-35bps-candidates-20261016 COMPLETE，成果8af323b／exact-SHA CI 38881309260 PASS；110測試、package及12新帳戶核對PASS。前案：原Writer、helper0、Jev0。[報告](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md)、[TASK](../RESULTS/c1-preopen-35bps-candidates-20261016/TASK.md)。
 
 單邊35bps（不另疊稅費）固定五候選皆8/9勝0050，全部2025失敗；同35bps與原10bps兩基準結論一致，沒有9/9合格候選。最高倍數失敗案例risk_quota6為151.591241倍／CAGR74.80%，原parking gate版本141.551414倍；10bps最高候選排名反轉。2025前者+36.5664%低於同成本0050+36.8507%。不降低門檻或更改Champion。
 

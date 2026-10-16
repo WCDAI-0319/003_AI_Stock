@@ -1,0 +1,32 @@
+{
+  "route": {
+    "kind": "research",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "skipped",
+      "reason": "EXPLICIT_PROFILE"
+    },
+    "jev_triggers": [
+      "material_interface_or_accounting_change"
+    ],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "jev_calls": 0,
+  "helpers": 0,
+  "host_model": "UNKNOWN",
+  "host_effort": "UNKNOWN",
+  "root_tokens": "UNKNOWN",
+  "helper_tokens": 0
+}

@@ -111,6 +111,8 @@ P4已完成條件式前綴協定及凍結方法；下面缺的是新候選固定
 
 固定成本後續驗證[c1-preopen-35bps-candidates-20261016](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md)：只重播原五候選單邊35bps，不新增參數搜尋。五套全部8/9（2025失敗），兩種0050成本基準均無合格；最高倍數失敗案例risk_quota6 151.591241×。2026均輸同成本0050，原策略／Champion／FREEZE保持。12新wallet；Jev跳過；不新增Roadmap lane、下一Job或實盤授權。
 
+後續[c1-buy-fill-rootcause-20261016診斷](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)完成20份原BUY分析及11,900日原批次重建；沒有新策略帳戶。模型未成主要為限價未觸；只提出首次建倉／已知風險恢復的1.00影子假說，整體可追回績效NOT_ESTIMATED。2026已曝光且樣本少，不據此調參。診斷交付後停止，第二階段完整帳戶回測尚未授權，不新增lane或派工。
+
 ## C1-LIVE：實盤待確認，不阻斷研究
 
 | 階段ID | 狀態 | 待確認目標／缺口 | 已完成來源 | 前置依賴 | 成果驗收 |

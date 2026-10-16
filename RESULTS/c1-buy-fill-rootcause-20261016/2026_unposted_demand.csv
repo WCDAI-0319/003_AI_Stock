@@ -1,0 +1,8 @@
+name,scope,reason,daily_unique_demand_rows,days,codes,repeated_target_gap_value,all_batch_verified,capital_interpretation
+P3,2026,INTENT_CAP_OR_PRIORITY,37,14,28,3938247.6112554,True,"repeated demand flow, not additional cash or return"
+P3,2026,NO_PREOPEN_FUNDING,136,97,55,17721053.053850442,True,"repeated demand flow, not additional cash or return"
+CAPITAL_quota6,2026,NO_PREOPEN_FUNDING,168,102,66,20549213.618687678,True,"repeated demand flow, not additional cash or return"
+RISK_probe,2026,INTENT_CAP_OR_PRIORITY,27,14,19,2166397.8277574065,True,"repeated demand flow, not additional cash or return"
+RISK_probe,2026,NO_PREOPEN_FUNDING,127,86,54,15838645.145367967,True,"repeated demand flow, not additional cash or return"
+risk_quota6,2026,NO_PREOPEN_FUNDING,150,93,62,17667441.44119057,True,"repeated demand flow, not additional cash or return"
+risk_quota6_original,2026,NO_PREOPEN_FUNDING,150,92,62,17610781.969121434,True,"repeated demand flow, not additional cash or return"

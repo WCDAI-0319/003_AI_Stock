@@ -1,0 +1,148 @@
+{
+  "sources": {
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+    "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+    "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+    "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0",
+    "CODE/c1_frcs_20261016/planner_new.py": "0f7e601dc6fda7d10363a9dead1d3642c2eae37e6a064660a067409503c38595",
+    "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+    "CODE/c1_frcs_20261016/study.py": "13fd6bc2899185eaa27d511eb2db61b1473c1180717cba3a6c0c987e3becabe9",
+    "CODE/run_c1_frcs.py": "f78696e625a557188b7d9c27ed512ef71b2926bfc851898bd98f657fbd9f3765",
+    "CODE/c1_integrate_20261016/integrate_engine.py": "ae1c337a9b8ddf7dc82b9635df5e87fa31465d3e5a190b4d3f6dfad03a2c5f6a",
+    "CODE/c1_integrate_20261016/integrate_study.py": "c63a40c3b4df18f582ab08aba957ca1bb11c04fcbb0d89b83055aaaf3c200105",
+    "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+    "CODE/run_c1_integrate.py": "46bb153104072029ae5a261507afc28072a82f889ff3db0e0c9beffd88c144b1",
+    "CODE/repository_runtime.py": "56d1b4c7b32d9bc25a846f795361a4db6fc0e2c2b64da2b3dd55685da8d7959d",
+    "CODE/run_c1_cost35.py": "b2448583b73e37506c354dddff3c3b5925c7cf961d21dbb2a3b8d0b482ca9477",
+    "CODE/c1_cost35_20261016/study_cost.py": "6cc32d9fcafe1a59a7612e1ec98a80829e0cd5b98eeebad479581a04ed9f5510",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "CODE/c1_execution_activation_20261014/execution_policy.py": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6",
+    "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+    "CODE/c1_independent_cash/engine_contingent.py": "a044d5f5e8391364398624ab3d07142c30d957615b7964e79404031e56ad09cf",
+    "CODE/c1_independent_cash/execution_cash.py": "fdb4d227eb6426f92a4ce609bf83bbbdcccd631fa198991f3c9b5b7ed7ef131d",
+    "CODE/c1_independent_cash/contingent_cash.py": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6",
+    "CODE/c1_independent_cash/common_actions.py": "9eaea1437dd7f96d1fc09a2850476a2c66c91e283a7783b71f28f962d56a27f6",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/research_70x/signals70.py": "a56180bb1d1db6c1a1570575b907f30c3c81d5208a877a8bf203fcc81432dca2",
+    "CODE/research_70x/signals70_stage2.py": "d329d97c3be3b691955fedcbdde9e49a8ac4433cc2025e8c83f8ceee947e74e7",
+    "CODE/research_70x/signals70_stage4.py": "4de5287a4814b02fa617de83ad746410f68ca83a7fd7cece48f5ced54a3602ee",
+    "CODE/src/signals.py": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07",
+    "CODE/src/data.py": "4b3e37e1e52cd7998cf9e6996238314cbf5eeb540cdc2855f9c59b1fdcb2686f",
+    "CODE/c1_risk_2341_20261014/risk_rules.py": "a71013bcc0a002e8cec90cbad4847038e8a1ecdd7eeafb7cc572ebe723355353",
+    "CODE/c1_risk_2341_20261014/verify_ledgers.py": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+    "CODE/c1_corrected_20261013/engine_corrected.py": "eed7c05204b8a7da0421c1a190ffa04ff3963968e440e21bc874ffb4595d2391",
+    "CODE/c1_corrected_20261013/run_c1.py": "30d5d96b46edd6245f78aa2f8cb852ff4e435a8947fc00eb319393cdff9bbdde",
+    "CODE/c1_buy_diagnostic_20261016/analyze.py": "b9d010d402f9c647c2f80888b818200123aa45537816e855c6641b855e88835a",
+    "CODE/c1_buy_diagnostic_20261016/mechanics.py": "92cf83df4401c9f68eec40281355f7fd5101748001c6c1ea2f6f57eead89e6a2"
+  },
+  "summary_sources": {
+    "tools/summarize_buy_diagnostic.py": "c4f73454e399082335315a9f00b9c283e0a92b6f460cce6e7a75b8710ce06b66",
+    "tools/buy_hypothesis_evidence.py": "a8d05e745d05fc9a346f3aa427dfa9155156ef97312c38eac78a854af48ff29c",
+    "tools/publish_buy_diagnostic.py": "4b98bf055504e747dd380f5211f57b0e1d16f014d48e0da3110d0f26e4aa4353"
+  },
+  "inputs": {
+    "historical": {
+      "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "2026": {
+      "combined_panel": "c2588ef32909f98aec82ac77d4d013969f060537939bc4c563a104b4667f90d5",
+      "combined_targets": "8bb0707aa72cedfaa3b45f22e67e3510f589402a86dbad01e1ccedb4d486329b",
+      "calendar": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9"
+    }
+  },
+  "summaries": [
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_cash_reservations.csv",
+      "sha256": "fede301d38921c3b41627bf2536e8b4623c263036bd09123bc5a9a501fe8915d"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_future_returns.csv",
+      "sha256": "6d87c3cc6f9bd35004035f9c8b80bcca7e8ddb45c475f558b0f83bd200fc9562"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_matched_filled.csv",
+      "sha256": "11562162b7aad313267de603039213da8e1c41ddaf9734bd044368723a37e77b"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_overview.csv",
+      "sha256": "5da36033ca972744c729e2a924abeea33f4f7ffdeabcd12f485c46d4fa3f41a9"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_reason_shares.csv",
+      "sha256": "eba94f4f5c0e98a8086bf1190cde7082c654b8f45c44b97c6bd834e76b734325"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_scenario_matrix.csv",
+      "sha256": "394ed70b72935ff4665434584959f8bf9c1984e8a4a499e1bc90ceff7261a1e9"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_scene_return_evidence.csv",
+      "sha256": "88d304a356b50323c534fe33f2c8c5f9dadd478eeb4a7f66063c86e25243b819"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_shadow_limits.csv",
+      "sha256": "862f33669261889263f1f9c8dbd9a7b9c23dc4cdd1c4664c733cfc9be3a56288"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_unposted_demand.csv",
+      "sha256": "00cefa1b693af1a7ecf6b238aa1414e8e3c86f20bb5f82643aa96313adead1e7"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/historical_venue_reason.csv",
+      "sha256": "3823da0a3def3d1363f15581d69ca0ae1ba9f6b2ae4da52fab5207562264c6aa"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_cash_reservations.csv",
+      "sha256": "7b6018a4b1b65e20d4cb1fce71a31a6b984656b937b66595a3485a25056e26d0"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_future_returns.csv",
+      "sha256": "1a58bf6dd67dcd08ded0840e985ac490e7bc903b44dfdc01492c279d16a880b5"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_matched_filled.csv",
+      "sha256": "14ae036d657dafdcaaf9db74d1472abc4b84773499946a989d7aa2a502ec470a"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_overview.csv",
+      "sha256": "c71f0ac2926bf6c2a89b8ebdd214646a423d1dff07bc2527bc5d5ec14eebda15"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_reason_shares.csv",
+      "sha256": "aa7f8b5aed3ec486d849a0f57cc8bbccd6e9d7e0eb533c578c82267dada5b3e9"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_scenario_matrix.csv",
+      "sha256": "4c6e36d7731caafd845f8dd9b0db72b551b938ad826688c2ff3a8f50dca4d800"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_scene_return_evidence.csv",
+      "sha256": "2abe9a35caf703700e19e7825da6822b27f7bf74db885bb4ceabaab8047b7b5f"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_shadow_limits.csv",
+      "sha256": "c35001c1617b65a12c9b510cd894e996b17714d38819850e7cf3e3c612b642ae"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_unposted_demand.csv",
+      "sha256": "cb17c306aa68cebfad5933da7651f7e190c85de9526e61cdcac75773d7c3e8ee"
+    },
+    {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/2026_venue_reason.csv",
+      "sha256": "ab77f7dc4200825c03fff84bce62a2623454c78e5e410e8d9b180453ae921cee"
+    }
+  ],
+  "historical_hypotheses_sha256": "374cb2ed43efdf213e8816b4459db87e3ce0ec4be057d6b3321a133683453e16",
+  "declaration_sha256": "c15f8001f65d0c7d82c717e1d9fe3e81766324d1bc2b79519ae3ec60fa8c4abb",
+  "new_strategy_wallets": 0,
+  "simulation_calls": 0,
+  "jev_calls": 0,
+  "helper_count": 0,
+  "root_tokens": "UNKNOWN",
+  "host_model": "UNKNOWN",
+  "host_effort": "UNKNOWN",
+  "portfolio_pp": "NOT_ESTIMATED"
+}
