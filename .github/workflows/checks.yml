@@ -2,7 +2,29 @@ name: Package and synthetic tests
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'CENTRAL/CODEX_INPUT.md'
+      - 'CENTRAL/CODEX_JOB_STATE.md'
+      - 'CENTRAL/CURRENT_STATUS.md'
+      - 'CENTRAL/ROADMAP.md'
+      - 'RESULTS/**/TASK.md'
+      - 'RESULTS/**/REPORT.md'
+      - 'RESULTS/RESEARCH_INDEX.md'
   pull_request:
+    paths-ignore:
+      - 'README.md'
+      - 'CENTRAL/CODEX_INPUT.md'
+      - 'CENTRAL/CODEX_JOB_STATE.md'
+      - 'CENTRAL/CURRENT_STATUS.md'
+      - 'CENTRAL/ROADMAP.md'
+      - 'RESULTS/**/TASK.md'
+      - 'RESULTS/**/REPORT.md'
+      - 'RESULTS/RESEARCH_INDEX.md'
+  workflow_dispatch:
+concurrency:
+  group: "${{ github.workflow }}-${{ github.ref }}"
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -16,6 +38,8 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements.txt
       - run: python -m pip install -r requirements.txt
       - run: python tools/run_tests.py
       - run: python tools/verify_package.py

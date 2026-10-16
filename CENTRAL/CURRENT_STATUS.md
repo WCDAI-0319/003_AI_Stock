@@ -1,5 +1,9 @@
 # 目前主線
 
+2026-10-16。c1-buy-fill-wallet-20261016 計算／報告及首次獨立核對完成，待完整測試／發布CI。[報告](../RESULTS/c1-buy-fill-wallet-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-wallet-20261016/TASK.md)。20新完整帳戶、12份F0/0050精確復用；35bps、Preopen、15票。F1首次建倉1.00歷史97.22～125.38倍，五套均低於各自F0、仍8/9、2025失敗；2026單年F1+79.90%～+83.88%，高於同成本0050+76.29%，只作已曝光診斷、不反選。
+
+IDEAL歷史約12,977～14,364倍包含當日低價以上仍按更低原限價買入的反事實，**不是可執行績效或可追回收益上界**。F1未成／經濟現金改善但複利降，優先待決策為入場定價／品質，其次資金×持有退出鏈。未改Champion／FREEZE，未跑M/I/MI、H2、牛熊分類或新優化；完成本輪後停在使用者決策點。
+
 2026-10-16。c1-roadmap-refresh-20261016 COMPLETE（僅文件、研究未啟動），成果d95e849／exact-SHA CI 38907714801 PASS；[完整Roadmap](ROADMAP.md)已以市場狀態驅動整套策略為主旨，含全專案總表／原成果與Job承接。近期第一優先仍是五候選買到後沿原出場規則的完整帳戶對照，再Read與歸因、固定事前市場／個股狀態、單機制／少量交互與整合。條件掛價只是其中一項；所有新增研究PLANNED，FORWARD未見分支原狀、LIVE／C2／C3／看板擱置。[本TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。
 
 2026-10-16。c1-buy-fill-rootcause-20261016 COMPLETE，成果7c9e9c0／exact-SHA CI 38900926034 PASS；116測試、package及獨立診斷核對PASS。[報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-rootcause-20261016/TASK.md)。20份原BUY診斷、11,900日原批次精確重建0差異，新策略wallet0；原Writer、helper0、Jev0。歷史未成名目92.34%～93.10%為模型限價未觸；2026約86.07%～87.20%。2026 P3／original未成占BUY名目42.6374%／42.5164%，不是本金或可追回報酬比例。

@@ -1,0 +1,12 @@
+{
+  "requested_profile": "SOL_HIGH",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "host_model": "UNKNOWN",
+  "host_effort": "UNKNOWN",
+  "root_tokens": "UNKNOWN",
+  "helper_count": 0,
+  "jev_calls": 0,
+  "credential_reads": 0,
+  "reason": "explicit fixed SOL_HIGH; single shared calculation owner"
+}

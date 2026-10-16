@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "phase": "research_complete_pending_publication",
+  "new_wallets": 20,
+  "reused_references": 12,
+  "daily_rows": 23800,
+  "orders": 177334,
+  "fills": 137384,
+  "ideal_assumed_fills": 10816,
+  "completed_new_wallet_simulations": 20,
+  "aborted_debug_attempts_before_receipt": 2,
+  "old_study_replays": 0,
+  "simulations_in_verifier": 0,
+  "historical_f1_qualified": 0,
+  "historical_f1_all_wins": 8,
+  "historical_f1_all_worse_than_f0": true,
+  "ideal_is_executable": false,
+  "next_research_started": false,
+  "unit_tests": {
+    "command": "python tools/run_tests.py",
+    "tests": 126,
+    "seconds": 74.899,
+    "status": "PASS"
+  },
+  "package": {
+    "command": "python tools/verify_package.py",
+    "status": "PASS",
+    "originals_checked": false
+  },
+  "verification_command": "python tools/verify_buy_wallet.py",
+  "requested_profile": "SOL_HIGH",
+  "host_model": "UNKNOWN",
+  "host_effort": "UNKNOWN",
+  "root_tokens": "UNKNOWN",
+  "jev_calls": 0,
+  "helper_count": 0,
+  "analysis_files": {
+    "RESULTS/c1-buy-fill-wallet-20261016/annual_comparison.csv": "caabbfb7d3d97be3f7a9131bc51289881e242162bc8e4a73f370447240d50e43",
+    "RESULTS/c1-buy-fill-wallet-20261016/cash_decomposition.csv": "96f3f44e135c4125a7d70daaa5045f79656ad4dca75dffead5559739ade09db6",
+    "RESULTS/c1-buy-fill-wallet-20261016/ideal_assumption_by_year.csv": "2cd8adc013f6fe52bb2a669a02c26eeb5c01f9510fc98693bb756ca3fe1ac799",
+    "RESULTS/c1-buy-fill-wallet-20261016/kpi_comparison.csv": "91eedd9b89acc135bb8ab8736dc7a2428e71b55f9f09d4c007e6b1552b5a8363",
+    "RESULTS/c1-buy-fill-wallet-20261016/next_decision.csv": "ddd6fb5f4caca35484ca1d0ded34a110d1f75d93878e039650b368f14664fd7a",
+    "RESULTS/c1-buy-fill-wallet-20261016/path_pair_summary.csv": "309da1601972e6882ce9098acdcd6f7f79ee2bb64a7defe7efb98f34f0e6fe5d",
+    "RESULTS/c1-buy-fill-wallet-20261016/scene_rates.csv": "343bcf039311695f726d0e5a30a7406eaf9777499bd6d3f1cec3d979e30ea7c3",
+    "RESULTS/c1-buy-fill-wallet-20261016/scene_summary.csv": "9b06d6fa8f8c2a82b48de82e109abcc9db4dd85371129b52ef2f625401b4a054",
+    "RESULTS/c1-buy-fill-wallet-20261016/top_profit_stocks.csv": "8133d307908eff431bec1f245a8e27be526232f09fd126ede62055cddfeba9aa",
+    "RESULTS/c1-buy-fill-wallet-20261016/REPORT.md": "9bc17f5b63aa26d48d9c25b4300b61e360a098bc23577c406f3447e0e69d5828",
+    "tools/publish_buy_wallet.py": "db9667277edc5f3788c16bfefb8467b6dea156dae853d6669383c8c8576f3dda",
+    "tools/report_buy_wallet.py": "d4aad687d284a33596b2aaa5510da4babcff7c255e81b0569bd41db6d80a69aa",
+    "tools/verify_buy_wallet.py": "b08cdef2cbc038b23e19b46cc0c23f23df54920ff11c2bd1f8262351752c62ab",
+    "tests/test_buy_wallet.py": "b0ce690e4ade46d4de2b80c8cc8c184a1d9ed81e48f3034cfd73dd76f5559a63",
+    "tests/test_buy_wallet_receipts.py": "6882e1b2ae102709153d72a551cecae68596a2267d175fd0bd5f95931ee98899"
+  },
+  "checks": [
+    "source/fingerprint/old frozen bytes",
+    "12 F0/0050 exact references without replay",
+    "20 complete35bps15ticket accounts",
+    "independent positions/synthetic actions/gross T+2 cashflows/preopen obligations",
+    "independent confirmed buying power/reservations and NAV",
+    "fees/notional/stock contributions/annual/MDD/vol/Sharpe",
+    "F1 preopen scene and band; no assumed fill",
+    "IDEAL low>limit flags/invalid exclusions/gaps",
+    "historical freeze before exposed2026",
+    "no winner/Champion change or next research"
+  ],
+  "ci_minimal_change": {
+    "path_scenarios": 15,
+    "status": "PASS_LOCAL_REVIEW",
+    "source_ci": "PENDING",
+    "pure_document_closure": "SKIP_NOT_CI_PASS",
+    "workflow_sha256": "10366f7751f212bb09d0abf0736f5a09f159f679c5c87fedc91ea1a721da168d"
+  }
+}

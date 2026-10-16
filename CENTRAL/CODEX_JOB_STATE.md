@@ -5,8 +5,8 @@ input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: bb3a8c27511ca6c4bca60204d795aab17df81698
 dispatch_commit: 6addbfd978b78295341ecd0fef21460bf5798792
 dispatch_base_main: 39fe5206402fa23ab390365782471f427cb3c9a1
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+native_codex_started: true
 executor: 原 C_AIStock_1 Codex；唯一Writer／價格與帳務計算者；原對話Do job，不走Slack
 report_path: RESULTS/c1-buy-fill-wallet-20261016/REPORT.md（受理後由原Codex建立）
 task_path: RESULTS/c1-buy-fill-wallet-20261016/TASK.md（受理後建立）
@@ -23,3 +23,6 @@ ci_result: NOT_RUN_FOR_TASK
 
 ## 22:05同任務補充：003 Actions節流
 使用者已確認002停用，只精進003。原Writer先最小修改 .github/workflows/checks.yml：純派工/狀態/指定敘事文件paths-ignore，程式/模型/帳戶JSON/CSV/依賴仍觸發，加入手動入口、同ref過期取消及pip cache；不新增Task/job或停掉必要驗證。原研究範圍/決策點不變。本機核對保留；成果source SHA一次CI，純文件closure不再要求自身完整CI。額度不足則本機驗證與GitHub CI BLOCKED_BILLING分開如實交付，不加購/調預算/反覆重試。這份派工補充使用[skip ci]避免再耗完整CI；workflow本身尚未修改，等待原Codex受理。
+實際受理：2026-10-16本對話Do，原Writer同TASK已開始；結果前場景／有限hook／計畫已保存TASK。helper0、Jev0，未重跑原基準。
+
+22:05補充實際已接續：CI最小修補／15情境核對完成，研究與本機PASS成果復用；接續一次成果source CI，純文件closure跳過。遠端更新引起的STATE衝突已保留雙方意圖，不重新派工或啟動下一研究。

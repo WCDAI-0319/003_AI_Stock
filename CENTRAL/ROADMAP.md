@@ -2,7 +2,7 @@
 
 目標是依市場狀況優化整套策略：選股／風格、配置／資金、入場、持有／停利、認賠退出及再進場。上行市場擴大複利，下行市場減少損失並研究正報酬的可能；先以長倉／現金範圍驗證，熊市翻正是期望，不是已保證結果或新增的逐段硬門檻。
 
-本輪 `c1-roadmap-refresh-20261016` **只更新文件**。下表為完整專案順序，新增研究均PLANNED；本表不授權計算。實際進度見[CURRENT_STATUS](CURRENT_STATUS.md)，任務入口為[INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)／[本TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。共同要求沿用[SPEC](SPEC.md)，不另建Roadmap、Plan或治理鏈。
+原 `c1-roadmap-refresh-20261016` 文件任務已完成；目前另受理 `c1-buy-fill-wallet-20261016` 至完整帳戶／Read決策點。下表為完整專案順序，除下列已受理的完整帳戶對照外，後續新增研究均PLANNED；本表不授權計算。實際進度見[CURRENT_STATUS](CURRENT_STATUS.md)，任務入口為[INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)／[本TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。共同要求沿用[SPEC](SPEC.md)，不另建Roadmap、Plan或治理鏈。
 
 ## 全專案總表
 
@@ -14,8 +14,8 @@
 | 基礎：P1～P4、RISK／CAPITAL／SELECT | 既有階段COMPLETE | 局部增益、現金／集中及泛化問題已辨識 | 下方原成果表與階段表 | 保留正負結果／原任務ID | 只做與已完成案例不同的增量 |
 | 基礎：C1-INTEGRATE、35bps驗證 | INTEGRATE.1～.5與成本輪COMPLETE | 10bps候選9/9，35bps五套皆8/9、2025失敗 | [整合](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)、[35bps](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md) | 同成本0050／完整帳戶 | 以35bps作新主比較，原數字不改寫 |
 | 基礎：BUY根因，C1-CAPITAL | 診斷COMPLETE | 未成主要是模型限價未觸；shadow不是策略收益 | [根因報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)／[VERIFIED](../RESULTS/c1-buy-fill-rootcause-20261016/VERIFIED.json) | 原因、預留、去重分布與兩假說 | 近期先回答「買到後依原出場規則，整體賺多少」 |
-| 1．完整帳戶對照，C1-CAPITAL×INTEGRATE | PLANNED；近期第一優先 | 原版／理想成交診斷／首次建倉1.00，最終複利差多少 | 五固定候選、既有35bps帳戶與同成本0050 | 同一連續帳戶全KPI、逐日帳務與訂單 | 結果支持調買法、資金、訊號或出場哪個瓶頸 |
-| 2．結果Read與歸因，C1-CAPITAL×RISK×SELECT | PLANNED | 新增買到、原已成變貴／縮量、資金排擠、持有／退出的效果 | 完整帳戶對照 | 全期／逐年差異與機制分解，不能僅看標記收益 | 確定下一項少量增量，不預定根因 |
+| 1．完整帳戶對照，C1-CAPITAL×INTEGRATE | 計算完成；驗證／發布中 | 原版／理想成交診斷／首次建倉1.00，最終複利差多少 | 五固定候選、既有35bps帳戶與同成本0050 | 同一連續帳戶全KPI、逐日帳務與訂單 | 結果支持調買法、資金、訊號或出場哪個瓶頸 |
+| 2．結果Read與歸因，C1-CAPITAL×RISK×SELECT | 本輪報告已落地；待發布核實 | 新增買到、原已成變貴／縮量、資金排擠、持有／退出的效果 | 完整帳戶對照 | 全期／逐年差異與機制分解，不能僅看標記收益 | 確定下一項少量增量，不預定根因 |
 | 3．事前市場×個股狀態，C1-RISK×SELECT | PLANNED | 上行／下行／震盪／轉折／UNKNOWN能否事前辨識 | 先Read，再用既有可重現訊號／原G可得部分 | 定義、覆蓋、切換／延遲、稀疏格／集中與誤判 | 狀態是否足以支持條件規則；不逐格選最佳 |
 | 4．條件化單機制，C1-SELECT／CAPITAL／RISK | PLANNED | 選股、配置、買法、持有停利、認賠與恢復，哪項有增量 | 固定狀態與瓶頸；下方假說矩陣 | 每次只改一項、固定原策略對照 | 無改善留否定結果；不要求每候選各一套規則 |
 | 5．必要交互及連續帳戶整合，C1-INTEGRATE | 新增PLANNED；舊五階段COMPLETE | 局部優點能否合起來，切換有何代價 | 至少一項支持的單機制，不要求全分支完成 | 少量兩兩交互、消融、同一帳戶整合 | 是否保留新研究候選；不自動替換Champion |
@@ -38,7 +38,7 @@
 
 ## 第一優先：成交後按原出場規則的完整績效
 
-本節全為PLANNED。固定五個Preopen候選：`P3`、`CAPITAL_quota6`、`RISK_probe`、`risk_quota6`、`risk_quota6_original`。問題是買到後依原選股、風險、獲利、持有及退出規則走完，整體最終報酬是多少；5／10／20D標記收益只提供線索。
+本節已由使用者另行授權c1-buy-fill-wallet-20261016，20個新帳戶與Read報告已落地，待發布核實；其他後續研究仍PLANNED。固定五個Preopen候選：`P3`、`CAPITAL_quota6`、`RISK_probe`、`risk_quota6`、`risk_quota6_original`。問題是買到後依原選股、風險、獲利、持有及退出規則走完，整體最終報酬是多少；5／10／20D標記收益只提供線索。
 
 | 對照 | 固定與改動 | 成交／資金界線 | 結果用途 |
 |---|---|---|---|
@@ -75,7 +75,7 @@ Read先比較全帳戶差異，拆新增買到、原已成買單變貴／縮量�
 | 對照族 | 只改哪件事 | 必須比較 |
 |---|---|---|
 | F0 | 原固定買價，復用 | 共同35bps基準 |
-| F1 | 首次建倉固定1.00，完成前階段後按身份復用；目前PLANNED | 普遍提高買價的效果 |
+| F1 | 首次建倉固定1.00，本輪已計算，之後按身份復用；歷史負結論保留 | 普遍提高買價的效果 |
 | M | 僅市場風險條件定價 | 同entry範圍F0及F1 |
 | I | 僅個股風險條件定價 | 同entry範圍F0及F1 |
 | MI | 市場×個股聯合條件定價，先固定互相確認或任一允許的邏輯 | F0／F1及M／I，辨識聯合增量 |
@@ -109,6 +109,8 @@ M／I／MI目前全為PLANNED，未預設低風險追價、高風險低接一定
 | [35bps](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md) `c1-preopen-35bps-candidates-20261016` | COMPLETE；五候選皆8/9、2025失敗；最高失敗risk_quota6 151.591241× | 2025+36.5664%低於同成本0050+36.8507%；2026皆輸0050；12帳戶已完成 |
 | [BUY根因](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md) `c1-buy-fill-rootcause-20261016` | COMPLETE；20份診斷、11,900日原批次0差異、新策略帳戶0；歷史未成名目92%～93%為模型限價未觸 | H1首次建倉1.00／H2恢復1.00僅假說；2026有效樣本少，完整績效NOT_ESTIMATED |
 
+本輪[完整帳戶對照／Read](../RESULTS/c1-buy-fill-wallet-20261016/REPORT.md) `c1-buy-fill-wallet-20261016`：20新帳戶、12原基準復用；F1歷史均較差且仍8/9，2026改善但不反選；IDEAL含行情外價格，不能當可實現上界。下一步僅列入場定價／品質與資金×持有退出鏈兩個待決策問題，未啟動M/I/MI或下一研究。
+
 ## 原穩定Job階段承接
 
 既有階段只作完成索引，完整驗收與負例仍在原TASK／REPORT；下列不新增執行授權或重編歷史。前置是研究順序，不是新治理門檻。
@@ -137,4 +139,4 @@ M／I／MI目前全為PLANNED，未預設低風險追價、高風險低接一定
 | C2最低回撤／C3平衡 | DEFERRED | 使用者恢復後各自比較同KPI／現金／曝險／修復與取捨，不由C1替代定案 |
 | Workboard同步 | 未啟動／DEFERRED | Project→原六Job→階段為包含；parent阻擋依賴另建正確映射，平台不是研究前置 |
 
-`COMPLETE`只表示原指定範圍交付，不表示所有問題解決；`PLANNED`未授權、`DEFERRED`擱置。本輪遵循[精簡派工](DISPATCH_CONTRACT.md)／[工作規則](WORKSPACE_POLICY.md)，唯一原Writer，不分派文書helper，不為展示呼叫Jev、不讀無關key。已完成計算按身份復用，共用輸入與帳戶一次處理；不向002寫入／push。**本次文件發布及精確SHA CI完成後停止；以上新研究、FORWARD未見觀察、LIVE、C2／C3、看板均未啟動。**
+`COMPLETE`只表示原指定範圍交付，不表示所有問題解決；`PLANNED`未授權、`DEFERRED`擱置。本輪遵循[精簡派工](DISPATCH_CONTRACT.md)／[工作規則](WORKSPACE_POLICY.md)，唯一原Writer，不分派文書helper，不為展示呼叫Jev、不讀無關key。已完成計算按身份復用，共用輸入與帳戶一次處理；不向002寫入／push。Roadmap文件任務當時已完成；其後僅c1-buy-fill-wallet-20261016獲授權研究至本輪決策點。**完整帳戶對照交付後停止；後續條件化／新優化、FORWARD未見觀察、LIVE、C2／C3、看板均未啟動。**
