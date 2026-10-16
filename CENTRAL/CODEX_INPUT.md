@@ -1,11 +1,11 @@
-# CODEX_INPUT — 003派工保護、接手回執與AI外派routing落實
+# CODEX_INPUT — 003治理＋Planner流程規劃／外派routing落實
 task_id: governance-routing-handoff-20261016
 status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 base_sha: 7eba4cb4ad3cbb6a788163af8b762d4986c546f0
 executor: 原 C_AIStock_1 Codex，唯一正式Writer
-authorization: 使用者22:50「上面說的治理也要落實啊，整理一下，派工出去」
+authorization: 使用者22:50授權治理落實；23:00明確確認「我還沒派，把這兩段合起來一起派」，授權開工前合併同一task
 delivery: 原Codex對話Do job；不走Slack
 predecessor: c1-buy-fill-wallet-20261016 COMPLETE／原Writer停止；47cc8614f00b7893a645819b3b18cb9570941b4c／CI38915049036 PASS
 
@@ -24,7 +24,17 @@ predecessor: c1-buy-fill-wallet-20261016 COMPLETE／原Writer停止；47cc8614f0
 3. 發布時使用讀到的blob SHA作樂觀衝突檢查；被拒就重讀核對，不盲目重送/merge新授權。既有工具能低成本加「拒絕覆寫已發布/已受理task、拒絕hash變動」的guard就補最小入口/回歸；不建立新派工平台/鎖。外部GitHub connector可繞過本機guard須如實寫明，不能聲稱JSON能約束所有客戶端。
 4. 回顧前案：GPT在本機Job執行時重寫INPUT/STATE屬錯誤；原Writer本機RUNNING至發布時才遠端同步導致盲窗。兩側分別修，不推責或把rebase成功當衝突已預防。
 
-## C 釐清並落實「AI routing＝外派智慧體」鏈路
+## C Planner工作流程最佳化、切割工作與外派routing
+Planner不是只有寫步驟。沿既有SKILLS/execution-planner/SKILL.md與主Agent宿主能力，落實以下流程，不另建自動排程平台：
+1. 規劃前列已完成/可精確復用成果、剩餘新差異、必要交付與依賴；只讀完成這次決策需要的來源。
+2. 比較單線與可行拆法的實際取捨：資料共享/重複讀取、寫入衝突、計算依賴、轉述與整合成本、預期牆鐘時間及Token。估計與實測分開，未知就未知；不杜撰節省百分比。不為形式拆工或只按步驟數派人。
+3. 將工作切成可驗收子任務，定義角色、精確輸入/讀寫範圍、依賴、輸出、完成標準與責任；共用資料/回測唯一計算者、同範圍唯一Writer。可並行與必須順序分開。
+4. Planner輸出接既有routing（適任既有agent優先、模型/effort/Skills依任務選），再由主Agent真正呼叫宿主；Jev只按下方用途給建議，不代替工作可拆或權限判斷。
+5. 子任務回傳後主Agent核交付/證據/問題，記採納/拒絕理由並整合；失敗僅重做必要差異，不重讀整樹/重跑共享研究。Checkpoint變更可在已授權範圍調整方法，擴大目標或讀寫範圍另回使用者決策。
+6. 唯一TASK用一張小表保存「步驟/依賴/角色與agent/範圍/交付/選路理由/實際結果」。本輪那一位治理唯讀helper同時驗證Planner→routing→原生派工→回收整合，不再為展示增第二位helper或第二次重複審查。
+交付須證明規劃準則/工具介面/主Agent指令有落實，列可程式強制與依賴主Agent/宿主的邊界；不要把技能文字當自動最佳化引擎已完成。
+
+### 外派鏈路與證據
 原設計是主Agent判斷工作/選既有適任agent→工具依任務選profile/Skills並準備範圍→宿主原生spawn/followup→實際回執/成果→主Agent整合。保留這一架構；dispatch.py只準備不能啟動屬正確邊界，補主Agent操作承接，不重寫自動supervisor。
 - 清楚區分：是否值得外派/角色與讀寫範圍、模型/effort建議、真正宿主啟動、執行成果/觀測模型；route execution_allowed不等於任務權限或已啟動。主Agent/子agent模型與token分開，不要求routing改主Agent模型。
 - 外派按依賴/寫入衝突/共享資料/轉述成本評估，不為每任務派人。預設單Writer；可獨立審查才用唯讀helper，復用適任既有agent優先。研究共用帳戶唯一計算者，不分人重算。
@@ -40,7 +50,7 @@ predecessor: c1-buy-fill-wallet-20261016 COMPLETE／原Writer停止；47cc8614f0
 5. 報告能力矩陣：確定性route/skills、Jev API、外派決策/原生啟動、回收整合、子agent實際model/effort，各自列PASS/合成證據/UNKNOWN/BLOCKED，禁止用其中一項包裝全鏈已驗證。
 
 ## E 最小驗證、寫入與交付
-寫入：CENTRAL/DISPATCH_CONTRACT.md、WORKSPACE_POLICY.md、AI_RUNTIME_LEVELS/SKILL_ROUTING_POLICY必要欄位、AGENTS.md/README必要導航、既有tools/dispatch/jev必要最小修補及相關tests、新RESULTS/governance-routing-handoff-20261016/唯一TASK/REPORT/compact evidence、CURRENT_STATUS/ROADMAP/INDEX/STATE必要導航。不得改策略/engine/舊研究/FREEZE/002。不新增平行知識庫、排程、服務、lock/ACK/approval/preflight鏈，不把治理擴成大平台。
+寫入：SKILLS/execution-planner/SKILL.md及必要既有routing技能，CENTRAL/DISPATCH_CONTRACT.md、WORKSPACE_POLICY.md、AI_RUNTIME_LEVELS/SKILL_ROUTING_POLICY必要欄位、AGENTS.md/README必要導航、既有tools/dispatch/jev必要最小修補及相關tests、新RESULTS/governance-routing-handoff-20261016/唯一TASK/REPORT/compact evidence、CURRENT_STATUS/ROADMAP/INDEX/STATE必要導航。不得改策略/engine/舊研究/FREEZE/002。不新增平行知識庫、排程、服務、lock/ACK/approval/preflight鏈，不把治理擴成大平台。
 先故障情境再最小修補：發布後未受理也拒改、正在跑/使用者通知優先、hash不符/遠端未同步、已終止前案才能換task、原回執不可覆寫、明示profile/合法adviser/fallback、native已啟動與觀測模型分離。只做針對行為有意義的合成/回歸；文書一致性一次、原生唯讀review一次、Jev按需最多一次，不反覆重測舊API/舊研究。
 CI節流成果沿用47cc8614規則，接手與closure純文件skip；本機必要檢查後一次成果source CI，純文件closure不另跑。billing拒跑記真實狀態、不加購/不重試；不為可修文字新增多輪CI。
 一份REPORT用「原規定→已修改行為→測試/原生證據→剩餘限制」交付；TASK保留實際時間/已接受INPUT SHA/主要及helper角色/請求與可觀測模型/根與helper token未知分開。提出最少固定接手/發布操作，證明不是只改文字。原Writer直接main完成，合理批次commit/push，交付後停止等Read；不啟動下一策略研究。
