@@ -2,8 +2,8 @@
 
 task_id: c1-buy-fill-wallet-20261016
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 20995bb48b3a8062ee4a7d98f40be5d68fd4c88a
-dispatch_commit: 0f0c56e8eab2637bb317457954cef6cf050f3183
+input_blob_sha: bb3a8c27511ca6c4bca60204d795aab17df81698
+dispatch_commit: 6addbfd978b78295341ecd0fef21460bf5798792
 dispatch_base_main: 39fe5206402fa23ab390365782471f427cb3c9a1
 status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
@@ -20,3 +20,6 @@ ci_result: NOT_RUN_FOR_TASK
 - c1-roadmap-refresh-20261016 COMPLETE；成果d95e84934b3cc4a11df4289be2289cffa994a80c／CI38907714801 PASS；ROADMAP已為全專案市場狀態驅動策略。實際回執見RESULTS/c1-roadmap-refresh-20261016/TASK.md及本輪派工base提交的舊STATE。本次授權只啟動上述第一研究節點，其他規劃保持PLANNED/DEFERRED。
 - c1-buy-fill-rootcause-20261016 COMPLETE；成果7c9e9c083fe9e929fedf40a12d658cb827501588／CI38900926034 PASS；原REPORT/TASK/VERIFIED身份保持。
 - c1-preopen-35bps-candidates-20261016 COMPLETE；成果8af323b2ff37cdb7b886579e7e427dd13f40703c／CI38881309260 PASS；五候選8/9，原基準直接復用。
+
+## 22:05同任務補充：003 Actions節流
+使用者已確認002停用，只精進003。原Writer先最小修改 .github/workflows/checks.yml：純派工/狀態/指定敘事文件paths-ignore，程式/模型/帳戶JSON/CSV/依賴仍觸發，加入手動入口、同ref過期取消及pip cache；不新增Task/job或停掉必要驗證。原研究範圍/決策點不變。本機核對保留；成果source SHA一次CI，純文件closure不再要求自身完整CI。額度不足則本機驗證與GitHub CI BLOCKED_BILLING分開如實交付，不加購/調預算/反覆重試。這份派工補充使用[skip ci]避免再耗完整CI；workflow本身尚未修改，等待原Codex受理。
