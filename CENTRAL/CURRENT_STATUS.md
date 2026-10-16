@@ -1,6 +1,6 @@
 # 目前主線
 
-2026-10-16。c1-roadmap-refresh-20261016 文件修整中（研究未啟動）；[完整Roadmap](ROADMAP.md)已以市場狀態驅動整套策略為主旨，含全專案總表／原成果與Job承接。近期第一優先仍是五候選買到後沿原出場規則的完整帳戶對照，再Read與歸因、固定事前市場／個股狀態、單機制／少量交互與整合。條件掛價只是其中一項；所有新增研究PLANNED，FORWARD未見分支原狀、LIVE／C2／C3／看板擱置。[本TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。
+2026-10-16。c1-roadmap-refresh-20261016 COMPLETE（僅文件、研究未啟動），成果d95e849／exact-SHA CI 38907714801 PASS；[完整Roadmap](ROADMAP.md)已以市場狀態驅動整套策略為主旨，含全專案總表／原成果與Job承接。近期第一優先仍是五候選買到後沿原出場規則的完整帳戶對照，再Read與歸因、固定事前市場／個股狀態、單機制／少量交互與整合。條件掛價只是其中一項；所有新增研究PLANNED，FORWARD未見分支原狀、LIVE／C2／C3／看板擱置。[本TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。
 
 2026-10-16。c1-buy-fill-rootcause-20261016 COMPLETE，成果7c9e9c0／exact-SHA CI 38900926034 PASS；116測試、package及獨立診斷核對PASS。[報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-rootcause-20261016/TASK.md)。20份原BUY診斷、11,900日原批次精確重建0差異，新策略wallet0；原Writer、helper0、Jev0。歷史未成名目92.34%～93.10%為模型限價未觸；2026約86.07%～87.20%。2026 P3／original未成占BUY名目42.6374%／42.5164%，不是本金或可追回報酬比例。
 
