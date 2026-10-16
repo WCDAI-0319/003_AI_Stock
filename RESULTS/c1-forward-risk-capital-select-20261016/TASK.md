@@ -1,7 +1,7 @@
 # FORWARD.1 → RISK → CAPITAL → SELECT
 
 task_id: c1-forward-risk-capital-select-20261016
-status: RUNNING
+status: COMPLETE
 
 2026-10-16原對話Do job受理；原C_AIStock_1唯一Writer／共用計算者，main e721d2e，INPUT blob23d52ab699a135793516947a35c4677dbd75d374。一次授權16階段，停於SELECT.5；不執行INTEGRATE、FORWARD.2～.5、LIVE、C2/C3，不改Champion／FREEZE、002或舊結果，不送Slack。
 
@@ -84,3 +84,10 @@ checkpoint: SELECT.5 COMPLETE；evidence=VALIDATION.json；cases=。負例／新
 - 95項單元／合成／receipt測試PASS（含74帳戶來源、時序、15票、預留、交割、費用、NAV、股票歸因、前綴與凍結選擇）；package原726來源／17計算檔／4profiles等PASS，originals_checked=False。CLI兩例REUSE，未重算。
 - REPORT／新MODEL、全年／KPI／資金／未成／貢獻／反彈代價、有限負例與交互待辦已存。Roadmap精確標記16階段完成，FORWARD.2～.5／INTEGRATE／LIVE／C2/C3不動；原Champion／FREEZE／SPEC／舊報告／002不變。
 - 僅剩Push main及exact-SHA CI；不另派工或開下階段。
+
+## COMPLETE／發布回執
+
+- 正式成果已Push003 main：`6941b60bd6670c9980a5ee9bd9c7e6edd1419cdb`，exact-SHA GitHub CI success／PASS：[run38870305564](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38870305564)。本地95項測試、74新帳戶與package PASS，受影響DOC／scope檢查PASS。
+- 後續僅本TASK與中央完工回執提交，無策略碼／MODEL／帳戶變動；最終HEAD CI於正式回合結束前另核實。
+- FORWARD.1、RISK.1～.5、CAPITAL.1～.5、SELECT.1～.5全部完成，正負結論、PIT與泛化限制均交付。完成止於SELECT.5，原Champion／FREEZE不改；INTEGRATE、FORWARD.2～.5、LIVE、C2/C3未執行，未發布下一任務。
+- 無待執行研究；原Writer本回合回報實際數字／SHA／CI，不走Slack，不重派工。

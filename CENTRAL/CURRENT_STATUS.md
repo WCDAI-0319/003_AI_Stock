@@ -1,6 +1,6 @@
 # 目前主線
 
-2026-10-16。FORWARD.1→RISK→CAPITAL→SELECT共16階段已完成本地交付，待Push與exact-SHA CI。[本輪報告](../RESULTS/c1-forward-risk-capital-select-20261016/REPORT.md)：RISK漸進再進場492.827168×／243.049974×各9/9，較P3+6.11%／+6.95%；CAPITAL僅盤前480.836293×有增益，SELECT無增益。2026 RISK+64.36%／+6.01%反低於P3，不認定真OOS改善。原Champion／FREEZE保持，未跨Job整合。
+2026-10-16。FORWARD.1→RISK→CAPITAL→SELECT共16階段已完成發布，成果6941b60、exact-SHA CI PASS。[本輪報告](../RESULTS/c1-forward-risk-capital-select-20261016/REPORT.md)：RISK漸進再進場492.827168×／243.049974×各9/9，較P3+6.11%／+6.95%；CAPITAL僅盤前480.836293×有增益，SELECT無增益。2026 RISK+64.36%／+6.01%反低於P3，不認定真OOS改善。原Champion／FREEZE保持，未跨Job整合。
 
 現行Champion（保持不變）：preopen287.248952倍；settled129.580633倍。局部風控參考：219.652003／108.371222倍。原始FREEZE是MODEL/c1_execution_activation_20261014/FREEZE.json；完整報告與原22帳戶重播receipt在RESULTS/c1_execution_activation_20261014。
 
@@ -8,7 +8,7 @@
 
 仍保留的研究／實盤確認問題見 [OPEN_PROBLEMS](OPEN_PROBLEMS.md)；數值與已測原因以主報告為準。
 
-ACTIVE：[c1-forward-risk-capital-select-20261016](../RESULTS/c1-forward-risk-capital-select-20261016/TASK.md) DELIVERY_PENDING_CI；95測試、74新帳戶／150,308日列與package PASS。16階段checkpoint已存；INTEGRATE、FORWARD.2～.5、LIVE、C2/C3保持未執行，無下一派工。
+ACTIVE：無；[c1-forward-risk-capital-select-20261016](../RESULTS/c1-forward-risk-capital-select-20261016/TASK.md) COMPLETE；95測試、74新帳戶／150,308日列與package PASS。16階段checkpoint已存；INTEGRATE、FORWARD.2～.5、LIVE、C2/C3保持未執行，無下一派工。
 
 既有研究[c1-p4-walkforward-20261016](../RESULTS/c1-p4-walkforward-20261016/TASK.md) COMPLETE；82項測試、14新帳戶（10完整／4compact）、26,700日列及package PASS。4有限協定×2買力，未重跑舊網格；歷史凍結後5/25bps均9/9，2026不調參，沒有改善2026失分。P1/P2/P3與原FREEZE全部保持，固定入口：[CODEX_INPUT](CODEX_INPUT.md)／[CODEX_JOB_STATE](CODEX_JOB_STATE.md)。
 
