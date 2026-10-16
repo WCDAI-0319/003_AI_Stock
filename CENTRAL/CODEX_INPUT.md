@@ -1,36 +1,23 @@
-# CODEX_INPUT — C1 Preopen 35bps 五候選成本壓力驗證
+# CODEX_INPUT — C1 買單未成交根因與機會成本診斷
 
-task_id: c1-preopen-35bps-candidates-20261016
+task_id: c1-buy-fill-rootcause-20261016
 status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
-base_sha: 0798ded94f3e7c9b429dbcb3b1d03c24a2235321
-executor: 原 C_AIStock_1 Codex，唯一正式 Writer
-authorization: 使用者「保守抓35bps 確認一下影響」及「派工確認 並列待選candidate」
-delivery: GitHub固定CODEX_INPUT／CODEX_JOB_STATE；不走Slack；原Codex對話直接Do job
+base_sha: eb8293b91c2600cb03f8367c354cd9accc9694be
+executor: 原 C_AIStock_1 Codex；唯一Writer／唯一價格與帳務分析者
+authorization: 使用者對「先做未成交根因及機會成本歸因，再決定條件式掛單」回覆 Go
+delivery: 固定CENTRAL/CODEX_INPUT＋CODEX_JOB_STATE；原Codex對話Do job；不透過Slack
 
-## 目標與固定候選
-只針對**Preopen盤前買力**，將單邊固定成本由10bps提高至**35bps（買35、賣35；完整一買一賣70bps）**，在**完全相同**2017–2025 PIT、帳務、OHLC、T+2、15實際票、既有已凍結策略參數下精確重播，確認歷史複利衰減、逐年勝0050及排名是否改變。35bps是保守對稱成本代理，包含手續費/證交稅/滑價的總摩擦假設，**不可再額外疊加證交稅或手續費**；不代表富邦真實非對稱費率。10bps原報告不改，作共同對照；25bps現有結果直接復用。
+## 本輪界線
+**只完成診斷階段，一次跑完並給下一階段可決策證據。** 研究五個固定Preopen candidate：P3、CAPITAL_quota6、RISK_probe、risk_quota6、risk_quota6_original；優先用已發布35bps單邊原始wallet/order/receipt，10bps僅做口徑驗證與敏感度參照。2017–2025為研究期，特別列2025；2026至10/12已曝光，**只診斷、不得按2026選參數**。不改任何選股／風險／資金／買賣價／成交引擎／Champion／FREEZE，不做正式新策略回測、不啟動LIVE或FORWARD、不新增年度特例。
 
-固定五候選（按原精確MODEL/receipt引用，不以文字重建）：
-1. P3 preopen，10bps 464.457499×，2026 +70.0926%；
-2. CAPITAL_quota6，10bps 480.836293×，2026 +70.2566%；
-3. RISK_probe漸進恢復，10bps 492.827168×，2026 +64.3563%；
-4. risk_quota6（整合，非原parking gate），10bps 504.371052×，2026 +66.7232%；
-5. risk_quota6_original（保留原parking gate），10bps 514.436168×，2026 +64.5827%。
+## 一次執行的檢查
+1. **增量讀與口徑稽核**：README→CURRENT_STATUS→ROADMAP→CODEX_INPUT/STATE→已發布P1/P3/INTEGRATE/35bps原REPORT與精確receipt。先復用舊帳戶及價格cache；不要重跑舊696/44/35bps 12 wallet。核定BUY ticket、parent intent、委託金額、實際成交金額、資金預留、board/odd venue、未排入意圖的去重口徑；UNFILLED不可直接等於未觸價。復核2026 35bps P3約42.64%、INTEGRATE原parking約42.52%買進委託名目金額未成交的既有發現。
+2. **精確分類**：每筆未成交BUY與當日原始OHLC／時間代理／合法tick／前日參考價／漲跌停／有效委託時段／零股時段／盤前買力對照，分為(甲)限價未觸及，(乙)觸價但時段/零股條件不符，(丙)漲跌停或資料失效，(丁)觸價但資金/委託資格/路徑限制，(戊)其他/無法判定。引擎OHLC與OLHC為合成日內路徑，不冒稱真實委託簿；如無法精確證明真因，標示PROXY/UNKNOWN，提供上下界。按票數、parent、**名目金額**、日數與候選分組；拆開已預留未成交、未預留可用買力及未排入委託，避免重複計算。
+3. **反事實觸價及機會成本**：保持原始盤前訊號/目標/委託日與原參考價，僅對原BUY intents測試限價係數0.99、1.00、1.005、1.01；先做「在既有當日價格路徑是否可觸價」的**shadow diagnostic**，不是直接補入原帳戶或聲稱實盤可成交。必須用更高限價重新算單筆買力預留與可買股數、tick、交易時段及15票約束；無法在固定原帳戶下重建者明列「僅價格可觸／資金未驗」而非假FILLED。使用當時可得的正確調整價格，計算所有原未成意圖在候選成交價後的5/10/20交易日報酬分布（正負、加權、有效樣本、缺價/停牌/公司行動），並對已成交意圖做匹配基準；避免存活者偏誤、反覆委託重複計收益。35bps單邊已含總交易摩擦，不重複加稅；報酬與機會成本須分清「毛報酬／單次交易摩擦／未考慮賣出時間」。
+4. **交互歸因而非單點調價**：對每個candidate比較「訊號強度/動能、首次建倉vs加碼vs風險解除回補、資金預留、0050停泊、quota6配票、股票/零股時段 × 未觸價/後續報酬」矩陣。找出差異是否在所有候選共通，或只對某個candidate有效；2025落後0050約0.28pp、2026約20+pp的缺口只作**解釋性對照**，不可把未成交累計名目金額直接換成績效pp。任何需要完整帳戶重播才能量化的效果標明NOT_ESTIMATED。
+5. **輸出最小結論**：一份REPORT＋必要compact CSV與可重現唯讀分析程式／來源hash；列五candidate的未成交原因佔比(票/金額)、不同價位可能新增觸價筆數/金額、後續5/10/20D正負收益、分場景交叉矩陣、主要偏誤/不確定性、建議進入下一階段的最多2–3個有因果根據的「candidate × entry情境 × 限價」假說。**本任務只診斷，不選winner、不修改執行策略**。若本機原始面板不可得，先交付既有訂單能核實的結果，明確標示缺資料及其最小來源，不編造未來報酬。
 
-原10bps五候選均2017–2025 9/9勝0050；35bps尚未實測，**不可用149×外推或推測勝率冒充實算**。0050需公平對照：保留原10bps基準並儘可能用同一35bps口徑重播0050，報告清楚分列「策略35bps vs 0050 35bps」和「策略35bps vs 原0050 10bps」，不能混成單一勝率。若既有benchmark無法安全用35bps重播，至少以原0050作保守比較並明示未同成本，不能偽報公平對照。
-
-## 一次連續執行
-先incremental read README→CURRENT_STATUS→ROADMAP→CODEX_INPUT/STATE→既有P3、FRCS、INTEGRATE的REPORT/TASK、MODEL與精確receipt。先在唯一新TASK宣告固定五候選與成本比較口徑，再計算；原10bps/25bps及已完成帳戶按來源hash REUSE，**僅新35bps案例做模擬**，不要重跑原696格、44例或INTEGRATE舊7例；不新增參數搜尋、不修改選股/風險/資金規則。共用PIT與特徵cache、單一Writer/計算者。
-
-兩項驗證：
-A. 2017–2025連續1m帳戶，精確35bps下五候選與0050，逐年報酬／超額、9年勝數、倍數、CAGR、MDD（僅報）、費用、現金、換手、成交、15票、預留/交割、來源與可重現receipt；與10/25bps表對照並檢查候選排名/全勝是否變動。若成本改變訂單/成交路徑，不可按舊績效比例推算。
-B. **先凍結35bps歷史排名與候選**，再將已曝光2026-01-02～10/12、186日以35bps做同五候選診斷，與0050相同截止比較；不得按2026重挑參數或稱真OOS。若2026完整重播受來源限制，報精確缺口而非估值。
-
-在35bps情境依近期C1選優「2017–2025每年嚴格勝0050，合格者最終倍數最大」列出**35bps待選名單與排序**，但只作研究推薦，**不改現有Champion/FREEZE、不啟動FORWARD.2～.5/LIVE/C2/C3、不下單**。若35bps全無9/9，明示全不合格與最佳失敗案例，不能偷偷降低門檻。對照2026與歷史差異、PIT vintage、缺價carry及券商盤前買力未認證風險保留。
-
-## 治理／交付
-現有Jev auto-routing已完成實測，**本任務固定單一驗證流程，無模型選路歧義時應跳過Jev**，不得為展示而額外呼叫API。依既有AI/Skill routing，預設單線Sol High／單一正式Writer，無必要不分派代理；模型宿主不可觀測記UNKNOWN。正常錯誤原TASK修復，不新增治理Job；精確復用、最小測試/帳務驗證、package、exact-SHA CI。成果放單一RESULTS/c1-preopen-35bps-candidates-20261016/TASK.md及最小必要表格/receipt，增量更新CENTRAL/CURRENT_STATUS.md／ROADMAP.md／RESEARCH_INDEX（若需），保留原研究與負例。報告只列五候選10/25/35bps倍數、35bps CAGR/9年勝率、2026診斷、最佳研究候選、成本衰減、SHA/CI。完成後停止，不自動派下一Job。
-
-GitHub發布不等於原Codex已啟動；等待使用者在原C_AIStock_1對話直接Do job，不走Slack。
+## 治理／驗收
+預設單線Sol High，唯獨有可獨立審查且不重讀價格面板的明確價值才啟動最多1位唯讀helper；Jev依現有policy按需觸發，不能為展示額外呼叫。Codex唯一正式Writer；不修改舊MODEL/engine/RESULTS，003內新RESULTS/c1-buy-fill-rootcause-20261016/與最小CODE/tools，必要更新CURRENT_STATUS/ROADMAP/RESEARCH_INDEX/STATE。沿用既有資料hash與price panel，不複製整套帳戶；必要合成測試與exact-SHA CI。一次連續完成診斷與交付；結果出來後停止等待使用者決定是否授權第二階段完整策略回測。不透過Slack。GitHub發布不代表原Codex已啟動。
