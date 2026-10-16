@@ -22,6 +22,6 @@
   {
     "stage": "C1-INTEGRATE.5",
     "status": "COMPLETE",
-    "evidence": "MODEL/c1_integrate_20261016 + REPORT.md + LEDGER_INDEX.json; exact-SHA publication pending"
+    "evidence": "MODEL/REPORT/LEDGER_INDEX, exact source-SHA 08f07bfe8ac957545793ce40ebbca79a9cd061e5 CI 38876783955 PASS"
   }
 ]

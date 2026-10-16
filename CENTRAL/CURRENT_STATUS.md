@@ -1,6 +1,6 @@
 # 目前主線
 
-2026-10-16。c1-integrate-preopen-jev-20261016 完成研究與本地驗證，交付／exact-SHA CI進行中；同一原Writer、helper=0。[報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)、[TASK](../RESULTS/c1-integrate-preopen-jev-20261016/TASK.md)。
+2026-10-16。c1-integrate-preopen-jev-20261016 COMPLETE，成果08f07bf／exact-SHA CI 38876783955 PASS；106測試、package與13新wallet驗證PASS。ACTIVE：無；同一原Writer、helper=0。[報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)、[TASK](../RESULTS/c1-integrate-preopen-jev-20261016/TASK.md)。
 
 最新歷史研究候選（非Champion）：preopen RISK probe＋quota6＋原parking gate，2017–2025 **514.436168倍／CAGR100.24%／9/9勝0050**；MDD42.64%、平均經濟現金22.05%。比P3最終資產+10.76%、比RISK+4.38%；25bps245.006982倍／9勝，條件式前綴476.510476倍／9勝，仍有族／冷啟動回看偏誤。
 

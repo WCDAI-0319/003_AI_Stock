@@ -1,6 +1,6 @@
 # c1-integrate-preopen-jev-20261016
 
-狀態：RUNNING；2026-10-16 原 C_AIStock_1／同一 Writer 接受本對話 Do。INPUT blob bc4f9b813ead327042ef9855cab902e5a97c7053；base 657359750d1187cc6f1c61bd9f93c5b6c7dd77e2。
+狀態：COMPLETE；2026-10-16 原 C_AIStock_1／同一 Writer 接受本對話 Do。INPUT blob bc4f9b813ead327042ef9855cab902e5a97c7053；base 657359750d1187cc6f1c61bd9f93c5b6c7dd77e2。
 
 目的：完成 INTEGRATE.1～.5，僅 preopen；有限消融／RISK×CAPITAL整合與 Jev 按需自動選路最小修補。選優為2017–2025逐年嚴格勝0050數，次為連續帳戶倍數；MDD、集中只報。1m／10bps／OHLC／實際15票共同口徑。2026截至10/12已曝光，歷史凍結後才診斷。
 
@@ -11,12 +11,12 @@ Skills：research、optimize、performance、validation、execution-planner；ty
 
 ## 同一任務計畫與checkpoint
 
-- INTEGRATE.1 RUNNING：核精確基準與來源，宣告有限消融／交叉矩陣。
-- INTEGRATE.2 PENDING：隔離 quota票位與parking、risk退出與恢復；既有相同case復用。
-- INTEGRATE.3 PENDING：最小risk×capital，同帳戶／一次batch；SELECT無證據不擴網格。
-- INTEGRATE.4 PENDING：歷史選優凍結，再成本／路徑／條件式前綴／2026診斷。
-- INTEGRATE.5 PENDING：可重現程式／MODEL／全KPI和帳戶，來源／PIT／帳務／合成／package／exact-SHA CI，push main。
-- Jev PENDING：先合成現況反例，最小入口修補；最終入口一次真API，15秒，無重試，失敗fallback；不重寫credential loader、不輸出key。
+- INTEGRATE.1 COMPLETE：核精確基準與來源，宣告有限消融／交叉矩陣。
+- INTEGRATE.2 COMPLETE：隔離 quota票位與parking、risk退出與恢復；既有相同case復用。
+- INTEGRATE.3 COMPLETE：最小risk×capital，同帳戶／一次batch；SELECT無證據不擴網格。
+- INTEGRATE.4 COMPLETE：歷史選優凍結，再成本／路徑／條件式前綴／2026診斷。
+- INTEGRATE.5 COMPLETE：可重現程式／MODEL／全KPI和帳戶，來源／PIT／帳務／合成／package／exact-SHA CI，push main。
+- Jev COMPLETE：先合成現況反例，最小入口修補；最終入口一次真API，15秒，無重試，失敗fallback；不重寫credential loader、不輸出key。
 
 進度：已確認remote只有INPUT／STATE更新並ff-only至1179ea7。下一步讀FRCS源碼與精確receipt，不重跑44舊案例。
 
@@ -53,3 +53,9 @@ INTEGRATE.5 RUNNING：MODEL、REPORT、各KPI／集中／cash／反彈／負例�
 目前所有研究／程式／文件交付已完成，唯一剩餘是main提交push與exact-SHA CI、收尾回執；CI尚未宣稱PASS。
 
 發布檢查：新integrate_study原執行版本包含CRCRLF，Python與AST／hash測試PASS。為保留已凍結來源／wallet身份，不為換行重寫或重跑；此單檔只排除blank-at-eol檢查，其餘檔案正常diff --check，沒有永久更改Git設定。
+
+## 最終回執
+
+五階段及Jev全數COMPLETE。已push main成果 **08f07bfe8ac957545793ce40ebbca79a9cd061e5**；exact-SHA CI **38876783955 PASS**（https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38876783955），106測試及package在該SHA通過。13新wallet／10完整／3compact、24,506日列、4歷史基準按原receipt復用。2026只在本輪歷史選擇凍結後診斷；PIT／資金／票位／集中／NAV與原來源保持已核實。Jev一次live成功、495tokens（459／36）、SOL_HIGH建議；實際host與root token UNKNOWN，helper=0。
+
+本收尾commit只記已驗證成果，不重跑研究或live；推送後再核收尾自己的exact-SHA CI與remote HEAD／乾淨工作目錄，最終訊息回報該收尾SHA與CI。此處儲存已知的成果CI，避免為記錄自己的SHA無限新增commit。原Champion/FREEZE不變，002與原raw未寫、無Slack／下一Job／LIVE／FORWARD.2～.5。
