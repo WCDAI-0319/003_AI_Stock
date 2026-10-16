@@ -30,7 +30,7 @@
   "host_model": "UNKNOWN",
   "host_effort": "UNKNOWN",
   "root_tokens": "UNKNOWN",
-  "phase": "diagnostic_complete_pending_publication",
+  "phase": "COMPLETE_diagnostic_only",
   "published_artifact_files_before_verification": 130,
   "published_artifact_bytes_before_verification": 16280650,
   "unit_tests": {
@@ -44,5 +44,14 @@
     "status": "PASS",
     "originals_checked": false,
     "simulations": 0
-  }
+  },
+  "source_sha": "7c9e9c083fe9e929fedf40a12d658cb827501588",
+  "source_ci": {
+    "id": 38900926034,
+    "head_sha": "7c9e9c083fe9e929fedf40a12d658cb827501588",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38900926034"
+  },
+  "next_stage_started": false
 }

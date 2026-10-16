@@ -1,6 +1,6 @@
 # c1-buy-fill-rootcause-20261016
 
-狀態：RUNNING；2026-10-16本對話Do由原C_AIStock_1受理。INPUT blob cb60322acadcf23d1892a3bc3eab39214155bffb；dispatch d66821fcfdb6bb424998f7c3f34e261c93d1da0f；base eb8293b91c2600cb03f8367c354cd9accc9694be。乾淨ff-only至a2addaf，remote僅固定INPUT/STATE更新。
+狀態：COMPLETE；2026-10-16本對話Do由原C_AIStock_1受理。INPUT blob cb60322acadcf23d1892a3bc3eab39214155bffb；dispatch d66821fcfdb6bb424998f7c3f34e261c93d1da0f；base eb8293b91c2600cb03f8367c354cd9accc9694be。乾淨ff-only至a2addaf，remote僅固定INPUT/STATE更新。
 
 範圍：五固定preopen候選的買單根因／機會成本診斷，優先已發布35bps完整wallet；10bps僅口徑參照。2017–2025研究，另列2025與已曝光2026至10/12，不依2026挑條件。原MODEL／engine／RESULTS／FREEZE皆唯讀，不重跑696／44／35bps12wallet、不做新策略／券商LIVE／FORWARD／下一Job。
 
@@ -10,11 +10,11 @@
 
 ## 同一TASK checkpoint
 
-1. RUNNING：綁五候選35/10原receipt，定義ticket／當日parent／重複episode；復核42.64%／42.52%金額未成交口徑。
-2. PENDING：原OHLC／合法tick／venue／前收／事件／預留分類；凍結Planner逐日只讀重建以稽核原batch與未排意圖，不執行成交或更新帳戶。
-3. PENDING：原已提交BUY parent固定預留／股數上限，係數.99/1/1.005/1.01影子觸價，重新取整拆票及15票，分價格可觸與單批預留可行，均非FILLED。
-4. PENDING：5/10/20D調整報酬／單邊費用、缺價／尾端截斷／公司行動；episode-first及不重疊樣本／已成匹配，分場景，不加總績效pp；歷史先形成最多2–3後續假說，2026只診斷。
-5. PENDING：一份REPORT／compact表格／可重現唯讀程式及來源hash，必要合成／檢查／package／exact-SHA CI、push main；完成只診斷，停止等使用者決定第二階段。
+1. COMPLETE：綁五候選35/10原receipt，定義ticket／當日parent／重複episode；復核42.64%／42.52%金額未成交口徑。
+2. COMPLETE：原OHLC／合法tick／venue／前收／事件／預留分類；凍結Planner逐日只讀重建以稽核原batch與未排意圖，不執行成交或更新帳戶。
+3. COMPLETE：原已提交BUY parent固定預留／股數上限，係數.99/1/1.005/1.01影子觸價，重新取整拆票及15票，分價格可觸與單批預留可行，均非FILLED。
+4. COMPLETE：5/10/20D調整報酬／單邊費用、缺價／尾端截斷／公司行動；episode-first及不重疊樣本／已成匹配，分場景，不加總績效pp；歷史先形成最多2–3後續假說，2026只診斷。
+5. COMPLETE：一份REPORT／compact表格／可重現唯讀程式及來源hash，必要合成／檢查／package／exact-SHA CI、push main；完成只診斷，停止等使用者決定第二階段。
 
 預先統計規則：未成交名目=失敗BUY child票quantity×原limit，不含費；與實際成交price×quantity分開，價差不是未成交。Parent按candidate/period/date/parent_intent去整零重複。影子每parent只用原已預留額、數量不超原提交量，不重分配當天賣款或未預留現金；SELL原intent保持且同15票，重拆導致的SELL／BUY截票另列。未排入委託僅需求診斷，不混入已預留未成金額。
 
@@ -68,3 +68,5 @@ risk_quota6_original／2026／10bps診斷完成；receipt 5b61a1ab63476e0e69c253
 Checkpoint2～4 全期間COMPLETE：20個診斷bundle、81,215原BUY票、22,224個35bps日parent、88,896影子parent、252,258條episode收益；11,900原Controller/Planner日批次精確重建0差異。2026保持已曝光診斷，沒有改歷史兩假說。Checkpoint5進行中：REPORT與compact表格已落地，獨立來源／分母／資金／去重核對PASS，接續必要合成測試、package、範圍核對及main exact-SHA CI，不重算原研究。新策略wallet0、simulate0、Jev0、helper0，host model/effort/root token UNKNOWN。
 
 Checkpoint5本機驗證PASS：116 tests／33.185秒、package PASS、獨立diagnostic verifier PASS。發布前130個本任務artifact共16,280,650 bytes（VERIFIED尚未計入），非完整舊帳戶複本。來源身份、預留/15票/新舊成交量、episode/nonoverlap/censor分母均核對；接續唯一main提交與exact-SHA CI。
+
+Checkpoint5 COMPLETE：成果7c9e9c083fe9e929fedf40a12d658cb827501588已push main；exact-SHA CI 38900926034 SUCCESS（https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38900926034），116 tests與package在GitHub均PASS。VERIFIED保存精確來源與檢查。本次文件收尾提交後僅確認其自身CI／remote HEAD／乾淨工作樹，不重跑研究；本任務只診斷，H1/H2留供使用者決定，未獲授權第二階段完整帳戶回測，停止、不派下一Task。Jev API0、helper0；未讀key／未改舊帳戶或Champion/FREEZE。

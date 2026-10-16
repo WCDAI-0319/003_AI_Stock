@@ -1,6 +1,6 @@
 # 目前主線
 
-2026-10-16。c1-buy-fill-rootcause-20261016 診斷計算與獨立核對完成，待本任務測試／exact-SHA CI／發布收尾。[報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-rootcause-20261016/TASK.md)。20份原BUY診斷、11,900日原批次精確重建0差異，新策略wallet0；原Writer、helper0、Jev0。歷史未成名目92.34%～93.10%為模型限價未觸；2026約86.07%～87.20%。2026 P3／original未成占BUY名目42.6374%／42.5164%，不是本金或可追回報酬比例。
+2026-10-16。c1-buy-fill-rootcause-20261016 COMPLETE，成果7c9e9c0／exact-SHA CI 38900926034 PASS；116測試、package及獨立診斷核對PASS。[報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-rootcause-20261016/TASK.md)。20份原BUY診斷、11,900日原批次精確重建0差異，新策略wallet0；原Writer、helper0、Jev0。歷史未成名目92.34%～93.10%為模型限價未觸；2026約86.07%～87.20%。2026 P3／original未成占BUY名目42.6374%／42.5164%，不是本金或可追回報酬比例。
 
 僅保留兩個歷史形成假說：五候選首次建倉1.00；三risk候選已知恢復1.00（樣本小且集中）。2026首次建倉乾淨非重疊10D僅6～7例，恢復1例負收益，不足證明可補回0050落差。整體績效影響NOT_ESTIMATED；未啟動第二階段、改策略或選winner。
 
