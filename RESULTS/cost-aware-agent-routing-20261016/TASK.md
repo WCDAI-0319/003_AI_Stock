@@ -27,3 +27,26 @@ root_token: UNKNOWN
 主Agent建議L3處理自動權限／相容性；不是宿主熱切或實際模型觀測。root requested host config未獨立認證，工作基準SOL_HIGH；root/helper observed model/effort/token未知分列。L1定位工作依固定映射／指定檔字面清單，不做政策設計，與主Agentprofile不同所以原生外派；受影響文件交給helper一份批次，主Agent不重做全套定位。先更新route才能用新映射實際準備packet；helper讀固定文檔時主Writer驗工具／整理報告，待回收才改其scope。最多第二位僅在有獨立必要風險工作且不重審時啟用。
 
 估計：L1最小packet＋約6份規則檔，比全history fork少讀；輸入／輸出／推理／cache／重試與整合token、產品實付credit費率皆UNKNOWN；沒有據此宣稱省X%。牆鐘helper估計120秒，與實測分列；沒有六模型benchmark。單線省派工上下文，但異profile仍按使用者OR規則派出；靠批次與清楚依賴控制成本，不設隱藏否決。
+
+## Planner執行表與Checkpoint
+
+受理commit99a3f31已push並核remote相同，accepted INPUT保持862264fa...。根規則／工具修改屬必修L3；同scope可順手修導航，無收益重構／新平台暫不修，不改研究。
+
+| 步驟／依賴 | 責任／agent | scope與交付 | priority／class／route理由 | 實際結果 |
+|---|---|---|---|---|
+| 0接手先同步 | 原Writer/root | INPUT／STATE／本TASK | 必修L3，受理身分 | 99a3f31 remote已核 |
+| 1故障案例→唯一映射／工具 | 原Writer | runtime/skill policy、dispatch、新影響tests | 必修L3，權限／外派相容 | 11新cases首次RED16failures（含subtests），實作後11PASS；affected14+6+11PASS |
+| 2定位，依賴1 | /root/routing_inventory新Luna | INVENTORY_SPEC指定5檔唯讀／最多15字面位置 | 必修L1；parallel OR 異profile均成立；舊Sol不可更配 | 原生spawn完成8位置；採7，保留無關Git規則；hash未變後才parent改規則 |
+| 3規範整合，依賴2 | 原Writer | 原AGENTS／README／contract／policy／planner | 必修L3，已定案映射；不升Astra重設 | 舊Astra一律manual與省費否決文字替換，表格單一來源 |
+| 4權限相容審查，依賴3 | /root/governance_review復用Sol | REVIEW_SPEC指定8檔唯讀、最多3發現 | 必修L3；same profile但與parent報告並行，OR成立；復用請求匹配／effective UNKNOWN | 真正followup回1項P2；採納、加斷言先1FAIL→最小修正→11PASS，無重審前案整鏈 |
+| 5整合／必要驗證／發布 | 原Writer | 本輪工具／文件／reports／state | 原scope，必要套件＋一次source CI | 本機148tests／package／114連結一致性PASS；待source CI，不新增研究或第二份Plan |
+
+OR由prepare_subtask實測；兩個scope皆route→packet→實際host，結果見同目錄INVENTORY／REVIEW證據，不另registry。每階段本TASK本機checkpoint，不逐段push。main建議與child target分開，實際root/helper model/effort/token UNKNOWN；effective agent config／優先序不可讀，不把requested當認證。
+
+## Checkpoint：兩個唯讀scope已回收整合
+
+本輪1新spawn Luna＋1原Sol followup，沒有第三位或重複審查。L1八個字面位置採七，無關Git行保留；L3發現同profile／非並行也須等前置依賴，主Writer先新斷言1FAIL，再改分支順序，11新case全PASS（0.036s）。兩次scope在返回前hash一致，修改後由parent驗證，不冒稱helper已複審。實際native／packet／採納存兩組NATIVE，requested配置與effective UNKNOWN分開；Jev API0、無Jev憑證檔讀取、研究0。接著一次文件一致性／必要package／source CI。
+
+## Checkpoint：本機門檻PASS／成果發布前
+
+148 tests in133.894s PASS（包含11新class／Planner方法），package PASS：726來源、17計算檔、4凍結profile與既有receipt，simulation0；一次114相對連結／scope一致性PASS。當次fetch local／remote均99a3f31，沒有blind merge，accepted INPUT仍862264fa...。source commit/push＋一次exact-SHA CI待完成；後續只做敘事closure，無新API或研究。

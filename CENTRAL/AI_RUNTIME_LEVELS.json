@@ -1,16 +1,116 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "owner": "CENTRAL/AI_RUNTIME_LEVELS.json",
   "profiles": {
-    "LUNA_LOW": {"model": "gpt-6-luna", "reasoning": "low", "automatic": true},
-    "LUNA_MEDIUM": {"model": "gpt-6-luna", "reasoning": "medium", "automatic": true},
-    "SOL_HIGH": {"model": "gpt-6.1-sol", "reasoning": "high", "automatic": true},
-    "SOL_XHIGH": {"model": "gpt-6.1-sol", "reasoning": "xhigh", "automatic": true},
-    "ASTRA_HIGH": {"model": "gpt-6-astra", "reasoning": "high", "automatic": false},
-    "ASTRA_XHIGH": {"model": "gpt-6-astra", "reasoning": "xhigh", "automatic": false},
-    "SOL_MAX": {"model": "gpt-6.1-sol", "reasoning": "max", "automatic": false},
-    "ASTRA_MAX": {"model": "gpt-6-astra", "reasoning": "max", "automatic": false},
-    "PRO": {"model": null, "reasoning": null, "automatic": false, "host_capability_check_required": true}
+    "LUNA_LOW": {
+      "model": "gpt-6-luna",
+      "reasoning": "low",
+      "automatic": false,
+      "legacy": true
+    },
+    "LUNA_MEDIUM": {
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "automatic": false,
+      "legacy": true
+    },
+    "SOL_HIGH": {
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "automatic": true
+    },
+    "SOL_XHIGH": {
+      "model": "gpt-6.1-sol",
+      "reasoning": "xhigh",
+      "automatic": true
+    },
+    "ASTRA_HIGH": {
+      "model": "gpt-6-astra",
+      "reasoning": "high",
+      "automatic": false,
+      "legacy": true
+    },
+    "ASTRA_XHIGH": {
+      "model": "gpt-6-astra",
+      "reasoning": "xhigh",
+      "automatic": false
+    },
+    "SOL_MAX": {
+      "model": "gpt-6.1-sol",
+      "reasoning": "max",
+      "automatic": false,
+      "legacy": true
+    },
+    "ASTRA_MAX": {
+      "model": "gpt-6-astra",
+      "reasoning": "max",
+      "automatic": false,
+      "legacy": true
+    },
+    "PRO": {
+      "model": null,
+      "reasoning": null,
+      "automatic": false,
+      "host_capability_check_required": true,
+      "legacy": true
+    },
+    "LUNA_HIGH": {
+      "model": "gpt-6-luna",
+      "reasoning": "high",
+      "automatic": true
+    },
+    "SOL_MEDIUM": {
+      "model": "gpt-6.1-sol",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "ASTRA_MEDIUM": {
+      "model": "gpt-6-astra",
+      "reasoning": "medium",
+      "automatic": true
+    }
   },
-  "rule": "Routine work uses lower-cost profiles; research/code use SOL_HIGH, necessary deep work uses SOL_XHIGH with a recorded reason. Astra, Max and Pro require direct user choice. Requested routing is not proof of the host's actual runtime."
+  "rule": "Each explicit work class maps to one profile; task kind selects Skills only. L4/L5 need specific reasons. ASTRA_MEDIUM is automatic under the accepted user mapping; ASTRA_XHIGH stays sealed pending a concrete problem/attempts/deliverable/cost recommendation and direct user approval for that scope. Legacy profiles retain model/effort meanings and are not normal eligible routes. Max/Pro remain restricted. Runtime eligibility is not task authorization or observed host configuration.",
+  "work_classes": {
+    "L1": {
+      "profile": "LUNA_HIGH",
+      "description": "Explicit extraction, location, formatting or literal comparison; no new logic judgment"
+    },
+    "L2": {
+      "profile": "SOL_MEDIUM",
+      "description": "General implementation, tests, fixed-method analysis or local approved repair"
+    },
+    "L3": {
+      "profile": "SOL_HIGH",
+      "description": "Accounting, PIT, execution, settlement, buying power, important implementation or authority boundaries"
+    },
+    "L4": {
+      "profile": "SOL_XHIGH",
+      "description": "Located complex technical debugging after ordinary methods proved insufficient",
+      "reason_required": true
+    },
+    "L5": {
+      "profile": "ASTRA_MEDIUM",
+      "description": "Unclear direction, new design, conflicting evidence or major tradeoffs",
+      "reason_required": true
+    },
+    "L6": {
+      "profile": "ASTRA_XHIGH",
+      "description": "Hardest cross-layer problem; concrete Codex recommendation and direct user scope approval required",
+      "reason_required": true
+    }
+  },
+  "governance_impacts": {
+    "format": "L1",
+    "local": "L2",
+    "boundary": "L3",
+    "complex_debug": "L4",
+    "design": "L5",
+    "cross_layer": "L6"
+  },
+  "fix_priorities": [
+    "必修",
+    "順手修",
+    "暫不修"
+  ]
 }

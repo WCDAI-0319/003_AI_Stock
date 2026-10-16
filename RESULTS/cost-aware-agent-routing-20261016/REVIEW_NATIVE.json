@@ -1,0 +1,45 @@
+{
+  "receipt": {
+    "task_id": "cost-aware-agent-routing-20261016",
+    "subtask_id": "authority-compatibility-review",
+    "packet_sha256": "76e6dcaa6239add59b5dc1d4e9d3ef3069c629a4c0a9409cfaa82805bf5bcf06",
+    "agent_id": "/root/governance_review",
+    "native_tool": "collaboration.followup_task",
+    "status": "completed",
+    "report": "**P2 — tools/dispatch.py:279–282:** An incomplete dependency is ignored when the child uses the current parent profile and `parallel_independent=false`: the packet reports `schedule='parent_inline'` because the dependency check runs only in `elif`. This contradicts the contract’s `after_dependencies` rule and can direct the parent to execute before its prerequisite finishes. Check dependency readiness before selecting inline/dispatch scheduling; add a same-profile, nonparallel, incomplete-dependency case.\n\nReviewed only the eight authorized files and scoped diff. No writes, suites, API calls, or delegation. Actual host model/effort and OS enforcement remain unverified; requested SOL_HIGH/high does not certify effective configuration."
+  },
+  "integration": {
+    "task_id": "cost-aware-agent-routing-20261016",
+    "subtask_id": "authority-compatibility-review",
+    "agent_id": "/root/governance_review",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "**P2 — tools/dispatch.py:279–282:** An incomplete dependency is ignored when the child uses the current parent profile and `parallel_independent=false`: the packet reports `schedule='parent_inline'` because the dependency check runs only in `elif`. This contradicts the contract’s `after_dependencies` rule and can direct the parent to execute before its prerequisite finishes. Check dependency readiness before selecting inline/dispatch scheduling; add a same-profile, nonparallel, incomplete-dependency case.\n\nReviewed only the eight authorized files and scoped diff. No writes, suites, API calls, or delegation. Actual host model/effort and OS enforcement remain unverified; requested SOL_HIGH/high does not certify effective configuration.",
+    "integration_decision": "ACCEPTED_AFTER_PARENT_DEPENDENCY_FIX_AND_REGRESSION",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+  },
+  "native_request": {
+    "target": "governance_review",
+    "model_override": "NONE; prior requested SOL_HIGH/high retained"
+  },
+  "native_response": null,
+  "return_recorded_utc": "2026-10-16T15:57:01.445358+00:00",
+  "scope_hashes_unchanged": {
+    "tools/dispatch.py": "4cafb93e52b9efe61ddf3e4f344b5000918e80e8252760ddc1ae97784cb69df9",
+    "CENTRAL/AI_RUNTIME_LEVELS.json": "d06ddf43e73d711b01b85ae6471c85128889d1f81a8e5b51b40f083562aedc0b",
+    "CENTRAL/SKILL_ROUTING_POLICY.json": "b8ca1a336fdb03b8259a8c9f0099cce915c863ef2447ca15fc14cac0130afca3",
+    "tests/test_routing_plan.py": "81ba49be8a075c56af6d70c03c51be96fb2949cbdf0005ad6adbdc5b53643ff5",
+    "tests/test_dispatch.py": "0f9be8226a2f6ebcca3bae436f6cc5384f02077f5d82090c9b5d28d34521828d",
+    "AGENTS.md": "3e773f687fea84c16b57dc12067f224494ff64969fd767fad6f42f39c80b4638",
+    "CENTRAL/DISPATCH_CONTRACT.md": "e2c3f9d8feca3ae425976b7a545b7a49b89718bde326e2a54b56f3aeae6254e5",
+    "SKILLS/execution-planner/SKILL.md": "6d68fbc6b4d5673b8d34ea1e278bb2ddf39361d0f363ca9e36079b9c6f831126"
+  },
+  "parent_decision": "ADOPT; same-profile inline work must wait for incomplete prerequisites",
+  "regression": "ADOPTED: one new same-profile/nonparallel missing-dependency assertion RED, minimum branch-order fix,11 tests PASS in0.036s",
+  "root_token": "UNKNOWN",
+  "helper_token": "UNKNOWN",
+  "host_effective_configuration": "UNKNOWN"
+}

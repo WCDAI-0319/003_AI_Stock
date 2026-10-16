@@ -19,26 +19,52 @@ def _policies():
         'CENTRAL/AI_RUNTIME_LEVELS.json', 'CENTRAL/SKILL_ROUTING_POLICY.json'])
 
 
-def route_task(kind, *, deep=False, reason=None, profile=None, adviser=None, objective='',
+def _class_profile(work_class, runtimes, reason=None):
+    if not isinstance(work_class, str) or work_class not in runtimes['work_classes']:
+        raise ValueError('EXPLICIT_UNIQUE_WORK_CLASS_REQUIRED')
+    entry = runtimes['work_classes'][work_class]
+    if entry.get('reason_required') and (not isinstance(reason, str) or not reason.strip()):
+        raise ValueError('SPECIFIC_CLASS_REASON_REQUIRED')
+    return entry['profile']
+
+
+def route_task(kind, *, work_class=None, main_work_class=None, main_reason=None,
+               fix_priority=None, fix_reason=None, governance_impact=None,
+               deep=False, reason=None, profile=None, adviser=None, objective='',
                request_jev=False, material_change=False, uncertain=False, sensitive_inputs=None):
-    reject_credentials({'objective': objective, 'reason': reason})
+    reject_credentials({'objective': objective, 'reason': reason, 'main_reason': main_reason,
+                        'fix_reason': fix_reason})
     runtimes, policy = _policies()
     if kind not in policy['tasks']:
         raise ValueError('unknown task kind')
     task = policy['tasks'][kind]
-    eligible = list(task['eligible'])
-    selected = task['default']
-    if deep:
-        if not reason or not reason.strip() or 'deep' not in task:
-            raise ValueError('deep routing requires a supported kind and a reason')
-        selected = task['deep']
-        eligible = [selected]
+    selected = _class_profile(work_class, runtimes, reason)
+    if deep and work_class != 'L4':
+        raise ValueError('DEEP_CLASS_CONFLICT: use L4 with a specific reason')
+    if any(x is not None for x in [fix_priority, fix_reason, governance_impact]):
+        if (fix_priority not in runtimes['fix_priorities'] or not isinstance(fix_reason, str)
+                or not fix_reason.strip() or governance_impact not in runtimes['governance_impacts']):
+            raise ValueError('GOVERNANCE_PRIORITY_IMPACT_AND_REASON_REQUIRED')
+        if runtimes['governance_impacts'][governance_impact] != work_class:
+            raise ValueError('GOVERNANCE_IMPACT_CLASS_CONFLICT')
+    eligible = [selected]
     if profile is not None:
         if profile not in runtimes['profiles']:
             raise ValueError('unknown runtime profile')
-        if runtimes['profiles'][profile]['automatic'] and profile not in eligible:
-            raise ValueError('profile is below task floor or outside eligible routing')
+        # Historical manual profiles retain their original meanings, never aliases.
+        if profile != selected and not runtimes['profiles'][profile].get('legacy'):
+            raise ValueError('PROFILE_CLASS_CONFLICT')
         selected = profile
+    main = dict(recommended_main_work_class='UNKNOWN', recommended_main_profile='UNKNOWN',
+                recommended_main_model='UNKNOWN', recommended_main_effort='UNKNOWN',
+                main_recommendation_reason=main_reason)
+    if main_work_class is not None:
+        if not isinstance(main_reason, str) or not main_reason.strip():
+            raise ValueError('MAIN_RECOMMENDATION_REASON_REQUIRED')
+        main_profile = _class_profile(main_work_class, runtimes, main_reason)
+        entry = runtimes['profiles'][main_profile]
+        main.update(recommended_main_work_class=main_work_class, recommended_main_profile=main_profile,
+                    recommended_main_model=entry['model'], recommended_main_effort=entry['reasoning'])
     # Metadata or a narrow change+domain description establishes need. A task
     # kind alone never loads credentials; ordinary read/status remains local.
     change = re.search(r'integrat|modif|chang|fix|optimiz|整合|修改|修補|優化', objective, re.I)
@@ -93,6 +119,8 @@ def route_task(kind, *, deep=False, reason=None, profile=None, adviser=None, obj
     result = {'kind': kind, 'profile': selected, 'requested_model': runtime['model'],
             'requested_reasoning': runtime['reasoning'], 'reason': reason,
             'skills': list(task['skills']), 'automatic': runtime['automatic'],
+            'work_class': work_class, 'eligible_profiles': eligible, **main,
+            'fix_priority': fix_priority, 'fix_reason': fix_reason, 'governance_impact': governance_impact,
             'requires_user_decision': not runtime['automatic'],
             'execution_allowed': runtime['automatic'], 'authorization_changed': False,
             'native_work_started': False, 'observed_runtime': None, 'jev': advice, 'jev_triggers': triggers,
@@ -210,6 +238,8 @@ def prepare_subtask(spec, route, *, root=ROOT):
         raise ValueError('EXPLICIT_ROLE_REQUIRED')
     if not route.get('execution_allowed'):
         raise ValueError('RUNTIME_USER_DECISION_REQUIRED')
+    if route.get('recommended_main_profile', 'UNKNOWN') == 'UNKNOWN':
+        raise ValueError('MAIN_RECOMMENDATION_REQUIRED')
     root = Path(root).resolve()
     reads = spec.get('read_scopes')
     if not isinstance(reads, list) or not reads:
@@ -220,6 +250,7 @@ def prepare_subtask(spec, route, *, root=ROOT):
         path = Path(name.replace('\\', '/'))
         if path.is_absolute() or '..' in path.parts or not path.parts or not (root / path).resolve().is_relative_to(root):
             raise ValueError('INVALID_READ_SCOPE')
+    reads = list(dict.fromkeys(reads))
     writes = spec.get('write_scopes')
     if not isinstance(writes, list) or (spec['role'] == 'read_only_reviewer' and writes):
         raise ValueError('READ_ONLY_ROLE_CANNOT_WRITE')
@@ -235,7 +266,43 @@ def prepare_subtask(spec, route, *, root=ROOT):
         value = spec.get(key, 'UNKNOWN')
         if value != 'UNKNOWN' and (not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0):
             raise ValueError('ESTIMATE_OR_UNKNOWN_REQUIRED')
-    packet = dict(spec, write_scopes=writes, route=route, native_work_started=False,
+    independent = spec.get('parallel_independent')
+    current = spec.get('current_main_profile')
+    if not isinstance(independent, bool) or current not in _policies()[0]['profiles']:
+        raise ValueError('EXPLICIT_PARALLEL_AND_CURRENT_REQUESTED_PROFILE_REQUIRED')
+    done = spec.get('completed_dependencies', [])
+    if not isinstance(done, list) or any(not isinstance(x, str) for x in done):
+        raise ValueError('COMPLETED_DEPENDENCIES_REQUIRED')
+    required = independent or current != route['profile']
+    ready = set(deps).issubset(done)
+    schedule = 'parallel' if independent else 'sequential'
+    if not ready:
+        schedule = 'after_dependencies'
+    elif not required:
+        schedule = 'parent_inline'
+    active = spec.get('active_write_scopes', [])
+    if active:
+        active = _write_scopes(active, root)
+    def overlaps(a, b):
+        a, b = a.casefold(), b.casefold()
+        return a == b or a.startswith(b + '/') or b.startswith(a + '/')
+    if any(overlaps(a, b) for a in writes for b in active):
+        ready, schedule = False, 'blocked_scope_conflict'
+    if route.get('fix_priority') == '暫不修':
+        ready, schedule = False, 'deferred_not_authorized'
+    existing = spec.get('existing_agent') or {}
+    reuse = 'new_agent_required'
+    if (existing.get('status') in ['idle', 'completed'] and existing.get('saved') is True
+            and existing.get('context_fit') is True and existing.get('agent_id')):
+        if existing.get('requested_profile') == route['profile']:
+            reuse = 'reuse_requested_configuration'
+        elif existing.get('can_reconfigure') is True:
+            reuse = 'requires_host_reconfiguration'
+    plan = dict(dispatch_required=required, ready_to_dispatch=required and ready, schedule=schedule,
+                reuse_decision=reuse, runtime_configuration_certification='UNKNOWN',
+                delegation_triggers=dict(parallel_independent=independent,
+                                         different_requested_profile=current != route['profile']))
+    packet = dict(spec, read_scopes=reads, write_scopes=writes, route=route, **plan, native_work_started=False,
                   observed_model='UNKNOWN', observed_effort='UNKNOWN', native_agent_id=None,
                   host_scope_enforcement='read/write contract; host sandbox not certified')
     packet['packet_sha256'] = hashlib.sha256(json.dumps(packet, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
@@ -281,6 +348,8 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
     published = root / 'CENTRAL/CODEX_INPUT.md'
     if published.exists() and _header(published).get('task_id') == task_id:
         raise FileExistsError('PUBLISHED_INPUT_IMMUTABLE: resume the original task')
+    if route.get('recommended_main_profile', 'UNKNOWN') == 'UNKNOWN':
+        raise ValueError('MAIN_RECOMMENDATION_REQUIRED')
     scopes = _write_scopes(write_scopes, root)
     folder = root / 'RESULTS' / task_id
     if not folder.resolve().is_relative_to(root):
@@ -288,6 +357,10 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
     skill_links = ', '.join(f'[{s}](../../SKILLS/{s}/SKILL.md)' for s in route['skills'])
     stamp = datetime.now(timezone.utc).isoformat()
     text = (f'# {task_id}\n\n'
+            f'recommended_main_profile: {route["recommended_main_profile"]}\n'
+            f'recommended_main_model: {route["recommended_main_model"]}\n'
+            f'recommended_main_effort: {route["recommended_main_effort"]}\n'
+            f'main_recommendation_reason: {route["main_recommendation_reason"]}\n'
             f'- 狀態：待派工；準備完成不代表宿主受理或執行。\n'
             f'- 建立 UTC：{stamp}\n'
             f'- 目的：{objective}\n'
@@ -295,7 +368,7 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
             f'- 主要執行者（待宿主受理）：{agent}\n'
             f'- 寫入範圍：{", ".join(scopes)}\n'
             f'- 請求模型／推理：{route["requested_model"]} / {route["requested_reasoning"]}\n'
-            f'- 選路原因：{route.get("reason") or "依任務類別的確定性設定"}\n'
+            f'- 選路原因：{route.get("reason") or "依明示work_class的唯一設定"}\n'
             f'- 實際宿主模型：尚未觀測。\n'
             f'- Skills：{skill_links}\n'
             f'- Jev：{json.dumps(route["jev"], ensure_ascii=False)}\n\n'
@@ -319,6 +392,12 @@ def main():
         sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--kind')
+    parser.add_argument('--work-class')
+    parser.add_argument('--main-work-class')
+    parser.add_argument('--main-reason')
+    parser.add_argument('--fix-priority')
+    parser.add_argument('--fix-reason')
+    parser.add_argument('--governance-impact')
     parser.add_argument('--deep', action='store_true')
     parser.add_argument('--reason')
     parser.add_argument('--profile')
@@ -348,7 +427,9 @@ def main():
             return
         if not args.kind:
             raise ValueError('kind or publication-check required')
-        route = route_task(args.kind, deep=args.deep, reason=args.reason, profile=args.profile,
+        route = route_task(args.kind, work_class=args.work_class, main_work_class=args.main_work_class,
+                           main_reason=args.main_reason, fix_priority=args.fix_priority, fix_reason=args.fix_reason,
+                           governance_impact=args.governance_impact, deep=args.deep, reason=args.reason, profile=args.profile,
                            objective=args.objective, request_jev=args.jev,
                            material_change=args.material_interface_change,
                            uncertain=args.uncertain_runtime_choice, sensitive_inputs=vars(args))

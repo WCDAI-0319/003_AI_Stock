@@ -85,12 +85,12 @@ Initial_Files、002_TW_Stock及TW_Stock/DATA含所有子目錄為唯讀。只對
 | [資料可信度](DATA/PROJECT_DATA_TRUST_POLICY.md) | 來源可信度、PIT 與代理假設 |
 
 ```powershell
-python tools/dispatch.py --kind research
-python tools/dispatch.py --kind validate --deep --reason '深入核對交割與盤前時序'
-python tools/dispatch.py --kind research --jev
+python tools/dispatch.py --kind research --work-class L3
+python tools/dispatch.py --kind validate --work-class L4 --deep --reason '一般核對不足，深入定位交割時序互動'
+python tools/dispatch.py --kind research --work-class L3 --jev
 ```
 
-預設只列選路，不建立任務或啟動 Agent。Codex 可為尚無 TASK 的新工作加 --task-id、--objective、--deliverable、--agent、--write-scope 準備記錄；已發布 task_id 直接沿用，接續不重送。GPT在前案交付停止後才條件發布下一任務，已發布INPUT固定；Codex先推送接受身分／RUNNING再實質工作。Planner子任務packet需主Agent接原生工具並核回傳，詳派工規範；準備／宿主啟動／實際模型分開。沒有 Job 授權、gpt-dispatch、鎖／ACK 流程。
+每工作明示唯一work_class，kind只選Skills；映射見AI_RUNTIME_LEVELS。準備派工另附--main-work-class與--main-reason，主建議／子target／實際觀測分開；治理priority與語意影響另填。預設只列選路，不建立任務或啟動 Agent。Codex 可為尚無 TASK 的新工作加 --task-id、--objective、--deliverable、--agent、--write-scope 準備記錄；已發布 task_id 直接沿用，接續不重送。GPT在前案交付停止後才條件發布下一任務，已發布INPUT固定；Codex先推送接受身分／RUNNING再實質工作。Planner子任務packet需主Agent接原生工具並核回傳，詳派工規範；準備／宿主啟動／實際模型分開。沒有 Job 授權、gpt-dispatch、鎖／ACK 流程。
 
 Jev 優先使用 TYPESAFE_API_KEY／JEV_API_KEY 程序環境；未提供時，僅在真正需要 Jev 呼叫時讀取被 Git 忽略的 DATA/local/jev.json 所指定既有 .env。設定只存 credentials_file 路徑，可參考 [jev.example.json](DATA/jev.example.json)，不能放 key 值。key 只留當次 Adapter 私有記憶體，不改全域環境；普通 dispatch 不讀憑證檔，CI 無本機設定仍正常 fallback。
 

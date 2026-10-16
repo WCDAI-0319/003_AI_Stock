@@ -1,5 +1,7 @@
 # 目前主線
 
+2026-10-16。cost-aware-agent-routing-20261016 RUNNING（僅治理／成本選路）；先受理push99a3f31，落實5自動＋1封印與Planner OR。主Agent建議L3、requested／observed分開；研究未啟動。[本報告](../RESULTS/cost-aware-agent-routing-20261016/REPORT.md)、[本TASK](../RESULTS/cost-aware-agent-routing-20261016/TASK.md)。
+
 2026-10-16。governance-routing-handoff-20261016 COMPLETE／原Writer停止；成果0bb3b670adaa2eed924e5e8e556716559444fef9／exact-SHA CI38922814709 PASS。先push受理96a365e；發布guard／Planner接原生唯讀helper／2項P2修正已交付，137測試／package／一次一致性PASS。Jev本輪0calls、既有API證據復用，實際root/helper模型與token UNKNOWN；沒有新研究、Champion／FREEZE變更。[本報告](../RESULTS/governance-routing-handoff-20261016/REPORT.md)、[本TASK](../RESULTS/governance-routing-handoff-20261016/TASK.md)；[STATE](CODEX_JOB_STATE.md)保存唯一目前回執。純敘事closure skip，停Read。
 
 2026-10-16。c1-buy-fill-wallet-20261016 COMPLETE，成果47cc861／exact-SHA CI 38915049036 PASS；126測試、package與23,800日帳獨立核對PASS。[報告](../RESULTS/c1-buy-fill-wallet-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-wallet-20261016/TASK.md)。20新完整帳戶、12份F0/0050精確復用；35bps、Preopen、15票。F1首次建倉1.00歷史97.22～125.38倍，五套均低於各自F0、仍8/9、2025失敗；2026單年F1+79.90%～+83.88%，高於同成本0050+76.29%，只作已曝光診斷、不反選。

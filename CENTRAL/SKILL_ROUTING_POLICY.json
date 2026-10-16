@@ -1,29 +1,77 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "owner": "CENTRAL/SKILL_ROUTING_POLICY.json",
   "runtime_owner": "CENTRAL/AI_RUNTIME_LEVELS.json",
   "tasks": {
-    "organize": {"default": "LUNA_LOW", "eligible": ["LUNA_LOW", "LUNA_MEDIUM"], "skills": ["cleanup"]},
-    "data_check": {"default": "LUNA_MEDIUM", "eligible": ["LUNA_MEDIUM"], "skills": ["data"]},
-    "research": {"default": "SOL_HIGH", "deep": "SOL_XHIGH", "eligible": ["SOL_HIGH", "SOL_XHIGH"], "skills": ["research"]},
-    "optimize": {"default": "SOL_HIGH", "deep": "SOL_XHIGH", "eligible": ["SOL_HIGH", "SOL_XHIGH"], "skills": ["research", "optimize", "performance"]},
-    "code": {"default": "SOL_HIGH", "deep": "SOL_XHIGH", "eligible": ["SOL_HIGH", "SOL_XHIGH"], "skills": ["execution-planner", "validation"]},
-    "validate": {"default": "SOL_HIGH", "deep": "SOL_XHIGH", "eligible": ["SOL_HIGH", "SOL_XHIGH"], "skills": ["rule_audit", "validation", "performance"]},
-    "release": {"default": "LUNA_MEDIUM", "eligible": ["LUNA_MEDIUM"], "skills": ["release"]},
-    "cleanup": {"default": "LUNA_LOW", "eligible": ["LUNA_LOW", "LUNA_MEDIUM"], "skills": ["cleanup"]}
+    "organize": {
+      "skills": [
+        "cleanup"
+      ]
+    },
+    "data_check": {
+      "skills": [
+        "data"
+      ]
+    },
+    "research": {
+      "skills": [
+        "research"
+      ]
+    },
+    "optimize": {
+      "skills": [
+        "research",
+        "optimize",
+        "performance"
+      ]
+    },
+    "code": {
+      "skills": [
+        "execution-planner",
+        "validation"
+      ]
+    },
+    "validate": {
+      "skills": [
+        "rule_audit",
+        "validation",
+        "performance"
+      ]
+    },
+    "release": {
+      "skills": [
+        "release"
+      ]
+    },
+    "cleanup": {
+      "skills": [
+        "cleanup"
+      ]
+    }
   },
-  "procedure_only_skills": ["backup"],
+  "procedure_only_skills": [
+    "backup"
+  ],
   "jev": {
     "role": "optional_advisory",
     "model": "jev-1.13.0",
-    "triggers": ["explicit_request", "uncertain_runtime_choice", "material_interface_or_accounting_change"],
+    "triggers": [
+      "explicit_request",
+      "uncertain_runtime_choice",
+      "material_interface_or_accounting_change"
+    ],
     "max_attempts": 1,
     "timeout_seconds": 15,
     "max_payload_bytes": 24000,
     "fallback": "keep_deterministic_route",
     "may_change_authority": false,
     "may_enable_manual_profiles": false,
-    "sources": ["https://docs.typesafe.ai/api", "https://docs.typesafe.ai/primitives/choice", "https://docs.typesafe.ai/models"],
+    "sources": [
+      "https://docs.typesafe.ai/api",
+      "https://docs.typesafe.ai/primitives/choice",
+      "https://docs.typesafe.ai/models"
+    ],
     "verified_on": "2026-10-14"
-  }
+  },
+  "classification": "Required explicit work_class selects its single runtime in AI_RUNTIME_LEVELS; kind selects only Skills. Unknown/conflicting class fails closed."
 }

@@ -1,0 +1,57 @@
+{
+  "task_id": "cost-aware-agent-routing-20261016",
+  "subtask_id": "authority-compatibility-review",
+  "role": "read_only_reviewer",
+  "objective": "Review new unique work class authority, sealed XH and dependency/reuse planner boundaries only",
+  "read_scopes": [
+    "tools/dispatch.py",
+    "CENTRAL/AI_RUNTIME_LEVELS.json",
+    "CENTRAL/SKILL_ROUTING_POLICY.json",
+    "tests/test_routing_plan.py",
+    "tests/test_dispatch.py",
+    "AGENTS.md",
+    "CENTRAL/DISPATCH_CONTRACT.md",
+    "SKILLS/execution-planner/SKILL.md"
+  ],
+  "write_scopes": [],
+  "dependencies": [
+    "routing_patch_complete"
+  ],
+  "completed_dependencies": [
+    "routing_patch_complete"
+  ],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "main_configuration_source": "task requested SOL_HIGH; effective model UNKNOWN",
+  "existing_agent": {
+    "agent_id": "/root/governance_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_profile": "SOL_HIGH",
+    "can_reconfigure": false
+  },
+  "deliverable": "At most3 actionable correctness findings with file/line or no findings; state unverified host boundaries; no general redesign",
+  "completion_criteria": [
+    "Check unknown/conflicting class fails closed and each has one eligible",
+    "Check ASTRA_MEDIUM automatic and ASTRA_XHIGH cannot be enabled by override/Jev",
+    "Check OR, dependencies, write conflicts, requested-profile reuse and UNKNOWN telemetry",
+    "Check historical packet/profile model meaning remains compatible",
+    "No writes, suites, API, credentials, research, other helpers"
+  ],
+  "decomposition_reason": "Independent authority review while parent prepares report and navigation; same requested class but safely parallel => OR trigger",
+  "reuse": "Completed original SOL_HIGH/high reviewer is idle, same task family, saved prior result, no writer scope; retain requested config without claiming effective telemetry",
+  "expected_wall_seconds": 180,
+  "expected_tokens": "UNKNOWN",
+  "scope_sha256": {
+    "tools/dispatch.py": "4cafb93e52b9efe61ddf3e4f344b5000918e80e8252760ddc1ae97784cb69df9",
+    "CENTRAL/AI_RUNTIME_LEVELS.json": "d06ddf43e73d711b01b85ae6471c85128889d1f81a8e5b51b40f083562aedc0b",
+    "CENTRAL/SKILL_ROUTING_POLICY.json": "b8ca1a336fdb03b8259a8c9f0099cce915c863ef2447ca15fc14cac0130afca3",
+    "tests/test_routing_plan.py": "81ba49be8a075c56af6d70c03c51be96fb2949cbdf0005ad6adbdc5b53643ff5",
+    "tests/test_dispatch.py": "0f9be8226a2f6ebcca3bae436f6cc5384f02077f5d82090c9b5d28d34521828d",
+    "AGENTS.md": "3e773f687fea84c16b57dc12067f224494ff64969fd767fad6f42f39c80b4638",
+    "CENTRAL/DISPATCH_CONTRACT.md": "e2c3f9d8feca3ae425976b7a545b7a49b89718bde326e2a54b56f3aeae6254e5",
+    "SKILLS/execution-planner/SKILL.md": "6d68fbc6b4d5673b8d34ea1e278bb2ddf39361d0f363ca9e36079b9c6f831126"
+  },
+  "review_base": "99a3f31e5b734676b3e05e7b7ebfcee3db0b687b"
+}

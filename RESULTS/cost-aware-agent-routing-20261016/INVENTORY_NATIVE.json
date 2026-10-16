@@ -1,0 +1,46 @@
+{
+  "receipt": {
+    "task_id": "cost-aware-agent-routing-20261016",
+    "subtask_id": "literal-reference-inventory",
+    "packet_sha256": "c3f3a08e0776916db422284f9db385e6c1ef690c6befe0b96fc4407e836b7942",
+    "agent_id": "/root/routing_inventory",
+    "native_tool": "collaboration.spawn_agent",
+    "status": "completed",
+    "report": "- AGENTS.md:10: For model/effort selection... Astra/Max/Pro require direct user choice.\n- AGENTS.md:12: Submit authorized single-line work directly to main... Reviewers are optional, never a per-task gate.\n- README.md:88: python tools/dispatch.py --kind research\n- README.md:89: python tools/dispatch.py --kind validate --deep --reason '深入核對交割與盤前時序'\n- README.md:90: python tools/dispatch.py --kind research --jev\n- CENTRAL/DISPATCH_CONTRACT.md:25: ...適任現存agent優先，沒有可獨立價值就單線。\n- CENTRAL/DISPATCH_CONTRACT.md:27: ...tools/dispatch.py --kind ... --subtask-spec SAME_TASK_SPEC.json...\n- SKILLS/execution-planner/SKILL.md:9: ...判定沒有獨立淨效益就單線；有適任既有agent先復用。"
+  },
+  "integration": {
+    "task_id": "cost-aware-agent-routing-20261016",
+    "subtask_id": "literal-reference-inventory",
+    "agent_id": "/root/routing_inventory",
+    "native_tool": "collaboration.spawn_agent",
+    "native_work_started": true,
+    "completed": true,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "- AGENTS.md:10: For model/effort selection... Astra/Max/Pro require direct user choice.\n- AGENTS.md:12: Submit authorized single-line work directly to main... Reviewers are optional, never a per-task gate.\n- README.md:88: python tools/dispatch.py --kind research\n- README.md:89: python tools/dispatch.py --kind validate --deep --reason '深入核對交割與盤前時序'\n- README.md:90: python tools/dispatch.py --kind research --jev\n- CENTRAL/DISPATCH_CONTRACT.md:25: ...適任現存agent優先，沒有可獨立價值就單線。\n- CENTRAL/DISPATCH_CONTRACT.md:27: ...tools/dispatch.py --kind ... --subtask-spec SAME_TASK_SPEC.json...\n- SKILLS/execution-planner/SKILL.md:9: ...判定沒有獨立淨效益就單線；有適任既有agent先復用。",
+    "integration_decision": "ACCEPTED_LITERAL_LOCATIONS_PARENT_OWNS_RULE_CHANGES",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+  },
+  "report_form": "compact literal matches from actual native return; full text remains host conversation",
+  "spawn_request": {
+    "fork_turns": "none",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high"
+  },
+  "spawn_response": {
+    "task_name": "/root/routing_inventory"
+  },
+  "return_recorded_utc": "2026-10-16T15:53:56.876321+00:00",
+  "scope_hashes_unchanged": {
+    "AGENTS.md": "85e453b11e095311624e9005b01d8af6bdbb41941dff34cfc012f8530db3aedd",
+    "README.md": "7e6d997a3434d9759ac18dfc66cb2037316e60e1c467a28ca4790844e8a030e4",
+    "CENTRAL/DISPATCH_CONTRACT.md": "155f753d277f38e8501c9e1a1c537ce03dd24d2ee42c7f41389eb9a018efdcd7",
+    "CENTRAL/WORKSPACE_POLICY.md": "c7d9cebd0c0a9066ea013fa037f61932aeab1fd1427c564f399034c7870020f0",
+    "SKILLS/execution-planner/SKILL.md": "8015636c098fd9af6d609370959ee6c6bd230fbf715c5211b7b6c84a8ba2fc88"
+  },
+  "parent_decision": "Adopt7 relevant mapping/OR/CLI locations; AGENTS line12 is unrelated Git/scoped-test policy, retain it; parent changes semantics, helper only locates",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "helper_token": "UNKNOWN",
+  "host_effective_configuration": "UNKNOWN"
+}

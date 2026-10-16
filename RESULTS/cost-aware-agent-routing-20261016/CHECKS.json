@@ -1,0 +1,51 @@
+{
+  "document_consistency": "PASS",
+  "relative_links_checked": 114,
+  "changed_files_checked": 25,
+  "accepted_input_blob_unchanged": "862264fa54544cc1f2364c9745fc0d1cae86a1e9",
+  "scope": "current routing policy/tool/docs/tests/same task evidence only",
+  "original_calculation_or_research_modified": false,
+  "jev_new_calls": 0,
+  "jev_credential_file_reads": 0,
+  "native_scopes": 2,
+  "new_agents": 1,
+  "reused_agents": 1,
+  "red_green": {
+    "new_test_methods": 11,
+    "initial_red_failures_including_subtests": 16,
+    "first_green_pass": 11,
+    "review_regression_added_assertions": 1,
+    "review_red_failures": 1,
+    "final_green_pass": 11,
+    "final_targeted_seconds": 0.036
+  },
+  "unit_suite": {
+    "command": "python tools/run_tests.py",
+    "status": "PASS",
+    "tests": 148,
+    "elapsed_seconds": 133.894,
+    "simulation": 0
+  },
+  "package": {
+    "command": "python tools/verify_package.py",
+    "status": "PASS",
+    "copied_source_identities": 726,
+    "unchanged_calculation_files": 17,
+    "frozen_profiles": 4,
+    "research_wallets": 22,
+    "benchmarks": 2,
+    "compact_sensitivities": 6,
+    "originals_checked": false,
+    "simulation": 0
+  },
+  "root_observed_model": "UNKNOWN",
+  "root_observed_effort": "UNKNOWN",
+  "root_token": "UNKNOWN",
+  "child_observed_runtime": "UNKNOWN",
+  "child_token": "UNKNOWN",
+  "before_source": {
+    "head": "99a3f31e5b734676b3e05e7b7ebfcee3db0b687b",
+    "fetched_remote_main": "99a3f31e5b734676b3e05e7b7ebfcee3db0b687b",
+    "blind_merge": false
+  }
+}

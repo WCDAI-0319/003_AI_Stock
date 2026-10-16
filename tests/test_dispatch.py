@@ -8,12 +8,16 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from dispatch import prepare_task, route_task
+from dispatch import prepare_task, route_task as _route_task
+
+def route_task(kind, **kwargs):
+    kwargs.setdefault("work_class", "L3")
+    return _route_task(kind, main_work_class="L3", main_reason="test parent owns integration", **kwargs)
 
 
 class DispatchTests(unittest.TestCase):
     def test_routine_and_research_model_floors(self):
-        self.assertEqual(route_task('organize')['profile'], 'LUNA_LOW')
+        self.assertEqual(route_task('organize',work_class='L1')['profile'], 'LUNA_HIGH')
         result = route_task('research')
         self.assertEqual((result['requested_model'], result['requested_reasoning']),
                          ('gpt-6.1-sol', 'high'))
@@ -24,7 +28,7 @@ class DispatchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             route_task('validate', deep=True)
         calls = []
-        result = route_task('validate', deep=True, reason='accounting interaction',
+        result = route_task('validate', work_class='L4', deep=True, reason='accounting interaction',
                             adviser=lambda *args: calls.append(args))
         self.assertEqual(result['profile'], 'SOL_XHIGH')
         self.assertEqual(result['jev']['status'], 'skipped')
@@ -36,8 +40,9 @@ class DispatchTests(unittest.TestCase):
             result = route_task('research', profile=name)
             self.assertTrue(result['requires_user_decision'])
             self.assertFalse(result['execution_allowed'])
-        with self.assertRaises(ValueError):
-            route_task('research', profile='LUNA_LOW')
+        legacy=route_task('research', profile='LUNA_LOW')
+        self.assertEqual((legacy['requested_model'],legacy['requested_reasoning']),('gpt-6-luna','low'))
+        self.assertFalse(legacy['execution_allowed'])
 
     def test_unknown_task_is_not_silently_substituted(self):
         with self.assertRaises(ValueError):
@@ -45,7 +50,7 @@ class DispatchTests(unittest.TestCase):
 
     def test_explicit_profile_is_fixed_without_adviser_call(self):
         calls = []
-        result = route_task('research', profile='SOL_XHIGH', adviser=lambda *args: (
+        result = route_task('research', work_class='L4', reason='specific technical problem', profile='SOL_XHIGH', adviser=lambda *args: (
             calls.append(args) or {'status': 'success', 'choice': 'SOL_HIGH'}))
         self.assertEqual(result['profile'], 'SOL_XHIGH')
         self.assertEqual(result['jev']['reason'], 'EXPLICIT_PROFILE')
@@ -77,7 +82,8 @@ class DispatchTests(unittest.TestCase):
     def test_adviser_can_choose_only_eligible_profile(self):
         result = route_task('research', adviser=lambda *args: {
             'status': 'success', 'choice': 'SOL_XHIGH', 'confidence': .8})
-        self.assertEqual(result['profile'], 'SOL_XHIGH')
+        self.assertEqual(result['profile'], 'SOL_HIGH')
+        self.assertEqual(result['jev']['reason'], 'UNIQUE_ROUTE')
         self.assertTrue(result['execution_allowed'])
         forbidden = route_task('research', adviser=lambda *args: {
             'status': 'success', 'choice': 'ASTRA_HIGH'})

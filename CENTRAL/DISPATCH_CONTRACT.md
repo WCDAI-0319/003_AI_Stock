@@ -22,17 +22,29 @@ push成功並核遠端head才稱遠端已受理；失敗則明記「本機受理
 
 ## Planner → routing → 原生執行 → 整合
 
-先用[execution-planner](../SKILLS/execution-planner/SKILL.md)列已完成可復用成果、新差異與依賴，再比較單線／可行拆法的共享讀取、寫入衝突、計算依賴、轉述整合、牆鐘與token成本。估計與實測分列，未知記UNKNOWN；不按步驟數硬拆。適任現存agent優先，沒有可獨立價值就單線。
+先用[execution-planner](../SKILLS/execution-planner/SKILL.md)列已完成可復用成果、新差異與依賴，再比較單線／可行拆法的共享讀取、寫入衝突、計算依賴、轉述整合、牆鐘與token成本。估計與實測分列，未知記UNKNOWN；不按步驟數硬拆。先按可驗收範圍切工作，給每項唯一work_class/profile；工作可安全並行，OR子profile與當前主Agent請求配置不同，就由主Agent原生外派。不同profile有依賴則順序派，不強行並行。適任現存agent先復用；不另設「感覺不省所以全自己做」否決。不可隔離的寫入／權限／宿主阻擋明記並重切，不虛構外派。
 
-同一TASK用一張小表保存步驟／依賴／角色與agent／精確範圍／交付驗收／選路理由／實際結果。`tools/dispatch.py --kind ... --subtask-spec SAME_TASK_SPEC.json`把一個可驗收子任務接既有route，僅輸出packet，沒有新TASK／registry／自動執行。spec包含task_id/subtask_id、role、objective、read_scopes/write_scopes、dependencies、deliverable、completion_criteria、decomposition_reason、reuse與expected_wall_seconds/expected_tokens（可UNKNOWN）。唯讀角色拒非空write scope。
+同一TASK用一張小表保存步驟／依賴／角色與agent／精確範圍／交付驗收／選路理由／實際結果。`tools/dispatch.py --kind ... --work-class Lx --main-work-class Ly --main-reason ... --subtask-spec SAME_TASK_SPEC.json`把一個可驗收子任務接既有route，僅輸出packet，沒有新TASK／registry／自動執行。spec包含task_id/subtask_id、role、objective、read_scopes/write_scopes、dependencies、deliverable、completion_criteria、decomposition_reason、reuse與expected_wall_seconds/expected_tokens（可UNKNOWN）。另記parallel_independent、current_main_profile（當前請求配置來源，未認證effective不回填）、completed_dependencies及必要active_write_scopes／existing_agent。工具依OR算dispatch_required；未完成依賴記after_dependencies，同scope衝突記blocked_scope_conflict，不能當可並行。唯讀拒非空write scope；同級零碎工作批次一份packet，read_scopes去重，避免重讀。
 
 主Agent取packet的requested model/effort及邊界，真的呼叫宿主`collaboration.spawn_agent`或`followup_task`，而不是以Python準備輸出代替外派。復用agent若不能調模型就記限制。保存真實tool／agent_id／packet身分／返回報告；`integrate_subtask`重新計算packet hash並核身分／完成回傳關聯，主Agent仍逐項核交付，寫採納／拒絕／修正理由。accepted不是completed；running或已啟動後失敗保留started證據，不能用完成狀態覆蓋啟動事實；完成報告也不是自動PASS；失敗只重做必要差異。
 
 route.execution_allowed只表示該runtime可自動請求，不代表任務權限、宿主啟動或模型已觀測。requested model/effort與observed model/effort及證據來源分開；缺宿主證據記UNKNOWN，根與helper token分列。packet／receipt由呼叫者提供，工具不認證宿主或提供OS唯讀sandbox；主Agent負責實際呼叫／範圍指令與回收證據。宿主無能力／拒絕則記BLOCKED_NATIVE，合成PASS不能冒充原生PASS。
 
+## 唯一工作分類、治理優先級與主Agent建議
+
+[AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json)是唯一映射；每工作明示一個work_class，kind只選Skills。L4為已定位且一般方法不足的深入debug，L5為模糊方向／新設計／衝突證據取捨，兩者各記具體理由，不當能力直線排名。混合責任先按可驗收邊界拆；無法拆依主要未解風險選一個class並說明。
+
+治理每工作包附fix_priority（必修／順手修／暫不修）、fix_reason及governance_impact，與class/profile分列；依規則影響而非副檔名。format僅字面定位／整理與無語意變更，local為已核准一般局部落實，boundary含INPUT／狀態／授權／寫入及外派相容性；其餘對應見runtime policy。必修錯字可L1；AGENTS中的授權變更不能叫格式L1。暫不修只留理由，不啟動工作。
+
+每次準備派工須有recommended_main_profile/model/effort及main_recommendation_reason；用--main-work-class／--main-reason，依主Agent親自負責的判斷選，不機械取子項最高。子target獨立；這不是主Agent熱切，requested與observed仍分開。舊receipt／profile保留原model/effort語意，相容讀取不暗轉新配置；legacy profiles不作常態自動eligible。新工作缺／衝突class即拒絕，不按research/code默認High；--deep只可和明示L4及理由共用。
+
+ASTRA_MEDIUM在本表授權自動；ASTRA_XHIGH為封印runtime。要用XH，Codex先提出具體問題、已試方案及不足、預期交付、可得產品成本資訊，由user對本次具體scope同意，再由宿主在該範圍執行；工具保持automatic=false，沒有永久解封flag，Jev／override／helper或別次同意不能擴權。原Max／Pro及舊manual項維持受限。
+
+復用須閒置／完成、前作已保存且上下文適用，請求配置對得上；不同配置只能記requires_host_reconfiguration或new_agent_required，沒有宿主更配能力就不冒充。有效agent config優先序無宿主證據仍UNKNOWN；requested配置匹配不等於effective已認證。預設coordinator＋2～3helper，超過4角色另給理由；同級小工作批次、最小背景，不讓全history逐人fork。根／child的輸入（含重讀與可驗cache）、輸出／推理、回收／重試、牆鐘與產品費率／訂閱credit分開估計；缺數字記UNKNOWN，不拿API價當訂閱實付或虛稱省X%。
+
 ## Jev：runtime advisory與研究選優分開
 
-[AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json)管模型下限／受限profile，[SKILL_ROUTING_POLICY](SKILL_ROUTING_POLICY.json)管Skills／可選Jev。Jev只從eligible runtime給可拒絕建議，不判斷agent數、可拆性、權限或主Agent模型熱切換。明示profile保留覆寫語意；普通read/status、唯一選項、既有精確結果略過。真正多eligible且有選路需求才可由正常入口最多一次、15秒、不重試；缺key／失敗保留原因並確定性fallback，不為展示重測。
+[AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json)管模型下限／受限profile，[SKILL_ROUTING_POLICY](SKILL_ROUTING_POLICY.json)管Skills／可選Jev。Jev只從eligible runtime給可拒絕建議；已分類工作只有一個合法預設，所以通常UNIQUE_ROUTE略過且不讀憑證，不為展示重造多選項。不判斷agent數、可拆性、權限或主Agent模型熱切換。明示profile保留覆寫語意；普通read/status、唯一選項、既有精確結果略過。真正多eligible且有選路需求才可由正常入口最多一次、15秒、不重試；缺key／失敗保留原因並確定性fallback，不為展示重測。
 
 現有JEV_LIVE證明API認證／schema／runtime建議，沒有證明Candidate選擇或智慧體啟動。研究候選仍依歷史規則與回測程式選優；未來若另授權有限假說建議，也不能取代回測或憑2026挑winner。本治理任務不啟動研究建議API。
 

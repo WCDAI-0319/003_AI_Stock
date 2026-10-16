@@ -60,7 +60,7 @@ class CredentialTests(unittest.TestCase):
 
     def test_plain_dispatch_never_reads_local_config(self):
         with patch('jev_adapter.resolve_credentials',side_effect=AssertionError('unexpected read')):
-            self.assertEqual(route_task('research')['jev']['status'],'not_requested')
+            self.assertEqual(route_task('research',work_class='L3')['jev']['status'],'not_requested')
 
     def test_autoload_adapter_header_only_and_no_global_environment_change(self):
         with tempfile.TemporaryDirectory() as folder:

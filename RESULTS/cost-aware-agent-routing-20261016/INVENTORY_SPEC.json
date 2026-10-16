@@ -1,0 +1,48 @@
+{
+  "task_id": "cost-aware-agent-routing-20261016",
+  "subtask_id": "literal-reference-inventory",
+  "role": "read_only_reviewer",
+  "objective": "Literal matching inventory for existing routing statements and CLI examples; no policy judgments",
+  "read_scopes": [
+    "AGENTS.md",
+    "README.md",
+    "CENTRAL/DISPATCH_CONTRACT.md",
+    "CENTRAL/WORKSPACE_POLICY.md",
+    "SKILLS/execution-planner/SKILL.md"
+  ],
+  "write_scopes": [],
+  "dependencies": [
+    "new_route_tests_pass"
+  ],
+  "completed_dependencies": [
+    "new_route_tests_pass"
+  ],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "main_configuration_source": "task requested SOL_HIGH; host effective configuration UNKNOWN",
+  "existing_agent": {
+    "agent_id": "/root/governance_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_profile": "SOL_HIGH",
+    "can_reconfigure": false
+  },
+  "deliverable": "At most15 literal matches with file/line/exact text for Astra/Max/Pro, no independent value/single-line veto and old CLI class-free examples; no recommendations",
+  "completion_criteria": [
+    "Read only5 specified files",
+    "Return exact literal matches and line numbers",
+    "No edits, tests, research, credentials, APIs or delegation"
+  ],
+  "decomposition_reason": "Independent literal inventory while parent updates tests; L1 differs from root requested L3 so OR applies; one batch avoids multiple helper contexts",
+  "reuse": "Existing completed reviewer requested SOL_HIGH; followup cannot reconfigure to LUNA_HIGH. Pending-init old agent not available; new Luna helper is necessary",
+  "expected_wall_seconds": 120,
+  "expected_tokens": "UNKNOWN",
+  "scope_sha256": {
+    "AGENTS.md": "85e453b11e095311624e9005b01d8af6bdbb41941dff34cfc012f8530db3aedd",
+    "README.md": "7e6d997a3434d9759ac18dfc66cb2037316e60e1c467a28ca4790844e8a030e4",
+    "CENTRAL/DISPATCH_CONTRACT.md": "155f753d277f38e8501c9e1a1c537ce03dd24d2ee42c7f41389eb9a018efdcd7",
+    "CENTRAL/WORKSPACE_POLICY.md": "c7d9cebd0c0a9066ea013fa037f61932aeab1fd1427c564f399034c7870020f0",
+    "SKILLS/execution-planner/SKILL.md": "8015636c098fd9af6d609370959ee6c6bd230fbf715c5211b7b6c84a8ba2fc88"
+  }
+}
