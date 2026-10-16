@@ -1,7 +1,7 @@
 # C1 P4 前綴泛化與可執行候選
 
 task_id: c1-p4-walkforward-20261016
-status: RUNNING
+status: COMPLETE
 
 2026-10-16 原對話使用者直接 Do job 已受理；原 C_AIStock_1、唯一 Writer，未另派工、未送 Slack。基底1990684，固定INPUT blob9c7ae2308a5209b4a3ccdfb671ffb1a72a14bdf3。請求routing SOL_HIGH；宿主實際模型／effort未提供可觀測證據，記未知。Skills：research、optimize、performance、validation；固定profile跳過Jev。無新增Agent。
 
@@ -37,3 +37,10 @@ status: RUNNING
 - 82項測試PASS、14帳戶獨立來源／前綴／買力／訂單／NAV／交割／股票歸因與年度複利PASS；package原726來源／17計算檔／4profiles／既有帳戶PASS，originals_checked=False，未碰002。
 - 本輪補到9/9但族偏誤仍在，沒有找到證據足夠替換P3的更可信新alpha；P3歷史固定最優、原Champion／FREEZE全保持。正式manifest只有10/12，無後續綁定輸入；真正未見前瞻觀察0，已凍結策略／來源及接續比較方法，不新增raw門檻。
 - 下一步：提交／Push003 main，核對exact-SHA CI；不另派工或送Slack。完成後保存SHA／CI回執，無待執行研究。
+
+## COMPLETE／發布回執
+
+- 研究成果已Push main：`0cb58145daaa2a552a7314453bf19fe447990943`，exact-SHA GitHub CI success／PASS：[run38851134129](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/38851134129)。本地82項測試、14帳戶與package檢查PASS。
+- 後續只提交本TASK／中央完工回執及成本敏感度比較口徑文字說明（含報告產生器文字），不改策略計算／FREEZE／帳戶；最終HEAD CI在正式回合結束前另核實。
+- P4補上條件式前綴9/9，未宣稱真正OOS；2026仍未改善，P3固定歷史最優與原Champion保持。所有必要交付及資料／實盤限制已保存，無待執行研究，無需新增GO。
+- 原正式對話直接受理並回報，未另派工、送Slack或新增治理。

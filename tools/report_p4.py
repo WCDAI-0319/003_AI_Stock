@@ -85,7 +85,7 @@ def main():
     report+=table(['買力','決策年','訓練截止','選規則','來源ID'],prefix)+'\n\n'
     report+='每個規則的完整參數在[MODEL](../../MODEL/c1_p4_walkforward_20261016/strategies.json)，P3單股／長訊號、三確認恢復、P1資金順位沿用原程式；所有當日委託只讀上一觀察資料。\n\n## 成本、資金與集中度\n\n'
     report+=table(['買力','每邊bps','倍數','勝年/9','最差年度超額'],cost)+'\n\n'
-    report+='這些是固定10bps所選schedule的敏感度，沒有在5／25bps重新選每年winner。兩者三個成本均9/9；只沿用OHLC主路徑，P3既有OLHC結果引用原報告，本輪沒有把未測的P4路徑當已驗證。\n\n'
+    report+='這些是固定10bps所選schedule的敏感度，沒有在5／25bps重新選每年winner。5／25bps表的勝年數與最差超額仍使用已發布10bps 0050年報酬作固定參考；主表10bps才是雙方同成本比較，未新增0050成本回放。兩者三個成本均9/9；只沿用OHLC主路徑，P3既有OLHC結果引用原報告，本輪沒有把未測的P4路徑當已驗證。\n\n'
     report+=table(['買力','單股權重峰值','前三股峰值','第一獲利股淨利比','前三獲利淨利比','正貢獻股數','前三獲利股'],cr)+'\n\n'
     report+='集中仍高，少數股票貢獻明顯，不能以9/9宣稱低風險或充分分散。[現金拆解](cash_decomposition.csv)、[成交分類](ticket_statuses.csv)、[前十大獲利](top_profit_contributors.csv)與完整逐股明細可復核。盤前確認買力、銀行現金、應收、應付、主要／停泊預留分開，經濟現金不是可任意加單的銀行可用款。\n\n## 2026單年與新的前瞻邊界\n\n'
     report+='歷史選擇與2026下一年schedule先寫入HISTORICAL_FREEZE，SHA256 `'+sha(D/'HISTORICAL_FREEZE.json')+'`，新增P4模擬尚未載入2026。之前的2026診斷本來已曝光，這個順序不會使它重新變成未見資料。\n\n'
