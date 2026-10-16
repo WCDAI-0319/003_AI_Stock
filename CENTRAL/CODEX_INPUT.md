@@ -5,7 +5,7 @@ repo: WCDAI-0319/003_AI_Stock
 branch: main
 base_sha: 1a0afe996411643425417c315bff6bd02c6bf0e2
 executor: 原 C_AIStock_1 Codex，唯一正式Writer
-authorization: 使用者23:21授權成本選路/主Agent建議/Planner外派；23:36定稿5自動＋Astra XH需Codex建議及user同意；23:40明確確認本Job未啟動，授權同task合併替換後一起派
+authorization: 使用者23:21授權成本選路/主Agent建議/Planner外派；23:36定稿5自動＋Astra XH需Codex建議及user同意；23:40明確確認本Job未啟動，授權同task合併替換後一起派；23:43要求將治理修復優先級與模型對應補入同一份尚未啟動派工
 delivery: 原Codex對話Do job；不走Slack
 predecessor: governance-routing-handoff-20261016 COMPLETE／writer_stopped=true；source0bb3b670adaa2eed924e5e8e556716559444fef9／CI38922814709 PASS
 
@@ -28,9 +28,28 @@ ASTRA_MEDIUM本次已由使用者明確同意自動使用，更新原Astra一律
 SOL_LOW取消常態路由，Luna Low/Medium、Astra High、Max/Pro等亦不列新任務常態eligible；舊profile/歷史receipt保留原模型/effort語意，必要相容讀取不能將舊profile暗轉成新配置。受限項仍受原授權規則約束，不加Max/Pro。請求與實際觀測分開。
 本輪採用5自動＋1封印的規範/工具/相關測試，不作六模型live benchmark；日後依實測品質/成本判斷是否另提適配修正，不在執行中追改本INPUT。
 
+## 治理修正：優先級與模型配置分開，兩者都必填
+治理按行為影響而非副檔名判斷；改文件若改了授權/狀態/外派規則，仍屬重要行為變更。每個治理工作包附fix_priority、work_class/profile及理由，同一TASK保存，不另建分級平台。
+| fix_priority | 判斷 | 執行範圍 |
+|---|---|---|
+| 必修 | 可能誤寫/越權/重複執行/遺失成果/虛報狀態，或本輪使用者明示要落實的規則 | 本輪授權內優先完成 |
+| 順手修 | 同一修改範圍內確能減Token/CI或提升可讀/維護，無新增策略/授權語意 | 必修後最小順帶完成 |
+| 暫不修 | 純形式整齊或無具體收益的重構/新平台 | 只列理由，不為本輪擴scope |
+| 治理工作分類 | 唯一配置 |
+|---|---|
+| 錯字/連結/格式，完全不改規則語意 | L1 LUNA_HIGH |
+| 已核准規則的局部落實、一般工具與測試修改，不涉及高影響邊界 | L2 SOL_MEDIUM |
+| INPUT保護/接手狀態/授權/寫入權責/外派邊界/相容性 | L3 SOL_HIGH |
+| 範圍已定位但難解的競態/狀態錯亂/跨層故障 | L4 SOL_XHIGH，記升級理由 |
+| 治理架構需重新設計、規則矛盾或重大取捨尚未定案 | L5 ASTRA_MEDIUM，記選用理由 |
+| 前述適配方案仍不足的最高難度治理問題 | L6 ASTRA_XHIGH，先建議、user同意該scope才解封 |
+優先級不等於模型難度：必修錯字仍可L1；高影響規則不能因文書形式降L1；架構重構即使L5能力適合，未授權/無收益也不自行做。
+本輪核心涉及模型自動權限與外派判斷邊界，定為「必修／L3 SOL_HIGH主Agent」，取代前稿主Agent L2建議；整理/定位與局部已定案修改可分別外派L1/L2，遵守既定OR觸發/安全依賴/唯一Writer。不要把清楚已核准映射的實作自動升到Astra重設架構。
+驗收至少有具體例子確認優先級與profile獨立、文件規則變更不誤判為格式、受限ASTRA_XHIGH仍不可自動派出；優先沿用既有分類/packet測試作最小擴充，不增加鏡像測試或全模型live。
+
 ## 每次派工同時給主Agent等級建議
 INPUT/同TASK既有schema最小補recommended_main_profile/model/effort、原因與任務分類；主Agent角色是協調/規劃/整合，與各子任務等級分開。主Agent建議取決於需要親自處理的判斷，不按全部子任務最高級機械套用；高難子任務可給適任外派agent處理，主Agent核驗整合仍需勝任。
-本任務建議主Agent L2 SOL_MEDIUM（常規routing/schema/測試治理）；若現行主Agent實際固定SOL_HIGH，記此為已觀測請求/宿主限制，不要求重啟換人或熱切，原Writer續做。新的建議不等於當前宿主已切換，observed仍需證據。
+本任務建議主Agent L3 SOL_HIGH（本輪涉及模型權限、INPUT/狀態與外派邊界的治理相容性）；若現行主Agent實際固定SOL_HIGH，記此為已觀測請求/宿主限制，不要求重啟換人或熱切，原Writer續做。新的建議不等於當前宿主已切換，observed仍需證據。
 新派工記root recommendation、current requested/observed、每個subtask target profile，格式精簡；不另建registry/看板/多份Plan。
 
 ## Planner拆工與外派規則（依使用者OR條件）
