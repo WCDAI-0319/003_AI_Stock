@@ -1,0 +1,6 @@
+name,orders10,orders35,fills10,fills35,identical_order_path
+risk_quota6,16758,16525,11725,11528,False
+risk_quota6_original,17450,17270,12238,12027,False
+RISK_probe,17452,17211,12213,11996,False
+CAPITAL_quota6,16522,16373,11541,11376,False
+P3,17180,16960,11999,11789,False

@@ -109,6 +109,8 @@ P4已完成條件式前綴協定及凍結方法；下面缺的是新候選固定
 
 本輪整合514.436168×／9勝、前綴476.510476×／9勝，2026+64.5827%未改善。有限消融與兩組交互、13新wallet及Jev最小auto驗證見[c1-integrate報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)。僅preopen，原Champion保持。
 
+固定成本後續驗證[c1-preopen-35bps-candidates-20261016](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md)：只重播原五候選單邊35bps，不新增參數搜尋。五套全部8/9（2025失敗），兩種0050成本基準均無合格；最高倍數失敗案例risk_quota6 151.591241×。2026均輸同成本0050，原策略／Champion／FREEZE保持。12新wallet；Jev跳過；不新增Roadmap lane、下一Job或實盤授權。
+
 ## C1-LIVE：實盤待確認，不阻斷研究
 
 | 階段ID | 狀態 | 待確認目標／缺口 | 已完成來源 | 前置依賴 | 成果驗收 |

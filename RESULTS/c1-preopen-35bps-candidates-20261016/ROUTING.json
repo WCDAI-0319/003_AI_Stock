@@ -1,0 +1,38 @@
+{
+  "route": {
+    "kind": "validate",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "rule_audit",
+      "validation",
+      "performance"
+    ],
+    "automatic": true,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "skipped",
+      "reason": "EXPLICIT_PROFILE"
+    },
+    "jev_triggers": [
+      "material_interface_or_accounting_change"
+    ],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "jev_calls": 0,
+  "credential_reads": 0,
+  "decision": "SKIP_FIXED_VALIDATION_NO_AMBIGUITY",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "observed_host_model": "UNKNOWN",
+  "observed_host_effort": "UNKNOWN",
+  "root_tokens": "UNKNOWN",
+  "helper_count": 0,
+  "helper_tokens": 0
+}

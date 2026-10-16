@@ -1,13 +1,19 @@
 # 目前主線
 
-2026-10-16。c1-integrate-preopen-jev-20261016 COMPLETE，成果08f07bf／exact-SHA CI 38876783955 PASS；106測試、package與13新wallet驗證PASS。ACTIVE：無；同一原Writer、helper=0。[報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)、[TASK](../RESULTS/c1-integrate-preopen-jev-20261016/TASK.md)。
+2026-10-16。c1-preopen-35bps-candidates-20261016 已完成固定成本驗證與帳務檢查，交付／exact-SHA CI進行中。ACTIVE：同一原Writer；helper0、Jev0。[報告](../RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md)、[TASK](../RESULTS/c1-preopen-35bps-candidates-20261016/TASK.md)。
 
-最新歷史研究候選（非Champion）：preopen RISK probe＋quota6＋原parking gate，2017–2025 **514.436168倍／CAGR100.24%／9/9勝0050**；MDD42.64%、平均經濟現金22.05%。比P3最終資產+10.76%、比RISK+4.38%；25bps245.006982倍／9勝，條件式前綴476.510476倍／9勝，仍有族／冷啟動回看偏誤。
+單邊35bps（不另疊稅費）固定五候選皆8/9勝0050，全部2025失敗；同35bps與原10bps兩基準結論一致，沒有9/9合格候選。最高倍數失敗案例risk_quota6為151.591241倍／CAGR74.80%，原parking gate版本141.551414倍；10bps最高候選排名反轉。2025前者+36.5664%低於同成本0050+36.8507%。不降低門檻或更改Champion。
+
+35bps的2026單年至10/12、186交易日已曝光診斷：P3+53.2088%、CAPITAL+53.0692%、RISK+47.2745%、risk_quota6+50.2106%、original+47.6043%；0050+76.2916%，沒有反選。只算12新35完整wallet／14,280日列，16原成本／benchmark按SHA復用；risk_quota6缺25結果保留NOT_RUN，不插值、不補跑。
+
+前案c1-integrate-preopen-jev-20261016 COMPLETE，成果08f07bf／收尾0798ded、兩exact-SHA CI PASS；106測試／13wallet保持原身份。[原報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)。
+
+原10bps歷史研究候選（非Champion）：preopen RISK probe＋quota6＋原parking gate，2017–2025 **514.436168倍／CAGR100.24%／9/9勝0050**；MDD42.64%、平均經濟現金22.05%。比P3最終資產+10.76%、比RISK+4.38%；25bps245.006982倍／9勝，條件式前綴476.510476倍／9勝，仍有族／冷啟動回看偏誤。
 
 2026單年截至10/12、186日、fresh1m、已曝光診斷：最新歷史候選+64.5827%，原RISK+64.3563%、P3+70.0926%、0050+76.7285%；沒有用2026換winner。原Champion保持preopen287.248952／settled129.580633倍及其FREEZE；本輪沒有新settled搜尋或新前瞻資料。集中仍高：最高單股62.66%、前三淨獲利42.33%；現金／2026未改善。
 
 INTEGRATE.1～.5共7新歷史、3compact敏感度、1連續前綴、2個2026診斷，13wallet／24,506日列；4歷史基準按SHA引用，原44／696格均未重跑。消融顯示舊quota6同時改了parking gate，不能把全部增益歸因票位；本輪保留原gate的交互更佳。缺價carry共同代理曾單日超92%NAV，盤前券商買力／銀行時序／公司行動／容量與PIT vintage仍未實盤認證，見[OPEN_PROBLEMS](OPEN_PROBLEMS.md)。
 
-Jev既有入口已補policy按需auto-trigger；普通read/status、明示profile、唯一選項不讀憑證／不呼叫。正常入口無--jev一次真API SUCCESS，jev-1.13.0建議SOL_HIGH，459input/36output、672ms，無重試。既有gitignored本機.env來源loader保持；實際宿主model/effort/root token UNKNOWN，helper=0/token=0。普通缺key／服務失敗仍確定性fallback；App／OS重啟、服務帳戶及上游宿主控制未宣稱修復。
+前輪Jev既有入口已補policy按需auto-trigger；普通read/status、明示profile、唯一選項不讀憑證／不呼叫。正常入口無--jev一次真API SUCCESS，jev-1.13.0建議SOL_HIGH，459input/36output、672ms，無重試。既有gitignored本機.env來源loader保持；實際宿主model/effort/root token UNKNOWN，helper=0/token=0。普通缺key／服務失敗仍確定性fallback；App／OS重啟、服務帳戶及上游宿主控制未宣稱修復。
 
 執行入口：[可攜候選重播](../CODE/replay_c1_integrate.py)、原Champion CODE/run_c1.py；新MODEL/c1_integrate_20261016只是研究身份。ROADMAP中FORWARD.2～.5仍PLANNED、LIVE/C2/C3仍DEFERRED；INTEGRATE.5結束後停止，沒有下一派工、券商操作、Slack或Champion替換。精確SHA/CI與檢查見JOB_STATE／TASK。
