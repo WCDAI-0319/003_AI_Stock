@@ -1,0 +1,12 @@
+{
+  "status": "REFUSED_AS_REQUIRED",
+  "reason": "PUBLISHED_INPUT_IMMUTABLE",
+  "snapshots": {
+    "expected_input_sha": "46b45c3f29cbfb854b6b78b43b257f7f3209b8b9",
+    "expected_state_sha": "e05fefd7621fb35b9a0b567f9884e9d9729ee2c2",
+    "remote_input_sha": "46b45c3f29cbfb854b6b78b43b257f7f3209b8b9",
+    "remote_state_sha": "e05fefd7621fb35b9a0b567f9884e9d9729ee2c2"
+  },
+  "published": false,
+  "files_written": 0
+}

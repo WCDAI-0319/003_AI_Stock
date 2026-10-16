@@ -10,7 +10,7 @@
 
 ## 執行與派工
 
-外部 GPT 僅可更新 CENTRAL/CODEX_INPUT.md 及 CODEX_JOB_STATE.md 的派工正文／初始指標，其他正式 Repo／main 路徑由 Codex 修改。Codex 接手後可更新同一 JOB_STATE 的實際回執，詳細工作只維護同一 TASK；GPT 不覆寫執行者回執。此處「主 Agent」是 Codex 的協調執行角色，不擴大外部 GPT 寫入權限。
+外部GPT僅在前案實際交付並停止後，依剛讀取blob SHA條件發布新的INPUT／初始STATE；發布後INPUT固定，新增需求留對話至決策點，不覆寫執行中回執。PUBLISHED_NOT_ADMITTED／native=false不證明沒有執行者。原Codex接手先把已接受INPUT身分／RUNNING及初始TASK一次push，再實質修改；失敗如實記本機受理／遠端未同步。固定流程、停止證據與本機guard邊界以DISPATCH_CONTRACT為單一規範；主Agent角色不擴大外部GPT權限。
 
 依 DISPATCH_CONTRACT 沿用已發布任務的 task_id／TASK；新工作尚無記錄時才準備一份。主 Agent 負責协调、整合與必要驗證。同一修改範圍一位主要執行者；復用適任既有 Agent，僅在工作可獨立、確有並行效益或需隔離上下文時新增。
 

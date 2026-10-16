@@ -1,36 +1,41 @@
 # 精簡派工規範
 
-## 準備
+## 發布：INPUT一經發布即固定
 
-先讀 README → CURRENT_STATUS → 固定 CODEX_INPUT／CODEX_JOB_STATE → 該 task_id 的唯一 TASK。外部 GPT 僅發布 CENTRAL/CODEX_INPUT.md 正文與 CODEX_JOB_STATE.md 初始指標；Codex 接手後維護實際回執及正式成果。INPUT 的發布狀態是當時紀錄，目前是否接手看 JOB_STATE 的實際證據。
+外部GPT先讀STATE與同task的TASK／交付證據。只在前案已實際交付並停止，或使用者明確取消且原Writer停止後，發布新task及初始STATE；保留前案TASK／成果指標。RUNNING、INTERRUPTED、狀態不明或使用者說正在跑，均保留原INPUT／回執。PUBLISHED_NOT_ADMITTED、native=false及回執尚未同步，也不是無執行者或可追加的證明。
 
-Codex 主 Agent 在 RESULTS/<task-id>/TASK.md 記下：目的與完成標準、讀寫範圍、可复用輸入／成果、主要執行者、模型／推理及 Skills、可並行範圍、交付與必要檢查、進度與接續位置。已發布或正在執行的 task_id 直接沿用，不另用工具重建或重新派工。
+發布後同INPUT內容／範圍固定，未受理也不原地追加；新增需求留對話，於決策點再決定下一task。明示改派先停舊Writer。同一修改範圍一位主要Writer，共用資料／回測一位計算者。
 
-tools/dispatch.py 由 Codex 選路並可為尚無 TASK 的新工作準備記錄；外部 GPT 不用它修改 RESULTS。工具不啟動 Agent、不發外部訊息、不代表宿主受理。只有需要新派工時才由主 Agent 使用宿主工具；本對話直接 GO 是同一執行者接續的證據，無需重送。完成需核實交付物，JOB_STATE 只保存摘要／指標，詳細進度與驗證留同一 TASK。
+發布者使用剛讀到的INPUT與STATE blob SHA作條件更新；被拒先重讀核對，不盲目重送／把新範圍merge進已接受任務。`tools/dispatch.py --publication-check NEXT_TASK_ID`可作唯讀檢查，相關SHA參數見`--help`：核本機與呼叫者提供的最新遠端兩blob、前案身分、終態與原TASK停止證據。相同已發布task永遠拒絕；新task只有終態及停止證據相符才回READY_FOR_CONDITIONAL_PUBLICATION。
 
-## 執行
+這是本機guard，不代寫兩檔、不授權任務、不獨立認證遠端即時性。真正發布仍需GitHub conditional blob update或正常non-force push；GitHub connector可繞過本機工具，JSON／skill無法約束所有客戶端。舊任務若缺明確停止證據，不靠猜測補過關。
 
-1. 先讀研究索引及任務指定證據，沿用已完成結論；只計算新差異。
-2. 模型 routing 設研究／程式的最低等級。既有policy啟用且有多個合法選項時，材料介面／帳務變更（metadata或修改＋領域摘要）或明示選路不確定會按需自動呼叫Jev一次；普通read/status或task kind本身不觸發。明示profile、單一選項跳過；--jev仍為明示需求。可用--material-interface-change／--uncertain-runtime-choice傳結構化情境。Jev只建議eligible、不決定Agent數或權限，失敗不重試並保留確定性設定；更高受限模型等待使用者決策。
-3. 同一修改範圍一位主要修改者；確有價值的獨立唯讀審查可並行，但不是每張任務必備。共用數據／回測指定唯一計算者。
-4. 如工作可自行完成，不為分工新增 Agent。已有適任 Agent 優先復用；跨層轉述與重复執行沒有交付價值。
-5. 階段成果與接續更新同一 TASK。需要換人時停止舊修改者，再確認新工作受理。
-6. 交付以實際程式／報告／檢查為準；工具列出的模型是「請求設定」，實際執行模型須記宿主可觀測證據，未知就記未知。
+## 接手：先同步真實回執，再實質工作
 
-## 接線與界線
+原Codex收到本對話Do／Go後，讀README→CURRENT_STATUS→INPUT／STATE→原TASK。記本次接受的原INPUT git blob SHA、accepted_at、原Writer與唯一TASK。實質修改／長計算前，把STATE的RUNNING／native_codex_started=true與初始TASK單次commit/push；接手純文件可[skip ci]。讀者看最新結構化欄位／TASK，不把早期發布敘事當現況。
 
-AI_RUNTIME_LEVELS.json 管模型；SKILL_ROUTING_POLICY.json 管 Skills 與 Jev；WORKSPACE_POLICY 管寫入／保護範圍。派工不產生額外 Job 授權、gpt-dispatch、RUNNING 鎖、ACK 或 supervisor。
+push成功並核遠端head才稱遠端已受理；失敗則明記「本機受理／遠端未同步」。先解決真實衝突或回報，不用舊STATE當安全證明，也不將他人後加範圍改寫成已接受原文。後續checkpoint留同TASK本機更新，不逐階段push，不新增lock、ACK、watcher或授權鏈。
 
-CODEX_INPUT／JOB_STATE 是固定入口與最少回執，沒有排程 watcher、自動喚醒或宿主權限授予功能。宿主返回 TASK_AUTHORITY_REQUIRED、not_sent 或未觀測 native turn 時，記真實邊界，不以補 Repo 檔案宣稱宿主已修復；不要因未知結果重送。INPUT 修改不得冒充實際執行回執。
+完成／中止時，STATE與原TASK各保存真實終態及停止事實；原TASK加`status: COMPLETE`或`CANCELLED`、`writer_stopped: true`，完成時的`completion_sha`與STATE一致。這是原紀錄的可讀欄位，不是鎖／新審批。成果source SHA及必要CI一次核實；純敘事closure引用source CI並可skip，不稱closure自身CI PASS。摘要保持當前身分與指標，歷史細節留原TASK。
 
-```powershell
-python tools/dispatch.py --kind research
-python tools/dispatch.py --kind validate --deep --reason '交割帳務與盤前時序需深入核對'
-python tools/dispatch.py --kind research --jev
-```
+前案兩側缺口分開處理：發布者在執行中改INPUT／STATE是錯誤；Writer本機RUNNING到成果發布才同步也造成盲窗。接手早同步及發布後固定各修一側，rebase成功不代表已預防衝突。
 
-建立任務時另給 --task-id、--objective、--deliverable、--agent、--write-scope，必要時用 --input 指向既有成果。工具拒絕覆寫既有 TASK；接續直接更新原 TASK，避免重新派工。
+## Planner → routing → 原生執行 → 整合
 
-Jev 呼叫依 [官方 API](https://docs.typesafe.ai/api)、[Choice](https://docs.typesafe.ai/primitives/choice) 與 [Models](https://docs.typesafe.ai/models)。環境任一 TYPESAFE_API_KEY／JEV_API_KEY 優先；否則由 gitignored DATA/local/jev.json 的 credentials_file 指定已授權 .env，僅在實際 Choice 呼叫時唯讀載入兩個允許名稱到 Adapter 私有記憶體。不寫 key、不修改全域環境；普通 dispatch、固定 profile 或唯一選項不讀該檔。
+先用[execution-planner](../SKILLS/execution-planner/SKILL.md)列已完成可復用成果、新差異與依賴，再比較單線／可行拆法的共享讀取、寫入衝突、計算依賴、轉述整合、牆鐘與token成本。估計與實測分列，未知記UNKNOWN；不按步驟數硬拆。適任現存agent優先，沒有可獨立價值就單線。
 
-單次 timeout 15 秒、不自動重試。所有已載入 key 在 HTTP body、route 輸出與 TASK 持久化前排除。缺設定／key、缺檔、無權限與格式無效分別回報 CREDENTIALS_UNAVAILABLE、CREDENTIALS_FILE_MISSING、CREDENTIALS_PERMISSION_DENIED、CREDENTIALS_CONFIG_INVALID／CREDENTIALS_FILE_INVALID，保留原因並照原 routing 繼續。CI 沒有本機設定時維持 fallback，不要求 CI secrets。實測 SUCCESS 才能報 live PASS。
+同一TASK用一張小表保存步驟／依賴／角色與agent／精確範圍／交付驗收／選路理由／實際結果。`tools/dispatch.py --kind ... --subtask-spec SAME_TASK_SPEC.json`把一個可驗收子任務接既有route，僅輸出packet，沒有新TASK／registry／自動執行。spec包含task_id/subtask_id、role、objective、read_scopes/write_scopes、dependencies、deliverable、completion_criteria、decomposition_reason、reuse與expected_wall_seconds/expected_tokens（可UNKNOWN）。唯讀角色拒非空write scope。
+
+主Agent取packet的requested model/effort及邊界，真的呼叫宿主`collaboration.spawn_agent`或`followup_task`，而不是以Python準備輸出代替外派。復用agent若不能調模型就記限制。保存真實tool／agent_id／packet身分／返回報告；`integrate_subtask`重新計算packet hash並核身分／完成回傳關聯，主Agent仍逐項核交付，寫採納／拒絕／修正理由。accepted不是completed；running或已啟動後失敗保留started證據，不能用完成狀態覆蓋啟動事實；完成報告也不是自動PASS；失敗只重做必要差異。
+
+route.execution_allowed只表示該runtime可自動請求，不代表任務權限、宿主啟動或模型已觀測。requested model/effort與observed model/effort及證據來源分開；缺宿主證據記UNKNOWN，根與helper token分列。packet／receipt由呼叫者提供，工具不認證宿主或提供OS唯讀sandbox；主Agent負責實際呼叫／範圍指令與回收證據。宿主無能力／拒絕則記BLOCKED_NATIVE，合成PASS不能冒充原生PASS。
+
+## Jev：runtime advisory與研究選優分開
+
+[AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json)管模型下限／受限profile，[SKILL_ROUTING_POLICY](SKILL_ROUTING_POLICY.json)管Skills／可選Jev。Jev只從eligible runtime給可拒絕建議，不判斷agent數、可拆性、權限或主Agent模型熱切換。明示profile保留覆寫語意；普通read/status、唯一選項、既有精確結果略過。真正多eligible且有選路需求才可由正常入口最多一次、15秒、不重試；缺key／失敗保留原因並確定性fallback，不為展示重測。
+
+現有JEV_LIVE證明API認證／schema／runtime建議，沒有證明Candidate選擇或智慧體啟動。研究候選仍依歷史規則與回測程式選優；未來若另授權有限假說建議，也不能取代回測或憑2026挑winner。本治理任務不啟動研究建議API。
+
+key只由真正Jev呼叫時依既有loader從程序環境或gitignored本機設定唯讀載入，值留Adapter私有記憶體；普通guard／route／狀態不讀憑證檔。CI缺本機設定正常fallback，不購買、不放CI secrets，不輸出key/raw／完整帳戶。相關既有API規格與真實證據從原[JEV_LIVE](../RESULTS/c1-integrate-preopen-jev-20261016/JEV_LIVE.json)回查，不重做已完成測試。
+
+`tools/dispatch.py`普通模式仍只列選路；新主task尚無published INPUT／TASK時才用原prepare參數。已發布task接續原TASK，外派子任務用同TASK packet，工具不啟動agent。能力矩陣分列確定性route、Jev API、外派決策、原生啟動、回收整合、實際模型觀測，分別以PASS／合成／UNKNOWN／BLOCKED交付。

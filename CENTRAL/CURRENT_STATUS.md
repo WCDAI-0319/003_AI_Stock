@@ -1,5 +1,7 @@
 # 目前主線
 
+2026-10-16。governance-routing-handoff-20261016 RUNNING（僅治理／選路／原生審查）；原Writer已先push受理96a365e，再修改發布guard及Planner。研究未重啟。[本報告](../RESULTS/governance-routing-handoff-20261016/REPORT.md)、[本TASK](../RESULTS/governance-routing-handoff-20261016/TASK.md)；當前實際狀態以[STATE](CODEX_JOB_STATE.md)為準。
+
 2026-10-16。c1-buy-fill-wallet-20261016 COMPLETE，成果47cc861／exact-SHA CI 38915049036 PASS；126測試、package與23,800日帳獨立核對PASS。[報告](../RESULTS/c1-buy-fill-wallet-20261016/REPORT.md)、[TASK](../RESULTS/c1-buy-fill-wallet-20261016/TASK.md)。20新完整帳戶、12份F0/0050精確復用；35bps、Preopen、15票。F1首次建倉1.00歷史97.22～125.38倍，五套均低於各自F0、仍8/9、2025失敗；2026單年F1+79.90%～+83.88%，高於同成本0050+76.29%，只作已曝光診斷、不反選。
 
 IDEAL歷史約12,977～14,364倍包含當日低價以上仍按更低原限價買入的反事實，**不是可執行績效或可追回收益上界**。F1未成／經濟現金改善但複利降，優先待決策為入場定價／品質，其次資金×持有退出鏈。未改Champion／FREEZE，未跑M/I/MI、H2、牛熊分類或新優化；完成本輪後停在使用者決策點。

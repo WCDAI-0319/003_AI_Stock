@@ -1,0 +1,43 @@
+{
+  "document_consistency": "PASS",
+  "relative_links_checked": 110,
+  "changed_files": 17,
+  "scope": "only current governance tool, docs, tests and same task evidence",
+  "accepted_input_blob_unchanged": "46b45c3f29cbfb854b6b78b43b257f7f3209b8b9",
+  "ci_boundary": "acceptance and narrative closure ignored/skip; source code and JSON evidence trigger workflow",
+  "research_recomputed": 0,
+  "jev_new_calls": 0,
+  "jev_credential_source_reads": 0,
+  "unit_suite": {
+    "command": "python tools/run_tests.py",
+    "status": "PASS",
+    "tests": 137,
+    "elapsed_seconds": 72.194,
+    "simulations": 0
+  },
+  "targeted_red_green": {
+    "initial_tests": 9,
+    "initial_red_failures": 9,
+    "initial_green_pass": 9,
+    "review_tests_added": 2,
+    "review_red_failures": 2,
+    "final_handoff_pass": 11
+  },
+  "package": {
+    "command": "python tools/verify_package.py",
+    "status": "PASS",
+    "copied_source_identities": 726,
+    "unchanged_calculation_files": 17,
+    "frozen_profiles": 4,
+    "research_wallets": 22,
+    "benchmarks": 2,
+    "compact_sensitivities": 6,
+    "originals_checked": false,
+    "simulations": 0
+  },
+  "git_before_source": {
+    "head": "96a365e02e85614267d5a4d804ca92908b1dc757",
+    "remote_main": "96a365e02e85614267d5a4d804ca92908b1dc757",
+    "fetch_status": "PASS"
+  }
+}

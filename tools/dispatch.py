@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -135,6 +136,138 @@ def _write_scopes(scopes, root):
     return normalized
 
 
+def git_blob_sha(path):
+    data = Path(path).read_bytes()
+    return hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
+
+
+def _header(path):
+    text = Path(path).read_text(encoding='utf-8').split('\n## ', 1)[0]
+    fields = {}
+    for key, value in re.findall(r'^([a-z_]+):\s*(.*?)\s*$', text, re.M):
+        if key in fields:
+            raise ValueError('AMBIGUOUS_STATE_HEADER')
+        fields[key] = value
+    return fields
+
+
+def check_publication(next_task_id, *, expected_input_sha, expected_state_sha,
+                      remote_input_sha, remote_state_sha, user_says_running=False, root=ROOT):
+    """Read-only optimistic check; caller must supply fresh remote blobs.
+
+    This does not publish or constrain a GitHub connector that bypasses it.
+    A later publisher still needs conditional blob updates/non-force push.
+    """
+    if user_says_running:
+        raise ValueError('WRITER_REPORTED_RUNNING')
+    if not re.fullmatch(r'[a-z][a-z0-9_-]{1,63}', next_task_id) or _reserved(next_task_id):
+        raise ValueError('INVALID_NEXT_TASK')
+    root = Path(root).resolve()
+    inp, state = (root / 'CENTRAL' / x for x in ['CODEX_INPUT.md', 'CODEX_JOB_STATE.md'])
+    if not inp.exists() or not state.exists():
+        raise ValueError('STATE_EVIDENCE_REQUIRED')
+    expected = [expected_input_sha, expected_state_sha]
+    if any(not isinstance(x, str) or not re.fullmatch('[0-9a-f]{40}', x) for x in expected):
+        raise ValueError('EXPECTED_BLOBS_REQUIRED')
+    actual = [git_blob_sha(inp), git_blob_sha(state)]
+    if actual != expected:
+        raise ValueError('STALE_BLOB')
+    if [remote_input_sha, remote_state_sha] != actual:
+        raise ValueError('REMOTE_NOT_SYNCHRONIZED')
+    i, st = _header(inp), _header(state)
+    old = i.get('task_id')
+    if not old or st.get('task_id') != old or st.get('input_blob_sha') != actual[0]:
+        raise ValueError('STATE_IDENTITY_MISMATCH')
+    if next_task_id == old or st.get('status') not in ['COMPLETE', 'CANCELLED']:
+        raise ValueError('PUBLISHED_INPUT_IMMUTABLE')
+    if not re.fullmatch(r'[a-z][a-z0-9_-]{1,63}', old):
+        raise ValueError('INVALID_PREDECESSOR_TASK')
+    task = root / 'RESULTS' / old / 'TASK.md'
+    if not task.exists():
+        raise ValueError('STOP_EVIDENCE_REQUIRED')
+    evidence = _header(task)
+    if evidence.get('writer_stopped') != 'true' or evidence.get('status') != st['status']:
+        raise ValueError('STOP_EVIDENCE_REQUIRED')
+    if st['status'] == 'COMPLETE' and (not re.fullmatch('[0-9a-f]{40}', st.get('completion_sha', ''))
+                                     or evidence.get('completion_sha') != st['completion_sha']):
+        raise ValueError('COMPLETION_IDENTITY_MISMATCH')
+    return dict(status='READY_FOR_CONDITIONAL_PUBLICATION', next_task_id=next_task_id,
+                predecessor=old, expected_input_sha=actual[0], expected_state_sha=actual[1],
+                published=False, native_work_started=False,
+                boundary='Local guard; fresh remote evidence and conditional publication remain caller-owned')
+
+
+def prepare_subtask(spec, route, *, root=ROOT):
+    """Package one planned job in the existing TASK, without writing or spawning."""
+    reject_credentials({'spec': spec, 'route': route})
+    required = ['task_id', 'subtask_id', 'role', 'objective', 'deliverable', 'decomposition_reason', 'reuse']
+    if any(not isinstance(spec.get(k), str) or not spec[k].strip() for k in required):
+        raise ValueError('SPECIFIC_SUBTASK_CONTRACT_REQUIRED')
+    for key in ['task_id', 'subtask_id']:
+        if not re.fullmatch(r'[a-z][a-z0-9_-]{1,63}', spec[key]) or _reserved(spec[key]):
+            raise ValueError('INVALID_SUBTASK_ID')
+    if spec['role'] not in ['read_only_reviewer', 'writer']:
+        raise ValueError('EXPLICIT_ROLE_REQUIRED')
+    if not route.get('execution_allowed'):
+        raise ValueError('RUNTIME_USER_DECISION_REQUIRED')
+    root = Path(root).resolve()
+    reads = spec.get('read_scopes')
+    if not isinstance(reads, list) or not reads:
+        raise ValueError('EXACT_READ_SCOPES_REQUIRED')
+    for name in reads:
+        if not isinstance(name, str) or PureWindowsPath(name).drive or ':' in name:
+            raise ValueError('INVALID_READ_SCOPE')
+        path = Path(name.replace('\\', '/'))
+        if path.is_absolute() or '..' in path.parts or not path.parts or not (root / path).resolve().is_relative_to(root):
+            raise ValueError('INVALID_READ_SCOPE')
+    writes = spec.get('write_scopes')
+    if not isinstance(writes, list) or (spec['role'] == 'read_only_reviewer' and writes):
+        raise ValueError('READ_ONLY_ROLE_CANNOT_WRITE')
+    if spec['role'] == 'writer':
+        writes = _write_scopes(writes, root)
+    criteria = spec.get('completion_criteria')
+    if not isinstance(criteria, list) or not criteria or any(not isinstance(x, str) or not x.strip() for x in criteria):
+        raise ValueError('CHECKABLE_COMPLETION_REQUIRED')
+    deps = spec.get('dependencies')
+    if not isinstance(deps, list) or any(not isinstance(x, str) or not x for x in deps):
+        raise ValueError('EXPLICIT_DEPENDENCIES_REQUIRED')
+    for key in ['expected_wall_seconds', 'expected_tokens']:
+        value = spec.get(key, 'UNKNOWN')
+        if value != 'UNKNOWN' and (not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0):
+            raise ValueError('ESTIMATE_OR_UNKNOWN_REQUIRED')
+    packet = dict(spec, write_scopes=writes, route=route, native_work_started=False,
+                  observed_model='UNKNOWN', observed_effort='UNKNOWN', native_agent_id=None,
+                  host_scope_enforcement='read/write contract; host sandbox not certified')
+    packet['packet_sha256'] = hashlib.sha256(json.dumps(packet, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+    return packet
+
+
+def integrate_subtask(packet, receipt):
+    """Correlate host evidence; parent still reviews findings before acceptance."""
+    reject_credentials({'packet': packet, 'receipt': receipt})
+    content = {key: value for key, value in packet.items() if key != 'packet_sha256'}
+    digest = hashlib.sha256(json.dumps(content, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+    if packet.get('packet_sha256') != digest:
+        raise ValueError('SUBTASK_PACKET_CHANGED')
+    for key in ['task_id', 'subtask_id', 'packet_sha256']:
+        if receipt.get(key) != packet.get(key):
+            raise ValueError('NATIVE_RECEIPT_IDENTITY_MISMATCH')
+    if (receipt.get('native_tool') not in ['collaboration.spawn_agent', 'collaboration.followup_task']
+            or not isinstance(receipt.get('agent_id'), str) or not receipt['agent_id']):
+        raise ValueError('NATIVE_EVIDENCE_REQUIRED')
+    completed = receipt.get('status') == 'completed' and isinstance(receipt.get('report'), str) and bool(receipt['report'].strip())
+    started = completed or receipt.get('native_work_started') is True or receipt.get('status') == 'running'
+    runtime = receipt.get('runtime_observation', {})
+    witnessed = runtime.get('source') == 'host_tool_result' and bool(runtime.get('evidence_ref'))
+    return dict(task_id=packet['task_id'], subtask_id=packet['subtask_id'],
+                agent_id=receipt['agent_id'], native_tool=receipt['native_tool'],
+                native_work_started=started, completed=completed,
+                observed_model=runtime.get('model', 'UNKNOWN') if witnessed else 'UNKNOWN',
+                observed_effort=runtime.get('effort', 'UNKNOWN') if witnessed else 'UNKNOWN',
+                report=receipt.get('report', ''), integration_decision='PENDING_PARENT_REVIEW',
+                note='Caller-supplied native receipt is correlated, not host authentication or task authorization')
+
+
 def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *, inputs=(), root=ROOT):
     inputs = list(inputs)
     reject_credentials({'task_id': task_id, 'objective': objective, 'deliverable': deliverable,
@@ -145,6 +278,9 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
         raise ValueError('valid task id, objective, deliverable and responsible agent required')
     if not route.get('execution_allowed'):
         raise ValueError('manual runtime requires direct user choice; no task auto-prepared')
+    published = root / 'CENTRAL/CODEX_INPUT.md'
+    if published.exists() and _header(published).get('task_id') == task_id:
+        raise FileExistsError('PUBLISHED_INPUT_IMMUTABLE: resume the original task')
     scopes = _write_scopes(write_scopes, root)
     folder = root / 'RESULTS' / task_id
     if not folder.resolve().is_relative_to(root):
@@ -182,7 +318,7 @@ def main():
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--kind', required=True)
+    parser.add_argument('--kind')
     parser.add_argument('--deep', action='store_true')
     parser.add_argument('--reason')
     parser.add_argument('--profile')
@@ -195,12 +331,32 @@ def main():
     parser.add_argument('--agent')
     parser.add_argument('--write-scope', action='append', default=[])
     parser.add_argument('--input', action='append', default=[])
+    parser.add_argument('--publication-check', metavar='NEXT_TASK_ID')
+    parser.add_argument('--expected-input-sha')
+    parser.add_argument('--expected-state-sha')
+    parser.add_argument('--remote-input-sha')
+    parser.add_argument('--remote-state-sha')
+    parser.add_argument('--user-says-running', action='store_true')
+    parser.add_argument('--subtask-spec', type=Path)
     args = parser.parse_args()
     try:
+        if args.publication_check:
+            result = check_publication(args.publication_check, expected_input_sha=args.expected_input_sha,
+                expected_state_sha=args.expected_state_sha, remote_input_sha=args.remote_input_sha,
+                remote_state_sha=args.remote_state_sha, user_says_running=args.user_says_running)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return
+        if not args.kind:
+            raise ValueError('kind or publication-check required')
         route = route_task(args.kind, deep=args.deep, reason=args.reason, profile=args.profile,
                            objective=args.objective, request_jev=args.jev,
                            material_change=args.material_interface_change,
                            uncertain=args.uncertain_runtime_choice, sensitive_inputs=vars(args))
+        if args.subtask_spec:
+            if args.task_id:
+                raise ValueError('subtask belongs in the existing TASK, not a new TASK')
+            spec = json.loads(args.subtask_spec.read_text(encoding='utf-8'))
+            route['subtask'] = prepare_subtask(spec, dict(route))
         if args.task_id:
             if not args.deliverable or not args.agent:
                 raise ValueError('task preparation requires deliverable and agent')

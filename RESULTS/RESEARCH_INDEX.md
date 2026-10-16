@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| 治理接手／發布保護／原生派工 | RUNNING；僅治理，策略未重跑 | [報告](governance-routing-handoff-20261016/REPORT.md)、[TASK](governance-routing-handoff-20261016/TASK.md) |
 | C1成交後完整帳戶F0／IDEAL／F1 | 20新wallet；F1歷史五套均降、仍8/9，2026改善只診斷；IDEAL非可執行收益或上界；停在決策點 | [報告](c1-buy-fill-wallet-20261016/REPORT.md)、[TASK](c1-buy-fill-wallet-20261016/TASK.md) |
 | C1買單未成交根因／機會成本 | 20份原BUY診斷、原批次0差異；主要模型限價未觸，僅2個後續假說，非新策略績效；2026已曝光 | [報告](c1-buy-fill-rootcause-20261016/REPORT.md)、[TASK](c1-buy-fill-rootcause-20261016/TASK.md) |
 | 固定五候選preopen35bps成本壓力 | 全部8/9、2025失敗，無合格；最高失敗151.59×，2026仍輸0050；原策略不改 | [報告](c1-preopen-35bps-candidates-20261016/REPORT.md)、[TASK](c1-preopen-35bps-candidates-20261016/TASK.md) |

@@ -1,0 +1,93 @@
+{
+  "kind": "code",
+  "profile": "SOL_HIGH",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "high",
+  "reason": null,
+  "skills": [
+    "execution-planner",
+    "validation"
+  ],
+  "automatic": true,
+  "requires_user_decision": false,
+  "execution_allowed": true,
+  "authorization_changed": false,
+  "native_work_started": false,
+  "observed_runtime": null,
+  "jev": {
+    "status": "not_requested"
+  },
+  "jev_triggers": [],
+  "note": "Runtime request only; task scope and actual host admission remain separate.",
+  "subtask": {
+    "task_id": "governance-routing-handoff-20261016",
+    "subtask_id": "publication-boundary-review",
+    "role": "read_only_reviewer",
+    "objective": "Review only published INPUT protection, remote receipt blind window and narrative-only CI boundaries; identify concrete correctness gaps in this small diff",
+    "read_scopes": [
+      "tools/dispatch.py",
+      "tests/test_handoff.py",
+      "CENTRAL/DISPATCH_CONTRACT.md",
+      "CENTRAL/WORKSPACE_POLICY.md",
+      "AGENTS.md",
+      "SKILLS/execution-planner/SKILL.md",
+      ".github/workflows/checks.yml"
+    ],
+    "write_scopes": [],
+    "dependencies": [
+      "main_A_B_patch_and_regression_complete"
+    ],
+    "deliverable": "at most3 concrete findings with severity/file/line, or no findings; identify unverified host boundary; do not run suites or edit files",
+    "completion_criteria": [
+      "Check immutable unadmitted/running input and stopped predecessor gate",
+      "Check optimistic hashes and remote-unsynchronized state",
+      "Check route request/native completion/model observation distinction",
+      "Check acceptance and closure documents fit CI ignores",
+      "No writes, credentials, research panels or account computation"
+    ],
+    "decomposition_reason": "One independent code review after shared main patch; main prepares report while reviewer reads fixed small scope; no overlapping writes or shared data calculations",
+    "reuse": "collaboration.list_agents observed only /root, no reusable non-root agent available",
+    "expected_wall_seconds": 180,
+    "expected_tokens": "UNKNOWN",
+    "estimate_label": "estimate only; actual observed window/token separate",
+    "review_base": "96a365e02e85614267d5a4d804ca92908b1dc757",
+    "scope_sha256": {
+      "tools/dispatch.py": "e0e7297b35d3206ded83908d6ef4f4d246722f32bbf961fbc723cc63261a17c7",
+      "tests/test_handoff.py": "661d5034e71c00a087253bd139fdfb136a173d1405f4093f63d0da57f98dc630",
+      "CENTRAL/DISPATCH_CONTRACT.md": "94400ca0661701f23a06bb9f2da685139756ff5ef9ad5c830401e83d8641e980",
+      "CENTRAL/WORKSPACE_POLICY.md": "c7d9cebd0c0a9066ea013fa037f61932aeab1fd1427c564f399034c7870020f0",
+      "AGENTS.md": "85e453b11e095311624e9005b01d8af6bdbb41941dff34cfc012f8530db3aedd",
+      "SKILLS/execution-planner/SKILL.md": "8015636c098fd9af6d609370959ee6c6bd230fbf715c5211b7b6c84a8ba2fc88",
+      ".github/workflows/checks.yml": "10366f7751f212bb09d0abf0736f5a09f159f679c5c87fedc91ea1a721da168d"
+    },
+    "prepared_utc": "2026-10-16T15:11:26.886667+00:00",
+    "route": {
+      "kind": "code",
+      "profile": "SOL_HIGH",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "reason": null,
+      "skills": [
+        "execution-planner",
+        "validation"
+      ],
+      "automatic": true,
+      "requires_user_decision": false,
+      "execution_allowed": true,
+      "authorization_changed": false,
+      "native_work_started": false,
+      "observed_runtime": null,
+      "jev": {
+        "status": "not_requested"
+      },
+      "jev_triggers": [],
+      "note": "Runtime request only; task scope and actual host admission remain separate."
+    },
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_agent_id": null,
+    "host_scope_enforcement": "read/write contract; host sandbox not certified",
+    "packet_sha256": "97445ff13a9124171839564d5e596ce22ed93baf26a2ce5ed29114e9f28e7b62"
+  }
+}

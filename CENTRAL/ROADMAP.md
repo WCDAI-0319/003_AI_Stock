@@ -2,7 +2,7 @@
 
 目標是依市場狀況優化整套策略：選股／風格、配置／資金、入場、持有／停利、認賠退出及再進場。上行市場擴大複利，下行市場減少損失並研究正報酬的可能；先以長倉／現金範圍驗證，熊市翻正是期望，不是已保證結果或新增的逐段硬門檻。
 
-原 `c1-roadmap-refresh-20261016` 文件任務已完成；目前另受理 `c1-buy-fill-wallet-20261016` 至完整帳戶／Read決策點。下表為完整專案順序，除下列已受理的完整帳戶對照外，後續新增研究均PLANNED；本表不授權計算。實際進度見[CURRENT_STATUS](CURRENT_STATUS.md)，任務入口為[INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)／[本TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。共同要求沿用[SPEC](SPEC.md)，不另建Roadmap、Plan或治理鏈。
+原 `c1-roadmap-refresh-20261016` 文件任務及 `c1-buy-fill-wallet-20261016` 完整帳戶／Read已交付停止。當前 `governance-routing-handoff-20261016` 僅治理，沒有啟動下表PLANNED研究；本表不授權計算。實際進度見[CURRENT_STATUS](CURRENT_STATUS.md)，當前入口為[INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)，原規劃保留[Roadmap TASK](../RESULTS/c1-roadmap-refresh-20261016/TASK.md)。共同要求沿用[SPEC](SPEC.md)，不另建Roadmap、Plan或治理鏈。
 
 ## 全專案總表
 

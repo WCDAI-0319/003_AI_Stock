@@ -1,0 +1,65 @@
+{
+  "receipt": {
+    "task_id": "governance-routing-handoff-20261016",
+    "subtask_id": "publication-boundary-review",
+    "packet_sha256": "97445ff13a9124171839564d5e596ce22ed93baf26a2ce5ed29114e9f28e7b62",
+    "agent_id": "/root/governance_review",
+    "native_tool": "collaboration.spawn_agent",
+    "status": "completed",
+    "report": "Two findings:\n\n- **P2 — tools/dispatch.py:259:** `native_work_started=completed` collapses startup into successful completion. A receipt with `status='running'`, or failure after native work began, reports `native_work_started=false`. Track observed startup separately and add coverage for running and failed-after-start receipts.\n- **P2 — tools/dispatch.py:248:** Integration compares the stored packet hash without recomputing it. Changing a prepared packet’s scopes or requested route while retaining its original hash still accepts the original receipt. Recompute the canonical packet digest, excluding `packet_sha256`, before correlating the receipt; test rejection of a mutated packet.\n\nReviewed only the seven authorized files and their scoped diff/status. No files changed or tests executed. Host authentication, actual model/effort, remote freshness, and OS scope enforcement remain unverified; the read boundary is an instruction contract."
+  },
+  "integration": {
+    "task_id": "governance-routing-handoff-20261016",
+    "subtask_id": "publication-boundary-review",
+    "agent_id": "/root/governance_review",
+    "native_tool": "collaboration.spawn_agent",
+    "native_work_started": true,
+    "completed": true,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "Two findings:\n\n- **P2 — tools/dispatch.py:259:** `native_work_started=completed` collapses startup into successful completion. A receipt with `status='running'`, or failure after native work began, reports `native_work_started=false`. Track observed startup separately and add coverage for running and failed-after-start receipts.\n- **P2 — tools/dispatch.py:248:** Integration compares the stored packet hash without recomputing it. Changing a prepared packet’s scopes or requested route while retaining its original hash still accepts the original receipt. Recompute the canonical packet digest, excluding `packet_sha256`, before correlating the receipt; test rejection of a mutated packet.\n\nReviewed only the seven authorized files and their scoped diff/status. No files changed or tests executed. Host authentication, actual model/effort, remote freshness, and OS scope enforcement remain unverified; the read boundary is an instruction contract.",
+    "integration_decision": "ACCEPTED_AFTER_PARENT_FIXES_AND_REGRESSION",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+  },
+  "spawn_request": {
+    "task_name": "governance_review",
+    "fork_turns": "none",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "spawn_response": {
+    "task_name": "/root/governance_review"
+  },
+  "return_observed_utc": "2026-10-16T15:15:35.487793+00:00",
+  "review_scope_sha256": {
+    "tools/dispatch.py": "e0e7297b35d3206ded83908d6ef4f4d246722f32bbf961fbc723cc63261a17c7",
+    "tests/test_handoff.py": "661d5034e71c00a087253bd139fdfb136a173d1405f4093f63d0da57f98dc630",
+    "CENTRAL/DISPATCH_CONTRACT.md": "94400ca0661701f23a06bb9f2da685139756ff5ef9ad5c830401e83d8641e980",
+    "CENTRAL/WORKSPACE_POLICY.md": "c7d9cebd0c0a9066ea013fa037f61932aeab1fd1427c564f399034c7870020f0",
+    "AGENTS.md": "85e453b11e095311624e9005b01d8af6bdbb41941dff34cfc012f8530db3aedd",
+    "SKILLS/execution-planner/SKILL.md": "8015636c098fd9af6d609370959ee6c6bd230fbf715c5211b7b6c84a8ba2fc88",
+    ".github/workflows/checks.yml": "10366f7751f212bb09d0abf0736f5a09f159f679c5c87fedc91ea1a721da168d"
+  },
+  "scope_unchanged_during_review": true,
+  "parent_findings": [
+    {
+      "finding": "P2 startup and completion conflated",
+      "decision": "ADOPT",
+      "validation": "ADOPTED: reproduced RED in 2 new tests, minimal fix, all11 handoff tests PASS in0.071s"
+    },
+    {
+      "finding": "P2 stale packet digest accepted",
+      "decision": "ADOPT",
+      "validation": "ADOPTED: reproduced RED in 2 new tests, minimal fix, all11 handoff tests PASS in0.071s"
+    }
+  ],
+  "helper_count": 1,
+  "helper_token": "UNKNOWN",
+  "root_token": "UNKNOWN",
+  "timing_note": "Return observation only; no exact launch timestamp or active CPU telemetry available",
+  "post_review_changes": [
+    "integrate_subtask rechecks packet digest excluding packet_sha256",
+    "native observed start preserved independently of completion; running/failed-after-start regression",
+    "No second reviewer; sole Writer checked actual two failures and fixes"
+  ]
+}
