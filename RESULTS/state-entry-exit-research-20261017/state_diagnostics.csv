@@ -1,0 +1,6 @@
+period,state,sessions,fraction,confirmed_sessions,reversal_within5_sessions
+historical,DOWN,539,0.24578203374373006,0,
+historical,MIXED,338,0.1541267669858641,0,
+historical,UNKNOWN,119,0.05426356589147287,0,
+historical,UP,1197,0.5458276333789329,1102,
+historical,TRANSITION_DIAGNOSTIC,284,,95,140.0

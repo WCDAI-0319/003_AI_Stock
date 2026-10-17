@@ -1,0 +1,22 @@
+{
+  "features": {
+    "historical": {
+      "offset": 0,
+      "decision_t1_signal_date": "2017-01-03",
+      "first_order_day": "2017-01-04",
+      "aligned": true
+    },
+    "2026": {
+      "offset": 2193,
+      "decision_t1_signal_date": "2025-12-31",
+      "first_order_day": "2026-01-02",
+      "aligned": true
+    }
+  },
+  "risk_flags": {
+    "base": "P3.Controller always emits risk_active=false; mixture rotation is not a hard-risk taxonomy",
+    "probe": "FRCS.Controller emits active=any(restore<1) over entire stock pool; propagated by wrapper; therefore99.09pct global bypass, not per-held-stock risk"
+  },
+  "validation_only": true,
+  "simulations": 0
+}

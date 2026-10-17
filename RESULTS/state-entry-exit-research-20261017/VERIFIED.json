@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "new_wallets": 20,
+  "reused_references": 22,
+  "simulations_in_verifier": 0,
+  "source_panels_loaded_once_per_new_period": [
+    "historical"
+  ],
+  "totals": {
+    "days": 43880,
+    "orders": 334258,
+    "fills": 236394
+  },
+  "kpi_rows": 42,
+  "analysis_files": {
+    "RESULTS/state-entry-exit-research-20261017/REPORT.md": "388063547134a6fcbe4d4ec4767f2bceb159a9446d1fcbc7f49536a75bcc2144",
+    "RESULTS/state-entry-exit-research-20261017/annual_comparison.csv": "966df34e18c2d25236167144914016fc2e7eb1a69856c19fd2474b7b401d2c49",
+    "RESULTS/state-entry-exit-research-20261017/cash_decomposition.csv": "fe440572b24db0246e6554b3fd8a7334e1bbe8ebcc9b8c16d4313efc1cc6e4e8",
+    "RESULTS/state-entry-exit-research-20261017/exit_chain.csv": "8263065fa4082df18c63b8e838201bf8f3dbf609096bca68ef2b8efc711593c2",
+    "RESULTS/state-entry-exit-research-20261017/kpi_comparison.csv": "bfef066eaa36fef2c0704d5ef45d71e3dc2ee148115b2b3584999bfb7e87f875",
+    "RESULTS/state-entry-exit-research-20261017/prefix_selection.csv": "6e8098fd5ac86cd5f9077446fd4ce118acc0a5931b2b66fe8a1f7c371ec07445",
+    "RESULTS/state-entry-exit-research-20261017/scene_matrix.csv": "5cd71d5648023012eeff8b1ee5c98e048c98ce1f42114f7303bfe5b20603d2e2",
+    "RESULTS/state-entry-exit-research-20261017/segment_returns.csv": "ad9ccefe294f1291e378ed680e3e7f15ccfeaa37aba98aa3ff4b96fb577cd01b",
+    "RESULTS/state-entry-exit-research-20261017/state_diagnostics.csv": "792c897c03e044924eb8c885a55295a454d03f80e3d11d01cef23c315339b16b",
+    "RESULTS/state-entry-exit-research-20261017/top_profit_stocks.csv": "b962bffb8a401591419dd5bb52668850b462c501f616f911892eebbb6ad7a296",
+    "tools/publish_state_research.py": "1618be18d7b142d29b086972e8ac4f3c4e16c701698879629675627646156dda",
+    "tools/report_state_research.py": "6ca02e50fa44b028051dfa4fff66104f58526fea6613efd811bcf2a38cb00797",
+    "tools/verify_state_research.py": "3f028b70b2a84adbe83f74bd109afe88910ba0997edcf0656dbf06602d4f580c",
+    "tests/test_state_entry_exit.py": "3dfefe135ec900550ddf570be3ce1de98a6053bb3eabcb8b2e837615abb2d6e9"
+  },
+  "checks": [
+    "fixed source identities",
+    "historical-only freeze and selection",
+    "per-order first-entry rule and15 actual tickets",
+    "independent corporate actions/positions/NAV",
+    "gross T+2 and preopen reservations without same-day sell credit",
+    "annual/cost/MDD/volatility/Sharpe/attribution",
+    "42 KPI and all annual comparison rows reconcile"
+  ],
+  "root_model": "UNKNOWN",
+  "root_effort": "UNKNOWN",
+  "tokens": "UNKNOWN",
+  "cost": "UNKNOWN",
+  "jev_calls": 0
+}

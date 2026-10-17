@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26220-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "shell": "PowerShell7",
+    "python_io_encoding": "utf-8",
+    "pycache": "DATA/local/pycache"
+  },
+  "tested_base_sha": "b8aa0d6f1d619b96d2a37330ae45198b6e395e5c",
+  "source_binding": "prepublication working tree hashes; source commit bound in same TASK after push",
+  "files": {
+    "CODE/run_state_entry_exit.py": "e6e9cbaaab9624ed4430512a3140662c67629c464483060830e32d7a051d18fa",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/state_entry_exit_20261017/study_state.py": "e099a54568d0d00665cce3ba03fcd0227eb05a31eafda27180ea23e0f435ef26",
+    "tests/test_state_entry_exit.py": "3dfefe135ec900550ddf570be3ce1de98a6053bb3eabcb8b2e837615abb2d6e9",
+    "tools/publish_state_research.py": "1618be18d7b142d29b086972e8ac4f3c4e16c701698879629675627646156dda",
+    "tools/report_state_research.py": "6ca02e50fa44b028051dfa4fff66104f58526fea6613efd811bcf2a38cb00797",
+    "tools/verify_state_research.py": "3f028b70b2a84adbe83f74bd109afe88910ba0997edcf0656dbf06602d4f580c"
+  },
+  "checks": [
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "158 tests PASS",
+      "seconds": 84.871,
+      "log": "DATA/local/outputs/state-entry-exit-research-20261017/unit_tests.log"
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_state_entry_exit.py",
+      "exit_code": 0,
+      "result": "6 new behavior tests PASS",
+      "red": "5 expected ModuleNotFoundError before implementation; indentation error then repaired"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726 source identities,17 frozen calculation files,4 frozen profiles PASS"
+    },
+    {
+      "command": "python tools/verify_state_research.py",
+      "exit_code": 0,
+      "result": "PASS:20new wallets,43,880days,334,258orders,236,394fills;42KPI and all annual rows reconcile",
+      "log": "DATA/local/outputs/state-entry-exit-research-20261017/account_verification.log"
+    }
+  ],
+  "cloud_difference": "Ubuntu GitHub-hosted Python3.12, requirements resolved there; no raw source panels or stock simulation in CI; local source-panel accounting distinct",
+  "actions_quota": "UNKNOWN",
+  "actions_change": false,
+  "model": "UNKNOWN",
+  "effort": "UNKNOWN",
+  "tokens": "UNKNOWN",
+  "llm_cache": "UNKNOWN",
+  "cost": "UNKNOWN"
+}

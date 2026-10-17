@@ -1,5 +1,7 @@
 # 目前主線
 
+state-entry-exit-research-20261017：研究完成、整體驗收待CI；20新歷史帳戶/43,880日帳獨立對帳PASS，五候選仍F0，最佳151.591241倍/35bps/8勝，2026只復用原單年診斷。M/I/MI均降低複利；X在probe全域risk旗標下未觸發，不能否定每股退出。原Writer持續完成檢查與source push；Champion／FREEZE未變。[報告](../RESULTS/state-entry-exit-research-20261017/REPORT.md)、[TASK](../RESULTS/state-entry-exit-research-20261017/TASK.md)。
+
 level-reference-consolidation-20261017 COMPLETE／原Writer停止；成果ec6052cefcd3aed9ba793d2f99c353ec0966f71b／exact-SHA CI38932130368 PASS。46受影響本機tests／package／一次119連結一致性PASS；原映射表／model／effort／自動權限未改，L級引用／版本快照／L6封印／完整配置復用已補。1位既有L1回收整合7位置，無新spawn／第二review／Jev API／研究；實際runtime/token及LLM cache／成本UNKNOWN。[本報告](../RESULTS/level-reference-consolidation-20261017/REPORT.md)、[本TASK](../RESULTS/level-reference-consolidation-20261017/TASK.md)。純敘事closure skip，停止Read。
 
 cost-aware-agent-routing-20261016 COMPLETE／原Writer停止；成果ef6b60c32ae235bd6bd4e91894d30a46fda027e0／exact-SHA CI38928567433 PASS。本機148測試／package／一次114連結一致性PASS；5自動＋1封印、主／子建議、priority與class分離、Planner OR／依賴／scope／復用已落實。1新Luna定位＋1既有Sol審查實際回收；observed runtime/token UNKNOWN；Jev API0、研究0。[本報告](../RESULTS/cost-aware-agent-routing-20261016/REPORT.md)、[本TASK](../RESULTS/cost-aware-agent-routing-20261016/TASK.md)。純敘事closure skip，停Read。

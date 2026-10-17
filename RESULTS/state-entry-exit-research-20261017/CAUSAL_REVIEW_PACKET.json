@@ -1,0 +1,104 @@
+{
+  "task_id": "state-entry-exit-research-20261017",
+  "subtask_id": "causal-boundary-review",
+  "role": "read_only_reviewer",
+  "work_class": "L3",
+  "objective": "Independently inspect new state planner and historical freeze boundary without running wallets",
+  "read_scopes": [
+    "CODE/state_entry_exit_20261017/state_execution.py",
+    "CODE/state_entry_exit_20261017/study_state.py",
+    "tests/test_state_entry_exit.py",
+    "RESULTS/state-entry-exit-research-20261017/DECLARATION.json"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "main_configuration_source": "accepted task L3 request baseline; effective UNKNOWN",
+  "deliverable": "Concrete correctness risks with source lines, especially prior-close timing, UNKNOWN, exit delay, unchanged funding,15 actual tickets and historical-only selection",
+  "completion_criteria": [
+    "Read only specified implementation/declaration/tests",
+    "Do not calculate wallets, read raw panels, modify files, call APIs or delegate",
+    "Report actual correctness findings or no material finding, distinguish assumptions"
+  ],
+  "decomposition_reason": "Independent prior-result synthesis while original Writer reads engine seams; avoids parent rereading full attribution reports; safely parallel same requested configuration",
+  "reuse": "Reuse completed /root/state_evidence_review with same requestedSolHigh; independent engine review context",
+  "expected_wall_seconds": 180,
+  "expected_tokens": "UNKNOWN",
+  "scope_sha256": {
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/state_entry_exit_20261017/study_state.py": "e099a54568d0d00665cce3ba03fcd0227eb05a31eafda27180ea23e0f435ef26",
+    "tests/test_state_entry_exit.py": "5829c57ab74a8c1c2b3cfd9ae1db965a9125881e399a8cbf0ac05478107202a7",
+    "RESULTS/state-entry-exit-research-20261017/DECLARATION.json": "74c3f7fbf5855195098116105f1b766b1cb23a7c6b754fcc68ec8b3a29ef7e3b"
+  },
+  "existing_agent": {
+    "agent_id": "/root/state_evidence_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    }
+  },
+  "route": {
+    "kind": "research",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": "Historical evidence and finite mechanism design, no architecture change",
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L3",
+    "eligible_profiles": [
+      "SOL_HIGH"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Existing-framework causal/accounting research coordination",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "state-entry-exit-research-20261017",
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "runtime_plan_digest": "b8492ada7b24098b330c74691f52c56d1123d6dc4a6eac3838359eceeffc5f26",
+    "configuration_source": "accepted_snapshot",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": false
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "b46e79f2b5d7572348f73831bb45de8e40dc4fff8017f83d3840dda73f0a141f"
+}

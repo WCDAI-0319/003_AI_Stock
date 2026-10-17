@@ -26,9 +26,9 @@ accepted_publication_commit: 6f9cb3fb6dbaf487a79a0b8e3b5aec49695b65be
 accepted_at: 2026-10-17T16:55:20.795432+08:00
 native_receipt_turn_id: 01a14910-8775-7ef2-8361-a9d4c513b133
 completion_sha: NONE
-research_status: ACCEPTED_NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
+research_status: COMPLETE_NO_NEW_RULE_ADOPTED
+local_validation: PASS_158_TESTS_PACKAGE_ACCOUNTING
+cloud_ci: PENDING_SOURCE_PUSH_QUOTA_UNKNOWN
 
 ## 發布回執與待受理邊界
 

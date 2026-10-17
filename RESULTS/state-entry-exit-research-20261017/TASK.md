@@ -30,3 +30,57 @@ observed_main_effort: UNKNOWN
 逐階段保存本TASK與結果：復用／缺口→固定歷史單因素→有限交互→歷史選擇封存→2026獨立診斷→必要驗證／source push／CI。報告逐candidate的年度／複利／CAGR／MDD／成交率／現金／換手／成本與採納理由，原始日帳與執行輸出可重現；成本標明單邊／來回含稅口徑。估計成本／token與observed root/helper配置未知分列，無省X%宣稱。
 
 Actions依發布前補充：辨明實際錯誤類型，額度無可得資料記UNKNOWN；本地失敗照常修正，保存命令／環境／退出碼／結果／SHA。本地／研究完成與雲端CI分列，未跑不報PASS／整體完成。不加skip-ci、不停workflow／改required checks／加runner／加購／循環rerun；受阻仍保存有效研究，恢復後僅補最後SHA必要CI。共用治理不改，本輪後不自開新研究。
+
+## Historical design fixed before new simulation
+
+Pinned DECLARATION: M/I/MI conditional first-entry pricing and X one-session target-removal confirmation;20 historical singles, at most5 evidence-gated entry+X interactions; F0/F1/0050 reused. Prior-close adjusted coordinates only, UNKNOWN original. Exit reason taxonomy absent, so no rank/profit claim. Prefix/segment diagnostics retain original continuous wallets.2026 unopened by new calculator until historical freeze. One readonly helper completed and pinned source hashes unchanged; requestedSolHigh, observedUNKNOWN.
+
+historical P3 M: 105.694262264x, receipt0aa4b34fb97a01bafe7f354a, new complete account saved.
+
+historical P3 I: 95.147852567x, receiptc3a29f413c584011b74f3968, new complete account saved.
+
+historical P3 MI: 107.681659562x, receipt29bbeacb3787b52fd9900eaf, new complete account saved.
+
+historical P3 X: 113.168309785x, receipt539eb2161cb8949459667908, new complete account saved.
+
+historical CAPITAL_quota6 M: 114.332141461x, receiptc7ee6103c27666f244e9365d, new complete account saved.
+
+historical CAPITAL_quota6 I: 104.514686025x, receiptb7df77b2d218a2fd7f18f389, new complete account saved.
+
+historical CAPITAL_quota6 MI: 115.679970554x, receipt682dd44a43cb9a6dd8c3924c, new complete account saved.
+
+historical CAPITAL_quota6 X: 131.729608336x, receiptc9d89f3452129c934c831bec, new complete account saved.
+
+historical RISK_probe M: 125.261773912x, receipt00a90b79009f96a3e4f0bf8d, new complete account saved.
+
+historical RISK_probe I: 119.608575613x, receiptbf4f7689d8f36b31099fb763, new complete account saved.
+
+historical RISK_probe MI: 125.865285792x, receipt11461c9556a92850eba9e838, new complete account saved.
+
+historical RISK_probe X: 140.660594690x, receipta1d29c22569723fb70aff5ee, new complete account saved.
+
+historical risk_quota6 M: 132.333595492x, receipt6c71cc0ed74efc4c2322b33a, new complete account saved.
+
+historical risk_quota6 I: 126.501613634x, receiptad1db4e20003898ae0e946f5, new complete account saved.
+
+historical risk_quota6 MI: 134.162748248x, receipt6ebf43070f2edf7181ea30db, new complete account saved.
+
+historical risk_quota6 X: 151.591241161x, receiptd5c90ea7ce9c6f60c37fe9ac, new complete account saved.
+
+historical risk_quota6_original M: 127.185739081x, receipt5ef802ac04f5007d93951d6a, new complete account saved.
+
+historical risk_quota6_original I: 121.610964696x, receipted3585b3c6da65a1361ceb9e, new complete account saved.
+
+historical risk_quota6_original MI: 127.044101759x, receipt27b3758850bbda3297b6707c, new complete account saved.
+
+historical risk_quota6_original X: 141.551413715x, receipt634ab7ee242787a19a86ce1d, new complete account saved.
+
+## Research complete; validation/publication checkpoint
+
+20 new historical wallets /43,880day rows /334,258orders /236,394fills independently reconciled PASS. All five selectF0 by predefined score; historical freeze saved before any2026 stage. Gated interactions0 because entry factors fail F0.2026 selected F0 reused5; no new2026 calculation or selection. Best151.591241x35bps remains8/9,2025fails;2026+50.2106pct vs0050+76.2916pct. Xglobal probe bypass99.09pct days causes0 activation, no proof position-specific exit fails.
+
+Helper reused for readonly causal review; no confirmed material defect; original4hashes unchanged at review. Root checked P3/probe risk flag semantics and feature offset/date mapping (SEAM_VERIFICATION); added synthetic nonzero-offset plus imported risk diagnostic test after review. Six new behavior tests PASS; full existing suite RUNNING, packagePASS. Published only new20wallets,120.5MB; references22 retain original location, no duplicate baseline/calculation. Actions quotaUNKNOWN; recent source CI runs successful but no quota inference. Pending full tests, source push/exact-SHA cloudCI and final original-writer closure. No governance/workflow/Champion changes.
+
+Full synthetic/unit/receipt suite PASS:158tests,84.871s,exit0; no completed strategy replay. Package PASS:726copied sources/17frozen calculations; reference checks retained. Independent final analysis/account verification running; only verifier/report code adjusted after full suite, no calculation code/test changes. Next source commit+push and exact-SHA cloud CI.
+
+Final independent accounting/analysis PASS exit0;42KPI and annual rows reconciled. LOCAL_VALIDATION preserves exact commands/environment and working-tree file hashes, to be bound to source SHA after commit. Source publication contains new scoped code/results only; no skip-ci flags or workflow edits. CloudCI pending; quotaUNKNOWN.

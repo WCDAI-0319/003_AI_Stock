@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| 狀態×入場品質×目標移除退出 | 20新歷史wallet；M/I/MI複利均降，X兩基礎候選降、probe未觸發；五候選保留F0，2026復用已曝光診斷；驗證/CI見TASK | [報告](state-entry-exit-research-20261017/REPORT.md)、[TASK](state-entry-exit-research-20261017/TASK.md) |
 | L級單一引用／接受快照與低重讀 | COMPLETE／停止；source ec6052ce／CI38932130368 PASS；46受影響測試，無新研究 | [報告](level-reference-consolidation-20261017/REPORT.md)、[TASK](level-reference-consolidation-20261017/TASK.md) |
 | 成本導向唯一配置／Planner OR | COMPLETE／停止；source ef6b60c／CI38928567433 PASS，148測試、2原生scope整合；未跑策略 | [報告](cost-aware-agent-routing-20261016/REPORT.md)、[TASK](cost-aware-agent-routing-20261016/TASK.md) |
 | 治理接手／發布保護／原生派工 | COMPLETE／停止；source0bb3b67／CI38922814709 PASS；137測試、唯一原生審查整合，策略未重跑 | [報告](governance-routing-handoff-20261016/REPORT.md)、[TASK](governance-routing-handoff-20261016/TASK.md) |

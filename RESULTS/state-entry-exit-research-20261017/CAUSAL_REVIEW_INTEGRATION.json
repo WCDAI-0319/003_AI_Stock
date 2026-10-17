@@ -1,0 +1,14 @@
+{
+  "task_id": "state-entry-exit-research-20261017",
+  "subtask_id": "causal-boundary-review",
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "No confirmed material finding in four-file review. Prior-close timing, UNKNOWN original price, one-session target-removal delay, unchanged preopen funding and15 tickets, historical-only selection/freeze verified by source review. Shared coverage filter affects both single factors. Parent must verify imported risk_active semantics and nonzero feature offset; existing tests did not cover integrated flag or offset. No data/wallet execution or edits.",
+  "integration_decision": "ACCEPTED_WITH_PARENT_SEAM_VERIFICATION",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "scope_hashes_unchanged": true
+}

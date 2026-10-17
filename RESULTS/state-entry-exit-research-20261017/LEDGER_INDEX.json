@@ -1,0 +1,122 @@
+[
+  {
+    "id": "0aa4b34fb97a01bafe7f354a",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/0aa4b34fb97a01bafe7f354a",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/0aa4b34fb97a01bafe7f354a",
+    "receipt_sha256": "2acc9d26d73c6b1279f0d95626e7a53616329ecb651f17a47ab15066b40bcc55"
+  },
+  {
+    "id": "c3a29f413c584011b74f3968",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/c3a29f413c584011b74f3968",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/c3a29f413c584011b74f3968",
+    "receipt_sha256": "132e6961101311cf7dc783ef1bcf2ff4f92f7bae624e8b572515dfa320124119"
+  },
+  {
+    "id": "29bbeacb3787b52fd9900eaf",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/29bbeacb3787b52fd9900eaf",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/29bbeacb3787b52fd9900eaf",
+    "receipt_sha256": "87997b611d4d77b6734d87c11327b779a850cdbdcd78c3d66679fd129b912a94"
+  },
+  {
+    "id": "539eb2161cb8949459667908",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/539eb2161cb8949459667908",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/539eb2161cb8949459667908",
+    "receipt_sha256": "f9f2e492adb9f9b1d070ea542cbe0712d339aad97366d49da66c873dfa7493f7"
+  },
+  {
+    "id": "c7ee6103c27666f244e9365d",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/c7ee6103c27666f244e9365d",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/c7ee6103c27666f244e9365d",
+    "receipt_sha256": "e1e4dd14de4aa424271088a265d704f6d4a4c9a1c8cfa0c0567c7590feee205b"
+  },
+  {
+    "id": "b7df77b2d218a2fd7f18f389",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/b7df77b2d218a2fd7f18f389",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/b7df77b2d218a2fd7f18f389",
+    "receipt_sha256": "fb9275b41c98869786d9c5628b31a1598ebee099524f8a2d9731c0fdd950c03c"
+  },
+  {
+    "id": "682dd44a43cb9a6dd8c3924c",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/682dd44a43cb9a6dd8c3924c",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/682dd44a43cb9a6dd8c3924c",
+    "receipt_sha256": "fb6162db34db6b23a03c0011146764b5ca7446047cea029986d452fa42d323f1"
+  },
+  {
+    "id": "c9d89f3452129c934c831bec",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/c9d89f3452129c934c831bec",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/c9d89f3452129c934c831bec",
+    "receipt_sha256": "d15c2fa696b106b69af7a4339b98b7eacfcef6fde011439ffc69dd3b20a8526b"
+  },
+  {
+    "id": "00a90b79009f96a3e4f0bf8d",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/00a90b79009f96a3e4f0bf8d",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/00a90b79009f96a3e4f0bf8d",
+    "receipt_sha256": "0628ad85fde4fa0bcb14b503aa5f99d561c5e4fae171ba6b66c18611aa0edbe9"
+  },
+  {
+    "id": "bf4f7689d8f36b31099fb763",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/bf4f7689d8f36b31099fb763",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/bf4f7689d8f36b31099fb763",
+    "receipt_sha256": "b433b561fc658707fed3c2d5b028b70b80b19a281bf28c7910d5721b17875273"
+  },
+  {
+    "id": "11461c9556a92850eba9e838",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/11461c9556a92850eba9e838",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/11461c9556a92850eba9e838",
+    "receipt_sha256": "403df6a0cfc94643f828b0fa6ff5fd8f3122585d1451a2f464e3beaeb74773a7"
+  },
+  {
+    "id": "a1d29c22569723fb70aff5ee",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/a1d29c22569723fb70aff5ee",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/a1d29c22569723fb70aff5ee",
+    "receipt_sha256": "3f42d4ab6a65a182c1550a250f3f8f9af38a248cf87d1d64aaca58d2cb65302b"
+  },
+  {
+    "id": "6c71cc0ed74efc4c2322b33a",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/6c71cc0ed74efc4c2322b33a",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/6c71cc0ed74efc4c2322b33a",
+    "receipt_sha256": "8ce36933a2bdeb4ff66b5bea3e0efe3b77481c554a9bd68c0cec4d25b3f64c49"
+  },
+  {
+    "id": "ad1db4e20003898ae0e946f5",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/ad1db4e20003898ae0e946f5",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/ad1db4e20003898ae0e946f5",
+    "receipt_sha256": "c38b088a249351d743b272582a07703bee1cbac338610685af56388bec6a1cd1"
+  },
+  {
+    "id": "6ebf43070f2edf7181ea30db",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/6ebf43070f2edf7181ea30db",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/6ebf43070f2edf7181ea30db",
+    "receipt_sha256": "cb38d8cf1560cbce3aca79082f6c8e94b0025f8f10836111b5fa4b3b078579c3"
+  },
+  {
+    "id": "d5c90ea7ce9c6f60c37fe9ac",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/d5c90ea7ce9c6f60c37fe9ac",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/d5c90ea7ce9c6f60c37fe9ac",
+    "receipt_sha256": "37f435a2e48cec81b1ab48d149a4c73d2290c43bad60f19b8bd96f2454567344"
+  },
+  {
+    "id": "5ef802ac04f5007d93951d6a",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/5ef802ac04f5007d93951d6a",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/5ef802ac04f5007d93951d6a",
+    "receipt_sha256": "9208457a927a4d44602f3dc0c63847d9abe5474aef10e10a0d1ffb1ed00bc628"
+  },
+  {
+    "id": "ed3585b3c6da65a1361ceb9e",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/ed3585b3c6da65a1361ceb9e",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/ed3585b3c6da65a1361ceb9e",
+    "receipt_sha256": "fc816d73dd7e12dc5214f8acff4b1f72e9402e444f29cd66c96abd4ff4f15e05"
+  },
+  {
+    "id": "27b3758850bbda3297b6707c",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/27b3758850bbda3297b6707c",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/27b3758850bbda3297b6707c",
+    "receipt_sha256": "3e00edf070f99513c2ee1d4170559e63eab12acbcf3036f3965b22fe89f26c49"
+  },
+  {
+    "id": "634ab7ee242787a19a86ce1d",
+    "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/634ab7ee242787a19a86ce1d",
+    "source_folder": "DATA/local/outputs/state-entry-exit-research-20261017/634ab7ee242787a19a86ce1d",
+    "receipt_sha256": "d7e4a0471dc5befe15b82dd6be1f56359c1b8b8cd3f4abb75e75f585ca3cef5e"
+  }
+]

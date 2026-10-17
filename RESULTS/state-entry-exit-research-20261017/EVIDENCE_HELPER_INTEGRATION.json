@@ -1,0 +1,14 @@
+{
+  "task_id": "state-entry-exit-research-20261017",
+  "subtask_id": "prior-evidence-hypothesis-review",
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.spawn_agent",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Read-only five-file review complete. F1 lowers idle cash but all historical compound returns fall12.71-28.36%; repricing and subsequent account paths differ. Prior20D relative buckets reusable; UNKNOWN original. Propose fixed two-observation market confirmation; M/I/AND conditional first-entry1.00 vs original0.99, and one-day favorable-state non-risk exit confirmation. Exclude rerunning F0/F1/IDEAL/shadow grids; H2 recovery sparse. Root adopts M/I/MI and bounded target-removal exit X; engine has no reliable rank/profit exit taxonomy. No2026 used for selection. Sources and hashes in pinned SPEC.",
+  "integration_decision": "ACCEPTED_WITH_ENGINE_SCOPE_RESTRICTION",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "scope_hashes_unchanged": true
+}

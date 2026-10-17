@@ -1,0 +1,43 @@
+{
+  "task_id": "state-entry-exit-research-20261017",
+  "subtask_id": "prior-evidence-hypothesis-review",
+  "role": "read_only_reviewer",
+  "work_class": "L3",
+  "objective": "Identify exact reusable evidence and untested causal mechanisms for state x entry quality x exit; historical2017-2025 only",
+  "read_scopes": [
+    "RESULTS/c1-buy-fill-wallet-20261016/REPORT.md",
+    "RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md",
+    "RESULTS/c1-buy-fill-wallet-20261016/path_pair_summary.csv",
+    "RESULTS/c1-buy-fill-wallet-20261016/next_decision.csv",
+    "CENTRAL/ROADMAP.md"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "main_configuration_source": "accepted task L3 request baseline; effective UNKNOWN",
+  "deliverable": "Compact evidence map with source path/line,3 to5 falsifiable bounded hypotheses, and prior-tested exclusions; no2026 parameter selection",
+  "completion_criteria": [
+    "Read only5 specified files, use historical sections/rows for hypothesis formation",
+    "Do not calculate wallets/read raw panels/modify files/call APIs",
+    "Distinguish free IDEAL price fiction from attainable fill improvement",
+    "Explain single-factor vs small interactions and recommended nonredundant exit probe"
+  ],
+  "decomposition_reason": "Independent prior-result synthesis while original Writer reads engine seams; avoids parent rereading full attribution reports; safely parallel same requested configuration",
+  "reuse": "list_agents observed only/root; no existing suitable helper callable in current session",
+  "expected_wall_seconds": 180,
+  "expected_tokens": "UNKNOWN",
+  "scope_sha256": {
+    "RESULTS/c1-buy-fill-wallet-20261016/REPORT.md": "9bc17f5b63aa26d48d9c25b4300b61e360a098bc23577c406f3447e0e69d5828",
+    "RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md": "c221e91c4f48de8ae893586c8f2aa93268f835c4ac70ab2b1a940f7c40ca73ce",
+    "RESULTS/c1-buy-fill-wallet-20261016/path_pair_summary.csv": "309da1601972e6882ce9098acdcd6f7f79ee2bb64a7defe7efb98f34f0e6fe5d",
+    "RESULTS/c1-buy-fill-wallet-20261016/next_decision.csv": "ddd6fb5f4caca35484ca1d0ded34a110d1f75d93878e039650b368f14664fd7a",
+    "CENTRAL/ROADMAP.md": "5a18c1388969649ce30ff42bb107d781f0103aabd44d1d364e2fd560a161e184"
+  }
+}
