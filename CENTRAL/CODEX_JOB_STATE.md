@@ -5,7 +5,7 @@ input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 3c715c29b1cec26eec20b9f2ee2fdc7597df363d
 dispatch_base_main: ab131570d58fa09fc9993d73b34e2279557cd93c
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 executor: 原C_AIStock_1 Codex；唯一正式Writer
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
@@ -25,10 +25,10 @@ accepted_publication_state_blob_sha: 1bc14f7e8cf3ab573039a9f498c771a593d2fe1c
 accepted_publication_commit: 6f9cb3fb6dbaf487a79a0b8e3b5aec49695b65be
 accepted_at: 2026-10-17T16:55:20.795432+08:00
 native_receipt_turn_id: 01a14910-8775-7ef2-8361-a9d4c513b133
-completion_sha: NONE
+completion_sha: 52b9486b8a024bbf75fd84fa82601648155a9970
 research_status: COMPLETE_NO_NEW_RULE_ADOPTED
 local_validation: PASS_158_TESTS_PACKAGE_ACCOUNTING
-cloud_ci: PENDING_SOURCE_PUSH_QUOTA_UNKNOWN
+cloud_ci: PASS_39020644098_SOURCE_52b9486
 
 ## 發布回執與待受理邊界
 
@@ -45,3 +45,13 @@ level-reference-consolidation-20261017已COMPLETE且原Writer已停止。原INPU
 ## 原Writer實際受理（以此及header為當前狀態）
 
 已核固定／最新遠端來源、前案終止、原C_AIStock_1身份／本派工native turn、乾淨工作目錄與同task未受理，原Writer正式接續一次；沒有另開Writer或重送。本輪先push此回執再研究，未成功push前不稱遠端已同步。細節與後續checkpoint留本TASK；原INPUT固定，Actions按原補充，不新增治理。
+
+## 本任務完成與原Writer停止
+
+writer_stopped: true
+completed_at_utc: 2026-10-17T09:24:22.591517+00:00
+source_sha: 52b9486b8a024bbf75fd84fa82601648155a9970
+local:158tests/package/43,880day-account/42KPI PASS
+cloud: exact-source-SHA CI39020644098 verify PASS
+
+20新歷史完整帳戶，22精確引用未重跑；M/I/MI均未改善各自F0複利，X兩基礎候選降、probe因全域risk旗標未啟動。五候選保留F0，最佳risk_quota6為151.591241倍/35bps/8勝，2025未勝0050；2026單年診斷復用、無反選。實作研究/本地/雲端均完成，原Writer已停止，未自啟下一輪。成本額度UNKNOWN，無Actions阻擋或繞過。詳見本TASK/REPORT/VERIFIED/LOCAL_VALIDATION；純敘事closure自然paths-ignore，沒有skip flag或closure自身CI聲稱。

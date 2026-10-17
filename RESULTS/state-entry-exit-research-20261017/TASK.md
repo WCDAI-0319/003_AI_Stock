@@ -1,8 +1,8 @@
 # state-entry-exit-research-20261017
 
-status: RUNNING
-writer_stopped: false
-completion_sha: NONE
+status: COMPLETE
+writer_stopped: true
+completion_sha: 52b9486b8a024bbf75fd84fa82601648155a9970
 accepted_input_blob_sha: 3c715c29b1cec26eec20b9f2ee2fdc7597df363d
 accepted_publication_state_blob_sha: 1bc14f7e8cf3ab573039a9f498c771a593d2fe1c
 accepted_at: 2026-10-17T16:55:20.795432+08:00
@@ -84,3 +84,20 @@ Helper reused for readonly causal review; no confirmed material defect; original
 Full synthetic/unit/receipt suite PASS:158tests,84.871s,exit0; no completed strategy replay. Package PASS:726copied sources/17frozen calculations; reference checks retained. Independent final analysis/account verification running; only verifier/report code adjusted after full suite, no calculation code/test changes. Next source commit+push and exact-SHA cloud CI.
 
 Final independent accounting/analysis PASS exit0;42KPI and annual rows reconciled. LOCAL_VALIDATION preserves exact commands/environment and working-tree file hashes, to be bound to source SHA after commit. Source publication contains new scoped code/results only; no skip-ci flags or workflow edits. CloudCI pending; quotaUNKNOWN.
+
+## Final source, cloud CI and writer closure
+
+completed_at_utc: 2026-10-17T09:24:22.591517+00:00
+source_sha: 52b9486b8a024bbf75fd84fa82601648155a9970
+source_push: VERIFIED_REMOTE_MAIN
+cloud_ci: PASS
+cloud_run_id: 39020644098
+cloud_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39020644098
+cloud_check: verify PASS; dependency install, full synthetic/unit/receipt tests and package all success
+research_status: COMPLETE_NO_NEW_RULE_ADOPTED
+local_validation: PASS_158_TESTS_PACKAGE_43880_ACCOUNT_DAYS_42_KPI
+writer_stopped: true
+
+LOCAL_VALIDATION working-tree hashes independently match the committed source files at this exact SHA; commands/environment/exit0 receipts bind this source. Cloud UbuntuPython3.12 runs existing tests/package, local source-panel accounting is separate. All required source CI complete; no quota/billing/storage failure observed, available allowance remainsUNKNOWN, no purchases/workflow/runner/skip-ci/rerun changes.
+
+Closure modifies only existing ignored TASK/STATE/CURRENT_STATUS/RESEARCH_INDEX narrative, plain commit message; no skip flag, no claim that closure itself has CI PASS. Validated calculation/report bytes and all research receipts remain source52b9486b. Original Writer stops after closure publication, no next research/dispatch. One readonly helper reused2scopes and completed; requestedSolHigh/observedUNKNOWN.2026 remains exposed diagnostic and original F0 results, no newwinner or Champion/FREEZE.

@@ -1,6 +1,6 @@
 # 目前主線
 
-state-entry-exit-research-20261017：研究完成、整體驗收待CI；20新歷史帳戶/43,880日帳獨立對帳PASS，五候選仍F0，最佳151.591241倍/35bps/8勝，2026只復用原單年診斷。M/I/MI均降低複利；X在probe全域risk旗標下未觸發，不能否定每股退出。原Writer持續完成檢查與source push；Champion／FREEZE未變。[報告](../RESULTS/state-entry-exit-research-20261017/REPORT.md)、[TASK](../RESULTS/state-entry-exit-research-20261017/TASK.md)。
+state-entry-exit-research-20261017 COMPLETE／原Writer停止；source52b9486／exact-SHA CI39020644098 PASS；158本機測試/package PASS。20新歷史帳戶/43,880日帳獨立對帳PASS，五候選仍F0，最佳151.591241倍/35bps/8勝，2026只復用原單年診斷。M/I/MI均降低複利；X在probe全域risk旗標下未觸發，不能否定每股退出。研究/本地/雲端驗收均完成；Champion／FREEZE未變，未啟下一輪。[報告](../RESULTS/state-entry-exit-research-20261017/REPORT.md)、[TASK](../RESULTS/state-entry-exit-research-20261017/TASK.md)。
 
 level-reference-consolidation-20261017 COMPLETE／原Writer停止；成果ec6052cefcd3aed9ba793d2f99c353ec0966f71b／exact-SHA CI38932130368 PASS。46受影響本機tests／package／一次119連結一致性PASS；原映射表／model／effort／自動權限未改，L級引用／版本快照／L6封印／完整配置復用已補。1位既有L1回收整合7位置，無新spawn／第二review／Jev API／研究；實際runtime/token及LLM cache／成本UNKNOWN。[本報告](../RESULTS/level-reference-consolidation-20261017/REPORT.md)、[本TASK](../RESULTS/level-reference-consolidation-20261017/TASK.md)。純敘事closure skip，停止Read。
 
