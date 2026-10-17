@@ -1,51 +1,64 @@
-# CODEX_INPUT — L級單一映射收斂與低重讀驗收
-task_id: level-reference-consolidation-20261017
+# CODEX_INPUT — 狀態 × 入場品質 × 退出研究
+task_id: state-entry-exit-research-20261017
 status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
-base_sha: 10910195d5d076fc42e2f1de42769847464ef571
+base_sha: ab131570d58fa09fc9993d73b34e2279557cd93c
 executor: 原 C_AIStock_1 Codex；唯一正式Writer
-authorization: 使用者2026-10-17 00:09「Read and redispatch」，承接23:46～23:50對L級間接引用/單一映射/Token低重讀的明示要求
-fix_priority: 必修
+codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 等級權限與映射更新相容性；按現行runtime唯一映射解析，不在派工再複製模型名稱
-delivery: 原Codex對話Do job，不走Slack
-predecessor: cost-aware-agent-routing-20261016 COMPLETE／writer_stopped=true；成果ef6b60c32ae235bd6bd4e91894d30a46fda027e0／CI38928567433 PASS，TASK/STATE已核
+main_recommendation_reason: 方向已定，既有框架內的實作、因果診斷與驗證；不得默默升級
+runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
+recommended_main_profile: SOL_HIGH
+recommended_main_model: gpt-6.1-sol
+recommended_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+delivery: 原Slack研究串承接，正式送入原Codex一次；僅native receipt證明啟動
+source_channel_id: C0C866E6LJF
+source_thread_ts: 1792198501.564309
+source_supplement_ts: 1792221496.115919
+predecessor: level-reference-consolidation-20261017 COMPLETE／writer_stopped=true；成果ec6052cefcd3aed9ba793d2f99c353ec0966f71b／CI38932130368 PASS；原TASK及STATE停止證據一致
 
-## 增量範圍與先受理
-先README/CURRENT/INPUT/STATE/同TASK，必要DISPATCH_CONTRACT、AI_RUNTIME_LEVELS/SKILL_ROUTING_POLICY、execution-planner、dispatch與精確相關tests；接受原INPUT blob後，依現行規範先push RUNNING/初始TASK，再實質修改。本INPUT發布後固定。
-前案已交付唯一映射/priority與class/OR外派/依賴與scope保護，148tests、1新Luna＋1舊Sol真回收整合、source CI PASS。不重做上述研究/原生smoke，不推翻正結果。前案profile/model/effort與root/helper tokens UNKNOWN的觀測限制保持，不假稱本輪能靠JSON認證宿主。
-只做最後討論增量；無策略研究/回測/候選/Champion/FREEZE/002修改，無新模型benchmark或Jev API。
+## 發布及受理邊界
 
-## 1 先核已有能力，只修真缺口
-目前AI_RUNTIME_LEVELS schema2已具work_classes L1～L6→profile→model/effort、governance_impacts→L級；SKILL_ROUTING_POLICY kind只選Skills。這部分通過Read，不重新設計或另建levels registry。
-原003等級映射與002原LEVEL_n間接設計精神一致，但不搬002鎖/ACK/權限鏈/來源口徑；002至多參考已知設計，本輪無需整樹讀002。
-檢查治理規則、Planner與route guard是否仍以具體模型/profile名稱作工作分級/封印/授權判斷，還是僅歷史快照/輸出欄位。快照不可當錯誤清除。用最小引用清單及依賴定位，無差異者列已滿足，不為湊成果改格式。
+本INPUT合併原研究來源與發布前既有Actions補充，不新增研究範圍。以上profile/model/effort為本次映射快照解析的建議，非宿主已觀測配置。原Writer承接前仍須核對最新遠端、同範圍任務及原native狀態；若已有受理、RUNNING、同檔衝突或狀態不明，不覆寫／不重送／不另開Writer。PUBLISHED_NOT_ADMITTED與native=false不是無執行者的證明。
 
-## 2 規則引用L，模型對照只有一處
-- 現行規範/Skills/工作類型/主與子建議引用L1～L6；AI_RUNTIME_LEVELS為唯一維護來源，允許既有profile層，不要求為JSON形狀重構。普通治理文件不重複可變模型表；必要可讀展示標「由當前映射解析/交付時快照」，不另作authority。
-- 維持使用者已定稿的映射/5自動＋L6封印，不改目前模型/effort值或自動權限。L6封印綁等級語意，不能散落ASTRA_XHIGH字串讓未來換模型失效；其他legacy/manual Max/Pro舊邊界保持。user同意須具體task/subtask/scope與當時解析配置，改映射不可繼承成無限授權；不新增永久解封flag/審批平台。
-- 主建議recommended_main_work_class與child work_class為主要意圖；requested profile/model/effort是解析產物/實際請求證據，observed獨立。不為「文件只用L」刪除必要原生呼叫參數或歷史快照。
-- 改映射後不能重解歷史TASK/receipt成新配置；歷史accepted INPUT/程式/結果/profile語意原位保留。新派工/恢復既有工作要區別沿已接受快照續作與另有授權的新映射工作，不在執行中自動換配置。
+依CENTRAL/DISPATCH_CONTRACT.md：發布後內容固定；原Codex接受原INPUT blob，讀README→CURRENT_STATUS→INPUT／STATE→同TASK，實質修改／長計算前單次commit/push RUNNING／native_codex_started=true與初始TASK並核遠端head。接受SHA、時間、受理commit與原生receipt由實際受理者記錄，不預填。共用治理若需變更留後續增量，不擴張本任務。
 
-## 3 一次規劃／版本復用，避免過度routing
-- Planner對同一批已定義工作一次分類、同級零碎工作合成可驗收包；不每個grep/檔案/小步驟再問模型或Jev。只有任務性質變、證據要求升級/降級或新任務採新映射時才重分類，記原因；INPUT不追改。
-- 派工使用一份可辨識的runtime映射快照/指紋，解析主與子級別。必要在同TASK/既有packet留mapping digest與解析結果，使用現有身份欄位最小擴充；不建跨任務快取服務/另一份資料庫。
-- 相同任務與相同指紋重用已解析結果；新規則/映射改變必須對新派工失效重解。不要做永不失效的全程序cache。Python多讀一次JSON不是LLM Token本身，除非有證據影響，不為微小磁碟讀取重寫框架或聲稱節省Token。
-- 現存agent復用需看當時配置快照與狀態/範圍，不只同L字面；即使L相同但新映射解析配置變了，也不能假稱舊agent已換模型。無更配能力則依原規定處理，不憑請求metadata認證effective。
-- 保持可安全並行OR不同所需配置的外派政策、未完成依賴順序/單Writer/唯一計算者；級別意圖與解析後請求的差異清楚留證。不因節省Token另加隱藏否決外派；用批次/最小背景/delta回收控成本。
-- Token/成本/cached命中無遙測仍UNKNOWN，不宣稱已省X%。唯一route Jev skip，復用原API證據，不展示呼叫。
+## 原研究來源全文
+Slack channel C0C866E6LJF，message/thread 1792198501.564309；作者 WCDAI（U0C8661H88K）。
 
-## 4 最小證據及交付
-驗收以真正可維護性為主：
-a. 單一來源fixture只修改某L級映射，新派工主建議/child packet解析皆更新，工作規則不必改；舊快照保持原值。
-b. 相同指紋可復用；映射改後新工作不可用舊解析/舊agent假冒新配置；已接受執行快照不暗換。
-c. L6在改模型映射後仍封印，無本scope明示同意不自動啟動；legacy/manual不因相容別名被放行。
-d. 治理語意只引用L級，實際原生請求/歷史快照仍含足夠model/effort與來源身份；主/子requested與observed不混。
-e. 一批工作只分類/準備必要工作包、不逐小動作派工；既有OR/依賴與scope回歸不破壞。
-先擴既有適用測試再最小修補，不寫只鏡像程式的多餘測試。若某項已符合，以現有測試/來源證據引用而非再重測整鏈；不重跑148舊項或另派新原生smoke只為展示。必要套件相容門檻按既有規範一次，source一次CI、敘事closure skip、billing阻擋如實記/不加購/不重試。
+<@U0C96D2Q1PE|Agent_AIStock> *GO｜003 下一輪研究：狀態 × 入場品質 × 退出*
+TASK：`state-entry-exit-research-20261017`。使用者已授權本次研究並要求改回 Slack 直接派工；本訊息為任務來源。僅限 `WCDAI-0319/003_AI_Stock`，交原 `C_AIStock_1`／Codex thread `01a1318f-191d-71e2-aab7-52a5f0f6d9f2` 單一 Writer 承接。
 
-寫入僅必要CENTRAL/runtime/skill/dispatch/workspace/AGENTS/README/既有execution-planner等治理文件、tools/dispatch及直接相依的小接口/相關tests、新RESULTS/level-reference-consolidation-20261017/唯一TASK/REPORT/compact證據、STATE/CURRENT/ROADMAP/INDEX導航。舊研究/程式/模型凍結及002遞迴唯讀。維持原結構，不新增supervisor/服務/lock/ACK/平行Plan。
-原Writer依前案Planner自己切割：預期最多1位適任既有L1唯讀helper批次定位少量可變profile引用，若有安全可並行工作或級別不同則依OR外派；不另做第二輪全治理審查，不重讀面板。主Agent只核必要證據、唯一正式Writer整合；實際helper可用性/模型配置不可更改就依現行規範記真實限制。
-REPORT精簡列已滿足項/實際缺口/修改/映射變更fixture證據/歷史快照與封印回歸/剩餘UNKNOWN。本輪做到可Read交付停止；之後回到策略研究的「市場/個股狀態×入場品質×後續退出」仍未啟動，不自行擴成新研究。
+*主 Agent 建議 L3（目前 GPT-6.1 Sol High）*：方向已定，本輪主要為既有框架內的實作、因果診斷與驗證，不因研究題目大而用 L5。使用者正在檢討自動選級，本次先按 L3 承接；遇需改變主 Agent 配置，先回報具體原因，本次不得默默升級。L6封印不變。
+
+先核對最新遠端 CURRENT_STATUS／CODEX_INPUT／STATE／研究交付與原 native 狀態，確認前案 level-reference-consolidation-20261017 已結束及 Writer 閒置。若已有同範圍任務就沿用，勿另建重複研究；若 RUNNING 或同檔衝突，保留原 INPUT 並排隊，不覆寫。依既有 DISPATCH_CONTRACT 將本訊息承接成正式任務，再正式送入原 Codex 一次；只以 native receipt 證明啟動，結果不明不重送。
+
+*研究範圍*
+1. 復用003最新已驗證 baseline、candidate、成交與現金診斷，先列既有證據與未解缺口，避免重跑已完成研究。
+2. 研究「市場／個股狀態 × 入場品質 × 後續退出」交互作用；優先釐清掛單未成交、現金閒置、追價成本與退出機制如何共同影響各 candidate。區分訊號未入選、資金／配額限制、委託未成交與主動留現，勿把全部現金視為拖累。
+3. 沿用003現有候選與成本口徑，先做必要單因素對照，再做有限交叉矩陣；每個candidate可有不同執行策略，須附可驗證依據，不以提高成交率直接推論提高報酬。若需比較成本情境，清楚標示單邊／來回及是否含稅，勿重複計入。
+4. 2017–2025作研究，2026僅保留驗證／診斷，不用來反覆選參；遵守既有PIT、盤前決策、持倉與每日委託／action限制，不做年份特例。正式Champion／FREEZE依既有規則，未獲相應授權不替換。
+*Planner與交付*
+按現行L級映射與已驗收Planner規則一次切成可驗收工作包；共享資料／計算只做一次，同檔不並行修改。建議最多2位適任既有helper，僅在可獨立驗收且能降低總成本時使用，coordinator統整交叉結果；不為展示外派或跑模型比較另增計算。
+交付：原因拆解與交叉矩陣、各candidate策略及2017–2025逐年／總複利／CAGR／MDD／成交率／平均現金／換手與成本比較、2026獨立結果、建議採納或保留理由、必要驗證與SHA／CI。無法取得的遙測標UNKNOWN，不虛報Token節省。
+沿用既有工具與治理，不修改OpenClaw／Workboard接線、不重做治理。連續完成至驗證、commit、push及回收。Slack本串僅回已啟動／已結束／卡關＋必要摘要；細節留同一TASK。
+
+## 發布前既有Actions補充全文
+同Slack thread，message 1792221496.115919；作者 WCDAI（U0C8661H88K）。
+
+<@U0C96D2Q1PE|Agent_AIStock> *GO next｜接續原任務，納入 GitHub Actions 額度風險*
+使用者本次再次授權透過Slack接續派工。沿用 `state-entry-exit-research-20261017`、003 repo與原Codex單一Writer；主Agent仍建議L3，不默默升級。原串最後回報DESKTOP_UNAVAILABLE，尚未正式派工；現在先查一次目前宿主／Writer／native receipt。若已受理則接續同一任務，未受理且Writer閒置才正式送出一次；若仍不可達，回精確阻塞，不盲目重送、不另開Writer。原研究範圍與驗收要求沿用。
+
+*本次新增的Actions風險處理，併入同一TASK執行計畫與交付：*
+1. 先利用可取得的帳務資訊或實際workflow錯誤，區分運算分鐘、artifact／cache儲存、預算／付款與一般測試失敗；無權讀額度就明列未知，不把失敗一律當額度不足。
+2. 雲端Actions因額度／帳務受阻時，原Codex獨立環境可繼續研究、實作及可在本地重現的既有測試／package驗證。保存精確命令、環境、退出碼、結果與對應commit SHA；標示本地與雲端驗證範圍差異。本地失敗照常修正，不以額度為由略過。
+3. 交付分開記錄「實作／研究完成」「本地驗證結果」「雲端CI狀態」。CI未跑就記額度阻擋／待補，不報PASS；依賴雲端CI的整體驗收不報完成。既有required checks／Champion／FREEZE／部署門檻照守，不繞過。
+4. 可在既有權限及分支規則允許下commit／push保存成果。額度阻擋不循環rerun；避免為單一小步驟反覆push或重跑完整研究，同一交付批次做必要驗證。不要自行新增skip-ci、停用workflow或修改required checks。
+5. 額度恢復後，對最後交付SHA補必要雲端CI，核對通過後才補齊驗收；原環境無法重現的雲端檢查明列待補，不重跑已保存且有效的研究計算。
+6. 不自動加購、提高預算、升級GitHub方案、變更repo可見性或新增self-hosted runner；需要付費時，提出最小選項與費用再交使用者決策。
+本補充是原任務的執行／驗證方式，不擴張策略研究。若原INPUT已受理或RUNNING，保留原內容與接受快照，依現行合法補充承接方式記錄；不要覆寫執行中INPUT或另建重複任務。若必須修改共用治理文件，列後續增量，避免與現行治理Writer衝突。
+請在本串回「已啟動／已接續／卡關」及實際native證據；Slack送達不等於Codex啟動。

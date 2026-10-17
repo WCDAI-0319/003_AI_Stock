@@ -1,33 +1,33 @@
 # CODEX_JOB_STATE — 目前唯一任務
 
-task_id: level-reference-consolidation-20261017
+task_id: state-entry-exit-research-20261017
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: aed4c33fb85215beb74c92c41f8511509b76ca03
-accepted_input_blob_sha: aed4c33fb85215beb74c92c41f8511509b76ca03
-accepted_at: 2026-10-17T00:17:33.530522+08:00
-dispatch_commit: 0e4c96c101eb6f479c3bf1e619ca5b27936004a7
-dispatch_base_main: 10910195d5d076fc42e2f1de42769847464ef571
+input_blob_sha: 3c715c29b1cec26eec20b9f2ee2fdc7597df363d
+dispatch_base_main: ab131570d58fa09fc9993d73b34e2279557cd93c
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: COMPLETE
-native_codex_started: true
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
 executor: 原C_AIStock_1 Codex；唯一正式Writer
-fix_priority: 必修
+codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 等級引用／映射更新／封印相容性，唯一來源解析；非宿主觀測
+main_recommendation_reason: 方向已定，既有框架內的實作、因果診斷與驗證；不得默默升級
+recommended_main_profile: SOL_HIGH
+recommended_main_model: gpt-6.1-sol
+recommended_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/level-reference-consolidation-20261017/TASK.md
-report_path: RESULTS/level-reference-consolidation-20261017/REPORT.md
-completion_sha: ec6052cefcd3aed9ba793d2f99c353ec0966f71b
-ci_result: PASS
-ci_run_id: 38932130368
-ci_head_sha: ec6052cefcd3aed9ba793d2f99c353ec0966f71b
-acceptance_commit: e6754e2e6094f2691bacead51efae4c792dd5d30
-writer_stopped: true
-completed_at_utc: 2026-10-16T16:33:00.191526+00:00
-closure_ci: SKIPPED_NARRATIVE_ONLY
+task_path: RESULTS/state-entry-exit-research-20261017/TASK.md
+report_path: RESULTS/state-entry-exit-research-20261017/REPORT.md
 
-## 最新回執
+## 發布回執與待受理邊界
 
-先push受理e6754e2再實質工作；接受INPUT aed4c33fb85215beb74c92c41f8511509b76ca03與runtime blob4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c固定且未改。成果ec6052cefcd3aed9ba793d2f99c353ec0966f71b已push／核remote相同，exact-SHA CI38932130368 PASS。46受影響本機tests／package／一次119連結一致性PASS，沒有本機重跑148全套。僅1位既有L1唯讀helper真回收7位置；L級引用／版本快照／L6封印／完整配置復用已整合。正式工作已停止，僅本次純敘事closure供Read；root/helper有效model/effort/token與LLM cache／成本仍UNKNOWN，Jev API0、研究0，後續策略研究未啟動。CI結果以本STATE及REPORT最後段為準，CHECKS為source發布前快照，closure自身skip不冒稱PASS。
+本狀態僅記正式INPUT發布，尚未由本發布回執證實native受理；native_codex_started=false不是原宿主閒置或無執行者的證明。原Codex的即時狀態、受理與native receipt仍須另核。TASK／REPORT為本任務預定路徑，原Writer實際受理時建立，不表示本次已建立。
+
+任務來源為Slack C0C866E6LJF／原串1792198501.564309與發布前補充1792221496.115919。研究及Actions要求完整納入本INPUT。只承接原C_AIStock_1／Codex 01a1318f-191d-71e2-aab7-52a5f0f6d9f2，不另開Writer、不盲目重送。建議配置為runtime映射解析快照，observed維持UNKNOWN。接受INPUT SHA、accepted_at、dispatch_commit、受理commit及原生回執只在有實際證據時填入，未借用前案欄位。
+
+## 前案完成與停止證據（歷史，不代表新任務完成）
+
+level-reference-consolidation-20261017已COMPLETE且原Writer已停止。原INPUT blob aed4c33fb85215beb74c92c41f8511509b76ca03；原STATE blob b3a64359e39bf6cab4d02493f2d7e840fdee56cd；原TASK blob b45dff09ccfe7df60569d3e4abfa184fdf4c1a07。原接受時間2026-10-17T00:17:33.530522+08:00，原受理commit e6754e2e6094f2691bacead51efae4c792dd5d30，成果ec6052cefcd3aed9ba793d2f99c353ec0966f71b，exact-SHA CI38932130368 PASS，完成UTC2026-10-16T16:33:00.191526+00:00；closure純敘事skip不當作自身PASS。
+
+前案TASK／REPORT保留於RESULTS/level-reference-consolidation-20261017/，不改寫歷史接受快照。46受影響本機tests／package／119連結一致性PASS；1位既有L1回收7位置；原映射、模型與自動權限未改。root/helper有效model／effort／token、LLM cache與成本仍UNKNOWN；Jev API0、研究0。詳細歷史以原TASK／REPORT及ab131570d58fa09fc9993d73b34e2279557cd93c的原STATE為準。
