@@ -17,4 +17,6 @@ description: Use for multi-step implementation, shared-result coordination or re
 5. 每次派工以主recommended_main_work_class／child work_class與原因為意圖，profile/model/effort保留為同指紋解析的請求快照，依親自處理的判斷選，不取child最高；這不切現行主模型。L6先按DISPATCH_CONTRACT提出具體建議等user同task/subtask/scope及當時解析配置同意；改映射不繼承授權，不能讓override／Jev解封。回傳後核packet身分、實際交付與問題，接受／修正／拒絕理由寫同TASK。accepted與completed、requested與observed model/effort分開；宿主未提供就UNKNOWN。根/helper token各自記未知或證據，範圍指令不是OS唯讀保證。宿主拒絕記BLOCKED_NATIVE，不拿合成程式當原生證據。
 6. 接續原已接受runtime_plan／digest，保持原配置；新映射的新工作重解，舊TASK／receipt不重解。每階段保存同TASK checkpoint，跳過已完成項；失敗只重做必要差異。方法可在原範圍內調整，擴目標／讀寫範圍回使用者決策；換Writer先保存／停止並確認宿主受理。成果必要檢查及source CI後發布一次真實終態，純敘事closure依現行CI節流，不逐checkpoint push。
 
+7. 遇 inspect reference 錯誤、requestId/payload 衝突、正式發布缺口或 Desktop unavailable，按 [情境分類與故障接續](../../CENTRAL/WORKSPACE_POLICY.md#情境分類與故障接續) 處理：保留原 error/request/payload，取得 own-scope 證據，完成可證的原範圍修復；缺口交既有 Jarvis 協調，列原因、已試方法、證據、精確缺口、最小解法。修復後重驗現行 authority/admission，再沿原 once/native receipt 路徑處理；資訊恢復不等於 send grant。accepted/already_running 只觀察、unknown/denied 不重送；terminal 任務僅驗收回報。沿同 TASK 留結果，不另建工單、supervisor 或 writer。
+
 完成：必要交付／證據／採納理由齊全，或具體BLOCKED與可直接接續位置；不是技能文字存在就稱自動最佳化／自動派工已完成。沒有supervisor、lock／ACK或第二份進度帳。

@@ -31,3 +31,19 @@ Jev 真實 smoke test 最多一次；若實際發現程式缺陷，最小修補�
 API key 優先讀程序環境；未提供時，僅實際 Jev 呼叫可按 DATA/local/jev.json 唯讀讀已授權的既有 .env，值只留當次 Adapter 私有記憶體並用認證 header。不改全域環境，不進程式、文件、TASK、CI secrets 或日誌；設定只存路徑，普通 dispatch 不讀憑證檔。新輸出避免原始行情／完整帳戶外傳；Jev 僅接收任務摘要及允許選項。
 
 Actions沿既有workflow驗證成果source SHA；指定純派工／狀態／報告／導航文件由精確paths-ignore略過，程式／模型／來源／帳戶證據／依賴與混合變更仍驗證，純文件closure可標[skip ci]並引用source CI，不冒稱closure自身CI PASS。
+
+
+## 情境分類與故障接續
+
+使用目前可驗證的情境列判斷待做動作；每列記 id、scope.project/paths、allowedActions、actors、guards、evidence、rollback、escalation，沿用同 TASK，不另建 registry。分類僅為 PREAUTHORIZED（現有授權內低風險唯讀）、PREAUTHORIZED_WITH_GUARDS（原範圍可回復修復，須滿足逐項 guard）、RESERVED_USER_DECISION（超出 scope、權限、憑證／安全設定或服務重啟）。分類與 Skills 不新增 TASK、publisher 或宿主權限；缺情境證據只停止該動作並交接，其他獨立已授權工作繼續。
+
+| id／scope／actor | actions／class | guards／evidence | rollback／escalation |
+|---|---|---|---|
+| inspect-reference；003／本 task 原 receipt；原已認證 Project Agent | 修正唯一錯誤 reference 後唯讀 status 一次；PREAUTHORIZED_WITH_GUARDS | 同 Agent/project、目前 invocation 有效；唯一可證原 request/thread 與原 receipt，不修改 payload 或跨 Agent/project | 保存原 reference／查詢結果；非唯一則不修正，交既有 Jarvis／必要時使用者 |
+| receipt-conflict；003／本 task 原 receipt；原已認證 Project Agent | 唯讀比對 requestId/payload、保存衝突；PREAUTHORIZED | 原 receipt 與本次輸入均可在 own scope 讀取；保留原值與判定證據 | 原 receipt 不變；交 Project Agent 診斷及既有 Jarvis 協調，不覆寫或換 ID 繞過 |
+| formal-publication；003／CENTRAL/CODEX_INPUT.md、CENTRAL/CODEX_JOB_STATE.md、RESULTS/<task>/TASK.md；Project Agent 診斷、既有 publisher 寫入 | 未發布診斷 PREAUTHORIZED；原已授權發布修復 PREAUTHORIZED_WITH_GUARDS | writer 已停止及現行 DISPATCH_CONTRACT 成立；記錄 before blob／缺檔／未受理證據；publisher 原 scope/grant 仍有效，修復後重驗 authority/admission | 未寫入維持原狀；已發布沿既有契約保存真實回執；缺 publisher 權限交既有 Jarvis／使用者 |
+| desktop-bridge；003／本 task 原 receipt 與固定已授權 host endpoints；原 Agent 診斷、既有宿主維護者修復 | 端點與 receipt 唯讀診斷 PREAUTHORIZED；憑證／存取設定／Gateway restart RESERVED_USER_DECISION | Desktop unavailable 與 actor denial 分別留證；僅用真實 actor、原 bridge；修復後先驗原 receipt status | 保留故障與修復回執；需 restart 或授權變更先列理由交使用者，不以新 actor/client 繞過 |
+
+Project Agent 負責診斷與原範圍修復；交接列原因、已試方法、可查證據、精確缺口及最小解法。既有 Jarvis 暫代協調，超出權限的決策交使用者；不新增 supervisor、writer 或進度帳。原 task 已 COMPLETE／terminal 時只做驗收回報，不借舊授權接續研究；accepted/already_running 只觀察，unknown 或拒絕不重送。僅可證先前未受理且目前原授權有效時，沿既有 once/native receipt 路徑處理。
+
+同 task／logical step／cause 的嘗試保留原 ledger，首次加 retry 共三次；request、session、model 或 plan 改名不歸零。reset 須由既有上層以原因已排除或可驗證的新方法背書並保留歷史；權限／資料／斷線缺口不藉模型升級解決，reset 不解封 unknown、terminal 或被拒絕的工作。
