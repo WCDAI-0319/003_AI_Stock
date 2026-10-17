@@ -132,3 +132,56 @@ class RoutingPlanTests(unittest.TestCase):
             packet=d.prepare_subtask(self.spec(task_id='mapping-job',existing_agent=agent),route)
             self.assertTrue(packet['dispatch_required']);self.assertEqual(packet['reuse_decision'],'new_agent_required')
             self.assertEqual(packet['observed_model'],'UNKNOWN')
+
+
+class NativeCallTests(unittest.TestCase):
+    route = RoutingPlanTests.route
+    spec = RoutingPlanTests.spec
+    def schema(self,tool='collaboration.spawn_agent'):
+        fields = (dict(task_name={'type':'string'}, message={'type':'string'}, fork_turns={'type':'string','enum':['none']}, model={'type':'string','enum':['gpt-6-luna','gpt-6.1-sol','gpt-6-astra']}, reasoning_effort={'type':'string','enum':['medium','high','xhigh']}) if tool.endswith('spawn_agent') else dict(target={'type':'string'}, message={'type':'string'}))
+        return dict(native_tool=tool,evidence_ref='SYNTHETIC_TEST_SCHEMA',parameters=dict(type='object',properties=fields,required=list(fields),additionalProperties=False))
+    def packet(self,**spec):
+        return d.prepare_subtask(self.spec(**spec),self.route(work_class='L1'))
+    def test_native_spawn_translates_pinned_model_and_effort_without_changing_packet(self):
+        p=self.packet();before=copy.deepcopy(p)
+        call=d.prepare_native_call(p,self.schema())
+        self.assertEqual(call['arguments']['model'],p['route']['requested_model'])
+        self.assertEqual(call['arguments']['reasoning_effort'],p['route']['requested_reasoning'])
+        self.assertEqual(call['arguments']['fork_turns'],'none');self.assertEqual(p,before)
+        self.assertIn(p['packet_sha256'],call['arguments']['message'])
+        self.assertFalse(call['native_work_started'])
+    def test_missing_capability_or_blocked_dependency_never_silently_drops_configuration(self):
+        for field in ['model','reasoning_effort']:
+            schema=self.schema();schema['parameters']['properties'].pop(field)
+            with self.assertRaisesRegex(ValueError,'BLOCKED_NATIVE'):d.prepare_native_call(self.packet(),schema)
+        schema=self.schema();schema['parameters']['properties']['model']['enum']=['other']
+        with self.assertRaisesRegex(ValueError,'BLOCKED_NATIVE'):d.prepare_native_call(self.packet(),schema)
+        with self.assertRaisesRegex(ValueError,'NOT_READY'):d.prepare_native_call(self.packet(dependencies=['missing']),self.schema())
+        with self.assertRaisesRegex(ValueError,'SCHEMA'):d.prepare_native_call(self.packet(),{})
+    def test_same_configuration_followup_has_exact_target_and_cannot_reconfigure_implicitly(self):
+        agent=dict(agent_id='/root/existing',status='completed',saved=True,context_fit=True,requested_configuration=dict(profile='LUNA_HIGH',model='gpt-6-luna',reasoning='high'))
+        p=self.packet(existing_agent=agent);call=d.prepare_native_call(p,self.schema('collaboration.followup_task'))
+        self.assertEqual(call['arguments']['target'],'/root/existing')
+        self.assertEqual(set(call['arguments']),{'target','message'})
+        agent['requested_configuration']['reasoning']='medium';agent['can_reconfigure']=True
+        with self.assertRaisesRegex(ValueError,'BLOCKED_NATIVE'):d.prepare_native_call(self.packet(existing_agent=agent),self.schema('collaboration.followup_task'))
+    def test_bound_receipt_checks_exact_call_tool_target_and_observed_configuration(self):
+        p=self.packet();call=d.prepare_native_call(p,self.schema())
+        receipt=dict(task_id=p['task_id'],subtask_id=p['subtask_id'],packet_sha256=p['packet_sha256'],native_call_sha256=call['native_call_sha256'],native_tool=call['native_tool'],agent_id='/root/native-child',status='accepted',report='',native_response={'task_name':'/root/native-child'})
+        result=d.integrate_subtask(p,receipt,native_call=call)
+        self.assertFalse(result['completed']);self.assertEqual(result['observed_model'],'UNKNOWN');self.assertTrue(result['native_admitted'])
+        for change in [dict(native_call_sha256='wrong'),dict(agent_id='/root/foreign'),dict(native_tool='collaboration.followup_task')]:
+            with self.assertRaisesRegex(ValueError,'NATIVE_'):d.integrate_subtask(p,dict(receipt,**change),native_call=call)
+        mismatch=dict(receipt,runtime_observation=dict(source='host_tool_result',evidence_ref='SYNTHETIC',model='wrong',effort='high'))
+        with self.assertRaisesRegex(ValueError,'CONFIGURATION'):d.integrate_subtask(p,mismatch,native_call=call)
+        corrupt=copy.deepcopy(call);corrupt['arguments']['model']='wrong'
+        with self.assertRaisesRegex(ValueError,'NATIVE_CALL_CHANGED'):d.integrate_subtask(p,receipt,native_call=corrupt)
+
+    def test_rehashed_foreign_call_cannot_change_the_packets_planned_tool_target_or_prompt(self):
+        p=self.packet();call=d.prepare_native_call(p,self.schema())
+        receipt=dict(task_id=p['task_id'],subtask_id=p['subtask_id'],packet_sha256=p['packet_sha256'],native_tool=call['native_tool'],agent_id='/root/native-child',status='accepted',report='',native_response={'task_name':'/root/native-child'})
+        for field,value in [('task_name','foreign_scope'),('message','unrelated work'),('fork_turns','all')]:
+            altered=copy.deepcopy(call);altered['arguments'][field]=value
+            altered['native_call_sha256']=d._digest({k:v for k,v in altered.items() if k!='native_call_sha256'})
+            with self.assertRaisesRegex(ValueError,'NATIVE_CALL_INTENT'):
+                d.integrate_subtask(p,dict(receipt,native_call_sha256=altered['native_call_sha256']),native_call=altered)

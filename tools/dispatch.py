@@ -393,7 +393,74 @@ def prepare_subtask(spec, route, *, root=ROOT):
     return packet
 
 
-def integrate_subtask(packet, receipt):
+def _validate_packet(packet):
+    content = {k: v for k, v in packet.items() if k != 'packet_sha256'}
+    if packet.get('packet_sha256') != _digest(content):
+        raise ValueError('SUBTASK_PACKET_CHANGED')
+
+
+def _native_message(packet):
+    return ('Execute only this existing TASK subtask contract. Do not expand scope. '
+               'Return findings and native runtime evidence separately; UNKNOWN stays UNKNOWN.\n'
+               + json.dumps(packet, ensure_ascii=False, sort_keys=True))
+
+
+def prepare_native_call(packet, host_schema):
+    """Serialize the original harness's declared tool, without executing it.
+
+    The caller supplies that harness's actual schema and evidence reference.
+    This correlation helper does not authenticate the schema or grant scope.
+    """
+    reject_credentials({'packet': packet, 'host_schema': host_schema})
+    _validate_packet(packet)
+    route = packet['route']
+    if not packet.get('ready_to_dispatch') or not route.get('execution_allowed'):
+        raise ValueError('NATIVE_NOT_READY')
+    if not isinstance(host_schema, dict) or not host_schema.get('evidence_ref'):
+        raise ValueError('NATIVE_SCHEMA_EVIDENCE_REQUIRED')
+    reuse = packet['reuse_decision'] == 'reuse_requested_configuration'
+    tool = 'collaboration.followup_task' if reuse else 'collaboration.spawn_agent'
+    if host_schema.get('native_tool') != tool:
+        raise ValueError('BLOCKED_NATIVE_TOOL_UNAVAILABLE')
+    message = _native_message(packet)
+    if reuse:
+        agent = packet.get('existing_agent', {})
+        expected = dict(profile=route['profile'], model=route['requested_model'], reasoning=route['requested_reasoning'])
+        if (not agent.get('agent_id') or agent.get('requested_configuration') != expected
+                or agent.get('status') not in ['idle', 'completed'] or not agent.get('saved')
+                or not agent.get('context_fit')):
+            raise ValueError('BLOCKED_NATIVE_REUSE_CONFIGURATION')
+        arguments = dict(target=agent['agent_id'], message=message)
+    else:
+        arguments = dict(task_name=packet['subtask_id'].replace('-', '_'), message=message,
+                         fork_turns='none', model=route['requested_model'],
+                         reasoning_effort=route['requested_reasoning'])
+    schema = host_schema.get('parameters', {})
+    fields = schema.get('properties', {})
+    if schema.get('type') != 'object' or not isinstance(fields, dict):
+        raise ValueError('BLOCKED_NATIVE_SCHEMA_UNSUPPORTED')
+    if any(k not in arguments for k in schema.get('required', [])):
+        raise ValueError('BLOCKED_NATIVE_REQUIRED_ARGUMENT_UNSUPPORTED')
+    for key, value in arguments.items():
+        field = fields.get(key)
+        if (not isinstance(field, dict) or field.get('type') != 'string'
+                or 'enum' in field and value not in field['enum']
+                or 'const' in field and value != field['const']
+                or 'minLength' in field and len(value) < field['minLength']
+                or 'maxLength' in field and len(value) > field['maxLength']
+                or 'pattern' in field and re.search(field['pattern'], value) is None):
+            raise ValueError('BLOCKED_NATIVE_ARGUMENT_UNSUPPORTED:' + key)
+        if set(field) - {'type', 'enum', 'const', 'minLength', 'maxLength', 'pattern', 'description', 'default', 'title'}:
+            raise ValueError('BLOCKED_NATIVE_SCHEMA_UNSUPPORTED:' + key)
+    call = dict(task_id=packet['task_id'], subtask_id=packet['subtask_id'],
+                packet_sha256=packet['packet_sha256'], native_tool=tool, arguments=arguments,
+                requested_configuration=dict(profile=route['profile'], model=route['requested_model'], reasoning=route['requested_reasoning']),
+                host_schema_digest=_digest(host_schema), host_schema_evidence_ref=host_schema['evidence_ref'],
+                native_work_started=False, observed_model='UNKNOWN', observed_effort='UNKNOWN')
+    return dict(call, native_call_sha256=_digest(call))
+
+
+def integrate_subtask(packet, receipt, *, native_call=None):
     """Correlate host evidence; parent still reviews findings before acceptance."""
     reject_credentials({'packet': packet, 'receipt': receipt})
     content = {key: value for key, value in packet.items() if key != 'packet_sha256'}
@@ -406,11 +473,47 @@ def integrate_subtask(packet, receipt):
     if (receipt.get('native_tool') not in ['collaboration.spawn_agent', 'collaboration.followup_task']
             or not isinstance(receipt.get('agent_id'), str) or not receipt['agent_id']):
         raise ValueError('NATIVE_EVIDENCE_REQUIRED')
+    admitted = False
+    if native_call is not None:
+        body = {k: v for k, v in native_call.items() if k != 'native_call_sha256'}
+        if native_call.get('native_call_sha256') != _digest(body):
+            raise ValueError('NATIVE_CALL_CHANGED')
+        if (native_call.get('packet_sha256') != packet['packet_sha256']
+                or any(native_call.get(k) != packet[k] for k in ['task_id', 'subtask_id'])
+                or receipt.get('native_call_sha256') != native_call['native_call_sha256']
+                or receipt['native_tool'] != native_call['native_tool']):
+            raise ValueError('NATIVE_CALL_RECEIPT_MISMATCH')
+        expected = dict(profile=packet['route']['profile'], model=packet['route']['requested_model'], reasoning=packet['route']['requested_reasoning'])
+        if native_call.get('requested_configuration') != expected:
+            raise ValueError('NATIVE_CONFIGURATION_MISMATCH')
+        reuse = packet['reuse_decision'] == 'reuse_requested_configuration'
+        expected_tool = 'collaboration.followup_task' if reuse else 'collaboration.spawn_agent'
+        arguments = native_call.get('arguments', {})
+        expected_args = (dict(target=packet.get('existing_agent', {}).get('agent_id'), message=_native_message(packet)) if reuse
+                         else dict(task_name=packet['subtask_id'].replace('-', '_'), message=_native_message(packet), fork_turns='none', model=expected['model'], reasoning_effort=expected['reasoning']))
+        if (not packet.get('ready_to_dispatch') or not packet['route'].get('execution_allowed')
+                or native_call['native_tool'] != expected_tool or arguments != expected_args):
+            raise ValueError('NATIVE_CALL_INTENT_MISMATCH')
+        response = receipt.get('native_response', {})
+        if not isinstance(response, dict) or response.get('error'):
+            raise ValueError('NATIVE_RESPONSE_EVIDENCE_REQUIRED')
+        if native_call['native_tool'].endswith('spawn_agent'):
+            if (native_call['arguments'].get('model') != expected['model']
+                    or native_call['arguments'].get('reasoning_effort') != expected['reasoning']
+                    or response.get('task_name') != receipt['agent_id']):
+                raise ValueError('NATIVE_RESPONSE_IDENTITY_MISMATCH')
+        elif (native_call['arguments'].get('target') != receipt['agent_id']
+              or response.get('target') != receipt['agent_id']):
+            raise ValueError('NATIVE_RESPONSE_IDENTITY_MISMATCH')
+        admitted = receipt.get('status') in ['accepted', 'running', 'completed']
     completed = receipt.get('status') == 'completed' and isinstance(receipt.get('report'), str) and bool(receipt['report'].strip())
     started = completed or receipt.get('native_work_started') is True or receipt.get('status') == 'running'
     runtime = receipt.get('runtime_observation', {})
     witnessed = runtime.get('source') == 'host_tool_result' and bool(runtime.get('evidence_ref'))
-    return dict(task_id=packet['task_id'], subtask_id=packet['subtask_id'],
+    if witnessed and native_call is not None:
+        if any(runtime.get(k, 'UNKNOWN') not in ['UNKNOWN', expected[field]] for k, field in [('model', 'model'), ('effort', 'reasoning')]):
+            raise ValueError('NATIVE_CONFIGURATION_MISMATCH')
+    return dict(task_id=packet['task_id'], subtask_id=packet['subtask_id'], native_admitted=admitted,
                 agent_id=receipt['agent_id'], native_tool=receipt['native_tool'],
                 native_work_started=started, completed=completed,
                 observed_model=runtime.get('model', 'UNKNOWN') if witnessed else 'UNKNOWN',
@@ -504,6 +607,8 @@ def main():
     parser.add_argument('--remote-state-sha')
     parser.add_argument('--user-says-running', action='store_true')
     parser.add_argument('--subtask-spec', type=Path)
+    parser.add_argument('--native-schema', type=Path, help='Actual original-harness tool schema; serialize only, never execute')
+    parser.add_argument('--native-receipt', type=Path, help='Correlate the actual result of that exact serialized call')
     parser.add_argument('--runtime-plan', type=Path)
     parser.add_argument('--accepted-mapping-digest')
     args = parser.parse_args()
@@ -514,6 +619,8 @@ def main():
                 remote_state_sha=args.remote_state_sha, user_says_running=args.user_says_running)
             print(json.dumps(result, ensure_ascii=False, indent=2))
             return
+        if args.native_schema and not args.subtask_spec or args.native_receipt and not args.native_schema:
+            raise ValueError('NATIVE_SCHEMA_AND_SUBTASK_REQUIRED')
         if not args.kind:
             raise ValueError('kind or publication-check required')
         spec = json.loads(args.subtask_spec.read_text(encoding='utf-8')) if args.subtask_spec else None
@@ -530,6 +637,12 @@ def main():
             if args.task_id:
                 raise ValueError('subtask belongs in the existing TASK, not a new TASK')
             route['subtask'] = prepare_subtask(spec, dict(route))
+            if args.native_schema:
+                schema = json.loads(args.native_schema.read_text(encoding='utf-8'))
+                route['native_call'] = prepare_native_call(route['subtask'], schema)
+                if args.native_receipt:
+                    receipt = json.loads(args.native_receipt.read_text(encoding='utf-8'))
+                    route['native_result'] = integrate_subtask(route['subtask'], receipt, native_call=route['native_call'])
         if args.task_id:
             if not args.deliverable or not args.agent:
                 raise ValueError('task preparation requires deliverable and agent')

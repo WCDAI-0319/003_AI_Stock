@@ -19,4 +19,13 @@ description: Use for multi-step implementation, shared-result coordination or re
 
 7. 遇 inspect reference 錯誤、requestId/payload 衝突、正式發布缺口或 Desktop unavailable，按 [情境分類與故障接續](../../CENTRAL/WORKSPACE_POLICY.md#情境分類與故障接續) 處理：保留原 error/request/payload，取得 own-scope 證據，完成可證的原範圍修復；缺口交既有 Jarvis 協調，列原因、已試方法、證據、精確缺口、最小解法。修復後重驗現行 authority/admission，再沿原 once/native receipt 路徑處理；資訊恢復不等於 send grant。accepted/already_running 只觀察、unknown/denied 不重送；terminal 任務僅驗收回報。沿同 TASK 留結果，不另建工單、supervisor 或 writer。
 
+## 原 harness 原生呼叫與回收
+
+準備原生派工時，先從**原研究 harness 當回合**取得工具宣告，保存 `{native_tool, evidence_ref, parameters}`；parameters 為該工具實際 JSON Schema。只在同 TASK 的既有忽略目錄保存必要回執，沿用 packet 與 accepted runtime_plan，不建立新進度帳。其他維護 harness、歷史 spawn 範例只能作參考，不能充當當前能力證據。
+
+1. 用 `prepare_native_call(packet, host_schema)`，或既有 `--subtask-spec`／`--runtime-plan` 加 `--native-schema`，取得 `native_tool`、`arguments`、`native_call_sha256`。新 child 明確傳 `model=route.requested_model`、`reasoning_effort=route.requested_reasoning`、`fork_turns=none`，message 只含該 packet 的最小背景與精確範圍。profile 留作映射身分，不當宿主模型參數。
+2. 主 Agent 在原 harness **親自呼叫回傳的工具與 arguments**一次。完整 requested_configuration 相符且現有 Agent 閒置／保存／適任才用 followup 的 target/message；配置不同時產生新 spawn episode。缺工具、model／reasoning_effort 欄位或不支援其值，記 BLOCKED_NATIVE 並保留未啟動；不可靜默去掉參數或改用 plugin completion。
+3. 保存原始工具回傳，receipt 附 `native_call_sha256`、`native_response`、同 task/subtask/packet 身分與實際 agent_id。spawn 的 native_response.task_name 或 followup 的原 target 必須相符；回收用 `integrate_subtask(packet, receipt, native_call=call)`（CLI 可加 `--native-receipt`）。native_admitted、native_work_started、completed 與主 Agent 採納分列，accepted 不等於執行／完成。
+4. 宿主回傳若未提供實際 model/effort/token，觀測維持 UNKNOWN；有 host_tool_result／evidence_ref 才記 observed，已知 model/effort 不符原請求即拒絕採納。hash 只核關聯，不認證宿主或擴權。未知受理先保存並查原 Agent，不以新 nonce 重送。普通 dispatch／序列化不呼叫 API、模型或新研究；原 COMPLETE 任務保持停止。
+
 完成：必要交付／證據／採納理由齊全，或具體BLOCKED與可直接接續位置；不是技能文字存在就稱自動最佳化／自動派工已完成。沒有supervisor、lock／ACK或第二份進度帳。
