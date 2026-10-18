@@ -1,0 +1,99 @@
+{
+  "task_id": "c1-cost25-20261019",
+  "subtask_id": "cost-source-review",
+  "role": "read_only_reviewer",
+  "objective": "Verify actual fee propagation vs embedded template settings.bps; assess semantic equivalence of old25bps F0 probe/p3 fromFRCS and probe/quota6_original fromINTEGRATE to currentF0, excluding Xlocal. Read exact source only; do not infer match from name/params. Identify limitations when old records compact.",
+  "read_scopes": [
+    "CODE/c1_integrate_20261016/integrate_study.py",
+    "CODE/c1_frcs_20261016/study.py",
+    "CODE/c1_cost35_20261016/study_cost.py",
+    "CODE/position_exit_20261018/study_position.py",
+    "CODE/path_robustness_20261018/study_path.py"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "deliverable": "Source-line findings and conditional identity proof obligations; no data loads/wallets/tests/edits/API/delegation; observed runtimeUNKNOWN.",
+  "completion_criteria": [
+    "Explicit execution fee vs unused historical settings.bps identity",
+    "F0 old/current Controller/Planner source equivalence conditions",
+    "Never label oldF0 as currentXlocal; compact ledgers cannot be invented",
+    "No2026/extra cost/path or duplicate calculation"
+  ],
+  "decomposition_reason": "Independent source audit while root verifies named receipt hashes/inputs/settings and existing benchmark identities; sole shared calculator",
+  "reuse": "Existing completed saved reviewer matches requestedSolHigh/currentmapping; observedUNKNOWN",
+  "expected_tokens": "UNKNOWN",
+  "expected_wall_seconds": 120,
+  "existing_agent": {
+    "agent_id": "/root/state_evidence_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82"
+  },
+  "route": {
+    "kind": "research",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L3",
+    "eligible_profiles": [
+      "SOL_HIGH"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Cost propagation and exact version/compact-account reuse; fixed design",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "c1-cost25-20261019",
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "runtime_plan_digest": "25b77d2e18b0a46e71bee3350eb8fc46adff2a8eeed01111f91f4219a037abbd",
+    "configuration_source": "current_mapping",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": false
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "ab16ef85d104d1c174306288a0f229367a88bbbee0b2c9c4fb05bd5acf958d75"
+}

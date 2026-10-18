@@ -1,0 +1,112 @@
+{
+  "named_index": {
+    "relative_to_original_agent": ".openclaw/tmp/c00cdca/COST_RECEIPTS.json",
+    "sha256": "1d5d0862d2e6273135fa66e623119c991bd4476cb5d8747dccdc98b19eac1a56",
+    "receipt_count": 37,
+    "all37_receipt_sha256_verified": true
+  },
+  "current_model": {
+    "path": "MODEL/c1_position_exit_20261018/strategies.json",
+    "sha256": "a06c98fac39051e8a233a17d761c534cc1541c253ab9036e1b08a03875133702"
+  },
+  "reused25_compact": [
+    {
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "bps": 25,
+      "period": "historical",
+      "folder": "DATA/local/outputs/c1-forward-risk-capital-select-20261016/96da153dda5af2c5430982ab",
+      "id": "96da153dda5af2c5430982ab",
+      "receipt_sha256": "d09a3cb8fd5d36cdc0ec1eb955b4f4fd9cfc0541b77359f8cc55746c458387e1",
+      "full": false,
+      "reused": true,
+      "identity_proof": "Original unchanged sources/input/settings/baseline_recipe/P1/P2 hashes match current corresponding F0; source branches yield sameprobe/cash controller and p3 orquota6original Planner; recordingflag only controls ledger persistence, no decision changes. No relabel asXlocal.",
+      "missing": [
+        "orders.csv.gz",
+        "fills.csv.gz",
+        "holdings.csv.gz",
+        "stock_attribution.csv"
+      ]
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "bps": 25,
+      "period": "historical",
+      "folder": "RESULTS/c1-integrate-preopen-jev-20261016/ledgers/57f63ab6cda2029d95075a36",
+      "id": "57f63ab6cda2029d95075a36",
+      "receipt_sha256": "e512844850773ce3f6f85cbc89f8890ec60304919844f55b4d38b92e3ddd017d",
+      "full": false,
+      "reused": true,
+      "identity_proof": "Original unchanged sources/input/settings/baseline_recipe/P1/P2 hashes match current corresponding F0; source branches yield sameprobe/cash controller and p3 orquota6original Planner; recordingflag only controls ledger persistence, no decision changes. No relabel asXlocal.",
+      "missing": [
+        "orders.csv.gz",
+        "fills.csv.gz",
+        "holdings.csv.gz",
+        "stock_attribution.csv"
+      ]
+    }
+  ],
+  "benchmark_existing_completions": [
+    {
+      "path": "RESULTS\\c1_execution_activation_20261014\\ledgers\\benchmark\\historical\\COMPLETE.json",
+      "bps": null,
+      "funding": null,
+      "path_kind": null,
+      "keys": [
+        "completed_at_utc",
+        "fingerprint",
+        "files"
+      ]
+    },
+    {
+      "path": "RESULTS\\c1_execution_activation_20261014\\ledgers\\benchmark\\2026\\COMPLETE.json",
+      "bps": null,
+      "funding": null,
+      "path_kind": null,
+      "keys": [
+        "completed_at_utc",
+        "fingerprint",
+        "files"
+      ]
+    }
+  ],
+  "method": "Match actual sources/inputs/settings/recipe/controller/planner/fee, preserve originalid andfullflag; no name-only equivalence. Compact metadata settings.bps10 is historicaltemplate; actual oldrun usesbps/10000=25bps.",
+  "new_required": [
+    {
+      "name": "RISK_probe",
+      "scenario": "X_local"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local"
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_local"
+    },
+    {
+      "name": "0050",
+      "scenario": "F0"
+    }
+  ],
+  "all_old_25_receipt_scan": "791 metadata records; no currentfullX25; oldcompactprobe/p3 andquota6originalF0 exactmath reused, no completedquota6probe25; other25 have distinctstrategy/funding/settings",
+  "controller_alias_proof": {
+    "paths": [
+      "CODE/c1_integrate_20261016/integrate_engine.py",
+      "CODE/c1_frcs_20261016/rules.py"
+    ],
+    "hashes": {
+      "CODE/c1_integrate_20261016/integrate_engine.py": "ae1c337a9b8ddf7dc82b9635df5e87fa31465d3e5a190b4d3f6dfad03a2c5f6a",
+      "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984"
+    },
+    "actual_binding_identity": true,
+    "source": "integrate_engine imports Controller from rules; same Python object asserted without data/wallet load"
+  },
+  "frozen_engine_identity": "verify_calculation_sources PASS17unchanged original calculation files; source math/defaults unaffected",
+  "compact_limitation": "2complete economic accounts originally record_ledgers=False. Available dailyarrays/metrics/annual/controller/planner diagnostics reused; orders/fills/holdings/stock-attribution never saved. No replay solely to create detail. Current originalID/params/fullflag retained in wrapped references."
+}

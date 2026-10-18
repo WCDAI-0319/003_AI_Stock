@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-cost25-20261019",
+  "subtask_id": "cost-source-review",
+  "native_admitted": false,
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Source supports conditional reuse of old25bps F0 economics, never same-name identity or F0-to-Xlocal. FRCSstudy80-92 andINTEGRATE91-126 passbps/10000 tosimulate; settings.bps separately fingerprinted and notexecutionfee. CurrentF0cost35study43-45 andfullXposition45-47 explicit.0035; newwrapper mustpass.0025 consistently. FRCSprobe/P3 oldconstructsbaseline/features/controller andP3Planner; currentINTEGRATE probe/P3 similar, butController importfromintegrate_engine vsrules isoutside reviewerallowedsource: root mustprovebinding equivalence. INTEGRATEprobe/quota6original uses samemake_controller/make_planner, sixsellquota/originalparkinggate; rootmustmatch sourceversions/settings/policy/recipe/inputs/calendar/PIT/fee/path/funding/start/defaults/planNone andsavedreceipt. OldfullFalse retainsdaily/metrics/annual/controller/plannerdiagnostics, noorders/fills/holdings; reusecompact availableeconomics, no inventedfullledgers or X_local relabel. CurrentF0 neutralannotations needeconomicidentityproof too. Reviewerreadfive allowedsources only,no data/receipts/tests/wallets/edits/API/delegation. RequestedSOL_HIGH/gpt-6.1-sol/high; observedruntime/model/effort/tokensUNKNOWN.",
+  "integration_decision": "SOURCE_FINDINGS_ACCEPTED_WITH_PARENT_EXACT_IDENTITY_AND_CONTROLLER_ALIAS_PROOF",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "strict_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "actual_host_completion_evidence": "agent FINAL_ANSWER sender /root/state_evidence_review in originalharness",
+  "no_redispatch": true,
+  "parent_disposition": "Adopt explicitfee/compact boundary. Root originalController Pythonobject is identical acrossFRCS/INTEGRATE, integrate_engine importalias source pinned. Both25receipts sameinputs/settings/recipe/P1/P2/allsources, originaljob/plan/start/defaults matched; oldrecordingflag persistsfalse. Reuse2compact, no replaytofilldetail; only5newwallets. Original37 indexreceipt hashesverified. Fournew testsactualfee/reserve/book/controlleralias/maxmatrix passed; currentF0neutralproof frompreviousfixedtests reused."
+}

@@ -1,5 +1,7 @@
 # 目前主線
 
+c1-cost25-20261019 RUNNING／5新完整25bps/OHLC帳戶、2舊compact F0與7個35bps精確復用，獨立核對及180tests/package PASS，等待source CI。三X_local為259.948911／264.808963／267.024632倍，最高original；25bps三F0/X均9/9，X增益為複利。無新2026/Champion變更；compact逐單缺口保留。[報告](../RESULTS/c1-cost25-20261019/REPORT.md)、[TASK](../RESULTS/c1-cost25-20261019/TASK.md)。
+
 c1-xlocal-path-robustness-20261018 COMPLETE／原Writer停止；sourceef104cd exact-SHA CI39133489100 PASS，176tests/package、13,164日帳/101,498逐單價格/43metrics/13身份核對PASS；原Agent待驗收。三完整X仍9/9並勝各自F0；OLHC158.397008／167.229275／163.271863倍，OHLC原最高168.739595倍。0050實際開盤/盤後零股帳戶經濟等價引用，無第七帳戶/新2026，Champion不變。[報告](../RESULTS/c1-xlocal-path-robustness-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-path-robustness-20261018/TASK.md)。
 
 c1-xlocal-state-ablation-20261018 COMPLETE／原Writer停止；source99767b9／exact-SHA CI39128709328 PASS，171tests/package及13,164日帳/43metric scalars/16身份獨立核對PASS；原Agent待驗收。移除M或I均未勝自己的完整X_local，三候選維持159.875662／168.739595／164.861510倍、9/9；新增2026=0。原Champion/FREEZE不變，Workboard原生同步DEFERRED。[報告](../RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-state-ablation-20261018/TASK.md)。

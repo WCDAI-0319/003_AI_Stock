@@ -1,0 +1,110 @@
+[
+  {
+    "rank": 1,
+    "bps": 25,
+    "name": "risk_quota6_original",
+    "scenario": "X_local",
+    "id": "71959f77f6374f61afcaef82",
+    "wins": 9,
+    "multiple": 267.02463242899523
+  },
+  {
+    "rank": 2,
+    "bps": 25,
+    "name": "risk_quota6",
+    "scenario": "X_local",
+    "id": "dc5c1885e66ad359d8331551",
+    "wins": 9,
+    "multiple": 264.8089632521461
+  },
+  {
+    "rank": 3,
+    "bps": 25,
+    "name": "RISK_probe",
+    "scenario": "X_local",
+    "id": "bbdd7d684a8b2e6c5dd1455a",
+    "wins": 9,
+    "multiple": 259.94891066448497
+  },
+  {
+    "rank": 4,
+    "bps": 25,
+    "name": "risk_quota6_original",
+    "scenario": "F0",
+    "id": "57f63ab6cda2029d95075a36",
+    "wins": 9,
+    "multiple": 245.006982270563
+  },
+  {
+    "rank": 5,
+    "bps": 25,
+    "name": "RISK_probe",
+    "scenario": "F0",
+    "id": "96da153dda5af2c5430982ab",
+    "wins": 9,
+    "multiple": 244.91164718598657
+  },
+  {
+    "rank": 6,
+    "bps": 25,
+    "name": "risk_quota6",
+    "scenario": "F0",
+    "id": "0a4457d3105615c860f27be5",
+    "wins": 9,
+    "multiple": 240.21860267675828
+  },
+  {
+    "rank": 1,
+    "bps": 35,
+    "name": "risk_quota6",
+    "scenario": "X_local",
+    "id": "4ac60bd3676c64db9fb68e21",
+    "wins": 9,
+    "multiple": 168.73959473109468
+  },
+  {
+    "rank": 2,
+    "bps": 35,
+    "name": "risk_quota6_original",
+    "scenario": "X_local",
+    "id": "8ce72a9410206fd1888f5039",
+    "wins": 9,
+    "multiple": 164.86151045574564
+  },
+  {
+    "rank": 3,
+    "bps": 35,
+    "name": "RISK_probe",
+    "scenario": "X_local",
+    "id": "93a174b71cfcb0355045d3cb",
+    "wins": 9,
+    "multiple": 159.87566222068625
+  },
+  {
+    "rank": 4,
+    "bps": 35,
+    "name": "risk_quota6",
+    "scenario": "F0",
+    "id": "53d326999ec3c72fe46d0cf5",
+    "wins": 8,
+    "multiple": 151.5912411611433
+  },
+  {
+    "rank": 5,
+    "bps": 35,
+    "name": "risk_quota6_original",
+    "scenario": "F0",
+    "id": "7c2e998319596c86487b6a7c",
+    "wins": 8,
+    "multiple": 141.55141371507807
+  },
+  {
+    "rank": 6,
+    "bps": 35,
+    "name": "RISK_probe",
+    "scenario": "F0",
+    "id": "7f84b08abcfa93cdfaf94531",
+    "wins": 8,
+    "multiple": 140.66059468996073
+  }
+]

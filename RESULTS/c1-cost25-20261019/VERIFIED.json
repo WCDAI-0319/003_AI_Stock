@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "new_historical_wallets": 5,
+  "reused25_compact_wallets": 2,
+  "reused35_full_wallets": 7,
+  "new_forward_wallets": 0,
+  "totals": {
+    "days": 10970,
+    "orders": 67473,
+    "fills": 47005
+  },
+  "execution_price_proof": {
+    "orders": 67473,
+    "filled": 47005,
+    "intraday_odd": 16391
+  },
+  "full_X_deferred_observations_verified": 905,
+  "kpi_identities": 14,
+  "annual_rows": 126,
+  "full_wallet_scalar_proofs": {
+    "wallets": 12,
+    "scalars_each": 43
+  },
+  "compact_scalar_proofs": {
+    "wallets": 2,
+    "scalars_each": 37,
+    "excluded_original_receipt_only": [
+      "top1_positive_profit_share",
+      "top3_positive_profit_share",
+      "top1_net_profit_share",
+      "top3_net_profit_share",
+      "positive_contributors",
+      "attribution_residual"
+    ],
+    "per_order_or_holdings_proof": "NOT_AVAILABLE_NO_REPLAY"
+  },
+  "source_periods_loaded": [
+    "historical"
+  ],
+  "simulations_in_verifier": 0,
+  "checks": [
+    "exact source/model/receipt/input/policy/recipe/controller alias identity and compact reuse",
+    "new5 .0025 fills/reserves and grossT+2/quantity/NAV/cost/attribution",
+    "actual OHLC first venue time/price/tick/status for new5",
+    "unchangedXlocal S/M/I/UNKNOWN/first absence",
+    "14KPI/126annual and per-cost annual-first ranking",
+    "43scalars for12full identities,37series-derived for2compact; sixattribution fields only originalreceipt"
+  ],
+  "analysis_files": {
+    "RESULTS/c1-cost25-20261019/REPORT.md": "bf64b115e98e46c927c3ba140111f992b5ec346797e330d3dbe8a59d80cfe8b9",
+    "RESULTS/c1-cost25-20261019/RANKING.json": "4dbf8a993f566b9dfec2048eb3848b528690a0327932bd1528a8cd5957d707bc",
+    "RESULTS/c1-cost25-20261019/annual_comparison.csv": "18a2329664fabc84bb8e6db1ad5b25aceb3c079d3af6517487ab5fc6b8274780",
+    "RESULTS/c1-cost25-20261019/cash_comparison.csv": "19cf10925eab8fc695fa644326711d01517e715d965383da300e565681f71375",
+    "RESULTS/c1-cost25-20261019/compact_recording_gaps.csv": "9f677b25f514c4d97c48662529ede6657d42846799a542a79d3c2391fe5d244e",
+    "RESULTS/c1-cost25-20261019/cost_account_differences.csv": "84b5e70f4ab3c6bfd70e856552b995ac2ba817646eb99e0b7903669c6e6d4e40",
+    "RESULTS/c1-cost25-20261019/execution_comparison.csv": "90082e8b8706b62e2cbf2cec66edc8c4ffb30e6df872ce70cb805494f19414cc",
+    "RESULTS/c1-cost25-20261019/exit_reentry.csv": "3ae3fd14c0b513b36420951dd1d3b2e96d1012656f44056094e3695fdc09be43",
+    "RESULTS/c1-cost25-20261019/kpi_comparison.csv": "3e09731bff7cf413aa0c18382babcb9cf14fc0060dff558fd9c69e95d592f81b",
+    "RESULTS/c1-cost25-20261019/top_profit_stocks.csv": "608275b82c93f8e6e5a0dcff24e6089fcc0408c3862ece28c691770ad837ff29",
+    "tools/cost25_research.py": "380aec69bfa7fdb2e310f94fedace9ce5540d2f24a8546ca628bf5624f46d466",
+    "tests/test_cost25.py": "81ee6653bed129141c840fc618365c8ffaf02c6e95cf023513730f309a3d36a9",
+    "tools/xlocal_ablation_research.py": "63d304202a62eea499d361d7f7b90cabd743e44da5a1055fbbde6fb5d1b3eeb2",
+    "tools/path_robustness_research.py": "7670dd1ca89dbe60db8308e20d2b1f451c0d22c148c039104f2e5484e32fc3a6"
+  },
+  "actual_runtime_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

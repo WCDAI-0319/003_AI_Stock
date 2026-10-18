@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "tested_base_sha": "34d5ed9507ae74fa512ecf6433a56a82b62d5174",
+  "environment": {
+    "os": "Windows-11-10.0.26220-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONPYCACHEPREFIX": "DATA/local/pycache"
+  },
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -p test_cost25.py -v",
+      "exit_code": 0,
+      "result": "4 targeted synthetictests PASS afterexpectedmissingmodule RED"
+    },
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "180tests PASS85.588s",
+      "log": "DATA/local/outputs/c1-cost25-20261019/full_tests.log",
+      "log_sha256": "0d2330a6532ce867b5e8b0007b9ee5171cd92f83873502339cbc3165c0660e3c"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726copied/17unchanged frozenfiles/4profiles; no simulation"
+    },
+    {
+      "command": "python tools/cost25_research.py verify",
+      "exit_code": 0,
+      "prior_attempt": {
+        "exit_code": 1,
+        "error": "FileNotFoundError:0050ticket_audit annotation absent",
+        "repair": "Verifier allows no-state benchmark without stateaudit; real order/fill/price/book still checked, no strategyresim"
+      },
+      "verified_sha256": "e5ed39ff094926cb85e533e7eb80779123781a80f29f6925c220fde912c6bf19",
+      "result": {
+        "days": 10970,
+        "orders": 67473,
+        "fills": 47005
+      }
+    },
+    {
+      "command": "scoped Markdown links and VERIFIED analysishashes",
+      "exit_code": 0,
+      "link_occurrences": 114
+    }
+  ],
+  "source_files": {
+    "CODE/run_cost25.py": "6a2cbfb22bccf709b8fb26325b697ccab75d178b27dda980f534c2604e7dbb4a",
+    "CODE/cost25_20261019/study_cost25.py": "213e135f22eda3fd8242d620201267815ae77e99e09fd90e2bdd1c0d39478234",
+    "tools/cost25_research.py": "380aec69bfa7fdb2e310f94fedace9ce5540d2f24a8546ca628bf5624f46d466",
+    "tests/test_cost25.py": "81ee6653bed129141c840fc618365c8ffaf02c6e95cf023513730f309a3d36a9"
+  },
+  "cloud_ci": "PENDING_EXACT_SOURCE_SHA",
+  "actual_runtime_tokens_cost_cache": "UNKNOWN",
+  "new_strategy_simulations": 5,
+  "new_forward_simulations": 0,
+  "reused_compact25": 2,
+  "reused_full35": 7,
+  "jev_calls": 0
+}

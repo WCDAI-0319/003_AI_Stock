@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bbdd7d684a8b2e6c5dd1455a",
+    "folder": "RESULTS/c1-cost25-20261019/ledgers/bbdd7d684a8b2e6c5dd1455a",
+    "source_folder": "DATA/local/outputs/c1-cost25-20261019/bbdd7d684a8b2e6c5dd1455a",
+    "receipt_sha256": "aa6e08ad74e37375b3f95faac37b45fd02f40f06958add8db6a15dcafdc02cef"
+  },
+  {
+    "id": "0a4457d3105615c860f27be5",
+    "folder": "RESULTS/c1-cost25-20261019/ledgers/0a4457d3105615c860f27be5",
+    "source_folder": "DATA/local/outputs/c1-cost25-20261019/0a4457d3105615c860f27be5",
+    "receipt_sha256": "59e472087383b380f8487937b4f0254f71569a9bf490fa59e13bbe4798b949a6"
+  },
+  {
+    "id": "dc5c1885e66ad359d8331551",
+    "folder": "RESULTS/c1-cost25-20261019/ledgers/dc5c1885e66ad359d8331551",
+    "source_folder": "DATA/local/outputs/c1-cost25-20261019/dc5c1885e66ad359d8331551",
+    "receipt_sha256": "9437c2e58c78dbe45ee65654a9abb36a0107c04d59c4183af83de81cac0cd837"
+  },
+  {
+    "id": "71959f77f6374f61afcaef82",
+    "folder": "RESULTS/c1-cost25-20261019/ledgers/71959f77f6374f61afcaef82",
+    "source_folder": "DATA/local/outputs/c1-cost25-20261019/71959f77f6374f61afcaef82",
+    "receipt_sha256": "4dd5d824abaf5c95fc5d8885d03e01bb8ffaf6f33559fd448a89d07044960488"
+  },
+  {
+    "id": "9e8377e2f6ffb60971909cfd",
+    "folder": "RESULTS/c1-cost25-20261019/ledgers/9e8377e2f6ffb60971909cfd",
+    "source_folder": "DATA/local/outputs/c1-cost25-20261019/9e8377e2f6ffb60971909cfd",
+    "receipt_sha256": "bda93052f84d653e8359dbe841f17e4366c4eb6da9b7bc3db141c2a58c9329c2"
+  }
+]

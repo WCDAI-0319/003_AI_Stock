@@ -1,0 +1,7 @@
+name,scenario,bps,path,id,period,full_recording,first_NAV_difference,NAV_difference_end,wealth_relative_change,source,per_order_cost_difference
+RISK_probe,F0,25,OHLC,96da153dda5af2c5430982ab,historical,False,2017-04-11,104251052.49602586,0.7411532186808427,"paired saved continuous wallets, not fee subtraction",NOT_ESTIMATED_AFTER_ACCOUNT_PATH_DIVERGENCE
+RISK_probe,X_local,25,OHLC,bbdd7d684a8b2e6c5dd1455a,historical,True,2017-04-11,100073248.44379872,0.6259442309965944,"paired saved continuous wallets, not fee subtraction",NOT_ESTIMATED_AFTER_ACCOUNT_PATH_DIVERGENCE
+risk_quota6,F0,25,OHLC,0a4457d3105615c860f27be5,historical,True,2017-04-11,88627361.51561499,0.5846469811630015,"paired saved continuous wallets, not fee subtraction",NOT_ESTIMATED_AFTER_ACCOUNT_PATH_DIVERGENCE
+risk_quota6,X_local,25,OHLC,dc5c1885e66ad359d8331551,historical,True,2017-04-11,96069368.52105144,0.569335067291993,"paired saved continuous wallets, not fee subtraction",NOT_ESTIMATED_AFTER_ACCOUNT_PATH_DIVERGENCE
+risk_quota6_original,F0,25,OHLC,57f63ab6cda2029d95075a36,historical,False,2017-04-11,103455568.55548492,0.730869200386268,"paired saved continuous wallets, not fee subtraction",NOT_ESTIMATED_AFTER_ACCOUNT_PATH_DIVERGENCE
+risk_quota6_original,X_local,25,OHLC,71959f77f6374f61afcaef82,historical,True,2017-04-11,102163121.97324961,0.6196905614344326,"paired saved continuous wallets, not fee subtraction",NOT_ESTIMATED_AFTER_ACCOUNT_PATH_DIVERGENCE

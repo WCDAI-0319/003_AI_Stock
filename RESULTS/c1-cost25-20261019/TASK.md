@@ -36,3 +36,29 @@ Read fixed GitHub02b3da through existing readonlyREST; independently computed bo
 | Publish / CI / natural stop | root sameTASK/STATE/navigation | source exactSHA CI then COMPLETE/stopped, originalAgent pending | no skip/workflow/runner/billing/rerun; nativeWorkboardentry only | Pending |
 
 Only fee35→25bps changes for current threeF0/fullX plusbenchmark on OHLC; original Controller/targets/M/I/S/UNKNOWN/counter/entries/recovery/weights/parking/tickets/T+2/PIT unchanged. Independently regenerate eachnew continuous2017-2025 wallet, no subtracting cost fromoldNAV. First confirm precise prior25identities. Cannot confirm identity ->stop thatcase and report exactgap, no incompatiblelabel/replay. Score strictannual0050wins thencompound; MDDreportonly, no strategy repair/scan/newpath or25grid. No2026/newraw/Champion/FREEZE/LIVE/C2/C3. Workboard existingnativeentry only; ifmissing documentnot-synced/minimalexistingoperatorfollowup, no websitewiring. No SDK/model/permission/oldqueued/Gateway work or unsolicitedmessages. ActualobservedruntimeUNKNOWN, Jevnotfor展示.
+
+## Fixed declaration before outcomes / exactreuse
+
+OriginalAgent namedindex37receiptSHA256 verified; indexSHA1d5d0862d2e6273135fa66e623119c991bd4476cb5d8747dccdc98b19eac1a56. Currentmodel/historicalcase IDs match fixed3parents.791receiptmetadata scan20unique historical25cases, no currentfullX25/no probequota6F0 match; knownoldbenchmark completions not25currentidentity. Exactold25compactRISK_probe244.911647185987x(id96da153dda5af2c5430982ab) andrisk_quota6_original245.006982270563x(id57f63ab6cda2029d95075a36) inputs/settings/recipe/source/P1/P2 hashes matchcurrentF0. Root verifies INTEGRATE imports same rules.Controller object asFRCS, originalbase/planner branches identical; no same-name inference. Neither isX_local. full=False onlychanges persistence; olddaily/metrics retained, orders/fills/holdings/stock-attribution absent -> disclose/reuse, no duplicatewallet togenerate details.
+
+DECLARATION fixed7matrix with2compact reuse +5new(3fullX/quota6F0/0050),7old35full references; allreferences originalhistorical periods/hash/sourceactual identity verified. Actualcost .0025 reaches rt.simulate/Planner/preopenreserve/fees/grossT+2; sourcefunction-copy substitutes explicitfee notjustmetadata. Legacysettings.bps10 template separatelydisclosed; newfingerprint/rate25.4newsynthetic testsPASS afterexpectedmissingmoduleRED: actual25fee/reservation/obligation/NAV, noOLHC, exactControlleralias, max7matrix/2nonreplay. Originalfrozen17calculation sourceverificationPASS. Model/effort/tokens/cache/costUNKNOWN, Jev0, no2026/raw/Championchange.
+
+Existingreadonly reviewer reusedonce atrequestedSolHigh; d78f5ad nativefollowup emptyresponse, hostfinalsourcefindingsreceived. Adopt explicitbpsandcompactboundary; reviewerconditionalControllerbinding obligation independently satisfiedbyroot alias/sourceproof. Strictnative response identity stillUNKNOWN/BLOCKED, no retry orSDKrepair. Workboard nativeentry metadataabsent, notsynced/minimalexistingoperatorfollowup recorded. Rootsolecalculator shareshistoricalinputs/features once; oldCOMPLETE untouched.
+
+New historical RISK_probe complete 259.948910664x, receiptbbdd7d684a8b2e6c5dd1455a; original guards and Controller intact.
+
+New historical risk_quota6 complete 240.218602677x, receipt0a4457d3105615c860f27be5; original guards and Controller intact.
+
+New historical risk_quota6 complete 264.808963252x, receiptdc5c1885e66ad359d8331551; original guards and Controller intact.
+
+New historical risk_quota6_original complete 267.024632429x, receipt71959f77f6374f61afcaef82; original guards and Controller intact.
+
+## Complete fixed costs / necessary validation repair
+
+Only5new historicalwallets calculated,2exactcompact25F0 reused/7full35 reused.25bps F0 all9wins; X_local also9wins, so at25bps gain is compounding not additionalannualwins. CurrentX25=259.948910664/264.808963252/267.024632429倍; highestoriginal,35highestquota6. SomeX25MDDworse thanownF0; reportonly/notranking. No new2026/raw/path/rate/parametersearch or Championchange. No missingcompact ledgers fabricated.
+
+First independentverify exited1 at plain0050 benchmark because reusedstate-wallet verifier expected ticket_audit.csv.gz that no-statebenchmark neverrecords. Source and realorders/fills/holdings existed; rootdiagnosed annotation-vs-ledger assumption, limitedverifierrepair treats missingstateaudit only for0050 and stillreconcilesactualorders/fills/prices/book. No ledger/source-math alteration or strategyresimulation. FinalverifyPASS:10,970days/67,473orders/47,005fills; all67,473 OHLCprices/time/status checked,16,391intradayodd fills;905fullXdeferrals safe.12fullidentities x43scalarproofs,2compact x37seriesderived(no6attribution/per-orderclaim),14KPI/126annualrows/ranking reconcile.180testsPASS85.588s,packagePASS726copied/17frozenfiles. Sourcehelper conditionalfindings accepted withroot aliasandhashproof; strictnative responseidentity staysBLOCKED/UNKNOWN. Onlylocalchecks complete, cloudCIpending.
+
+## Local source acceptance
+
+LOCAL_VALIDATION binds exactcommands/environment/exitcodes, firstverifierfailure+limitedrepair, finalPASS,180testloghash and4newsourcehashes at testedbase34d5ed9. Scoped114Markdown links andall VERIFIED analysisfileshashes checked. One normalsourcepush/CI next; no skip flags/workflow/check/runner/billing changes orreruns. Runtime/root/helper effectiveandtokensUNKNOWN, Workboard unsynced/noentry, originalAgent acceptancePENDING. NewdatedCODE plusDECLARATION/FREEZE bindresearchidentity, originalMODEL/Champion bytesunchanged.

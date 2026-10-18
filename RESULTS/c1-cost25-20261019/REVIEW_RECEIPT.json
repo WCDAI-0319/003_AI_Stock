@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-cost25-20261019",
+  "subtask_id": "cost-source-review",
+  "packet_sha256": "ab16ef85d104d1c174306288a0f229367a88bbbee0b2c9c4fb05bd5acf958d75",
+  "native_tool": "collaboration.followup_task",
+  "agent_id": "/root/state_evidence_review",
+  "native_call_sha256": "d78f5ad54ab80a4fc0ca0b3a6148f118047ec89fc49d2439faba466ac6a0fe06",
+  "native_response": {},
+  "status": "completed",
+  "native_work_started": true,
+  "report": "Source supports conditional reuse of old25bps F0 economics, never same-name identity or F0-to-Xlocal. FRCSstudy80-92 andINTEGRATE91-126 passbps/10000 tosimulate; settings.bps separately fingerprinted and notexecutionfee. CurrentF0cost35study43-45 andfullXposition45-47 explicit.0035; newwrapper mustpass.0025 consistently. FRCSprobe/P3 oldconstructsbaseline/features/controller andP3Planner; currentINTEGRATE probe/P3 similar, butController importfromintegrate_engine vsrules isoutside reviewerallowedsource: root mustprovebinding equivalence. INTEGRATEprobe/quota6original uses samemake_controller/make_planner, sixsellquota/originalparkinggate; rootmustmatch sourceversions/settings/policy/recipe/inputs/calendar/PIT/fee/path/funding/start/defaults/planNone andsavedreceipt. OldfullFalse retainsdaily/metrics/annual/controller/plannerdiagnostics, noorders/fills/holdings; reusecompact availableeconomics, no inventedfullledgers or X_local relabel. CurrentF0 neutralannotations needeconomicidentityproof too. Reviewerreadfive allowedsources only,no data/receipts/tests/wallets/edits/API/delegation. RequestedSOL_HIGH/gpt-6.1-sol/high; observedruntime/model/effort/tokensUNKNOWN.",
+  "runtime_observation": {
+    "model": "UNKNOWN",
+    "effort": "UNKNOWN"
+  }
+}

@@ -27,15 +27,15 @@ accepted_input_blob_sha: 03e020135aef5886a09722adb040e026487fdbf1
 accepted_publication_state_blob_sha: b9d07939cfc24762b3db3aa301f428582f358fdb
 accepted_publication_commit: 02b3da153a427555295871762ed884dce8149bed
 accepted_at: 2026-10-19T00:25:58.548701+08:00
-acceptance_commit: null
+acceptance_commit: 34d5ed9507ae74fa512ecf6433a56a82b62d5174
 request_id: null
 native_receipt_turn_id: 01a14fd4-3265-7e10-a2ed-5fdf8c41611a
 completion_sha: null
 writer_stopped: false
-research_status: ACCEPTED_NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
-workboard_sync: NOT_PERFORMED
+research_status: COMPLETE_FIVE_NEW_TWO_COMPACT_REUSED_NO2026
+local_validation: PASS_180_TESTS_PACKAGE_10970_DAYS_67473_EXECUTION_14_KPI_WITH_COMPACT_LIMITS
+cloud_ci: PENDING_SOURCE_COMMIT
+workboard_sync: NOT_PERFORMED_NO_NATIVE_ENTRY
 
 ## 發布邊界
 
