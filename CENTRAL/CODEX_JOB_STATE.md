@@ -6,8 +6,8 @@ input_blob_sha: 118a3e02603a885ab9afc78852fe354dfd60cc0f
 dispatch_base_main: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
 decision_source_sha: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+native_codex_started: true
 executor: 原 C_AIStock_1；唯一正式 Writer／共享計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 project_decision_actor: claw_aistock
@@ -28,16 +28,16 @@ source_channel_id: C0C866E6LJF
 source_thread_ts: 1792297404.966239
 owner_decision_at_utc: 2026-10-18T12:19:45Z
 
-accepted_input_blob_sha: null
-accepted_publication_state_blob_sha: null
-accepted_publication_commit: null
-accepted_at: null
+accepted_input_blob_sha: 118a3e02603a885ab9afc78852fe354dfd60cc0f
+accepted_publication_state_blob_sha: 5a62f612af8a8a8b20f6cf902e3481313a359db3
+accepted_publication_commit: 2664a017d5cc23b48b315ae0d07826af6e69b612
+accepted_at: 2026-10-18T20:30:21.913719+08:00
 acceptance_commit: null
 request_id: null
-native_receipt_turn_id: null
+native_receipt_turn_id: 01a14efb-24c0-7e82-a0f0-80f037b51c54
 completion_sha: null
-writer_stopped: null
-research_status: NOT_STARTED
+writer_stopped: false
+research_status: ACCEPTED_NOT_STARTED
 local_validation: NOT_RUN
 cloud_ci: NOT_RUN
 workboard_sync: NOT_PERFORMED_DEFERRED
@@ -124,3 +124,7 @@ FORWARD未見資料仍WAITING，Workboard原生同步仍DEFERRED。
 completion_sha與writer_stopped。
 原Writer停止，待原Agent判讀／採納；
 不冒充原Agent已驗收，不由此初始STATE授權下一研究。
+
+## Actual original-Writer admission
+
+Header/currentTASK reflect accepted once; fixed blob/publication, predecessor stopped, original current native turn and clean local fast-forward verified. No sameTASK existed. Initial receipt pushed before implementation; native request reference inTASK, transport request_id not invented.
