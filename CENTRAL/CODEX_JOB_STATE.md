@@ -1,18 +1,19 @@
 # CODEX_JOB_STATE — 目前唯一任務
 
-task_id: c1-position-exit-confirmation-20261018
+task_id: c1-xlocal-state-ablation-20261018
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
-dispatch_base_main: fd368198b46549cf0910453191a0f75120789867
-decision_source_sha: fd368198b46549cf0910453191a0f75120789867
+input_blob_sha: 118a3e02603a885ab9afc78852fe354dfd60cc0f
+dispatch_base_main: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
+decision_source_sha: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: COMPLETE
-native_codex_started: true
-executor: 原 C_AIStock_1 Codex；唯一正式 Writer
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+executor: 原 C_AIStock_1；唯一正式 Writer／共享計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
+project_decision_actor: claw_aistock
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 既有個股退出確認增量，涉及風險語意、持倉、買力與帳務
+main_recommendation_reason: 固定狀態消融，涉及退出風險語意、PIT、持倉與帳務
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
@@ -21,86 +22,105 @@ recommended_main_model: gpt-6.1-sol
 recommended_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/c1-position-exit-confirmation-20261018/TASK.md
-report_path: RESULTS/c1-position-exit-confirmation-20261018/REPORT.md
+task_path: RESULTS/c1-xlocal-state-ablation-20261018/TASK.md
+report_path: RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md
 source_channel_id: C0C866E6LJF
 source_thread_ts: 1792297404.966239
+owner_decision_at_utc: 2026-10-18T12:19:45Z
 
-accepted_input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
-accepted_publication_state_blob_sha: 6d834b22490d38dbd522fd1f406c4c75cf237dba
-accepted_publication_commit: e6aa5a545148246f137490c7802a3b8c7d8b50b4
-accepted_at: 2026-10-18T12:44:35.098748+08:00
-acceptance_commit: 0507290c44203c93d1b9032595f39e68e21ea2f8
+accepted_input_blob_sha: null
+accepted_publication_state_blob_sha: null
+accepted_publication_commit: null
+accepted_at: null
+acceptance_commit: null
 request_id: null
-native_receipt_turn_id: 01a14d51-c1f2-7232-9248-b7fd85da5112
-completion_sha: 40a35b3be1944c483739bce89d261e431be6fc65
-writer_stopped: true
-research_status: COMPLETE_X_LOCAL_RESEARCH_IDENTITY_RETAINED
-local_validation: PASS_167_TESTS_PACKAGE_7140_DAYS_23_KPI
-cloud_ci: PASS_39099241827_SOURCE_40a35b3
+native_receipt_turn_id: null
+completion_sha: null
+writer_stopped: null
+research_status: NOT_STARTED
+local_validation: NOT_RUN
+cloud_ci: NOT_RUN
 workboard_sync: NOT_PERFORMED_DEFERRED
 
-## 機械欄位與發布邊界
+## 初始發布與機械欄位
 
-這是初始發布稿，尚無新 native 受理。
-發布者填 input_blob_sha 為最終發布 INPUT 的實際 Git blob；
-dispatch_base_main 為條件發布前實際核對的 main。
-不得假填發布 commit、受理時間、request、turn 或完成 SHA。
-accepted_publication_commit／state blob 由實際受理者核對填入，
-避免將尚未生成的自身 commit／blob 當作已知證據。
+本檔為初始發布內容，不是native受理證據。
+input_blob_sha由既有發布者計算最終INPUT的實際Git blob並填入。
+dispatch_base_main須核對expected-head，不假填發布後commit。
+若最新HEAD／控制檔不同，先核差異，不強制覆寫或合併範圍。
 
-發布後 header 應為 PUBLISHED_NOT_ADMITTED／native=false；
-這不證明宿主閒置或無執行者。
-TASK／REPORT 路徑為預定位置，不表示已建立。
-原 Agent 核正式發布版本、原 Writer 與同 TASK 受理後才派一次；
-UNKNOWN／accepted／already_running 不重送，不換 ID 繞去重。
-舊 request 僅可用 project_codex_control status 查原值。
+所有accepted／request／turn／完成欄位保持null，
+由實際受理或驗收證據填入，不借前案值。
+本次發布者不建立初始TASK、不寫RUNNING、不啟Codex。
+PUBLISHED_NOT_ADMITTED／native=false不證明Writer閒置或無執行者。
 
-## 前案終態與停止證據
+正式發布與readback到位後，原Agent核原Writer與同task去重，
+才向原Codex一次正式交付。
+UNKNOWN先status核對原request，不換ID、重播、盲重送。
+本任務不處理舊queued、SDK或權限修復。
 
-predecessor_task_id: state-entry-exit-research-20261017
+## 前案驗收／停止證據
+
+predecessor_task_id: c1-position-exit-confirmation-20261018
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true
-predecessor_completion_sha: 52b9486b8a024bbf75fd84fa82601648155a9970
-predecessor_native_turn_id: 01a14910-8775-7ef2-8361-a9d4c513b133
-predecessor_cloud_ci: PASS_39020644098_SOURCE_52b9486
-predecessor_task_blob_sha: e5179e5d39f620fc08b80e427c4a8c69a3c0c0e2
-predecessor_report_blob_sha: be1600f2fece575ee8e79f02828bad10414841de
-before_input_blob_sha: 3c715c29b1cec26eec20b9f2ee2fdc7597df363d
-before_state_blob_sha: d344e6b689bde3b8c16e450ecb79fa3b16dec5b7
+predecessor_source_agent_acceptance: ACCEPTED_LIMITED_RESEARCH_DELIVERY
+predecessor_completion_sha: 40a35b3be1944c483739bce89d261e431be6fc65
+predecessor_closure_sha: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
+predecessor_native_turn_id: 01a14d51-c1f2-7232-9248-b7fd85da5112
+predecessor_ci_run: 39099241827
+predecessor_ci_head_sha: 40a35b3be1944c483739bce89d261e431be6fc65
+predecessor_ci_conclusion: success
+predecessor_verify_check: success
+predecessor_closure_ci: NO_WORKFLOW_RUN_FOUND
+predecessor_task_blob_sha: cace089358a9740b670730c87178c57d61b7ff2d
+predecessor_report_blob_sha: d003c76f12f801c1b1990e0ba0baf6d9231b48e1
+before_input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
+before_state_blob_sha: 22b49a2b8acbe08847c654d9c4cc364293859fec
 
-上述 before blob 來自固定 decision_source_sha。
-發布者須確認最新遠端仍相符；若不符先唯讀重核，不強制覆寫。
-前案20組歷史帳戶已完成，五候選仍F0；2026復用原診斷，
-不重跑、不改寫原TASK／REPORT／FREEZE。
+上述blob與停止／CI資料來自固定decision_source_sha的唯讀成果包：
+.openclaw/tmp/003-c1-review-delivery-d12bfe92-20261018T1210/MANIFEST.json
 
-## 本輪預定範圍與驗收
+原Agent已讀TASK／REPORT／STATE、規則封存、本地驗證、
+CI_EVIDENCE及WRITER_STOP_EVIDENCE，接受前案限定研究交付。
+不將前案研究驗收等同原生helper嚴格receipt全鏈路通過；
+helper返回身份缺口、observed runtime與token仍UNKNOWN。
+不冒稱closure CI PASS或Workboard已同步。
 
-僅三個 probe 候選的 X_local：
-改額外退出確認的風險作用域，不改原硬風控或入場。
-先核該股盤前風險語意；無可靠資料則保留原退出並交付缺口。
-最多三個新歷史帳戶，原F0／X_global／0050精確引用。
-歷史選擇先固定；只有保留的新規則才新增2026診斷。
-未勝F0可負例結案，未觸發不當成效果證據。
+## 本輪固定範圍
 
-實作研究／本地驗證／雲端CI分開保存。
-完成時TASK與STATE須同為真實終態、停止事實及相同completion_sha；
-source CI和敘事closure checks分開。
-原Writer停止後由原Agent判讀自然完成事件及下一個Roadmap增量，
-不由本STATE預授權任何後續派送。
+三probe候選各兩種消融：
+X_local_without_M、X_local_without_I。
+最多六個新增2017–2025連續歷史帳戶。
+不新增同時移除M/I版本，不掃參，不重跑精確同設定。
 
-## Original Writer actual admission
+復用F0／X_global／完整X_local／0050與原來源／帳務。
+只移除指定額外允許條件，原硬guard、UNKNOWN安全集合、
+一次退出確認、原入場／權重／恢復／資金／PIT保持不變。
+35bps單邊含稅總摩擦、15實際票、Preopen／T+2／1m。
+不能隔離額外條件與原硬保護時停止該模擬並記具體缺口。
 
-Header is current: fixed publication/blob and native original C_AIStock_1/current turn verified; cleanfd36819 fast-forward with only two published files, sameTASK absent, priorTASK COMPLETE/stopped. Original Writer accepts once and pushes initial receipt before substantive work. Source request reference retained inTASK; transport request_id UNKNOWN, no invented native grant.
+本輪不新增2026模擬，也不用2026選條件。
+保留Champion／FREEZE，LIVE／C2／C3仍DEFERRED；
+FORWARD未見資料仍WAITING，Workboard原生同步仍DEFERRED。
 
-## 限定研究完成／Writer停止
+## 原Writer實際受理規則
 
-completed_at_utc: 2026-10-18T05:08:39.536648+00:00
-source_sha: 40a35b3be1944c483739bce89d261e431be6fc65
-cloud_run:39099241827/verify PASS exact source
-writer_stopped: true
-source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
+原Writer正式收到後核發布commit／兩blob與唯一task，
+固定accepted INPUT身份與時間，建立唯一初始TASK，
+將STATE記RUNNING／native_codex_started=true，
+實質修改／長計算前單次commit/push並核遠端。
+失敗分列本機受理與遠端未同步，不捏造成功回執。
+後續checkpoint留同TASK，不逐階段push。
 
-3historical X_local三套9/9/159.875662,168.739595,164.861510倍/35bps，3單年2026診斷+37.3247/+37.1533/+37.7060pct較F0和0050更差，未反選。6新wallet/7140日/53643orders/37245fills/1054safe deferrals/23KPI，17references按hash復用；167tests/package與sourceCI全PASS。原硬guard/Controller/目標保留，Champion/FREEZE不換。
+## 完成驗收與停止
 
-自然完成事件交原Agent驗收，Writer停止且未自啟下一輪；workboard原生同步DEFERRED，FORWARD.2～.5待真正未見資料，LIVE/C2/C3保持DEFERRED。額度/observed runtime/token/cost/cacheUNKNOWN；helper實際回收與strict返回欄位缺口分列，不造target或原Agent採納。closure純敘事自然ignore，不加skip-ci、不冒稱closure checks。詳見同TASK/REPORT/LOCAL_VALIDATION/VERIFIED。
+實作研究／本地驗證／雲端CI分列；
+完整對照、事件分母、逐日帳務、獨立KPI、
+必要行為tests／package／source exact-SHA CI留同TASK。
+六個新帳戶完成或逐項具體阻擋；負例不擴網格。
+
+完成／中止由原Writer在TASK與STATE保存一致真實終態、
+completion_sha與writer_stopped。
+原Writer停止，待原Agent判讀／採納；
+不冒充原Agent已驗收，不由此初始STATE授權下一研究。

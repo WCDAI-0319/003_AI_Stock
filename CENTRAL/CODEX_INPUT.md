@@ -1,18 +1,19 @@
-# CODEX_INPUT — C1 個股風險作用域下的退出確認
+# CODEX_INPUT — C1 X_local 市場／個股狀態條件消融
 
-task_id: c1-position-exit-confirmation-20261018
+task_id: c1-xlocal-state-ablation-20261018
 status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
-base_sha: fd368198b46549cf0910453191a0f75120789867
-decision_source_sha: fd368198b46549cf0910453191a0f75120789867
-executor: 原 C_AIStock_1 Codex；唯一正式 Writer／共享計算者
+base_sha: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
+decision_source_sha: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
+executor: 原 C_AIStock_1；唯一正式 Writer／共享計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
-task_path: RESULTS/c1-position-exit-confirmation-20261018/TASK.md
-report_path: RESULTS/c1-position-exit-confirmation-20261018/REPORT.md
+project_decision_actor: claw_aistock
+task_path: RESULTS/c1-xlocal-state-ablation-20261018/TASK.md
+report_path: RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 既有 C1 主線內隔離個股退出適用範圍，涉及盤前風險語意、持倉、買力與帳務；不另設研究方向
+main_recommendation_reason: 已固定的狀態消融設計，涉及退出風險語意、PIT、持倉與完整帳務
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
@@ -24,195 +25,247 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 source_channel_id: C0C866E6LJF
 source_thread_ts: 1792297404.966239
-owner: U0C8661H88K
-project_decision_actor: claw_aistock
-predecessor: state-entry-exit-research-20261017
+owner_decision_at_utc: 2026-10-18T12:19:45Z
+predecessor: c1-position-exit-confirmation-20261018
+predecessor_completion_sha: 40a35b3be1944c483739bce89d261e431be6fc65
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true
-predecessor_completion_sha: 52b9486b8a024bbf75fd84fa82601648155a9970
-predecessor_ci_run: 39020644098
 
-## 授權、來源與發布邊界
+## 授權與發布邊界
 
-承接本來源串 OWNER 對「003 既有 C1 已規劃主線接續至現有完成標準」
-的授權。本任務由 claw_aistock 決定研究增量；既有發布者僅核對契約、
-來源／版本衝突、前案終態與停止證據，計算機械欄位並發布。
+OWNER 已採用原 Agent 提出的 X_local 市場／個股狀態消融，
+承接原 003 C1 主線；本任務不是修復 SDK、權限、事件接線或舊 queued。
 
-來源資料包固定於 decision_source_sha；不是新執行 grant。
-base_sha 由發布者填入發布前實際核對的 main，不得假填為發布 commit。
-發布者以最新 INPUT／STATE blob 作條件更新；若相較來源版本有新任務、
-RUNNING、同範圍衝突或不明受理，保留原檔，交原 Agent 判讀。
-不得將本稿合併進已接受的舊 INPUT。
+原 Agent 已依固定成果包驗收前案限定交付。
+既有發布者只核契約、前案終態／停止、版本與 scope 衝突，
+填機械欄位並作 expected-head、非強制發布及讀回；
+不得代選研究或建立初始 TASK／RUNNING。
 
-發布後 INPUT 固定。收到正式發布 commit／兩檔 blob 後，原 Agent
-另核原 Writer 與同 TASK 受理，才走原 Codex 一次。
-PUBLISHED_NOT_ADMITTED／native=false 不代表宿主無執行者。
-UNKNOWN 先唯讀核對；不得換 ID、重播或盲重送。
+發布前 main 應核對 base_sha；若 HEAD 或 INPUT／STATE 已變，
+先重讀差異。遇新任務、RUNNING、同範圍衝突或受理不明，
+保留現況交原 Agent 判斷，不強制覆寫、不自行合併新範圍。
 
-## 選擇理由與精確新差異
+INPUT 發布即固定。正式發布 commit／blob／readback 到位後，
+原 Agent 核對原 Writer 與同 TASK 去重，才交原 Codex 一次。
+PUBLISHED_NOT_ADMITTED／native=false 不是宿主無執行者的證明。
+UNKNOWN 先查原 request status，不換 ID、不重播、不盲重送。
 
-前案 REPORT／TASK 已 COMPLETE，20 個新增歷史帳戶均未勝各自 F0。
-M／I／MI 入場加價的負結論保持，不重測。
-X 在 P3／CAPITAL 有觸發但降低複利；三個 probe 候選因全域
-risk_active 在 99.09% 交易日為真，X 未觸發，不能作為個股退出負證據。
+## 前案證據與本輪問題
 
-本任務承接 ROADMAP：
-3 事前市場×個股狀態；
-4 條件化持有／退出單機制；
-有支持時才進 6 必要穩健性／候選身份。
-不因缺少正結果啟動交互矩陣或擴大搜尋。
+前案三 probe 的 X_local 歷史均 9/9 勝同成本0050：
+RISK_probe 159.875662倍；
+risk_quota6 168.739595倍；
+risk_quota6_original 164.861510倍。
+2026 已曝光單年診斷均較各自F0與0050差，沒有反選。
 
-唯一策略差異：保持原 Controller 風控與所有原目標生成不變，
-僅把 X 的額外保守繞過判斷，從「任何股票的全域 risk flag」
-改為「該持股的可驗證風險／恢復狀態」。
-不得為啟用 X 而解除該股原風控或延後硬風險退出。
+前案保留 X_local 研究身份，不替換 Champion／FREEZE。
+既有分段、前綴及退出／回補診斷已完成，不重做。
+尚未隔離的是：額外市場條件、額外個股條件各自是否有增量，
+還是改善主要來自安全集合內的一次退出確認。
 
-## 先做語意與復用核對
+本輪承接 ROADMAP 第5必要消融／交互判讀及第6候選穩健性。
+只回答上述有界問題，不擴張狀態分類器、入場或風控設計。
 
-讀 README → CURRENT_STATUS → INPUT／STATE → 同 TASK，
-策略工作讀 MODEL/LATEST_MODEL；依索引增量讀必要原證據／程式。
+## 精確復用
 
-先記錄：
-1. 前案 F0／X、狀態特徵、原風控來源與 receipt/hash。
-2. 該股 blocked／恢復未滿／風險退出是否有盤前可得、可重現的語意。
-3. 全域風險、該股風險、目標移除與 UNKNOWN 的區別。
-4. 與舊 RISK.2／.5 及前案 X 的規則差異，核對有無精確同配置成果。
+沿前案 DECLARATION、HISTORICAL_FREEZE、來源／輸入hash、
+原硬guard trace、Controller、Planner、成交及交割引擎。
+F0／X_global／完整X_local／0050按精確身份引用；
+既有F1、M/I/MI、原研究與前案六個新帳戶保持原身份，不重跑。
 
-若已有精確同配置，復用，不重跑。
-若不能可靠辨識該股風控／退出來源，不用名稱或事後價格猜測；
-先作最小診斷。無法排除硬風險退出誤延後時，停止新增模擬，
-交付具體缺口與可接續位置，交原 Agent 決策。
+接手先列復用清單、receipt/hash與本輪新差異。
+查到精確同設定結果就直接引用，不因新task_id重算。
+純外生特徵共用一次；新帳戶各自逐日承接持倉與資金。
 
-## 固定歷史設計：X_local
+## 固定消融設計
 
-候選只限 RISK_probe、risk_quota6、risk_quota6_original。
-P3／CAPITAL 沒有此全域繞過差異，直接引用前案，不重跑。
+三候選：
+- RISK_probe
+- risk_quota6
+- risk_quota6_original
 
-沿前案 X 的市場 M、個股 I、確認期、UNKNOWN fallback、
-非 0050、實際持股及原目標歸零等條件。
-只在 M／I 允許、該股已知無風險阻擋／未完成恢復、
-且可排除原硬風險退出時，允許第一次連續目標缺席不列 SELL；
+完整對照為前案 X_local：安全集合 S ∧ 額外市場M ∧ 額外個股I。
+M／I定義、原確認與歷史來源完全沿前案，不重新挑門檻。
+
+僅新增兩種設定：
+1. X_local_without_M：S ∧ I，移除額外市場允許條件。
+2. X_local_without_I：S ∧ M，移除額外個股允許條件。
+
+每候選各兩個，最多六個新2017–2025連續歷史帳戶。
+不新增同時移除M與I的版本，不加混合／交叉矩陣。
+不掃確認期、價位、閾值、年份、股票白名單或狀態子群。
+
+「移除條件」只取消該額外允許布林條件，
+不移除原Controller、原core／long袖套中的任何市場／個股硬guard，
+也不移除原風險恢復條件。
+例如移除額外I，不代表解除原ma60、coverage或動能硬保護。
+
+保留共同資料可用性、日期對齊及UNKNOWN安全處理：
+被移除因子為已知但不允許時，該額外否決可被取消；
+缺資料、非有限值、風險語意不明、設定不符或原guard UNKNOWN，
+仍按原安全fallback退出，不把UNKNOWN當成解除風險。
+兩種消融共用與完整X_local一致的有效資料安全邊界。
+報告必須明說這是在相同安全／可觀測集合內的條件消融，
+不能冒稱測到所有缺資料期間取消濾網的效果。
+
+安全集合沿前案：
+該股blocked=false、restore=1且已知；
+繼承真正全域risk已知false；
+core與240D長袖套原pre-ranking硬guard均通過。
+持股無袖套標籤，仍保留原雙袖套保守AND。
+原Controller／targets／restore不改；沿原單次decide與trace一致性。
+不能為讓消融產生交易而放寬此安全集合。
+
+沿原非0050、實際持股、原目標歸零與首次連續缺席判定。
+只保留第一次缺席的一次盤前SELL資格延後；
 第二次照原退出，不保證成交。
-UNKNOWN、該股風控或原因無法安全區分時，一律照原退出。
-不因其他股票被阻擋而一概繞過 X_local。
+確認次數、計數重置、硬風險退出優先與UNKNOWN處理均不改。
+不把未成賣單當買力，不增加倉位以維持原權重。
 
-保持原選股、權重、入場價、加碼、恢復、parking、配票、
-買力與硬風控不變；不為被延後賣單提供買力。
-不得沿用原帳戶未來訂單：新持倉／現金需逐日重新決策。
+若實作無法隔離額外M/I與原硬guard，先最小排錯；
+不可消除的混淆則停止該模擬並報精確缺口，不用近似條件代替。
 
-模擬前保存規則、來源、對照與選擇準則的固定身份。
-最多三個新增 2017–2025 連續帳戶，每候選一個 X_local。
-F0、X_global、F1、0050 和前案 20 帳戶按精確身份引用。
-不掃確認期、閾值、價位、年份或任意子群。
-本任務不新增入場×退出交互；已有入場因子未勝 F0。
+## 歷史固定、選擇與因果界線
 
-## 共同口徑與判讀
+新模擬前保存本輪DECLARATION：
+兩種規則、有效資料安全集合、來源／對照身份、帳戶上限、
+年度評分與停止條件；先固定再計算，不看績效後改定義。
 
-NT$1,000,000；Preopen；2017–2025 連續帳戶。
-單邊 35bps 總摩擦含稅費，完整一買一賣 70bps，不重複加稅。
-0050 同本金、期間、成本與引擎。
-盤前使用當時可得資料一次固定決策；實際 BUY／SELL、
-未成、ETF 與整零拆票每日合計 ≤15。
-維持原 T+2、預留、資料／公司行動／成交代理與 PIT 限制；
-不得預支當日未成交賣款。
+主問題是完整X_local相對消融版的條件增量。
+逐候選同時列F0／X_global／完整X_local／兩消融。
+採近期既有評分：嚴格勝同成本0050的年度數優先，再比較複利；
+平手保留完整X_local，MDD只報不篩選／懲罰／排序。
+9/9偏好、70倍目標、限定研究完成分開報告。
 
-近期選優先按嚴格勝同成本 0050 的年度數，再比較複利；
-9/9 才可稱符合近期逐年全勝偏好，8/9 不冒稱達標。
-MDD 只報，不納入 C1 篩選／懲罰／排序。
-不提高成交率或降低現金就推論提高收益。
+只有消融版按上述評分同時優於各自完整X_local及F0，
+才可建議保留為新研究候選；否則保留完整X_local，
+或如實記錄狀態條件價值未獲支持。
+三候選均完整呈現，不要求每套找到不同winner。
 
-逐候選比較 F0／X_global／X_local：
-全期與逐年、複利／CAGR、勝出年數、MDD／修復／水下時間、
-波動／Sharpe／Calmar、委託／成交、換手／成本、現金／預留、
-曝險／集中與主要股貢獻。
-另列可延後事件分母、實際觸發、風險／UNKNOWN bypass、
-退出未成、再進場與資金排擠。
-無可靠原因欄位，不稱獲利回吐或排名退出的獨立因果估計。
+完整帳戶差額是固定規則的總效果；
+不能將逐單收益或現金流加回原NAV當成獨立因果收益。
+不把低現金、高成交率、少SELL直接等同較佳策略。
+不聲稱識別純停利／排名退出的經濟原因。
 
-若沒有候選勝各自 F0，保留 F0 與否定結果並結案；
-未觸發記 NOT_ACTIVATED，不記策略有效／無效。
+## 共同口徑
 
-若有支持，僅對值得保留者做必要分段、既有前綴及退出／恢復
-配對診斷，優先用已保存帳戶，不拼接各年冠軍。
-只有存在具體成本或成交路徑疑慮時，才預先記理由並補最小
-敏感度；不得藉敏感度展開搜尋。
+本金NT$1,000,000，2017–2025連續帳戶，Preopen。
+單邊35bps含稅費總摩擦，一買一賣70bps，不額外疊稅。
+0050沿同期間、成本與引擎身份。
+盤前只用當時已知資料，一次決定標的／股數／價格／預留。
+每日實際BUY／SELL、未成、ETF及整零拆票合計≤15；
+不是持倉檔數上限，原內部意圖／quota不改。
 
-## 2026 與未見資料
+入場、加碼、恢復、權重、parking、配票與資金政策保持原樣。
+新持倉／現金每日重新生成後續決策，不套用舊未來訂單。
+T+2、confirmed買力、已交割現金、應收應付、預留與經濟現金分列；
+不預支當日未成交賣款。
+PIT、公司行動、缺價、OHLC／venue及容量代理限制沿原身份揭露。
 
-歷史選擇先固定並保存身份，再做 2026 已曝光單年診斷。
-原 F0 獲選則直接引用原結果；新 X_local 被保留才計算對應新帳戶。
-fresh1m、截至原資料 2026-10-12、與同成本 0050 分列。
-不得用 2026 改規則、挑 winner 或稱真正新 OOS。
-不自行取得新資料、恢復 LIVE／C2／C3。
+## 交付與驗收
 
-## Planner、配置與唯一 Writer
+交付：
+- 規則／來源／帳戶receipt與復用清單。
+- 五種對照的全期及逐年KPI、年度勝數、複利／CAGR、
+  MDD／水下與修復、波動／Sharpe／Calmar、
+  成交／換手／成本、曝險／現金／集中／主要股票貢獻。
+- 額外M/I各自已知允許／已知不允許／UNKNOWN分母；
+  實際新增延後、原硬guard與UNKNOWN bypass、第二次缺席、
+  SELL未成及後續資金／再進場變化。
+- 稀疏／重疊事件、樣本集中與資料有效集合限制。
+- 必要分段僅分析已保存新帳戶，不拼接各年最佳；
+  原完整X_local已完成的分段／前綴不重算。
 
-依 execution-planner 在同 TASK 保存復用／新差異／依賴、
-精確讀寫範圍、角色、交付、驗收、選路及採納理由。
-原 Writer 唯一寫正式檔、唯一產生共享資料與新帳戶。
+每個新帳戶保存逐日orders、fills、持倉、現金、NAV、成本與績效。
+新增行為以合成回歸驗證：
+只移除指定額外條件、另一條件仍生效、
+硬guard／UNKNOWN／第二次缺席不被放寬、
+單次Controller狀態、盤前預留與票數限制。
+獨立重建股數／公司行動、grossT+2、買力／預留、NAV、
+費用、逐年與KPI；verifier不得重跑策略。
 
-同批固定 task-local runtime_plan、mapping digest、
-解析請求快照。requested／observed 分開；
-未取得宿主配置、token、費用或 cache 證據均記 UNKNOWN。
-L3 不默默升級，L6 封印及既有限制不變。
+全部六個完成或逐項給出可查的具體阻擋才交付。
+負例同樣結案；不加第七個歷史帳戶或擴網格找正結果。
 
-對安全可並行 OR 所需解析配置不同的可驗收子工作，
-依契約走原生 packet／spawn 或適任既有 followup；
-依賴未完成則等待，不創第二 Writer。
-本輪可隔離的唯讀審查為風險語意／因果邊界，不重算帳戶。
-缺原生能力記 BLOCKED_NATIVE，不把 packet 或合成結果當外派成功。
-Jev 不為展示呼叫，普通唯一選路略過。
+## 2026、未見資料與禁止事項
 
-## 接手、寫入與交付
+本輪只研究2017–2025，不新增2026模擬。
+前案2026只以原身份列為已曝光限制，
+不按其結果選擇條件、年份、股票或閾值。
+若未來需對新身份新增診斷，由原Agent另作明確增量決策，
+不在本任務臨時追加。
 
-實質修改／長計算前，原 Writer 固定 accepted INPUT blob、
-時間、發布 commit／STATE blob，在 STATE 記 RUNNING、
-native_codex_started=true，建立唯一 TASK，單次 commit/push；
-核遠端成功才稱遠端受理。失敗保存本機／遠端差異。
+不取得新raw、不重跑COMPLETE、不更換Champion／FREEZE；
+不恢復LIVE／C2／C3，不啟券商或真資金操作。
+FORWARD.2～.5無真正未見資料維持WAITING。
+不處理舊驗收queued，不修改OpenClaw／SDK／權限／網站／workflow。
 
-可寫：本任務必要的新 CODE／tools／tests、新研究版本身份、
-RESULTS/c1-position-exit-confirmation-20261018、
-必要 ledger/index 導航與 CENTRAL 現況／Roadmap 記錄。
-既有計算與 FREEZE bytes、原報告／帳戶不改寫。
-不修改共用治理、OpenClaw、網站、看板接線或 workflow。
-002、TW_Stock/DATA、Initial_Files 遞迴唯讀；
-本機輸出留 DATA/local，憑證／raw 不提交。
+## Planner與模型／原生證據
 
-交付規則與來源身份、完整帳戶、比較與判讀、必要合成回歸、
-獨立帳務／KPI 核對、package、source SHA 與必要 exact-SHA CI。
-保存精確命令、環境、退出碼與本地／雲端差異。
-本地失敗照常修；額度未知記 UNKNOWN，CI 未跑不記 PASS。
-不加 skip-ci、停 workflow、改 required checks、加購或循環 rerun。
-不為文件重跑研究或反覆完整 audit。
+沿現行DISPATCH_CONTRACT及execution-planner。
+在唯一TASK保存復用、新差異、依賴、角色、
+精確讀寫範圍、交付／驗收、選路、成本估計與採納理由。
+本批維持L3／SOL_HIGH請求，不默默升級或改原配置。
+保存task-local runtime_plan／mapping digest及完整請求快照。
+requested與observed分列；無宿主證據的模型／推理／token／成本／cache
+保持UNKNOWN，不能用映射值冒充觀測值。
 
-STATE 與 TASK 保存一致 COMPLETE／停止事實／completion_sha。
-純敘事 closure 引用 source CI，不冒稱 closure 自身有 checks。
+原C_AIStock_1唯一正式Writer及共享計算者。
+可隔離的唯讀規則／因果核對依Planner安全並行OR配置差異規則，
+有依賴則順序；適任既有helper先核配置與狀態再復用。
+helper不得寫正式檔或重算帳戶，不為展示多開角色。
+packet不是啟動；原生tool／agent／call／receipt／回傳身份需實證。
+缺欄位或能力如實記BLOCKED_NATIVE／UNKNOWN，不偽造target，
+不把前案helper證據缺口重報為已修復。
+原Writer仍須獨立核採納內容，不以helper完成自動判PASS。
+Jev不為展示呼叫；L6封印及現有受限配置不變。
 
-## 主線決策、自然事件與停止點
+## 接手、寫入、Git與CI
 
-在既有 TASK／ROADMAP round 記：
-本輪選擇理由、已完成／新差異、實際模型／推理或 UNKNOWN、
-原 request／native receipt／turn、結果與原 Agent 採納／拒絕、
-自然完成事件後的判斷與下一步。
-不建立假事件、不冒充 actor、不新增 registry／watcher。
+原Writer讀README→CURRENT_STATUS→INPUT／STATE→同TASK，
+策略工作按需讀MODEL及指定原證據。
+核最新遠端、接受固定INPUT blob與發布STATE blob／commit、
+原Writer與同task未重複；不接受後加範圍。
 
-Roadmap 只增量記本輪實際覆蓋，不能把舊 COMPLETE 改成未做，
-也不能把所有狀態／退出假說一概標 COMPLETE。
-Workboard 原生同步目前 DEFERRED：記未同步與原因，
-沿既有可用回報留證，不以文字紀錄冒稱平台已同步，不修改網站。
+實質修改／長計算前，記accepted_at／INPUT身分，
+建立唯一初始TASK及STATE RUNNING／native_codex_started=true，
+單次commit/push並核遠端head。
+push失敗記本機受理／遠端未同步，不報正式遠端受理。
 
-本任務完成後原 Writer 停止，回原 Agent 驗收。
-原 Agent 依本串持續授權判斷下一個既有規劃增量；
-須經前案停止、正式新 INPUT／STATE 與 once/native 受理流程，
-不由 Writer 自行啟動新研究。
+允許本任務必要的新CODE／tools／tests、
+RESULTS/c1-xlocal-state-ablation-20261018、
+新研究版本身份及必要ledger/index導航、
+CURRENT_STATUS／ROADMAP實際進度。
+不改共用治理，不覆寫原帳戶／報告／凍結計算；
+002、TW_Stock/DATA、Initial_Files遞迴唯讀。
+本機輸出／cache／log留DATA/local，raw／憑證不提交。
+單線沿既有授權直接main，正常non-force push，不另造治理。
 
-C1 有界研究可以負例、保留原版結案，不需跑遍矩陣。
-有支持才做必要交互／整合／穩健性及固定候選身份。
-SPEC 70倍目標、近期9/9偏好、研究交付完成分開報告；
-未達目標如實記錄，不無限搜尋。
-FORWARD.2～.5 無真正未見資料列等待，不冒稱完成；
-LIVE／C2／C3 維持 DEFERRED，Champion／FREEZE 不替換。
+實作／研究、本地驗證、雲端CI分列。
+保存精確命令、環境、退出碼、檔案身份與source SHA。
+本地失敗照常修；雲端未跑不報PASS。
+有實際錯誤才區分minutes／storage／billing／一般測試；
+額度無證據記UNKNOWN，不加購、不改required checks／workflow／runner、
+不加skip-ci、不循環rerun。
+必要既有tests／package與source exact-SHA CI通過才完成相關驗收。
+純敘事closure引用source CI，不冒稱closure本身有checks。
 
-普通內部 checkpoint 不逐次通知使用者。
-Roadmap 推進、真正異常或需取捨才向 Jarvis 定向回報；
-所有同任務結果回來源串。超範圍附證據、已試方法與建議方案。
+完成或中止時TASK／STATE保存一致終態、completion_sha及停止事實。
+原Writer停止；本任務不授權自行開下一研究。
+
+## 原Agent驗收、Roadmap與回報
+
+同TASK保留中間決策、requested／observed配置、
+實際request／receipt／turn、自然完成及原Agent待驗收邊界。
+原Writer不得冒充claw_aistock已採納結果或已決定下一輪。
+
+ROADMAP僅更新本輪消融的實際覆蓋與剩餘限制，
+舊COMPLETE不重標未做，也不把整個主線標全完成。
+Workboard原生同步仍DEFERRED；保存未同步與原因，
+既有TASK／Roadmap文字不冒充原生同步，不修改網站接線。
+不新增watcher／registry／假事件或冒充actor。
+
+普通checkpoint留TASK，不逐次通知使用者。
+Roadmap推進、真正異常或需取捨時定向Jarvis，回同來源串。
+成果完成後交原Agent驗收及決定下一步；
+任何後續研究仍須前案停止、新正式發布及原once/native受理流程。
