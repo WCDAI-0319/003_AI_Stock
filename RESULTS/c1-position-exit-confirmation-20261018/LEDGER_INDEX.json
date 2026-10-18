@@ -1,0 +1,38 @@
+[
+  {
+    "id": "93a174b71cfcb0355045d3cb",
+    "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb",
+    "source_folder": "DATA/local/outputs/c1-position-exit-confirmation-20261018/93a174b71cfcb0355045d3cb",
+    "receipt_sha256": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df"
+  },
+  {
+    "id": "4ac60bd3676c64db9fb68e21",
+    "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21",
+    "source_folder": "DATA/local/outputs/c1-position-exit-confirmation-20261018/4ac60bd3676c64db9fb68e21",
+    "receipt_sha256": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439"
+  },
+  {
+    "id": "8ce72a9410206fd1888f5039",
+    "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039",
+    "source_folder": "DATA/local/outputs/c1-position-exit-confirmation-20261018/8ce72a9410206fd1888f5039",
+    "receipt_sha256": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e"
+  },
+  {
+    "id": "8bc49a312a02ba6ff1d8fa95",
+    "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95",
+    "source_folder": "DATA/local/outputs/c1-position-exit-confirmation-20261018/8bc49a312a02ba6ff1d8fa95",
+    "receipt_sha256": "af61cb6c137c19d72a3ada217577bcbf24a9f7c3a957e7b4f11844191290c5e7"
+  },
+  {
+    "id": "1e8312181d64baeaf0017610",
+    "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610",
+    "source_folder": "DATA/local/outputs/c1-position-exit-confirmation-20261018/1e8312181d64baeaf0017610",
+    "receipt_sha256": "0494ae33ded011e88b2e5ae2151518b1170e670d0d31562a52c98ce553641f99"
+  },
+  {
+    "id": "f41e9d6e4f4bc49da12ac222",
+    "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222",
+    "source_folder": "DATA/local/outputs/c1-position-exit-confirmation-20261018/f41e9d6e4f4bc49da12ac222",
+    "receipt_sha256": "f01206133ad57171121df349949a16a2b237004d05ef2b28f4d9ef5673f022cd"
+  }
+]

@@ -30,14 +30,14 @@ accepted_input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
 accepted_publication_state_blob_sha: 6d834b22490d38dbd522fd1f406c4c75cf237dba
 accepted_publication_commit: e6aa5a545148246f137490c7802a3b8c7d8b50b4
 accepted_at: 2026-10-18T12:44:35.098748+08:00
-acceptance_commit: null
+acceptance_commit: 0507290c44203c93d1b9032595f39e68e21ea2f8
 request_id: null
 native_receipt_turn_id: 01a14d51-c1f2-7232-9248-b7fd85da5112
 completion_sha: null
 writer_stopped: false
-research_status: ACCEPTED_SEMANTICS_PENDING
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
+research_status: COMPLETE_X_LOCAL_RESEARCH_IDENTITY_RETAINED
+local_validation: PASS_167_TESTS_PACKAGE_7140_DAYS_23_KPI
+cloud_ci: PENDING_SOURCE_PUSH_QUOTA_UNKNOWN
 workboard_sync: NOT_PERFORMED_DEFERRED
 
 ## 機械欄位與發布邊界

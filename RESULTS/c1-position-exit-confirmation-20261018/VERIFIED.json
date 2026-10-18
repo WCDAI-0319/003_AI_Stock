@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "new_historical_wallets": 3,
+  "new_forward_wallets": 3,
+  "reused_references": 17,
+  "totals": {
+    "days": 7140,
+    "orders": 53643,
+    "fills": 37245
+  },
+  "kpi_rows": 23,
+  "deferred_observations_verified": 1054,
+  "simulations_in_verifier": 0,
+  "checks": [
+    "fixed identity/freeze/no2026 tuning",
+    "per-position known/probe restore/inherited-risk and both original hard guards",
+    "independent corporate quantity/grossT+2/preopen reservations/NAV/cost/annual/MDD/vol/Sharpe",
+    "allKPI/annual rows"
+  ],
+  "analysis_files": {
+    "RESULTS/c1-position-exit-confirmation-20261018/REPORT.md": "2cceca1455065ae4b359351d11701169cb861b764038037342fbd31a2fcbc203",
+    "RESULTS/c1-position-exit-confirmation-20261018/annual_comparison.csv": "ace05cf95de976a4e76d1ebb14b3e084b276e7b74d3f0eb2fcb416c31bb7480b",
+    "RESULTS/c1-position-exit-confirmation-20261018/cash_comparison.csv": "17cf36a12e212608ce6b357800f110b47c6e7131b1ec69d0c5780732bcd3d0a8",
+    "RESULTS/c1-position-exit-confirmation-20261018/execution_scenes.csv": "ef3cea06c93bd0219a7b691f9867bf6d3b7a1ade05fe405d177fd1484a5cd5ad",
+    "RESULTS/c1-position-exit-confirmation-20261018/exit_event_denominators.csv": "e41971442c922f7bf72b8dd9d9f4e789e08f91d799f2f1288f2e58b18821d4a1",
+    "RESULTS/c1-position-exit-confirmation-20261018/exit_reentry.csv": "53ec7d9911bfac5c01ad682df6503b85f1b5ef6f44cbfe1e28ce91373671f3ca",
+    "RESULTS/c1-position-exit-confirmation-20261018/kpi_comparison.csv": "ec35445176db9c33e35dd1b20c1e8b3249cdd12568356681f388897851ab3dc5",
+    "RESULTS/c1-position-exit-confirmation-20261018/prefix_selection.csv": "de340445cd59fbf2ce4116102bb6b1fcc6303907add17092d161b3efe2d2d4e7",
+    "RESULTS/c1-position-exit-confirmation-20261018/segments.csv": "0645c811c6ca1238a5ad50b0ff60533ff1f4262cc24a22519761f20202a4447e",
+    "RESULTS/c1-position-exit-confirmation-20261018/stock_attribution_delta.csv": "ce4cfd62fa762ffeb03723fbf862a0d80d064bd77f351ef4bf4f73265066febf",
+    "RESULTS/c1-position-exit-confirmation-20261018/top_profit_stocks.csv": "c471358fbc3b1e0a303dfff9374e623fcf1731f68d1b07c6b373f10ea7583a24",
+    "tools/position_research.py": "8e2590eb5b4f7a7007cfdd3063f25aff00efb9721ae0368b478122dfc833ce5f",
+    "tests/test_position_exit.py": "e7d3172933a91276529777cb6b984d831f905d2a72f35f6d588d096bac4bee86"
+  },
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "token_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

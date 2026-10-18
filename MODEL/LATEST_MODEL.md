@@ -37,4 +37,6 @@ PIT 資料／固定 targets
 
 P4前綴研究候選另存[c1_p4_walkforward_20261016](c1_p4_walkforward_20261016/strategies.json)，不替換上述目前版本。新增prefix選擇器只讀完成年度分數；沿用P3 Controller、P1 Planner及共同連續帳戶，沒有預建新架構。該輪固定P3是當時歷史最高複利；P4只是明示冷啟動／族偏誤的前綴協定，2026同規則診斷不能稱新OOS。更新資料與未見區間比較方式見[PROSPECTIVE](../RESULTS/c1-p4-walkforward-20261016/PROSPECTIVE.json)。
 
-最新研究版本：[c1_integrate_20261016](c1_integrate_20261016/strategies.json)。preopen P3→RISK probe→quota6＋原parking gate，同一帳戶514.436168倍／9勝；2026+64.5827%仍輸P3與0050，未替換Champion。可攜重播CODE/replay_c1_integrate.py先核已發布receipt，不重跑相同帳戶；新輸入用獨立manifest。研究結果及負例只在[原報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)，不增加架構／history副本。
+前一輪10bps研究版本：[c1_integrate_20261016](c1_integrate_20261016/strategies.json)。preopen P3→RISK probe→quota6＋原parking gate，同一帳戶514.436168倍／9勝；2026+64.5827%仍輸P3與0050，未替換Champion。可攜重播CODE/replay_c1_integrate.py先核已發布receipt，不重跑相同帳戶；新輸入用獨立manifest。研究結果及負例只在[原報告](../RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md)，不增加架構／history副本。
+
+最新35bps研究身份：[c1_position_exit_20261018](c1_position_exit_20261018/strategies.json)，三probe的X_local只改額外退出確認之風險作用域，保留原硬guard。2017–2025三套9/9、159.88～168.74倍；2026已曝光單年約+37%、較各自F0更差，尚非實盤支持或新OOS。仍不替換唯一目前Champion/FREEZE；與舊10bps514倍口徑分開。[本報告](../RESULTS/c1-position-exit-confirmation-20261018/REPORT.md)。

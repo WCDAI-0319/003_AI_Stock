@@ -1,0 +1,52 @@
+{
+  "status": "RESEARCH_ONLY_NOT_CHAMPION",
+  "task": "c1-position-exit-confirmation-20261018",
+  "entrypoint": "CODE/run_position_exit.py",
+  "declaration": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json",
+  "declaration_sha256": "3ffa4dc7ceb06415d8181c286320567959a0302728bda315c41eace17dc78626",
+  "historical_freeze_sha256": "91090df628645048aaa169058cbe708bfdf3f401153d68ebbd201d1719803463",
+  "rules": "X_local with known no held risk/no inherited risk and BOTH original sleeve guards; first target absence only; original entries/targets/funding unchanged",
+  "bps": 35,
+  "funding": "preopen",
+  "actual_ticket_cap": 15,
+  "forward_cutoff": "2026-10-12",
+  "forward_classification": "EXPOSED_DIAGNOSTIC_NOT_NEW_OOS",
+  "cases": [
+    {
+      "name": "RISK_probe",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      },
+      "historical_id": "93a174b71cfcb0355045d3cb",
+      "forward_id": "8bc49a312a02ba6ff1d8fa95",
+      "historical_multiple": 159.87566222068625,
+      "historical_wins_vs0050": 9,
+      "forward_return": 0.37324656156303204
+    },
+    {
+      "name": "risk_quota6",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "historical_id": "4ac60bd3676c64db9fb68e21",
+      "forward_id": "1e8312181d64baeaf0017610",
+      "historical_multiple": 168.73959473109468,
+      "historical_wins_vs0050": 9,
+      "forward_return": 0.37153274185449336
+    },
+    {
+      "name": "risk_quota6_original",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "historical_id": "8ce72a9410206fd1888f5039",
+      "forward_id": "f41e9d6e4f4bc49da12ac222",
+      "historical_multiple": 164.86151045574564,
+      "historical_wins_vs0050": 9,
+      "forward_return": 0.37706034173803227
+    }
+  ]
+}

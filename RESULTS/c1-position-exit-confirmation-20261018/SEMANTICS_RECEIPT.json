@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-position-exit-confirmation-20261018",
+  "subtask_id": "position-risk-semantics",
+  "packet_sha256": "dfeb6f3c664bb53d79f57771bfa0a79e454bfc7278899415152d7c9874a39b2e",
+  "native_tool": "collaboration.followup_task",
+  "agent_id": "/root/state_evidence_review",
+  "native_call_sha256": "4feac08a0c35d18f821cdd421d5c147921b1101047a60e99453d2cb5655848be",
+  "native_response": {},
+  "status": "completed",
+  "native_work_started": true,
+  "report": "Original per-stock probe has known blocked=restore<1 and25pct restore every3 valid confirmations; global any-blocked is overbroad. restore-only X_local unsafe because core/240D long hard-zero eligibility/liquidity/shock/trend/coverage/positive-return failures are not in base risk_active. Parent must trace original pre-ranking hard guards or preserve exit. No pure rank/profit attribution. Root resolved actual core mixture+i1_i2/none and momentum240 path; conservative both-sleeve guard trace, known no held risk/no inherited risk, else original exit; source math unchanged.",
+  "runtime_observation": {
+    "model": "UNKNOWN",
+    "effort": "UNKNOWN"
+  }
+}

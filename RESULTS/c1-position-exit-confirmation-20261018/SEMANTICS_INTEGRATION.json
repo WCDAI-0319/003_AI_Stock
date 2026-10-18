@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-position-exit-confirmation-20261018",
+  "subtask_id": "position-risk-semantics",
+  "native_admitted": false,
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Original per-stock probe has known blocked=restore<1 and25pct restore every3 valid confirmations; global any-blocked is overbroad. restore-only X_local unsafe because core/240D long hard-zero eligibility/liquidity/shock/trend/coverage/positive-return failures are not in base risk_active. Parent must trace original pre-ranking hard guards or preserve exit. No pure rank/profit attribution. Root resolved actual core mixture+i1_i2/none and momentum240 path; conservative both-sleeve guard trace, known no held risk/no inherited risk, else original exit; source math unchanged.",
+  "integration_decision": "SOURCE_FINDINGS_ACCEPTED_WITH_PARENT_ORIGINAL_GUARD_TRACE",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "strict_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "actual_host_completion_evidence": "agent FINAL_ANSWER sender/root/state_evidence_review; no simulations or writes",
+  "no_redispatch": true
+}

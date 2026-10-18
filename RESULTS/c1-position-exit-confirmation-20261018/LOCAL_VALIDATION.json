@@ -1,0 +1,45 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26220-SP0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "shell": "PowerShell7",
+    "pycache": "DATA/local/pycache"
+  },
+  "tested_base_sha": "0507290c44203c93d1b9032595f39e68e21ea2f8",
+  "binding": "source file hashes plus source commit in sameTASK after push",
+  "files": {
+    "CODE/run_position_exit.py": "894dbe5b7d273c58dafc3b82495b957c0dba5499fc5f73bcb97bd400670f4b46",
+    "CODE/position_exit_20261018/local_exit.py": "b33926a2d08ae12db1d646358d9d15a707c089b87055171f11d4897dbec46f85",
+    "CODE/position_exit_20261018/study_position.py": "4225bd394ac81650f5fb07e805ee53358a8549d7addf5c64ba88c37dca9c8bcc",
+    "tools/position_research.py": "8e2590eb5b4f7a7007cfdd3063f25aff00efb9721ae0368b478122dfc833ce5f",
+    "tests/test_position_exit.py": "e7d3172933a91276529777cb6b984d831f905d2a72f35f6d588d096bac4bee86"
+  },
+  "checks": [
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "167testsPASS",
+      "seconds": 80.758,
+      "log": "DATA/local/outputs/c1-position-exit-confirmation-20261018/tests.log"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726source identities/17frozen calculation bytesPASS"
+    },
+    {
+      "command": "python tools/position_research.py verify",
+      "exit_code": 0,
+      "result": "7140accountdays/53643orders/37245fills/1054safe deferrals/23KPI PASS",
+      "log": "DATA/local/outputs/c1-position-exit-confirmation-20261018/verify.log"
+    }
+  ],
+  "cloud_difference": "existing UbuntuPython3.12 tests/package; rawinput/account/guard verification local separately",
+  "actions_quota": "UNKNOWN",
+  "jev_calls": 0,
+  "actual_root_model": "UNKNOWN",
+  "actual_root_effort": "UNKNOWN",
+  "root_helper_tokens_cost_cache": "UNKNOWN"
+}

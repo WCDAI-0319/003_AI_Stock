@@ -16,11 +16,11 @@
 | 基礎：BUY根因，C1-CAPITAL | 診斷COMPLETE | 未成主要是模型限價未觸；shadow不是策略收益 | [根因報告](../RESULTS/c1-buy-fill-rootcause-20261016/REPORT.md)／[VERIFIED](../RESULTS/c1-buy-fill-rootcause-20261016/VERIFIED.json) | 原因、預留、去重分布與兩假說 | 近期先回答「買到後依原出場規則，整體賺多少」 |
 | 1．完整帳戶對照，C1-CAPITAL×INTEGRATE | COMPLETE；本輪已交付 | 原版／理想成交診斷／首次建倉1.00，最終複利差多少 | 五固定候選、既有35bps帳戶與同成本0050 | 同一連續帳戶全KPI、逐日帳務與訂單 | 結果支持調買法、資金、訊號或出場哪個瓶頸 |
 | 2．結果Read與歸因，C1-CAPITAL×RISK×SELECT | COMPLETE；停在下一決策點 | 新增買到、原已成變貴／縮量、資金排擠、持有／退出的效果 | 完整帳戶對照 | 全期／逐年差異與機制分解，不能僅看標記收益 | 確定下一項少量增量，不預定根因 |
-| 3．事前市場×個股狀態，C1-RISK×SELECT | PLANNED | 上行／下行／震盪／轉折／UNKNOWN能否事前辨識 | 先Read，再用既有可重現訊號／原G可得部分 | 定義、覆蓋、切換／延遲、稀疏格／集中與誤判 | 狀態是否足以支持條件規則；不逐格選最佳 |
-| 4．條件化單機制，C1-SELECT／CAPITAL／RISK | PLANNED | 選股、配置、買法、持有停利、認賠與恢復，哪項有增量 | 固定狀態與瓶頸；下方假說矩陣 | 每次只改一項、固定原策略對照 | 無改善留否定結果；不要求每候選各一套規則 |
+| 3．事前市場×個股狀態，C1-RISK×SELECT | 固定價格四態子集已測；其餘PLANNED | 上行／下行／震盪／轉折／UNKNOWN能否事前辨識 | 先Read，再用既有可重現訊號／原G可得部分 | 定義、覆蓋、切換／延遲、稀疏格／集中與誤判 | 狀態是否足以支持條件規則；不逐格選最佳 |
+| 4．條件化單機制，C1-SELECT／CAPITAL／RISK | M/I/MI及X_local已測；其餘PLANNED | 選股、配置、買法、持有停利、認賠與恢復，哪項有增量 | 固定狀態與瓶頸；下方假說矩陣 | 每次只改一項、固定原策略對照 | 無改善留否定結果；不要求每候選各一套規則 |
 | 5．必要交互及連續帳戶整合，C1-INTEGRATE | 新增PLANNED；舊五階段COMPLETE | 局部優點能否合起來，切換有何代價 | 至少一項支持的單機制，不要求全分支完成 | 少量兩兩交互、消融、同一帳戶整合 | 是否保留新研究候選；不自動替換Champion |
-| 6．穩健性／候選身份，C1-INTEGRATE×FORWARD.1 | 新版本PLANNED；舊協定COMPLETE | 年度／成本／路徑／前綴及相鄰條件是否穩定 | 整合或值得保留的單項候選 | 按需敏感度、固定程式／參數／來源與已見邊界 | 凍結後才做2026已曝光診斷；無優勢保留原版 |
-| 7．未見觀察，C1-FORWARD.2～.5 | PLANNED | 真正未見資料下是否延續 | 固定身份＋新manifest／新資料 | 連續帳戶延長、同期0050／觀察數、持續累積 | 短樣本不足不換規則；無新資料不阻斷歷史研究 |
+| 6．穩健性／候選身份，C1-INTEGRATE×FORWARD.1 | X_local必要分段與身份已完成；其他PLANNED／舊協定COMPLETE | 年度／成本／路徑／前綴及相鄰條件是否穩定 | 整合或值得保留的單項候選 | 按需敏感度、固定程式／參數／來源與已見邊界 | 凍結後才做2026已曝光診斷；無優勢保留原版 |
+| 7．未見觀察，C1-FORWARD.2～.5 | WAITING真正未見資料 | 真正未見資料下是否延續 | 固定身份＋新manifest／新資料 | 連續帳戶延長、同期0050／觀察數、持續累積 | 短樣本不足不換規則；無新資料不阻斷歷史研究 |
 | 實盤差異／紙上，C1-LIVE.1～.5 | DEFERRED | 公司行動、缺價、零股／停牌、券商日內買力／交割、容量 | 具體可用證據，操作另行授權 | 已驗／UNKNOWN／影響、紙上批次紀錄 | 再決定是否落地，不自動串券商／下單 |
 | C2最低回撤／C3平衡 | DEFERRED | 待恢復各自目標與取捨 | 使用者另有指示 | 同口徑KPI與曝險；C2不能全程現金 | 不把C1的MDD只報政策套給C3 |
 | Workboard原生同步 | 未啟動／DEFERRED | 專案包含關係與阻擋依賴須分開 | 既有穩定Job／階段文字即可工作 | 若另授權再對應原生schema | 平台看板不是研究前置 |
@@ -140,3 +140,11 @@ M／I／MI目前全為PLANNED，未預設低風險追價、高風險低接一定
 | Workboard同步 | 未啟動／DEFERRED | Project→原六Job→階段為包含；parent阻擋依賴另建正確映射，平台不是研究前置 |
 
 `COMPLETE`只表示原指定範圍交付，不表示所有問題解決；`PLANNED`未授權、`DEFERRED`擱置。本輪遵循[精簡派工](DISPATCH_CONTRACT.md)／[工作規則](WORKSPACE_POLICY.md)，唯一原Writer，不分派文書helper，不為展示呼叫Jev、不讀無關key。已完成計算按身份復用，共用輸入與帳戶一次處理；不向002寫入／push。Roadmap文件任務當時已完成；其後僅c1-buy-fill-wallet-20261016獲授權研究至本輪決策點。**完整帳戶對照交付後停止；後續條件化／新優化、FORWARD未見觀察、LIVE、C2／C3、看板均未啟動。**
+
+## 2026-10-18原主線增量：X_local（限定本輪）
+
+決策actor為claw_aistock，來源INPUT e6aa5a5/blob6332cbec，承接C1既有3/4、有支持才6；原Writer只執行，不代寫原Agent驗收或下一輪決策。前案M/I/MI與X_global維持COMPLETE/原負例，沒有改成未做。
+
+本輪先核個股restore/blocked與未標於base flag的原core/240D長袖套硬guard；雙袖套安全且已知才允許X_local多1次盤前退出確認，原Controller/目標/入場/資金不變。最多3新歷史實際完成3，三套由8勝到9勝/159.875662、168.739595、164.861510倍；按歷史固定身份保留。必要分段/前綴/退出回補/成本與集中診斷採已保存帳戶，不新增交互或掃參；2026歷史封存後3次單年診斷約+37%，較F0差，未反選。細節[本報告](../RESULTS/c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](../RESULTS/c1-position-exit-confirmation-20261018/TASK.md)。
+
+原native turn01a14d51-c1f2-7232-9248-b7fd85da5112，受理0507290已push；L3請求SolHigh/實測UNKNOWN，1位既有readonly helper回收，原harness空followup回傳使嚴格native_response.target關聯UNKNOWN，未偽造或另開Writer。7,140新日帳/23KPI獨立核對PASS，167tests/package PASS，source雲端CI待核；自然完成事件尚未宣稱，待同TASK回執。Workboard原生同步未做/DEFERRED（本輪不改既有網站接線），不是平台已同步。FORWARD.2～.5等待真未見資料，LIVE/C2/C3及Champion不變；完成後Writer停止，原Agent再驗收及決定下一個既有主線增量，未預授權下一派送。
