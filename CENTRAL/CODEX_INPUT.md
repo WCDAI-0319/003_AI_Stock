@@ -1,64 +1,218 @@
-# CODEX_INPUT — 狀態 × 入場品質 × 退出研究
-task_id: state-entry-exit-research-20261017
+# CODEX_INPUT — C1 個股風險作用域下的退出確認
+
+task_id: c1-position-exit-confirmation-20261018
 status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
-base_sha: ab131570d58fa09fc9993d73b34e2279557cd93c
-executor: 原 C_AIStock_1 Codex；唯一正式Writer
+base_sha: fd368198b46549cf0910453191a0f75120789867
+decision_source_sha: fd368198b46549cf0910453191a0f75120789867
+executor: 原 C_AIStock_1 Codex；唯一正式 Writer／共享計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
+task_path: RESULTS/c1-position-exit-confirmation-20261018/TASK.md
+report_path: RESULTS/c1-position-exit-confirmation-20261018/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 方向已定，既有框架內的實作、因果診斷與驗證；不得默默升級
+main_recommendation_reason: 既有 C1 主線內隔離個股退出適用範圍，涉及盤前風險語意、持倉、買力與帳務；不另設研究方向
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
 recommended_main_profile: SOL_HIGH
 recommended_main_model: gpt-6.1-sol
 recommended_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-delivery: 原Slack研究串承接，正式送入原Codex一次；僅native receipt證明啟動
 source_channel_id: C0C866E6LJF
-source_thread_ts: 1792198501.564309
-source_supplement_ts: 1792221496.115919
-predecessor: level-reference-consolidation-20261017 COMPLETE／writer_stopped=true；成果ec6052cefcd3aed9ba793d2f99c353ec0966f71b／CI38932130368 PASS；原TASK及STATE停止證據一致
+source_thread_ts: 1792297404.966239
+owner: U0C8661H88K
+project_decision_actor: claw_aistock
+predecessor: state-entry-exit-research-20261017
+predecessor_status: COMPLETE
+predecessor_writer_stopped: true
+predecessor_completion_sha: 52b9486b8a024bbf75fd84fa82601648155a9970
+predecessor_ci_run: 39020644098
 
-## 發布及受理邊界
+## 授權、來源與發布邊界
 
-本INPUT合併原研究來源與發布前既有Actions補充，不新增研究範圍。以上profile/model/effort為本次映射快照解析的建議，非宿主已觀測配置。原Writer承接前仍須核對最新遠端、同範圍任務及原native狀態；若已有受理、RUNNING、同檔衝突或狀態不明，不覆寫／不重送／不另開Writer。PUBLISHED_NOT_ADMITTED與native=false不是無執行者的證明。
+承接本來源串 OWNER 對「003 既有 C1 已規劃主線接續至現有完成標準」
+的授權。本任務由 claw_aistock 決定研究增量；既有發布者僅核對契約、
+來源／版本衝突、前案終態與停止證據，計算機械欄位並發布。
 
-依CENTRAL/DISPATCH_CONTRACT.md：發布後內容固定；原Codex接受原INPUT blob，讀README→CURRENT_STATUS→INPUT／STATE→同TASK，實質修改／長計算前單次commit/push RUNNING／native_codex_started=true與初始TASK並核遠端head。接受SHA、時間、受理commit與原生receipt由實際受理者記錄，不預填。共用治理若需變更留後續增量，不擴張本任務。
+來源資料包固定於 decision_source_sha；不是新執行 grant。
+base_sha 由發布者填入發布前實際核對的 main，不得假填為發布 commit。
+發布者以最新 INPUT／STATE blob 作條件更新；若相較來源版本有新任務、
+RUNNING、同範圍衝突或不明受理，保留原檔，交原 Agent 判讀。
+不得將本稿合併進已接受的舊 INPUT。
 
-## 原研究來源全文
-Slack channel C0C866E6LJF，message/thread 1792198501.564309；作者 WCDAI（U0C8661H88K）。
+發布後 INPUT 固定。收到正式發布 commit／兩檔 blob 後，原 Agent
+另核原 Writer 與同 TASK 受理，才走原 Codex 一次。
+PUBLISHED_NOT_ADMITTED／native=false 不代表宿主無執行者。
+UNKNOWN 先唯讀核對；不得換 ID、重播或盲重送。
 
-<@U0C96D2Q1PE|Agent_AIStock> *GO｜003 下一輪研究：狀態 × 入場品質 × 退出*
-TASK：`state-entry-exit-research-20261017`。使用者已授權本次研究並要求改回 Slack 直接派工；本訊息為任務來源。僅限 `WCDAI-0319/003_AI_Stock`，交原 `C_AIStock_1`／Codex thread `01a1318f-191d-71e2-aab7-52a5f0f6d9f2` 單一 Writer 承接。
+## 選擇理由與精確新差異
 
-*主 Agent 建議 L3（目前 GPT-6.1 Sol High）*：方向已定，本輪主要為既有框架內的實作、因果診斷與驗證，不因研究題目大而用 L5。使用者正在檢討自動選級，本次先按 L3 承接；遇需改變主 Agent 配置，先回報具體原因，本次不得默默升級。L6封印不變。
+前案 REPORT／TASK 已 COMPLETE，20 個新增歷史帳戶均未勝各自 F0。
+M／I／MI 入場加價的負結論保持，不重測。
+X 在 P3／CAPITAL 有觸發但降低複利；三個 probe 候選因全域
+risk_active 在 99.09% 交易日為真，X 未觸發，不能作為個股退出負證據。
 
-先核對最新遠端 CURRENT_STATUS／CODEX_INPUT／STATE／研究交付與原 native 狀態，確認前案 level-reference-consolidation-20261017 已結束及 Writer 閒置。若已有同範圍任務就沿用，勿另建重複研究；若 RUNNING 或同檔衝突，保留原 INPUT 並排隊，不覆寫。依既有 DISPATCH_CONTRACT 將本訊息承接成正式任務，再正式送入原 Codex 一次；只以 native receipt 證明啟動，結果不明不重送。
+本任務承接 ROADMAP：
+3 事前市場×個股狀態；
+4 條件化持有／退出單機制；
+有支持時才進 6 必要穩健性／候選身份。
+不因缺少正結果啟動交互矩陣或擴大搜尋。
 
-*研究範圍*
-1. 復用003最新已驗證 baseline、candidate、成交與現金診斷，先列既有證據與未解缺口，避免重跑已完成研究。
-2. 研究「市場／個股狀態 × 入場品質 × 後續退出」交互作用；優先釐清掛單未成交、現金閒置、追價成本與退出機制如何共同影響各 candidate。區分訊號未入選、資金／配額限制、委託未成交與主動留現，勿把全部現金視為拖累。
-3. 沿用003現有候選與成本口徑，先做必要單因素對照，再做有限交叉矩陣；每個candidate可有不同執行策略，須附可驗證依據，不以提高成交率直接推論提高報酬。若需比較成本情境，清楚標示單邊／來回及是否含稅，勿重複計入。
-4. 2017–2025作研究，2026僅保留驗證／診斷，不用來反覆選參；遵守既有PIT、盤前決策、持倉與每日委託／action限制，不做年份特例。正式Champion／FREEZE依既有規則，未獲相應授權不替換。
-*Planner與交付*
-按現行L級映射與已驗收Planner規則一次切成可驗收工作包；共享資料／計算只做一次，同檔不並行修改。建議最多2位適任既有helper，僅在可獨立驗收且能降低總成本時使用，coordinator統整交叉結果；不為展示外派或跑模型比較另增計算。
-交付：原因拆解與交叉矩陣、各candidate策略及2017–2025逐年／總複利／CAGR／MDD／成交率／平均現金／換手與成本比較、2026獨立結果、建議採納或保留理由、必要驗證與SHA／CI。無法取得的遙測標UNKNOWN，不虛報Token節省。
-沿用既有工具與治理，不修改OpenClaw／Workboard接線、不重做治理。連續完成至驗證、commit、push及回收。Slack本串僅回已啟動／已結束／卡關＋必要摘要；細節留同一TASK。
+唯一策略差異：保持原 Controller 風控與所有原目標生成不變，
+僅把 X 的額外保守繞過判斷，從「任何股票的全域 risk flag」
+改為「該持股的可驗證風險／恢復狀態」。
+不得為啟用 X 而解除該股原風控或延後硬風險退出。
 
-## 發布前既有Actions補充全文
-同Slack thread，message 1792221496.115919；作者 WCDAI（U0C8661H88K）。
+## 先做語意與復用核對
 
-<@U0C96D2Q1PE|Agent_AIStock> *GO next｜接續原任務，納入 GitHub Actions 額度風險*
-使用者本次再次授權透過Slack接續派工。沿用 `state-entry-exit-research-20261017`、003 repo與原Codex單一Writer；主Agent仍建議L3，不默默升級。原串最後回報DESKTOP_UNAVAILABLE，尚未正式派工；現在先查一次目前宿主／Writer／native receipt。若已受理則接續同一任務，未受理且Writer閒置才正式送出一次；若仍不可達，回精確阻塞，不盲目重送、不另開Writer。原研究範圍與驗收要求沿用。
+讀 README → CURRENT_STATUS → INPUT／STATE → 同 TASK，
+策略工作讀 MODEL/LATEST_MODEL；依索引增量讀必要原證據／程式。
 
-*本次新增的Actions風險處理，併入同一TASK執行計畫與交付：*
-1. 先利用可取得的帳務資訊或實際workflow錯誤，區分運算分鐘、artifact／cache儲存、預算／付款與一般測試失敗；無權讀額度就明列未知，不把失敗一律當額度不足。
-2. 雲端Actions因額度／帳務受阻時，原Codex獨立環境可繼續研究、實作及可在本地重現的既有測試／package驗證。保存精確命令、環境、退出碼、結果與對應commit SHA；標示本地與雲端驗證範圍差異。本地失敗照常修正，不以額度為由略過。
-3. 交付分開記錄「實作／研究完成」「本地驗證結果」「雲端CI狀態」。CI未跑就記額度阻擋／待補，不報PASS；依賴雲端CI的整體驗收不報完成。既有required checks／Champion／FREEZE／部署門檻照守，不繞過。
-4. 可在既有權限及分支規則允許下commit／push保存成果。額度阻擋不循環rerun；避免為單一小步驟反覆push或重跑完整研究，同一交付批次做必要驗證。不要自行新增skip-ci、停用workflow或修改required checks。
-5. 額度恢復後，對最後交付SHA補必要雲端CI，核對通過後才補齊驗收；原環境無法重現的雲端檢查明列待補，不重跑已保存且有效的研究計算。
-6. 不自動加購、提高預算、升級GitHub方案、變更repo可見性或新增self-hosted runner；需要付費時，提出最小選項與費用再交使用者決策。
-本補充是原任務的執行／驗證方式，不擴張策略研究。若原INPUT已受理或RUNNING，保留原內容與接受快照，依現行合法補充承接方式記錄；不要覆寫執行中INPUT或另建重複任務。若必須修改共用治理文件，列後續增量，避免與現行治理Writer衝突。
-請在本串回「已啟動／已接續／卡關」及實際native證據；Slack送達不等於Codex啟動。
+先記錄：
+1. 前案 F0／X、狀態特徵、原風控來源與 receipt/hash。
+2. 該股 blocked／恢復未滿／風險退出是否有盤前可得、可重現的語意。
+3. 全域風險、該股風險、目標移除與 UNKNOWN 的區別。
+4. 與舊 RISK.2／.5 及前案 X 的規則差異，核對有無精確同配置成果。
+
+若已有精確同配置，復用，不重跑。
+若不能可靠辨識該股風控／退出來源，不用名稱或事後價格猜測；
+先作最小診斷。無法排除硬風險退出誤延後時，停止新增模擬，
+交付具體缺口與可接續位置，交原 Agent 決策。
+
+## 固定歷史設計：X_local
+
+候選只限 RISK_probe、risk_quota6、risk_quota6_original。
+P3／CAPITAL 沒有此全域繞過差異，直接引用前案，不重跑。
+
+沿前案 X 的市場 M、個股 I、確認期、UNKNOWN fallback、
+非 0050、實際持股及原目標歸零等條件。
+只在 M／I 允許、該股已知無風險阻擋／未完成恢復、
+且可排除原硬風險退出時，允許第一次連續目標缺席不列 SELL；
+第二次照原退出，不保證成交。
+UNKNOWN、該股風控或原因無法安全區分時，一律照原退出。
+不因其他股票被阻擋而一概繞過 X_local。
+
+保持原選股、權重、入場價、加碼、恢復、parking、配票、
+買力與硬風控不變；不為被延後賣單提供買力。
+不得沿用原帳戶未來訂單：新持倉／現金需逐日重新決策。
+
+模擬前保存規則、來源、對照與選擇準則的固定身份。
+最多三個新增 2017–2025 連續帳戶，每候選一個 X_local。
+F0、X_global、F1、0050 和前案 20 帳戶按精確身份引用。
+不掃確認期、閾值、價位、年份或任意子群。
+本任務不新增入場×退出交互；已有入場因子未勝 F0。
+
+## 共同口徑與判讀
+
+NT$1,000,000；Preopen；2017–2025 連續帳戶。
+單邊 35bps 總摩擦含稅費，完整一買一賣 70bps，不重複加稅。
+0050 同本金、期間、成本與引擎。
+盤前使用當時可得資料一次固定決策；實際 BUY／SELL、
+未成、ETF 與整零拆票每日合計 ≤15。
+維持原 T+2、預留、資料／公司行動／成交代理與 PIT 限制；
+不得預支當日未成交賣款。
+
+近期選優先按嚴格勝同成本 0050 的年度數，再比較複利；
+9/9 才可稱符合近期逐年全勝偏好，8/9 不冒稱達標。
+MDD 只報，不納入 C1 篩選／懲罰／排序。
+不提高成交率或降低現金就推論提高收益。
+
+逐候選比較 F0／X_global／X_local：
+全期與逐年、複利／CAGR、勝出年數、MDD／修復／水下時間、
+波動／Sharpe／Calmar、委託／成交、換手／成本、現金／預留、
+曝險／集中與主要股貢獻。
+另列可延後事件分母、實際觸發、風險／UNKNOWN bypass、
+退出未成、再進場與資金排擠。
+無可靠原因欄位，不稱獲利回吐或排名退出的獨立因果估計。
+
+若沒有候選勝各自 F0，保留 F0 與否定結果並結案；
+未觸發記 NOT_ACTIVATED，不記策略有效／無效。
+
+若有支持，僅對值得保留者做必要分段、既有前綴及退出／恢復
+配對診斷，優先用已保存帳戶，不拼接各年冠軍。
+只有存在具體成本或成交路徑疑慮時，才預先記理由並補最小
+敏感度；不得藉敏感度展開搜尋。
+
+## 2026 與未見資料
+
+歷史選擇先固定並保存身份，再做 2026 已曝光單年診斷。
+原 F0 獲選則直接引用原結果；新 X_local 被保留才計算對應新帳戶。
+fresh1m、截至原資料 2026-10-12、與同成本 0050 分列。
+不得用 2026 改規則、挑 winner 或稱真正新 OOS。
+不自行取得新資料、恢復 LIVE／C2／C3。
+
+## Planner、配置與唯一 Writer
+
+依 execution-planner 在同 TASK 保存復用／新差異／依賴、
+精確讀寫範圍、角色、交付、驗收、選路及採納理由。
+原 Writer 唯一寫正式檔、唯一產生共享資料與新帳戶。
+
+同批固定 task-local runtime_plan、mapping digest、
+解析請求快照。requested／observed 分開；
+未取得宿主配置、token、費用或 cache 證據均記 UNKNOWN。
+L3 不默默升級，L6 封印及既有限制不變。
+
+對安全可並行 OR 所需解析配置不同的可驗收子工作，
+依契約走原生 packet／spawn 或適任既有 followup；
+依賴未完成則等待，不創第二 Writer。
+本輪可隔離的唯讀審查為風險語意／因果邊界，不重算帳戶。
+缺原生能力記 BLOCKED_NATIVE，不把 packet 或合成結果當外派成功。
+Jev 不為展示呼叫，普通唯一選路略過。
+
+## 接手、寫入與交付
+
+實質修改／長計算前，原 Writer 固定 accepted INPUT blob、
+時間、發布 commit／STATE blob，在 STATE 記 RUNNING、
+native_codex_started=true，建立唯一 TASK，單次 commit/push；
+核遠端成功才稱遠端受理。失敗保存本機／遠端差異。
+
+可寫：本任務必要的新 CODE／tools／tests、新研究版本身份、
+RESULTS/c1-position-exit-confirmation-20261018、
+必要 ledger/index 導航與 CENTRAL 現況／Roadmap 記錄。
+既有計算與 FREEZE bytes、原報告／帳戶不改寫。
+不修改共用治理、OpenClaw、網站、看板接線或 workflow。
+002、TW_Stock/DATA、Initial_Files 遞迴唯讀；
+本機輸出留 DATA/local，憑證／raw 不提交。
+
+交付規則與來源身份、完整帳戶、比較與判讀、必要合成回歸、
+獨立帳務／KPI 核對、package、source SHA 與必要 exact-SHA CI。
+保存精確命令、環境、退出碼與本地／雲端差異。
+本地失敗照常修；額度未知記 UNKNOWN，CI 未跑不記 PASS。
+不加 skip-ci、停 workflow、改 required checks、加購或循環 rerun。
+不為文件重跑研究或反覆完整 audit。
+
+STATE 與 TASK 保存一致 COMPLETE／停止事實／completion_sha。
+純敘事 closure 引用 source CI，不冒稱 closure 自身有 checks。
+
+## 主線決策、自然事件與停止點
+
+在既有 TASK／ROADMAP round 記：
+本輪選擇理由、已完成／新差異、實際模型／推理或 UNKNOWN、
+原 request／native receipt／turn、結果與原 Agent 採納／拒絕、
+自然完成事件後的判斷與下一步。
+不建立假事件、不冒充 actor、不新增 registry／watcher。
+
+Roadmap 只增量記本輪實際覆蓋，不能把舊 COMPLETE 改成未做，
+也不能把所有狀態／退出假說一概標 COMPLETE。
+Workboard 原生同步目前 DEFERRED：記未同步與原因，
+沿既有可用回報留證，不以文字紀錄冒稱平台已同步，不修改網站。
+
+本任務完成後原 Writer 停止，回原 Agent 驗收。
+原 Agent 依本串持續授權判斷下一個既有規劃增量；
+須經前案停止、正式新 INPUT／STATE 與 once/native 受理流程，
+不由 Writer 自行啟動新研究。
+
+C1 有界研究可以負例、保留原版結案，不需跑遍矩陣。
+有支持才做必要交互／整合／穩健性及固定候選身份。
+SPEC 70倍目標、近期9/9偏好、研究交付完成分開報告；
+未達目標如實記錄，不無限搜尋。
+FORWARD.2～.5 無真正未見資料列等待，不冒稱完成；
+LIVE／C2／C3 維持 DEFERRED，Champion／FREEZE 不替換。
+
+普通內部 checkpoint 不逐次通知使用者。
+Roadmap 推進、真正異常或需取捨才向 Jarvis 定向回報；
+所有同任務結果回來源串。超範圍附證據、已試方法與建議方案。
