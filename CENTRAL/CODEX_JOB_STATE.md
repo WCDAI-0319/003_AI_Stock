@@ -6,7 +6,7 @@ input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
 dispatch_base_main: fd368198b46549cf0910453191a0f75120789867
 decision_source_sha: fd368198b46549cf0910453191a0f75120789867
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 executor: 原 C_AIStock_1 Codex；唯一正式 Writer
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
@@ -33,11 +33,11 @@ accepted_at: 2026-10-18T12:44:35.098748+08:00
 acceptance_commit: 0507290c44203c93d1b9032595f39e68e21ea2f8
 request_id: null
 native_receipt_turn_id: 01a14d51-c1f2-7232-9248-b7fd85da5112
-completion_sha: null
-writer_stopped: false
+completion_sha: 40a35b3be1944c483739bce89d261e431be6fc65
+writer_stopped: true
 research_status: COMPLETE_X_LOCAL_RESEARCH_IDENTITY_RETAINED
 local_validation: PASS_167_TESTS_PACKAGE_7140_DAYS_23_KPI
-cloud_ci: PENDING_SOURCE_PUSH_QUOTA_UNKNOWN
+cloud_ci: PASS_39099241827_SOURCE_40a35b3
 workboard_sync: NOT_PERFORMED_DEFERRED
 
 ## 機械欄位與發布邊界
@@ -92,3 +92,15 @@ source CI和敘事closure checks分開。
 ## Original Writer actual admission
 
 Header is current: fixed publication/blob and native original C_AIStock_1/current turn verified; cleanfd36819 fast-forward with only two published files, sameTASK absent, priorTASK COMPLETE/stopped. Original Writer accepts once and pushes initial receipt before substantive work. Source request reference retained inTASK; transport request_id UNKNOWN, no invented native grant.
+
+## 限定研究完成／Writer停止
+
+completed_at_utc: 2026-10-18T05:08:39.536648+00:00
+source_sha: 40a35b3be1944c483739bce89d261e431be6fc65
+cloud_run:39099241827/verify PASS exact source
+writer_stopped: true
+source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
+
+3historical X_local三套9/9/159.875662,168.739595,164.861510倍/35bps，3單年2026診斷+37.3247/+37.1533/+37.7060pct較F0和0050更差，未反選。6新wallet/7140日/53643orders/37245fills/1054safe deferrals/23KPI，17references按hash復用；167tests/package與sourceCI全PASS。原硬guard/Controller/目標保留，Champion/FREEZE不換。
+
+自然完成事件交原Agent驗收，Writer停止且未自啟下一輪；workboard原生同步DEFERRED，FORWARD.2～.5待真正未見資料，LIVE/C2/C3保持DEFERRED。額度/observed runtime/token/cost/cacheUNKNOWN；helper實際回收與strict返回欄位缺口分列，不造target或原Agent採納。closure純敘事自然ignore，不加skip-ci、不冒稱closure checks。詳見同TASK/REPORT/LOCAL_VALIDATION/VERIFIED。

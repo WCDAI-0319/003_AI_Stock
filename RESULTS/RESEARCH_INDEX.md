@@ -4,7 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
-| C1個股風險作用域下X_local退出確認 | 3歷史＋3已曝光2026帳戶；三套歷史9/9、最高168.74倍，2026弱於F0；本地核對PASS/雲端待source | [報告](c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](c1-position-exit-confirmation-20261018/TASK.md) |
+| C1個股風險作用域下X_local退出確認 | 3歷史＋3已曝光2026帳戶；三套歷史9/9、最高168.74倍，2026弱於F0；COMPLETE/Writer停止；本地PASS/source40a35b3/CI39099241827 PASS | [報告](c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](c1-position-exit-confirmation-20261018/TASK.md) |
 | 狀態×入場品質×目標移除退出 | 20新歷史wallet；M/I/MI複利均降，X兩基礎候選降、probe未觸發；五候選保留F0，2026復用已曝光診斷；COMPLETE/停止，source52b9486/CI39020644098 PASS | [報告](state-entry-exit-research-20261017/REPORT.md)、[TASK](state-entry-exit-research-20261017/TASK.md) |
 | L級單一引用／接受快照與低重讀 | COMPLETE／停止；source ec6052ce／CI38932130368 PASS；46受影響測試，無新研究 | [報告](level-reference-consolidation-20261017/REPORT.md)、[TASK](level-reference-consolidation-20261017/TASK.md) |
 | 成本導向唯一配置／Planner OR | COMPLETE／停止；source ef6b60c／CI38928567433 PASS，148測試、2原生scope整合；未跑策略 | [報告](cost-aware-agent-routing-20261016/REPORT.md)、[TASK](cost-aware-agent-routing-20261016/TASK.md) |

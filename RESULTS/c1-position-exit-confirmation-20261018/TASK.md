@@ -1,8 +1,8 @@
 # c1-position-exit-confirmation-20261018
 
-status: RUNNING
-writer_stopped: false
-completion_sha: NONE
+status: COMPLETE
+writer_stopped: true
+completion_sha: 40a35b3be1944c483739bce89d261e431be6fc65
 accepted_input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
 accepted_publication_state_blob_sha: 6d834b22490d38dbd522fd1f406c4c75cf237dba
 accepted_publication_commit: e6aa5a545148246f137490c7802a3b8c7d8b50b4
@@ -31,10 +31,10 @@ Only RISK_probe/risk_quota6/risk_quota6_original X_local; maximum3new2017-2025 w
 
 | Step/dependency | Role | Exact scope | Deliverable/check | Routing and reuse | Result/adoption |
 |---|---|---|---|---|---|
-| Risk semantics and prior identities | original root; optional existing readonly helper | oldFRCS/P3 controllers, state_execution, relevantRISK.2/.5 evidence; newTASK | distinguish held blocked/restore/global/UNKNOWN, certify safe seam or stop | L3 pinned request; helper only independent source review, no panels/calculations | Pending |
-| Fixed X_local design after semantics | original root sole Writer/calculator | newCODE/tools/tests and sameRESULTS; DATA/local outputs | predeclare sources/selection; max3hist accounts, complete ledgers | shared Experiment/features once; no old reruns | Pending |
-| Historical decision then diagnostic | root | saved accounts/newcomparison, frozen selection;2026 only ifretained | exactF0/Xglobal comparisons and independent accounting/KPI | no grids/interactions/new data | Pending |
-| Verification/publication/stop | root | affected tests/package/sourceCI; TASK/STATE/navigation/Roadmap actual round | research/local/cloud separated, sourceSHA exactCI thenstop | quotaUNKNOWN absent evidence, no skip/rerun/purchase | Pending |
+| Risk semantics and prior identities | original root; optional existing readonly helper | oldFRCS/P3 controllers, state_execution, relevantRISK.2/.5 evidence; newTASK | distinguish held blocked/restore/global/UNKNOWN, certify safe seam or stop | L3 pinned request; helper only independent source review, no panels/calculations | COMPLETE; unsafe restore-only rejected, root original-hard-guard trace adopted; strict helper-return identity UNKNOWN |
+| Fixed X_local design after semantics | original root sole Writer/calculator | newCODE/tools/tests and sameRESULTS; DATA/local outputs | predeclare sources/selection; max3hist accounts, complete ledgers | shared Experiment/features once; no old reruns | COMPLETE;3historical/3diagnostic exact receipts, original hard risk/targets/entries unchanged |
+| Historical decision then diagnostic | root | saved accounts/newcomparison, frozen selection;2026 only ifretained | exactF0/Xglobal comparisons and independent accounting/KPI | no grids/interactions/new data | COMPLETE;all3historical9/9, X_local research identity retained,2026worse disclosed; noChampion change |
+| Verification/publication/stop | root | affected tests/package/sourceCI; TASK/STATE/navigation/Roadmap actual round | research/local/cloud separated, sourceSHA exactCI thenstop | quotaUNKNOWN absent evidence, no skip/rerun/purchase | COMPLETE;167tests/package/accountingPASS; source40a35b3 exactCI39099241827PASS; stopped |
 
 Read-only preliminary seam: probe exposes per-stock blocked/restore after prior-close decide; inherited P3 supplies risk_active=false while global probe flag is any blocked stock. Need verify forced-exit provenance and UNKNOWN before authorizing any new simulation. Same accepted mapping blob4f56db0d; save task-local runtime plan before any native helper; effective model/effort/token/cost/cacheUNKNOWN. Workboard native syncDEFERRED, no watcher/registry. Ordinary checkpoints stay here; natural completion returned for original Agent acceptance. No next research self-start.
 
@@ -59,3 +59,22 @@ New 2026 risk_quota6_original complete 1.377060342x, receiptf41e9d6e4f4bc49da12a
 ## Historical freeze and diagnostic completed
 
 3new historical wallets9/9 all improve ownF0:159.875662/168.739595/164.861510x; MDD not ranked. Historical identity frozen before3selected2026 diagnostics+37.3247/+37.1533/+37.7060pct, all worse than ownF0 and0050. Historical candidate identity retained, no post2026 tuning/Champion replacement.6new complete wallets,17exactreferences,7,140days/53,643orders/37,245fills and1,054deferredobservations independently verified including all original safetyguards.23KPI/allannualrowsPASS,167tests80.758s exit0 andpackagePASS. Both original sleeve guards/knownheldrisk trace fixed before performance; no oldtarget/wallet replay. Current model identity/nav updated, sourceCI pending; actual sourceAgent acceptance PENDING, workboardDEFERRED.
+
+## Source CI / natural completion / original Writer stop
+
+completed_at_utc: 2026-10-18T05:08:39.536648+00:00
+source_sha: 40a35b3be1944c483739bce89d261e431be6fc65
+cloud_ci: PASS_39099241827
+cloud_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39099241827
+cloud_check: verify, install/full tests/package all success
+local:167tests/726copied-source package/7140accountdays/23KPI PASS
+research: COMPLETE;3histall9wins/159.875662,168.739595,164.861510x35bps;3forwarddiagnosticworse/no2026tuning
+writer_stopped: true
+source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
+workboard_sync: NOT_PERFORMED_DEFERRED
+
+自然事件為本原Writer完成限定交付與停止，沿原native turn01a14d51-c1f2-7232-9248-b7fd85da5112返回本任務結果；不是偽造原Agent已驗收或另建後續任務。claw_aistock的原決策與來源e6aa5a5/INPUT6332cbec維持；原Agent可依已授權主線在前案停止及新正式INPUT/once-native程序後另決下一步，Writer沒有自行研究。
+
+LOCAL_VALIDATION及VERIFIED源檔hash已與此exact source commit逐一比對。雲端UbuntuPython3.12只跑既有tests/package，原始panel及新增帳務/硬guard核驗在本機獨立PASS；實作/研究、本機、雲端三者完成。額度仍UNKNOWN，沒有實際minutes/storage/billing錯誤，無skip-ci/工作流變更/購買/runner/循環rerun。
+
+本次closure只改既有paths-ignore的TASK/STATE/CURRENT_STATUS/ROADMAP/RESEARCH_INDEX；plain commit，不加skip旗標、不聲稱closure自己有CI PASS。所有程式、MODEL研究身份、報告與帳戶保持source40a35b3b驗證bytes。原Controller/Champion/FREEZE、前案COMPLETE與read-only來源未改，無LIVE/C2/C3/新資料。
