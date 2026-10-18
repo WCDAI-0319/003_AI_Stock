@@ -1,8 +1,8 @@
 # c1-xlocal-state-ablation-20261018
 
-status: RUNNING
-writer_stopped: false
-completion_sha: NONE
+status: COMPLETE
+writer_stopped: true
+completion_sha: 99767b9e34a46042182d7f48789d2bab88b6049a
 accepted_input_blob_sha: 118a3e02603a885ab9afc78852fe354dfd60cc0f
 accepted_publication_state_blob_sha: 5a62f612af8a8a8b20f6cf902e3481313a359db3
 accepted_publication_commit: 2664a017d5cc23b48b315ae0d07826af6e69b612
@@ -30,10 +30,10 @@ Read fixed GitHub publication through existing readonly REST helper (connector k
 
 | Step/dependency | Owner and scope | Check/deliverable | Routing/reuse | Actual result/adoption |
 |---|---|---|---|---|
-| Gate isolation/observability | root newCODE; optional existing readonly source reviewer | distinguish S/M/I, keep UNKNOWN and2-observation data requirements, exactBoolean seam | L3 requestedSolHigh; reuse oldController/trace/source; independent reviewer only if safe parallel | Pending |
-| Fixed declaration then6historical | root sole shared calculator; newCODE/tools/tests/RESULTS; DATA/local runtime | 3probe×withoutM/withoutI, max6, full continuous accounts; no2026 | cache oneExperiment/features; no oldCOMPLETE wallet replay | Pending |
-| Evaluation/verification | root saved ledgers, newcomparison/model identity andnavigation | F0/Xglobal/fullX/twoablation, annual-first thencompound/tie fullX; independent safety/accounting/KPI | reuse old exact proof, scope newevents; no grid/sensitivity/newraw | Pending |
-| Publication/natural stop | root sourceSHA/CI; sameTASK/STATE/Roadmap | local/research/cloud separated thenCOMPLETE/stopped, originalAgent pending | no skip/workflow/purchase/rerun, workboardDEFERRED | Pending |
+| Gate isolation/observability | root newCODE; optional existing readonly source reviewer | distinguish S/M/I, keep UNKNOWN and2-observation data requirements, exactBoolean seam | L3 requestedSolHigh; reuse oldController/trace/source; independent reviewer only if safe parallel | Completed; exact source findings + fixed envelope independently checked |
+| Fixed declaration then6historical | root sole shared calculator; newCODE/tools/tests/RESULTS; DATA/local runtime | 3probe×withoutM/withoutI, max6, full continuous accounts; no2026 | cache oneExperiment/features; no oldCOMPLETE wallet replay | Completed6 historical/0forward,10 reused references |
+| Evaluation/verification | root saved ledgers, newcomparison/model identity andnavigation | F0/Xglobal/fullX/twoablation, annual-first thencompound/tie fullX; independent safety/accounting/KPI | reuse old exact proof, scope newevents; no grid/sensitivity/newraw | PASS13,164days/43scalars/16identities; all3 retain parent fullX |
+| Publication/natural stop | root sourceSHA/CI; sameTASK/STATE/Roadmap | local/research/cloud separated thenCOMPLETE/stopped, originalAgent pending | no skip/workflow/purchase/rerun, workboardDEFERRED | source99767b9 CI39128709328 PASS; metadata closure then stop; originalAgent pending |
 
 Accepted newinput authorizes only extraM or extraI removal; retain S, both original sleeve guards/probe restore/inherited risk, original entry/weights/parking/funding/15tickets/35bps/PIT and first-absence counter. No both-removed, no new2026. Preserve common observability: market current and previous confirmation observations known, individual state known; removed factor knownFalse may release its veto, missing remains fallback. Explicit common-known cannot exclude an existing fullX true gate (M true implies both market observations known; I true implies stock known). Fixed definitions saved before new results. Shared features/cash accounts calculated once by originalWriter. Runtime task-local mapping and any nativecall receipts saved honestly; previous empty-return gap not treated as fixed. Model/effort/token/cost/cache unobservedUNKNOWN. Completed or negative bounded results stop here; no next research self-start.
 
@@ -64,3 +64,99 @@ Published6 new historical ledgers, 10 exact references; original raw reference p
 ## Local validation complete / publication pending
 
 171 synthetic tests PASS(116.219s), packagePASS, independent43metric scalars across16identities/144annual rows, originalhard/UNKNOWN/secondabsence bypass0. LOCAL_VALIDATION records exactcommands/environment/exit0/testloghash/sourcehashes and scoped102links plus VERIFIED analysis hashes. No additional simulations or new2026. SourceCI not run yet; use one normal sourcecommit/nonforcepush, no skip flags/workflow changes/runner or purchases/reruns. Generic future declaration validation gaps disclosed, current exact envelope PASS. Native strict receipt remainsBLOCKED, actualruntimeUNKNOWN; no next research.
+
+## Exact source CI / completion and stop
+
+Source 99767b9e34a46042182d7f48789d2bab88b6049a normal push to003/main confirmed. CI39128709328 completed success, verify117679215347 success, synthetic tests/package steps success; CI head exactly source. No skip flags, workflow/check/runner/billing changes or reruns; quota/minutes/storage UNKNOWN. LOCAL_VALIDATION testedbase3761d80 +5source hashes bind unchanged files at this source; research43scalar/annual/account proof hash remains fixed. Only5 existing ignored navigation/control/TASK files change in closure; source CI is not closure CI.
+
+```json
+{
+  "task_id": "c1-xlocal-state-ablation-20261018",
+  "status": "COMPLETE",
+  "writer_stopped": true,
+  "completion_sha": "99767b9e34a46042182d7f48789d2bab88b6049a",
+  "source_ci": {
+    "run_id": 39128709328,
+    "head_sha": "99767b9e34a46042182d7f48789d2bab88b6049a",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39128709328",
+    "created_at": "2026-10-18T12:46:43Z",
+    "updated_at": "2026-10-18T12:50:28Z",
+    "jobs": [
+      {
+        "id": 117679215347,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run python -m pip install -r requirements.txt",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run python tools/run_tests.py",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run python tools/verify_package.py",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "quota_minutes_storage_billing": "UNKNOWN",
+    "workflow_changed": false,
+    "reruns": 0
+  },
+  "local_validation_sha256": "4de0752709741031271c5e74520caaf088eeddddef1d24f5a58e969631adaee8",
+  "independent_verification_sha256": "83e2ef9e02254aac7fdb6c63eed084944a7896a0410ef2abf7894b6b6bdf5032",
+  "stop_recorded_at": "2026-10-18T20:52:31.318822+08:00",
+  "original_native_turn_id": "01a14efb-24c0-7e82-a0f0-80f037b51c54",
+  "completion_delivery": "Return final response in current original thread after metadata closure push; no external message or synthetic event",
+  "native_turn_completed_observation": "PARENT_TO_OBSERVE_AFTER_FINAL_RETURN",
+  "source_agent_acceptance": "PENDING_ORIGINAL_AGENT_REVIEW",
+  "strict_helper_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "observed_model_effort_tokens_cost_cache": "UNKNOWN",
+  "workboard_sync": "NOT_PERFORMED_DEFERRED",
+  "new_forward_simulations": 0,
+  "champion_changed": false,
+  "next_research_started": false,
+  "closure_ci": "NARRATIVE_ONLY_EXISTING_PATHS_IGNORE; refer source exact-SHA CI, no claim of closure checks"
+}
+```
+
+All6 limited ablations delivered, no positive selection; retained parent fullX identities. Code/research Writer stopped; only this final metadata publication and return remain. SourceAgent acceptance pending, not impersonated. Parent observes original native turn natural completion after final return; root does not fabricate a completed transport event/ACK or start next task. Native helper strict receipt gap remains independently disclosed, not recast as repaired. Workboard native sync NOT_PERFORMED/DEFERRED because current scope excludes wiring; FORWARD unseen WAITING, LIVE/C2/C3 DEFERRED, Champion/FREEZE unchanged.

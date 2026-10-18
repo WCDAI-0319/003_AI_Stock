@@ -151,4 +151,4 @@ M／I／MI目前全為PLANNED，未預設低風險追價、高風險低接一定
 
 ## 2026-10-18增量：X_local額外M/I消融
 
-原INPUT固定3probe×without_M/without_I共6歷史帳戶全部完成，10個F0/X_global/完整X/0050按hash引用；沒有同時移除兩條件或新2026。三候選都保留完整X，最高168.739595倍/9勝，未支持拿掉任一額外門檻；第5只覆蓋此必要消融，不把整個交互/整合標完成。第6引用前案完整X分段/前綴原hash，新6帳戶只分析保存年度分段，無新成本/路徑/未見驗證。獨立13,164日帳/16KPI身份核對PASS，本地/雲端驗收待同TASK更新。[報告](../RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-state-ablation-20261018/TASK.md)。原Agent待驗收；Workboard原生同步DEFERRED/本輪不改接線，FORWARD.2～.5真未見資料仍WAITING，LIVE/C2/C3與Champion不變。
+原INPUT固定3probe×without_M/without_I共6歷史帳戶全部完成，10個F0/X_global/完整X/0050按hash引用；沒有同時移除兩條件或新2026。三候選都保留完整X，最高168.739595倍/9勝，未支持拿掉任一額外門檻；第5只覆蓋此必要消融，不把整個交互/整合標完成。第6引用前案完整X分段/前綴原hash，新6帳戶只分析保存年度分段，無新成本/路徑/未見驗證。獨立13,164日帳/43metric scalars/16KPI身份、171tests/package PASS；source99767b9 exact-SHA CI39128709328 PASS，限定交付COMPLETE/原Writer停止。[報告](../RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-state-ablation-20261018/TASK.md)。原Agent待驗收；Workboard原生同步DEFERRED/本輪不改接線，FORWARD.2～.5真未見資料仍WAITING，LIVE/C2/C3與Champion不變。

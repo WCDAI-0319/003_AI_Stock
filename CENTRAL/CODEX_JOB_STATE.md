@@ -6,7 +6,7 @@ input_blob_sha: 118a3e02603a885ab9afc78852fe354dfd60cc0f
 dispatch_base_main: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
 decision_source_sha: d12bfe92b5c6b929bd0a59ee12ce8c57cdb050c1
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 executor: 原 C_AIStock_1；唯一正式 Writer／共享計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
@@ -35,11 +35,11 @@ accepted_at: 2026-10-18T20:30:21.913719+08:00
 acceptance_commit: 3761d80267bbc874264f52cf215423b7a0d615fd
 request_id: null
 native_receipt_turn_id: 01a14efb-24c0-7e82-a0f0-80f037b51c54
-completion_sha: null
-writer_stopped: false
+completion_sha: 99767b9e34a46042182d7f48789d2bab88b6049a
+writer_stopped: true
 research_status: COMPLETE_SIX_HISTORICAL_NO2026
 local_validation: PASS_171_TESTS_PACKAGE_13164_ACCOUNT_DAYS_43_METRICS
-cloud_ci: PENDING_SOURCE_COMMIT
+cloud_ci: PASS_EXACT_SOURCE_SHA_39128709328
 workboard_sync: NOT_PERFORMED_DEFERRED
 
 ## 初始發布與機械欄位
@@ -128,3 +128,29 @@ completion_sha與writer_stopped。
 ## Actual original-Writer admission
 
 Header/currentTASK reflect accepted once; fixed blob/publication, predecessor stopped, original current native turn and clean local fast-forward verified. No sameTASK existed. Initial receipt pushed before implementation; native request reference inTASK, transport request_id not invented.
+
+## 本輪終態回執
+
+source_sha: 99767b9e34a46042182d7f48789d2bab88b6049a
+ci_run_id: 39128709328
+ci_head_sha: 99767b9e34a46042182d7f48789d2bab88b6049a
+ci_status: completed
+ci_conclusion: success
+ci_verify_job_id: 117679215347
+ci_verify_conclusion: success
+source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
+strict_helper_native_binding: BLOCKED_NATIVE_RECEIPT_NativeResponseIdentityMismatch
+observed_model_effort_tokens_cost_cache: UNKNOWN
+new_historical_wallets: 6
+new_2026_wallets: 0
+independent_account_days: 13164
+independent_kpi_identities: 16
+metric_scalars_per_identity: 43
+local_tests: PASS_171
+package: PASS
+champion_changed: false
+next_research_started: false
+closure_ci: NARRATIVE_ONLY_REFER_SOURCE_CI_NO_OWN_CHECK_CLAIM
+stop_recorded_at: 2026-10-18T20:52:31.318822+08:00
+
+三probe均維持完整X_local；六消融沒有同時勝自己的fullX與F0，研究負例交付完成。原Writer停止，原Agent驗收待其動作；目前turn的自然終態由final回傳後上層觀測，未偽造事件。Workboard原生同步未做/DEFERRED，真未見FORWARD仍WAITING；無新任務或外部訊息。來源/驗證/CI及完整停止證據在同TASK。
