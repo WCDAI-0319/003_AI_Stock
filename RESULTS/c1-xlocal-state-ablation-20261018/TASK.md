@@ -36,3 +36,31 @@ Read fixed GitHub publication through existing readonly REST helper (connector k
 | Publication/natural stop | root sourceSHA/CI; sameTASK/STATE/Roadmap | local/research/cloud separated thenCOMPLETE/stopped, originalAgent pending | no skip/workflow/purchase/rerun, workboardDEFERRED | Pending |
 
 Accepted newinput authorizes only extraM or extraI removal; retain S, both original sleeve guards/probe restore/inherited risk, original entry/weights/parking/funding/15tickets/35bps/PIT and first-absence counter. No both-removed, no new2026. Preserve common observability: market current and previous confirmation observations known, individual state known; removed factor knownFalse may release its veto, missing remains fallback. Explicit common-known cannot exclude an existing fullX true gate (M true implies both market observations known; I true implies stock known). Fixed definitions saved before new results. Shared features/cash accounts calculated once by originalWriter. Runtime task-local mapping and any nativecall receipts saved honestly; previous empty-return gap not treated as fixed. Model/effort/token/cost/cache unobservedUNKNOWN. Completed or negative bounded results stop here; no next research self-start.
+
+## Fixed design before new outcomes
+
+DECLARATION fixed6max/10exacthistoricalrefs. Common observed domain includes BOTH market confirmation observation availability plus individual-known; deleted factor knownFalse may pass, UNKNOWN cannot. Parent S/controller/risk trace/first absence unchanged, no state field spoofing. New4synthetic testsPASS including removedFalse/otherfactor/UNKNOWN/secondabsence/no-sale-credit; initial missing-module/test import errors repaired, no data simulations yet. Shared calculator originalroot,1completed reviewer reused at same pinned requestedSolHigh in independent immutable4file scope while root prepares report; prepared nativecall69b90a0e actualonce followup, visible returnempty not treated fixed. Effective model/effort/token/cache/cost UNKNOWN, Jev0, WorkboardDEFERRED; no oldqueued/SDK/governance work.
+
+New historical RISK_probe complete 146.100179972x, receipt993ba7fb71c1dc5f528d59ff; original guards and Controller intact.
+
+New historical RISK_probe complete 157.025221808x, receiptc1fc4e438e49446ab5136ca2; original guards and Controller intact.
+
+New historical risk_quota6 complete 155.619101896x, receipt7442a9d6f66398478d5d376d; original guards and Controller intact.
+
+New historical risk_quota6 complete 167.878332627x, receipt6f8589d1dd094286f9f014e2; original guards and Controller intact.
+
+New historical risk_quota6_original complete 157.606185942x, receiptaa21ca9b7e9e9e29b1f6c86d; original guards and Controller intact.
+
+New historical risk_quota6_original complete 161.739632990x, receipt7bba9eec7abe45020d102bf5; original guards and Controller intact.
+
+## Historical completion / source review
+
+Exactly6 new historical receipts; all selections remain fullX. No2026 loaded/simulated. Helper final received; Boolean seam/UNKNOWN/S/counter isolation accepted subject to root all-event verification. Reviewer reports two generic input-validation gaps, not observed leakage: original reference period and candidate-count check before loop. Actual predeclared3 unique candidates/2 variants/10 raw historical receipts checked by new publication envelope; no extra wallet/2026 contamination. Do not mutate pinned calculation sources or rerun6 for hypothetical mutable inputs; publisher/verifier fail closed on this fixed envelope. REVIEW_RECEIPT/INTEGRATION preserve findings and precise parent disposition. Strict nativecall binding still NATIVE_RESPONSE_IDENTITY_MISMATCH due empty returned response; report-only integration is not native admission or runtime certification. No redispatch/shared-governance repair.
+
+## Independent research checkpoint
+
+Published6 new historical ledgers, 10 exact references; original raw reference periods/annual ranges and fixed3x2 unique identities verified. Freeze unchanged; all3 retain fullX. Independent reconstruction PASS:13,164days/100,411orders/69,501fills,16KPI identities/144annual rows/43metric scalars per wallet,2,899 deferrals including1,093 newly permitted;23,941UNKNOWN target0 observations checked. Original hard/UNKNOWN/second-absence deferred=0; no strategy simulation in verifier, no2026 input. Generic parent guard-known comparison, source market/stock labels and each actual deferral independently reconcile. DATA source hash/PIT/accounting inherited boundaries remain assumptions, not new full raw-data certification. PackagePASS726copied identities/17unchanged frozen calculation files. Full synthetic suite running; cloudCI not yet run. NewMODEL only records rejected ablations and parent selections, Champion/FREEZE unchanged.
+
+## Local validation complete / publication pending
+
+171 synthetic tests PASS(116.219s), packagePASS, independent43metric scalars across16identities/144annual rows, originalhard/UNKNOWN/secondabsence bypass0. LOCAL_VALIDATION records exactcommands/environment/exit0/testloghash/sourcehashes and scoped102links plus VERIFIED analysis hashes. No additional simulations or new2026. SourceCI not run yet; use one normal sourcecommit/nonforcepush, no skip flags/workflow changes/runner or purchases/reruns. Generic future declaration validation gaps disclosed, current exact envelope PASS. Native strict receipt remainsBLOCKED, actualruntimeUNKNOWN; no next research.

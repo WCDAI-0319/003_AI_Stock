@@ -1,0 +1,560 @@
+[
+  {
+    "peak_date": "2017-04-10",
+    "recovery_date": "2017-04-25",
+    "duration_days": 15,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-04-28",
+    "recovery_date": "2017-05-10",
+    "duration_days": 12,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-05-10",
+    "recovery_date": "2017-05-15",
+    "duration_days": 5,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-05-15",
+    "recovery_date": "2017-05-22",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-05-25",
+    "recovery_date": "2017-06-01",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-06-07",
+    "recovery_date": "2017-06-09",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-06-09",
+    "recovery_date": "2017-06-15",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-06-19",
+    "recovery_date": "2017-06-26",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-06-26",
+    "recovery_date": "2017-07-03",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-07-03",
+    "recovery_date": "2017-07-27",
+    "duration_days": 24,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-07-27",
+    "recovery_date": "2017-08-02",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-08-02",
+    "recovery_date": "2017-08-17",
+    "duration_days": 15,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-08-18",
+    "recovery_date": "2017-08-28",
+    "duration_days": 10,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-08-28",
+    "recovery_date": "2017-11-29",
+    "duration_days": 93,
+    "recovered": true
+  },
+  {
+    "peak_date": "2017-11-29",
+    "recovery_date": "2018-03-23",
+    "duration_days": 114,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-03-27",
+    "recovery_date": "2018-03-29",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-03-31",
+    "recovery_date": "2018-04-03",
+    "duration_days": 3,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-04-09",
+    "recovery_date": "2018-04-11",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-04-16",
+    "recovery_date": "2018-04-18",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-04-19",
+    "recovery_date": "2018-05-09",
+    "duration_days": 20,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-05-10",
+    "recovery_date": "2018-05-14",
+    "duration_days": 4,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-05-15",
+    "recovery_date": "2018-05-22",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-05-22",
+    "recovery_date": "2018-05-25",
+    "duration_days": 3,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-05-30",
+    "recovery_date": "2018-06-01",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-06-04",
+    "recovery_date": "2018-06-06",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-06-06",
+    "recovery_date": "2018-06-08",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-06-12",
+    "recovery_date": "2018-06-19",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2018-06-19",
+    "recovery_date": "2019-10-21",
+    "duration_days": 489,
+    "recovered": true
+  },
+  {
+    "peak_date": "2019-10-22",
+    "recovery_date": "2019-11-04",
+    "duration_days": 13,
+    "recovered": true
+  },
+  {
+    "peak_date": "2019-11-05",
+    "recovery_date": "2019-11-07",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2019-11-07",
+    "recovery_date": "2020-04-23",
+    "duration_days": 168,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-05-05",
+    "recovery_date": "2020-05-07",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-05-07",
+    "recovery_date": "2020-05-21",
+    "duration_days": 14,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-05-25",
+    "recovery_date": "2020-06-10",
+    "duration_days": 16,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-06-10",
+    "recovery_date": "2020-06-12",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-06-15",
+    "recovery_date": "2020-06-17",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-06-18",
+    "recovery_date": "2020-07-01",
+    "duration_days": 13,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-07-08",
+    "recovery_date": "2020-08-05",
+    "duration_days": 28,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-08-10",
+    "recovery_date": "2020-08-12",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-08-18",
+    "recovery_date": "2020-08-25",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-08-31",
+    "recovery_date": "2020-09-02",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-09-04",
+    "recovery_date": "2020-10-12",
+    "duration_days": 38,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-10-13",
+    "recovery_date": "2020-11-09",
+    "duration_days": 27,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-11-09",
+    "recovery_date": "2020-11-18",
+    "duration_days": 9,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-11-19",
+    "recovery_date": "2020-11-30",
+    "duration_days": 11,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-12-01",
+    "recovery_date": "2020-12-08",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-12-09",
+    "recovery_date": "2020-12-14",
+    "duration_days": 5,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-12-14",
+    "recovery_date": "2020-12-16",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2020-12-18",
+    "recovery_date": "2020-12-24",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-01-05",
+    "recovery_date": "2021-03-18",
+    "duration_days": 72,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-03-19",
+    "recovery_date": "2021-03-29",
+    "duration_days": 10,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-03-30",
+    "recovery_date": "2021-04-01",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-04-08",
+    "recovery_date": "2021-04-22",
+    "duration_days": 14,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-04-22",
+    "recovery_date": "2021-05-07",
+    "duration_days": 15,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-05-10",
+    "recovery_date": "2021-05-27",
+    "duration_days": 17,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-06-02",
+    "recovery_date": "2021-06-11",
+    "duration_days": 9,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-06-21",
+    "recovery_date": "2021-06-24",
+    "duration_days": 3,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-06-28",
+    "recovery_date": "2021-06-30",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-07-02",
+    "recovery_date": "2021-07-08",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-07-08",
+    "recovery_date": "2021-07-12",
+    "duration_days": 4,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-07-12",
+    "recovery_date": "2021-12-10",
+    "duration_days": 151,
+    "recovered": true
+  },
+  {
+    "peak_date": "2021-12-13",
+    "recovery_date": "2022-06-13",
+    "duration_days": 182,
+    "recovered": true
+  },
+  {
+    "peak_date": "2022-06-13",
+    "recovery_date": "2022-07-28",
+    "duration_days": 45,
+    "recovered": true
+  },
+  {
+    "peak_date": "2022-07-29",
+    "recovery_date": "2022-08-04",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2022-08-05",
+    "recovery_date": "2022-08-18",
+    "duration_days": 13,
+    "recovered": true
+  },
+  {
+    "peak_date": "2022-08-18",
+    "recovery_date": "2022-08-25",
+    "duration_days": 7,
+    "recovered": true
+  },
+  {
+    "peak_date": "2022-08-25",
+    "recovery_date": "2022-08-30",
+    "duration_days": 5,
+    "recovered": true
+  },
+  {
+    "peak_date": "2022-08-31",
+    "recovery_date": "2023-04-17",
+    "duration_days": 229,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-04-17",
+    "recovery_date": "2023-05-02",
+    "duration_days": 15,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-05-02",
+    "recovery_date": "2023-05-08",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-05-08",
+    "recovery_date": "2023-05-18",
+    "duration_days": 10,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-05-18",
+    "recovery_date": "2023-05-22",
+    "duration_days": 4,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-05-25",
+    "recovery_date": "2023-05-29",
+    "duration_days": 4,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-05-29",
+    "recovery_date": "2023-05-31",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-06-09",
+    "recovery_date": "2023-06-21",
+    "duration_days": 12,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-06-21",
+    "recovery_date": "2023-07-07",
+    "duration_days": 16,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-07-07",
+    "recovery_date": "2023-07-13",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-07-17",
+    "recovery_date": "2023-07-21",
+    "duration_days": 4,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-07-24",
+    "recovery_date": "2023-07-26",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-07-28",
+    "recovery_date": "2023-08-31",
+    "duration_days": 34,
+    "recovered": true
+  },
+  {
+    "peak_date": "2023-08-31",
+    "recovery_date": "2024-02-21",
+    "duration_days": 174,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-02-23",
+    "recovery_date": "2024-02-29",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-03-06",
+    "recovery_date": "2024-03-25",
+    "duration_days": 19,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-03-25",
+    "recovery_date": "2024-04-02",
+    "duration_days": 8,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-04-03",
+    "recovery_date": "2024-04-09",
+    "duration_days": 6,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-04-12",
+    "recovery_date": "2024-05-29",
+    "duration_days": 47,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-05-29",
+    "recovery_date": "2024-05-31",
+    "duration_days": 2,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-06-03",
+    "recovery_date": "2024-07-02",
+    "duration_days": 29,
+    "recovered": true
+  },
+  {
+    "peak_date": "2024-07-05",
+    "recovery_date": "2025-10-28",
+    "duration_days": 480,
+    "recovered": true
+  },
+  {
+    "peak_date": "2025-11-03",
+    "recovery_date": "2025-11-06",
+    "duration_days": 3,
+    "recovered": true
+  },
+  {
+    "peak_date": "2025-11-06",
+    "recovery_date": "2025-11-10",
+    "duration_days": 4,
+    "recovered": true
+  },
+  {
+    "peak_date": "2025-11-11",
+    "recovery_date": "2025-12-22",
+    "duration_days": 41,
+    "recovered": true
+  },
+  {
+    "peak_date": "2025-12-26",
+    "recovery_date": null,
+    "duration_days": 5,
+    "recovered": false
+  }
+]

@@ -1,5 +1,7 @@
 # 目前主線
 
+c1-xlocal-state-ablation-20261018 RUNNING／六歷史帳戶與獨立核對完成，等待本地測試與source CI。移除M或I均未勝自己的完整X_local，三候選維持159.875662／168.739595／164.861510倍、9/9；新增2026=0。原Champion/FREEZE不變，Workboard原生同步DEFERRED。[報告](../RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-state-ablation-20261018/TASK.md)。
+
 c1-position-exit-confirmation-20261018 COMPLETE／原Writer停止，source40a35b3／exact-SHA CI39099241827 PASS；待原Agent驗收。三probe X_local歷史均9/9、最高168.739595倍/35bps，2026約+37%較F0更差；3歷史/3診斷，17參考精確復用。7,140日帳/23KPI/167tests/package PASS；未替換Champion，未啟下一輪。[報告](../RESULTS/c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](../RESULTS/c1-position-exit-confirmation-20261018/TASK.md)。
 
 state-entry-exit-research-20261017 COMPLETE／原Writer停止；source52b9486／exact-SHA CI39020644098 PASS；158本機測試/package PASS。20新歷史帳戶/43,880日帳獨立對帳PASS，五候選仍F0，最佳151.591241倍/35bps/8勝，2026只復用原單年診斷。M/I/MI均降低複利；X在probe全域risk旗標下未觸發，不能否定每股退出。研究/本地/雲端驗收均完成；Champion／FREEZE未變，未啟下一輪。[報告](../RESULTS/state-entry-exit-research-20261017/REPORT.md)、[TASK](../RESULTS/state-entry-exit-research-20261017/TASK.md)。

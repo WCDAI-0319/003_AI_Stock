@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-xlocal-state-ablation-20261018",
+  "subtask_id": "ablation-boundary-review",
+  "packet_sha256": "09de0dd29bd1d1ee08c542cef585d76194e575275b81958748f175bad204bf2c",
+  "native_tool": "collaboration.followup_task",
+  "agent_id": "/root/state_evidence_review",
+  "native_call_sha256": "69b90a0e846bcdf2b65c547a38305c80a276726d55c01371dd291f16b0691996",
+  "native_response": {},
+  "status": "completed",
+  "native_work_started": true,
+  "report": "Two fail-closed validation gaps; no defect found in the one-gate ablation predicate itself.\n1. Historical reference provenance can be relabeled. study_ablation.py:16-18 verifies receipt/file hashes then overwrites period=historical without asserting original period. A mistakenly declared2026 receipt could enter benchmark/selection. Declaration was outside reviewer scope; no contamination observed.\n2. Six-account limit checked after execution. study_ablation.py:29-34 runs all declared candidates x two variants before len(rows)==6. Exact three unique authorized identities should be checked first. Declaration cardinality was outside reviewer scope; no extra account observed.\nIsolation checks passed: extra_allow omits exactly M or I, retains other factor and both known requirements; both current/prior market observations known; copied plan keeps hard local_safe/first absence/ETF controls; same PositionController single decide and post=pre*restore identity; only historical branch and each ablation must beat fullX and F0; tests cover truth table/UNKNOWN/retained factor/S/second absence/no unfilled-sell credit. Tests read, not executed by reviewer. Inherited S preservation checked; upstream full guard semantics not independently recertified. Read only four allowed sources; no data/wallet/API/edit/delegation. Requested SOL_HIGH/gpt-6.1-sol/high; observed model/effort/tokens/runtime certification UNKNOWN.",
+  "runtime_observation": {
+    "model": "UNKNOWN",
+    "effort": "UNKNOWN"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "c1-xlocal-state-ablation-20261018",
+  "subtask_id": "ablation-boundary-review",
+  "native_admitted": false,
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Two fail-closed validation gaps; no defect found in the one-gate ablation predicate itself.\n1. Historical reference provenance can be relabeled. study_ablation.py:16-18 verifies receipt/file hashes then overwrites period=historical without asserting original period. A mistakenly declared2026 receipt could enter benchmark/selection. Declaration was outside reviewer scope; no contamination observed.\n2. Six-account limit checked after execution. study_ablation.py:29-34 runs all declared candidates x two variants before len(rows)==6. Exact three unique authorized identities should be checked first. Declaration cardinality was outside reviewer scope; no extra account observed.\nIsolation checks passed: extra_allow omits exactly M or I, retains other factor and both known requirements; both current/prior market observations known; copied plan keeps hard local_safe/first absence/ETF controls; same PositionController single decide and post=pre*restore identity; only historical branch and each ablation must beat fullX and F0; tests cover truth table/UNKNOWN/retained factor/S/second absence/no unfilled-sell credit. Tests read, not executed by reviewer. Inherited S preservation checked; upstream full guard semantics not independently recertified. Read only four allowed sources; no data/wallet/API/edit/delegation. Requested SOL_HIGH/gpt-6.1-sol/high; observed model/effort/tokens/runtime certification UNKNOWN.",
+  "integration_decision": "SOURCE_FINDINGS_ACCEPTED_WITH_PARENT_FIXED_ENVELOPE_VERIFICATION",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "strict_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "actual_host_completion_evidence": "agent FINAL_ANSWER sender /root/state_evidence_review",
+  "no_redispatch": true,
+  "parent_disposition": {
+    "predicate": "accepted; independently verify all saved events",
+    "reference_period": "accepted as generic missing guard; actual10 raw receipts independently historical/2017-2025",
+    "candidate_limit": "accepted as generic missing guard; fixed declaration exact3 unique/2 variants and actual6 complete wallets",
+    "source_edit": "not adopted after fixed calculation: no actual scope defect observed; publish/verify validate exact envelope before using outputs; future arbitrary declarations not certified"
+  }
+}

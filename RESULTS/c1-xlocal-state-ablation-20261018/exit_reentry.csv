@@ -1,0 +1,17 @@
+name,scenario,period,id,sell_tickets,sell_unfilled,sell_code_days,later_reentry_pairs,next_buy_within5,next_buy_within20,full20session_followup_sell_days
+RISK_probe,F0,historical,7f84b08abcfa93cdfaf94531,9438,2228,4144,2852,905,1441,4101
+risk_quota6,F0,historical,53d326999ec3c72fe46d0cf5,9093,2143,3987,2682,846,1324,3945
+risk_quota6_original,F0,historical,7c2e998319596c86487b6a7c,9455,2239,4154,2856,911,1445,4111
+0050,F0,historical,f49e2fe0cce5796133c7f742,0,0,0,0,0,0,0
+RISK_probe,X_global,historical,a1d29c22569723fb70aff5ee,9438,2228,4144,2852,905,1441,4101
+risk_quota6,X_global,historical,d5c90ea7ce9c6f60c37fe9ac,9093,2143,3987,2682,846,1324,3945
+risk_quota6_original,X_global,historical,634ab7ee242787a19a86ce1d,9455,2239,4154,2856,911,1445,4111
+RISK_probe,X_local,historical,93a174b71cfcb0355045d3cb,9363,2245,4088,2803,890,1418,4047
+risk_quota6,X_local,historical,4ac60bd3676c64db9fb68e21,9036,2143,3961,2667,840,1311,3921
+risk_quota6_original,X_local,historical,8ce72a9410206fd1888f5039,9349,2242,4088,2798,892,1418,4047
+RISK_probe,X_local_without_M,historical,993ba7fb71c1dc5f528d59ff,9241,2236,4032,2743,829,1346,3991
+RISK_probe,X_local_without_I,historical,c1fc4e438e49446ab5136ca2,9347,2270,4069,2789,872,1404,4029
+risk_quota6,X_local_without_M,historical,7442a9d6f66398478d5d376d,8990,2156,3927,2630,805,1277,3888
+risk_quota6,X_local_without_I,historical,6f8589d1dd094286f9f014e2,9013,2155,3940,2662,831,1306,3900
+risk_quota6_original,X_local_without_M,historical,aa21ca9b7e9e9e29b1f6c86d,9241,2230,4037,2746,837,1362,3996
+risk_quota6_original,X_local_without_I,historical,7bba9eec7abe45020d102bf5,9323,2264,4064,2783,874,1399,4024

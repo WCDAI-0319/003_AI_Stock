@@ -1,0 +1,16 @@
+candidate_a,variant_a,candidate_b,variant_b,events_a,events_b,intersection,union,jaccard
+RISK_probe,X_local_without_M,RISK_probe,X_local_without_I,253,111,0,364,0.0
+RISK_probe,X_local_without_M,risk_quota6,X_local_without_M,253,253,253,253,1.0
+RISK_probe,X_local_without_M,risk_quota6,X_local_without_I,253,112,0,365,0.0
+RISK_probe,X_local_without_M,risk_quota6_original,X_local_without_M,253,253,253,253,1.0
+RISK_probe,X_local_without_M,risk_quota6_original,X_local_without_I,253,111,0,364,0.0
+RISK_probe,X_local_without_I,risk_quota6,X_local_without_M,111,253,0,364,0.0
+RISK_probe,X_local_without_I,risk_quota6,X_local_without_I,111,112,111,112,0.9910714285714286
+RISK_probe,X_local_without_I,risk_quota6_original,X_local_without_M,111,253,0,364,0.0
+RISK_probe,X_local_without_I,risk_quota6_original,X_local_without_I,111,111,111,111,1.0
+risk_quota6,X_local_without_M,risk_quota6,X_local_without_I,253,112,0,365,0.0
+risk_quota6,X_local_without_M,risk_quota6_original,X_local_without_M,253,253,253,253,1.0
+risk_quota6,X_local_without_M,risk_quota6_original,X_local_without_I,253,111,0,364,0.0
+risk_quota6,X_local_without_I,risk_quota6_original,X_local_without_M,112,253,0,365,0.0
+risk_quota6,X_local_without_I,risk_quota6_original,X_local_without_I,112,111,111,112,0.9910714285714286
+risk_quota6_original,X_local_without_M,risk_quota6_original,X_local_without_I,253,111,0,364,0.0

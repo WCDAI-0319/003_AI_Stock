@@ -1,0 +1,97 @@
+{
+  "task_id": "c1-xlocal-state-ablation-20261018",
+  "subtask_id": "ablation-boundary-review",
+  "role": "read_only_reviewer",
+  "objective": "Review only one omitted extra gate, identical hard S and observed domain including BOTH market confirmation observations; no2026 execution.",
+  "read_scopes": [
+    "CODE/xlocal_ablation_20261018/ablation_rules.py",
+    "CODE/xlocal_ablation_20261018/study_ablation.py",
+    "tests/test_xlocal_ablation.py",
+    "CODE/position_exit_20261018/local_exit.py"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "deliverable": "Source-line correctness findings or none; no data/wallet/API/edit/delegation. Return actual runtimeUNKNOWN separately.",
+  "completion_criteria": [
+    "Only specified extraM or extraI gate omitted",
+    "Hard S/UNKNOWN/first absence and another factor preserved",
+    "Original controller once; no2026 or extra seventh account/selection leakage"
+  ],
+  "decomposition_reason": "Independent immutable source review while root prepares fixed declaration/reporting; sole root calculator",
+  "reuse": "Existing completed reviewer saved, exact requested SolHigh matches mapping; observedUNKNOWN",
+  "expected_tokens": "UNKNOWN",
+  "expected_wall_seconds": 120,
+  "existing_agent": {
+    "agent_id": "/root/state_evidence_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82"
+  },
+  "route": {
+    "kind": "research",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": "Independent one-gate and UNKNOWN isolation review",
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L3",
+    "eligible_profiles": [
+      "SOL_HIGH"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Fixed C1 exit-state ablation with shared accounting",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "c1-xlocal-state-ablation-20261018",
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "runtime_plan_digest": "407b9bbe3fa8dd5637353cdff63503b653ed2a96ff90c5591f0f6bb8685668fd",
+    "configuration_source": "current_mapping",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": false
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "09de0dd29bd1d1ee08c542cef585d76194e575275b81958748f175bad204bf2c"
+}

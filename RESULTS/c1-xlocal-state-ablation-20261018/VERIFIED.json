@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "new_historical_wallets": 6,
+  "new_forward_wallets": 0,
+  "reused_references": 10,
+  "totals": {
+    "days": 13164,
+    "orders": 100411,
+    "fills": 69501
+  },
+  "kpi_rows": 16,
+  "annual_rows": 144,
+  "metric_scalars_per_wallet": 43,
+  "deferred_observations_verified": 2899,
+  "newly_permitted_deferrals": 1093,
+  "unknown_observations_checked": 23941,
+  "simulations_in_verifier": 0,
+  "source_inputs_loaded_once": [
+    "historical"
+  ],
+  "checks": [
+    "exact three unique candidates/two variants/six receipts",
+    "original reference period and annual provenance",
+    "fixed source/freeze identity and no2026",
+    "all held-target0 M/I known/allowed and both original guards",
+    "first absence iff S and ablation gate; hard/UNKNOWN/second absence no deferral",
+    "independent positions/actions/grossT+2/preopen reservations/NAV/cost/attribution",
+    "all metric scalars/annuals/selection and all comparison rows"
+  ],
+  "analysis_files": {
+    "RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md": "eae83f5b0e87c1b4f5663df44f82203b0d42882351982fd06c570befe74702cb",
+    "RESULTS/c1-xlocal-state-ablation-20261018/annual_comparison.csv": "49d56da0a9d2374b3684bcb08cf7e46ebe89b2e5cfbf2875980d097c77ce7094",
+    "RESULTS/c1-xlocal-state-ablation-20261018/cash_comparison.csv": "ea3293609df1bdde1c042840868528ee6465fe33da2d04c5c7007a2b21076b82",
+    "RESULTS/c1-xlocal-state-ablation-20261018/event_overlap.csv": "66221ab0fad85370bf6e762b041f92586fe7c62f130723eaa10f42352edb81dd",
+    "RESULTS/c1-xlocal-state-ablation-20261018/event_stock_concentration.csv": "91e96b2e6b3aacb27280cd8c50299271dcd57542c83ec0776fb6fa966afc9ada",
+    "RESULTS/c1-xlocal-state-ablation-20261018/execution_scenes.csv": "8d26c6e92a405add8f80e094889c787fdf176f8227b54f93ead83f6cde7ae55f",
+    "RESULTS/c1-xlocal-state-ablation-20261018/exit_event_denominators.csv": "d4603c46669eae8818d4bc967bd8cd916ad3e0e65d120e4873186a9b02fb06c1",
+    "RESULTS/c1-xlocal-state-ablation-20261018/exit_reentry.csv": "74b2870d1d894f49dac2f95bd66fa0ddcf76f513446ef8466afdca9d3549deb6",
+    "RESULTS/c1-xlocal-state-ablation-20261018/gate_denominators.csv": "5d65f0507897eb192f260538e5260f237c3c997dd0849f49faf33a7632f0b947",
+    "RESULTS/c1-xlocal-state-ablation-20261018/kpi_comparison.csv": "8306ddba859c837d3fc5e358b7d92a329dd3608b509f7fb1943e60c18991db8c",
+    "RESULTS/c1-xlocal-state-ablation-20261018/new_account_segments.csv": "b729a558af607710f374d973629e1d7e7f40553c767bc6827de3fe2939446f2c",
+    "RESULTS/c1-xlocal-state-ablation-20261018/stock_attribution_delta.csv": "a1b0eb6d8e82022b257f46ebd13b5bc7c2c77787b38873bab2284601792249db",
+    "RESULTS/c1-xlocal-state-ablation-20261018/top_profit_stocks.csv": "83792312dd3f23bab92aa5bc8e880dbdd84dae4699a84f4213dd16be0a97f4e5",
+    "tools/xlocal_ablation_research.py": "63d304202a62eea499d361d7f7b90cabd743e44da5a1055fbbde6fb5d1b3eeb2",
+    "tests/test_xlocal_ablation.py": "065052861245674839c65a3db24d615460ed726f6ac382b8ae2777fa085767a0"
+  },
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "token_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

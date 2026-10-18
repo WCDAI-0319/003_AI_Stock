@@ -1,0 +1,140 @@
+{
+  "task": "c1-xlocal-state-ablation-20261018",
+  "before_new_results": true,
+  "candidates": [
+    {
+      "name": "RISK_probe",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      }
+    },
+    {
+      "name": "risk_quota6",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      }
+    },
+    {
+      "name": "risk_quota6_original",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      }
+    }
+  ],
+  "variants": [
+    "X_local_without_M",
+    "X_local_without_I"
+  ],
+  "references": [
+    {
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "period": "historical",
+      "id": "7f84b08abcfa93cdfaf94531",
+      "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/7f84b08abcfa93cdfaf94531",
+      "receipt_sha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "period": "historical",
+      "id": "53d326999ec3c72fe46d0cf5",
+      "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/53d326999ec3c72fe46d0cf5",
+      "receipt_sha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f"
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "period": "historical",
+      "id": "7c2e998319596c86487b6a7c",
+      "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/7c2e998319596c86487b6a7c",
+      "receipt_sha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac"
+    },
+    {
+      "name": "0050",
+      "scenario": "F0",
+      "period": "historical",
+      "id": "f49e2fe0cce5796133c7f742",
+      "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/f49e2fe0cce5796133c7f742",
+      "receipt_sha256": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974"
+    },
+    {
+      "name": "RISK_probe",
+      "scenario": "X_global",
+      "period": "historical",
+      "id": "a1d29c22569723fb70aff5ee",
+      "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/a1d29c22569723fb70aff5ee",
+      "receipt_sha256": "3f42d4ab6a65a182c1550a250f3f8f9af38a248cf87d1d64aaca58d2cb65302b"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_global",
+      "period": "historical",
+      "id": "d5c90ea7ce9c6f60c37fe9ac",
+      "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/d5c90ea7ce9c6f60c37fe9ac",
+      "receipt_sha256": "37f435a2e48cec81b1ab48d149a4c73d2290c43bad60f19b8bd96f2454567344"
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_global",
+      "period": "historical",
+      "id": "634ab7ee242787a19a86ce1d",
+      "folder": "RESULTS/state-entry-exit-research-20261017/ledgers/634ab7ee242787a19a86ce1d",
+      "receipt_sha256": "d7e4a0471dc5befe15b82dd6be1f56359c1b8b8cd3f4abb75e75f585ca3cef5e"
+    },
+    {
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "period": "historical",
+      "id": "93a174b71cfcb0355045d3cb",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb",
+      "receipt_sha256": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "period": "historical",
+      "id": "4ac60bd3676c64db9fb68e21",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21",
+      "receipt_sha256": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439"
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "period": "historical",
+      "id": "8ce72a9410206fd1888f5039",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039",
+      "receipt_sha256": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e"
+    }
+  ],
+  "max_new_historical_wallets": 6,
+  "common_observed": "Current and prior market confirmation observations known; individual state known; same aligned date/stock/coverage and original S known. Removed factor knownFalse is permitted; UNKNOWN never released. FullX true implies this common observed set, so no fullX true-gate excluded.",
+  "safety": "Unchanged parent PositionController/PositionPlanner original core+240D AND/blocked=false/restore1/inherited riskFalse. Only StatePlanner extra M/I allowance expression replaced; actual state fields not overwritten.",
+  "without_M": "S AND common_observed AND I",
+  "without_I": "S AND common_observed AND M",
+  "counter": "Original nonETF held target0, first absence only; second exit eligible, reset unchanged",
+  "account": {
+    "initial_capital": 1000000,
+    "period": "2017-2025 continuous",
+    "funding": "preopen",
+    "single_side_bps": 35,
+    "roundtrip_bps": 70,
+    "total_includes_tax": true,
+    "extra_cost": 0,
+    "ticket_cap": 15
+  },
+  "selection": "strict0050 annualwins thencompound; recommend ablation only if score exceeds BOTH its fullX andF0. tie fullX; MDD report only; no2026 selection.",
+  "forward_simulations": 0,
+  "no_future_phase": true,
+  "existing_2026_exposed": true,
+  "prior_forward_reference": "RESULTS/c1-position-exit-confirmation-20261018/REPORT.md, existing exposed limitation only; no new forward calculation",
+  "old_full_segments": "RESULTS/c1-position-exit-confirmation-20261018/segments.csv and prefix_selection.csv reused by identity, not recomputed",
+  "old_full_segments_sha256": {
+    "segments.csv": "0645c811c6ca1238a5ad50b0ff60533ff1f4262cc24a22519761f20202a4447e",
+    "prefix_selection.csv": "de340445cd59fbf2ce4116102bb6b1fcc6303907add17092d161b3efe2d2d4e7"
+  },
+  "dedup": "OldM/I/MI changed BUY price, Xglobal/FullX have both exit gates. Only2new one-exit-gate omissions; no exact same published configuration. No both-removed case, interactions, scans or seventh historical wallet."
+}

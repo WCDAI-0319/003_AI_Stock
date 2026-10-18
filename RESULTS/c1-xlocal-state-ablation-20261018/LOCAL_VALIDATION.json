@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "tested_base_sha": "3761d80267bbc874264f52cf215423b7a0d615fd",
+  "environment": {
+    "os": "Windows-11-10.0.26220-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "PYTHONPYCACHEPREFIX": "DATA/local/pycache",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "commands": [
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "171 tests PASS in116.219s",
+      "log": "DATA/local/outputs/c1-xlocal-state-ablation-20261018/full_tests.log",
+      "log_sha256": "db0868db78ac5c2c857cc11a2caab01899f5d4ffb1ee178a21e21195a09fccf8"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726 copied identities/17 frozen calculation files/4 profiles; no simulation"
+    },
+    {
+      "command": "python tools/xlocal_ablation_research.py verify",
+      "exit_code": 0,
+      "result": {
+        "days": 13164,
+        "orders": 100411,
+        "fills": 69501
+      },
+      "verified_sha256": "83e2ef9e02254aac7fdb6c63eed084944a7896a0410ef2abf7894b6b6bdf5032"
+    },
+    {
+      "command": "scoped Markdown links and VERIFIED analysis file hashes",
+      "exit_code": 0,
+      "link_occurrences": 102
+    }
+  ],
+  "source_files": {
+    "CODE/run_xlocal_ablation.py": "2217509aed9c1142451de53ead07e6734bbde4e5526e416def8334fa40862d98",
+    "CODE/xlocal_ablation_20261018/ablation_rules.py": "6c34882d53cdafd0eb6ea500e75fcbd3f705527bac2275a36f03f3b029a41c16",
+    "CODE/xlocal_ablation_20261018/study_ablation.py": "4619da440b1eecd29a7bbd80fbb48c8b560e94a5578e7ca2615102b4a590468d",
+    "tools/xlocal_ablation_research.py": "63d304202a62eea499d361d7f7b90cabd743e44da5a1055fbbde6fb5d1b3eeb2",
+    "tests/test_xlocal_ablation.py": "065052861245674839c65a3db24d615460ed726f6ac382b8ae2777fa085767a0"
+  },
+  "cloud_ci": "PENDING_EXACT_SOURCE_SHA",
+  "actual_model_effort_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0,
+  "forward_simulations": 0
+}

@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| C1 X_local額外市場／個股條件消融 | 六歷史帳戶、十精確參考；兩消融均不勝完整X，保留原三研究身份；無新2026；等待本地與source CI | [報告](c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](c1-xlocal-state-ablation-20261018/TASK.md) |
 | C1個股風險作用域下X_local退出確認 | 3歷史＋3已曝光2026帳戶；三套歷史9/9、最高168.74倍，2026弱於F0；COMPLETE/Writer停止；本地PASS/source40a35b3/CI39099241827 PASS | [報告](c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](c1-position-exit-confirmation-20261018/TASK.md) |
 | 狀態×入場品質×目標移除退出 | 20新歷史wallet；M/I/MI複利均降，X兩基礎候選降、probe未觸發；五候選保留F0，2026復用已曝光診斷；COMPLETE/停止，source52b9486/CI39020644098 PASS | [報告](state-entry-exit-research-20261017/REPORT.md)、[TASK](state-entry-exit-research-20261017/TASK.md) |
 | L級單一引用／接受快照與低重讀 | COMPLETE／停止；source ec6052ce／CI38932130368 PASS；46受影響測試，無新研究 | [報告](level-reference-consolidation-20261017/REPORT.md)、[TASK](level-reference-consolidation-20261017/TASK.md) |

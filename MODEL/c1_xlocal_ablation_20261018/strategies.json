@@ -1,0 +1,79 @@
+{
+  "status": "RESEARCH_ABLATIONS_REJECTED_RETAIN_PARENT_NOT_CHAMPION",
+  "task": "c1-xlocal-state-ablation-20261018",
+  "entrypoint": "CODE/run_xlocal_ablation.py",
+  "declaration": "RESULTS/c1-xlocal-state-ablation-20261018/DECLARATION.json",
+  "declaration_sha256": "de90fac16d9c08152bb673e342f41aee39e257f01e11894b332decf5e26578ef",
+  "historical_freeze_sha256": "12cf25c99dcb8538fa394a42245c2f608b3ca8f1ee63506bc52fb947c84fa8e3",
+  "funding": "preopen",
+  "single_side_bps": 35,
+  "actual_ticket_cap": 15,
+  "selection": "strict historical annual wins thencompound; ablation must beat both ownfull andF0; ties full",
+  "forward_simulations": 0,
+  "existing_2026_exposed": true,
+  "selected_parent_cases": [
+    {
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "historical_id": "93a174b71cfcb0355045d3cb",
+      "historical_multiple": 159.87566222068625
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "historical_id": "4ac60bd3676c64db9fb68e21",
+      "historical_multiple": 168.73959473109468
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "historical_id": "8ce72a9410206fd1888f5039",
+      "historical_multiple": 164.86151045574564
+    }
+  ],
+  "ablations": [
+    {
+      "name": "RISK_probe",
+      "scenario": "X_local_without_M",
+      "historical_id": "993ba7fb71c1dc5f528d59ff",
+      "historical_multiple": 146.1001799724946,
+      "retained": false
+    },
+    {
+      "name": "RISK_probe",
+      "scenario": "X_local_without_I",
+      "historical_id": "c1fc4e438e49446ab5136ca2",
+      "historical_multiple": 157.02522180773485,
+      "retained": false
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local_without_M",
+      "historical_id": "7442a9d6f66398478d5d376d",
+      "historical_multiple": 155.61910189632277,
+      "retained": false
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local_without_I",
+      "historical_id": "6f8589d1dd094286f9f014e2",
+      "historical_multiple": 167.8783326270414,
+      "retained": false
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_local_without_M",
+      "historical_id": "aa21ca9b7e9e9e29b1f6c86d",
+      "historical_multiple": 157.60618594180787,
+      "retained": false
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_local_without_I",
+      "historical_id": "7bba9eec7abe45020d102bf5",
+      "historical_multiple": 161.73963299001832,
+      "retained": false
+    }
+  ],
+  "champion_changed": false
+}

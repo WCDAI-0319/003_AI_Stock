@@ -18,7 +18,7 @@
 | 2．結果Read與歸因，C1-CAPITAL×RISK×SELECT | COMPLETE；停在下一決策點 | 新增買到、原已成變貴／縮量、資金排擠、持有／退出的效果 | 完整帳戶對照 | 全期／逐年差異與機制分解，不能僅看標記收益 | 確定下一項少量增量，不預定根因 |
 | 3．事前市場×個股狀態，C1-RISK×SELECT | 固定價格四態子集已測；其餘PLANNED | 上行／下行／震盪／轉折／UNKNOWN能否事前辨識 | 先Read，再用既有可重現訊號／原G可得部分 | 定義、覆蓋、切換／延遲、稀疏格／集中與誤判 | 狀態是否足以支持條件規則；不逐格選最佳 |
 | 4．條件化單機制，C1-SELECT／CAPITAL／RISK | M/I/MI及X_local已測；其餘PLANNED | 選股、配置、買法、持有停利、認賠與恢復，哪項有增量 | 固定狀態與瓶頸；下方假說矩陣 | 每次只改一項、固定原策略對照 | 無改善留否定結果；不要求每候選各一套規則 |
-| 5．必要交互及連續帳戶整合，C1-INTEGRATE | 新增PLANNED；舊五階段COMPLETE | 局部優點能否合起來，切換有何代價 | 至少一項支持的單機制，不要求全分支完成 | 少量兩兩交互、消融、同一帳戶整合 | 是否保留新研究候選；不自動替換Champion |
+| 5．必要交互及連續帳戶整合，C1-INTEGRATE | X_local單條件消融完成；其他PLANNED／舊五階段COMPLETE | 局部優點能否合起來，切換有何代價 | 至少一項支持的單機制，不要求全分支完成 | 少量兩兩交互、消融、同一帳戶整合 | 是否保留新研究候選；不自動替換Champion |
 | 6．穩健性／候選身份，C1-INTEGRATE×FORWARD.1 | X_local必要分段與身份已完成；其他PLANNED／舊協定COMPLETE | 年度／成本／路徑／前綴及相鄰條件是否穩定 | 整合或值得保留的單項候選 | 按需敏感度、固定程式／參數／來源與已見邊界 | 凍結後才做2026已曝光診斷；無優勢保留原版 |
 | 7．未見觀察，C1-FORWARD.2～.5 | WAITING真正未見資料 | 真正未見資料下是否延續 | 固定身份＋新manifest／新資料 | 連續帳戶延長、同期0050／觀察數、持續累積 | 短樣本不足不換規則；無新資料不阻斷歷史研究 |
 | 實盤差異／紙上，C1-LIVE.1～.5 | DEFERRED | 公司行動、缺價、零股／停牌、券商日內買力／交割、容量 | 具體可用證據，操作另行授權 | 已驗／UNKNOWN／影響、紙上批次紀錄 | 再決定是否落地，不自動串券商／下單 |
@@ -148,3 +148,7 @@ M／I／MI目前全為PLANNED，未預設低風險追價、高風險低接一定
 本輪先核個股restore/blocked與未標於base flag的原core/240D長袖套硬guard；雙袖套安全且已知才允許X_local多1次盤前退出確認，原Controller/目標/入場/資金不變。最多3新歷史實際完成3，三套由8勝到9勝/159.875662、168.739595、164.861510倍；按歷史固定身份保留。必要分段/前綴/退出回補/成本與集中診斷採已保存帳戶，不新增交互或掃參；2026歷史封存後3次單年診斷約+37%，較F0差，未反選。細節[本報告](../RESULTS/c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](../RESULTS/c1-position-exit-confirmation-20261018/TASK.md)。
 
 原native turn01a14d51-c1f2-7232-9248-b7fd85da5112，受理0507290已push；L3請求SolHigh/實測UNKNOWN，1位既有readonly helper回收，原harness空followup回傳使嚴格native_response.target關聯UNKNOWN，未偽造或另開Writer。7,140新日帳/23KPI獨立核對PASS，167tests/package PASS，source40a35b3 exact-SHA CI39099241827 PASS；本輪限定交付COMPLETE，原Writer停止，自然完成事件/原native turn及回執留同TASK；原Agent採納待其驗收、未冒充actor。Workboard原生同步未做/DEFERRED（本輪不改既有網站接線），不是平台已同步。FORWARD.2～.5等待真未見資料，LIVE/C2/C3及Champion不變；完成後Writer停止，原Agent再驗收及決定下一個既有主線增量，未預授權下一派送。
+
+## 2026-10-18增量：X_local額外M/I消融
+
+原INPUT固定3probe×without_M/without_I共6歷史帳戶全部完成，10個F0/X_global/完整X/0050按hash引用；沒有同時移除兩條件或新2026。三候選都保留完整X，最高168.739595倍/9勝，未支持拿掉任一額外門檻；第5只覆蓋此必要消融，不把整個交互/整合標完成。第6引用前案完整X分段/前綴原hash，新6帳戶只分析保存年度分段，無新成本/路徑/未見驗證。獨立13,164日帳/16KPI身份核對PASS，本地/雲端驗收待同TASK更新。[報告](../RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-state-ablation-20261018/TASK.md)。原Agent待驗收；Workboard原生同步DEFERRED/本輪不改接線，FORWARD.2～.5真未見資料仍WAITING，LIVE/C2/C3與Champion不變。

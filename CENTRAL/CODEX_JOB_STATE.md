@@ -32,14 +32,14 @@ accepted_input_blob_sha: 118a3e02603a885ab9afc78852fe354dfd60cc0f
 accepted_publication_state_blob_sha: 5a62f612af8a8a8b20f6cf902e3481313a359db3
 accepted_publication_commit: 2664a017d5cc23b48b315ae0d07826af6e69b612
 accepted_at: 2026-10-18T20:30:21.913719+08:00
-acceptance_commit: null
+acceptance_commit: 3761d80267bbc874264f52cf215423b7a0d615fd
 request_id: null
 native_receipt_turn_id: 01a14efb-24c0-7e82-a0f0-80f037b51c54
 completion_sha: null
 writer_stopped: false
-research_status: ACCEPTED_NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
+research_status: COMPLETE_SIX_HISTORICAL_NO2026
+local_validation: PASS_171_TESTS_PACKAGE_13164_ACCOUNT_DAYS_43_METRICS
+cloud_ci: PENDING_SOURCE_COMMIT
 workboard_sync: NOT_PERFORMED_DEFERRED
 
 ## 初始發布與機械欄位
