@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "tested_base_sha": "3b284145405aafa017a3b7b63f9ed7d9f24e1343",
+  "environment": {
+    "os": "Windows-11-10.0.26220-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONPYCACHEPREFIX": "DATA/local/pycache"
+  },
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -p test_path_robustness.py -v",
+      "exit_code": 0,
+      "result": "5 targeted synthetic cases PASS after expected missingmodule RED"
+    },
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "176 tests PASS in93.622s",
+      "log": "DATA/local/outputs/c1-xlocal-path-robustness-20261018/full_tests.log",
+      "log_sha256": "a664778e59d1d3ab1f422b9b59c88619e65e019d739f33f47e60fa750b40307f"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726 copiedsource identities/17unchanged frozen calculation files/4profiles; no simulation"
+    },
+    {
+      "command": "python tools/path_robustness_research.py verify",
+      "exit_code": 0,
+      "verified_sha256": "3fc2f99f4bf98172ce37a09083c82ed3a2a1a49a64080494639f21a3b06a2262",
+      "result": {
+        "days": 13164,
+        "orders": 101498,
+        "fills": 70641
+      }
+    },
+    {
+      "command": "scoped Markdown links and VERIFIED analysis hashes",
+      "exit_code": 0,
+      "link_occurrences": 108
+    }
+  ],
+  "source_files": {
+    "CODE/run_path_robustness.py": "8d429a03b5ecfcb702e3830c1157da14af1c90c4b716001837d459d5cd80513e",
+    "CODE/path_robustness_20261018/study_path.py": "6d498d971d0bb3a638652730effc99e25b9b2752422651baae37faa6b196a256",
+    "tools/path_robustness_research.py": "7670dd1ca89dbe60db8308e20d2b1f451c0d22c148c039104f2e5484e32fc3a6",
+    "tests/test_path_robustness.py": "e536f33628eb97339a30ebfebe513039b3069c62cba5a0470e05a3e37bf0498c"
+  },
+  "forward_simulations": 0,
+  "benchmark_simulations": 0,
+  "cloud_ci": "PENDING_EXACT_SOURCE_SHA",
+  "actual_model_effort_tokens_cache_cost": "UNKNOWN",
+  "jev_calls": 0
+}

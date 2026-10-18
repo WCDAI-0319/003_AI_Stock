@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ecb7a4c459e4fbff1a4a1eef",
+    "folder": "RESULTS/c1-xlocal-path-robustness-20261018/ledgers/ecb7a4c459e4fbff1a4a1eef",
+    "source_folder": "DATA/local/outputs/c1-xlocal-path-robustness-20261018/ecb7a4c459e4fbff1a4a1eef",
+    "receipt_sha256": "065f8d39f5c9f3f3e2ddb76a3e1ab0f8cc4b65c48a34021e646d998f212cb4ac"
+  },
+  {
+    "id": "c64fa34161e11d64e2bab66b",
+    "folder": "RESULTS/c1-xlocal-path-robustness-20261018/ledgers/c64fa34161e11d64e2bab66b",
+    "source_folder": "DATA/local/outputs/c1-xlocal-path-robustness-20261018/c64fa34161e11d64e2bab66b",
+    "receipt_sha256": "bb4a062b0803de815ef7f2743e2ea4241ac308b005d22a1be6f7d977780e61fd"
+  },
+  {
+    "id": "49a68a97ab64c0bb7c359d2b",
+    "folder": "RESULTS/c1-xlocal-path-robustness-20261018/ledgers/49a68a97ab64c0bb7c359d2b",
+    "source_folder": "DATA/local/outputs/c1-xlocal-path-robustness-20261018/49a68a97ab64c0bb7c359d2b",
+    "receipt_sha256": "fc7d53e9d5e286ea4cd4ca33b8c8d86b49187968461f71776b99dc5652955ac4"
+  },
+  {
+    "id": "d3ec6effae5de9ca5fd7790c",
+    "folder": "RESULTS/c1-xlocal-path-robustness-20261018/ledgers/d3ec6effae5de9ca5fd7790c",
+    "source_folder": "DATA/local/outputs/c1-xlocal-path-robustness-20261018/d3ec6effae5de9ca5fd7790c",
+    "receipt_sha256": "b7d36b1f6ada7a216f98bf3cfe5fdd9e5555b0ca92da8c1d57571a3745c387f4"
+  },
+  {
+    "id": "cb47ea41b243ed5851e49ed2",
+    "folder": "RESULTS/c1-xlocal-path-robustness-20261018/ledgers/cb47ea41b243ed5851e49ed2",
+    "source_folder": "DATA/local/outputs/c1-xlocal-path-robustness-20261018/cb47ea41b243ed5851e49ed2",
+    "receipt_sha256": "6fe86cb863ab785f1e66b745597f578c64a8c2e636708e2bf2f0d24207d01623"
+  },
+  {
+    "id": "c6cfc85e9b90f23d8bdb3668",
+    "folder": "RESULTS/c1-xlocal-path-robustness-20261018/ledgers/c6cfc85e9b90f23d8bdb3668",
+    "source_folder": "DATA/local/outputs/c1-xlocal-path-robustness-20261018/c6cfc85e9b90f23d8bdb3668",
+    "receipt_sha256": "9e84b2a011a77e3eac87558348d419aea1d884197b0eac797c26e44a5e296673"
+  }
+]

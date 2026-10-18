@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "new_historical_wallets": 6,
+  "new_forward_wallets": 0,
+  "new_benchmark_wallets": 0,
+  "reused_reference_wallets": 7,
+  "totals": {
+    "days": 13164,
+    "orders": 101498,
+    "fills": 70641
+  },
+  "execution_price_proof": {
+    "orders": 101498,
+    "filled": 70641,
+    "intraday_odd": 24858
+  },
+  "full_X_deferred_observations_verified": 904,
+  "kpi_identities": 13,
+  "metric_scalars_per_identity": 43,
+  "annual_rows": 117,
+  "simulations_in_verifier": 0,
+  "source_periods_loaded": [
+    "historical"
+  ],
+  "checks": [
+    "exact fixed matrix/raw reference periods/path/source/inputs/settings/recipe",
+    "actual OLHC first eligible venue time/price/tick and invalid/stale/locked/no-touch status for all orders",
+    "independent actions/quantity/grossT+2/reservations/NAV/cost/attribution",
+    "unchanged fullX original S/M/I/first absence; no hard/unknown/second bypass",
+    "all43 metric scalars/all117annual rows and13KPI identities",
+    "actual0050 open/afterhours-only full-wallet economic equivalence"
+  ],
+  "analysis_files": {
+    "RESULTS/c1-xlocal-path-robustness-20261018/REPORT.md": "8f8f2ff4924913228e46e71f81b5b29ffbac3b1bf69067ef6a2540922652bc26",
+    "RESULTS/c1-xlocal-path-robustness-20261018/annual_comparison.csv": "c8d84baeb0e28e3a77ebd50376f9f9ccc62cd4655a8a75bf483251b98b5092f5",
+    "RESULTS/c1-xlocal-path-robustness-20261018/cash_comparison.csv": "b3ee69bde36cd13a9d9bd69f07f8b0d1ce83a123d3f7aabbd408dfe59cd0c626",
+    "RESULTS/c1-xlocal-path-robustness-20261018/execution_comparison.csv": "e2f0731ae3bc2748c2925d933b3d68b35150af7d67aeebfff27ed91a6a41733d",
+    "RESULTS/c1-xlocal-path-robustness-20261018/exit_reentry.csv": "4fea6ad256b7eecc59cafd64b4a9d3a691e832dc0ccd886bbaa8f7833b63d7b0",
+    "RESULTS/c1-xlocal-path-robustness-20261018/first_divergence.csv": "2eb3629ca6c6292bd97696a93875c95ee28a5fa7ba37cd5978e4cfc870b21701",
+    "RESULTS/c1-xlocal-path-robustness-20261018/kpi_comparison.csv": "add767dbcde3009a0c443c396b87fe4cb27db555d8110a625af6ae03e7659546",
+    "RESULTS/c1-xlocal-path-robustness-20261018/stock_path_attribution_delta.csv": "25416129ec218187f12f11b01da5915221ba5e814d8c367d5db1e51de106e4e0",
+    "RESULTS/c1-xlocal-path-robustness-20261018/top_profit_stocks.csv": "47e77d7864eca64267bbd410c93956dc3106722c647521a510816548b436fcc9",
+    "tools/path_robustness_research.py": "7670dd1ca89dbe60db8308e20d2b1f451c0d22c148c039104f2e5484e32fc3a6",
+    "tests/test_path_robustness.py": "e536f33628eb97339a30ebfebe513039b3069c62cba5a0470e05a3e37bf0498c",
+    "tools/xlocal_ablation_research.py": "63d304202a62eea499d361d7f7b90cabd743e44da5a1055fbbde6fb5d1b3eeb2"
+  },
+  "observed_runtime_token_cache_cost": "UNKNOWN",
+  "jev_calls": 0
+}

@@ -1,0 +1,97 @@
+{
+  "task_id": "c1-xlocal-path-robustness-20261018",
+  "subtask_id": "path-source-review",
+  "role": "read_only_reviewer",
+  "objective": "Assess actual frozen engine OHLC/OLHC semantics in fully preopen-funded batch, including odd-lot venue timing; distinguish economic equivalence vs timestamps. Identify whether six fixed historical path cases need execution; do not assume equivalence.",
+  "read_scopes": [
+    "CODE/c1_execution_activation_20261014/engine_activation.py",
+    "CODE/position_exit_20261018/study_position.py",
+    "CODE/c1_cost35_20261016/study_cost.py"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "deliverable": "Source-line proof/counterexample reasoning only; no edits, data loads, wallets, API, tests or delegation. UNKNOWN runtime separately.",
+  "completion_criteria": [
+    "Real path selects high/low order and venue prices",
+    "Preopen reservation independence does not imply odd-lot price equivalence",
+    "No current-day decision leakage; retained original sources",
+    "Boundary of possible benchmark path reuse"
+  ],
+  "decomposition_reason": "Independent immutable source review while root inspects precise existing receipt/dedup and builds fixed declaration; one calculator",
+  "reuse": "Existing completed readonly reviewer saved at exact requestedSolHigh; observed configuration UNKNOWN",
+  "expected_wall_seconds": 120,
+  "expected_tokens": "UNKNOWN",
+  "existing_agent": {
+    "agent_id": "/root/state_evidence_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82"
+  },
+  "route": {
+    "kind": "research",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L3",
+    "eligible_profiles": [
+      "SOL_HIGH"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Fixed source-path/timing/accounting sensitivity; no new strategy design",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "c1-xlocal-path-robustness-20261018",
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "runtime_plan_digest": "dd9f591260fc20b93cd25bfeacbfad4cb7ce78de1692bc2f439a73f0eb50751a",
+    "configuration_source": "current_mapping",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": false
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "c29838cf100cccbac7de86e2a0bf616f044f95f2adbf722ce0cd0af2ca6ce480"
+}

@@ -1,0 +1,34 @@
+{
+  "status": "ECONOMIC_EQUIVALENCE_FOR_THIS_BENCHMARK_WALLET_ONLY",
+  "receipt": {
+    "name": "0050",
+    "scenario": "F0",
+    "period": "historical",
+    "id": "f49e2fe0cce5796133c7f742",
+    "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/f49e2fe0cce5796133c7f742",
+    "receipt_sha256": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974"
+  },
+  "engine": "CODE/c1_execution_activation_20261014/engine_activation.py",
+  "engine_sha256": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+  "order_count": 5,
+  "trade_dates": [
+    "2017-01-04",
+    "2017-01-05",
+    "2017-01-06"
+  ],
+  "board_open_fills": 2,
+  "odd_afterhours_close_fills": 3,
+  "intraday_odd_tickets": 0,
+  "all_orders_filled": true,
+  "all_preopen_funded": true,
+  "all_reservations_confirmed": true,
+  "after_last_trade": "2017-01-06 through2025-12-31: no additional orders in fixed wallet",
+  "proof": "Path used only in execute_batch price points; O and C identical for both paths. Each BOARD fill is at t0 favorable open, every odd ticket starts at t4 and uses C. Fully funded fixed batch and path-independent validity/status. Thus five fills/fees/grossT+2/holdings/cash identical, subsequent prior-known decisions identical by induction; remaining days have no orders. No re-simulation needed. This does NOT prove generic odd-lot or benchmark strategies equivalent.",
+  "files": {
+    "receipt.json": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974",
+    "orders.csv.gz": "6228df82bc7fd18ae8de15ca33c38d10dcb562842be3faaf9d066e63172aadc3",
+    "fills.csv.gz": "ce1f2957d995c4cf8e169c7da0a6f49d2b0d79a448a4c9f7a19b4b7a6f886f28",
+    "daily_account.csv": "8f7c200568cfe01bb4e0cbba2bb05f039d8b9ef4be64365238cd451dc0b3fbd0"
+  },
+  "new_accounts": 0
+}

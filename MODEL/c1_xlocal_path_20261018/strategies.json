@@ -1,0 +1,102 @@
+{
+  "status": "RESEARCH_PATH_SENSITIVITY_ONLY_NOT_CHAMPION",
+  "task": "c1-xlocal-path-robustness-20261018",
+  "entrypoint": "CODE/run_path_robustness.py",
+  "declaration": "RESULTS/c1-xlocal-path-robustness-20261018/DECLARATION.json",
+  "declaration_sha256": "edabc0ae53ef173fa847f2f438f3a69f148c52691c7076be6cde417fcc0d0de6",
+  "historical_freeze_sha256": "246934bc58d6848b9ec91bf6d720a75cf2204741d8c6da7e690a2cbbc8aa0dba",
+  "rules": "Original F0/fullX unchanged, fixed OHLC/OLHC sensitivity, no per-day path selection",
+  "funding": "preopen",
+  "single_side_bps": 35,
+  "actual_ticket_cap": 15,
+  "forward_simulations": 0,
+  "existing_2026_exposed": true,
+  "champion_changed": false,
+  "cases": [
+    {
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "path": "OHLC",
+      "id": "7f84b08abcfa93cdfaf94531",
+      "historical_multiple": 140.66059468996073
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "path": "OHLC",
+      "id": "53d326999ec3c72fe46d0cf5",
+      "historical_multiple": 151.5912411611433
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "path": "OHLC",
+      "id": "7c2e998319596c86487b6a7c",
+      "historical_multiple": 141.55141371507807
+    },
+    {
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "path": "OHLC",
+      "id": "93a174b71cfcb0355045d3cb",
+      "historical_multiple": 159.87566222068625
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "path": "OHLC",
+      "id": "4ac60bd3676c64db9fb68e21",
+      "historical_multiple": 168.73959473109468
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "path": "OHLC",
+      "id": "8ce72a9410206fd1888f5039",
+      "historical_multiple": 164.86151045574564
+    },
+    {
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "path": "OLHC",
+      "id": "ecb7a4c459e4fbff1a4a1eef",
+      "historical_multiple": 138.78491090501507
+    },
+    {
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "path": "OLHC",
+      "id": "c64fa34161e11d64e2bab66b",
+      "historical_multiple": 158.3970082214375
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "path": "OLHC",
+      "id": "49a68a97ab64c0bb7c359d2b",
+      "historical_multiple": 150.12051672726042
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "path": "OLHC",
+      "id": "d3ec6effae5de9ca5fd7790c",
+      "historical_multiple": 167.22927529646117
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "path": "OLHC",
+      "id": "cb47ea41b243ed5851e49ed2",
+      "historical_multiple": 140.0366439550187
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "path": "OLHC",
+      "id": "c6cfc85e9b90f23d8bdb3668",
+      "historical_multiple": 163.27186324904287
+    }
+  ],
+  "benchmark_crosspath_proof": "RESULTS/c1-xlocal-path-robustness-20261018/BENCHMARK_PATH_EQUIVALENCE.json"
+}

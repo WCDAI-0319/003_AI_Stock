@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-xlocal-path-robustness-20261018",
+  "subtask_id": "path-source-review",
+  "packet_sha256": "c29838cf100cccbac7de86e2a0bf616f044f95f2adbf722ce0cd0af2ca6ce480",
+  "native_tool": "collaboration.followup_task",
+  "agent_id": "/root/state_evidence_review",
+  "native_call_sha256": "8ae1bb0c7d7cecbdad550f84e1746e5c191ea811c015c3be92f0c4ed73a1814c",
+  "native_response": {},
+  "status": "completed",
+  "native_work_started": true,
+  "report": "The six fixed historical path cases cannot be skipped just because funding is Preopen. Frozen engine actually selects OHLC vsOLHC atengine_activation.py186; intradayodd first active ODD_START=1/9 at22,157-160 and interpolation151-154. Fully funded one-share BUY limit105 withO/H/L/C100/109/91/100 getsOHLC101vsOLHC99 atfirstodd auction; legal ticks, bothfills, fees/cash differ. Price path affects later account decisions. Prior targets/controller/planner285-321 use pre-known information before actions/currentbar323-331, no current-day decision leakage apparent. Positionrunner hardcodesOHLC in fingerprint andsimulate38,47; wrapper must changeBOTH. Originalsource/input identities must stayfixed.0050 usesinteger/odd_lots too, so crosspath benchmark reuse requires actualorderdomain proof; source-only reviewer cannot certify benchmark without ledgerread. Boardopen andafterhours-close canbe economicidentical; intradayodd cannot be assumed. Only3allowed sources read; no data/tests/simulations/edits/API/delegation. RequestedSOL_HIGH/gpt-6.1-sol/high; observed model/effort/tokens/runtimeUNKNOWN.",
+  "runtime_observation": {
+    "model": "UNKNOWN",
+    "effort": "UNKNOWN"
+  }
+}

@@ -27,14 +27,14 @@ accepted_input_blob_sha: 279be9d51ad53230342d5ceb2e0d555e5ab6b39c
 accepted_publication_state_blob_sha: 9ee3b3dcd7c8a4c8aac59c12499c1e2fcd76e887
 accepted_publication_commit: 281d7dee5709896f7a06b1989c99153221abddb6
 accepted_at: 2026-10-18T21:38:45.142662+08:00
-acceptance_commit: null
+acceptance_commit: 3b284145405aafa017a3b7b63f9ed7d9f24e1343
 request_id: null
 native_receipt_turn_id: 01a14f3b-309e-72f1-8fe4-7b0e50b7381b
 completion_sha: null
 writer_stopped: false
-research_status: ACCEPTED_NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
+research_status: COMPLETE_SIX_OLHC_NO2026
+local_validation: PASS_176_TESTS_PACKAGE_13164_DAYS_101498_EXECUTION_PRICES_43_METRICS
+cloud_ci: PENDING_SOURCE_COMMIT
 workboard_sync: NOT_PERFORMED_NO_NATIVE_ENTRY
 
 ## 發布邊界

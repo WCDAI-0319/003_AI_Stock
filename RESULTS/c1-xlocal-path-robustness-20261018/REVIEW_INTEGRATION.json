@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-xlocal-path-robustness-20261018",
+  "subtask_id": "path-source-review",
+  "native_admitted": false,
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "The six fixed historical path cases cannot be skipped just because funding is Preopen. Frozen engine actually selects OHLC vsOLHC atengine_activation.py186; intradayodd first active ODD_START=1/9 at22,157-160 and interpolation151-154. Fully funded one-share BUY limit105 withO/H/L/C100/109/91/100 getsOHLC101vsOLHC99 atfirstodd auction; legal ticks, bothfills, fees/cash differ. Price path affects later account decisions. Prior targets/controller/planner285-321 use pre-known information before actions/currentbar323-331, no current-day decision leakage apparent. Positionrunner hardcodesOHLC in fingerprint andsimulate38,47; wrapper must changeBOTH. Originalsource/input identities must stayfixed.0050 usesinteger/odd_lots too, so crosspath benchmark reuse requires actualorderdomain proof; source-only reviewer cannot certify benchmark without ledgerread. Boardopen andafterhours-close canbe economicidentical; intradayodd cannot be assumed. Only3allowed sources read; no data/tests/simulations/edits/API/delegation. RequestedSOL_HIGH/gpt-6.1-sol/high; observed model/effort/tokens/runtimeUNKNOWN.",
+  "integration_decision": "SOURCE_FINDINGS_ACCEPTED_WITH_PARENT_BENCHMARK_DOMAIN_PROOF",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "strict_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "actual_host_completion_evidence": "agent FINAL_ANSWER sender /root/state_evidence_review in original task harness",
+  "no_redispatch": true,
+  "parent_disposition": "Adopt odd-price counterexample and both-path-call identity requirement; root syntheticcases reproduce101/99 and unchanged F0orders. Actual benchmark5tickets inspected withhashes; onlyBOARDopen/ODDafterhoursclose and no laterorders establishes wallet-specific equality. SixOLHCcases necessary andcompleted; no seventhaccount/2026."
+}

@@ -1,0 +1,14 @@
+name,scenario,path,id,period,sell_tickets,sell_unfilled,sell_code_days,later_reentry_pairs,next_buy_within5,next_buy_within20,full20session_followup_sell_days
+RISK_probe,F0,OHLC,7f84b08abcfa93cdfaf94531,historical,9438,2228,4144,2852,905,1441,4101
+risk_quota6,F0,OHLC,53d326999ec3c72fe46d0cf5,historical,9093,2143,3987,2682,846,1324,3945
+risk_quota6_original,F0,OHLC,7c2e998319596c86487b6a7c,historical,9455,2239,4154,2856,911,1445,4111
+0050,F0,OHLC,f49e2fe0cce5796133c7f742,historical,0,0,0,0,0,0,0
+RISK_probe,X_local,OHLC,93a174b71cfcb0355045d3cb,historical,9363,2245,4088,2803,890,1418,4047
+risk_quota6,X_local,OHLC,4ac60bd3676c64db9fb68e21,historical,9036,2143,3961,2667,840,1311,3921
+risk_quota6_original,X_local,OHLC,8ce72a9410206fd1888f5039,historical,9349,2242,4088,2798,892,1418,4047
+RISK_probe,F0,OLHC,ecb7a4c459e4fbff1a4a1eef,historical,9426,2224,4140,2850,903,1439,4097
+RISK_probe,X_local,OLHC,c64fa34161e11d64e2bab66b,historical,9365,2245,4088,2803,890,1418,4047
+risk_quota6,F0,OLHC,49a68a97ab64c0bb7c359d2b,historical,9091,2143,3987,2682,846,1324,3945
+risk_quota6,X_local,OLHC,d3ec6effae5de9ca5fd7790c,historical,9034,2144,3961,2667,840,1311,3921
+risk_quota6_original,F0,OLHC,cb47ea41b243ed5851e49ed2,historical,9457,2240,4154,2856,911,1445,4111
+risk_quota6_original,X_local,OLHC,c6cfc85e9b90f23d8bdb3668,historical,9349,2242,4090,2800,891,1419,4049

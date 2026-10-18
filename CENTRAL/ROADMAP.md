@@ -19,7 +19,7 @@
 | 3．事前市場×個股狀態，C1-RISK×SELECT | 固定價格四態子集已測；其餘PLANNED | 上行／下行／震盪／轉折／UNKNOWN能否事前辨識 | 先Read，再用既有可重現訊號／原G可得部分 | 定義、覆蓋、切換／延遲、稀疏格／集中與誤判 | 狀態是否足以支持條件規則；不逐格選最佳 |
 | 4．條件化單機制，C1-SELECT／CAPITAL／RISK | M/I/MI及X_local已測；其餘PLANNED | 選股、配置、買法、持有停利、認賠與恢復，哪項有增量 | 固定狀態與瓶頸；下方假說矩陣 | 每次只改一項、固定原策略對照 | 無改善留否定結果；不要求每候選各一套規則 |
 | 5．必要交互及連續帳戶整合，C1-INTEGRATE | X_local單條件消融完成；其他PLANNED／舊五階段COMPLETE | 局部優點能否合起來，切換有何代價 | 至少一項支持的單機制，不要求全分支完成 | 少量兩兩交互、消融、同一帳戶整合 | 是否保留新研究候選；不自動替換Champion |
-| 6．穩健性／候選身份，C1-INTEGRATE×FORWARD.1 | X_local必要分段與身份已完成；其他PLANNED／舊協定COMPLETE | 年度／成本／路徑／前綴及相鄰條件是否穩定 | 整合或值得保留的單項候選 | 按需敏感度、固定程式／參數／來源與已見邊界 | 凍結後才做2026已曝光診斷；無優勢保留原版 |
+| 6．穩健性／候選身份，C1-INTEGRATE×FORWARD.1 | X_local必要分段/身份/兩path穩健性完成；其他PLANNED／舊協定COMPLETE | 年度／成本／路徑／前綴及相鄰條件是否穩定 | 整合或值得保留的單項候選 | 按需敏感度、固定程式／參數／來源與已見邊界 | 凍結後才做2026已曝光診斷；無優勢保留原版 |
 | 7．未見觀察，C1-FORWARD.2～.5 | WAITING真正未見資料 | 真正未見資料下是否延續 | 固定身份＋新manifest／新資料 | 連續帳戶延長、同期0050／觀察數、持續累積 | 短樣本不足不換規則；無新資料不阻斷歷史研究 |
 | 實盤差異／紙上，C1-LIVE.1～.5 | DEFERRED | 公司行動、缺價、零股／停牌、券商日內買力／交割、容量 | 具體可用證據，操作另行授權 | 已驗／UNKNOWN／影響、紙上批次紀錄 | 再決定是否落地，不自動串券商／下單 |
 | C2最低回撤／C3平衡 | DEFERRED | 待恢復各自目標與取捨 | 使用者另有指示 | 同口徑KPI與曝險；C2不能全程現金 | 不把C1的MDD只報政策套給C3 |
@@ -152,3 +152,7 @@ M／I／MI目前全為PLANNED，未預設低風險追價、高風險低接一定
 ## 2026-10-18增量：X_local額外M/I消融
 
 原INPUT固定3probe×without_M/without_I共6歷史帳戶全部完成，10個F0/X_global/完整X/0050按hash引用；沒有同時移除兩條件或新2026。三候選都保留完整X，最高168.739595倍/9勝，未支持拿掉任一額外門檻；第5只覆蓋此必要消融，不把整個交互/整合標完成。第6引用前案完整X分段/前綴原hash，新6帳戶只分析保存年度分段，無新成本/路徑/未見驗證。獨立13,164日帳/43metric scalars/16KPI身份、171tests/package PASS；source99767b9 exact-SHA CI39128709328 PASS，限定交付COMPLETE/原Writer停止。[報告](../RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-state-ablation-20261018/TASK.md)。原Agent待驗收；Workboard原生同步DEFERRED/本輪不改接線，FORWARD.2～.5真未見資料仍WAITING，LIVE/C2/C3與Champion不變。
+
+## 2026-10-18增量：X_local成交路徑穩健性
+
+原INPUT固定三probe×F0/fullX各6個OLHC連續歷史帳戶已完成，原OHLC七份精確引用，0050實際2開盤整股/3盤後零股且無後續單可證兩path經濟等價、不另第七帳戶。Preopen仍有盤中零股啟動價差，故不假定路徑等價；逐單獨立價格/時序與帳務核對PASS(13,164日/101,498票/70,641成交)，43metric scalars/13身份。三fullX兩path均9/9、同path優於F0；OLHC最高167.229275倍，原OHLC168.739595倍，不挑path作策略。沒有新2026/掃參或擴矩陣。第6只覆蓋固定兩path，其餘穩健性未做不冒稱全完成。[報告](../RESULTS/c1-xlocal-path-robustness-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-path-robustness-20261018/TASK.md)。本地tests/source CI待同TASK；原Agent待驗收，Workboard目前無原生入口，未同步/minimumexistingoperator followup另留回執；不改網站接線。FORWARD真未見WAITING、LIVE/C2/C3及Champion不變。

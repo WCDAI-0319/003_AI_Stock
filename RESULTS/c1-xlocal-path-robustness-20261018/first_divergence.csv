@@ -1,0 +1,7 @@
+name,scenario,path,id,period,first_economic_nav_difference,first_decision_difference,decision_different_days,nav_different_days,same_economic_prefix_end,first_nav_delta
+RISK_probe,F0,OLHC,ecb7a4c459e4fbff1a4a1eef,historical,2020-10-26,2020-10-27,1253,1263,2020-10-23,-252.1643249997869
+RISK_probe,X_local,OLHC,c64fa34161e11d64e2bab66b,historical,2020-10-26,2020-10-27,1254,1263,2020-10-23,-671.4915249980986
+risk_quota6,F0,OLHC,49a68a97ab64c0bb7c359d2b,historical,2020-10-26,2020-10-27,1245,1263,2020-10-23,-342.59669999964535
+risk_quota6,X_local,OLHC,d3ec6effae5de9ca5fd7790c,historical,2020-10-26,2020-10-27,1248,1263,2020-10-23,-791.96837499924
+risk_quota6_original,F0,OLHC,cb47ea41b243ed5851e49ed2,historical,2020-10-26,2020-10-27,1253,1263,2020-10-23,-216.04120000079274
+risk_quota6_original,X_local,OLHC,c6cfc85e9b90f23d8bdb3668,historical,2020-10-26,2020-10-27,1254,1263,2020-10-23,-675.0789250005037

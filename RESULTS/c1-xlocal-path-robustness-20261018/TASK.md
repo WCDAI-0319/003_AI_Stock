@@ -36,3 +36,31 @@ Fixed GitHub publication read by existing readonly REST path, both Git blob iden
 | Sourcepublication/CI/naturalstop | root sameTASK/STATE/navigation; no sharedgovernance | exactSHA tests/package/CI, matchingCOMPLETE/stopped, originalAgent pending | no skip/workflow/runner/billing/reruns; Workboard entry capability only | Pending |
 
 Question: does fullX_local overF0 historical advantage survive existingOLHC execution proxy? Only day path may differ; Controller/targets/M/I/S/UNKNOWN/counter/entry/recovery/weights/parking/funding/15actualtickets/35bps/PIT unchanged. First inspect original semantics and precise publishedpath identity/dedup. If two paths provably identical in currentPreopen model, deliver source+meaningful synthetic evidence and reuse originalaccounts, not six relabeled reruns. If unsupported, disclose capability gap, do not buildnewengine. Otherwise fixed matrix up to6new2017-2025 continuous wallets. No2026/newraw/strategychange/Champion/FREEZE/LIVE/C2/C3. Workboard native entry only if actually available; absententry documented for existingJarviscoordination, no newwiring or externalsends absent humanpermission. All new files here;002/TW_StockDATA/Initial_Files recursively readonly.
+
+## Fixed source/capability before results
+
+Accepted3b28414 pushed/readback. Actualreceipt fingerprint.path plus EXECUTION top-level path checked7OHLCrefs; X_local top-level receipt path absent, actualengineOHLC.779receiptmetadata scan32OLHC all10bps, no exact35bps match. Existingengine intradayodd t1/9 has funded price101vs99, 5meaningfulsynthetic testsPASS includingF0neutral economicorder/no-sellcredit/matrix bounds.0050 original5BUY tickets Jan4-6 2017:2BOARDopen,3ODDafterhoursclose; allfunded, no later orders/intradayodd. O/C path invariance plus identical deterministic prior decisions imply exactwhole-benchmark economic equality, recorded boundsource/order/fill/daily hashes; no7thaccount. DECLARATION fixed3unique xF0/fullX max6OLHC only, sources/7refs/proof hashes before newoutcomes. Initialreferencevalidation expected nestedEXECUTION.conventions but actualsavedEXECUTION is flatfingerprint; repaired to read actualtop-level path and fixedsourcehash before anysimulation (noresult yet). Originalsources unchanged. Newprivate functioncopy changesBOTH fp andactualsimulatepath, originalController/plan unchanged; neutralF0StatePlanner modeF0/exitfalse. No2026/newraw/newstrategy.
+
+Oneexisting saved readonlyreviewer exactrequestedSolHigh reusedonce; nativefollowup8ae1bb0 returnedempty; hostfinalsourcefindings received. Reviewer proves oddcounterexample and benchmarkconditionalonly; root actual5ticketdomain suppliesmissingbenchmarkproof. Strictresponse.target remainsUNKNOWN/BLOCKED, nofabrication/resend/SDKwork. Workboard currentcallabletoolmetadata entrynone, save no-sync/minimumexistingoperatorfollowup; no wiring/platformwrites/unsolicitedmessages. Runtime/model/effort/token/cache/costUNKNOWN, Jev0. Shared calculator root only.
+
+New historical RISK_probe complete 138.784910905x, receiptecb7a4c459e4fbff1a4a1eef; original guards and Controller intact.
+
+New historical RISK_probe complete 158.397008221x, receiptc64fa34161e11d64e2bab66b; original guards and Controller intact.
+
+New historical risk_quota6 complete 150.120516727x, receipt49a68a97ab64c0bb7c359d2b; original guards and Controller intact.
+
+New historical risk_quota6 complete 167.229275296x, receiptd3ec6effae5de9ca5fd7790c; original guards and Controller intact.
+
+New historical risk_quota6_original complete 140.036643955x, receiptcb47ea41b243ed5851e49ed2; original guards and Controller intact.
+
+New historical risk_quota6_original complete 163.271863249x, receiptc6cfc85e9b90f23d8bdb3668; original guards and Controller intact.
+
+## Six historical accounts / independent validation
+
+All6OLHC complete: F0=138.784910905/150.120516727/140.036643955倍(8勝); fullX=158.397008221/167.229275296/163.271863249倍(9勝), allfullX beat own samepathF0. OriginalOHLC unchanged and9勝; no choosepath/deployments. OriginalfullX S/M/I/first absence preserved. Newledgers publish6,7OHLCreferences reused,benchmark economic-equivalence proof no7thaccount/no2026. Exactlysame decision economics through2020-10-23; firstNAVdifference2020-10-26(intradayodd regime), first next-day decisiondifference2020-10-27 all6. No claim purefirst-fill incrementalNAV canbe addedback.
+
+IndependentPASS13,164days/101,498orders/70,641fills; per-order originalOLHC bar/venue/first-time/tick/status proof all101,498, including24,858filled intradayodd;43metric scalars×13identities,117annual rows,904fullX deferralschecked. No strategy simulation inverifier; onehistorical source load. PackagePASS726copied/17frozen calculationfiles. Required fulltests running, cloudCI notyet run. Originalhelper sourcefindings accepted, strictnative receipt stillNATIVE_RESPONSE_IDENTITY_MISMATCH/UNKNOWN; no retry/no governance changes. NewMODEL records sensitivity only, parentChampion unchanged.
+
+## Local acceptance / source publication pending
+
+176synthetic testsPASS93.622s, packagePASS, independentaccount/OLHCexecution-price/43metrics/117annual rowsPASS. LOCAL_VALIDATION binds commands/exit0/environment/loghash/4sourcehashes to testedbase3b28414 and originalsourceidentities;108scoped Markdown links plus all VERIFIED analysishashes checked. SourceCIpending, one normalmain non-force sourcepush, no skip/workflow/runner/billing/reruns. Workboard toolmetadata workboard searchnone; broadernativecapabilityinventory onlygenericLinear/GitHub/Sites tools, no existingWorkboard task/stage endpoint identified. Do not substitute genericplatformwrite or modifywiring; save minimalexistingoperator/Jarvis followup, no externalmessages. Need exactsourceCI beforeCOMPLETE/stopped.

@@ -1,0 +1,386 @@
+{
+  "references": [
+    {
+      "reference": {
+        "name": "RISK_probe",
+        "scenario": "F0",
+        "period": "historical",
+        "id": "7f84b08abcfa93cdfaf94531",
+        "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/7f84b08abcfa93cdfaf94531",
+        "receipt_sha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6"
+      },
+      "receipt_path": "OHLC",
+      "fingerprint_path": "OHLC",
+      "execution_path": "OHLC"
+    },
+    {
+      "reference": {
+        "name": "risk_quota6",
+        "scenario": "F0",
+        "period": "historical",
+        "id": "53d326999ec3c72fe46d0cf5",
+        "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/53d326999ec3c72fe46d0cf5",
+        "receipt_sha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f"
+      },
+      "receipt_path": "OHLC",
+      "fingerprint_path": "OHLC",
+      "execution_path": "OHLC"
+    },
+    {
+      "reference": {
+        "name": "risk_quota6_original",
+        "scenario": "F0",
+        "period": "historical",
+        "id": "7c2e998319596c86487b6a7c",
+        "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/7c2e998319596c86487b6a7c",
+        "receipt_sha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac"
+      },
+      "receipt_path": "OHLC",
+      "fingerprint_path": "OHLC",
+      "execution_path": "OHLC"
+    },
+    {
+      "reference": {
+        "name": "0050",
+        "scenario": "F0",
+        "period": "historical",
+        "id": "f49e2fe0cce5796133c7f742",
+        "folder": "DATA/local/outputs/c1-preopen-35bps-candidates-20261016/f49e2fe0cce5796133c7f742",
+        "receipt_sha256": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974"
+      },
+      "receipt_path": "OHLC",
+      "fingerprint_path": "OHLC",
+      "execution_path": "OHLC"
+    },
+    {
+      "reference": {
+        "name": "RISK_probe",
+        "scenario": "X_local",
+        "period": "historical",
+        "id": "93a174b71cfcb0355045d3cb",
+        "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb",
+        "receipt_sha256": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df"
+      },
+      "receipt_path": null,
+      "fingerprint_path": "OHLC",
+      "execution_path": "OHLC"
+    },
+    {
+      "reference": {
+        "name": "risk_quota6",
+        "scenario": "X_local",
+        "period": "historical",
+        "id": "4ac60bd3676c64db9fb68e21",
+        "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21",
+        "receipt_sha256": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439"
+      },
+      "receipt_path": null,
+      "fingerprint_path": "OHLC",
+      "execution_path": "OHLC"
+    },
+    {
+      "reference": {
+        "name": "risk_quota6_original",
+        "scenario": "X_local",
+        "period": "historical",
+        "id": "8ce72a9410206fd1888f5039",
+        "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039",
+        "receipt_sha256": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e"
+      },
+      "receipt_path": null,
+      "fingerprint_path": "OHLC",
+      "execution_path": "OHLC"
+    }
+  ],
+  "receipt_files_scanned": 779,
+  "olhc_matches": [
+    {
+      "file": "RESULTS\\c1-integrate-preopen-jev-20261016\\ledgers\\cb7c8bd15326fa940a8c820a\\receipt.json",
+      "id": "cb7c8bd15326fa940a8c820a",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-forward-risk-capital-select-20261016\\65cd07381d3a65bae252a9db\\receipt.json",
+      "id": "65cd07381d3a65bae252a9db",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-forward-risk-capital-select-20261016\\513c476df6154c0bf7a6b40d\\receipt.json",
+      "id": "513c476df6154c0bf7a6b40d",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-forward-risk-capital-select-20261016\\4b65490c194aacecbbc0da95\\receipt.json",
+      "id": "4b65490c194aacecbbc0da95",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "RESULTS\\c1-p1-capital-order-20261015\\ledgers\\74499273c261fdd813821903\\receipt.json",
+      "id": null,
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-forward-risk-capital-select-20261016\\171d75173637ffc21b501149\\receipt.json",
+      "id": "171d75173637ffc21b501149",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-p1-capital-order-20261015\\ledgers\\1ed9023ced44a504a443d113\\receipt.json",
+      "id": null,
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "RESULTS\\c1-p2-annual-alpha-20261015\\ledgers\\e79da337ad54b550c7561ce8\\receipt.json",
+      "id": "e79da337ad54b550c7561ce8",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-p3-max-compound-annual-20261015\\ledgers\\4eb74b55e61fa9cc7be5c2cf\\receipt.json",
+      "id": "4eb74b55e61fa9cc7be5c2cf",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-forward-risk-capital-select-20261016\\8be59faa1c0643fb843507ba\\receipt.json",
+      "id": "8be59faa1c0643fb843507ba",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "RESULTS\\c1-p3-max-compound-annual-20261015\\ledgers\\2f3f8c5d3b63ef6a656f1a39\\receipt.json",
+      "id": "2f3f8c5d3b63ef6a656f1a39",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p3-max-compound-annual-20261015\\4eb74b55e61fa9cc7be5c2cf\\receipt.json",
+      "id": "4eb74b55e61fa9cc7be5c2cf",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-forward-risk-capital-select-20261016\\70c9fbb048d41dbc50eb1357\\receipt.json",
+      "id": "70c9fbb048d41dbc50eb1357",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "RESULTS\\c1-p2-annual-alpha-20261015\\ledgers\\c09c5ada5a0306383eeee7fa\\receipt.json",
+      "id": "c09c5ada5a0306383eeee7fa",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-p2-annual-alpha-20261015\\ledgers\\a9156c2a56cfef7c4079a12d\\receipt.json",
+      "id": "a9156c2a56cfef7c4079a12d",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p3-max-compound-annual-20261015\\2f3f8c5d3b63ef6a656f1a39\\receipt.json",
+      "id": "2f3f8c5d3b63ef6a656f1a39",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p2-annual-alpha-20261015\\13a1e1163d2d6daf692afa67\\receipt.json",
+      "id": "13a1e1163d2d6daf692afa67",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p2-annual-alpha-20261015\\09c152c1cc55e44931a019b9\\receipt.json",
+      "id": "09c152c1cc55e44931a019b9",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-forward-risk-capital-select-20261016\\ledgers\\8be59faa1c0643fb843507ba\\receipt.json",
+      "id": "8be59faa1c0643fb843507ba",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p2-annual-alpha-20261015\\e79da337ad54b550c7561ce8\\receipt.json",
+      "id": "e79da337ad54b550c7561ce8",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-forward-risk-capital-select-20261016\\ledgers\\171d75173637ffc21b501149\\receipt.json",
+      "id": "171d75173637ffc21b501149",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p2-annual-alpha-20261015\\a9156c2a56cfef7c4079a12d\\receipt.json",
+      "id": "a9156c2a56cfef7c4079a12d",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "RESULTS\\c1-forward-risk-capital-select-20261016\\ledgers\\70c9fbb048d41dbc50eb1357\\receipt.json",
+      "id": "70c9fbb048d41dbc50eb1357",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "RESULTS\\c1-forward-risk-capital-select-20261016\\ledgers\\65cd07381d3a65bae252a9db\\receipt.json",
+      "id": "65cd07381d3a65bae252a9db",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p1-capital-order-20261015\\74499273c261fdd813821903\\receipt.json",
+      "id": null,
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-p2-annual-alpha-20261015\\ledgers\\09c152c1cc55e44931a019b9\\receipt.json",
+      "id": "09c152c1cc55e44931a019b9",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-p2-annual-alpha-20261015\\ledgers\\13a1e1163d2d6daf692afa67\\receipt.json",
+      "id": "13a1e1163d2d6daf692afa67",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "RESULTS\\c1-forward-risk-capital-select-20261016\\ledgers\\513c476df6154c0bf7a6b40d\\receipt.json",
+      "id": "513c476df6154c0bf7a6b40d",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p2-annual-alpha-20261015\\c09c5ada5a0306383eeee7fa\\receipt.json",
+      "id": "c09c5ada5a0306383eeee7fa",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    },
+    {
+      "file": "RESULTS\\c1-forward-risk-capital-select-20261016\\ledgers\\4b65490c194aacecbbc0da95\\receipt.json",
+      "id": "4b65490c194aacecbbc0da95",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-p1-capital-order-20261015\\1ed9023ced44a504a443d113\\receipt.json",
+      "id": null,
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "settled"
+    },
+    {
+      "file": "DATA/local/outputs\\c1-integrate-preopen-jev-20261016\\cb7c8bd15326fa940a8c820a\\receipt.json",
+      "id": "cb7c8bd15326fa940a8c820a",
+      "name": null,
+      "period": "historical",
+      "bps": 10,
+      "scenario": null,
+      "funding": "preopen"
+    }
+  ]
+}
