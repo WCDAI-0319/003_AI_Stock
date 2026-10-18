@@ -6,8 +6,8 @@ input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
 dispatch_base_main: fd368198b46549cf0910453191a0f75120789867
 decision_source_sha: fd368198b46549cf0910453191a0f75120789867
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+native_codex_started: true
 executor: 原 C_AIStock_1 Codex；唯一正式 Writer
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 work_class: L3
@@ -26,16 +26,16 @@ report_path: RESULTS/c1-position-exit-confirmation-20261018/REPORT.md
 source_channel_id: C0C866E6LJF
 source_thread_ts: 1792297404.966239
 
-accepted_input_blob_sha: null
-accepted_publication_state_blob_sha: null
-accepted_publication_commit: null
-accepted_at: null
+accepted_input_blob_sha: 6332cbec5ca520aa8d00be5ae07100b25fa423ac
+accepted_publication_state_blob_sha: 6d834b22490d38dbd522fd1f406c4c75cf237dba
+accepted_publication_commit: e6aa5a545148246f137490c7802a3b8c7d8b50b4
+accepted_at: 2026-10-18T12:44:35.098748+08:00
 acceptance_commit: null
 request_id: null
-native_receipt_turn_id: null
+native_receipt_turn_id: 01a14d51-c1f2-7232-9248-b7fd85da5112
 completion_sha: null
-writer_stopped: null
-research_status: NOT_STARTED
+writer_stopped: false
+research_status: ACCEPTED_SEMANTICS_PENDING
 local_validation: NOT_RUN
 cloud_ci: NOT_RUN
 workboard_sync: NOT_PERFORMED_DEFERRED
@@ -88,3 +88,7 @@ before_state_blob_sha: d344e6b689bde3b8c16e450ecb79fa3b16dec5b7
 source CI和敘事closure checks分開。
 原Writer停止後由原Agent判讀自然完成事件及下一個Roadmap增量，
 不由本STATE預授權任何後續派送。
+
+## Original Writer actual admission
+
+Header is current: fixed publication/blob and native original C_AIStock_1/current turn verified; cleanfd36819 fast-forward with only two published files, sameTASK absent, priorTASK COMPLETE/stopped. Original Writer accepts once and pushes initial receipt before substantive work. Source request reference retained inTASK; transport request_id UNKNOWN, no invented native grant.
