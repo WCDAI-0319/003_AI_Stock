@@ -4,7 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
-| C1固定25bps/OHLC成本敏感度 | 5新完整/2舊compact25/7原35；X25最高267.02倍，三F0/X均9/9；180tests/package/獨立核對PASS，待source CI；無新2026 | [報告](c1-cost25-20261019/REPORT.md)、[TASK](c1-cost25-20261019/TASK.md) |
+| C1固定25bps/OHLC成本敏感度 | 5新完整/2舊compact25/7原35；X25最高267.02倍，三F0/X均9/9；COMPLETE/停止，180tests/package/獨立核對含compact限制/sourceb2a2725 CI39146279752 PASS；無新2026 | [報告](c1-cost25-20261019/REPORT.md)、[TASK](c1-cost25-20261019/TASK.md) |
 | C1 X_local成交路徑穩健性 | 六OLHC歷史帳戶/七OHLC引用；三fullX兩path均9/9且勝自己F0，OLHC最高167.23倍；無新2026；COMPLETE/停止，176tests/package/獨立核對及sourceef104cd/CI39133489100 PASS | [報告](c1-xlocal-path-robustness-20261018/REPORT.md)、[TASK](c1-xlocal-path-robustness-20261018/TASK.md) |
 | C1 X_local額外市場／個股條件消融 | 六歷史帳戶、十精確參考；兩消融均不勝完整X，保留原三研究身份；無新2026；COMPLETE/停止，171tests/package/獨立核對PASS，source99767b9/CI39128709328 PASS | [報告](c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](c1-xlocal-state-ablation-20261018/TASK.md) |
 | C1個股風險作用域下X_local退出確認 | 3歷史＋3已曝光2026帳戶；三套歷史9/9、最高168.74倍，2026弱於F0；COMPLETE/Writer停止；本地PASS/source40a35b3/CI39099241827 PASS | [報告](c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](c1-position-exit-confirmation-20261018/TASK.md) |
