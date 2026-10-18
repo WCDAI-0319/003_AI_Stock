@@ -6,8 +6,8 @@ input_blob_sha: 03e020135aef5886a09722adb040e026487fdbf1
 dispatch_base_main: 00cdca0f974be32eab77e35c58656f2c2d433fcf
 decision_source_sha: 00cdca0f974be32eab77e35c58656f2c2d433fcf
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+native_codex_started: true
 executor: 原 C_AIStock_1；唯一正式Writer／共享計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 project_decision_actor: claw_aistock
@@ -23,16 +23,16 @@ source_thread_ts: 1792297404.966239
 task_path: RESULTS/c1-cost25-20261019/TASK.md
 report_path: RESULTS/c1-cost25-20261019/REPORT.md
 
-accepted_input_blob_sha: null
-accepted_publication_state_blob_sha: null
-accepted_publication_commit: null
-accepted_at: null
+accepted_input_blob_sha: 03e020135aef5886a09722adb040e026487fdbf1
+accepted_publication_state_blob_sha: b9d07939cfc24762b3db3aa301f428582f358fdb
+accepted_publication_commit: 02b3da153a427555295871762ed884dce8149bed
+accepted_at: 2026-10-19T00:25:58.548701+08:00
 acceptance_commit: null
 request_id: null
-native_receipt_turn_id: null
+native_receipt_turn_id: 01a14fd4-3265-7e10-a2ed-5fdf8c41611a
 completion_sha: null
-writer_stopped: null
-research_status: NOT_STARTED
+writer_stopped: false
+research_status: ACCEPTED_NOT_STARTED
 local_validation: NOT_RUN
 cloud_ci: NOT_RUN
 workboard_sync: NOT_PERFORMED
