@@ -4,7 +4,7 @@ draft_id: STATE-COVERAGE-R1
 draft_revision: 1
 review_status: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
 publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 task_id: c1-state-coverage-20261019
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
@@ -13,7 +13,7 @@ dispatch_base_main: cc5ea03a3b56918b0880a23e0be1829f03cba11e
 review_base_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
 decision_source_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-native_codex_started: false
+native_codex_started: true
 executor: 原C_AIStock_1；唯一正式Writer／共享資料處理者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 project_decision_actor: claw_aistock
@@ -34,16 +34,16 @@ requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 
-accepted_input_blob_sha: null
-accepted_publication_state_blob_sha: null
-accepted_publication_commit: null
-accepted_at: null
+accepted_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
+accepted_publication_state_blob_sha: 1a7dfd04a8504c21dd53534eacdccbde49a0d544
+accepted_publication_commit: 802c2480cee03cf944c7fcdca3c96889f22044c2
+accepted_at: 2026-10-19T20:17:31+08:00
 acceptance_commit: null
 request_id: null
-native_receipt_turn_id: null
+native_receipt_turn_id: 01a15417-d88f-7ae3-b92a-5fd9cba3ea10
 completion_sha: null
-writer_stopped: null
-research_status: NOT_STARTED
+writer_stopped: false
+research_status: ACCEPTED_NOT_STARTED
 local_validation: NOT_RUN
 cloud_ci: NOT_RUN
 workboard_sync: NOT_PERFORMED
