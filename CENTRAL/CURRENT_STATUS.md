@@ -1,6 +1,6 @@
 # 目前主線
 
-c1-state-coverage-20261019 本機驗證完成、等待source CI；原2040代碼×2194盤前日＝4,475,760觀察，已知3,560,984/UNKNOWN914,776。僅補原面板覆蓋/相鄰轉移，不稱全市場或整體狀態Roadmap完成；9原日曆間隔全含只交割日，不冒稱行情缺漏。195tests＋最終5案例/package/保存產物核對PASS，零新帳戶/模擬/特徵重建/2026。[報告](../RESULTS/c1-state-coverage-20261019/REPORT.md)、[TASK](../RESULTS/c1-state-coverage-20261019/TASK.md)。
+c1-state-coverage-20261019 COMPLETE／原Writer停止；sourcea62cd2d exact-SHA CI39252961036 PASS，195tests＋最終5案例/package/4,475,760保存觀察核對PASS。原2040代碼×2194盤前日，已知3,560,984/UNKNOWN914,776；只補原面板覆蓋/相鄰轉移，不稱全市場/整體狀態Roadmap完成。9原日曆間隔僅含只交割日，非行情缺漏。零新帳戶/模擬/重播/特徵重建/2026，舊統計與Champion不變，原Agent待驗收。[報告](../RESULTS/c1-state-coverage-20261019/REPORT.md)、[TASK](../RESULTS/c1-state-coverage-20261019/TASK.md)。
 
 c1-h2-20261019 COMPLETE／原Writer停止；source4b351d8 exact-SHA CI39230552620 PASS，190tests＋最終5案例/package及6,582日帳/50,795逐單/28,399恢復需求觀察PASS。H2三套131.055710／141.215690／136.247534倍、各8/9，均低於各自F0，保留原F0；3新歷史/4原KPI精確引用、未重跑診斷。無新2026/Champion變更，原Agent待驗收。[報告](../RESULTS/c1-h2-20261019/REPORT.md)、[TASK](../RESULTS/c1-h2-20261019/TASK.md)。
 

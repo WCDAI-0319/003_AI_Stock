@@ -1,8 +1,8 @@
 # c1-state-coverage-20261019
 
-status: RUNNING
-writer_stopped: false
-completion_sha: NONE
+status: COMPLETE
+writer_stopped: true
+completion_sha: a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a
 accepted_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
 accepted_publication_state_blob_sha: 1a7dfd04a8504c21dd53534eacdccbde49a0d544
 accepted_publication_commit: 802c2480cee03cf944c7fcdca3c96889f22044c2
@@ -37,7 +37,7 @@ Only2017-2025 originalpanel codes x preopen observationdays coverage/adjacenttra
 | originalsource/identity/dedup | root fixedINPUT/oldreport/classification/feature seam | originalpanel/feature/calendar/codes/timeaxis anduniverse denominator fixedbeforeoutcomes | L3requestedSolHigh; observationsUNKNOWN; originals reuse | PASS: originalclassifier/cache/axis/calendar identity fixed |
 | boundeddiagnostic code/test | root newCODE/tools/tests; existingreadonly reviewer if independent | boundary/UNKNOWN/prioralignment/samestockadjacency; no strategyentry | singlepanelprocessor, readonlysource review canparallel withoutdata | PASS:5synthetic cases andreadonlysource review adopted |
 | newpanelcoverage/transitions | root sharedhistoricalpanel/featureidentity once | classifications/transitions/fractions/denominators/provenance; oldstats cited | zero wallets/sim/replay, no candidate multiplier | PASS:single4475760code-day diagnostic, zero simulation/replay |
-| savedartifact verification/report/CI | root sameTASK/STATE/navigation | identities/alignment/UNKNOWN/coverage/gap/counts; exactsourceCI thenstop | no newgovernance/SDK/model/permissions/Gateway/Jev; metadataonlyclosure | LOCAL_PASS; exactsourceCI pending |
+| savedartifact verification/report/CI | root sameTASK/STATE/navigation | identities/alignment/UNKNOWN/coverage/gap/counts; exactsourceCI thenstop | no newgovernance/SDK/model/permissions/Gateway/Jev; metadataonlyclosure | PASS: exactsourceCI39252961036; stoppedafterclosure |
 
 Stricthelpernativebinding andWorkboardCodexentry/mirrorreceipt layersremainseparate; unobservedruntime/token/cache/costUNKNOWN. No automaticnextstudy. Existingdecision/adoption/scope grantpreserved; only realblockingneeddecision, no incrementalGO.
 
@@ -52,3 +52,81 @@ Singlepaneldiagnostic complete4,475,760code-days,known3,560,984/UNKNOWN914,776, 
 ## Local delivery validation
 
 All4,475,760savedclassification/predicate/2UP/timeaxis/code/day/UNKNOWN/transitionandCSVreconciliationsPASS; known3,560,984/unknown914,776. Potentialintervals4,473,720 withknownadjacent3,539,229; initial2040, strictoriginalcalendar gap18360, unknownboth900858/unknownprevious8536/unknowncurrent6737. Ninecalendarintervals all2documentedsettlement-only dates; report/CSVexplicitlynotmissingmarketquotes, no calendar/transition/classification/arraychange orreplay. Original2UP keepsfeature-roworder, no newcalendar tradinggate. Old2193market/3462ticketstats exactreference; no recompute.195suite82.827sPASS andfinalsame5tests0.338sPASS; unchanged190tests reused, finalsourceCIwillrun195. Package726/17/4PASS. Verifier NumPyemptystringr_directive adapter fixedusingconcatenate only; originalarrays/hash untouched. OriginalhistoricalSEAM/declaration/verifieroffset0; genericfunctionnonzero testnotrunnerextension. Code/userfullmarket/G/accuracy/return or wholeRoadmapcompletion notclaimed. Newfeaturebuild/account/sim/replay/2026 all0. NextsourceCI thenonly5metadata closure; sourceAgentacceptancePENDING.
+
+## Exact-source CI / stop
+
+Completion sourceSHA a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a; normalpush [Actions39252961036](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39252961036) completedsuccess onexactSHA/attempt1, final195tests/package stepssuccess. No workflow/requiredchecks/runner/billingchange/rerun; quotaUNKNOWN. Initialacceptance7f12a67 distinct. ClosureonlySTATE/CURRENT_STATUS/ROADMAP/RESEARCH_INDEX/thisTASK, ignoredbyexistingpaths policy; referencesourceCI notseparateclosurePASS. AllVERIFIED/LOCAL_VALIDATION sourceandanalysishashes andoriginalINPUTstillmatch. OriginalWriterstopped/sourceAgentacceptancePENDING; parentobservesnativecompletionseparately. EntireStateRoadmapstillincomplete, no nextresearch.
+
+```json
+{
+  "source_sha": "a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a",
+  "runs": [
+    {
+      "id": 39252961036,
+      "head_sha": "a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39252961036",
+      "event": "push",
+      "run_attempt": 1,
+      "jobs": [
+        {
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install -r requirements.txt",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python tools/run_tests.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python tools/verify_package.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quota": "UNKNOWN",
+  "no_workflow_or_runner_changes": true,
+  "no_rerun": true
+}
+```
