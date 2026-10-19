@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| C1 H2已知恢復買價1.00（c1-h2-20261019） | 三F0對照皆退步；131.055710／141.215690／136.247534倍、各8/9，保留F0；3新歷史/4原引用、無新2026/Champion | [報告](c1-h2-20261019/REPORT.md)、[TASK](c1-h2-20261019/TASK.md) |
 | C1第三次缺席確認（c1-xlocal-c3-20261019） | 新3帳戶均較原X2複利差；150.954293／159.537667／157.196803倍，9/9、9/9、8/9；原X2保留；COMPLETE/stopped、source28333cb CI39222577696 PASS；無新2026/Champion | [報告](c1-xlocal-c3-20261019/REPORT.md)、[TASK](c1-xlocal-c3-20261019/TASK.md) |
 | C1固定25bps/OHLC成本敏感度 | 5新完整/2舊compact25/7原35；X25最高267.02倍，三F0/X均9/9；COMPLETE/停止，180tests/package/獨立核對含compact限制/sourceb2a2725 CI39146279752 PASS；無新2026 | [報告](c1-cost25-20261019/REPORT.md)、[TASK](c1-cost25-20261019/TASK.md) |
 | C1 X_local成交路徑穩健性 | 六OLHC歷史帳戶/七OHLC引用；三fullX兩path均9/9且勝自己F0，OLHC最高167.23倍；無新2026；COMPLETE/停止，176tests/package/獨立核對及sourceef104cd/CI39133489100 PASS | [報告](c1-xlocal-path-robustness-20261018/REPORT.md)、[TASK](c1-xlocal-path-robustness-20261018/TASK.md) |

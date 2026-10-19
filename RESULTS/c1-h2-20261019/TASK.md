@@ -34,9 +34,27 @@ Only fixedH2: originalRISK_probe/risk_quota6/risk_quota6_original F0, original k
 
 | Dependency/step | Role/scope | Delivery and check | Routing/reuse/cost | Adoption |
 |---|---|---|---|---|
-| fixed identity/H2scene/dedup | root source/receipt/embeddedF0index; existing readonly source reviewer if independentlyready | exact3F0 andoriginalstage/priority semantics | L3requestedSolHigh, observedUNKNOWN; reuseoriginaldiagnostics/source | Pending |
-| declaration/test/code | root newH2CODE/tools/tests/RESULTS only | fixedH2 only allrecoveryBUY beforequote; synthetic stage/UNKNOWN/parking/quantity tests | singlewriter/calculator; independentreview canparallel no datareader | Pending |
-| max3 historical/new savedwallet proof | root sharedhistoricalexternalfeatures once | fullledgers/cash/NAV/price/15tickets/T+2/KPI andH2funnel | originalCOMPLETE/2026notreplayed; originalKPI copied | Pending |
-| report/sourceCI/closure | root sameTASK/STATE/navigation | exactsourceCI thenconsistentCOMPLETE/stopped | no workflow/runner/billing/reruns/Jev/governance; metadataonlyclosure | Pending |
+| fixed identity/H2scene/dedup | root source/receipt/embeddedF0index; existing readonly source reviewer if independentlyready | exact3F0 andoriginalstage/priority semantics | L3requestedSolHigh, observedUNKNOWN; reuseoriginaldiagnostics/source | PASS: fixedF0/diagnostic/source identity; helper sourcefindings adopted |
+| declaration/test/code | root newH2CODE/tools/tests/RESULTS only | fixedH2 only allrecoveryBUY beforequote; synthetic stage/UNKNOWN/parking/quantity tests | singlewriter/calculator; independentreview canparallel no datareader | PASS: fixedH2 seam;5synthetic cases including allcoverage nits |
+| max3 historical/new savedwallet proof | root sharedhistoricalexternalfeatures once | fullledgers/cash/NAV/price/15tickets/T+2/KPI andH2funnel | originalCOMPLETE/2026notreplayed; originalKPI copied | PASS:3new/6582days/50795prices/28399restore-demand events/43scalars |
+| report/sourceCI/closure | root sameTASK/STATE/navigation | exactsourceCI thenconsistentCOMPLETE/stopped | no workflow/runner/billing/reruns/Jev/governance; metadataonlyclosure | LOCAL_PASS; exactsourceCI pending |
 
 Strict helperidentity oldgap andWorkboardunsynced remainseparate, no falsePASS. Runtime/model/effort/token/cache/costUNKNOWN. Nativecapability evidence fromcurrentharness, actualfollowup onlyifappropriate sameacceptedpacket; no blindresend orSDKrepair. Reportfailure/equivalence/nontrigger honestly andstopwithinmax3.
+
+## Fixed declaration / pre-outcome checkpoint
+
+Acceptancee63c045 pushed/readback beforeimplementation. Exact3F0 receipts anddiagnosticparents Gitblob/SHA verified; oldH2 sourcehypothesis kept. Originalrecoveryparents349/358/352 andepisodefirst256/258/257 reused; oldalreadyfilled204/206/205 included inrequiredcoverage, notclean/nonoverlap selected. Published402 andlocaloutput405receiptmetadata scanned/no exactH2 wallet. DECLARATION sources/scoring/max3/35OHLC/no2026 fixedbeforeoutcomes. Five meaningful synthetictestsPASS aftermissingmoduleRED. Originalprobe restorequarter-step memory mapped bysameSceneController; no newmarket/strength/restoregate. H2band injected beforeoriginalquantity/funding/ticketmapping inprivateinstancecopy; nonH2/SELL/parking andoriginal sourcesunmodified. Existingreadonly reviewer reusedonce withpacketfd353b9/nativecall58dc1cc; nativefollowup returnedempty, no strictreceiptidentityfabrication/resend. Rootsolecalculator willsharehistoricaldata/featuresonce. Workboardnoentry/notsynced; UNKNOWNruntime/token/cost/Jev0. Next3newcontinuousaccounts only, then savedwallet/scalar/scene/price verification andreport.
+
+HistoricalH2 RISK_probe complete 131.055710180x, receipt7546b62fc4e6884e4eae9f8e; no oldwallet/2026 replay.
+
+HistoricalH2 risk_quota6 complete 141.215689616x, receipt1355be09b41120b790ed1637; no oldwallet/2026 replay.
+
+HistoricalH2 risk_quota6_original complete 136.247534151x, receipt07a780042d037a9c0e92fa07; no oldwallet/2026 replay.
+
+## Saved-account checkpoint
+
+New3 historicalH2 completeonce: RISK_probe131.055710180x/risk_quota6 141.215689616x/original136.247534151x; each8/9. Alllower thanownF0, no new2026 orrescuegrid. 190tests79.747s and packagePASS. Readonlyhelper no materialpredicate issue; optionalpartialpreviousNaN/actualparking/quota6_original testsaddedwithin5tests andPASS. Strict nativeemptyresponsebindinggap preserved. Independentproof initialadapter IndentationError thenactionquantitymismatch tracedto removal ofoldstateblock leaving4spaces, nesting actionapplication underorderloop. Corrected onlyverifier slice fullnewline/indentanchor andadded structuralassert, no strategyorledger/source changes, no accountresimulation. Revalidating saved3 accounts now. FullKPI/annual/scene/funding/oldfilledpair/concentration report saved; nextfinal independentproof/localreceipts/exactsourceCI/metadataonlyclosure.
+
+## Local delivery validation
+
+New3wallet proof PASS:6,582daybooks/50,795OHLCprice-orders/35,698fills/28,399positive-demand events/1,207selectedH2rawparents and3x43 independentmetrics. Originalprobe restore independentlyderivedfrompriorfeatures andeveryevent/ticketmatched; no strategyreplay. All3new8/9 andlowercompound; originalF0 risk_quota6 151.591241x remainshighestthismatrix. All4oldKPI copied/no recompute; no2026/H1/X/fee/path/Champion change.190tests79.747s passed beforefinalsame5test extensions; final5tests0.041s PASS including actualmark-sizing fundedshrink; unchanged185tests reused, exactsourceCIwillrunfinal190. Package726/17/4PASS. Report clarifiedactualquantity_reference=mark ratherthanlimit: rawdemandunchanged, higherreservation mayreducefundedshares; no newcalculation. Verifieradapterindentrootcause fixed/structuralassert, allnewledgers untouched. Fullreport/funnel/oldfilledpairs/stock/cash/reentry saved; sourceCI pending. SourceAgentacceptancePENDING andwriterwillstopafterclosure.

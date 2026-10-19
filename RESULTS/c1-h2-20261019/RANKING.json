@@ -1,0 +1,50 @@
+[
+  {
+    "rank": 1,
+    "name": "risk_quota6",
+    "scenario": "F0",
+    "id": "53d326999ec3c72fe46d0cf5",
+    "wins": 8,
+    "multiple": 151.5912411611433
+  },
+  {
+    "rank": 2,
+    "name": "risk_quota6_original",
+    "scenario": "F0",
+    "id": "7c2e998319596c86487b6a7c",
+    "wins": 8,
+    "multiple": 141.55141371507807
+  },
+  {
+    "rank": 3,
+    "name": "risk_quota6",
+    "scenario": "H2",
+    "id": "1355be09b41120b790ed1637",
+    "wins": 8,
+    "multiple": 141.21568961588451
+  },
+  {
+    "rank": 4,
+    "name": "RISK_probe",
+    "scenario": "F0",
+    "id": "7f84b08abcfa93cdfaf94531",
+    "wins": 8,
+    "multiple": 140.66059468996073
+  },
+  {
+    "rank": 5,
+    "name": "risk_quota6_original",
+    "scenario": "H2",
+    "id": "07a780042d037a9c0e92fa07",
+    "wins": 8,
+    "multiple": 136.24753415132255
+  },
+  {
+    "rank": 6,
+    "name": "RISK_probe",
+    "scenario": "H2",
+    "id": "7546b62fc4e6884e4eae9f8e",
+    "wins": 8,
+    "multiple": 131.05571017994706
+  }
+]

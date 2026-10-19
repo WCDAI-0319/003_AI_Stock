@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-h2-20261019",
+  "subtask_id": "h2-source-review",
+  "packet_sha256": "fd353b953cc117b1060b04811dfe6d4ee42b5d453d63de1d9906db831197a4c0",
+  "native_tool": "collaboration.followup_task",
+  "agent_id": "/root/state_evidence_review",
+  "native_call_sha256": "58dc1cca5c303177000c81dfa34046a25059ab6f99cce7150ef54126beb1b048",
+  "native_response": {},
+  "status": "completed",
+  "native_work_started": true,
+  "report": "No material H2 predicate mismatch within original quarter-step probe domain. Recovery matches original stage>0 and(partial or increasing) andtarget>0; parking first. Finite retained partial restore is known memory even ifprevious missing; full needsknownprevious. SceneController snapshots/calls originalonce/copiesrestore. Override before originalquantity/funding, allselectedraw recoveryBUY irrespective oldfill orholding; noH1/X/market/strength/reset. Runner exact3/historical/.0035/OHLC/Preopen/allow_forwardFalse. Synthetic boundaries meaningful. Nonblocking testgaps: partialwithpreviousNaN, actualparkingfundingpath, quota6_original instantiation. Readonly5allowedsources/tests, no data/receipt/wallet/testexecution/edits/API/delegation. RequestedSolHigh; observedruntimeUNKNOWN.",
+  "runtime_observation": {
+    "model": "UNKNOWN",
+    "effort": "UNKNOWN"
+  }
+}

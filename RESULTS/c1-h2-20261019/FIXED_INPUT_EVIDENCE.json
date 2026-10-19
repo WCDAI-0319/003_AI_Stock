@@ -1,0 +1,140 @@
+{
+  "accepted_input_blob": "61b1614fe3bc006852ba9b6b6d3b61b2c21a5bdf",
+  "embedded_objects": [
+    {
+      "at": "2026-10-19T09:01:54.006Z",
+      "taskId": "c1-h2-20261019",
+      "reviewBaseSha": "f8954e282fda09b8d8c9963ced709834ddb71595",
+      "sourceAgentDecision": {
+        "seq": 1164,
+        "runId": "meeting:09bca6fdb1f8c832f9a6fdacaf586f4efea9f317dfc0faee7ab64019fd7f26e0",
+        "sessionId": "ba065b53-f017-41c6-836b-f8a12b74857e",
+        "type": "model.completed",
+        "at": "2026-10-19T08:54:24.499Z",
+        "text": "進度：<@U0C8AEV5BK8> 定c1-h2-20261019：三套F0、35bps/OHLC、≤3歷史帳戶，只改恢復買價1.00。\n進度：診斷復用，不混H1／X；請製稿供核。"
+      },
+      "predecessorAcceptance": {
+        "taskId": "c1-xlocal-c3-20261019",
+        "decision": "ACCEPTED_LIMITED_RESEARCH_DELIVERY_CONFIRMATION_BRANCH_CLOSED",
+        "seq": 1126,
+        "runId": "meeting:d6a1a1ec92cdfa61cef504c32e076298ae0a727f425492ac6c85d3967f83f391",
+        "sessionId": "ba065b53-f017-41c6-836b-f8a12b74857e",
+        "type": "model.completed",
+        "at": "2026-10-19T08:37:48.115Z",
+        "text": "進度：<@U0C8AEV5BK8> 限定驗收通過，CI與停止證據一致；三組均未勝原版，收束確認期分支。\n卡關：請補最新Roadmap／未完項索引及看板回執，供下一輪去重定案。"
+      },
+      "scope": "Mechanical draft only; final original Agent review pending; no publication/dispatch/research"
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "ORIGINAL_F0_AND_EXISTING_H2_DIAGNOSTIC_IDENTITIES_NOT_NEW_RESULTS",
+      "sourceCommit": "f8954e282fda09b8d8c9963ced709834ddb71595",
+      "originalHypothesis": {
+        "id": "H2",
+        "candidates": [
+          "RISK_probe",
+          "risk_quota6",
+          "risk_quota6_original"
+        ],
+        "scene": "risk_recovery",
+        "coefficient": 1,
+        "decision_inputs": "known prior-price recovery stage partial or increasing and original BUY demand; apply to ALL recovery BUY parents before quotes",
+        "reason": "known gradual restoration plus .99 price may delay intended re-entry; small historical matched sample positive",
+        "caution": "only23-24 clean nonoverlap10D observations,16-17 matched; top3 symbols~56-59% nominal weight, tail/concentration risk; secondary exploratory hypothesis, not established alpha",
+        "priority": "secondary exploratory; test separately, never combine withH1 annual winners"
+      },
+      "originalSourcePacket": ".openclaw/tmp/h2f8954e/M.json",
+      "candidates": [
+        {
+          "name": "RISK_probe",
+          "role": "F0",
+          "params": {
+            "risk": "probe",
+            "capital": "p3"
+          },
+          "ledgerId": "7f84b08abcfa93cdfaf94531",
+          "receipt": {
+            "path": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/receipt.json",
+            "gitBlobSha": "9bd0382893f1c020fec0653896fad8994b45586b",
+            "sha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6"
+          },
+          "diagnosticId": "00672e4c8b46dc252a9dca7b",
+          "diagnosticFolder": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/00672e4c8b46dc252a9dca7b",
+          "originalParentSource": {
+            "path": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/00672e4c8b46dc252a9dca7b/parents.csv.gz",
+            "gitBlobSha": "dd3a2ff1e7538c287836349c6c8c4081edaa69f5",
+            "sha256": "7f69047568743ebcbc3319beb0f6e6b0ceb36ed1571d741b1436bd16c4862f94",
+            "bytes": 262929
+          },
+          "readableHistoricalRows": ".openclaw/tmp/h2f8954e/events/RISK_probe.historical.risk_recovery.parents.csv",
+          "historicalRecoveryParentRows": 349,
+          "historicalEpisodeFirstRows": 256,
+          "newH2LedgerId": null
+        },
+        {
+          "name": "risk_quota6",
+          "role": "F0",
+          "params": {
+            "risk": "probe",
+            "capital": "quota6"
+          },
+          "ledgerId": "53d326999ec3c72fe46d0cf5",
+          "receipt": {
+            "path": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/receipt.json",
+            "gitBlobSha": "447c25de79dc07c697c48939834f23089fb5e068",
+            "sha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f"
+          },
+          "diagnosticId": "189080b31899c6f6097e39b5",
+          "diagnosticFolder": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/189080b31899c6f6097e39b5",
+          "originalParentSource": {
+            "path": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/189080b31899c6f6097e39b5/parents.csv.gz",
+            "gitBlobSha": "a2724d37467931a8a8b7cf1d59fe5b955e4582d8",
+            "sha256": "b1b40db73ff0d09154c82e497a12837615b04808980e31c0359fda335cea64a7",
+            "bytes": 254574
+          },
+          "readableHistoricalRows": ".openclaw/tmp/h2f8954e/events/risk_quota6.historical.risk_recovery.parents.csv",
+          "historicalRecoveryParentRows": 358,
+          "historicalEpisodeFirstRows": 258,
+          "newH2LedgerId": null
+        },
+        {
+          "name": "risk_quota6_original",
+          "role": "F0",
+          "params": {
+            "risk": "probe",
+            "capital": "quota6_original"
+          },
+          "ledgerId": "7c2e998319596c86487b6a7c",
+          "receipt": {
+            "path": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/receipt.json",
+            "gitBlobSha": "3260c1fecb46940c596ce67b660c3653673fead0",
+            "sha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac"
+          },
+          "diagnosticId": "b50e301a184d2af50b31cff3",
+          "diagnosticFolder": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/b50e301a184d2af50b31cff3",
+          "originalParentSource": {
+            "path": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/b50e301a184d2af50b31cff3/parents.csv.gz",
+            "gitBlobSha": "346957c7fdd47e9359ec6d4f8053101e0263f2f3",
+            "sha256": "fd21f6938e6a28885cadb90f586516f103585524700552372a7968632840578d",
+            "bytes": 265296
+          },
+          "readableHistoricalRows": ".openclaw/tmp/h2f8954e/events/risk_quota6_original.historical.risk_recovery.parents.csv",
+          "historicalRecoveryParentRows": 352,
+          "historicalEpisodeFirstRows": 257,
+          "newH2LedgerId": null
+        }
+      ]
+    },
+    {
+      "originalAgent": "claw_aistock",
+      "seq": 1181,
+      "runId": "meeting:d4c77088588b307afbb4dab94328e783384f02d226e5487ba0f1b5b5eb79df37",
+      "sessionId": "ba065b53-f017-41c6-836b-f8a12b74857e",
+      "at": "2026-10-19T09:03:23.221Z",
+      "text": "進度：<@U0C8AEV5BK8> 採用H2-F0-R1 revision1，無待修項；F0身份、恢復場景及帳務邊界一致。\n進度：請接條件發布與讀回，再核原Writer及去重派一次。",
+      "draftId": "H2-F0-R1",
+      "draftRevision": 1,
+      "decision": "FINAL_ADOPTED_NO_PENDING_AMENDMENTS"
+    }
+  ]
+}

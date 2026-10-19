@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "tested_base_sha": "e63c045fe0f8d6bb08dbfd5967ef5167205a1273",
+  "environment": {
+    "os": "Windows-11-10.0.26220-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONPYCACHEPREFIX": "DATA/local/pycache"
+  },
+  "commands": [
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "190tests79.747s PASS before finalsame5test extension; unchanged185tests reused",
+      "log": "DATA/local/outputs/c1-h2-20261019/tests.log",
+      "log_sha256": "9fa860e7d84347d95be58513819ab3071dfb3ee636aff5b3ec13bab9261c519e"
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_h2.py -v",
+      "exit_code": 0,
+      "result": "final5tests0.041sPASS; initialmissingmoduleRED; actualmarkfunding/parking/quota6original/unknowncases",
+      "log": "DATA/local/outputs/c1-h2-20261019/targeted_final.log",
+      "log_sha256": "75ab6419b980c0631ac35758883cb6f7010f7ac8562dd79700bdc95198bf2333"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726sources/17unchangedcalculationfiles/4frozenprofiles PASS no simulation"
+    },
+    {
+      "command": "python tools/h2_research.py verify",
+      "exit_code": 0,
+      "verified_sha256": "3c90ebf570668af7c788b2bc70fccf0046d23d900154f4c1e623e382780dc1f4",
+      "result": {
+        "days": 6582,
+        "orders": 50795,
+        "fills": 35698
+      },
+      "log": "DATA/local/outputs/c1-h2-20261019/verify.log",
+      "log_sha256": "3bce51884d7362a8622fa36863a774d95110d6387d7031729f98d1accdd8db5a",
+      "prior_adapter_errors": [
+        "IndentationError removing inherited stateassertions",
+        "Action-reconciliation discrepancy from4residualspaces nesting actionloop insideorderloop"
+      ],
+      "repair": "Onlyverifier fullnewline/indentanchors andstructuralassert; ledgers andstrategy math untouched, no replay"
+    },
+    {
+      "command": "scoped links/analysis andsourcehashes/acceptedINPUT",
+      "exit_code": 0,
+      "link_occurrences": 126
+    }
+  ],
+  "source_files": {
+    "CODE/run_h2.py": "bbbb034b0d581ea54cab2ae91d4d496f1ce0854f0dad6d7d33a69fbec1d43d5c",
+    "CODE/h2_20261019/recovery.py": "2ac81be66d393bcc96f24fecd7700790c922b44d21de1823daf8a1a11ef0305b",
+    "CODE/h2_20261019/study_h2.py": "3c92240cc3d25ca6b6e9fd0d233b1cdd018c51aeb9ff64555dfb06f59167a383",
+    "tools/h2_research.py": "9c8031160fd2005c4866b64545adbc999ebda0b13346902421e44a600783f3fb",
+    "tests/test_h2.py": "24c51306fccec079328fa3d78dfe13d637536ba5a7b80d5a0e0301d5d9625ec0"
+  },
+  "new_strategy_simulations": 3,
+  "new_forward_simulations": 0,
+  "reused_reference_wallets": 4,
+  "reference_kpi_recomputation": 0,
+  "cloud_ci": "PENDING_EXACT_SOURCE_SHA",
+  "actual_runtime_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

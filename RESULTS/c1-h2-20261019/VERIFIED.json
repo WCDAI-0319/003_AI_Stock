@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "new_historical_wallets": 3,
+  "reused_reference_wallets": 4,
+  "reference_kpi_recomputation": 0,
+  "new_forward_wallets": 0,
+  "totals": {
+    "days": 6582,
+    "orders": 50795,
+    "fills": 35698
+  },
+  "execution_price_proof": {
+    "orders": 50795,
+    "filled": 35698,
+    "intraday_odd": 12582
+  },
+  "positive_target_demand_observations": 28399,
+  "selected_H2_raw_parents": 1207,
+  "new_scalar_proofs": {
+    "wallets": 3,
+    "scalars_each": 43
+  },
+  "kpi_identities": 7,
+  "annual_rows": 63,
+  "source_periods_loaded": [
+    "historical"
+  ],
+  "simulations_in_verifier": 0,
+  "checks": [
+    "fixed original3F0 identity/declaration/sources/input/settings/recipe",
+    "new3 grossT+2/confirmed/reserves/quantity/actions/NAV/fee/attribution and15tickets",
+    "new3 OHLC firsttime/price/tick/status",
+    "independent originalprobe quarterrestore memory for all positive-demand events andBUYscene/band",
+    "no H1/X/parking/SELL override or future-fill selection",
+    "new3 43savedwallet scalars/annual;4oldKPI copied, not recomputed",
+    "7identities/63annual/ranking"
+  ],
+  "analysis_files": {
+    "RESULTS/c1-h2-20261019/REPORT.md": "4b9e8e7406c4e1622847085c26b68e222c293763a992cb416ffea5b4e8885bae",
+    "RESULTS/c1-h2-20261019/RANKING.json": "1eed5cbf43c0c7f19d3a344af3b24a10cfd4e10d74400bfb5df40c207dc32350",
+    "RESULTS/c1-h2-20261019/account_differences.csv": "2afb1e5cd74010a047680ff49d9178dd88fe95fcb8a740309140e3426fb3e52d",
+    "RESULTS/c1-h2-20261019/annual_comparison.csv": "1f4b361f8a27c637e890cdfa87698655f8ab19696c89312b220f5defa0facc8f",
+    "RESULTS/c1-h2-20261019/cash_comparison.csv": "3d4b0e33d8852264eef10b5c2f47e0de8d94f481fe05bc3660c7b3b760e48346",
+    "RESULTS/c1-h2-20261019/execution_scenes.csv": "4d36b0a2d70699790429a9c1dd5da4b91c3b2e58c93477f8d2d07c05ed06d9ef",
+    "RESULTS/c1-h2-20261019/exit_reentry.csv": "12774a4714bf52c38b6b91c60f341edd14008221f00e29a3d21aa3545ecbe3cf",
+    "RESULTS/c1-h2-20261019/kpi_comparison.csv": "c2e5c5860bd39a8992e5dfead0e74bd2d72100bef1fb4f308f06a9400e29a218",
+    "RESULTS/c1-h2-20261019/matched_original_recovery.csv": "30e8c8084cc81a51ec8c52b708dfeb8587fc1a7bfebb52342a6603de730f8487",
+    "RESULTS/c1-h2-20261019/recovery_funnel.csv": "193ace1caeda72d2ce1cf282f8a8ce736bc8c7c549af727d8354b814402d12d5",
+    "RESULTS/c1-h2-20261019/recovery_scene_summary.csv": "3865f45d9bf4336ccf761d0abc64563e354975f3b6ec0445e5a003661fbb1ad2",
+    "RESULTS/c1-h2-20261019/stock_pnl_differences.csv": "8791544ac6955be0921c2f84300742bcfd759b437c76325739c6150cb9d2ac02",
+    "RESULTS/c1-h2-20261019/top_profit_stocks.csv": "8011ffbcbeb3ab5834551917a83fe605d8b2b26ac1d0cdbff3802a0448ffb891",
+    "tools/h2_research.py": "9c8031160fd2005c4866b64545adbc999ebda0b13346902421e44a600783f3fb",
+    "tests/test_h2.py": "24c51306fccec079328fa3d78dfe13d637536ba5a7b80d5a0e0301d5d9625ec0",
+    "tools/verify_state_research.py": "3f028b70b2a84adbe83f74bd109afe88910ba0997edcf0656dbf06602d4f580c",
+    "tools/path_robustness_research.py": "7670dd1ca89dbe60db8308e20d2b1f451c0d22c148c039104f2e5484e32fc3a6",
+    "tools/xlocal_ablation_research.py": "63d304202a62eea499d361d7f7b90cabd743e44da5a1055fbbde6fb5d1b3eeb2"
+  },
+  "actual_runtime_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

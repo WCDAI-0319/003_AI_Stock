@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-h2-20261019",
+  "subtask_id": "h2-source-review",
+  "native_admitted": false,
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "No material H2 predicate mismatch within original quarter-step probe domain. Recovery matches original stage>0 and(partial or increasing) andtarget>0; parking first. Finite retained partial restore is known memory even ifprevious missing; full needsknownprevious. SceneController snapshots/calls originalonce/copiesrestore. Override before originalquantity/funding, allselectedraw recoveryBUY irrespective oldfill orholding; noH1/X/market/strength/reset. Runner exact3/historical/.0035/OHLC/Preopen/allow_forwardFalse. Synthetic boundaries meaningful. Nonblocking testgaps: partialwithpreviousNaN, actualparkingfundingpath, quota6_original instantiation. Readonly5allowedsources/tests, no data/receipt/wallet/testexecution/edits/API/delegation. RequestedSolHigh; observedruntimeUNKNOWN.",
+  "integration_decision": "SOURCE_FINDINGS_ACCEPTED_WITH_PARENT_FULL_SAVED_WALLET_AND_RESTORE_PROOF",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "strict_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "actual_host_completion_evidence": "agent MESSAGE and FINAL_ANSWER sender /root/state_evidence_review in originalharness",
+  "no_redispatch": true,
+  "parent_disposition": "Root confirmed originalquarterstate and injectedbandbeforequantity; allthree optionaltestcoverage nits added to same5tests andPASS. No new strategycase orreplay. Fullsavedwallet/price/restore proof separate. Nativebinding UNKNOWN remains, no SDK/governance repair."
+}

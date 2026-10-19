@@ -1,0 +1,99 @@
+{
+  "task_id": "c1-h2-20261019",
+  "subtask_id": "h2-source-review",
+  "role": "read_only_reviewer",
+  "objective": "Review new recovery.py/study_h2.py/tests against original analyze.py recovery predicate and hooks.SceneController. Check original stage/partial/increasing/UNKNOWN/parking precedence, all recovery BUY parents before quotes, quantity/funding preservation and historical-only3 F0 scope. Flag any real mismatch, especially known restore memory vs inventing signal filters.",
+  "read_scopes": [
+    "CODE/h2_20261019/recovery.py",
+    "CODE/h2_20261019/study_h2.py",
+    "CODE/c1_buy_diagnostic_20261016/analyze.py",
+    "CODE/c1_buy_wallet_20261016/hooks.py",
+    "tests/test_h2.py"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "deliverable": "Source findings only and runtimeUNKNOWN. Do not read data/receipts/wallets, run tests/research, write files, call APIs or delegate.",
+  "completion_criteria": [
+    "H2 exactly original recovery scene, no H1/X/new safety or reset",
+    "band override before quantity/funding/lot mapping for ALL recovery rawBUY",
+    "original Controller and nonH2/SELL/parking unchanged",
+    "historical-only max3 and meaningful synthetic boundary tests"
+  ],
+  "decomposition_reason": "Independent source review while sole root calculator pins reference/diagnostic evidence and prepares result tools",
+  "reuse": "Existing saved completed reviewer same requestedSolHigh context, actual runtimeUNKNOWN",
+  "expected_wall_seconds": 120,
+  "expected_tokens": "UNKNOWN",
+  "existing_agent": {
+    "agent_id": "/root/state_evidence_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    }
+  },
+  "route": {
+    "kind": "research",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L3",
+    "eligible_profiles": [
+      "SOL_HIGH"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Fixed H2 single price seam and preserved F0 accounting, no new design",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "c1-h2-20261019",
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "runtime_plan_digest": "0690c77d2f0b49a7462d4140d8f8c018f2ced8b1b265c3fbceab572620e074fd",
+    "configuration_source": "current_mapping",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": false
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "fd353b953cc117b1060b04811dfe6d4ee42b5d453d63de1d9906db831197a4c0"
+}

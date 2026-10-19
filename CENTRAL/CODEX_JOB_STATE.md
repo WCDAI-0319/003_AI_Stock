@@ -38,15 +38,15 @@ accepted_input_blob_sha: 61b1614fe3bc006852ba9b6b6d3b61b2c21a5bdf
 accepted_publication_state_blob_sha: 9eb00730229ee068d4913ad334ee2208e4275b3e
 accepted_publication_commit: 3cbee062fc213d0a0e1a0b4588446b9b130a258c
 accepted_at: 2026-10-19T17:13:27+08:00
-acceptance_commit: null
+acceptance_commit: e63c045fe0f8d6bb08dbfd5967ef5167205a1273
 request_id: null
 native_receipt_turn_id: 01a1536f-7672-7df2-9a4a-e829b78ea051
 completion_sha: null
 writer_stopped: false
-research_status: ACCEPTED_NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
-workboard_sync: NOT_PERFORMED
+research_status: COMPLETE_BOUNDED_RESEARCH_SOURCE_CI_PENDING
+local_validation: PASS_190_SUITE_PLUS_FINAL5_PACKAGE_NEW3_INDEPENDENT_PROOFS
+cloud_ci: PENDING_EXACT_SOURCE_SHA
+workboard_sync: NOT_PERFORMED_NO_NATIVE_ENTRY
 
 predecessor_task_id: c1-xlocal-c3-20261019
 predecessor_status: COMPLETE
@@ -83,3 +83,7 @@ before_state_blob_sha: 135e36fc580394acd17712a1ae73a25bcf5c8395
 final_adoption_source: CENTRAL/CODEX_INPUT.md#final-adoption
 
 本次只發布兩個控制檔，不建立TASK／RUNNING；accepted／request／turn等新任務欄位保持null，native_codex_started=false、research_status=NOT_STARTED。核稿時序是歷史，不代表當前仍待核定。原Agent讀回後仍需重新核原Writer及同TASK去重，才沿既有合法once/native流程派一次；本發布者不代派。
+
+## Original Codex actual checkpoint
+
+Publication narrative above is history, actual acceptedfields/thischeckpoint authoritative. Originalwriter acceptedandpushedinitialRUNNING e63c045 beforework. ThreehistoricalH2wallets complete; independent6582daybooks/50795prices/28399restoreevents/43scalars PASS,190suite+final5tests/packagePASS. All3lowercompoundand8/9, retainoriginalF0; original4KPI cachedreuse/no recompute. No2026/Championchange. RUNNINGonlyfor exactsourceCI/closure, sourceAgentacceptancePENDING.

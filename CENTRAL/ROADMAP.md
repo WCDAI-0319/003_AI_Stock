@@ -1,5 +1,7 @@
 # C1 完整專案 Roadmap
 
+c1-h2-20261019 本機驗證完成、等待source CI；H2三套131.055710／141.215690／136.247534倍、各8/9，均低於各自原F0，保留原版。3新歷史/4原KPI引用；190tests＋最終5受影響案例/package/6582日帳/50795價格/28399恢復需求觀察PASS。無新2026/Champion變更。[報告](../RESULTS/c1-h2-20261019/REPORT.md)、[TASK](../RESULTS/c1-h2-20261019/TASK.md)。
+
 c1-xlocal-c3-20261019 COMPLETE／原Writer停止；source28333cb exact-SHA CI39222577696 PASS、185tests/package及6,582日帳/49,889逐單/212,728counter觀察PASS。新X_local_3為150.954293／159.537667／157.196803倍，勝年9/9、9/9、8/9；均低於各自原X_local_2，保留risk_quota6原X2 168.739595倍/9勝。3新歷史/7原KPI精確引用，原KPI不重算；無新2026/Champion變更，原Agent待驗收。[報告](../RESULTS/c1-xlocal-c3-20261019/REPORT.md)、[TASK](../RESULTS/c1-xlocal-c3-20261019/TASK.md)。
 
 目標是依市場狀況優化整套策略：選股／風格、配置／資金、入場、持有／停利、認賠退出及再進場。上行市場擴大複利，下行市場減少損失並研究正報酬的可能；先以長倉／現金範圍驗證，熊市翻正是期望，不是已保證結果或新增的逐段硬門檻。

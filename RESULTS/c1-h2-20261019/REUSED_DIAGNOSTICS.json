@@ -1,0 +1,47 @@
+[
+  {
+    "name": "RISK_probe",
+    "original_diagnostic_id": "00672e4c8b46dc252a9dca7b",
+    "source": {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/00672e4c8b46dc252a9dca7b/parents.csv.gz",
+      "gitBlobSha": "dd3a2ff1e7538c287836349c6c8c4081edaa69f5",
+      "sha256": "7f69047568743ebcbc3319beb0f6e6b0ceb36ed1571d741b1436bd16c4862f94",
+      "bytes": 262929
+    },
+    "recovery_parents": 349,
+    "episode_first": 256,
+    "old_already_filled": 204,
+    "status": "REUSED_SAVED_DIAGNOSTIC_NO_ANALYZE",
+    "H2_continuous_wallets_before_this_task": 0
+  },
+  {
+    "name": "risk_quota6",
+    "original_diagnostic_id": "189080b31899c6f6097e39b5",
+    "source": {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/189080b31899c6f6097e39b5/parents.csv.gz",
+      "gitBlobSha": "a2724d37467931a8a8b7cf1d59fe5b955e4582d8",
+      "sha256": "b1b40db73ff0d09154c82e497a12837615b04808980e31c0359fda335cea64a7",
+      "bytes": 254574
+    },
+    "recovery_parents": 358,
+    "episode_first": 258,
+    "old_already_filled": 206,
+    "status": "REUSED_SAVED_DIAGNOSTIC_NO_ANALYZE",
+    "H2_continuous_wallets_before_this_task": 0
+  },
+  {
+    "name": "risk_quota6_original",
+    "original_diagnostic_id": "b50e301a184d2af50b31cff3",
+    "source": {
+      "path": "RESULTS/c1-buy-fill-rootcause-20261016/diagnostics/b50e301a184d2af50b31cff3/parents.csv.gz",
+      "gitBlobSha": "346957c7fdd47e9359ec6d4f8053101e0263f2f3",
+      "sha256": "fd21f6938e6a28885cadb90f586516f103585524700552372a7968632840578d",
+      "bytes": 265296
+    },
+    "recovery_parents": 352,
+    "episode_first": 257,
+    "old_already_filled": 205,
+    "status": "REUSED_SAVED_DIAGNOSTIC_NO_ANALYZE",
+    "H2_continuous_wallets_before_this_task": 0
+  }
+]
