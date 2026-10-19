@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "tested_base_sha": "fba26f8bdbeacba0e6120d9a6fbd32ef5e75b2eb",
+  "environment": {
+    "os": "Windows-11-10.0.26220-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONPYCACHEPREFIX": "DATA/local/pycache"
+  },
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -p test_absence3.py -v",
+      "exit_code": 0,
+      "result": "5targeted synthetic cases PASS afterexpectedmissingmoduleRED; originalinherited-risk syntheticcase reused in fullsuite"
+    },
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "185testsPASS90.454s",
+      "log": "DATA/local/outputs/c1-xlocal-c3-20261019/tests.log",
+      "log_sha256": "36b6fc7e0de63a58a2969222d0f2b7e170300f0325a6fb5a5defd421e16dbb10"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726source identities/17unchangedcalculationfiles/4frozenprofiles PASS, no simulation"
+    },
+    {
+      "command": "python tools/absence3_research.py verify",
+      "exit_code": 0,
+      "verified_sha256": "99c3ab46847c62b81d4864e1f2aa056a5a818ce3d0ea1f22dd12f6c13d983c5d",
+      "result": {
+        "days": 6582,
+        "orders": 49889,
+        "fills": 34730
+      },
+      "log": "DATA/local/outputs/c1-xlocal-c3-20261019/verify.log",
+      "log_sha256": "9e96e604099d6afc6c4f151a2c2cf2d7fbf7e4b259254ae955814324732c39b9"
+    },
+    {
+      "command": "scoped Markdown links and all analysis hashes/input blob",
+      "exit_code": 0,
+      "link_occurrences": 121
+    }
+  ],
+  "source_files": {
+    "CODE/run_absence3.py": "618772660f222fb82efb8568aa250759adbe84007b9934e96fa19f80f4867464",
+    "CODE/absence3_20261019/study_absence3.py": "db1ee031aceb961330036b8fdfdd42a2c6e0c4d9b69c1ed32ea03891ae2f61f8",
+    "CODE/absence3_20261019/third_absence.py": "1d61d51f841448fcca8b6167dedfe1a16e515698d73f21d1fc8ed3b92409c854",
+    "tools/absence3_research.py": "4ad336ac5d92a6654b2ae608883d407ca624b52d8f942e8bf8af07b6a1ea8aa6",
+    "tests/test_absence3.py": "462d838f759dbc0613ef55e8af5ca7cf4eedff77708b864269f3b59b2017ceff"
+  },
+  "cloud_ci": "PENDING_EXACT_SOURCE_SHA",
+  "new_strategy_simulations": 3,
+  "new_forward_simulations": 0,
+  "reused_reference_wallets": 7,
+  "reference_kpi_recomputation": 0,
+  "actual_runtime_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

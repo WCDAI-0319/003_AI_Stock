@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "new_historical_wallets": 3,
+  "reused_reference_wallets": 7,
+  "reference_kpi_recomputation": 0,
+  "new_forward_wallets": 0,
+  "totals": {
+    "days": 6582,
+    "orders": 49889,
+    "fills": 34730
+  },
+  "execution_price_proof": {
+    "orders": 49889,
+    "filled": 34730,
+    "intraday_odd": 12198
+  },
+  "counter_proof": [
+    {
+      "id": "293bf83a8f2cb12bc7b36b90",
+      "observations": 70148,
+      "max_count": 2124,
+      "deferred_first": 298,
+      "deferred_second": 248,
+      "deferred_third_or_later": 0
+    },
+    {
+      "id": "b47b66bb330704aa648f7bb9",
+      "observations": 73653,
+      "max_count": 2124,
+      "deferred_first": 297,
+      "deferred_second": 248,
+      "deferred_third_or_later": 0
+    },
+    {
+      "id": "a0a4e8edeec1e18eb4a39b80",
+      "observations": 68927,
+      "max_count": 2124,
+      "deferred_first": 299,
+      "deferred_second": 250,
+      "deferred_third_or_later": 0
+    }
+  ],
+  "held_removed_observations": 212728,
+  "deferred_observations": 1640,
+  "new_scalar_proofs": {
+    "wallets": 3,
+    "scalars_each": 43
+  },
+  "kpi_identities": 10,
+  "annual_rows": 90,
+  "source_periods_loaded": [
+    "historical"
+  ],
+  "simulations_in_verifier": 0,
+  "checks": [
+    "immutable declaration/source/receipt/input/recipe identity",
+    "new3 corporate actions and quantity/NAV/grossT+2/reserve/no unfilled sale credit",
+    "new3 OHLC first venue time/price/tick/status",
+    "all removed event counter per adjacent planner invocation; nonremoved reset",
+    "all events exact first/second window and S/M/I/known/inherited/fullrestore/ETF guards",
+    "new3 43 independent saved-wallet scalars and annual; old7 exact cached KPI without recomputation",
+    "10 comparison identities/90 annual rows/annual-first ranking"
+  ],
+  "analysis_files": {
+    "RESULTS/c1-xlocal-c3-20261019/REPORT.md": "fddb8d41f5cf4fa6c611ad98a29f4f106e4eca778126f4582ec83d5e0770d4eb",
+    "RESULTS/c1-xlocal-c3-20261019/RANKING.json": "a1eec368f59355fe007b6ed904bdf6d0520316cf7374d53a9cbb9556306ef23e",
+    "RESULTS/c1-xlocal-c3-20261019/account_differences.csv": "973750269038cae6c52995d6ecd016289902b81289458b8a6f1f3f55913ae571",
+    "RESULTS/c1-xlocal-c3-20261019/annual_comparison.csv": "f5e66f3c93e5e8029ac096f8bcb792462b3a28229b59505bde1b76594bf517fe",
+    "RESULTS/c1-xlocal-c3-20261019/cash_comparison.csv": "c69c8c87910d76d86c93d6b90331ad49726ac41fe96ad2efb6d141c49f9e4b24",
+    "RESULTS/c1-xlocal-c3-20261019/counter_denominators.csv": "5c7d6620ee06a3c9a18af0a38fbc8dc68f436ec51c58244eb807f7824064d8fe",
+    "RESULTS/c1-xlocal-c3-20261019/execution_scenes.csv": "803f5f2a451e001dc7d898d4e6636be1adf313aacfcd2de85bef5ed482a97f57",
+    "RESULTS/c1-xlocal-c3-20261019/exit_event_denominators.csv": "d20a6f191f3c86d09fae141814349a1ed8f81aa9c1f183a35f9b449e9a1d1007",
+    "RESULTS/c1-xlocal-c3-20261019/exit_reentry.csv": "0cb9bb401f4829930a5498bbc9a43e8f6c188f4872208e2a2c592aee78967848",
+    "RESULTS/c1-xlocal-c3-20261019/kpi_comparison.csv": "ebeb0c0e37ca4adb58502d7234f6d4d6084158b51840d9a2a958e83650a1f904",
+    "RESULTS/c1-xlocal-c3-20261019/stock_pnl_differences.csv": "0d61c10c4c5b83936cc523dcd35c843e5c225fba6a34ccf37af64e17d9191202",
+    "RESULTS/c1-xlocal-c3-20261019/top_profit_stocks.csv": "3d87865a1335e1056c48eaebb17e450bdb5d3825fa366a04ace82e3fa45e85a3",
+    "tools/absence3_research.py": "4ad336ac5d92a6654b2ae608883d407ca624b52d8f942e8bf8af07b6a1ea8aa6",
+    "tests/test_absence3.py": "462d838f759dbc0613ef55e8af5ca7cf4eedff77708b864269f3b59b2017ceff",
+    "tools/verify_state_research.py": "3f028b70b2a84adbe83f74bd109afe88910ba0997edcf0656dbf06602d4f580c",
+    "tools/xlocal_ablation_research.py": "63d304202a62eea499d361d7f7b90cabd743e44da5a1055fbbde6fb5d1b3eeb2",
+    "tools/path_robustness_research.py": "7670dd1ca89dbe60db8308e20d2b1f451c0d22c148c039104f2e5484e32fc3a6"
+  },
+  "actual_runtime_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

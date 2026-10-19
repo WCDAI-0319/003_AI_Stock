@@ -1,0 +1,422 @@
+{
+  "comparison_index": {
+    "schemaVersion": 1,
+    "taskId": "c1-xlocal-c3-20261019",
+    "kind": "READ_ONLY_EXACT_REFERENCE_INDEX_NOT_NEW_RESULTS",
+    "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+    "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+    "sourceIndex": {
+      "workspaceRelativePath": ".openclaw/tmp/c00cdca/COST_RECEIPTS.json",
+      "sha256": "1d5d0862d2e6273135fa66e623119c991bd4476cb5d8747dccdc98b19eac1a56"
+    },
+    "casePairs": [
+      {
+        "name": "RISK_probe",
+        "existingFullX": "93a174b71cfcb0355045d3cb",
+        "existingF0": "7f84b08abcfa93cdfaf94531",
+        "benchmark": "f49e2fe0cce5796133c7f742",
+        "newAbsence3LedgerId": null
+      },
+      {
+        "name": "risk_quota6",
+        "existingFullX": "4ac60bd3676c64db9fb68e21",
+        "existingF0": "53d326999ec3c72fe46d0cf5",
+        "benchmark": "f49e2fe0cce5796133c7f742",
+        "newAbsence3LedgerId": null
+      },
+      {
+        "name": "risk_quota6_original",
+        "existingFullX": "8ce72a9410206fd1888f5039",
+        "existingF0": "7c2e998319596c86487b6a7c",
+        "benchmark": "f49e2fe0cce5796133c7f742",
+        "newAbsence3LedgerId": null
+      }
+    ],
+    "references": [
+      {
+        "name": "RISK_probe",
+        "role": "X_local_2",
+        "ledgerId": "93a174b71cfcb0355045d3cb",
+        "receiptPath": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/receipt.json",
+        "receiptSha256": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df",
+        "gitBlobSha": "85d12bd07cb5aefe8f31adf1f694c57ac0b5405e",
+        "originalIndexGitBlobSha": "85d12bd07cb5aefe8f31adf1f694c57ac0b5405e",
+        "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+        "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+        "period": "historical",
+        "bps": 35,
+        "path": "OHLC",
+        "funding": "preopen",
+        "params": {
+          "risk": "probe",
+          "capital": "p3"
+        },
+        "roleEvidence": "MODEL/c1_position_exit_20261018/strategies.json + COST_RECEIPTS.candidates",
+        "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name."
+      },
+      {
+        "name": "RISK_probe",
+        "role": "F0",
+        "ledgerId": "7f84b08abcfa93cdfaf94531",
+        "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/receipt.json",
+        "receiptSha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6",
+        "gitBlobSha": "9bd0382893f1c020fec0653896fad8994b45586b",
+        "originalIndexGitBlobSha": "9bd0382893f1c020fec0653896fad8994b45586b",
+        "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+        "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+        "period": "historical",
+        "bps": 35,
+        "path": "OHLC",
+        "funding": "preopen",
+        "params": {
+          "risk": "probe",
+          "capital": "p3"
+        },
+        "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+        "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name."
+      },
+      {
+        "name": "risk_quota6",
+        "role": "X_local_2",
+        "ledgerId": "4ac60bd3676c64db9fb68e21",
+        "receiptPath": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/receipt.json",
+        "receiptSha256": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439",
+        "gitBlobSha": "dd684dfb5c03526d6c92c9208258a278a3d0005b",
+        "originalIndexGitBlobSha": "dd684dfb5c03526d6c92c9208258a278a3d0005b",
+        "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+        "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+        "period": "historical",
+        "bps": 35,
+        "path": "OHLC",
+        "funding": "preopen",
+        "params": {
+          "risk": "probe",
+          "capital": "quota6"
+        },
+        "roleEvidence": "MODEL/c1_position_exit_20261018/strategies.json + COST_RECEIPTS.candidates",
+        "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name."
+      },
+      {
+        "name": "risk_quota6",
+        "role": "F0",
+        "ledgerId": "53d326999ec3c72fe46d0cf5",
+        "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/receipt.json",
+        "receiptSha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f",
+        "gitBlobSha": "447c25de79dc07c697c48939834f23089fb5e068",
+        "originalIndexGitBlobSha": "447c25de79dc07c697c48939834f23089fb5e068",
+        "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+        "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+        "period": "historical",
+        "bps": 35,
+        "path": "OHLC",
+        "funding": "preopen",
+        "params": {
+          "risk": "probe",
+          "capital": "quota6"
+        },
+        "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+        "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name."
+      },
+      {
+        "name": "risk_quota6_original",
+        "role": "X_local_2",
+        "ledgerId": "8ce72a9410206fd1888f5039",
+        "receiptPath": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/receipt.json",
+        "receiptSha256": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e",
+        "gitBlobSha": "48d158ed572d8fa90d8aace6da7b6de1a793ed12",
+        "originalIndexGitBlobSha": "48d158ed572d8fa90d8aace6da7b6de1a793ed12",
+        "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+        "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+        "period": "historical",
+        "bps": 35,
+        "path": "OHLC",
+        "funding": "preopen",
+        "params": {
+          "risk": "probe",
+          "capital": "quota6_original"
+        },
+        "roleEvidence": "MODEL/c1_position_exit_20261018/strategies.json + COST_RECEIPTS.candidates",
+        "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name."
+      },
+      {
+        "name": "risk_quota6_original",
+        "role": "F0",
+        "ledgerId": "7c2e998319596c86487b6a7c",
+        "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/receipt.json",
+        "receiptSha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac",
+        "gitBlobSha": "3260c1fecb46940c596ce67b660c3653673fead0",
+        "originalIndexGitBlobSha": "3260c1fecb46940c596ce67b660c3653673fead0",
+        "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+        "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+        "period": "historical",
+        "bps": 35,
+        "path": "OHLC",
+        "funding": "preopen",
+        "params": {
+          "risk": "probe",
+          "capital": "quota6_original"
+        },
+        "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+        "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name."
+      },
+      {
+        "name": "0050",
+        "role": "benchmark",
+        "ledgerId": "f49e2fe0cce5796133c7f742",
+        "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/receipt.json",
+        "receiptSha256": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974",
+        "gitBlobSha": "71165c93211f11586d2e339acc2e00d4ef017173",
+        "originalIndexGitBlobSha": "71165c93211f11586d2e339acc2e00d4ef017173",
+        "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+        "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+        "period": "historical",
+        "bps": 35,
+        "path": "OHLC",
+        "funding": "preopen",
+        "params": null,
+        "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+        "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name."
+      }
+    ],
+    "newWalletsRun": 0,
+    "limits": "Reuse exact 35bps/OHLC references only; no OLHC/25bps substitution or KPI recomputation."
+  },
+  "counter_sources": [
+    {
+      "path": "CODE/state_entry_exit_20261017/state_execution.py",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "gitBlobSha": "6ff8a41c7f1871c036dedd6e6fb8da7f26cbf8f1",
+      "sha256": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+      "excerpts": [
+        {
+          "line": 47,
+          "text": "class StatePlanner:"
+        },
+        {
+          "line": 48,
+          "text": "    def __init__(self,original,controller,mode='F0',exit_confirmation=False):"
+        },
+        {
+          "line": 49,
+          "text": "        if mode not in ['F0','M','I','MI']:raise ValueError('fixed entry modes only')"
+        },
+        {
+          "line": 50,
+          "text": "        self.original=original;self.controller=controller;self.mode=mode;self.exit_confirmation=exit_confirmation"
+        },
+        {
+          "line": 51,
+          "text": "        self.policy=original.policy;self.diagnostics=original.diagnostics;self.study_daily=[];self.absent=np.zeros(len(controller.codes),int);self.defer=np.zeros_like(self.absent,bool)"
+        },
+        {
+          "line": 52,
+          "text": "        source=textwrap.dedent(inspect.getsource(original.plan.__func__))"
+        },
+        {
+          "line": 53,
+          "text": "        needle='buys=sorted(np.flatnonzero(valid&(errors>0))'"
+        },
+        {
+          "line": 54,
+          "text": "        assert source.count(needle)==1"
+        },
+        {
+          "line": 55,
+          "text": "        source=source.replace(needle,'valid=valid & ~self._study_owner.defer\\n    '+needle)"
+        },
+        {
+          "line": 56,
+          "text": "        needle=\"q=abs(float(errors[i]))/(marks[i]*band if buy and cfg.get('quantity_reference')=='limit' else marks[i])\""
+        },
+        {
+          "line": 57,
+          "text": "        assert source.count(needle)==1"
+        },
+        {
+          "line": 58,
+          "text": "        source=source.replace(needle,'if buy:band=self._study_owner.band(int(i),qty,weights,band)\\n        '+needle)"
+        },
+        {
+          "line": 59,
+          "text": "        original._study_owner=self"
+        },
+        {
+          "line": 60,
+          "text": "        namespace=dict(original.plan.__func__.__globals__,frozen_planner=_VALIDATION)"
+        },
+        {
+          "line": 61,
+          "text": "        exec(compile(source,'<state-entry-exit-isolated-planner>','exec'),namespace)"
+        },
+        {
+          "line": 62,
+          "text": "        original.plan=MethodType(namespace['plan'],original)"
+        },
+        {
+          "line": 63,
+          "text": "    def scene(self,i,qty,weights,parking=False):"
+        },
+        {
+          "line": 64,
+          "text": "        c=self.controller"
+        },
+        {
+          "line": 65,
+          "text": "        return entry_scene(qty[i],weights[i],c.restore[i],c.previous_restore[i],parking)"
+        },
+        {
+          "line": 66,
+          "text": "    def band(self,i,qty,weights,original):"
+        },
+        {
+          "line": 67,
+          "text": "        if self.scene(i,qty,weights)!='first_entry':return original"
+        },
+        {
+          "line": 68,
+          "text": "        c=self.controller;m=c.market_ok;s=c.stock[i]=='STRONG'"
+        },
+        {
+          "line": 69,
+          "text": "        # Missing either state is never evidence to reprice a first entry."
+        },
+        {
+          "line": 70,
+          "text": "        if c.market=='UNKNOWN' or c.stock[i]=='UNKNOWN':return original"
+        },
+        {
+          "line": 71,
+          "text": "        allow={'F0':False,'M':m,'I':s,'MI':m and s}[self.mode]"
+        },
+        {
+          "line": 72,
+          "text": "        return 1. if allow else original"
+        },
+        {
+          "line": 73,
+          "text": "    def plan(self,qty,marks,cash,weights,fee,cfg,budget,confirmed,day):"
+        },
+        {
+          "line": 74,
+          "text": "        qty=np.asarray(qty);weights=np.asarray(weights);marks=np.asarray(marks);c=self.controller"
+        },
+        {
+          "line": 75,
+          "text": "        removed=(qty>1e-10)&(weights<=1e-10)"
+        },
+        {
+          "line": 76,
+          "text": "        self.absent=np.where(removed,self.absent+1,0)"
+        },
+        {
+          "line": 77,
+          "text": "        self.defer=removed&(self.absent==1)&(c.stock=='STRONG')&c.market_ok&self.exit_confirmation&(~np.full(len(qty),c.risk_active))"
+        },
+        {
+          "line": 78,
+          "text": "        self.defer[c.etf]=False"
+        },
+        {
+          "line": 79,
+          "text": "        intents=self.original.plan(qty,marks,cash,weights,fee,cfg,budget,confirmed,day)"
+        }
+      ]
+    },
+    {
+      "path": "CODE/position_exit_20261018/local_exit.py",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "gitBlobSha": "9d2dc9e7b2e1087c35e5fc2a12ece2d07a0f1589",
+      "sha256": "b33926a2d08ae12db1d646358d9d15a707c089b87055171f11d4897dbec46f85",
+      "excerpts": [
+        {
+          "line": 63,
+          "text": ""
+        },
+        {
+          "line": 64,
+          "text": "class PositionPlanner(StatePlanner):"
+        },
+        {
+          "line": 65,
+          "text": "    def __init__(self,original,controller):"
+        },
+        {
+          "line": 66,
+          "text": "        super().__init__(original,controller,'F0',True);self.events=[]"
+        },
+        {
+          "line": 67,
+          "text": "        src=textwrap.dedent(inspect.getsource(StatePlanner.plan))"
+        },
+        {
+          "line": 68,
+          "text": "        needle='(~np.full(len(qty),c.risk_active))';assert src.count(needle)==1"
+        },
+        {
+          "line": 69,
+          "text": "        src=src.replace(needle,'c.local_safe')"
+        },
+        {
+          "line": 70,
+          "text": "        ns=dict(StatePlanner.plan.__globals__);exec(compile(src,'<position-only-extra-risk-veto>','exec'),ns)"
+        },
+        {
+          "line": 71,
+          "text": "        self._local_plan=MethodType(ns['plan'],self)"
+        },
+        {
+          "line": 72,
+          "text": "    def plan(self,qty,marks,cash,weights,fee,cfg,budget,confirmed,day):"
+        },
+        {
+          "line": 73,
+          "text": "        result=self._local_plan(qty,marks,cash,weights,fee,cfg,budget,confirmed,day);c=self.controller;p=c.original"
+        },
+        {
+          "line": 74,
+          "text": "        removed=(np.asarray(qty)>1e-10)&(np.asarray(weights)<=1e-10)"
+        },
+        {
+          "line": 75,
+          "text": "        for i in np.flatnonzero(removed):"
+        },
+        {
+          "line": 76,
+          "text": "            reason='DEFERRED' if self.defer[i] else 'ETF' if i==c.etf else 'UNKNOWN' if not c.local_known[i] else 'POSITION_RISK_OR_RESTORE' if p.blocked[i] or p.restore[i]<1 else 'ORIGINAL_GUARD_FAILED' if not c.guard_pass[i] else 'INHERITED_RISK' if p._exit_base_risk is not False else 'SECOND_ABSENCE' if self.absent[i]>1 else 'MARKET_OR_STOCK_STATE'"
+        },
+        {
+          "line": 77,
+          "text": "            self.events.append(dict(date=str(day),code=c.codes[i],prior_quantity=float(qty[i]),prior_reference=float(marks[i]),absent_observations=int(self.absent[i]),global_risk=c.risk_active,position_blocked=bool(p.blocked[i]),position_restore=float(p.restore[i]),risk_known=bool(c.local_known[i]),original_guards_pass=bool(c.guard_pass[i]),local_safe=bool(c.local_safe[i]),inherited_risk=str(p._exit_base_risk),market_confirmed=c.market_ok,stock_state=str(c.stock[i]),deferred=bool(self.defer[i]),reason=reason))"
+        },
+        {
+          "line": 78,
+          "text": "        assert not np.any(self.defer & ~c.local_safe)"
+        },
+        {
+          "line": 79,
+          "text": "        self.study_daily[-1].update(hard_or_unknown_deferred=int(np.sum(self.defer&~c.local_safe)),local_known_names=int(c.local_known.sum()),local_safe_names=int(c.local_safe.sum()))"
+        }
+      ]
+    }
+  ],
+  "counter_rules": {
+    "initial": "absent=np.zeros(...) at StatePlanner construction",
+    "removed": "(qty > 1e-10) & (weights <= 1e-10)",
+    "update": "absent=np.where(removed, absent+1, 0)",
+    "unit": "Each existing plan invocation; same preopen batch cadence is preserved.",
+    "reset": "Every element for which removed is false becomes zero; preserve original NumPy comparison semantics.",
+    "notResetBy": [
+      "M/I/S or local_safe failure alone",
+      "UNKNOWN or risk bypass alone",
+      "third absence itself",
+      "calendar/year boundary",
+      "an unfilled SELL while quantity remains held and target remains removed"
+    ],
+    "safetyGate": "PositionPlanner copies StatePlanner.plan and replaces only global-risk veto with c.local_safe; defer and safety eligibility are separate from counter update.",
+    "originalDeferral": "absent==1 plus original eligibility; ETF is never deferred",
+    "requestedOnlyChange": "Original Agent specified eligible counts1/2 may defer; count>=3 uses original exit. Counter update/reset and safety eligibility stay unchanged."
+  },
+  "input_blob": "e5255f701eb9a2a5ac577f6fa2fdca493ad05c32"
+}

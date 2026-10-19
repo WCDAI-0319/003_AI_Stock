@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-xlocal-c3-20261019",
+  "subtask_id": "absence-counter-review",
+  "native_admitted": false,
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "No material correctness finding. Only extra confirmation window changes counts1 to1/2; original removed/counter/reset preserved. Risk/UNKNOWN/M/I/S failure, unfilled SELL, calendar/year and count3 do not reset. Original local_safe preserves guard/fullrestore/inherited risk; M/I/ETF unchanged. Count>=3 restores original exit eligibility, never guaranteed fill. Diagnostic confirmation_reason is accurate while legacyreason remains. Runner preflights exact3/sources35/OHLC/forward0, historicalonly max3. Synthetic cases cover1/2/3/4/unfilled/year/gaps/nonremoved reset/UNKNOWN/hard/M/I/restore/ETF/singledecide. Nonblocking nit: no new direct inherited base-risk=True case; unchanged predicate already covered original test_position_exit inherited-risk case. Read only five allowed source/testfiles, no execution/data/edits/API/delegation. RequestedSOL_HIGH/gpt-6.1-sol/high; actualmodel/effort/token/runtime UNKNOWN.",
+  "integration_decision": "SOURCE_FINDINGS_ACCEPTED_WITH_PARENT_COUNTER_AND_ALL_EVENT_PROOF",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "strict_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "actual_host_completion_evidence": "agent MESSAGE and FINAL_ANSWER sender /root/state_evidence_review in originalharness",
+  "no_redispatch": true,
+  "parent_disposition": "Only counts1/2 differ; root verifies every new event/counter and unfilled-sale cash independently. Reuse unchanged original inherited-risk synthetic test in fullsuite. Nonblocking coverage nit does not require extra simulation or reviewer. Strict native identity remains incomplete, no SDK/governance repair."
+}

@@ -1,0 +1,99 @@
+{
+  "task_id": "c1-xlocal-c3-20261019",
+  "subtask_id": "absence-counter-review",
+  "role": "read_only_reviewer",
+  "objective": "Review frozen new ThirdAbsencePlanner and runner against originalcounter. Only extra gate permits counts1/2; count>=3 originalexit. No reset onrisk/UNKNOWN/unfilled/calendar/year; originalnonremoved reset. OriginalS/M/I/ETF/Controller preserved. Identify anyactual scope/counter issue.",
+  "read_scopes": [
+    "CODE/absence3_20261019/third_absence.py",
+    "CODE/absence3_20261019/study_absence3.py",
+    "CODE/state_entry_exit_20261017/state_execution.py",
+    "CODE/position_exit_20261018/local_exit.py",
+    "tests/test_absence3.py"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_profile": "SOL_HIGH",
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "deliverable": "Source-line correctness findings and runtimeUNKNOWN; no data/receipts/wallets/tests/edits/API/delegation.",
+  "completion_criteria": [
+    "Only confirmationwindow changes, originalcounter update/reset unaltered",
+    "S/M/I/UNKNOWN/hardrisk/ETF keeppriority; count3notfillguarantee",
+    "runner only3historical35/OHLC, no25/OLHC/2026",
+    "meaningful counter/reset/bypass/unfilled syntheticcoverage"
+  ],
+  "decomposition_reason": "Independent immutable source review while root pins7 reference identities/cachedKPI and preparesreports; solecalculator",
+  "reuse": "Existing completed saved reviewer exact requestedSolHigh; observedUNKNOWN",
+  "expected_tokens": "UNKNOWN",
+  "expected_wall_seconds": 120,
+  "existing_agent": {
+    "agent_id": "/root/state_evidence_review",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82"
+  },
+  "route": {
+    "kind": "research",
+    "profile": "SOL_HIGH",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "high",
+    "reason": null,
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L3",
+    "eligible_profiles": [
+      "SOL_HIGH"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Fixed third-absence counter/safety and account semantics, no new design",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "c1-xlocal-c3-20261019",
+    "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+    "runtime_plan_digest": "a4765493a809393ab8952298256be8a632bd44bff83833ff1e56e63c14d94692",
+    "configuration_source": "current_mapping",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": false
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "38aa9324c35dccc0b08f26ac368c909f247d4e9a07f775c1b964e762bf8f92a8"
+}

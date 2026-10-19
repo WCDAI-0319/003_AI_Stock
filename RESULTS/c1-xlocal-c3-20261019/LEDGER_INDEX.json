@@ -1,0 +1,20 @@
+[
+  {
+    "id": "293bf83a8f2cb12bc7b36b90",
+    "folder": "RESULTS/c1-xlocal-c3-20261019/ledgers/293bf83a8f2cb12bc7b36b90",
+    "source_folder": "DATA/local/outputs/c1-xlocal-c3-20261019/293bf83a8f2cb12bc7b36b90",
+    "receipt_sha256": "e4362240d41bf128b5412ae391c9ddbd63995f40b494d48ec893200267467659"
+  },
+  {
+    "id": "b47b66bb330704aa648f7bb9",
+    "folder": "RESULTS/c1-xlocal-c3-20261019/ledgers/b47b66bb330704aa648f7bb9",
+    "source_folder": "DATA/local/outputs/c1-xlocal-c3-20261019/b47b66bb330704aa648f7bb9",
+    "receipt_sha256": "c859971bab9253eb432e6d997df0ead8a9983895d3267a3f22e1b4aad9381d65"
+  },
+  {
+    "id": "a0a4e8edeec1e18eb4a39b80",
+    "folder": "RESULTS/c1-xlocal-c3-20261019/ledgers/a0a4e8edeec1e18eb4a39b80",
+    "source_folder": "DATA/local/outputs/c1-xlocal-c3-20261019/a0a4e8edeec1e18eb4a39b80",
+    "receipt_sha256": "e71fc7e17b763bc53ec682689142a268b28ded8360ce79d5c0c107f5f1b825c8"
+  }
+]

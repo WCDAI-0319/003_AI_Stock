@@ -1,0 +1,292 @@
+{
+  "task": "c1-xlocal-c3-20261019",
+  "before_new_results": true,
+  "candidates": [
+    {
+      "name": "RISK_probe",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      }
+    },
+    {
+      "name": "risk_quota6",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      }
+    },
+    {
+      "name": "risk_quota6_original",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      }
+    }
+  ],
+  "scenario": "X_local_3",
+  "bps": 35,
+  "path": "OHLC",
+  "funding": "preopen",
+  "initial_capital": 1000000,
+  "ticket_cap": 15,
+  "max_new_historical_wallets": 3,
+  "forward_simulations": 0,
+  "sources": {
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+    "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+    "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+    "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0",
+    "CODE/c1_frcs_20261016/planner_new.py": "0f7e601dc6fda7d10363a9dead1d3642c2eae37e6a064660a067409503c38595",
+    "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+    "CODE/c1_frcs_20261016/study.py": "13fd6bc2899185eaa27d511eb2db61b1473c1180717cba3a6c0c987e3becabe9",
+    "CODE/run_c1_frcs.py": "f78696e625a557188b7d9c27ed512ef71b2926bfc851898bd98f657fbd9f3765",
+    "CODE/c1_integrate_20261016/integrate_engine.py": "ae1c337a9b8ddf7dc82b9635df5e87fa31465d3e5a190b4d3f6dfad03a2c5f6a",
+    "CODE/c1_integrate_20261016/integrate_study.py": "c63a40c3b4df18f582ab08aba957ca1bb11c04fcbb0d89b83055aaaf3c200105",
+    "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+    "CODE/run_c1_integrate.py": "46bb153104072029ae5a261507afc28072a82f889ff3db0e0c9beffd88c144b1",
+    "CODE/repository_runtime.py": "56d1b4c7b32d9bc25a846f795361a4db6fc0e2c2b64da2b3dd55685da8d7959d",
+    "CODE/run_c1_cost35.py": "b2448583b73e37506c354dddff3c3b5925c7cf961d21dbb2a3b8d0b482ca9477",
+    "CODE/c1_cost35_20261016/study_cost.py": "6cc32d9fcafe1a59a7612e1ec98a80829e0cd5b98eeebad479581a04ed9f5510",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "CODE/c1_execution_activation_20261014/execution_policy.py": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6",
+    "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+    "CODE/c1_independent_cash/engine_contingent.py": "a044d5f5e8391364398624ab3d07142c30d957615b7964e79404031e56ad09cf",
+    "CODE/c1_independent_cash/execution_cash.py": "fdb4d227eb6426f92a4ce609bf83bbbdcccd631fa198991f3c9b5b7ed7ef131d",
+    "CODE/c1_independent_cash/contingent_cash.py": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6",
+    "CODE/c1_independent_cash/common_actions.py": "9eaea1437dd7f96d1fc09a2850476a2c66c91e283a7783b71f28f962d56a27f6",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/research_70x/signals70.py": "a56180bb1d1db6c1a1570575b907f30c3c81d5208a877a8bf203fcc81432dca2",
+    "CODE/research_70x/signals70_stage2.py": "d329d97c3be3b691955fedcbdde9e49a8ac4433cc2025e8c83f8ceee947e74e7",
+    "CODE/research_70x/signals70_stage4.py": "4de5287a4814b02fa617de83ad746410f68ca83a7fd7cece48f5ced54a3602ee",
+    "CODE/src/signals.py": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07",
+    "CODE/src/data.py": "4b3e37e1e52cd7998cf9e6996238314cbf5eeb540cdc2855f9c59b1fdcb2686f",
+    "CODE/c1_risk_2341_20261014/risk_rules.py": "a71013bcc0a002e8cec90cbad4847038e8a1ecdd7eeafb7cc572ebe723355353",
+    "CODE/c1_risk_2341_20261014/verify_ledgers.py": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+    "CODE/c1_corrected_20261013/engine_corrected.py": "eed7c05204b8a7da0421c1a190ffa04ff3963968e440e21bc874ffb4595d2391",
+    "CODE/c1_corrected_20261013/run_c1.py": "30d5d96b46edd6245f78aa2f8cb852ff4e435a8947fc00eb319393cdff9bbdde",
+    "CODE/state_entry_exit_20261017/study_state.py": "e099a54568d0d00665cce3ba03fcd0227eb05a31eafda27180ea23e0f435ef26",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/c1_buy_wallet_20261016/hooks.py": "9259bb00ce8ea929420ab4d01c138248bdb82478396dbec42a45e1d5f39c0126",
+    "CODE/run_state_entry_exit.py": "e6e9cbaaab9624ed4430512a3140662c67629c464483060830e32d7a051d18fa",
+    "CODE/position_exit_20261018/study_position.py": "4225bd394ac81650f5fb07e805ee53358a8549d7addf5c64ba88c37dca9c8bcc",
+    "CODE/position_exit_20261018/local_exit.py": "b33926a2d08ae12db1d646358d9d15a707c089b87055171f11d4897dbec46f85",
+    "CODE/run_position_exit.py": "894dbe5b7d273c58dafc3b82495b957c0dba5499fc5f73bcb97bd400670f4b46",
+    "CODE/absence3_20261019/study_absence3.py": "db1ee031aceb961330036b8fdfdd42a2c6e0c4d9b69c1ed32ea03891ae2f61f8",
+    "CODE/absence3_20261019/third_absence.py": "1d61d51f841448fcca8b6167dedfe1a16e515698d73f21d1fc8ed3b92409c854",
+    "CODE/run_absence3.py": "618772660f222fb82efb8568aa250759adbe84007b9934e96fa19f80f4867464"
+  },
+  "references": [
+    {
+      "name": "RISK_probe",
+      "role": "X_local_2",
+      "ledgerId": "93a174b71cfcb0355045d3cb",
+      "receiptPath": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/receipt.json",
+      "receiptSha256": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df",
+      "gitBlobSha": "85d12bd07cb5aefe8f31adf1f694c57ac0b5405e",
+      "originalIndexGitBlobSha": "85d12bd07cb5aefe8f31adf1f694c57ac0b5405e",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "period": "historical",
+      "bps": 35,
+      "path": "OHLC",
+      "funding": "preopen",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      },
+      "roleEvidence": "MODEL/c1_position_exit_20261018/strategies.json + COST_RECEIPTS.candidates",
+      "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name.",
+      "cached_wins_vs0050": 9,
+      "cached_ticket_fill_rate": 0.6950525265567228
+    },
+    {
+      "name": "RISK_probe",
+      "role": "F0",
+      "ledgerId": "7f84b08abcfa93cdfaf94531",
+      "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/receipt.json",
+      "receiptSha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6",
+      "gitBlobSha": "9bd0382893f1c020fec0653896fad8994b45586b",
+      "originalIndexGitBlobSha": "9bd0382893f1c020fec0653896fad8994b45586b",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "period": "historical",
+      "bps": 35,
+      "path": "OHLC",
+      "funding": "preopen",
+      "params": {
+        "risk": "probe",
+        "capital": "p3"
+      },
+      "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+      "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name.",
+      "cached_wins_vs0050": 8,
+      "cached_ticket_fill_rate": 0.6969961071407821
+    },
+    {
+      "name": "risk_quota6",
+      "role": "X_local_2",
+      "ledgerId": "4ac60bd3676c64db9fb68e21",
+      "receiptPath": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/receipt.json",
+      "receiptSha256": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439",
+      "gitBlobSha": "dd684dfb5c03526d6c92c9208258a278a3d0005b",
+      "originalIndexGitBlobSha": "dd684dfb5c03526d6c92c9208258a278a3d0005b",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "period": "historical",
+      "bps": 35,
+      "path": "OHLC",
+      "funding": "preopen",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "roleEvidence": "MODEL/c1_position_exit_20261018/strategies.json + COST_RECEIPTS.candidates",
+      "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name.",
+      "cached_wins_vs0050": 9,
+      "cached_ticket_fill_rate": 0.6955540647679453
+    },
+    {
+      "name": "risk_quota6",
+      "role": "F0",
+      "ledgerId": "53d326999ec3c72fe46d0cf5",
+      "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/receipt.json",
+      "receiptSha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f",
+      "gitBlobSha": "447c25de79dc07c697c48939834f23089fb5e068",
+      "originalIndexGitBlobSha": "447c25de79dc07c697c48939834f23089fb5e068",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "period": "historical",
+      "bps": 35,
+      "path": "OHLC",
+      "funding": "preopen",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6"
+      },
+      "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+      "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name.",
+      "cached_wins_vs0050": 8,
+      "cached_ticket_fill_rate": 0.6976096822995461
+    },
+    {
+      "name": "risk_quota6_original",
+      "role": "X_local_2",
+      "ledgerId": "8ce72a9410206fd1888f5039",
+      "receiptPath": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/receipt.json",
+      "receiptSha256": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e",
+      "gitBlobSha": "48d158ed572d8fa90d8aace6da7b6de1a793ed12",
+      "originalIndexGitBlobSha": "48d158ed572d8fa90d8aace6da7b6de1a793ed12",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "period": "historical",
+      "bps": 35,
+      "path": "OHLC",
+      "funding": "preopen",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "roleEvidence": "MODEL/c1_position_exit_20261018/strategies.json + COST_RECEIPTS.candidates",
+      "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name.",
+      "cached_wins_vs0050": 9,
+      "cached_ticket_fill_rate": 0.6944623498388515
+    },
+    {
+      "name": "risk_quota6_original",
+      "role": "F0",
+      "ledgerId": "7c2e998319596c86487b6a7c",
+      "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/receipt.json",
+      "receiptSha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac",
+      "gitBlobSha": "3260c1fecb46940c596ce67b660c3653673fead0",
+      "originalIndexGitBlobSha": "3260c1fecb46940c596ce67b660c3653673fead0",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "period": "historical",
+      "bps": 35,
+      "path": "OHLC",
+      "funding": "preopen",
+      "params": {
+        "risk": "probe",
+        "capital": "quota6_original"
+      },
+      "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+      "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name.",
+      "cached_wins_vs0050": 8,
+      "cached_ticket_fill_rate": 0.6964099594672843
+    },
+    {
+      "name": "0050",
+      "role": "benchmark",
+      "ledgerId": "f49e2fe0cce5796133c7f742",
+      "receiptPath": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/receipt.json",
+      "receiptSha256": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974",
+      "gitBlobSha": "71165c93211f11586d2e339acc2e00d4ef017173",
+      "originalIndexGitBlobSha": "71165c93211f11586d2e339acc2e00d4ef017173",
+      "sourceCommit": "00cdca0f974be32eab77e35c58656f2c2d433fcf",
+      "verifiedAtCommit": "43dea89d90d84f8e92c4dc5cf4619b95aedc71fe",
+      "period": "historical",
+      "bps": 35,
+      "path": "OHLC",
+      "funding": "preopen",
+      "params": null,
+      "roleEvidence": "RESULTS/c1-position-exit-confirmation-20261018/DECLARATION.json references[F0]",
+      "identityNote": "Exact receipt bytes match c00cdca and current fixed source; role is from original declaration, not inferred from name.",
+      "cached_wins_vs0050": 0,
+      "cached_ticket_fill_rate": 1.0
+    }
+  ],
+  "fixed_input_evidence": {
+    "path": "RESULTS/c1-xlocal-c3-20261019/FIXED_INPUT_EVIDENCE.json",
+    "sha256": "36da94f22e2923e458dbabb5fc7f43989a48a51283b5a4779fadfa49b311f089"
+  },
+  "reference_kpi_source": {
+    "path": "RESULTS/c1-position-exit-confirmation-20261018/kpi_comparison.csv",
+    "sha256": "ec35445176db9c33e35dd1b20c1e8b3249cdd12568356681f388897851ab3dc5"
+  },
+  "cached_reference_reports": {
+    "kpi_comparison.csv": {
+      "path": "RESULTS/c1-position-exit-confirmation-20261018/kpi_comparison.csv",
+      "sha256": "ec35445176db9c33e35dd1b20c1e8b3249cdd12568356681f388897851ab3dc5"
+    },
+    "annual_comparison.csv": {
+      "path": "RESULTS/c1-position-exit-confirmation-20261018/annual_comparison.csv",
+      "sha256": "ace05cf95de976a4e76d1ebb14b3e084b276e7b74d3f0eb2fcb416c31bb7480b"
+    },
+    "cash_comparison.csv": {
+      "path": "RESULTS/c1-position-exit-confirmation-20261018/cash_comparison.csv",
+      "sha256": "17cf36a12e212608ce6b357800f110b47c6e7131b1ec69d0c5780732bcd3d0a8"
+    },
+    "exit_reentry.csv": {
+      "path": "RESULTS/c1-position-exit-confirmation-20261018/exit_reentry.csv",
+      "sha256": "53ec7d9911bfac5c01ad682df6503b85f1b5ef6f44cbfe1e28ce91373671f3ca"
+    },
+    "top_profit_stocks.csv": {
+      "path": "RESULTS/c1-position-exit-confirmation-20261018/top_profit_stocks.csv",
+      "sha256": "c471358fbc3b1e0a303dfff9374e623fcf1731f68d1b07c6b373f10ea7583a24"
+    },
+    "exit_event_denominators.csv": {
+      "path": "RESULTS/c1-position-exit-confirmation-20261018/exit_event_denominators.csv",
+      "sha256": "e41971442c922f7bf72b8dd9d9f4e789e08f91d799f2f1288f2e58b18821d4a1"
+    },
+    "execution_scenes.csv": {
+      "path": "RESULTS/c1-position-exit-confirmation-20261018/execution_scenes.csv",
+      "sha256": "ef3cea06c93bd0219a7b691f9867bf6d3b7a1ade05fe405d177fd1484a5cd5ad"
+    }
+  },
+  "only_difference": "Original extra confirmation allows absent==1 or absent==2; >=3 originalexit. All original S/M/I/ETF/UNKNOWN/Controller/weights/entry/restore/prices/funding unchanged.",
+  "counter": "Original plan-call unit, removed=(qty>1e-10)&(weights<=1e-10); absent=np.where(removed,absent+1,0). Onlynonremoved resets; no reset onrisk/UNKNOWN/unfilled/calendar/year/thirdcount.",
+  "diagnostics": "Parent original reason labels retained; added confirmation_reason distinguishes newly deferred count2 versus >=3; no behavior change outside confirmationwindow.",
+  "dedup": {
+    "receipts_scanned": 801,
+    "exact_absence3_matches": 0,
+    "proof": "Existing same-version StatePlanner/PositionPlanner hardcodeabsent==1; no current third-absence wrapper/results. Old25/path/COMPLETE not replayed."
+  },
+  "selection": "strict own35bps0050annualwins first, thencompound; MDDreportonly. Compare new3 against exactfullX2/F0. No scan oryear/stockrule.",
+  "existing_2026_exposed": true,
+  "new_unseen_observations": 0,
+  "no_new_raw": true,
+  "reference_kpi_recomputation": 0,
+  "champion_changed": false
+}

@@ -34,15 +34,15 @@ accepted_input_blob_sha: e5255f701eb9a2a5ac577f6fa2fdca493ad05c32
 accepted_publication_state_blob_sha: 4c421fb9d80eb1a596a5f67eafcb91842313cccb
 accepted_publication_commit: 1088e04a30eb1bea3bde8e852dc659ae2e0c1de1
 accepted_at: 2026-10-19T16:08:01.978879+08:00
-acceptance_commit: null
+acceptance_commit: fba26f8bdbeacba0e6120d9a6fbd32ef5e75b2eb
 request_id: null
 native_receipt_turn_id: 01a15332-1b15-7f33-a55f-bd03c23f76ad
 completion_sha: null
 writer_stopped: false
-research_status: ACCEPTED_NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
-workboard_sync: NOT_PERFORMED
+research_status: COMPLETE_BOUNDED_RESEARCH_SOURCE_CI_PENDING
+local_validation: PASS_185_TESTS_PACKAGE_NEW3_WALLET_PRICE_COUNTER_43SCALARS
+cloud_ci: PENDING_EXACT_SOURCE_SHA
+workboard_sync: NOT_PERFORMED_NO_NATIVE_ENTRY
 source_agent_draft_decision: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
 source_agent_reviewed_at: 2026-10-19T07:08:52Z
 source_agent_design_review_message_ts: 1792393732.685979
@@ -80,3 +80,7 @@ before_state_blob_sha: 573fc8f0b7f7870ed55a2381033657a85b435017
 final_adoption_source: CENTRAL/CODEX_INPUT.md#final-adoption
 
 本次只發布INPUT與初始STATE。accepted/request/turn保持null，research_status保持NOT_STARTED。先前核稿時序不代表現在仍待核定；原Agent讀回後仍須重新核原Writer及同TASK去重，才由原Agent沿既有流程派一次。notLoaded只代表桌面未載入，不冒稱idle；已完成turn與原TASK停止證據分列。
+
+## Original Codex actual checkpoint
+
+The publication/admission narrative above is immutable publication history, not the current status. Accepted by originalwriter at accepted_at, initialRUNNING fba26f8 pushed/readback beforework. Actual3new historicalaccounts complete, independent6,582daybooks/49,889prices/212,728counterevents PASS;185tests/packagePASS. Original7KPI cachedreuse/no recompute. Allthree lowercompound; newwins9/9,9/9,8/9. Keep originalX2, no new2026/Champion. Writer remainsRUNNING onlyfor exactsourceCI andclosure, originalAgentacceptancePENDING.
