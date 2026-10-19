@@ -1,31 +1,31 @@
-# CODEX_JOB_STATE — H2已知恢復買價1.00
+# CODEX_JOB_STATE — 面板股票×日覆蓋／轉移
 
-draft_id: H2-F0-R1
+draft_id: STATE-COVERAGE-R1
 draft_revision: 1
 review_status: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
 publication_status: PUBLISHED_NOT_ADMITTED
-status: COMPLETE
-task_id: c1-h2-20261019
+status: PUBLISHED_NOT_ADMITTED
+task_id: c1-state-coverage-20261019
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 61b1614fe3bc006852ba9b6b6d3b61b2c21a5bdf
-base_sha: f8954e282fda09b8d8c9963ced709834ddb71595
-dispatch_base_main: f8954e282fda09b8d8c9963ced709834ddb71595
-review_base_sha: f8954e282fda09b8d8c9963ced709834ddb71595
-decision_source_sha: f8954e282fda09b8d8c9963ced709834ddb71595
+input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
+base_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
+dispatch_base_main: cc5ea03a3b56918b0880a23e0be1829f03cba11e
+review_base_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
+decision_source_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-native_codex_started: true
-executor: 原C_AIStock_1；唯一正式Writer／共享計算者
+native_codex_started: false
+executor: 原C_AIStock_1；唯一正式Writer／共享資料處理者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 project_decision_actor: claw_aistock
 source_channel_id: C0C866E6LJF
 source_thread_ts: 1792297404.966239
-source_agent_decision_runtime_seq: 1164
-source_agent_decision_at: 2026-10-19T08:54:24.499Z
+source_agent_decision_runtime_seq: 1244
+source_agent_decision_at: 2026-10-19T09:43:41.010Z
 source_agent_final_draft_approval: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
-source_agent_final_adoption_runtime_seq: 1181
-source_agent_final_adoption_at: 2026-10-19T09:03:23.221Z
-task_path: RESULTS/c1-h2-20261019/TASK.md
-report_path: RESULTS/c1-h2-20261019/REPORT.md
+source_agent_final_adoption_runtime_seq: 1261
+source_agent_final_adoption_at: 2026-10-19T09:52:09.221Z
+task_path: RESULTS/c1-state-coverage-20261019/TASK.md
+report_path: RESULTS/c1-state-coverage-20261019/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -34,76 +34,47 @@ requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 
-accepted_input_blob_sha: 61b1614fe3bc006852ba9b6b6d3b61b2c21a5bdf
-accepted_publication_state_blob_sha: 9eb00730229ee068d4913ad334ee2208e4275b3e
-accepted_publication_commit: 3cbee062fc213d0a0e1a0b4588446b9b130a258c
-accepted_at: 2026-10-19T17:13:27+08:00
-acceptance_commit: e63c045fe0f8d6bb08dbfd5967ef5167205a1273
+accepted_input_blob_sha: null
+accepted_publication_state_blob_sha: null
+accepted_publication_commit: null
+accepted_at: null
+acceptance_commit: null
 request_id: null
-native_receipt_turn_id: 01a1536f-7672-7df2-9a4a-e829b78ea051
-completion_sha: 4b351d819f39847de9b52af1ead6adb9f621b545
-writer_stopped: true
-research_status: COMPLETE_NEGATIVE_RESULT_ORIGINAL_F0_RETAINED
-local_validation: PASS_190_SUITE_PLUS_FINAL5_PACKAGE_NEW3_INDEPENDENT_PROOFS
-cloud_ci: PASS_EXACT_SOURCE_SHA_39230552620
-workboard_sync: NOT_PERFORMED_NO_NATIVE_ENTRY
-
-predecessor_task_id: c1-xlocal-c3-20261019
+native_receipt_turn_id: null
+completion_sha: null
+writer_stopped: null
+research_status: NOT_STARTED
+local_validation: NOT_RUN
+cloud_ci: NOT_RUN
+workboard_sync: NOT_PERFORMED
+new_historical_wallet_limit: 0
+new_2026_wallet_limit: 0
+strategy_simulation_limit: 0
+predecessor_task_id: c1-h2-20261019
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true
-predecessor_completion_sha: 28333cbbaafa69ff644ae8755be4528cf1143c7e
-predecessor_closure_sha: f8954e282fda09b8d8c9963ced709834ddb71595
-predecessor_native_turn_id: 01a15332-1b15-7f33-a55f-bd03c23f76ad
-predecessor_source_agent_acceptance: ACCEPTED_LIMITED_RESEARCH_DELIVERY_CONFIRMATION_BRANCH_CLOSED
-predecessor_acceptance_runtime_seq: 1126
-predecessor_accepted_at: 2026-10-19T08:37:48.115Z
+predecessor_completion_sha: 4b351d819f39847de9b52af1ead6adb9f621b545
+predecessor_closure_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
+predecessor_native_turn_id: 01a1536f-7672-7df2-9a4a-e829b78ea051
+predecessor_source_agent_acceptance: ACCEPTED_LIMITED_RESEARCH_DELIVERY_REPRICING_BRANCH_CLOSED
+predecessor_acceptance_runtime_seq: 1227
+predecessor_accepted_at: 2026-10-19T09:37:11.824Z
 predecessor_acceptance_source: CENTRAL/CODEX_INPUT.md#source
-predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39222577696
-original_h2_source: RESULTS/c1-buy-fill-rootcause-20261016/HISTORICAL_HYPOTHESES.json
-f0_and_event_identity_index: CENTRAL/CODEX_INPUT.md#f0-index
-original_h2_diagnostic_status: COMPLETE_DIAGNOSTIC_ONLY_NEW_STRATEGY_WALLETS_0
-h2_continuous_account_completion: NOT_FOUND_IN_CHECKED_REPO_EVIDENCE
-new_historical_wallet_limit: 3
-new_2026_wallet_limit: 0
+predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39230552620
+source_identity_and_coverage_index: CENTRAL/CODEX_INPUT.md#source-index
 
 ## 核稿身份
 
-本檔是原Agent已於seq1181採用revision1後正式發布的初始STATE，尚未native受理或執行。原Agentseq1164的既定方向不變。前案採納據原Agentseq1126如實回填，不代簽本H2採納。
+本檔為原Agent已於seq1261採用revision1後正式發布的初始STATE，尚未native受理或執行。原Agentseq1244的既定方向不變；前案採納據seq1227，不代簽本任務驗收。
 
-三套原35bps／OHLC F0、最多3歷史帳戶，只把原risk_recovery恢復BUY買價改至1.00；復用診斷、不混H1／X。原F0身份、H2場景／來源及原程序定義不改，不以舊診斷clean／非重疊子集當新策略名單。
+補原面板股票×日覆蓋與轉移，不稱全市場；原分類、PIT／offset與UNKNOWN不變，舊市場／委託統計直接引用，零新帳戶／策略模擬／2026。不重開H2調價或X分支。
 
-正式發布前必須新鮮核HEAD及INPUT／STATE blob、前案停止與Writer／同TASK去重；核稿時的idle與未見紀錄不替代當時核對。正式發布才填base及input_blob，且只到PUBLISHED_NOT_ADMITTED；原Agent核後才走原Codex一次。真受理者才填accepted/request/turn、建立同TASK及RUNNING，維護程序不代填。
-
-前案CI只作前案證據，本新任務CI未跑；Workboard與strict helper回執缺口保留。UNKNOWN不換ID或盲重送，observed不足保持UNKNOWN。
+核定後發布者仍須新鮮核HEAD／兩blob／前案停止與Writer／同task去重，再條件發布及完整讀回；發布才填base與input_blob，真受理者才填accepted/request/turn及TASK／RUNNING。草稿快照不替代當時核對，UNKNOWN不換ID或盲重送。Workboard原生入口與宿主mirror回執分層記，未核不報同步。
 
 ## 實際發布身份
 
-before_input_blob_sha: e5255f701eb9a2a5ac577f6fa2fdca493ad05c32
-before_state_blob_sha: 135e36fc580394acd17712a1ae73a25bcf5c8395
+before_input_blob_sha: 61b1614fe3bc006852ba9b6b6d3b61b2c21a5bdf
+before_state_blob_sha: 6efa02802f351a0d1564eb36761778498988bda0
 final_adoption_source: CENTRAL/CODEX_INPUT.md#final-adoption
 
-本次只發布兩個控制檔，不建立TASK／RUNNING；accepted／request／turn等新任務欄位保持null，native_codex_started=false、research_status=NOT_STARTED。核稿時序是歷史，不代表當前仍待核定。原Agent讀回後仍需重新核原Writer及同TASK去重，才沿既有合法once/native流程派一次；本發布者不代派。
-
-## Original Codex actual checkpoint
-
-Publication narrative above is history, actual acceptedfields/thischeckpoint authoritative. Originalwriter acceptedandpushedinitialRUNNING e63c045 beforework. ThreehistoricalH2wallets complete; independent6582daybooks/50795prices/28399restoreevents/43scalars PASS,190suite+final5tests/packagePASS. All3lowercompoundand8/9, retainoriginalF0; original4KPI cachedreuse/no recompute. No2026/Championchange. RUNNINGonlyfor exactsourceCI/closure, sourceAgentacceptancePENDING.
-
-source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
-source_ci_sha: 4b351d819f39847de9b52af1ead6adb9f621b545
-source_ci_run_id: 39230552620
-source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39230552620
-source_ci_conclusion: success
-source_ci_attempt: 1
-closure_ci: NOT_RUN_METADATA_PATHS_IGNORED_REFER_SOURCE_CI
-strict_helper_native_binding: BLOCKED_NATIVE_RECEIPT_NATIVE_RESPONSE_IDENTITY_MISMATCH
-helper_source_findings: ADOPTED_WITH_ROOT_RESTORE_AND_ACCOUNT_PROOF
-new_historical_wallets: 3
-new_forward_wallets: 0
-reused_reference_wallets: 4
-reference_kpi_recomputation: 0
-observed_runtime_token_cost_cache: UNKNOWN
-jev_calls: 0
-
-## Completed bounded delivery
-
-OriginalWriter stoppedafterthisclosure. TASK/STATE completionSHA matchesexactsource above;190suite/final5/package/independent3accounts PASS, exactsourcecloudtests/packagePASS. Only5existingmetadatafileschangedafterCI; no separateclosureCIPASSclaim. H2all3lowercompoundand8/9, retainF0. Originaldiagnostic/4cachedKPI/source/Champion/FREEZE unchanged,2026new0. Stricthelperemptyresponsegap andWorkboardnoentry/notsynced preserved. OriginalAgentacceptancePENDING; nativecompletion mustbe observedbyparentafterfinalreturn, notclaimedbydelivery. No nextstudy orrewiring.
+本次只發布兩個控制檔，沒有TASK／RUNNING；accepted／request／turn等欄位仍null，native_codex_started=false、research_status=NOT_STARTED。核稿時序為歷史，不代表當前仍待核定。原Agent讀回後重新核原Writer及同TASK去重，才沿既有合法once/native流程派一次；本發布者不代派，UNKNOWN查原request，不盲重送。
