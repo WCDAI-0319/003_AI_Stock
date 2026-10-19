@@ -1,16 +1,27 @@
-# CODEX_JOB_STATE — 目前唯一任務
+# CODEX_JOB_STATE — C1缺席三次確認
 
-task_id: c1-cost25-20261019
+draft_id: C1-ABSENCE3-R1
+draft_revision: 2
+review_status: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+task_id: c1-xlocal-c3-20261019
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 03e020135aef5886a09722adb040e026487fdbf1
-dispatch_base_main: 00cdca0f974be32eab77e35c58656f2c2d433fcf
-decision_source_sha: 00cdca0f974be32eab77e35c58656f2c2d433fcf
+input_blob_sha: e5255f701eb9a2a5ac577f6fa2fdca493ad05c32
+base_sha: 43dea89d90d84f8e92c4dc5cf4619b95aedc71fe
+dispatch_base_main: 43dea89d90d84f8e92c4dc5cf4619b95aedc71fe
+review_base_sha: 43dea89d90d84f8e92c4dc5cf4619b95aedc71fe
+decision_source_sha: 43dea89d90d84f8e92c4dc5cf4619b95aedc71fe
+strategy_identity_source_sha: 00cdca0f974be32eab77e35c58656f2c2d433fcf
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-status: COMPLETE
-native_codex_started: true
-executor: 原 C_AIStock_1；唯一正式Writer／共享計算者
+native_codex_started: false
+executor: 原C_AIStock_1；唯一正式Writer／共享計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 project_decision_actor: claw_aistock
+source_channel_id: C0C866E6LJF
+source_thread_ts: 1792297404.966239
+task_path: RESULTS/c1-xlocal-c3-20261019/TASK.md
+report_path: RESULTS/c1-xlocal-c3-20261019/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -18,81 +29,54 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-source_channel_id: C0C866E6LJF
-source_thread_ts: 1792297404.966239
-task_path: RESULTS/c1-cost25-20261019/TASK.md
-report_path: RESULTS/c1-cost25-20261019/REPORT.md
 
-accepted_input_blob_sha: 03e020135aef5886a09722adb040e026487fdbf1
-accepted_publication_state_blob_sha: b9d07939cfc24762b3db3aa301f428582f358fdb
-accepted_publication_commit: 02b3da153a427555295871762ed884dce8149bed
-accepted_at: 2026-10-19T00:25:58.548701+08:00
-acceptance_commit: 34d5ed9507ae74fa512ecf6433a56a82b62d5174
+accepted_input_blob_sha: null
+accepted_publication_state_blob_sha: null
+accepted_publication_commit: null
+accepted_at: null
+acceptance_commit: null
 request_id: null
-native_receipt_turn_id: 01a14fd4-3265-7e10-a2ed-5fdf8c41611a
-completion_sha: b2a2725d82f887d50611fc6c7574fcac66046405
-writer_stopped: true
-research_status: COMPLETE_FIVE_NEW_TWO_COMPACT_REUSED_NO2026
-local_validation: PASS_180_TESTS_PACKAGE_10970_DAYS_67473_EXECUTION_14_KPI_WITH_COMPACT_LIMITS
-cloud_ci: PASS_EXACT_SOURCE_SHA_39146279752
-workboard_sync: NOT_PERFORMED_NO_NATIVE_ENTRY
+native_receipt_turn_id: null
+completion_sha: null
+writer_stopped: null
+research_status: NOT_STARTED
+local_validation: NOT_RUN
+cloud_ci: NOT_RUN
+workboard_sync: NOT_PERFORMED
+source_agent_draft_decision: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
+source_agent_reviewed_at: 2026-10-19T07:08:52Z
+source_agent_design_review_message_ts: 1792393732.685979
+source_agent_final_amendment_approval: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
+source_agent_final_adoption_message_ts: 1792396448.989499
+source_agent_final_adoption_at: 2026-10-19T07:54:08.989499Z
 
-## 發布邊界
-
-input_blob_sha由發布者計算；dispatch_base_main填實際expected-head。
-以最新INPUT/STATE blob條件更新，不強制覆寫。
-本檔不是native受理；native=false不證明無執行者。
-發布者不建立TASK/RUNNING，不捏造accepted或native欄位。
-正式readback後原Agent核Writer與同TASK去重，才派一次。
-UNKNOWN先status，不換ID或重送。
-
-## 已核前輪證據
-
-predecessor_task_id: c1-xlocal-path-robustness-20261018
+predecessor_task_id: c1-cost25-20261019
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true
+predecessor_completion_sha: b2a2725d82f887d50611fc6c7574fcac66046405
+predecessor_closure_sha: 43dea89d90d84f8e92c4dc5cf4619b95aedc71fe
+predecessor_native_turn_id: 01a14fd4-3265-7e10-a2ed-5fdf8c41611a
 predecessor_source_agent_acceptance: ACCEPTED_LIMITED_RESEARCH_DELIVERY
-predecessor_completion_sha: ef104cd1d1b76e5548db8e49e5f8bedcae3f18d9
-predecessor_closure_sha: 00cdca0f974be32eab77e35c58656f2c2d433fcf
-predecessor_native_turn_id: 01a14f3b-309e-72f1-8fe4-7b0e50b7381b
-predecessor_ci_run: 39133489100
-predecessor_ci_head_sha: ef104cd1d1b76e5548db8e49e5f8bedcae3f18d9
-predecessor_ci_conclusion: success
+predecessor_acceptance_source: CENTRAL/CODEX_INPUT.md#agent-review
+predecessor_acceptance_runtime_seq: 911
+predecessor_accepted_at: 2026-10-18T17:48:08.696Z
+comparison_index: CENTRAL/CODEX_INPUT.md#comparison-index
+counter_reset_basis: CENTRAL/CODEX_INPUT.md#counter-basis
+predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39146279752
 
-## 原AgentK25-01核稿決定
+## 核稿與發布身份
 
-c1-cost25-20261019；L3（帳務）；三套依c00cdca；25bps/OHLC；
-三套F0/X_local加0050，最多7歷史帳戶；35bps復用。
-邊界及驗收沿path稿；內容以同稿CODEX_INPUT.r2.md為準。
-accepted/request/native仍null；發布不等於受理，不建立TASK或RUNNING。
+本檔為已正式發布的初始STATE，尚未native受理。技術task_id沿原Agent舊名保留去重；不是啟動C3平衡階段。
+1792393732.685979已通過設計；同稿revision2的三項補件已於1792396448.989499最終採用，無待修項。前案限定採納據seq911回填，compact／helper／Workboard限制未抹除。新TASK全部accepted/request/turn仍null。
+35bps／OHLC、三套沿c00cdca、最多3新歷史帳戶、前兩缺席延後／第三原退／安全門不變，來源為原AgentC3-02及改名決定。
 
-## 本輪終態回執
+受理／執行欄全未填；native=false也不是宿主無其他工作的證明。前案CI是原STATE記錄，本次沒有重跑或把它當新TASK的CI。
+正式發布前由既有發布者重新核HEAD與兩blob、原TASK及Writer停止，同task／同範圍／精確成果去重，再條件發布並讀回。發布後才改為真實PUBLISHED_NOT_ADMITTED；原Agent核對後走原Codex一次，真受理者才填accepted/request/turn及RUNNING。
 
-source_sha: b2a2725d82f887d50611fc6c7574fcac66046405
-ci_run_id: 39146279752
-ci_head_sha: b2a2725d82f887d50611fc6c7574fcac66046405
-ci_status: completed
-ci_conclusion: success
-ci_verify_job_id: 117730657209
-ci_verify_conclusion: success
-source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
-strict_helper_native_binding: BLOCKED_NATIVE_RECEIPT_NativeResponseIdentityMismatch
-observed_model_effort_tokens_cache_cost: UNKNOWN
-new_historical_wallets: 5
-reused25_compact_wallets: 2
-reused35_full_wallets: 7
-new_2026_wallets: 0
-independent_account_days: 10970
-independent_execution_orders: 67473
-independent_kpi_identities: 14
-full_scalar_proof: 12_IDENTITIES_43_SCALARS
-compact_scalar_proof: 2_IDENTITIES_37_SERIES_ONLY_SIX_ATTRIBUTION_ORIGINAL_RECEIPT
-compact_per_order_holdings_attribution: NOT_RECORDED_NO_REPLAY
-local_tests: PASS_180
-package: PASS
-champion_changed: false
-next_research_started: false
-closure_ci: NARRATIVE_ONLY_REFER_SOURCE_CI_NO_OWN_CHECK_CLAIM
-stop_recorded_at: 2026-10-19T00:47:12.948279+08:00
+## 實際發布身份
 
-僅25bps/OHLC，5新完整/2已完成compact F0復用/7原35引用；25bps三F0/X均9/9，X增益為複利，最高original267.024632倍，不改Champion。compact原未存orders/fills/holdings/逐股表，6貢獻欄沿原receipt、未冒稱新逐單核驗，詳同TASK/REPORT。限定交付完成/原Writer停止，原Agent待驗收；原turn自然終態於final回傳後由上層觀測，未偽造。Workboard缺原生入口未同步，既有操作者/Jarvis補同job/stage真回執為最小後續；不改接線。FORWARD真未見WAITING，LIVE/C2/C3原狀，無新2026或下一研究。
+before_input_blob_sha: 03e020135aef5886a09722adb040e026487fdbf1
+before_state_blob_sha: 573fc8f0b7f7870ed55a2381033657a85b435017
+final_adoption_source: CENTRAL/CODEX_INPUT.md#final-adoption
+
+本次只發布INPUT與初始STATE。accepted/request/turn保持null，research_status保持NOT_STARTED。先前核稿時序不代表現在仍待核定；原Agent讀回後仍須重新核原Writer及同TASK去重，才由原Agent沿既有流程派一次。notLoaded只代表桌面未載入，不冒稱idle；已完成turn與原TASK停止證據分列。
