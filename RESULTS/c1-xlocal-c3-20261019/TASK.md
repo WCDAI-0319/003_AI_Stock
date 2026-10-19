@@ -1,0 +1,39 @@
+# c1-xlocal-c3-20261019
+
+status: RUNNING
+writer_stopped: false
+completion_sha: NONE
+accepted_input_blob_sha: e5255f701eb9a2a5ac577f6fa2fdca493ad05c32
+accepted_publication_state_blob_sha: 4c421fb9d80eb1a596a5f67eafcb91842313cccb
+accepted_publication_commit: 1088e04a30eb1bea3bde8e852dc659ae2e0c1de1
+accepted_at: 2026-10-19T16:08:01.978879+08:00
+accepted_draft: C1-ABSENCE3-R1_revision2_FINAL_ADOPTED_NO_PENDING_AMENDMENTS
+executor: original C_AIStock_1/root; sole formal Writer/shared calculator
+codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
+native_receipt_turn_id: 01a15332-1b15-7f33-a55f-bd03c23f76ad
+source_thread_id: 01a14d40-9de8-7a81-b932-42da0279b56c
+source_request_reference: project-pairs:aistock-c1-xlocal-c3-20261019-once-a
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
+workboard_sync: NOT_PERFORMED
+
+## Admission
+
+Read fixed GitHub1088e04/INPUT/STATE via existing readonlyREST; independently verified bothGitblob identities. INPUT includes self-contained comparison/counter/adoption appendices, historical draft status doesnot replace finaladoption/native grant. Clean local43dea89, remote1088e04 only2controlfiles, ff-only; sameTASK absent locally/remotely. OriginalC_AIStock_1/currentturn inProgress at originalcwd confirmed. Predecessor COMPLETE/stopped and originalAgent acceptedlimiteddelivery in fixedpublication. Record immutableacceptedINPUT/state/publication/time; push this initialTASK/RUNNING before substantive work. No fork/newWriter/lock/ACK/preflight; requestid notprovided remainsUNKNOWN. Skills/runtime/contract/workspace rules unchanged since previoussource; cached relevantreads reused. All new files here, runtimeDATA/local;002/TW_StockDATA/Initial_Files recursivelyreadonly.
+
+## Fixed Planner / bounded difference
+
+| Step/dependency | Role and exactscope | Deliverable/check | Routing/reuse/cost | Actual adoption |
+|---|---|---|---|---|
+| Identity/counter proof | root fixedINPUT embeddedindices/current sources/7receipts; existingreadonly helper independent sourceproof | exact35/OHLC parents, originalplan-observation counter/reset semantics; currentdedup | L3 requestedSolHigh, actualmodel/effort/token/cache/costUNKNOWN | Pending |
+| Fixed declaration then max3 | root newCODE/tools/tests/RESULTS andDATA/local calculator | safety-permitted absentcounts1/2defer,>=3originalexit; allothermath unchanged | one calculator/features sharedonce, oldF0/fullX/0050/25/pathCOMPLETE reused | Pending |
+| Independent newaccount/KPI/eventproof | root savedresults/syntheticexamples | counts/unknown/hardrisk/ETF/reset/unfilled acrossdates, T+2/price/15tickets; fullKPI | no strategyresimulation inverifier, oldKPI evidence reused not recomputed | Pending |
+| Publication/CI/naturalstop | root sameTASK/STATE/navigation | exactsourceSHA CI then COMPLETE/stopped, sourceAgent pending | no skip/workflow/runner/billing/reruns; no Workboardwiring | Pending |
+
+Task c3 means C1 absence count3, NOT asset-allocationC3. Only35bps/OHLC/2017-2025 continuous/1m/Preopen/15actualtickets,3originalprobe candidates. Allow extra deferral atcounts1and2 only within unchangedS/M/I/risk/UNKNOWN/ETF protections;third/later originalexit资格, notguaranteed fill. Originalupdate absent=np.where(removed,absent+1,0), removed=(qty>1e-10)&(target<=1e-10); peroriginalplan call. No reset fromgatefail/UNKNOWN/unfilledSELL/calendar/year/count3alone; nonremoved resets perNumPy comparisonsemantics. No newexitprices/counterreset/state/weights/recovery/parking/funding/ticket/PIT/targets. No salecredit ifunfilled. Do not rerunoldCOMPLETE/25/path or add2026/raw/parametersearch. Ruleversion/receipt/hash fixedbefore newresults; exactexisting match reused. OriginalcomparisonKPI/source proofs reused, onlynewresults independently reconciled. Champion/FREEZE unchanged; FORWARDunseenWAITING, LIVE/C2/C3DEFERRED. Workboard actualnativeentryonly; absententry recordnot-synced/minimumexistingoperatorfollowup, no website/SDK/model/permission/oldqueued/Gateway changes or unsolicitedexternalsends. Finishthisboundedstudythenstop, no nexttask.
