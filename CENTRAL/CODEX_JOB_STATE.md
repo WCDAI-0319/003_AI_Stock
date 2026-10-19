@@ -38,15 +38,15 @@ accepted_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
 accepted_publication_state_blob_sha: 1a7dfd04a8504c21dd53534eacdccbde49a0d544
 accepted_publication_commit: 802c2480cee03cf944c7fcdca3c96889f22044c2
 accepted_at: 2026-10-19T20:17:31+08:00
-acceptance_commit: null
+acceptance_commit: 7f12a67a27eb1b203b1ae4d3e7e38feee78b83e8
 request_id: null
 native_receipt_turn_id: 01a15417-d88f-7ae3-b92a-5fd9cba3ea10
 completion_sha: null
 writer_stopped: false
-research_status: ACCEPTED_NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
-workboard_sync: NOT_PERFORMED
+research_status: COMPLETE_BOUNDED_DIAGNOSTIC_SOURCE_CI_PENDING
+local_validation: PASS_195_SUITE_FINAL5_PACKAGE_4475760_SAVED_OBSERVATIONS
+cloud_ci: PENDING_EXACT_SOURCE_SHA
+workboard_sync: CODEX_NATIVE_NO_ENTRY_HOST_MIRROR_UNKNOWN
 new_historical_wallet_limit: 0
 new_2026_wallet_limit: 0
 strategy_simulation_limit: 0
@@ -78,3 +78,7 @@ before_state_blob_sha: 6efa02802f351a0d1564eb36761778498988bda0
 final_adoption_source: CENTRAL/CODEX_INPUT.md#final-adoption
 
 本次只發布兩個控制檔，沒有TASK／RUNNING；accepted／request／turn等欄位仍null，native_codex_started=false、research_status=NOT_STARTED。核稿時序為歷史，不代表當前仍待核定。原Agent讀回後重新核原Writer及同TASK去重，才沿既有合法once/native流程派一次；本發布者不代派，UNKNOWN查原request，不盲重送。
+
+## Original Codex actual checkpoint
+
+Publicationnarrativeaboveishistory; acceptedfields/thischeckpointactual. Originalwriteracceptedandpushed7f12a67 beforedatawork. Single4,475,760code-day coverage/transitions producedfromexistinghistoriccache, independentlyverified;195suite/final5/packagePASS. No featurebuild/account/simulation/replay/2026. Originalstats/Champion/FREEZE unchanged. Ninecalendarintervals containonlydocumentedsettlement-onlydays, reportnotmissingmarketdata. RUNNINGonlyfor exactsourceCI/closure; sourceAgentacceptancePENDING. Codexnativeworkboardnoentry, hostmirrorUNKNOWN, stricthelpergap preserved.

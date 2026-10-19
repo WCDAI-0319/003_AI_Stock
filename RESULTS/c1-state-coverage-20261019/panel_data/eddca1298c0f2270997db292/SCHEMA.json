@@ -1,0 +1,42 @@
+{
+  "stock_states": [
+    "UNKNOWN",
+    "STRONG",
+    "WEAK",
+    "MIXED"
+  ],
+  "market_states": [
+    "UNKNOWN",
+    "UP",
+    "DOWN",
+    "MIXED"
+  ],
+  "stock_bits": {
+    "coverage20_stock": 1,
+    "coverage20_0050": 2,
+    "finite_index": 4,
+    "finite_ma20": 8,
+    "finite_relative20": 16,
+    "index_ge_ma20": 32,
+    "relative20_ge0": 64
+  },
+  "market_bits": {
+    "coverage60_0050": 1,
+    "finite_index": 2,
+    "finite_ma60": 4,
+    "finite_r20": 8,
+    "index_ge_ma60": 16,
+    "r20_ge0": 32
+  },
+  "pair_reasons": [
+    "INITIAL_NO_PREVIOUS",
+    "CALENDAR_GAP",
+    "UNKNOWN_BOTH",
+    "UNKNOWN_PREVIOUS",
+    "UNKNOWN_CURRENT",
+    "KNOWN_ADJACENT"
+  ],
+  "axes": "all arrays date-major/code-minor; from/to share identical code column; every original panel code/day retained",
+  "predicates": "derived boolean conditions only, no raw prices or target/account data published",
+  "offset": 0
+}

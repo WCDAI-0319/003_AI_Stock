@@ -1,0 +1,56 @@
+{
+  "market_statistics": {
+    "path": "RESULTS/state-entry-exit-research-20261017/state_diagnostics.csv",
+    "sha256": "792c897c03e044924eb8c885a55295a454d03f80e3d11d01cef23c315339b16b",
+    "saved_rows": [
+      {
+        "period": "historical",
+        "state": "DOWN",
+        "sessions": 539,
+        "fraction": 0.24578203374373006,
+        "confirmed_sessions": 0,
+        "reversal_within5_sessions": ""
+      },
+      {
+        "period": "historical",
+        "state": "MIXED",
+        "sessions": 338,
+        "fraction": 0.1541267669858641,
+        "confirmed_sessions": 0,
+        "reversal_within5_sessions": ""
+      },
+      {
+        "period": "historical",
+        "state": "UNKNOWN",
+        "sessions": 119,
+        "fraction": 0.05426356589147287,
+        "confirmed_sessions": 0,
+        "reversal_within5_sessions": ""
+      },
+      {
+        "period": "historical",
+        "state": "UP",
+        "sessions": 1197,
+        "fraction": 0.5458276333789329,
+        "confirmed_sessions": 1102,
+        "reversal_within5_sessions": ""
+      },
+      {
+        "period": "historical",
+        "state": "TRANSITION_DIAGNOSTIC",
+        "sessions": 284,
+        "fraction": "",
+        "confirmed_sessions": 95,
+        "reversal_within5_sessions": 140.0
+      }
+    ],
+    "recomputed": false
+  },
+  "submitted_ticket_statistics": {
+    "path": "RESULTS/state-entry-exit-research-20261017/scene_matrix.csv",
+    "sha256": "5cd71d5648023012eeff8b1ee5c98e048c98ce1f42114f7303bfe5b20603d2e2",
+    "saved_rows": 3462,
+    "denominator": "Actual submitted candidate/scenario tickets, not panel code-days",
+    "recomputed": false
+  }
+}

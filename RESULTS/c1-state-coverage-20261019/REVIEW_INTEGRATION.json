@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-state-coverage-20261019",
+  "subtask_id": "coverage-source-review",
+  "native_admitted": false,
+  "agent_id": "/root/state_evidence_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "No material classification/transition error for fixed historicaloffset0. Originalclassify/market_allowed called directly; prior j=t-1+offset, strictprecedingdate, unchanged thresholds/UNKNOWN/2UP. DenseT*N/allcodes/0050/initial retained, no candidate/holding/return/eligible selection. Samecolumn transitions only originalcalendaradjacent, gap/UNKNOWN reasons no stitching. Existingcache inputs verified, no strategy/controller/planner/account orfeaturebuild calls. Runner observe(dates,dates,offset) supportsfixedoffset0only; generic observe supportsnonzero andfailsclosed forrunnerpositiveoffset. Parent mustpinactualoriginalhistoricaloffset0. Minorcoveragegap explicitUNKNOWN-to-known adjacent test. Readonly5allowedfiles, no data/receipt/wallet/testexecution/edit/API/delegation. RequestedSolHigh; observedruntimeUNKNOWN.",
+  "integration_decision": "SOURCE_FINDINGS_ACCEPTED_WITH_PARENT_PINNED_OFFSET0_AND_FULL_ARTIFACT_PROOF",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "strict_native_binding": "BLOCKED_NATIVE_RECEIPT:NATIVE_RESPONSE_IDENTITY_MISMATCH",
+  "actual_host_completion_evidence": "agent MESSAGE/FINAL_ANSWER sender /root/state_evidence_review originalharness",
+  "no_redispatch": true,
+  "parent_disposition": "Beforeoutcomes root assertedoriginal SEAMhistoricaloffset0 andfixedDECLARATION0; verifiernow independentlyasserts both0. Genericnonzerooffset testnot runnerextension; no newsource/math change ordiagnosticreplay. AddedexplicitadjacentUNKNOWN-to-known assertion tosame5tests andPASS. All4,475,760saved classification/transition/provenance/summary invariants verified. Strictidentitygap remains, noSDKrepair."
+}

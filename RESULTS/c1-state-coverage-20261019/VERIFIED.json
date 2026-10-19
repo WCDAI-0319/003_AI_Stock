@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "panel_codes": 2040,
+  "panel_dates": 2194,
+  "panel_code_day_observations": 4475760,
+  "initial_observations": 2040,
+  "potential_intervals": 4473720,
+  "known_stock_observations": 3560984,
+  "pair_reason_counts": {
+    "INITIAL_NO_PREVIOUS": 2040,
+    "CALENDAR_GAP": 18360,
+    "UNKNOWN_BOTH": 900858,
+    "UNKNOWN_PREVIOUS": 8536,
+    "UNKNOWN_CURRENT": 6737,
+    "KNOWN_ADJACENT": 3539229
+  },
+  "strategy_simulations": 0,
+  "account_replays": 0,
+  "new_wallets": 0,
+  "new_2026_observations": 0,
+  "feature_rebuilds": 0,
+  "old_market_or_order_statistic_recomputations": 0,
+  "verification_classification_calls": 0,
+  "checks": [
+    "fixed source/cache/input/axes/calendar identities; originalhistorical seam offset0",
+    "independent savedpredicate classification/UNKNOWN/2UP no feature or account replay",
+    "all codes/day/0050/initial andstockday/oldmarket/ticket denominators separate",
+    "samecode originalcalendar adjacency withinitial/gap/UNKNOWN reasons no stitching",
+    "all saved coverage/joint/unknown/failure/annual/daily/code/transition tables reconcile",
+    "oldstatistics exact savedrows/hash reference only; no trading or featurebuild call innew code"
+  ],
+  "analysis_files": {
+    "RESULTS/c1-state-coverage-20261019/REPORT.md": "c2a6e432712d05be50f7fff5044a9a6946383fa689fd40af8d65fb81dace73ac",
+    "RESULTS/c1-state-coverage-20261019/REUSED_STATISTICS.json": "e75ffd924680ac3ce3aacc54d9fdd7e2237bfed739e1da2ba8f54d3d84de2db5",
+    "RESULTS/c1-state-coverage-20261019/annual_coverage.csv": "16d07c777206016d66d8ea95952b2cd0c5ee6312997db1ef260eed14e2a694fe",
+    "RESULTS/c1-state-coverage-20261019/calendar_gaps.csv": "48c627b7f94e392cfedcb6476bcf6b2666967031e614479cbd9436e56d3ba1c8",
+    "RESULTS/c1-state-coverage-20261019/code_coverage.csv": "c160afd98ffcb73ac327f115dd0314b9968f7d0750e918bd7a48628ec698f8ab",
+    "RESULTS/c1-state-coverage-20261019/daily_coverage.csv": "be821cd230ec5a58dee513e588549f1f0f87e55a833d772ccaf73d06e0f4a02a",
+    "RESULTS/c1-state-coverage-20261019/flag_failures.csv": "759be8995fdc5c6fa0be173afbe1952cd869019827c75e413fa9529429ef27e9",
+    "RESULTS/c1-state-coverage-20261019/joint_coverage.csv": "f7dbaee57dcb73bfb084511a0c8f859904edacc4949233d242daf916f1d849b3",
+    "RESULTS/c1-state-coverage-20261019/stock_coverage.csv": "33bbeb913bc50bf16af854f1b2726f81a581d2fa5dadb6898bef96705a41bb48",
+    "RESULTS/c1-state-coverage-20261019/transition_coverage.csv": "681942dfff302f5762227e63b02912b2ae89dafc1171c682f00552041b220539",
+    "RESULTS/c1-state-coverage-20261019/transition_matrix.csv": "eeb84d8c4fb97114af080e56965e97b92fdfc0b6aa5380b133a1500d2810c8bf",
+    "RESULTS/c1-state-coverage-20261019/unknown_reasons.csv": "bfccd218dde0ca84f7ed5c672dcc27f0f6fec838b48e8462f7e58508e29908d2",
+    "tools/state_coverage_research.py": "e4b0b6dbe33b190bd35d509ff5a0cc1334f842ee439127ce6b2c639699931260",
+    "tests/test_state_coverage.py": "64f8265d1233496c9afb7ac2d99b5ff37c8922158f1871506a44df1ed309cca4"
+  },
+  "observed_runtime_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

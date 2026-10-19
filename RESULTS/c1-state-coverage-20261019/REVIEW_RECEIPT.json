@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-state-coverage-20261019",
+  "subtask_id": "coverage-source-review",
+  "packet_sha256": "deebb575b772ed39cd13cc25b9f095bfb11438af37d331fd27fe5293c4d30dd9",
+  "native_tool": "collaboration.followup_task",
+  "agent_id": "/root/state_evidence_review",
+  "native_call_sha256": "a5aae47aecb820319d4d0efd4840a171140113a25b7780f0ca1bc6f356a95a2c",
+  "native_response": {},
+  "status": "completed",
+  "native_work_started": true,
+  "report": "No material classification/transition error for fixed historicaloffset0. Originalclassify/market_allowed called directly; prior j=t-1+offset, strictprecedingdate, unchanged thresholds/UNKNOWN/2UP. DenseT*N/allcodes/0050/initial retained, no candidate/holding/return/eligible selection. Samecolumn transitions only originalcalendaradjacent, gap/UNKNOWN reasons no stitching. Existingcache inputs verified, no strategy/controller/planner/account orfeaturebuild calls. Runner observe(dates,dates,offset) supportsfixedoffset0only; generic observe supportsnonzero andfailsclosed forrunnerpositiveoffset. Parent mustpinactualoriginalhistoricaloffset0. Minorcoveragegap explicitUNKNOWN-to-known adjacent test. Readonly5allowedfiles, no data/receipt/wallet/testexecution/edit/API/delegation. RequestedSolHigh; observedruntimeUNKNOWN.",
+  "runtime_observation": {
+    "model": "UNKNOWN",
+    "effort": "UNKNOWN"
+  }
+}

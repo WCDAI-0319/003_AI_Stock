@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "tested_base_sha": "7f12a67a27eb1b203b1ae4d3e7e38feee78b83e8",
+  "environment": {
+    "os": "Windows-11-10.0.26220-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONPYCACHEPREFIX": "DATA/local/pycache"
+  },
+  "commands": [
+    {
+      "command": "python tools/run_tests.py",
+      "exit_code": 0,
+      "result": "195tests82.827sPASS beforefinalsame5test assertion; unchanged190reused",
+      "log": "DATA/local/outputs/c1-state-coverage-20261019/tests.log",
+      "log_sha256": "353d2f2f1ea60e08d84fb367121ce0685a0d217c54762b78bbfd2424e5efa37d"
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_state_coverage.py -v",
+      "exit_code": 0,
+      "result": "final5tests0.338sPASS; expectedinitialmissingmoduleRED; boundaries/UNKNOWN/prioroffset/future/gaps/adjacentUNKNOWN-to-known",
+      "log": "DATA/local/outputs/c1-state-coverage-20261019/targeted_final.log",
+      "log_sha256": "db0780651e5ed49db20fbee4fcec6aafd9d2163634b2126f38e2a58bccc46732"
+    },
+    {
+      "command": "python tools/verify_package.py",
+      "exit_code": 0,
+      "result": "726sources/17unchangedcalculationfiles/4profilesPASS no simulation"
+    },
+    {
+      "command": "python tools/state_coverage_research.py verify",
+      "exit_code": 0,
+      "verified_sha256": "496ce6a20827657cec6b978a0322375b5ac74fced8815171de4b7884866ecdb2",
+      "observations": 4475760,
+      "log": "DATA/local/outputs/c1-state-coverage-20261019/verify.log",
+      "log_sha256": "d92bbd55bd5ade254fd7302292373b26d8f06b1934b721947bbef0c215155866",
+      "prior_verifier_error": "np.r_ empty string parsedas directive",
+      "repair": "Verifier-only explicitstringconcatenate, no array/classification/feature rerun"
+    },
+    {
+      "command": "scoped links/source/analysis hashes andacceptedINPUT",
+      "exit_code": 0,
+      "link_occurrences": 133
+    }
+  ],
+  "source_files": {
+    "CODE/run_state_coverage.py": "af6f4f8d233b7d1ac91ad424846dd7d2785aa7cddc286918fafd1deea03a9352",
+    "CODE/state_coverage_20261019/coverage_panel.py": "bc8fe2b2c53622b54542d4c52be0699c37c64b5f8267330992990a625d35003b",
+    "CODE/state_coverage_20261019/study_coverage.py": "4327822f97f148945d1e65bded2d35af866dc1a74261ada9f3856bc3987f6807",
+    "tools/state_coverage_research.py": "e4b0b6dbe33b190bd35d509ff5a0cc1334f842ee439127ce6b2c639699931260",
+    "tests/test_state_coverage.py": "64f8265d1233496c9afb7ac2d99b5ff37c8922158f1871506a44df1ed309cca4"
+  },
+  "new_diagnostic_artifacts": 1,
+  "panel_observations": 4475760,
+  "strategy_simulations": 0,
+  "account_replays": 0,
+  "new_wallets": 0,
+  "new_forward_observations": 0,
+  "feature_rebuilds": 0,
+  "old_market_or_ticket_statistic_recomputations": 0,
+  "cloud_ci": "PENDING_EXACT_SOURCE_SHA",
+  "observed_runtime_tokens_cost_cache": "UNKNOWN",
+  "jev_calls": 0
+}

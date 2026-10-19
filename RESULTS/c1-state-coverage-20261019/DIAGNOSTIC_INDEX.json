@@ -1,0 +1,33 @@
+{
+  "id": "eddca1298c0f2270997db292",
+  "identity": {
+    "task": "c1-state-coverage-20261019",
+    "declaration_sha256": "0fb8a97e9f4ccc634a8b0a1f9d0fa2cb26fc45a0ac3c425e63195286735a6f14",
+    "sources": {
+      "CODE/state_coverage_20261019/study_coverage.py": "4327822f97f148945d1e65bded2d35af866dc1a74261ada9f3856bc3987f6807",
+      "CODE/state_coverage_20261019/coverage_panel.py": "bc8fe2b2c53622b54542d4c52be0699c37c64b5f8267330992990a625d35003b",
+      "CODE/run_state_coverage.py": "af6f4f8d233b7d1ac91ad424846dd7d2785aa7cddc286918fafd1deea03a9352",
+      "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+      "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+    },
+    "input_identity": {
+      "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "feature_cache_sha256": "3ffda7e058b537d4478694c048e8d41adc82a852a4d192ac0f8884043e177f43"
+  },
+  "folder": "DATA/local/outputs/c1-state-coverage-20261019/eddca1298c0f2270997db292",
+  "observations": 4475760,
+  "panel_dates": 2194,
+  "panel_codes": 2040,
+  "strategy_simulations": 0,
+  "account_replays": 0,
+  "new_wallets": 0,
+  "new_2026_observations": 0,
+  "files": {
+    "classifications.npz": "89e50dfc5cff5cdb181bfc44a7a3f18e4d6f5820025ec8620c45fda13a6f11cd",
+    "SCHEMA.json": "aa207db2e14cc81e837a3135c38f3b92cebd477917bf720bfcbafc7fde21fb17",
+    "transitions.npz": "5d37d18b9732e5de05504a6a63a8ab918a619dafbafa56540dd2af844de10d06"
+  }
+}

@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| 原面板股票×日覆蓋/轉移（c1-state-coverage-20261019） | 2040×2194＝4,475,760；已知3,560,984/UNKNOWN914,776，僅面板診斷，9日曆間隔含只交割日；零帳戶/模擬/2026，整體狀態Roadmap未完成 | [報告](c1-state-coverage-20261019/REPORT.md)、[TASK](c1-state-coverage-20261019/TASK.md) |
 | C1 H2已知恢復買價1.00（c1-h2-20261019） | 三F0對照皆退步；131.055710／141.215690／136.247534倍、各8/9，保留F0；COMPLETE/stopped、source4b351d8 CI39230552620 PASS；3新歷史/4原引用、無新2026/Champion | [報告](c1-h2-20261019/REPORT.md)、[TASK](c1-h2-20261019/TASK.md) |
 | C1第三次缺席確認（c1-xlocal-c3-20261019） | 新3帳戶均較原X2複利差；150.954293／159.537667／157.196803倍，9/9、9/9、8/9；原X2保留；COMPLETE/stopped、source28333cb CI39222577696 PASS；無新2026/Champion | [報告](c1-xlocal-c3-20261019/REPORT.md)、[TASK](c1-xlocal-c3-20261019/TASK.md) |
 | C1固定25bps/OHLC成本敏感度 | 5新完整/2舊compact25/7原35；X25最高267.02倍，三F0/X均9/9；COMPLETE/停止，180tests/package/獨立核對含compact限制/sourceb2a2725 CI39146279752 PASS；無新2026 | [報告](c1-cost25-20261019/REPORT.md)、[TASK](c1-cost25-20261019/TASK.md) |

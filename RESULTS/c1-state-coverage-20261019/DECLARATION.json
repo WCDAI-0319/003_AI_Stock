@@ -1,0 +1,118 @@
+{
+  "task": "c1-state-coverage-20261019",
+  "sources": {
+    "CODE/state_coverage_20261019/study_coverage.py": "4327822f97f148945d1e65bded2d35af866dc1a74261ada9f3856bc3987f6807",
+    "CODE/state_coverage_20261019/coverage_panel.py": "bc8fe2b2c53622b54542d4c52be0699c37c64b5f8267330992990a625d35003b",
+    "CODE/run_state_coverage.py": "af6f4f8d233b7d1ac91ad424846dd7d2785aa7cddc286918fafd1deea03a9352",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+  },
+  "original_classifier_blob": "6ff8a41c7f1871c036dedd6e6fb8da7f26cbf8f1",
+  "source_manifest_sha256": "6ffdd9c1ebf169a6204d4c67e33b34f2d6a3764c214832af9f3e65b13f03201f",
+  "input_identity": {
+    "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+    "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+  },
+  "feature_cache": {
+    "identity_path": "DATA/local/outputs/c1-p2-annual-alpha-20261015/features/89019f108ebb94b6d126b7f3/IDENTITY.json",
+    "identity_sha256": "7ed9e62d99c29d394a82583e003ddacc5976d5edf8d7cf178a12e3da44667053",
+    "identity": {
+      "fingerprint": {
+        "inputs": {
+          "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+          "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+          "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+        },
+        "alpha_sha": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+      },
+      "sha256": "3ffda7e058b537d4478694c048e8d41adc82a852a4d192ac0f8884043e177f43"
+    },
+    "no_rebuild": true,
+    "selected_fields": [
+      "index",
+      "ma20",
+      "ma60",
+      "r20",
+      "coverage20",
+      "coverage60"
+    ]
+  },
+  "calendar": {
+    "path": "DATA/calendars/historical.json",
+    "sha256": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+  },
+  "panel_dates": 2194,
+  "panel_codes": 2040,
+  "first_date": "2017-01-03",
+  "last_date": "2025-12-31",
+  "dates_array_sha256": "e46021de5336c633926adaf8ea1bcd058a0e77d00135b23d3713166bc9a03794",
+  "codes_array_sha256": "67917d1b55837c899ea8302e35bce852f041c648a5e0ee69fe7f9f8d27930a43",
+  "offset": 0,
+  "preopen_signal": "j=t-1+offset",
+  "observation_indices": "ALL t=0..2193, including first no-prior-price row; old strategy decisions startt1",
+  "denominator": 4475760,
+  "universe": "original2040panelcodes, not fullmarket or tradeability-certified; no candidate/holdings/order/outcome selection",
+  "proxy": {
+    "code": "0050",
+    "market_role": "fixed market proxy",
+    "included_stock_day_denominator": true,
+    "other_panel_member_security_types": "NOT_CERTIFIED_NO_EXTERNAL_UNIVERSE"
+  },
+  "transition": "same originalcode; immediately previous saved observation only if calendarposition delta1; INITIAL/GAP/UNKNOWN states separate; no stitching or new regime",
+  "reused_artifacts": [
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/state_diagnostics.csv",
+      "sha256": "792c897c03e044924eb8c885a55295a454d03f80e3d11d01cef23c315339b16b"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/scene_matrix.csv",
+      "sha256": "5cd71d5648023012eeff8b1ee5c98e048c98ce1f42114f7303bfe5b20603d2e2"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/segment_returns.csv",
+      "sha256": "ad9ccefe294f1291e378ed680e3e7f15ccfeaa37aba98aa3ff4b96fb577cd01b"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/prefix_selection.csv",
+      "sha256": "6e8098fd5ac86cd5f9077446fd4ce118acc0a5931b2b66fe8a1f7c371ec07445"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/kpi_comparison.csv",
+      "sha256": "bfef066eaa36fef2c0704d5ef45d71e3dc2ee148115b2b3584999bfb7e87f875"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/annual_comparison.csv",
+      "sha256": "966df34e18c2d25236167144914016fc2e7eb1a69856c19fd2474b7b401d2c49"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/SEAM_VERIFICATION.json",
+      "sha256": "4d2dea5f8af5678b3229f6171fab5758b0f8cb261f230512706f11ed46163f2b"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/DECLARATION.json",
+      "sha256": "74c3f7fbf5855195098116105f1b766b1cb23a7c6b754fcc68ec8b3a29ef7e3b"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/VERIFIED.json",
+      "sha256": "44d24a70890887f791d311d0fd4410f5af23452484c0e231cc588476b64a81c5"
+    },
+    {
+      "path": "RESULTS/state-entry-exit-research-20261017/REPORT.md",
+      "sha256": "388063547134a6fcbe4d4ec4767f2bceb159a9446d1fcbc7f49536a75bcc2144"
+    }
+  ],
+  "original_market_statistics": "REUSED saved2193 observations, never recomputed as new result",
+  "original_submitted_ticket_statistics": "REUSED saved3462 rows, no candidate multiplier",
+  "dedup": {
+    "exact_dense_artifacts_found": [],
+    "old_portfolio_state_npz_not_equivalent": true
+  },
+  "strategy_simulations": 0,
+  "account_replays": 0,
+  "new_wallets": 0,
+  "new_2026_observations": 0,
+  "new_classifiers": 0,
+  "champion_changed": false,
+  "raw_data_published": false
+}
