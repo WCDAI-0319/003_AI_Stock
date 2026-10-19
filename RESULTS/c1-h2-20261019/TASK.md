@@ -1,8 +1,8 @@
 # c1-h2-20261019
 
-status: RUNNING
-writer_stopped: false
-completion_sha: NONE
+status: COMPLETE
+writer_stopped: true
+completion_sha: 4b351d819f39847de9b52af1ead6adb9f621b545
 accepted_input_blob_sha: 61b1614fe3bc006852ba9b6b6d3b61b2c21a5bdf
 accepted_publication_state_blob_sha: 9eb00730229ee068d4913ad334ee2208e4275b3e
 accepted_publication_commit: 3cbee062fc213d0a0e1a0b4588446b9b130a258c
@@ -37,7 +37,7 @@ Only fixedH2: originalRISK_probe/risk_quota6/risk_quota6_original F0, original k
 | fixed identity/H2scene/dedup | root source/receipt/embeddedF0index; existing readonly source reviewer if independentlyready | exact3F0 andoriginalstage/priority semantics | L3requestedSolHigh, observedUNKNOWN; reuseoriginaldiagnostics/source | PASS: fixedF0/diagnostic/source identity; helper sourcefindings adopted |
 | declaration/test/code | root newH2CODE/tools/tests/RESULTS only | fixedH2 only allrecoveryBUY beforequote; synthetic stage/UNKNOWN/parking/quantity tests | singlewriter/calculator; independentreview canparallel no datareader | PASS: fixedH2 seam;5synthetic cases including allcoverage nits |
 | max3 historical/new savedwallet proof | root sharedhistoricalexternalfeatures once | fullledgers/cash/NAV/price/15tickets/T+2/KPI andH2funnel | originalCOMPLETE/2026notreplayed; originalKPI copied | PASS:3new/6582days/50795prices/28399restore-demand events/43scalars |
-| report/sourceCI/closure | root sameTASK/STATE/navigation | exactsourceCI thenconsistentCOMPLETE/stopped | no workflow/runner/billing/reruns/Jev/governance; metadataonlyclosure | LOCAL_PASS; exactsourceCI pending |
+| report/sourceCI/closure | root sameTASK/STATE/navigation | exactsourceCI thenconsistentCOMPLETE/stopped | no workflow/runner/billing/reruns/Jev/governance; metadataonlyclosure | PASS: exactsourceCI39230552620; stoppedafterclosure |
 
 Strict helperidentity oldgap andWorkboardunsynced remainseparate, no falsePASS. Runtime/model/effort/token/cache/costUNKNOWN. Nativecapability evidence fromcurrentharness, actualfollowup onlyifappropriate sameacceptedpacket; no blindresend orSDKrepair. Reportfailure/equivalence/nontrigger honestly andstopwithinmax3.
 
@@ -58,3 +58,81 @@ New3 historicalH2 completeonce: RISK_probe131.055710180x/risk_quota6 141.2156896
 ## Local delivery validation
 
 New3wallet proof PASS:6,582daybooks/50,795OHLCprice-orders/35,698fills/28,399positive-demand events/1,207selectedH2rawparents and3x43 independentmetrics. Originalprobe restore independentlyderivedfrompriorfeatures andeveryevent/ticketmatched; no strategyreplay. All3new8/9 andlowercompound; originalF0 risk_quota6 151.591241x remainshighestthismatrix. All4oldKPI copied/no recompute; no2026/H1/X/fee/path/Champion change.190tests79.747s passed beforefinalsame5test extensions; final5tests0.041s PASS including actualmark-sizing fundedshrink; unchanged185tests reused, exactsourceCIwillrunfinal190. Package726/17/4PASS. Report clarifiedactualquantity_reference=mark ratherthanlimit: rawdemandunchanged, higherreservation mayreducefundedshares; no newcalculation. Verifieradapterindentrootcause fixed/structuralassert, allnewledgers untouched. Fullreport/funnel/oldfilledpairs/stock/cash/reentry saved; sourceCI pending. SourceAgentacceptancePENDING andwriterwillstopafterclosure.
+
+## Exact-source CI / stop
+
+Completion sourceSHA 4b351d819f39847de9b52af1ead6adb9f621b545; normalpush [Actions39230552620](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39230552620) completedsuccess onexactSHA/attempt1, final190tests/package stepssuccess. No workflow/requiredchecks/runner/billingchange orrerun; quotaUNKNOWN. Initialacceptancee63c045 distinct. ClosureonlySTATE/CURRENT_STATUS/ROADMAP/RESEARCH_INDEX/thisTASK, ignoredbyexistingpaths policy; referencesourceCI, no separateclosurePASSclaim. AllVERIFIED/LOCAL_VALIDATION sourceandanalysis hashesmatch; acceptedINPUTunchanged. Writerstopped, sourceAgentacceptancePENDING andparentobservesnativereturnseparately. No nextresearch.
+
+```json
+{
+  "source_sha": "4b351d819f39847de9b52af1ead6adb9f621b545",
+  "runs": [
+    {
+      "id": 39230552620,
+      "head_sha": "4b351d819f39847de9b52af1ead6adb9f621b545",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39230552620",
+      "event": "push",
+      "run_attempt": 1,
+      "jobs": [
+        {
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install -r requirements.txt",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python tools/run_tests.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python tools/verify_package.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quota": "UNKNOWN",
+  "no_workflow_or_runner_changes": true,
+  "no_rerun": true
+}
+```

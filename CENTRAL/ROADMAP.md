@@ -1,6 +1,6 @@
 # C1 完整專案 Roadmap
 
-c1-h2-20261019 本機驗證完成、等待source CI；H2三套131.055710／141.215690／136.247534倍、各8/9，均低於各自原F0，保留原版。3新歷史/4原KPI引用；190tests＋最終5受影響案例/package/6582日帳/50795價格/28399恢復需求觀察PASS。無新2026/Champion變更。[報告](../RESULTS/c1-h2-20261019/REPORT.md)、[TASK](../RESULTS/c1-h2-20261019/TASK.md)。
+c1-h2-20261019 COMPLETE／原Writer停止；source4b351d8 exact-SHA CI39230552620 PASS，190tests＋最終5案例/package及6,582日帳/50,795逐單/28,399恢復需求觀察PASS。H2三套131.055710／141.215690／136.247534倍、各8/9，均低於各自F0，保留原F0；3新歷史/4原KPI精確引用、未重跑診斷。無新2026/Champion變更，原Agent待驗收。[報告](../RESULTS/c1-h2-20261019/REPORT.md)、[TASK](../RESULTS/c1-h2-20261019/TASK.md)。
 
 c1-xlocal-c3-20261019 COMPLETE／原Writer停止；source28333cb exact-SHA CI39222577696 PASS、185tests/package及6,582日帳/49,889逐單/212,728counter觀察PASS。新X_local_3為150.954293／159.537667／157.196803倍，勝年9/9、9/9、8/9；均低於各自原X_local_2，保留risk_quota6原X2 168.739595倍/9勝。3新歷史/7原KPI精確引用，原KPI不重算；無新2026/Champion變更，原Agent待驗收。[報告](../RESULTS/c1-xlocal-c3-20261019/REPORT.md)、[TASK](../RESULTS/c1-xlocal-c3-20261019/TASK.md)。
 
