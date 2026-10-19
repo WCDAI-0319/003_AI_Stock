@@ -1,6 +1,6 @@
 # 目前主線
 
-c1-xlocal-c3-20261019 本機驗證完成、等待source CI；三個X_local_3為150.954293／159.537667／157.196803倍，勝年9/9、9/9、8/9，均較各自X_local_2複利差。保留原risk_quota6 X_local_2 168.739595倍/9勝；3新歷史帳戶/7原KPI引用、185tests/package/6582日帳/49889逐單/212728counter觀察PASS。無新2026/Champion變更。[報告](../RESULTS/c1-xlocal-c3-20261019/REPORT.md)、[TASK](../RESULTS/c1-xlocal-c3-20261019/TASK.md)。
+c1-xlocal-c3-20261019 COMPLETE／原Writer停止；source28333cb exact-SHA CI39222577696 PASS、185tests/package及6,582日帳/49,889逐單/212,728counter觀察PASS。新X_local_3為150.954293／159.537667／157.196803倍，勝年9/9、9/9、8/9；均低於各自原X_local_2，保留risk_quota6原X2 168.739595倍/9勝。3新歷史/7原KPI精確引用，原KPI不重算；無新2026/Champion變更，原Agent待驗收。[報告](../RESULTS/c1-xlocal-c3-20261019/REPORT.md)、[TASK](../RESULTS/c1-xlocal-c3-20261019/TASK.md)。
 
 c1-cost25-20261019 COMPLETE／原Writer停止；sourceb2a2725 exact-SHA CI39146279752 PASS，180tests/package及10,970日帳/67,473逐單價格/14身份核對PASS（兩compact僅37日帳標量、六歸因欄引用）；原Agent待驗收。5新完整25bps/OHLC、2舊compact F0與7原35精確復用。三X_local為259.948911／264.808963／267.024632倍，最高original；25bps三F0/X均9/9，X增益為複利。無新2026/Champion變更；compact逐單缺口保留。[報告](../RESULTS/c1-cost25-20261019/REPORT.md)、[TASK](../RESULTS/c1-cost25-20261019/TASK.md)。
 

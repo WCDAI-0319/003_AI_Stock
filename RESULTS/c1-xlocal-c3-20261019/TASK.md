@@ -1,8 +1,8 @@
 # c1-xlocal-c3-20261019
 
-status: RUNNING
-writer_stopped: false
-completion_sha: NONE
+status: COMPLETE
+writer_stopped: true
+completion_sha: 28333cbbaafa69ff644ae8755be4528cf1143c7e
 accepted_input_blob_sha: e5255f701eb9a2a5ac577f6fa2fdca493ad05c32
 accepted_publication_state_blob_sha: 4c421fb9d80eb1a596a5f67eafcb91842313cccb
 accepted_publication_commit: 1088e04a30eb1bea3bde8e852dc659ae2e0c1de1
@@ -34,7 +34,7 @@ Read fixed GitHub1088e04/INPUT/STATE via existing readonlyREST; independently ve
 | Identity/counter proof | root fixedINPUT embeddedindices/current sources/7receipts; existingreadonly helper independent sourceproof | exact35/OHLC parents, originalplan-observation counter/reset semantics; currentdedup | L3 requestedSolHigh, actualmodel/effort/token/cache/costUNKNOWN | PASS: fixedidentity/counter/helper source adopted |
 | Fixed declaration then max3 | root newCODE/tools/tests/RESULTS andDATA/local calculator | safety-permitted absentcounts1/2defer,>=3originalexit; allothermath unchanged | one calculator/features sharedonce, oldF0/fullX/0050/25/pathCOMPLETE reused | PASS: only3new, shared historicalfeatures once |
 | Independent newaccount/KPI/eventproof | root savedresults/syntheticexamples | counts/unknown/hardrisk/ETF/reset/unfilled acrossdates, T+2/price/15tickets; fullKPI | no strategyresimulation inverifier, oldKPI evidence reused not recomputed | PASS: independent wallet/price/counter/43scalars |
-| Publication/CI/naturalstop | root sameTASK/STATE/navigation | exactsourceSHA CI then COMPLETE/stopped, sourceAgent pending | no skip/workflow/runner/billing/reruns; no Workboardwiring | LOCAL_PASS; exactsourceCI pending |
+| Publication/CI/naturalstop | root sameTASK/STATE/navigation | exactsourceSHA CI then COMPLETE/stopped, sourceAgent pending | no skip/workflow/runner/billing/reruns; no Workboardwiring | PASS: exactsource CI39222577696; stoppedafterclosure |
 
 Task c3 means C1 absence count3, NOT asset-allocationC3. Only35bps/OHLC/2017-2025 continuous/1m/Preopen/15actualtickets,3originalprobe candidates. Allow extra deferral atcounts1and2 only within unchangedS/M/I/risk/UNKNOWN/ETF protections;third/later originalexit资格, notguaranteed fill. Originalupdate absent=np.where(removed,absent+1,0), removed=(qty>1e-10)&(target<=1e-10); peroriginalplan call. No reset fromgatefail/UNKNOWN/unfilledSELL/calendar/year/count3alone; nonremoved resets perNumPy comparisonsemantics. No newexitprices/counterreset/state/weights/recovery/parking/funding/ticket/PIT/targets. No salecredit ifunfilled. Do not rerunoldCOMPLETE/25/path or add2026/raw/parametersearch. Ruleversion/receipt/hash fixedbefore newresults; exactexisting match reused. OriginalcomparisonKPI/source proofs reused, onlynewresults independently reconciled. Champion/FREEZE unchanged; FORWARDunseenWAITING, LIVE/C2/C3DEFERRED. Workboard actualnativeentryonly; absententry recordnot-synced/minimumexistingoperatorfollowup, no website/SDK/model/permission/oldqueued/Gateway changes or unsolicitedexternalsends. Finishthisboundedstudythenstop, no nexttask.
 
@@ -57,3 +57,81 @@ Three new accounts completed once; no replays. X_local_3 multiple150.954293/159.
 ## Local delivery verification
 
 Report saved: originalX2 wins all9/9 and newX3 9/9,9/9,8/9; neworiginal2025 36.8384% vs0050 36.8507%, strict lossretained. All3 lowercompound; risk_quota6 originalX2 168.739595x retained. Fewerorders/slightlyhigherexposure do notimprove netwealth. No new2026/25/path/Champion changes. New3 only43scalar proofs/6582dayaccounts/49889firstpriceorders/34730fills/212728counterevents/1640deferrals PASS. Original7cachedKPI unchanged/notrecomputed; 185synthetictests90.454s and package726/17/4 PASS. Verifier reportadapters corrected only columnname and absent legacyF0scenario; strategy/ledger unchanged. Finalnewreport contains annual/risk/cash/reentry/stockconcentration andcounter/nontrigger denominators. Necessary checklogs/hash/environment inLOCAL_VALIDATION; nativehelperstrictidentitygap andWorkboardunsynced disclosed. Sourcecommit/push/exactCI pending; originalAgentacceptancePENDING.
+
+## Exact-source CI and stop
+
+SourcecompletionSHA: 28333cbbaafa69ff644ae8755be4528cf1143c7e; GitHubActions [39222577696](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39222577696) completed success on exactlythatSHA, attempt1, normalpush; cloudtests/package stepssuccess. No workflow/requiredcheck/runner/billingchange orrerun; quotaUNKNOWN. Initialacceptance fba26f8 remainsdistinct. OnlySTATE/CURRENT_STATUS/ROADMAP/RESEARCH_INDEX/thisTASK changedafterCI; closurepathsignored byexistingworkflow, reference sourceCI ratherthanclaimclosurePASS. AllVERIFIED analysis andLOCAL_VALIDATION sourcehashesstillmatch. Inputblob unchanged. Originalwriterstopped; sourceAgentacceptancePENDING, parentmustobserve nativereturnseparately. No nextresearch.
+
+```json
+{
+  "source_sha": "28333cbbaafa69ff644ae8755be4528cf1143c7e",
+  "runs": [
+    {
+      "id": 39222577696,
+      "head_sha": "28333cbbaafa69ff644ae8755be4528cf1143c7e",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39222577696",
+      "event": "push",
+      "run_attempt": 1,
+      "jobs": [
+        {
+          "name": "verify",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install -r requirements.txt",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python tools/run_tests.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python tools/verify_package.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quota": "UNKNOWN",
+  "no_workflow_or_runner_changes": true,
+  "no_rerun": true
+}
+```
