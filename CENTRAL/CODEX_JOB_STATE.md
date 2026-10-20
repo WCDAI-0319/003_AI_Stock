@@ -1,31 +1,23 @@
-# CODEX_JOB_STATE — 面板股票×日覆蓋／轉移
+# CODEX_JOB_STATE — 治理修整已發布、未受理
 
-draft_id: STATE-COVERAGE-R1
-draft_revision: 1
-review_status: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
+task_id: governance-simplification-20261020
+status: PUBLISHED_NOT_ADMITTED
 publication_status: PUBLISHED_NOT_ADMITTED
-status: COMPLETE
-task_id: c1-state-coverage-20261019
+native_codex_started: false
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
-base_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
-dispatch_base_main: cc5ea03a3b56918b0880a23e0be1829f03cba11e
-review_base_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
-decision_source_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
-runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-native_codex_started: true
-executor: 原C_AIStock_1；唯一正式Writer／共享資料處理者
+input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
+base_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
+publication_base_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
+decision_source_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
+executor: 原C_AIStock_1；唯一正式Writer
+codex_session: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
-project_decision_actor: claw_aistock
-source_channel_id: C0C866E6LJF
-source_thread_ts: 1792297404.966239
-source_agent_decision_runtime_seq: 1244
-source_agent_decision_at: 2026-10-19T09:43:41.010Z
-source_agent_final_draft_approval: FINAL_ADOPTED_NO_PENDING_AMENDMENTS
-source_agent_final_adoption_runtime_seq: 1261
-source_agent_final_adoption_at: 2026-10-19T09:52:09.221Z
-task_path: RESULTS/c1-state-coverage-20261019/TASK.md
-report_path: RESULTS/c1-state-coverage-20261019/REPORT.md
+source_thread_id: 01a156fe-0477-7df3-a08e-7d8486dacfd5
+publication_reference: project-publication:de36c5d094f29668fbcf8d2b466497468fa2a5e3cb23ba36be586a4443eae441
+source_document_sha256: 7bcc36025bcfc34ba4915a298388085824821543c96e1901e5ef5ff7a44030ae
+source_document_bytes: 26692
+task_path: RESULTS/governance-simplification-20261020/TASK.md
+report_path: RESULTS/governance-simplification-20261020/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -33,77 +25,35 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-
-accepted_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
-accepted_publication_state_blob_sha: 1a7dfd04a8504c21dd53534eacdccbde49a0d544
-accepted_publication_commit: 802c2480cee03cf944c7fcdca3c96889f22044c2
-accepted_at: 2026-10-19T20:17:31+08:00
-acceptance_commit: 7f12a67a27eb1b203b1ae4d3e7e38feee78b83e8
+accepted_input_blob_sha: null
+accepted_publication_state_blob_sha: null
+accepted_publication_commit: null
+accepted_at: null
+acceptance_commit: null
 request_id: null
-native_receipt_turn_id: 01a15417-d88f-7ae3-b92a-5fd9cba3ea10
-completion_sha: a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a
-writer_stopped: true
-research_status: COMPLETE_PANEL_COVERAGE_TRANSITIONS_ONLY
-local_validation: PASS_195_SUITE_FINAL5_PACKAGE_4475760_SAVED_OBSERVATIONS
-cloud_ci: PASS_EXACT_SOURCE_SHA_39252961036
-workboard_sync: CODEX_NATIVE_NO_ENTRY_HOST_MIRROR_UNKNOWN
-new_historical_wallet_limit: 0
-new_2026_wallet_limit: 0
-strategy_simulation_limit: 0
-predecessor_task_id: c1-h2-20261019
+native_receipt_turn_id: null
+completion_sha: null
+writer_stopped: null
+research_status: NOT_STARTED
+local_validation: NOT_RUN
+cloud_ci: NOT_RUN
+workboard_sync: NOT_PERFORMED
+predecessor_task_id: c1-state-coverage-20261019
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true
-predecessor_completion_sha: 4b351d819f39847de9b52af1ead6adb9f621b545
-predecessor_closure_sha: cc5ea03a3b56918b0880a23e0be1829f03cba11e
-predecessor_native_turn_id: 01a1536f-7672-7df2-9a4a-e829b78ea051
-predecessor_source_agent_acceptance: ACCEPTED_LIMITED_RESEARCH_DELIVERY_REPRICING_BRANCH_CLOSED
-predecessor_acceptance_runtime_seq: 1227
-predecessor_accepted_at: 2026-10-19T09:37:11.824Z
-predecessor_acceptance_source: CENTRAL/CODEX_INPUT.md#source
-predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39230552620
-source_identity_and_coverage_index: CENTRAL/CODEX_INPUT.md#source-index
+predecessor_completion_sha: a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a
+predecessor_closure_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
+predecessor_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
+predecessor_state_blob_sha: bf3ae7a812f7ddc985e5d0ff9ffd30f0bf24bbe5
+predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39252961036
+predecessor_source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
+before_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
+before_state_blob_sha: bf3ae7a812f7ddc985e5d0ff9ffd30f0bf24bbe5
 
-## 核稿身份
+## 發布事實與停止邊界
 
-本檔為原Agent已於seq1261採用revision1後正式發布的初始STATE，尚未native受理或執行。原Agentseq1244的既定方向不變；前案採納據seq1227，不代簽本任務驗收。
+僅兩個控制檔發布；原工作文件全文及適用修正保留在INPUT，未實作、未研究、未回測，未建立TASK或RUNNING。新任務接受／request／turn欄位保持null；發布不等於受理、執行或驗收，原Writer本次完成發布即停止。
 
-補原面板股票×日覆蓋與轉移，不稱全市場；原分類、PIT／offset與UNKNOWN不變，舊市場／委託統計直接引用，零新帳戶／策略模擬／2026。不重開H2調價或X分支。
+發布前核對指定HEAD／main／乾淨worktree、原前案COMPLETE／停止與相符completion SHA、原唯一Writer及Git鎖；沒有新增鎖／分支／Writer／worktree或Codex工作。未更動模型、全域設定或Gateway，未派工或續跑已完成任務。
 
-核定後發布者仍須新鮮核HEAD／兩blob／前案停止與Writer／同task去重，再條件發布及完整讀回；發布才填base與input_blob，真受理者才填accepted/request/turn及TASK／RUNNING。草稿快照不替代當時核對，UNKNOWN不換ID或盲重送。Workboard原生入口與宿主mirror回執分層記，未核不報同步。
-
-## 實際發布身份
-
-before_input_blob_sha: 61b1614fe3bc006852ba9b6b6d3b61b2c21a5bdf
-before_state_blob_sha: 6efa02802f351a0d1564eb36761778498988bda0
-final_adoption_source: CENTRAL/CODEX_INPUT.md#final-adoption
-
-本次只發布兩個控制檔，沒有TASK／RUNNING；accepted／request／turn等欄位仍null，native_codex_started=false、research_status=NOT_STARTED。核稿時序為歷史，不代表當前仍待核定。原Agent讀回後重新核原Writer及同TASK去重，才沿既有合法once/native流程派一次；本發布者不代派，UNKNOWN查原request，不盲重送。
-
-## Original Codex actual checkpoint
-
-Publicationnarrativeaboveishistory; acceptedfields/thischeckpointactual. Originalwriteracceptedandpushed7f12a67 beforedatawork. Single4,475,760code-day coverage/transitions producedfromexistinghistoriccache, independentlyverified;195suite/final5/packagePASS. No featurebuild/account/simulation/replay/2026. Originalstats/Champion/FREEZE unchanged. Ninecalendarintervals containonlydocumentedsettlement-onlydays, reportnotmissingmarketdata. RUNNINGonlyfor exactsourceCI/closure; sourceAgentacceptancePENDING. Codexnativeworkboardnoentry, hostmirrorUNKNOWN, stricthelpergap preserved.
-
-source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
-source_ci_sha: a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a
-source_ci_run_id: 39252961036
-source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39252961036
-source_ci_conclusion: success
-source_ci_attempt: 1
-closure_ci: NOT_RUN_METADATA_PATHS_IGNORED_REFER_SOURCE_CI
-strict_helper_native_binding: BLOCKED_NATIVE_RECEIPT_NATIVE_RESPONSE_IDENTITY_MISMATCH
-helper_source_findings: ADOPTED_WITH_PINNED_OFFSET0_AND_SAVED_ARTIFACT_PROOF
-panel_code_day_observations: 4475760
-known_observations: 3560984
-unknown_observations: 914776
-new_wallets: 0
-strategy_simulations: 0
-account_replays: 0
-feature_rebuilds: 0
-new_2026_observations: 0
-old_market_or_ticket_statistic_recomputations: 0
-observed_runtime_token_cost_cache: UNKNOWN
-jev_calls: 0
-
-## Completed bounded delivery
-
-OriginalWriter stoppedafterthisclosure. TASK/STATE completionSHA matchesexactsource above;195suite/final5/package/all4,475,760savedobservations PASS; exactsourcecloudtests/packagePASS. Only5existingmetadatafilesafterCI, no closureCIPASSclaim. Panelcoverage/transitionincrementcomplete, NOT fullmarket/fullStateRoadmap/accuracyorprofitcertification. Originalclassification/featurecache/oldstats/Champion/FREEZE unchanged; account/sim/replay/featurebuild/2026all0. Nineoldcalendar intervals allsettlement-only, noquote-lossclaim/newgate. Codexnativeworkboardnoentry/notsynced, hostmirrorreceipt unavailable/UNKNOWN; stricthelperidentitygap preserved. OriginalAgentacceptancePENDING, parentmustobserve nativereturnafterfinalresponse. No nextstudy orrewiring.
+前案source_agent_acceptance按舊STATE原值保留，未代簽驗收；前案TASK／REPORT／研究成果及父提交保存完整歷史。上述前案CI不當作本任務CI。本任務所有實作／測試／自然真增量驗收仍未執行。Codex原生入口及宿主mirror回執現況沒有在本次發布重新認證。
