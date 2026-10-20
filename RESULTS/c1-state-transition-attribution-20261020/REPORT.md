@@ -153,4 +153,6 @@ ENTRY配對中位約10%的代理上行只涵蓋實際後來成交且仍在同一
 
 [VERIFIED](VERIFIED.json)已核523,935事件、17,094循環、九帳戶、原分類／PIT／窗口／價格比值、分母、去重、費用與summary；12新增合成案例／package與本次精確source CI另列[TASK](TASK.md)。原204未受影響測試沿前案PASS，不為新leaf模組本地重跑；現行CI仍正常跑全套，不關閉／改workflow。observed runtime／root/helper tokens及成本UNKNOWN，Jev0；Gateway／Workboard／治理修整未操作。2026既有已曝光分類不變，本輪新增／載入0。
 
-本次source CI及終態待成果提交後核；完成後原Writer停止，由原Agent／總管判斷下一增量，不自動啟動。
+限定歸因已完成，原Writer停止。成果source：`1aaa6e9abd6ba552f400607018c0b44b3102ac18`；[完整差異](https://github.com/WCDAI-0319/003_AI_Stock/compare/b57575e912418fbeaca1317bc2a30baacc3a58e3...1aaa6e9abd6ba552f400607018c0b44b3102ac18)。[CI39449711710](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39449711710)對精確source completed/success，實際job log確認216 tests／168.076秒及package PASS；本機12新增測試、保存產物／補充表／111連結亦PASS。最後純敘事closure引用source CI，未另跑CI，不稱closure自身PASS。LOCAL_VALIDATION.ci=PENDING保留source提交前快照，當前終態以同TASK／STATE為準。
+
+原Agent／總管可據本報告決定下一個已授權增量；本次不自動發布或啟動。沒有足夠支持的新規則建議、沒有策略收益宣稱；資料追蹤UNKNOWN與描述性代理限制均保留。

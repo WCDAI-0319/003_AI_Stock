@@ -1,9 +1,9 @@
 # C1 狀態切換後退出／再進場時序歸因
 
 task_id: c1-state-transition-attribution-20261020
-status: RUNNING
-writer_stopped: false
-completion_sha: null
+status: COMPLETE
+writer_stopped: true
+completion_sha: 1aaa6e9abd6ba552f400607018c0b44b3102ac18
 executor: 原C_AIStock_1；唯一正式Writer
 codex_session: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 accepted_input_blob_sha: bb66dee9e3c5e942239877486a44890b22c81aaf
@@ -70,3 +70,96 @@ mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
 唯一L3 helper /root/transition_method_review真實FINAL_ANSWER已整合，REVIEW_RECEIPT有packet／call／Agent／事件關聯及主Agent採納；兩P2由root補合成RED→GREEN／保存產物窄修，沒有固定第二審批或重做data。主／helper effective model/effort、tokens/cache／成本UNKNOWN；Jev0，Gateway／Workboard未操作。下一步僅必要新source驗證、成果commit/push／exact-SHA CI及敘事closure，完成即停。
 
 最終導航／報告／TASK共111相對連結及完整允許範圍核對PASS。新source代碼／結果與原INPUT身份固定；SOURCE CI待提交後核。
+
+## 終態／停止
+
+完成UTC：2026-10-20T15:42:18.113526+00:00。成果source 1aaa6e9abd6ba552f400607018c0b44b3102ac18已push／核遠端；[exact-source CI39449711710](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39449711710) completed/success，實際job118720958111 log確認216 tests／168.076s及package PASS。接受b57575e與成果版分開，INPUT bb66dee9固定不改。CI用既有repo Git登入只讀GET，key只在程序記憶體、不記錄／提交／更權限；無CI重送／workflow修改。
+
+12新增合成本機PASS、原204不本地重跑；雲端完整216正常驗證。523935事件／17094循環／九帳戶保存產物及code-axis/PIT/window/價格proxy/分母/fee/summary、補充context／concentration及111連結PASS。LOCAL_VALIDATION的CI=PENDING是source提交前快照，本節／STATE為其後精確source結果，未混稱closure自身CI。
+
+本次歸因範圍COMPLETE，原Writer實質工作停止；只同步本次5文件敘事closure。沒有新策略建議、winner／收益、下一研究、Writer／fork、鎖／ACK／preflight、Gateway／Workboard／權限或模型政策變更。root/helper observed runtime／tokens/cache／成本UNKNOWN。仍缺F0及部分逐股完整確認trace，缺口明列而不補跑；價格代理不當實際成交P&L／可追回alpha。
+
+```json
+{
+  "ci": {
+    "id": 39449711710,
+    "head_sha": "1aaa6e9abd6ba552f400607018c0b44b3102ac18",
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39449711710",
+    "created_at": "2026-10-20T15:34:45Z",
+    "updated_at": "2026-10-20T15:39:01Z",
+    "jobs": [
+      {
+        "id": 118720958111,
+        "name": "verify",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run python -m pip install -r requirements.txt",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run python tools/run_tests.py",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run python tools/verify_package.py",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ]
+  },
+  "actual_log_evidence": {
+    "run_id": 39449711710,
+    "job_id": 118720958111,
+    "source_sha": "1aaa6e9abd6ba552f400607018c0b44b3102ac18",
+    "log_sha256": "b097fcf9ea1e035c745998e1ee99bc519a6c6fb9c2e1647b69a66e2f7a82e8db",
+    "test_runs": [
+      {
+        "tests": 216,
+        "seconds": 168.076
+      }
+    ],
+    "package_pass": [
+      " 726 copied source identities,17 unchanged calculation files,4 frozen profiles,22 full research wallets,2 benchmarks,6 compact sensitivities; originals_checked=False; no simulation"
+    ]
+  }
+}
+```

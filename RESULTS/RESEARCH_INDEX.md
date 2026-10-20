@@ -4,7 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
-| C1狀態切換退出／恢復時序歸因 | 本機歸因完成／source CI待核；523935事件／17094循環／九原帳戶，描述性時差不證明可追回alpha；無新規則／2026／回測 | [報告](c1-state-transition-attribution-20261020/REPORT.md)、[TASK](c1-state-transition-attribution-20261020/TASK.md) |
+| C1狀態切換退出／恢復時序歸因 | COMPLETE／原Writer停止；source1aaa6e9／CI39449711710 PASS、216tests/package；523935事件／17094循環／九原帳戶，僅描述性歸因；無新規則／2026／回測 | [報告](c1-state-transition-attribution-20261020/REPORT.md)、[TASK](c1-state-transition-attribution-20261020/TASK.md) |
 | 治理去重／真實followup回收（governance-simplification-20261020） | COMPLETE／原Writer停止；source0270ee5／CI39404287434 PASS；204tests/package/139連結與真實兩事件回收；研究／新API0，usage UNKNOWN | [報告](governance-simplification-20261020/REPORT.md)、[TASK](governance-simplification-20261020/TASK.md) |
 | 原面板股票×日覆蓋/轉移（c1-state-coverage-20261019） | 2040×2194＝4,475,760；已知3,560,984/UNKNOWN914,776，僅面板診斷，9日曆間隔含只交割日；COMPLETE/stopped、sourcea62cd2d CI39252961036 PASS；零帳戶/模擬/2026，整體狀態Roadmap未完成 | [報告](c1-state-coverage-20261019/REPORT.md)、[TASK](c1-state-coverage-20261019/TASK.md) |
 | C1 H2已知恢復買價1.00（c1-h2-20261019） | 三F0對照皆退步；131.055710／141.215690／136.247534倍、各8/9，保留F0；COMPLETE/stopped、source4b351d8 CI39230552620 PASS；3新歷史/4原引用、無新2026/Champion | [報告](c1-h2-20261019/REPORT.md)、[TASK](c1-h2-20261019/TASK.md) |

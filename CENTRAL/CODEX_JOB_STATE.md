@@ -1,7 +1,7 @@
-# CODEX_JOB_STATE — C1 時序歸因已受理／時序歸因
+# CODEX_JOB_STATE — C1 時序歸因完成
 
 task_id: c1-state-transition-attribution-20261020
-status: RUNNING
+status: COMPLETE
 publication_status: ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
@@ -34,13 +34,13 @@ accepted_at: 2026-10-20T15:00:26.026501+00:00
 acceptance_commit: b57575e912418fbeaca1317bc2a30baacc3a58e3
 request_id: null
 native_receipt_turn_id: 01a159d2-30fd-75b3-a382-3099cccac73a
-completion_sha: null
-writer_stopped: false
-writer_status: ACTIVE
-research_status: ATTRIBUTION_ONLY
+completion_sha: 1aaa6e9abd6ba552f400607018c0b44b3102ac18
+writer_stopped: true
+writer_status: STOPPED
+research_status: ATTRIBUTION_COMPLETE
 publication_only: false
 local_validation: PASS_12_NEW_SYNTHETIC_PACKAGE_SAVED_EVENTS
-cloud_ci: PENDING_EXACT_SOURCE_SHA
+cloud_ci: PASS_EXACT_SOURCE_SHA_39449711710
 workboard_sync: NOT_PERFORMED
 predecessor_task_id: governance-simplification-20261020
 predecessor_status: COMPLETE
@@ -57,6 +57,14 @@ before_state_blob_sha: c968f96a5484875b0d162ee7abe4493d59c64a65
 
 ## 目前接受回執
 
-原Writer已在上述真實turn接受同task，INPUT固定；發布當時未受理敘事留accepted_publication_commit，不覆蓋現在RUNNING／ADMITTED。只新增機制歸因，無新策略回測／2026；執行詳原TASK。request_id沒有宿主值保持null，不捏造或代簽。
+原Writer已在上述真實turn接受同task，INPUT固定；發布當時未受理敘事留accepted_publication_commit，不覆蓋現在COMPLETE／ADMITTED；native_codex_started保留真啟動事實，writer_stopped=true表示本次實質工作停止。只新增機制歸因，無新策略回測／2026；執行詳原TASK。request_id沒有宿主值保持null，不捏造或代簽。
 
-歸因已保存523935事件／17094循環、九原帳戶，12新增測試／package／保存產物核對PASS；source CI尚待成果提交後核。主層522439、跨帳戶完整unique鍵62196，不能當獨立樣本；目前只支持描述性時差，沒有足夠支持的新規則建議。strategy/account replay/feature build/new2026/Jev API均0，INPUT固定不改。
+歸因已保存523935事件／17094循環、九原帳戶，12新增測試／package／保存產物核對PASS；source1aaa6e9及CI39449711710已核completed/success，216 tests／168.076秒與package PASS。主層522439、跨帳戶完整unique鍵62196，不能當獨立樣本；目前只支持描述性時差，沒有足夠支持的新規則建議。strategy/account replay/feature build/new2026/Jev API均0，INPUT固定不改。
+
+## 限定歸因完成
+
+成果source 1aaa6e9abd6ba552f400607018c0b44b3102ac18已push並核遠端；exact-source CI39449711710 completed/success，verify所有步驟成功，實際job logs確認216 tests/168.076s及package PASS。12新增本機合成、523935事件／17094循環保存驗證、補充分母／集中度及111連結PASS。
+
+INPUT bb66dee9e3c5e942239877486a44890b22c81aaf保持；本TASK與STATE completion_sha一致。只支持描述性時差，不足以支持可追回alpha／普遍加快確認，無新單規則建議；原策略／Champion／FREEZE及原研究負結果保留。new wallet/simulation/account replay/feature build/new2026/Jev API皆0，Gateway／Workboard／治理修整未操作。root/helper observed runtime／tokens／成本UNKNOWN；外部驗收／通知未代簽。
+
+本任務原Writer交付後停止，不從COMPLETE推導下一增量授權；最後純敘事closure只引用source CI，不聲稱closure自身另跑CI。完整結果／方法／UNKNOWN與原Agent／總管後續判斷入口見同TASK／REPORT。
