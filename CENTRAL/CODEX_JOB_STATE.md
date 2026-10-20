@@ -1,9 +1,9 @@
-# CODEX_JOB_STATE — 治理修整已發布、未受理
+# CODEX_JOB_STATE — 治理修整已受理
 
 task_id: governance-simplification-20261020
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
 base_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
@@ -25,15 +25,15 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-accepted_input_blob_sha: null
-accepted_publication_state_blob_sha: null
-accepted_publication_commit: null
-accepted_at: null
+accepted_input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
+accepted_publication_state_blob_sha: c6fb1817e7a7d4d6704c2403c007e84eaf1c0eb0
+accepted_publication_commit: 1c5117630cc46f4753b0e4386d0b2ada9ad12df1
+accepted_at: 2026-10-20T09:44:03.936248+00:00
 acceptance_commit: null
 request_id: null
-native_receipt_turn_id: null
+native_receipt_turn_id: 01a158b0-eec1-7012-a996-5957a8d2899f
 completion_sha: null
-writer_stopped: null
+writer_stopped: false
 research_status: NOT_STARTED
 local_validation: NOT_RUN
 cloud_ci: NOT_RUN
@@ -50,10 +50,6 @@ predecessor_source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
 before_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
 before_state_blob_sha: bf3ae7a812f7ddc985e5d0ff9ffd30f0bf24bbe5
 
-## 發布事實與停止邊界
+## 目前接受回執
 
-僅兩個控制檔發布；原工作文件全文及適用修正保留在INPUT，未實作、未研究、未回測，未建立TASK或RUNNING。新任務接受／request／turn欄位保持null；發布不等於受理、執行或驗收，原Writer本次完成發布即停止。
-
-發布前核對指定HEAD／main／乾淨worktree、原前案COMPLETE／停止與相符completion SHA、原唯一Writer及Git鎖；沒有新增鎖／分支／Writer／worktree或Codex工作。未更動模型、全域設定或Gateway，未派工或續跑已完成任務。
-
-前案source_agent_acceptance按舊STATE原值保留，未代簽驗收；前案TASK／REPORT／研究成果及父提交保存完整歷史。上述前案CI不當作本任務CI。本任務所有實作／測試／自然真增量驗收仍未執行。Codex原生入口及宿主mirror回執現況沒有在本次發布重新認證。
+原Writer在上列真實native turn接受本task；已發布INPUT固定不改。原發布僅兩檔、未啟動的事實是當時快照，見accepted_publication_commit；現在依同task TASK及本STATE的RUNNING／ADMITTED解讀。新授權六項與原樣transcript記於TASK，外部服務／Workboard／研究排除。accepted欄位固定原發布身份，request_id未有宿主值維持null，不捏造。acceptance_commit由本次提交確定，沿Git parent查證，不自指SHA。
