@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "new_regression_tests": 9,
+  "red_phase": "9 tests: 6 failures/7 errors including subtests before fix",
+  "targeted_tests": 74,
+  "full_synthetic_tests": 204,
+  "full_seconds": 79.974,
+  "package": "PASS: 726 source identities,17 calculation files,4 frozen profiles; no simulation",
+  "consistency": {
+    "document_consistency": "PASS",
+    "relative_links_checked": 139,
+    "protected_input_blob": "4630a0bfee2f243b16e36d5158f4292a9239bb3f",
+    "runtime_and_skill_policies_unchanged": true,
+    "workflow_unchanged": true,
+    "prior_research_unchanged": true,
+    "live_spawn_and_followup_verified": true
+  },
+  "logs": {
+    "red.log": {
+      "sha256": "59b10f87838fc7e88d1d5ad110928e93225b1d1d716a812eebcddf944103fa61",
+      "bytes": 15466
+    },
+    "green.log": {
+      "sha256": "8145715cfc8bda881d86c9d004cfbc7724b0acaf4090f397bc8c4ed03556a3a7",
+      "bytes": 1735
+    },
+    "affected.log": {
+      "sha256": "d8f3916df89eccbb32cd4100f35f580d69b01d01b20ec9768f1f6dde270914f8",
+      "bytes": 11988
+    },
+    "full.log": {
+      "sha256": "12dfa1845d0fd489fcfed008dc24154379714bc1e57331c843cd2529c2638198",
+      "bytes": 30614
+    },
+    "package.log": {
+      "sha256": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f",
+      "bytes": 195
+    }
+  },
+  "unchanged_checks_reused": "Original research/accounting/API receipts; no backtest or live API rerun",
+  "review": "Root separate scope-and-diff review; literal L1 inventory integrated, no fixed second approval",
+  "ci": "PENDING_EXACT_SOURCE_SHA",
+  "root_usage": "UNKNOWN",
+  "helper_usage": "UNKNOWN",
+  "measured_cost_saving": "UNKNOWN"
+}

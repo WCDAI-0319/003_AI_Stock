@@ -90,8 +90,8 @@ python tools/dispatch.py --kind validate --work-class L4 --deep --reason '一般
 python tools/dispatch.py --kind research --work-class L3 --jev
 ```
 
-同批已定義工作一次明示L級，kind只選Skills；AI_RUNTIME_LEVELS為唯一映射，派工保存同TASK runtime_plan／digest與解析快照，原接受快照續作、新映射的新工作重解。準備派工另附--main-work-class與--main-reason，主建議／子target／實際觀測分開；治理priority與語意影響另填。預設只列選路，不建立任務或啟動 Agent。Codex 可為尚無 TASK 的新工作加 --task-id、--objective、--deliverable、--agent、--write-scope 準備記錄；已發布 task_id 直接沿用，接續不重送。GPT在前案交付停止後才條件發布下一任務，已發布INPUT固定；Codex先推送接受身分／RUNNING再實質工作。Planner子任務packet需主Agent接原生工具並核回傳，詳派工規範；準備／宿主啟動／實際模型分開。沒有 Job 授權、gpt-dispatch、鎖／ACK 流程。
+這些命令只準備選路／同TASK packet，實際原生派出與回收由主Agent完成。既有主Agent設定不隨子任務改變；模型／effort以AI_RUNTIME_LEVELS為唯一來源。發布／接受／OR外派／完成事件／Jev條件見[派工規範](CENTRAL/DISPATCH_CONTRACT.md)，操作清單見[Planner](SKILLS/execution-planner/SKILL.md)。本檔只提供入口，不另維護第二套流程或模型階梯。
 
-Jev 優先使用 TYPESAFE_API_KEY／JEV_API_KEY 程序環境；未提供時，僅在真正需要 Jev 呼叫時讀取被 Git 忽略的 DATA/local/jev.json 所指定既有 .env。設定只存 credentials_file 路徑，可參考 [jev.example.json](DATA/jev.example.json)，不能放 key 值。key 只留當次 Adapter 私有記憶體，不改全域環境；普通 dispatch 不讀憑證檔，CI 無本機設定仍正常 fallback。
+Jev本機路徑設定範例見[jev.example.json](DATA/jev.example.json)；憑證及輸出邊界由[WORKSPACE_POLICY](CENTRAL/WORKSPACE_POLICY.md)管理，單一合法選項直接略過。正常route不為展示API載入key。
 
-本機自動載入驗證見當前 TASK；桌面 App／OS 重啟與其他服務帳戶的存取權限另列實測範圍。介面遵循 [TypeSafe 官方 API](https://docs.typesafe.ai/api)，不輸出金鑰或整段研究資料。
+既有API／loader實測見[原JEV_LIVE](RESULTS/c1-integrate-preopen-jev-20261016/JEV_LIVE.json)及其TASK；桌面App／OS重啟與其他服務帳戶未認證。介面遵循 [TypeSafe 官方 API](https://docs.typesafe.ai/api)，不輸出金鑰或整段研究資料。

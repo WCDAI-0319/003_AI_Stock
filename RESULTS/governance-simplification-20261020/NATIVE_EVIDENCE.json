@@ -1,0 +1,100 @@
+{
+  "task_id": "governance-simplification-20261020",
+  "native_evidence_type": "ACTUAL_CURRENT_HARNESS",
+  "baseline_followup_error": "NATIVE_RESPONSE_EVIDENCE_REQUIRED",
+  "completion_event_refs_are": "caller transcript references, not invented host event IDs",
+  "observed_root_model": "UNKNOWN",
+  "observed_root_effort": "UNKNOWN",
+  "root_tokens": "UNKNOWN",
+  "helper_tokens": "UNKNOWN",
+  "jev_api_calls": 0,
+  "research_runs": 0,
+  "spawn": {
+    "task_id": "governance-simplification-20261020",
+    "subtask_id": "governance-reference-inventory",
+    "packet_sha256": "9fe042af291cd819b0caebf3f90e853f514bed99d801ac8e80c16e73acddd7d0",
+    "native_call_sha256": "f5090e00f74455f5cd2238ffb81446adffeef9b1556c9cc90db2a9ac09afa41e",
+    "native_tool": "collaboration.spawn_agent",
+    "agent_id": "/root/governance_reference_inventory",
+    "requested_configuration": {
+      "profile": "LUNA_HIGH",
+      "model": "gpt-6-luna",
+      "reasoning": "high"
+    },
+    "host_schema_evidence_ref": "turn:01a158b0-eec1-7012-a996-5957a8d2899f/current tools collaboration.spawn_agent",
+    "host_schema_digest": "59902268613dda83f8c697250d9f758c0fe106e4bdb940cfe0473a7664daf245",
+    "native_response": {
+      "task_name": "/root/governance_reference_inventory"
+    },
+    "response_evidence_ref": "turn:01a158b0-eec1-7012-a996-5957a8d2899f/collaboration.spawn_agent/governance_reference_inventory",
+    "completion_event": {
+      "type": "FINAL_ANSWER",
+      "sender": "/root/governance_reference_inventory",
+      "payload": "Inventory sent to `/root`. The authorized governance files contain duplicated summaries of dispatch acceptance, native routing, runtime configuration, and recovery rules. The only `Jarvis` references are in `CENTRAL/WORKSPACE_POLICY.md:42-47`; they describe procedure, not current availability. Prior-task acceptance wording remains historical or UNKNOWN where no later outcome appears.\n\nNative runtime evidence remains UNKNOWN: the packet lists `native_agent_id=null`, `observed_runtime=null`, and `runtime_configuration_certification=UNKNOWN`. No files were changed and no tests or API calls were made."
+    },
+    "completion_evidence_ref": "turn:01a158b0-eec1-7012-a996-5957a8d2899f/collaboration/governance_reference_inventory/FINAL_ANSWER/episode-1",
+    "result": {
+      "task_id": "governance-simplification-20261020",
+      "subtask_id": "governance-reference-inventory",
+      "native_admitted": true,
+      "agent_id": "/root/governance_reference_inventory",
+      "native_tool": "collaboration.spawn_agent",
+      "native_work_started": true,
+      "completed": true,
+      "completion_verified": true,
+      "completion_event_sha256": "00ce273028d4d76d09416eda6151763a32aac6ba774ff6f64a58f2503f3697ef",
+      "evidence_mode": "CALL_BOUND",
+      "observed_model": "UNKNOWN",
+      "observed_effort": "UNKNOWN",
+      "report": "Inventory sent to `/root`. The authorized governance files contain duplicated summaries of dispatch acceptance, native routing, runtime configuration, and recovery rules. The only `Jarvis` references are in `CENTRAL/WORKSPACE_POLICY.md:42-47`; they describe procedure, not current availability. Prior-task acceptance wording remains historical or UNKNOWN where no later outcome appears.\n\nNative runtime evidence remains UNKNOWN: the packet lists `native_agent_id=null`, `observed_runtime=null`, and `runtime_configuration_certification=UNKNOWN`. No files were changed and no tests or API calls were made.",
+      "integration_decision": "ACCEPTED_LITERAL_INVENTORY_ONLY",
+      "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+    },
+    "raw_evidence_location": "same TASK ignored DATA/local directory; original unmodified packet/call/receipt",
+    "raw_packet_canonical_hash_verified": true,
+    "raw_call_canonical_hash_verified": true
+  },
+  "followup": {
+    "task_id": "governance-simplification-20261020",
+    "subtask_id": "workspace-reference-inventory",
+    "packet_sha256": "4fa15098d2586c8bdd4037c654a0fb0402a4eb81d7c325dbdad9f76e3e3e5895",
+    "native_call_sha256": "057f706bb5193eb48d700de7d5641d5aba0921174a81938e3ee466ebe186493d",
+    "native_tool": "collaboration.followup_task",
+    "agent_id": "/root/governance_reference_inventory",
+    "requested_configuration": {
+      "profile": "LUNA_HIGH",
+      "model": "gpt-6-luna",
+      "reasoning": "high"
+    },
+    "host_schema_evidence_ref": "turn:01a158b0-eec1-7012-a996-5957a8d2899f/current tools collaboration.followup_task",
+    "host_schema_digest": "93ccfedbe989d8ad1b68b3ff5f89708a931b54354d405fa4890a35924b61dbd5",
+    "native_response": null,
+    "response_evidence_ref": "turn:01a158b0-eec1-7012-a996-5957a8d2899f/collaboration.followup_task/governance_reference_inventory/empty-result",
+    "completion_event": {
+      "type": "FINAL_ANSWER",
+      "sender": "/root/governance_reference_inventory",
+      "payload": "Literal comparison sent to `/root` with five exact paragraph overlaps and a distinction between workspace write/Git/retention policy and dispatch mechanics. Runtime configuration and host admission remain UNKNOWN. No files were changed."
+    },
+    "completion_evidence_ref": "turn:01a158b0-eec1-7012-a996-5957a8d2899f/collaboration/governance_reference_inventory/FINAL_ANSWER/episode-2",
+    "result": {
+      "task_id": "governance-simplification-20261020",
+      "subtask_id": "workspace-reference-inventory",
+      "native_admitted": true,
+      "agent_id": "/root/governance_reference_inventory",
+      "native_tool": "collaboration.followup_task",
+      "native_work_started": true,
+      "completed": true,
+      "completion_verified": true,
+      "completion_event_sha256": "a8c3328ebff09a5fc07314d150dcf3cdb089a2ce751b4ff5469a994119625f64",
+      "evidence_mode": "CALL_BOUND",
+      "observed_model": "UNKNOWN",
+      "observed_effort": "UNKNOWN",
+      "report": "Literal comparison sent to `/root` with five exact paragraph overlaps and a distinction between workspace write/Git/retention policy and dispatch mechanics. Runtime configuration and host admission remain UNKNOWN. No files were changed.",
+      "integration_decision": "ACCEPTED_LITERAL_INVENTORY_ONLY",
+      "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+    },
+    "raw_evidence_location": "same TASK ignored DATA/local directory; original unmodified packet/call/receipt",
+    "raw_packet_canonical_hash_verified": true,
+    "raw_call_canonical_hash_verified": true
+  }
+}

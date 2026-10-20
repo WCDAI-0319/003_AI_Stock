@@ -29,14 +29,14 @@ accepted_input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
 accepted_publication_state_blob_sha: c6fb1817e7a7d4d6704c2403c007e84eaf1c0eb0
 accepted_publication_commit: 1c5117630cc46f4753b0e4386d0b2ada9ad12df1
 accepted_at: 2026-10-20T09:44:03.936248+00:00
-acceptance_commit: null
+acceptance_commit: 82c24908371163a77598b98e4dd1c88963d2f6ed
 request_id: null
 native_receipt_turn_id: 01a158b0-eec1-7012-a996-5957a8d2899f
 completion_sha: null
 writer_stopped: false
 research_status: NOT_STARTED
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
+local_validation: PASS_204_SYNTHETIC_PACKAGE_139_LINKS
+cloud_ci: PENDING_EXACT_SOURCE_SHA
 workboard_sync: NOT_PERFORMED
 predecessor_task_id: c1-state-coverage-20261019
 predecessor_status: COMPLETE
@@ -52,4 +52,4 @@ before_state_blob_sha: bf3ae7a812f7ddc985e5d0ff9ffd30f0bf24bbe5
 
 ## 目前接受回執
 
-原Writer在上列真實native turn接受本task；已發布INPUT固定不改。原發布僅兩檔、未啟動的事實是當時快照，見accepted_publication_commit；現在依同task TASK及本STATE的RUNNING／ADMITTED解讀。新授權六項與原樣transcript記於TASK，外部服務／Workboard／研究排除。accepted欄位固定原發布身份，request_id未有宿主值維持null，不捏造。acceptance_commit由本次提交確定，沿Git parent查證，不自指SHA。
+原Writer在上列真實native turn接受本task；已發布INPUT固定不改。原發布僅兩檔、未啟動的事實是當時快照，見accepted_publication_commit；現在依同task TASK及本STATE的RUNNING／ADMITTED解讀。新授權六項與原樣transcript記於TASK，外部服務／Workboard／研究排除。accepted欄位固定原發布身份，request_id未有宿主值維持null，不捏造。acceptance_commit已核遠端，與原發布接受身份分開；完整執行與本機驗證見同TASK／REPORT。

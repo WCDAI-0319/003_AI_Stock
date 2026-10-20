@@ -1,10 +1,6 @@
 # C1 完整專案 Roadmap
 
-c1-state-coverage-20261019 COMPLETE／原Writer停止；sourcea62cd2d exact-SHA CI39252961036 PASS，195tests＋最終5案例/package/4,475,760保存觀察核對PASS。原2040代碼×2194盤前日，已知3,560,984/UNKNOWN914,776；只補原面板覆蓋/相鄰轉移，不稱全市場/整體狀態Roadmap完成。9原日曆間隔僅含只交割日，非行情缺漏。零新帳戶/模擬/重播/特徵重建/2026，舊統計與Champion不變，原Agent待驗收。[報告](../RESULTS/c1-state-coverage-20261019/REPORT.md)、[TASK](../RESULTS/c1-state-coverage-20261019/TASK.md)。
-
-c1-h2-20261019 COMPLETE／原Writer停止；source4b351d8 exact-SHA CI39230552620 PASS，190tests＋最終5案例/package及6,582日帳/50,795逐單/28,399恢復需求觀察PASS。H2三套131.055710／141.215690／136.247534倍、各8/9，均低於各自F0，保留原F0；3新歷史/4原KPI精確引用、未重跑診斷。無新2026/Champion變更，原Agent待驗收。[報告](../RESULTS/c1-h2-20261019/REPORT.md)、[TASK](../RESULTS/c1-h2-20261019/TASK.md)。
-
-c1-xlocal-c3-20261019 COMPLETE／原Writer停止；source28333cb exact-SHA CI39222577696 PASS、185tests/package及6,582日帳/49,889逐單/212,728counter觀察PASS。新X_local_3為150.954293／159.537667／157.196803倍，勝年9/9、9/9、8/9；均低於各自原X_local_2，保留risk_quota6原X2 168.739595倍/9勝。3新歷史/7原KPI精確引用，原KPI不重算；無新2026/Champion變更，原Agent待驗收。[報告](../RESULTS/c1-xlocal-c3-20261019/REPORT.md)、[TASK](../RESULTS/c1-xlocal-c3-20261019/TASK.md)。
+未來順序見本表；現在見[CURRENT_STATUS](CURRENT_STATUS.md)，逐輪成果／CI與原TASK見[歷史索引](../RESULTS/RESEARCH_INDEX.md)。本次治理不啟動研究。
 
 目標是依市場狀況優化整套策略：選股／風格、配置／資金、入場、持有／停利、認賠退出及再進場。上行市場擴大複利，下行市場減少損失並研究正報酬的可能；先以長倉／現金範圍驗證，熊市翻正是期望，不是已保證結果或新增的逐段硬門檻。
 
@@ -145,24 +141,8 @@ M／I／MI目前全為PLANNED，未預設低風險追價、高風險低接一定
 | C2最低回撤／C3平衡 | DEFERRED | 使用者恢復後各自比較同KPI／現金／曝險／修復與取捨，不由C1替代定案 |
 | Workboard同步 | 未啟動／DEFERRED | Project→原六Job→階段為包含；parent阻擋依賴另建正確映射，平台不是研究前置 |
 
-`COMPLETE`只表示原指定範圍交付，不表示所有問題解決；`PLANNED`未授權、`DEFERRED`擱置。本輪遵循[精簡派工](DISPATCH_CONTRACT.md)／[工作規則](WORKSPACE_POLICY.md)，唯一原Writer，不分派文書helper，不為展示呼叫Jev、不讀無關key。已完成計算按身份復用，共用輸入與帳戶一次處理；不向002寫入／push。Roadmap文件任務當時已完成；其後僅c1-buy-fill-wallet-20261016獲授權研究至本輪決策點。**完整帳戶對照交付後停止；後續條件化／新優化、FORWARD未見觀察、LIVE、C2／C3、看板均未啟動。**
+`COMPLETE`只表示原指定範圍交付；`PLANNED`表示尚未執行，是否授權依既有GO及當時固定INPUT判斷；`DEFERRED`為擱置。依10/18–19 GO可在主線內推進有價值增量，不逐輪重問，亦不從COMPLETE推導無限授權。原完成案不重跑；本次六項治理包不啟動下個研究、FORWARD未見觀察、LIVE、C2／C3或Workboard。工作流程只引用[DISPATCH_CONTRACT](DISPATCH_CONTRACT.md)。
 
-## 2026-10-18原主線增量：X_local（限定本輪）
+## 已完成增量的歷史入口
 
-決策actor為claw_aistock，來源INPUT e6aa5a5/blob6332cbec，承接C1既有3/4、有支持才6；原Writer只執行，不代寫原Agent驗收或下一輪決策。前案M/I/MI與X_global維持COMPLETE/原負例，沒有改成未做。
-
-本輪先核個股restore/blocked與未標於base flag的原core/240D長袖套硬guard；雙袖套安全且已知才允許X_local多1次盤前退出確認，原Controller/目標/入場/資金不變。最多3新歷史實際完成3，三套由8勝到9勝/159.875662、168.739595、164.861510倍；按歷史固定身份保留。必要分段/前綴/退出回補/成本與集中診斷採已保存帳戶，不新增交互或掃參；2026歷史封存後3次單年診斷約+37%，較F0差，未反選。細節[本報告](../RESULTS/c1-position-exit-confirmation-20261018/REPORT.md)、[TASK](../RESULTS/c1-position-exit-confirmation-20261018/TASK.md)。
-
-原native turn01a14d51-c1f2-7232-9248-b7fd85da5112，受理0507290已push；L3請求SolHigh/實測UNKNOWN，1位既有readonly helper回收，原harness空followup回傳使嚴格native_response.target關聯UNKNOWN，未偽造或另開Writer。7,140新日帳/23KPI獨立核對PASS，167tests/package PASS，source40a35b3 exact-SHA CI39099241827 PASS；本輪限定交付COMPLETE，原Writer停止，自然完成事件/原native turn及回執留同TASK；原Agent採納待其驗收、未冒充actor。Workboard原生同步未做/DEFERRED（本輪不改既有網站接線），不是平台已同步。FORWARD.2～.5等待真未見資料，LIVE/C2/C3及Champion不變；完成後Writer停止，原Agent再驗收及決定下一個既有主線增量，未預授權下一派送。
-
-## 2026-10-18增量：X_local額外M/I消融
-
-原INPUT固定3probe×without_M/without_I共6歷史帳戶全部完成，10個F0/X_global/完整X/0050按hash引用；沒有同時移除兩條件或新2026。三候選都保留完整X，最高168.739595倍/9勝，未支持拿掉任一額外門檻；第5只覆蓋此必要消融，不把整個交互/整合標完成。第6引用前案完整X分段/前綴原hash，新6帳戶只分析保存年度分段，無新成本/路徑/未見驗證。獨立13,164日帳/43metric scalars/16KPI身份、171tests/package PASS；source99767b9 exact-SHA CI39128709328 PASS，限定交付COMPLETE/原Writer停止。[報告](../RESULTS/c1-xlocal-state-ablation-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-state-ablation-20261018/TASK.md)。原Agent待驗收；Workboard原生同步DEFERRED/本輪不改接線，FORWARD.2～.5真未見資料仍WAITING，LIVE/C2/C3與Champion不變。
-
-## 2026-10-18增量：X_local成交路徑穩健性
-
-原INPUT固定三probe×F0/fullX各6個OLHC連續歷史帳戶已完成，原OHLC七份精確引用，0050實際2開盤整股/3盤後零股且無後續單可證兩path經濟等價、不另第七帳戶。Preopen仍有盤中零股啟動價差，故不假定路徑等價；逐單獨立價格/時序與帳務核對PASS(13,164日/101,498票/70,641成交)，43metric scalars/13身份。三fullX兩path均9/9、同path優於F0；OLHC最高167.229275倍，原OHLC168.739595倍，不挑path作策略。沒有新2026/掃參或擴矩陣。第6只覆蓋固定兩path，其餘穩健性未做不冒稱全完成。[報告](../RESULTS/c1-xlocal-path-robustness-20261018/REPORT.md)、[TASK](../RESULTS/c1-xlocal-path-robustness-20261018/TASK.md)。176tests/package與sourceef104cd exact-SHA CI39133489100 PASS，限定交付COMPLETE/原Writer停止；原Agent待驗收，Workboard目前無原生入口，未同步/minimumexistingoperator followup另留回執；不改網站接線。FORWARD真未見WAITING、LIVE/C2/C3及Champion不變。
-
-## 2026-10-19增量：固定25bps/OHLC成本敏感度
-
-僅25bps/OHLC/Preopen三F0/fullX＋0050矩陣，37指定receipt/hash及來源/輸入/策略路徑查核；2個已完成compact F0精確復用、不為補逐單重算。只新算3X/quota6F0/0050共5完整歷史帳戶，7份35bps直接引用。X25=259.95/264.81/267.02倍；25bps F0與X均9/9，X只提高複利、未增加勝年，部分MDD較差而未用來選優。成本排名改變，不能泛稱最佳策略267倍而忽略費率。獨立10,970日/67,473逐單價格及帳務/14KPI身份與180tests/package PASS；2compact缺orders/fills/holdings/逐股明細，6歸因標量只引用原receipt。第6僅覆蓋固定25bps、未增其他費率/path/年份/調參；35原資料身份不改。[報告](../RESULTS/c1-cost25-20261019/REPORT.md)、[TASK](../RESULTS/c1-cost25-20261019/TASK.md)。sourceb2a2725 exact-SHA CI39146279752 PASS，限定交付COMPLETE/原Writer停止，原Agent待驗收；Workboard無原生入口未同步/既有操作者補真回執，FORWARD真未見WAITING，2026本輪0、LIVE/C2/C3/Champion不變。
+10/18–19 X_local、消融、路徑、25bps、X_local_3、H2及固定面板覆蓋，各自REPORT／TASK／source CI由[單一索引](../RESULTS/RESEARCH_INDEX.md)導航；完整當時規劃敘事見[整理前Roadmap](https://github.com/WCDAI-0319/003_AI_Stock/blob/82c24908371163a77598b98e4dd1c88963d2f6ed/CENTRAL/ROADMAP.md)。原任務歷史與未驗／UNKNOWN不改寫，已完成限定分支不等於全階段完成。

@@ -460,8 +460,13 @@ def prepare_native_call(packet, host_schema):
     return dict(call, native_call_sha256=_digest(call))
 
 
-def integrate_subtask(packet, receipt, *, native_call=None):
-    """Correlate host evidence; parent still reviews findings before acceptance."""
+def integrate_subtask(packet, receipt, *, native_call=None, consumed_events=()):
+    """Correlate a call and its actual completion; parent owns review and event ledger.
+
+    consumed_events comes from this TASK's already-integrated event digests. No
+    global registry or host authentication is implied by caller-supplied evidence.
+    Unbound historical receipts remain readable, but are not verified completions.
+    """
     reject_credentials({'packet': packet, 'receipt': receipt})
     content = {key: value for key, value in packet.items() if key != 'packet_sha256'}
     digest = hashlib.sha256(json.dumps(content, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
@@ -474,6 +479,8 @@ def integrate_subtask(packet, receipt, *, native_call=None):
             or not isinstance(receipt.get('agent_id'), str) or not receipt['agent_id']):
         raise ValueError('NATIVE_EVIDENCE_REQUIRED')
     admitted = False
+    completion_verified = False
+    event_digest = None
     if native_call is not None:
         body = {k: v for k, v in native_call.items() if k != 'native_call_sha256'}
         if native_call.get('native_call_sha256') != _digest(body):
@@ -494,18 +501,40 @@ def integrate_subtask(packet, receipt, *, native_call=None):
         if (not packet.get('ready_to_dispatch') or not packet['route'].get('execution_allowed')
                 or native_call['native_tool'] != expected_tool or arguments != expected_args):
             raise ValueError('NATIVE_CALL_INTENT_MISMATCH')
-        response = receipt.get('native_response', {})
-        if not isinstance(response, dict) or response.get('error'):
+        response = receipt.get('native_response')
+        if response is not None and (not isinstance(response, dict) or response.get('error')):
             raise ValueError('NATIVE_RESPONSE_EVIDENCE_REQUIRED')
         if native_call['native_tool'].endswith('spawn_agent'):
+            if not response:
+                raise ValueError('NATIVE_RESPONSE_EVIDENCE_REQUIRED')
             if (native_call['arguments'].get('model') != expected['model']
                     or native_call['arguments'].get('reasoning_effort') != expected['reasoning']
                     or response.get('task_name') != receipt['agent_id']):
                 raise ValueError('NATIVE_RESPONSE_IDENTITY_MISMATCH')
-        elif (native_call['arguments'].get('target') != receipt['agent_id']
-              or response.get('target') != receipt['agent_id']):
-            raise ValueError('NATIVE_RESPONSE_IDENTITY_MISMATCH')
-        admitted = receipt.get('status') in ['accepted', 'running', 'completed']
+        else:
+            if (arguments['target'] != receipt['agent_id']
+                    or any(response.get(k) != receipt['agent_id'] for k in ['target', 'task_name']
+                           if response is not None and k in response)):
+                raise ValueError('NATIVE_RESPONSE_IDENTITY_MISMATCH')
+            # Some hosts return no body for followup. Preserve None; do not
+            # invent an echoed target/ACK. The later final event can prove work.
+            if not response and not receipt.get('response_evidence_ref'):
+                raise ValueError('NATIVE_RESPONSE_EVIDENCE_REQUIRED')
+        if receipt.get('status') == 'completed':
+            event = receipt.get('completion_event')
+            evidence_ref = receipt.get('completion_evidence_ref')
+            report = receipt.get('report')
+            if (not isinstance(event, dict) or event.get('type') != 'FINAL_ANSWER'
+                    or event.get('sender') != receipt['agent_id']
+                    or not isinstance(report, str) or not report.strip()
+                    or event.get('payload') != report
+                    or not isinstance(evidence_ref, str) or not evidence_ref.strip()):
+                raise ValueError('NATIVE_COMPLETION_EVIDENCE_REQUIRED')
+            event_digest = _digest(dict(event=event, evidence_ref=evidence_ref))
+            if event_digest in consumed_events:
+                raise ValueError('NATIVE_COMPLETION_DUPLICATE')
+            completion_verified = True
+        admitted = (bool(response) or completion_verified) and receipt.get('status') in ['accepted', 'running', 'completed']
     completed = receipt.get('status') == 'completed' and isinstance(receipt.get('report'), str) and bool(receipt['report'].strip())
     started = completed or receipt.get('native_work_started') is True or receipt.get('status') == 'running'
     runtime = receipt.get('runtime_observation', {})
@@ -516,6 +545,8 @@ def integrate_subtask(packet, receipt, *, native_call=None):
     return dict(task_id=packet['task_id'], subtask_id=packet['subtask_id'], native_admitted=admitted,
                 agent_id=receipt['agent_id'], native_tool=receipt['native_tool'],
                 native_work_started=started, completed=completed,
+                completion_verified=completion_verified, completion_event_sha256=event_digest,
+                evidence_mode='CALL_BOUND' if native_call is not None else 'LEGACY_UNBOUND',
                 observed_model=runtime.get('model', 'UNKNOWN') if witnessed else 'UNKNOWN',
                 observed_effort=runtime.get('effort', 'UNKNOWN') if witnessed else 'UNKNOWN',
                 report=receipt.get('report', ''), integration_decision='PENDING_PARENT_REVIEW',
@@ -609,6 +640,8 @@ def main():
     parser.add_argument('--subtask-spec', type=Path)
     parser.add_argument('--native-schema', type=Path, help='Actual original-harness tool schema; serialize only, never execute')
     parser.add_argument('--native-receipt', type=Path, help='Correlate the actual result of that exact serialized call')
+    parser.add_argument('--consumed-native-event', action='append', default=[],
+                        help='Already-integrated completion digest from this same TASK; repeat for each event')
     parser.add_argument('--runtime-plan', type=Path)
     parser.add_argument('--accepted-mapping-digest')
     args = parser.parse_args()
@@ -642,7 +675,8 @@ def main():
                 route['native_call'] = prepare_native_call(route['subtask'], schema)
                 if args.native_receipt:
                     receipt = json.loads(args.native_receipt.read_text(encoding='utf-8'))
-                    route['native_result'] = integrate_subtask(route['subtask'], receipt, native_call=route['native_call'])
+                    route['native_result'] = integrate_subtask(route['subtask'], receipt, native_call=route['native_call'],
+                                                              consumed_events=args.consumed_native_event)
         if args.task_id:
             if not args.deliverable or not args.agent:
                 raise ValueError('task preparation requires deliverable and agent')
