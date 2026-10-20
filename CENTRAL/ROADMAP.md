@@ -1,5 +1,7 @@
 # C1 完整專案 Roadmap
 
+本次[狀態時序歸因](../RESULTS/c1-state-transition-attribution-20261020/REPORT.md)只補保存事件去重與機制鏈，不做新策略／回測；未支持新規則，不把下表整階段標完成。當前交付狀態以[STATE](CODEX_JOB_STATE.md)為準。
+
 未來順序見本表；現在見[CURRENT_STATUS](CURRENT_STATUS.md)，逐輪成果／CI與原TASK見[歷史索引](../RESULTS/RESEARCH_INDEX.md)。本次治理不啟動研究。
 
 目標是依市場狀況優化整套策略：選股／風格、配置／資金、入場、持有／停利、認賠退出及再進場。上行市場擴大複利，下行市場減少損失並研究正報酬的可能；先以長倉／現金範圍驗證，熊市翻正是期望，不是已保證結果或新增的逐段硬門檻。

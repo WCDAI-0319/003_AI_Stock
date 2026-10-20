@@ -31,7 +31,7 @@ accepted_input_blob_sha: bb66dee9e3c5e942239877486a44890b22c81aaf
 accepted_publication_state_blob_sha: 3518a31bc33be0ad0a1ef0977555b126e0d477d9
 accepted_publication_commit: e949e73244895f62e2e57c123ce36f8b644b5d22
 accepted_at: 2026-10-20T15:00:26.026501+00:00
-acceptance_commit: null
+acceptance_commit: b57575e912418fbeaca1317bc2a30baacc3a58e3
 request_id: null
 native_receipt_turn_id: 01a159d2-30fd-75b3-a382-3099cccac73a
 completion_sha: null
@@ -39,8 +39,8 @@ writer_stopped: false
 writer_status: ACTIVE
 research_status: ATTRIBUTION_ONLY
 publication_only: false
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN_FOR_NEW_RESEARCH
+local_validation: PASS_12_NEW_SYNTHETIC_PACKAGE_SAVED_EVENTS
+cloud_ci: PENDING_EXACT_SOURCE_SHA
 workboard_sync: NOT_PERFORMED
 predecessor_task_id: governance-simplification-20261020
 predecessor_status: COMPLETE
@@ -58,3 +58,5 @@ before_state_blob_sha: c968f96a5484875b0d162ee7abe4493d59c64a65
 ## 目前接受回執
 
 原Writer已在上述真實turn接受同task，INPUT固定；發布當時未受理敘事留accepted_publication_commit，不覆蓋現在RUNNING／ADMITTED。只新增機制歸因，無新策略回測／2026；執行詳原TASK。request_id沒有宿主值保持null，不捏造或代簽。
+
+歸因已保存523935事件／17094循環、九原帳戶，12新增測試／package／保存產物核對PASS；source CI尚待成果提交後核。主層522439、跨帳戶完整unique鍵62196，不能當獨立樣本；目前只支持描述性時差，沒有足夠支持的新規則建議。strategy/account replay/feature build/new2026/Jev API均0，INPUT固定不改。

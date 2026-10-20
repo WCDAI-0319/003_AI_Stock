@@ -1,0 +1,28 @@
+{
+  "provisional_identity": {
+    "declaration": "7545e8fe2fad95b484f34c813188fc57bb5fe16d76a0337fbb82cc02d320d281",
+    "sources": "93ff71b3d41b7ccc85ec5c07307f2bb0e288839dba603e3b0dfe9838f5dc81f0",
+    "code": "76447c67f134dd93a890617337e19680aabe7abd16858a884156c6d9a8b116d6"
+  },
+  "provisional_files": {
+    "events.csv.gz": "7ab884baedfd6cac9a683a072ab157abf2c7e964a7ac474a97fd4231f7a7345a",
+    "cycles.csv.gz": "40cf90597bfda92ca5cfec797074f791afd6923b0097c431803dfe7219dffe70",
+    "denominators.csv": "e200dbfb22a05c9b897a505c9f36739a060f2006b87d9426a078077b80690b85",
+    "summary.csv": "dd3cd73f212e7b32975a2d5379bf5e86d0071a223a518aad4fe797559019bd70",
+    "annual.csv": "d291d9b9d02cda8deef6c12bea06f2944dc00158770d62f68a563b888ed9ba4a",
+    "by_stock.csv": "21592a4f5a5110f94c62e5c4a33e500507e658f98530cf7b59a61cb710cd8cba"
+  },
+  "unchanged_files": {
+    "cycles.csv.gz": "40cf90597bfda92ca5cfec797074f791afd6923b0097c431803dfe7219dffe70",
+    "denominators.csv": "e200dbfb22a05c9b897a505c9f36739a060f2006b87d9426a078077b80690b85"
+  },
+  "changed_event_columns": [
+    "opposing_transition_5s",
+    "opposing_transition_t",
+    "opposing_5s_status",
+    "market_confirmation_delay",
+    "market_confirmation_preexisting"
+  ],
+  "unchanged": "all event keys/windows/trace/order/fill times and every price-proxy ratio; no account or event join rerun",
+  "additional_reads": "saved classifications/transitions and nine existing fills for fee partition only; no features, holdings, orders, signals or2026 reprocessing"
+}

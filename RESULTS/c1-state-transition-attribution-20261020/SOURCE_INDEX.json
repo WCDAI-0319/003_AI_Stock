@@ -1,0 +1,172 @@
+{
+  "accounts": [
+    {
+      "id": "7f84b08abcfa93cdfaf94531",
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531",
+      "files": {
+        "orders.csv.gz": "3e7668548079a4ad5ea0a12f04d5d7e4c299e8ead816866092cec5dae4bad590",
+        "fills.csv.gz": "9b9d8b9876a6eaef176f657edfcab64ce9a8adaa4df99ae701fb01fae63b66cb",
+        "holdings.csv.gz": "2af5783d6bf76852e427867db21898ec29c101a029b4fb5cf15555892cb40a21",
+        "planner_daily.csv": "2c2377ddbff5b95d968bd5f40472236a62b35d84103ef639a15db6e1a22c2fcf",
+        "risk_daily.csv": "378511d43e1117324459832f5465ddf97da29d3ae7364c557970597d645fc458"
+      },
+      "receipt_sha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6",
+      "complete_sha256": "c3134422bed7a5d8c053da10933ae1ceed97907e5933ae2243b76bdaa38e9b53"
+    },
+    {
+      "id": "53d326999ec3c72fe46d0cf5",
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5",
+      "files": {
+        "orders.csv.gz": "43bff8def69c7afb1d25b5c9efe01c175a229534c571e26e3649a95312324e4a",
+        "fills.csv.gz": "eb12e4204780a866a632fde5cfeffdc548f20f4c5626fd11e1927a115ea1bef6",
+        "holdings.csv.gz": "801374087bc90a349ef6ded418e9076df3d8260e70342a4f0974ea4d82080e63",
+        "planner_daily.csv": "3d838ab7311e622e5e4578a2fcf0a9ae44154ccf36f928824db20ca0926721d1",
+        "risk_daily.csv": "378511d43e1117324459832f5465ddf97da29d3ae7364c557970597d645fc458"
+      },
+      "receipt_sha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f",
+      "complete_sha256": "b4d44965754b1e7da63a27e4858032446af0d1492b375e81c80b34f0eb2c1a80"
+    },
+    {
+      "id": "7c2e998319596c86487b6a7c",
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c",
+      "files": {
+        "orders.csv.gz": "91cd9d29e9c7e132b7195e32a4f173661af36e804f95f6a8e91d87c55e6de791",
+        "fills.csv.gz": "c3395211673a97d58c94ee8e3c8b784867a8a954f10a2d5e754ebd705775e3e9",
+        "holdings.csv.gz": "b46e71eff40b78585d702feae345f844b73868af221d088d61fec30bfb31f990",
+        "planner_daily.csv": "5381815e59c9bd4b409c4c266f5467f489ed64e0701b7b33ce536ff9c1bcc2e8",
+        "risk_daily.csv": "378511d43e1117324459832f5465ddf97da29d3ae7364c557970597d645fc458"
+      },
+      "receipt_sha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac",
+      "complete_sha256": "9a16b7d78c44630365852c0817cbb8e3be6768523cbd5a0723d1413522c3e450"
+    },
+    {
+      "id": "93a174b71cfcb0355045d3cb",
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb",
+      "files": {
+        "orders.csv.gz": "1b8470d065d6c85f58f21191fe1d18fbfaaf59504ced32774d812d6b0533e3e1",
+        "fills.csv.gz": "ef5ae19119c4a9d58323772bf66289196cfbf8a19989ddb902fa3bc2261fd62b",
+        "holdings.csv.gz": "c30522f58e655e7173ad6b070a3791db3cb7523dc51083901032799d7a46acf7",
+        "planner_daily.csv": "8df0a1b869ed246c09dd9f616c5bcfaade693eab5b5d04c468dd8cced12753b0",
+        "risk_daily.csv": "d1b9bd73e617d8111e0d06442a4a0445c94a29366d2be66b8d285b90d29c9742",
+        "position_exit_events.csv.gz": "4af2c95c0d00e5af3e25a401da54f59565de154d3900f6ef0ee09b233e594e60"
+      },
+      "receipt_sha256": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df",
+      "complete_sha256": "5463cbf0894a0e5a7e54882b0039f2a1739cf8e83a019f28cc92fdc9049fbf84"
+    },
+    {
+      "id": "4ac60bd3676c64db9fb68e21",
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21",
+      "files": {
+        "orders.csv.gz": "9e09de96af4d01bb37cba491277a71bbec4efb39735a3e994a7ef33582581861",
+        "fills.csv.gz": "c68bfd688300b627248112558f0c4d8d1684feac04028f2778d0487bc5e3f575",
+        "holdings.csv.gz": "8fe52163a1c837230a521cb703f125cd41f4aad13d904fcc93eb3af67a17a7bb",
+        "planner_daily.csv": "1246330acc13caf940649b2ce7dac66f9d6b231b32993fb9476ef639dd8f0aa5",
+        "risk_daily.csv": "d1b9bd73e617d8111e0d06442a4a0445c94a29366d2be66b8d285b90d29c9742",
+        "position_exit_events.csv.gz": "f6a9447e367dfcbd5d6d1bc06a519fb4d11a02350eb9a0fa50d927952b61f809"
+      },
+      "receipt_sha256": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439",
+      "complete_sha256": "9f5744fc72ae30c024b0f27a5618785c9041bb63f5f332435f10862d893763ac"
+    },
+    {
+      "id": "8ce72a9410206fd1888f5039",
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039",
+      "files": {
+        "orders.csv.gz": "2966f712ddbf92b7ce1b67114c4d0345d700853f07d110c7abd74c2b1c48a048",
+        "fills.csv.gz": "f2ec8c3a178142d8c401425db3a33f15312a4e0762d1377d170a894c7f190cb5",
+        "holdings.csv.gz": "5054c7edea9f4ec77a4e10f19099d44cf34d6f93f25abd6d664fbc440f85a68a",
+        "planner_daily.csv": "522e989b831af56068d1d375b3f3aa8cfae2a3708b0e48f220dd0362da3fb03a",
+        "risk_daily.csv": "d1b9bd73e617d8111e0d06442a4a0445c94a29366d2be66b8d285b90d29c9742",
+        "position_exit_events.csv.gz": "16ff38e83707aeeb4c84aa3bb634df83e2d74a318a971fc900b62650d097d9e8"
+      },
+      "receipt_sha256": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e",
+      "complete_sha256": "031a77269c3f82f7c2cdc4fd3e46ff0ef56b048593f128e03bef7553e95399b5"
+    },
+    {
+      "id": "7546b62fc4e6884e4eae9f8e",
+      "name": "RISK_probe",
+      "scenario": "H2",
+      "folder": "RESULTS/c1-h2-20261019/ledgers/7546b62fc4e6884e4eae9f8e",
+      "files": {
+        "orders.csv.gz": "52b7019085acd84abafd431cfd2ca018f1bfb1fffdca5cb90693485be058828e",
+        "fills.csv.gz": "840d5c008467d299e1af4670f4abedb1f60539ea58be604324c33ee74192be4a",
+        "holdings.csv.gz": "20a7ab2f335cb85f5c43f5edddda460547dcf32742d1bff41af118a1c252dfbb",
+        "planner_daily.csv": "c711845f8433da3ccc22a439ca63989c0871073f31988188bcda9daae5b882bc",
+        "risk_daily.csv": "378511d43e1117324459832f5465ddf97da29d3ae7364c557970597d645fc458",
+        "recovery_events.csv.gz": "31dde43808b70d53eda07fedaccb6a0c1073e09527611e3d730acc6b8e78d9e0"
+      },
+      "receipt_sha256": "7cf20769379fb297a7355526f2542bc981e9611387e404f8bba1107c53755378",
+      "complete_sha256": "06fbbcac83b7018d08935a7f4cd13825ac3e682f610f1ed83d675746e64429e4"
+    },
+    {
+      "id": "1355be09b41120b790ed1637",
+      "name": "risk_quota6",
+      "scenario": "H2",
+      "folder": "RESULTS/c1-h2-20261019/ledgers/1355be09b41120b790ed1637",
+      "files": {
+        "orders.csv.gz": "dba1d2c513c4ee15a2876bf255e98ec4cb21e17ac45a6c81a8eea40ed0b62aae",
+        "fills.csv.gz": "a968e48a4716a61442bb8d67e70174a3fa132e1122bfc2fdd3024091d84501f8",
+        "holdings.csv.gz": "11c0cd150fe378e022458eac135a10480206b23c01fdc5f29f81b626ac2096d6",
+        "planner_daily.csv": "2e7375ce570a5e6da06c8b9b1b4eaf0f77594036b8a46e417e32b0d556b2dae7",
+        "risk_daily.csv": "378511d43e1117324459832f5465ddf97da29d3ae7364c557970597d645fc458",
+        "recovery_events.csv.gz": "d90a1bc3afc26d0af8b637820c644e4e0eed8045091ea1908004f413af6c9f3f"
+      },
+      "receipt_sha256": "50a4101af8b8539f5f86d01b07721528a1caa4bdb248982b61353ea692d5b62e",
+      "complete_sha256": "d48e3f44a2a20b86d9f7b770c3318a5553950d5ddb9ddc1a42f3e91111363bfe"
+    },
+    {
+      "id": "07a780042d037a9c0e92fa07",
+      "name": "risk_quota6_original",
+      "scenario": "H2",
+      "folder": "RESULTS/c1-h2-20261019/ledgers/07a780042d037a9c0e92fa07",
+      "files": {
+        "orders.csv.gz": "db339c825cfd654b5968bce2a0f4c003444561e2fd780c0d2b27636ae8862794",
+        "fills.csv.gz": "a946229bf2601b7a6e47966b2276e751632fb4f393dcc8e4a6c03b78551a2a29",
+        "holdings.csv.gz": "0de7e515f072550dfb7dc2741550b48d83ab85adfb6052a8cd0e426131bbbe90",
+        "planner_daily.csv": "19b4759b0237d07f79055716967f8e89f60ed6e88a9828e33dd204571b192df4",
+        "risk_daily.csv": "378511d43e1117324459832f5465ddf97da29d3ae7364c557970597d645fc458",
+        "recovery_events.csv.gz": "ac45a8a3da09019e02b25e71e432fde5e0afff38fed97e125c2d8f6bf64f3550"
+      },
+      "receipt_sha256": "278150ecda28168b1ebab257597fe3b741eec90526ab15aed92d16ed5c0fab18",
+      "complete_sha256": "39df14c437347130a23ca030d45d902b207f2c2d23aed9588e63ed3d8e8fa317"
+    }
+  ],
+  "state_folder": "RESULTS/c1-state-coverage-20261019/panel_data/eddca1298c0f2270997db292",
+  "state_files": {
+    "classifications.npz": "89e50dfc5cff5cdb181bfc44a7a3f18e4d6f5820025ec8620c45fda13a6f11cd",
+    "transitions.npz": "5d37d18b9732e5de05504a6a63a8ab918a619dafbafa56540dd2af844de10d06",
+    "SCHEMA.json": "aa207db2e14cc81e837a3135c38f3b92cebd477917bf720bfcbafc7fde21fb17"
+  },
+  "state_receipt_sha256": "59ecbf623879bc3f99bffb85a1b60fe96d92595b1a1b6adcddb273943171f05c",
+  "historical_feature_index": {
+    "path": "DATA/local/outputs/c1-p2-annual-alpha-20261015/features/89019f108ebb94b6d126b7f3/features.npz",
+    "sha256": "3ffda7e058b537d4478694c048e8d41adc82a852a4d192ac0f8884043e177f43",
+    "field": "index",
+    "no_build": true
+  },
+  "classifier_git_blob": "6ff8a41c7f1871c036dedd6e6fb8da7f26cbf8f1",
+  "input_identity": {
+    "historical_panel": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+    "historical_targets": "04c7227b327096ad73eb9e70eb0e321b91f4e1f6e42490cdd787d63195fe35c7",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+  },
+  "reused_reports": {
+    "RESULTS/c1-state-coverage-20261019/TASK.md": "e7cff0486b8330abcd9e741a6f0d252068ef631c15bcbac4858642741f4b2688",
+    "RESULTS/c1-state-coverage-20261019/REPORT.md": "c2a6e432712d05be50f7fff5044a9a6946383fa689fd40af8d65fb81dace73ac",
+    "RESULTS/c1-position-exit-confirmation-20261018/TASK.md": "335c0e8593c21a4ccb73f3099d8ee33023d5d4964f303cf576e9665ab0a2c3ab",
+    "RESULTS/c1-position-exit-confirmation-20261018/REPORT.md": "2cceca1455065ae4b359351d11701169cb861b764038037342fbd31a2fcbc203",
+    "RESULTS/c1-h2-20261019/TASK.md": "f8c63cfb7d7f723e2fba356ff4f159614ca497a6a4adaceaecb4c08313ca2c2a",
+    "RESULTS/c1-h2-20261019/REPORT.md": "4b9e8e7406c4e1622847085c26b68e222c293763a992cb416ffea5b4e8885bae"
+  }
+}

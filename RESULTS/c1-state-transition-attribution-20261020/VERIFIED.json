@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "events": 523935,
+  "cycles": 17094,
+  "accounts": 9,
+  "relative_source_dates": "historical_only",
+  "event_key_and_state_window": "PASS",
+  "signal_UNKNOWN": "PASS",
+  "prior_close_price_ratios": "PASS",
+  "denominator_partition": "PASS",
+  "raw_trigger_dedup": "PASS",
+  "fee_and_ticket_partition": "PASS",
+  "summary_reconciliation": "PASS",
+  "simulations": 0,
+  "account_replays": 0,
+  "new_2026": 0,
+  "result_sha256": "6c679ba24f4a56f2ff3bb53abb682404432e984df534db33ec3cfe9e59c4d69e",
+  "code_sha256": "7b9d1c004be06bf25ffb3f222df059de3a980335c25e3107182acbeaec07a01e"
+}

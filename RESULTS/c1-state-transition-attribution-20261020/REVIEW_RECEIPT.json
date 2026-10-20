@@ -1,0 +1,150 @@
+{
+  "packet": {
+    "task_id": "c1-state-transition-attribution-20261020",
+    "subtask_id": "transition-method-review",
+    "role": "read_only_reviewer",
+    "objective": "Review only CODE/transition_attribution.py, tests/test_transition_attribution.py and this TASK DECLARATION.json/SOURCE_INDEX.json for PIT, event dedup, cycle ownership, censoring and overclaimed cause. Do not read ledger/raw/cache/2026 data or rerun any studies/tests. Repo is current 003_AI_Stock checkout under AI stock research_output. Parent alone computes shared join. Return concrete file/line bugs or no material findings; no file edits or new task. Effective runtime UNKNOWN unless host provides evidence.",
+    "read_scopes": [
+      "CODE/transition_attribution.py",
+      "tests/test_transition_attribution.py",
+      "RESULTS/c1-state-transition-attribution-20261020/DECLARATION.json",
+      "RESULTS/c1-state-transition-attribution-20261020/SOURCE_INDEX.json"
+    ],
+    "write_scopes": [],
+    "dependencies": [],
+    "completed_dependencies": [],
+    "parallel_independent": true,
+    "current_main_profile": "SOL_HIGH",
+    "current_main_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "deliverable": "Bounded code/method review with exact lines, no data recomputation",
+    "completion_criteria": [
+      "Check target/holdings state timing, opposite boundaries, ticket/cycle fee dedup, missing-trace UNKNOWN",
+      "No edits, API, tests, data reads or strategy judgment"
+    ],
+    "decomposition_reason": "Independent method/source review can run while sole root performs saved-data join",
+    "reuse": "Only previous governance-inventory L1 context observed; wrong configuration and context for research method review",
+    "expected_tokens": "UNKNOWN",
+    "expected_wall_seconds": 150,
+    "route": {
+      "kind": "validate",
+      "profile": "SOL_HIGH",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "reason": null,
+      "skills": [
+        "rule_audit",
+        "validation",
+        "performance"
+      ],
+      "automatic": true,
+      "work_class": "L3",
+      "eligible_profiles": [
+        "SOL_HIGH"
+      ],
+      "recommended_main_work_class": "L3",
+      "recommended_main_profile": "SOL_HIGH",
+      "recommended_main_model": "gpt-6.1-sol",
+      "recommended_main_effort": "high",
+      "main_recommendation_reason": "Original Writer owns PIT and saved-ledger attribution",
+      "fix_priority": null,
+      "fix_reason": null,
+      "governance_impact": null,
+      "requires_user_decision": false,
+      "execution_allowed": true,
+      "authorization_changed": false,
+      "task_id": "c1-state-transition-attribution-20261020",
+      "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+      "runtime_plan_digest": "669e26d332ace1ea623ce5055523a873d4e582bc8c4bbd3f157682347241e0f9",
+      "configuration_source": "accepted_snapshot",
+      "resolution_reused": false,
+      "native_work_started": false,
+      "observed_runtime": null,
+      "jev": {
+        "status": "not_requested"
+      },
+      "jev_triggers": [],
+      "note": "Runtime request only; task scope and actual host admission remain separate."
+    },
+    "dispatch_required": true,
+    "ready_to_dispatch": true,
+    "schedule": "parallel",
+    "reuse_decision": "new_agent_required",
+    "runtime_configuration_certification": "UNKNOWN",
+    "delegation_triggers": {
+      "parallel_independent": true,
+      "different_requested_configuration": false
+    },
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_agent_id": null,
+    "host_scope_enforcement": "read/write contract; host sandbox not certified",
+    "packet_sha256": "73ddde4f154dd1e7965d5db933f573cb42dbb23f859eeedf177a954da85c6ddc"
+  },
+  "native_call": {
+    "task_id": "c1-state-transition-attribution-20261020",
+    "subtask_id": "transition-method-review",
+    "packet_sha256": "73ddde4f154dd1e7965d5db933f573cb42dbb23f859eeedf177a954da85c6ddc",
+    "native_tool": "collaboration.spawn_agent",
+    "arguments": {
+      "task_name": "transition_method_review",
+      "message": "Execute only this existing TASK subtask contract. Do not expand scope. Return findings and native runtime evidence separately; UNKNOWN stays UNKNOWN.\n{\"completed_dependencies\": [], \"completion_criteria\": [\"Check target/holdings state timing, opposite boundaries, ticket/cycle fee dedup, missing-trace UNKNOWN\", \"No edits, API, tests, data reads or strategy judgment\"], \"current_main_configuration\": {\"model\": \"gpt-6.1-sol\", \"profile\": \"SOL_HIGH\", \"reasoning\": \"high\"}, \"current_main_profile\": \"SOL_HIGH\", \"decomposition_reason\": \"Independent method/source review can run while sole root performs saved-data join\", \"delegation_triggers\": {\"different_requested_configuration\": false, \"parallel_independent\": true}, \"deliverable\": \"Bounded code/method review with exact lines, no data recomputation\", \"dependencies\": [], \"dispatch_required\": true, \"expected_tokens\": \"UNKNOWN\", \"expected_wall_seconds\": 150, \"host_scope_enforcement\": \"read/write contract; host sandbox not certified\", \"native_agent_id\": null, \"native_work_started\": false, \"objective\": \"Review only CODE/transition_attribution.py, tests/test_transition_attribution.py and this TASK DECLARATION.json/SOURCE_INDEX.json for PIT, event dedup, cycle ownership, censoring and overclaimed cause. Do not read ledger/raw/cache/2026 data or rerun any studies/tests. Repo is current 003_AI_Stock checkout under AI stock research_output. Parent alone computes shared join. Return concrete file/line bugs or no material findings; no file edits or new task. Effective runtime UNKNOWN unless host provides evidence.\", \"observed_effort\": \"UNKNOWN\", \"observed_model\": \"UNKNOWN\", \"packet_sha256\": \"73ddde4f154dd1e7965d5db933f573cb42dbb23f859eeedf177a954da85c6ddc\", \"parallel_independent\": true, \"read_scopes\": [\"CODE/transition_attribution.py\", \"tests/test_transition_attribution.py\", \"RESULTS/c1-state-transition-attribution-20261020/DECLARATION.json\", \"RESULTS/c1-state-transition-attribution-20261020/SOURCE_INDEX.json\"], \"ready_to_dispatch\": true, \"reuse\": \"Only previous governance-inventory L1 context observed; wrong configuration and context for research method review\", \"reuse_decision\": \"new_agent_required\", \"role\": \"read_only_reviewer\", \"route\": {\"authorization_changed\": false, \"automatic\": true, \"configuration_source\": \"accepted_snapshot\", \"eligible_profiles\": [\"SOL_HIGH\"], \"execution_allowed\": true, \"fix_priority\": null, \"fix_reason\": null, \"governance_impact\": null, \"jev\": {\"status\": \"not_requested\"}, \"jev_triggers\": [], \"kind\": \"validate\", \"main_recommendation_reason\": \"Original Writer owns PIT and saved-ledger attribution\", \"mapping_digest\": \"eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82\", \"native_work_started\": false, \"note\": \"Runtime request only; task scope and actual host admission remain separate.\", \"observed_runtime\": null, \"profile\": \"SOL_HIGH\", \"reason\": null, \"recommended_main_effort\": \"high\", \"recommended_main_model\": \"gpt-6.1-sol\", \"recommended_main_profile\": \"SOL_HIGH\", \"recommended_main_work_class\": \"L3\", \"requested_model\": \"gpt-6.1-sol\", \"requested_reasoning\": \"high\", \"requires_user_decision\": false, \"resolution_reused\": false, \"runtime_plan_digest\": \"669e26d332ace1ea623ce5055523a873d4e582bc8c4bbd3f157682347241e0f9\", \"skills\": [\"rule_audit\", \"validation\", \"performance\"], \"task_id\": \"c1-state-transition-attribution-20261020\", \"work_class\": \"L3\"}, \"runtime_configuration_certification\": \"UNKNOWN\", \"schedule\": \"parallel\", \"subtask_id\": \"transition-method-review\", \"task_id\": \"c1-state-transition-attribution-20261020\", \"write_scopes\": []}",
+      "fork_turns": "none",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high"
+    },
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "host_schema_digest": "4b8786d7e57301a26030b75be2e6fd0f00e10a19148ffc52ae34ea5ffe0ef449",
+    "host_schema_evidence_ref": "turn01a159d2-30fd-75b3-a382-3099cccac73a/current collaboration.spawn_agent schema",
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_call_sha256": "f691b770aba416bff5c14afec7d5979ad807e7930d2b8e065a1fe3a4fff1f70a"
+  },
+  "receipt": {
+    "task_id": "c1-state-transition-attribution-20261020",
+    "subtask_id": "transition-method-review",
+    "packet_sha256": "73ddde4f154dd1e7965d5db933f573cb42dbb23f859eeedf177a954da85c6ddc",
+    "native_call_sha256": "f691b770aba416bff5c14afec7d5979ad807e7930d2b8e065a1fe3a4fff1f70a",
+    "native_tool": "collaboration.spawn_agent",
+    "agent_id": "/root/transition_method_review",
+    "status": "completed",
+    "native_response": {
+      "task_name": "/root/transition_method_review"
+    },
+    "report": "Two material findings from static review:\n\n- **P2 — Censored reversal checks become `False`.** `CODE/transition_attribution.py:184-191` stops scanning on an invalid/UNKNOWN pair and scans fewer than five sessions near period end, yet emits `opposing_transition_5s=False`. Preserve UNKNOWN or an explicit observability/censor field so `opposing_5s` does not treat incomplete observation as confirmed absence.\n- **P2 — Mixed-side fees are unowned despite the declaration.** `CODE/transition_attribution.py:30-34` skips both sides and all fees on same-day BUY+SELL code-days. `DECLARATION.json:17` claims each ticket is owned once. Explicitly exclude/reconcile these tickets or narrow that claim. `tests/test_transition_attribution.py:28-34` checks censor boundaries but not fee ownership.\n\nOther checks: prior holdings are shifted one session (`:229-232`); waiting begins after SELL and includes the next BUY day (`:88-90`); event windows stop before state changes, UNKNOWN, and calendar gaps (`:71-82`); simultaneous same-direction triggers merge (`:118-129`); missing full signal traces remain UNKNOWN (`:147-161`). No additional material finding within the four-file scope. Actual data incidence remains UNKNOWN.\n\nNative runtime evidence: this agent performed scoped source reads only. No edits, tests, study execution, ledger/raw/cache reads, or 2026 data reads. Requested model/effort: `gpt-6.1-sol/high`; observed model/effort and runtime certification: **UNKNOWN**.",
+    "completion_event": {
+      "type": "FINAL_ANSWER",
+      "sender": "/root/transition_method_review",
+      "payload": "Two material findings from static review:\n\n- **P2 — Censored reversal checks become `False`.** `CODE/transition_attribution.py:184-191` stops scanning on an invalid/UNKNOWN pair and scans fewer than five sessions near period end, yet emits `opposing_transition_5s=False`. Preserve UNKNOWN or an explicit observability/censor field so `opposing_5s` does not treat incomplete observation as confirmed absence.\n- **P2 — Mixed-side fees are unowned despite the declaration.** `CODE/transition_attribution.py:30-34` skips both sides and all fees on same-day BUY+SELL code-days. `DECLARATION.json:17` claims each ticket is owned once. Explicitly exclude/reconcile these tickets or narrow that claim. `tests/test_transition_attribution.py:28-34` checks censor boundaries but not fee ownership.\n\nOther checks: prior holdings are shifted one session (`:229-232`); waiting begins after SELL and includes the next BUY day (`:88-90`); event windows stop before state changes, UNKNOWN, and calendar gaps (`:71-82`); simultaneous same-direction triggers merge (`:118-129`); missing full signal traces remain UNKNOWN (`:147-161`). No additional material finding within the four-file scope. Actual data incidence remains UNKNOWN.\n\nNative runtime evidence: this agent performed scoped source reads only. No edits, tests, study execution, ledger/raw/cache reads, or 2026 data reads. Requested model/effort: `gpt-6.1-sol/high`; observed model/effort and runtime certification: **UNKNOWN**."
+    },
+    "completion_evidence_ref": "turn01a159d2-30fd-75b3-a382-3099cccac73a/transition_method_review/FINAL_ANSWER",
+    "response_evidence_ref": "turn01a159d2-30fd-75b3-a382-3099cccac73a/collaboration.spawn_agent/transition_method_review"
+  },
+  "result": {
+    "task_id": "c1-state-transition-attribution-20261020",
+    "subtask_id": "transition-method-review",
+    "native_admitted": true,
+    "agent_id": "/root/transition_method_review",
+    "native_tool": "collaboration.spawn_agent",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "cbab88620cb7a708389980963e6910fb9372f3e3f51193c58c98ca4505cad79b",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "Two material findings from static review:\n\n- **P2 — Censored reversal checks become `False`.** `CODE/transition_attribution.py:184-191` stops scanning on an invalid/UNKNOWN pair and scans fewer than five sessions near period end, yet emits `opposing_transition_5s=False`. Preserve UNKNOWN or an explicit observability/censor field so `opposing_5s` does not treat incomplete observation as confirmed absence.\n- **P2 — Mixed-side fees are unowned despite the declaration.** `CODE/transition_attribution.py:30-34` skips both sides and all fees on same-day BUY+SELL code-days. `DECLARATION.json:17` claims each ticket is owned once. Explicitly exclude/reconcile these tickets or narrow that claim. `tests/test_transition_attribution.py:28-34` checks censor boundaries but not fee ownership.\n\nOther checks: prior holdings are shifted one session (`:229-232`); waiting begins after SELL and includes the next BUY day (`:88-90`); event windows stop before state changes, UNKNOWN, and calendar gaps (`:71-82`); simultaneous same-direction triggers merge (`:118-129`); missing full signal traces remain UNKNOWN (`:147-161`). No additional material finding within the four-file scope. Actual data incidence remains UNKNOWN.\n\nNative runtime evidence: this agent performed scoped source reads only. No edits, tests, study execution, ledger/raw/cache reads, or 2026 data reads. Requested model/effort: `gpt-6.1-sol/high`; observed model/effort and runtime certification: **UNKNOWN**.",
+    "integration_decision": "ACCEPTED_TWO_P2_FIXED_BY_ROOT_RED_GREEN",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+  },
+  "scope_context_supplement": "Parent supplied exact checkout path in same-scope collaboration.send_message; no new work or authority"
+}

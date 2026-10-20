@@ -1,0 +1,20 @@
+{
+  "task_id": "c1-state-transition-attribution-20261020",
+  "declared_at": "2026-10-20T15:06:25.872381+00:00",
+  "source_index_sha256": "93ff71b3d41b7ccc85ec5c07307f2bb0e288839dba603e3b0dfe9838f5dc81f0",
+  "period": [
+    "2017-01-03",
+    "2025-12-31"
+  ],
+  "accounts": "All3 probe names x F0/X_local/H2,35bps/OHLC/Preopen; correlated, not independent replications",
+  "states": "Saved j=t-1 only; pair_reason5 and known market endpoints. Exclude/count parking0050. No state/features/Controller/Planner recomputation.",
+  "events": "EXIT: transition stock into WEAK or market into DOWN with prior saved quantity>=1. ENTRY: transition stock into STRONG or market into UP while waiting after first SELL and before/on next different-day BUY. Partial reductions not necessarily flat. Merge simultaneous flags by account/code/t/direction.",
+  "cycles": "First SELL since prior BUY through first subsequent different-day BUY; repeated SELL days one cycle. Same-day BUY+SELL breaks/reset, terminal right-censored. No shared-next-BUY pseudo-replication.",
+  "window": "t..t+20 inclusive at most; stop before next ANY stock/market state change, UNKNOWN or original-calendar gap; distinguish period/horizon/boundary censor. Only old5/20 followups, no grid. Same-code event windows disjoint except opposed same-day directions flagged conflict.",
+  "signals": "X_local target-zero saved trace exact; absent_observations>1 preexisting/left-censored. H2 saved positive demand exact, preserve first_entry/add_existing/risk_recovery scene; preceding-session positive demand preexisting. F0/other missing full trace UNKNOWN; first order never called first signal.",
+  "execution": "Parent code/date/side/parent_intent groups BOARD/ODD tickets; first submission/first actual fill separate; first fill not complete exit/reentry. Preserve status/unsubmitted composite causes; cannot separate cash-vs-lot or quota-vs-rank.",
+  "proxy_returns": "Saved research adjusted index at prior-close anchor and prior-close fill-day reference; same-day ratio0. EXIT adverse=max(0,-ratio); ENTRY missed-rise=max(0,ratio). Post-exit5/20 only full continuous bounded window. Not actual fill PnL/NAV or causal alpha; no future peak anchoring; ffill/synthetic units/freshness limitations retained.",
+  "cost": "Actual cycle SELL and first-BUY-day fees; each ticket owned once. No price-ratio or fee summation as strategy performance.",
+  "denominators": "Context stock-days, gap/UNKNOWN exclusions, raw triggers vs dedup, trace/preexisting/UNKNOWN, order/fill delays and censor, mark coverage, SELL-day vs cycle counts, year/code concentration and sparse cells. Across-account unique event keys supplementary; cannot add correlated returns.",
+  "limits": "No2026/newdata/backtest/account replay/strategy/parameter/framework changes. Existing H2/X performance unchanged citations. At most one supported single-mechanism followup."
+}

@@ -1,0 +1,13 @@
+id,name,scenario,direction,signal_scene,events,orders,fills,signal_to_order_median,signal_to_order_p90,order_to_fill_median,order_to_fill_p90
+07a780042d037a9c0e92fa07,risk_quota6_original,H2,ENTRY,add_existing,210,112,101,0.0,2.0,0.0,2.0
+07a780042d037a9c0e92fa07,risk_quota6_original,H2,ENTRY,first_entry,338,299,282,0.0,1.0,0.0,1.0
+07a780042d037a9c0e92fa07,risk_quota6_original,H2,ENTRY,risk_recovery,94,73,72,0.0,1.0,0.0,1.0
+1355be09b41120b790ed1637,risk_quota6,H2,ENTRY,add_existing,211,110,98,0.0,3.0,0.0,2.0
+1355be09b41120b790ed1637,risk_quota6,H2,ENTRY,first_entry,342,303,285,0.0,1.0,0.0,1.0
+1355be09b41120b790ed1637,risk_quota6,H2,ENTRY,risk_recovery,93,75,74,0.0,1.0,0.0,1.0
+4ac60bd3676c64db9fb68e21,risk_quota6,X_local,EXIT,TARGET_ZERO,143,141,138,0.0,0.0,0.0,0.0
+7546b62fc4e6884e4eae9f8e,RISK_probe,H2,ENTRY,add_existing,203,108,95,0.0,2.299999999999997,0.0,2.0
+7546b62fc4e6884e4eae9f8e,RISK_probe,H2,ENTRY,first_entry,346,304,287,0.0,1.0,0.0,1.0
+7546b62fc4e6884e4eae9f8e,RISK_probe,H2,ENTRY,risk_recovery,94,72,71,0.0,1.0,0.0,1.0
+8ce72a9410206fd1888f5039,risk_quota6_original,X_local,EXIT,TARGET_ZERO,143,141,138,0.0,0.0,0.0,0.0
+93a174b71cfcb0355045d3cb,RISK_probe,X_local,EXIT,TARGET_ZERO,143,141,138,0.0,0.0,0.0,0.0

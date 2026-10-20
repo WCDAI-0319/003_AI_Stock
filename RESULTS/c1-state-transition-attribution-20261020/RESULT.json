@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "declaration": "7545e8fe2fad95b484f34c813188fc57bb5fe16d76a0337fbb82cc02d320d281",
+    "sources": "93ff71b3d41b7ccc85ec5c07307f2bb0e288839dba603e3b0dfe9838f5dc81f0",
+    "code": "7b9d1c004be06bf25ffb3f222df059de3a980335c25e3107182acbeaec07a01e"
+  },
+  "event_count": 523935,
+  "cycle_count": 17094,
+  "accounts": 9,
+  "simulations": 0,
+  "account_replays": 0,
+  "feature_builds": 0,
+  "new_2026": 0,
+  "files": {
+    "events.csv.gz": "864071bfd98f537896ceab3a7bf60fce3a34880f00cdfdd95237398fc3bba199",
+    "cycles.csv.gz": "40cf90597bfda92ca5cfec797074f791afd6923b0097c431803dfe7219dffe70",
+    "denominators.csv": "e200dbfb22a05c9b897a505c9f36739a060f2006b87d9426a078077b80690b85",
+    "summary.csv": "ab511ad73dd979285932d01c9ad83399fcfc5b9e568abd53f9ffbe1d0734b60b",
+    "annual.csv": "72a63f371f864ce127e67a8b86dca27604d5833a0274ffd75ee6699377a3512d",
+    "by_stock.csv": "5d24cf8888a4011dd306b153d9812e6f3b23c9d97edb4b5b54762f8fafc87739",
+    "fee_coverage.csv": "8df35a447ac22087ea76d852d2ebe02173380559566f726c46662023c9d808ec"
+  },
+  "correction_receipt_sha256": "1e0807c6678dbd797cc8bb086f5d1951226408335ad67f3467cf7f654ed7d2c7"
+}
