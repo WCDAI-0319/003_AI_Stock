@@ -1,9 +1,9 @@
-# CODEX_JOB_STATE — C1 時序歸因已發布／尚未受理
+# CODEX_JOB_STATE — C1 時序歸因已受理／時序歸因
 
 task_id: c1-state-transition-attribution-20261020
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: bb66dee9e3c5e942239877486a44890b22c81aaf
 base_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
@@ -27,19 +27,19 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-accepted_input_blob_sha: null
-accepted_publication_state_blob_sha: null
-accepted_publication_commit: null
-accepted_at: null
+accepted_input_blob_sha: bb66dee9e3c5e942239877486a44890b22c81aaf
+accepted_publication_state_blob_sha: 3518a31bc33be0ad0a1ef0977555b126e0d477d9
+accepted_publication_commit: e949e73244895f62e2e57c123ce36f8b644b5d22
+accepted_at: 2026-10-20T15:00:26.026501+00:00
 acceptance_commit: null
 request_id: null
-native_receipt_turn_id: null
+native_receipt_turn_id: 01a159d2-30fd-75b3-a382-3099cccac73a
 completion_sha: null
-writer_stopped: null
-writer_status: NOT_STARTED
-research_status: NOT_STARTED
-publication_only: true
-local_validation: PUBLICATION_ONLY_NO_RESEARCH_TESTS
+writer_stopped: false
+writer_status: ACTIVE
+research_status: ATTRIBUTION_ONLY
+publication_only: false
+local_validation: NOT_RUN
 cloud_ci: NOT_RUN_FOR_NEW_RESEARCH
 workboard_sync: NOT_PERFORMED
 predecessor_task_id: governance-simplification-20261020
@@ -55,10 +55,6 @@ predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39404287434
 before_input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
 before_state_blob_sha: c968f96a5484875b0d162ee7abe4493d59c64a65
 
-## 初始發布事實
+## 目前接受回執
 
-本STATE與同task INPUT由外部發布入口在同一commit發布；只修改兩控制檔。沒有傳訊、原生派工、接受、TASK建立、研究、回測或Jev呼叫。發布不是受理，尚無native receipt；accepted欄位及request_id不捏造。writer_stopped=null表示本新task尚未啟動，不能拿前案停止代簽本案完成。
-
-前案原TASK/REPORT與完成CI不改寫；上述CI只屬前案成果source，本案未執行不稱PASS。原INPUT/STATE保留在publication_base_sha。新INPUT發布後固定，後續合法接手由原唯一Writer依DISPATCH_CONTRACT記錄真實接受身份、RUNNING與TASK，實質工作前同步；沒有合法Do/Go不能由本發布自動啟動。
-
-本新task僅C1狀態切換後退出／再進場時序歸因，詳同task INPUT；不擴張為策略績效回測。完成後保存同TASK與STATE一致的真實終態／成果SHA／停止，由原Agent／總管再決定下一增量。
+原Writer已在上述真實turn接受同task，INPUT固定；發布當時未受理敘事留accepted_publication_commit，不覆蓋現在RUNNING／ADMITTED。只新增機制歸因，無新策略回測／2026；執行詳原TASK。request_id沒有宿主值保持null，不捏造或代簽。
