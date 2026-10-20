@@ -1,61 +1,64 @@
-# CODEX_JOB_STATE — 治理修整完成
+# CODEX_JOB_STATE — C1 時序歸因已發布／尚未受理
 
-task_id: governance-simplification-20261020
-status: COMPLETE
-publication_status: ADMITTED
-native_codex_started: true
+task_id: c1-state-transition-attribution-20261020
+status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
-base_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
-publication_base_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
-decision_source_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
+input_blob_sha: bb66dee9e3c5e942239877486a44890b22c81aaf
+base_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
+publication_base_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
+decision_source_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
 executor: 原C_AIStock_1；唯一正式Writer
 codex_session: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
-source_thread_id: 01a156fe-0477-7df3-a08e-7d8486dacfd5
-publication_reference: project-publication:de36c5d094f29668fbcf8d2b466497468fa2a5e3cb23ba36be586a4443eae441
-source_document_sha256: 7bcc36025bcfc34ba4915a298388085824821543c96e1901e5ef5ff7a44030ae
-source_document_bytes: 26692
-task_path: RESULTS/governance-simplification-20261020/TASK.md
-report_path: RESULTS/governance-simplification-20261020/REPORT.md
+source_thread_id: 01a1572e-0593-763b-9ada-7f17f19c20d1
+source_draft: https://wcdai.slack.com/archives/C0C866E6LJF/p1792507168315809
+source_draft_version: draft-v1
+task_path: RESULTS/c1-state-transition-attribution-20261020/TASK.md
+report_path: RESULTS/c1-state-transition-attribution-20261020/REPORT.md
+work_kind: research_attribution
 work_class: L3
 recommended_main_work_class: L3
+runtime_policy_path: CENTRAL/AI_RUNTIME_LEVELS.json
+runtime_policy_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-accepted_input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
-accepted_publication_state_blob_sha: c6fb1817e7a7d4d6704c2403c007e84eaf1c0eb0
-accepted_publication_commit: 1c5117630cc46f4753b0e4386d0b2ada9ad12df1
-accepted_at: 2026-10-20T09:44:03.936248+00:00
-acceptance_commit: 82c24908371163a77598b98e4dd1c88963d2f6ed
+accepted_input_blob_sha: null
+accepted_publication_state_blob_sha: null
+accepted_publication_commit: null
+accepted_at: null
+acceptance_commit: null
 request_id: null
-native_receipt_turn_id: 01a158b0-eec1-7012-a996-5957a8d2899f
-completion_sha: 0270ee580d4492a17b77939e9af5ec74f883fc53
-writer_stopped: true
+native_receipt_turn_id: null
+completion_sha: null
+writer_stopped: null
+writer_status: NOT_STARTED
 research_status: NOT_STARTED
-local_validation: PASS_204_SYNTHETIC_PACKAGE_139_LINKS
-cloud_ci: PASS_EXACT_SOURCE_SHA_39404287434
+publication_only: true
+local_validation: PUBLICATION_ONLY_NO_RESEARCH_TESTS
+cloud_ci: NOT_RUN_FOR_NEW_RESEARCH
 workboard_sync: NOT_PERFORMED
-predecessor_task_id: c1-state-coverage-20261019
+predecessor_task_id: governance-simplification-20261020
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true
-predecessor_completion_sha: a62cd2d5c95d805463dbe7b1e1428e0c9bda4a6a
-predecessor_closure_sha: a5e040f2922e12505933528c62c97af1a49f3ef1
-predecessor_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
-predecessor_state_blob_sha: bf3ae7a812f7ddc985e5d0ff9ffd30f0bf24bbe5
-predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39252961036
-predecessor_source_agent_acceptance: PENDING_ORIGINAL_AGENT_REVIEW
-before_input_blob_sha: d6c3cbd4e5b031293cd4bdb64aa01b206f477a63
-before_state_blob_sha: bf3ae7a812f7ddc985e5d0ff9ffd30f0bf24bbe5
+predecessor_completion_sha: 0270ee580d4492a17b77939e9af5ec74f883fc53
+predecessor_closure_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
+predecessor_task_path: RESULTS/governance-simplification-20261020/TASK.md
+predecessor_report_path: RESULTS/governance-simplification-20261020/REPORT.md
+predecessor_input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
+predecessor_state_blob_sha: c968f96a5484875b0d162ee7abe4493d59c64a65
+predecessor_source_ci_record: PASS_EXACT_SOURCE_SHA_39404287434
+before_input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
+before_state_blob_sha: c968f96a5484875b0d162ee7abe4493d59c64a65
 
-## 目前接受回執
+## 初始發布事實
 
-原Writer在上列真實native turn接受本task；已發布INPUT固定不改。原發布僅兩檔、未啟動的事實是當時快照，見accepted_publication_commit；現在依同task TASK及本STATE的COMPLETE／ADMITTED解讀；native_codex_started=true保留實際啟動事實，writer_stopped=true表示本次交付後停止。新授權六項與原樣transcript記於TASK，外部服務／Workboard／研究排除。accepted欄位固定原發布身份，request_id未有宿主值維持null，不捏造。acceptance_commit已核遠端，與原發布接受身份分開；完整執行與本機驗證見同TASK／REPORT。
+本STATE與同task INPUT由外部發布入口在同一commit發布；只修改兩控制檔。沒有傳訊、原生派工、接受、TASK建立、研究、回測或Jev呼叫。發布不是受理，尚無native receipt；accepted欄位及request_id不捏造。writer_stopped=null表示本新task尚未啟動，不能拿前案停止代簽本案完成。
 
-## 完成交付
+前案原TASK/REPORT與完成CI不改寫；上述CI只屬前案成果source，本案未執行不稱PASS。原INPUT/STATE保留在publication_base_sha。新INPUT發布後固定，後續合法接手由原唯一Writer依DISPATCH_CONTRACT記錄真實接受身份、RUNNING與TASK，實質工作前同步；沒有合法Do/Go不能由本發布自動啟動。
 
-成果source 0270ee580d4492a17b77939e9af5ec74f883fc53已push並核遠端；exact-source CI39404287434 completed/success，verify全部步驟成功。74受影響／204全套合成、package及139連結／範圍核對PASS；9個新回歸RED→GREEN。1位L1 helper完成後同Agent followup，空回傳保留null、兩原生final各綁Agent／call／packet，主Writer已採納文字定位。
-
-本TASK與STATE completion_sha相同；INPUT4630a0bf原bytes、兩routing policy／workflow、舊研究／FREEZE不變。Jev新API0、研究0；observed runtime／token／省費UNKNOWN。外部服務、Gateway、timer、Workboard／共用plugin未操作，Slack送達未驗；原外部Agent驗收未代簽。純敘事closure引用source CI，不能稱closure自身CI PASS。
+本新task僅C1狀態切換後退出／再進場時序歸因，詳同task INPUT；不擴張為策略績效回測。完成後保存同TASK與STATE一致的真實終態／成果SHA／停止，由原Agent／總管再決定下一增量。
