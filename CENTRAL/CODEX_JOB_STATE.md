@@ -1,16 +1,18 @@
-# 目前派工：資金利用率與有效曝險
+# 目前派工：C1 自主主線接續
 
-task_id: c1-capital-utilization-20261021
-status: BLOCKED
-publication_status: ADMITTED
-native_codex_started: true
+task_id: c1-autonomous-roadmap-20261021
+status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
-dispatch_base_main: 8a6d777ecdde705b7111e46b279bc98a0a862c17
-decision_source_sha: 8a6d777ecdde705b7111e46b279bc98a0a862c17
-roadmap_blob_sha: 6d0e8567077117a2fd76f4edcd8ca1687fb881f5
+input_blob_sha: 5843feaa37471a541f87bfa246bee6d0e4129e06
+dispatch_base_main: 0fd6a1acd0d17593af213f184a910d50476cdc37
+decision_source_sha: 0fd6a1acd0d17593af213f184a910d50476cdc37
+roadmap_blob_sha: 107ced25afed430a4e6b0062a92a42f626213858
 executor: 原C_AIStock_1（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
+project_agent_slack_id: U0C96D2Q1PE
+research_escalation_slack_id: U0C86KG8N5R
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -19,48 +21,31 @@ requested_main_effort: high
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/c1-capital-utilization-20261021/TASK.md
-report_path: RESULTS/c1-capital-utilization-20261021/REPORT.md
-accepted_input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
-accepted_at: 2026-10-21T07:41:02.435833+00:00
-native_receipt_turn_id: 01a15d65-a125-7133-b18b-067e56775dae
+task_path: RESULTS/c1-autonomous-roadmap-20261021/TASK.md
+report_path: RESULTS/c1-autonomous-roadmap-20261021/REPORT.md
+accepted_input_blob_sha: null
+accepted_at: null
+native_receipt_turn_id: null
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
-activation: DIRECT_USER_DO_IN_ORIGINAL_CODEX
-continuation_policy: ROADMAP_CAPITAL_DIAGNOSIS_IMPROVEMENT_VALIDATION_TO_DECISION_POINT
-predecessor_task_id: c1-repaired-baseline-research-20261021
+writer_status: NOT_STARTED
+writer_stopped: null
+activation: SLACK_ORIGINAL_PROJECT_AGENT
+continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
+predecessor_task_id: c1-capital-utilization-20261021
 predecessor_status: BLOCKED
-predecessor_research_status: BASELINE_ADOPTED_AND_BOUNDED_IMPROVEMENT_COMPLETE
+predecessor_research_status: CAPITAL_CAUSES_DIAGNOSED_AND_BOUNDED_RULE_REJECTED
 predecessor_writer_stopped: true
 predecessor_completion_sha: null
-predecessor_result_source_sha: 8e1b86d818764f877a8f2ca5157a6292b37d83d7
-predecessor_task_path: RESULTS/c1-repaired-baseline-research-20261021/TASK.md
-predecessor_task_blob_sha: be27eeca4ee553655892137ec60b9f6465dc55e1
-predecessor_ci_record: RESULTS/c1-repaired-baseline-research-20261021/CI_STATUS.json
-predecessor_cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39549299404
-before_input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
-before_state_blob_sha: 4780d4a8a4a42fdc53549b0017b5c705524fdd7c
+predecessor_result_source_sha: 2b352bcbb9e21c2409e79a73c02fb1b0bda2faa9
+predecessor_task_path: RESULTS/c1-capital-utilization-20261021/TASK.md
+predecessor_task_blob_sha: 61fdbd38e098469b3ef02af2e9f6675575d47af7
+predecessor_ci_record: RESULTS/c1-capital-utilization-20261021/CI_STATUS.json
+predecessor_cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39573870478
+before_input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
+before_state_blob_sha: b0b269aa844d0a0bbd346126e33bed224e3af8f9
 
-## 發布與接續
+使用者明示Slack派工至真正決策點，普通負結果／下一假說由Codey與原Agent自主續作，實質分歧交既有ClawCommander；不每個科學checkpoint要求使用者GO。完整範圍與預算只見固定INPUT，不新增治理層。
 
-使用者明示「加入並照roadmap做到下個決策點 透過slack派工」，已更新Roadmap及本次固定INPUT；當前僅發布，尚無native受理或執行TASK。發布後通知原Agent_AIStock核最新原Writer／同TASK去重，再交原thread一次；Slack送達不是受理，原Writer接手才填RUNNING、接受blob、真實turn與TASK。未知或衝突先status，不重送／另開Writer。
+目前僅發布，Slack送達與原生受理分開。原Agent核對原Writer與同task去重後只交一次；受理後先保存真實RUNNING／accepted blob／native turn及TASK並回讀。本次Slack根thread識別由通知補給，須帶入原Writer TASK；Writer無Slack工具則原Agent接球回報。不捏造受理／送達，不繞權威拒絕。
 
-前案已交付科學checkpoint且停止，仍BLOCKED／雲端CI未啟動，舊TASK／來源／CI及本base原INPUT／STATE保持可追溯。新工作有明確使用者授權，依契約已交付並停止語意獨立發布，不修改前案終態或宣稱publication-check PASS。完整scope、計算上限、現金時點／分母、原生分工與真正停點只見INPUT。
-
-accepted_publication_commit: 39fa8a644010596e450f9ea2d7618e81290e1b5b
-accepted_publication_state_blob_sha: 003d20626dd05004b5d2254f14c71cda499aad37
-mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
-admission_source: DIRECT_USER_DO_IN_ORIGINAL_CODEX
-slack_thread_observation: UNKNOWN_NO_CONFIRMED_CHANNEL_OR_TS
-
-research_status: CAPITAL_CAUSES_DIAGNOSED_AND_BOUNDED_RULE_REJECTED
-local_validation: PASS_240_TESTS_TWO_NEW_LEDGER_CHECKS_PACKAGE
-cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39573870478
-
-result_source_sha: 2b352bcbb9e21c2409e79a73c02fb1b0bda2faa9
-stopped_at: 2026-10-21T09:04:25.363755+00:00
-ci_run: 39573870478
-ci_job: 119134442801
-cloud_ci_pass: false
-slack_delivery: NOT_SENT_NO_VERIFIED_TASK_THREAD_IDENTIFIER
+前案已交付並停止，CI帳務待補、BLOCKED與completion_sha=null保持。本base保留舊INPUT／STATE，舊TASK／成果／CI不改；新使用者授權獨立發布，未執行或宣稱只允許COMPLETE/CANCELLED的publication-check通過。
