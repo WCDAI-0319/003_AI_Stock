@@ -1,0 +1,41 @@
+{
+  "receipt": {
+    "task_id": "c1-dual-target-gap-20261021",
+    "subtask_id": "gap-method-review",
+    "packet_sha256": "895280735748217cc662a5989612e8bf7dd15e6063c79863938acc26522ad9b0",
+    "native_call_sha256": "4db448447a4940fafb3a6b2a527b2f518f2a1657718c72293afb3c3be9f4c2dd",
+    "native_tool": "collaboration.followup_task",
+    "agent_id": "/root/transition_method_review",
+    "status": "completed",
+    "native_response": null,
+    "response_evidence_ref": "current-turn collaboration.followup_task(target=/root/transition_method_review) empty native response after REVIEW_CALL preparation",
+    "report": "No material arithmetic or accounting-method defect found within the allowed scope.\n\n- **P3 — Period wording:** `REPORT.md:74,78` calls code-level 2026 P&L「全年」. These outputs cover **2026-01-02–2026-10-12**, so use「期間」.\n- The bridge in `tools/dual_target_gap.py:69-97` telescopes correctly for equal-capital fresh accounts. Reported signs, component differences, gross/fee/net differences, monthly comparisons, and 2478/7610/6830 deltas agree with the permitted compact outputs.\n- Calendar matching and source receipt/file hashes are checked (`:114-146`); value flows include liquidation and same-day round trips (`:43-66`). Report language correctly treats the bridge as accounting allocation and preserves missing causal trace as UNKNOWN.\n- Independently unverified under this scope: exact annual-year claims (`REPORT.md:19`), July per-stock breakdown (`:76`), and dated 2478 fill chronology (`:78`). The permitted compact tables lack that granularity; this is an evidence limitation, not a demonstrated numerical defect.\n\nRuntime evidence: scoped source/output reads only; no edits, tests, ledgers, raw/features/state reads, or shared-data recomputation. Requested configuration: `gpt-6.1-sol/high`. Observed model, effort, token usage, and runtime certification: **UNKNOWN**.",
+    "completion_event": {
+      "type": "FINAL_ANSWER",
+      "sender": "/root/transition_method_review",
+      "payload": "No material arithmetic or accounting-method defect found within the allowed scope.\n\n- **P3 — Period wording:** `REPORT.md:74,78` calls code-level 2026 P&L「全年」. These outputs cover **2026-01-02–2026-10-12**, so use「期間」.\n- The bridge in `tools/dual_target_gap.py:69-97` telescopes correctly for equal-capital fresh accounts. Reported signs, component differences, gross/fee/net differences, monthly comparisons, and 2478/7610/6830 deltas agree with the permitted compact outputs.\n- Calendar matching and source receipt/file hashes are checked (`:114-146`); value flows include liquidation and same-day round trips (`:43-66`). Report language correctly treats the bridge as accounting allocation and preserves missing causal trace as UNKNOWN.\n- Independently unverified under this scope: exact annual-year claims (`REPORT.md:19`), July per-stock breakdown (`:76`), and dated 2478 fill chronology (`:78`). The permitted compact tables lack that granularity; this is an evidence limitation, not a demonstrated numerical defect.\n\nRuntime evidence: scoped source/output reads only; no edits, tests, ledgers, raw/features/state reads, or shared-data recomputation. Requested configuration: `gpt-6.1-sol/high`. Observed model, effort, token usage, and runtime certification: **UNKNOWN**."
+    },
+    "completion_evidence_ref": "current turn final event from /root/transition_method_review after gap-method-review followup; starts No material arithmetic or accounting-method defect",
+    "runtime_observation": {
+      "model": "UNKNOWN",
+      "effort": "UNKNOWN"
+    }
+  },
+  "integration": {
+    "task_id": "c1-dual-target-gap-20261021",
+    "subtask_id": "gap-method-review",
+    "native_admitted": true,
+    "agent_id": "/root/transition_method_review",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "0512c0ccf3fdd7deab7dd4e29048d762434a196daf34c695705c295f954eb02f",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "No material arithmetic or accounting-method defect found within the allowed scope.\n\n- **P3 — Period wording:** `REPORT.md:74,78` calls code-level 2026 P&L「全年」. These outputs cover **2026-01-02–2026-10-12**, so use「期間」.\n- The bridge in `tools/dual_target_gap.py:69-97` telescopes correctly for equal-capital fresh accounts. Reported signs, component differences, gross/fee/net differences, monthly comparisons, and 2478/7610/6830 deltas agree with the permitted compact outputs.\n- Calendar matching and source receipt/file hashes are checked (`:114-146`); value flows include liquidation and same-day round trips (`:43-66`). Report language correctly treats the bridge as accounting allocation and preserves missing causal trace as UNKNOWN.\n- Independently unverified under this scope: exact annual-year claims (`REPORT.md:19`), July per-stock breakdown (`:76`), and dated 2478 fill chronology (`:78`). The permitted compact tables lack that granularity; this is an evidence limitation, not a demonstrated numerical defect.\n\nRuntime evidence: scoped source/output reads only; no edits, tests, ledgers, raw/features/state reads, or shared-data recomputation. Requested configuration: `gpt-6.1-sol/high`. Observed model, effort, token usage, and runtime certification: **UNKNOWN**.",
+    "integration_decision": "ACCEPTED_WITH_PERIOD_WORDING_FIX; root independently checks the omitted granular claims; no material method changes",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-dual-target-gap-20261021",
+  "producer": "5dc97a726047120e62ffea25c3016b936d182b45a1b72568a935fa9695b8522b",
+  "files": {
+    "defer_context.csv": "5006d269c9b153b5919b71c77865094393485d078a2723a6da4333a9cee82306",
+    "linked_gap_daily.csv": "b24a8c5e1cd1211bd89198c5d98105b0aedad625567680aa3429bed03f0e677e",
+    "mechanisms.csv": "d1c810716bcd4a6054283130c48fea4496ff8b0d64439ef97b6f53a272cadb07",
+    "monthly_pnl.csv": "4ef750ea0a55199783d786bcda78711b8495b13e4a9d84bd27a496929a749c25",
+    "pair_stock_delta.csv": "5cf98f8b4858e9d9a59effaaa6281736351437502e4114c65df8903c61b7bb18",
+    "stocks.csv": "4e54983273bedca0e8d21cfd5b93fd32295fa65160bb9c0ffa0f387f99f5954c",
+    "stock_daily.csv.gz": "35f90d52d68930895c0b23e440e36d1d22b5aaee9e2a310cea73c78061a2fde0",
+    "targets.csv": "772bb35b949091255af6f7ffc6b5cc765d54bb9cc8e33731a2b98a84d02543c9",
+    "SOURCE_INDEX.json": "0d82ddcad238c029cde3b41573d53263a4c141cdf6f77028d53e685bfff99085",
+    "ACCOUNTING_CHECKS.json": "738a979a9a799ebbc01512a0370b2d267f244403731ebc00569794e6743fc72a"
+  }
+}

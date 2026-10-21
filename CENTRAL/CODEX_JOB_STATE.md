@@ -28,9 +28,9 @@ request_id: null
 native_receipt_turn_id: 01a15bff-f2a8-7cb1-ba5d-b58568186252
 completion_sha: null
 writer_stopped: false
-research_status: SOURCE_REVIEW
-local_validation: NOT_RUN
-cloud_ci: NOT_RUN
+research_status: DIAGNOSTIC_COMPLETE
+local_validation: PASS_5_AFFECTED_SAVED_OUTPUT_PACKAGE_19_LINKS
+cloud_ci: PENDING_EXACT_SOURCE
 predecessor_task_id: c1-state-transition-attribution-20261020
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true

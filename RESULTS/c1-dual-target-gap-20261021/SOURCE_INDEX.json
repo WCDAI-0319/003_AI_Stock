@@ -1,0 +1,182 @@
+{
+  "task_id": "c1-dual-target-gap-20261021",
+  "sources": {
+    "RESULTS/c1-preopen-35bps-candidates-20261016/LEDGER_INDEX.json": "4a3e79fbf3198513f4de0c74c2bd8bf01ed63706701c560aa3f8a58e58c1b474",
+    "RESULTS/c1-position-exit-confirmation-20261018/LEDGER_INDEX.json": "9a830f4578d1fa6a2219f7b8f3dab172fff727355e7002bf846d464bd55f6396",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/HISTORICAL.json": "e368d721afbbdd8a3bf355965dd70dd71825c3d034ed068e5a21c119053db287",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/receipt.json": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/daily_account.csv": "5f6bacc6cb3ba51f956cbcf034cb3bf6b0bdb1a6ecc75426020ec62ab6442a03",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/receipt.json": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/daily_account.csv": "70d2948ee1612afd051dadca295c92e9e449b5b123a4646b65b654b7d3c34cae",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/receipt.json": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/daily_account.csv": "810fee021124b9ab0c88c394b586b2c0b0ab83ae21613e139e7e711537d59465",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/receipt.json": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/daily_account.csv": "8f7c200568cfe01bb4e0cbba2bb05f039d8b9ef4be64365238cd451dc0b3fbd0",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/FORWARD_DIAGNOSTIC.json": "d6c8a5df7936ed2373b857ba7739d9b8dc57ff0fd0165c114ca1c7bc1b3fcae6",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/receipt.json": "d19c4bf840e3671f596d7efe2b32a455ede6d131fdbeb772677402535ba0dbff",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/daily_account.csv": "cb45da83b833de90771ad2339513b8ae1bb58580c41bc7ac5c1aa7d8bddd3b44",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/receipt.json": "4a1a7c2a6b972ff3b753b85c29d4ae7442794f1dc5b9b6a6613451accf5a2fc0",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/daily_account.csv": "a8024faf0e38ab1893f2600c998d514f2626b13dd164428468d97f9ec3aee924",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/receipt.json": "b16b88072f6f11105ef8accea094d762da05d992013e82ce20a9964cd312a41e",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/daily_account.csv": "0851d21639144c75d576452eb8a3418cd352729caa3d90a7ae421a8503d44228",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/e26e1dc8757125320ff74376/receipt.json": "9c9b6e0d9a1624489b6655ff5ef080993fc47ce00b66f253b3fa0b53f5155769",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/e26e1dc8757125320ff74376/daily_account.csv": "9fa88ac394b8eae9a02ce39899e6afb9920db0c22dc51dda949a57b46054b5fe",
+    "RESULTS/c1-position-exit-confirmation-20261018/HISTORICAL.json": "6df3ba90da208932fdae205c0459e3813cd4ecdda0d8c5eb9fb8e4d4c5c4a787",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/receipt.json": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/daily_account.csv": "5554af242c6167a89a18a81acfea65c00913559ecb678ab548eaf03aaff69fd7",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/receipt.json": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/daily_account.csv": "8244f9fc3b3a9bb18f97cc8ec52f284dcd6ea8f90f363ea8a421fa9063db8b20",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/receipt.json": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/daily_account.csv": "92415fe1c69a923e44f3aea1952b8bf01fe667a35a191158ca9b445031426967",
+    "RESULTS/c1-position-exit-confirmation-20261018/FORWARD_DIAGNOSTIC.json": "91dae58f2edb486989f30ad885e7c538976cb424e486ddb0f1c2fa59778e5402",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/receipt.json": "af61cb6c137c19d72a3ada217577bcbf24a9f7c3a957e7b4f11844191290c5e7",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/daily_account.csv": "1d75f55a4f326d58980a9687d38e3500641aeb9dd47fad9637f6ce699d205212",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/receipt.json": "0494ae33ded011e88b2e5ae2151518b1170e670d0d31562a52c98ce553641f99",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/daily_account.csv": "53e6e890095eafdd577d6fe80b493f9f44399b599394165e45339fa9ebe885c2",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/receipt.json": "f01206133ad57171121df349949a16a2b237004d05ef2b28f4d9ef5673f022cd",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/daily_account.csv": "8f47f40538974ac8d85ec805c372864dbbf05009fe31a6fb867ab903022aca6e",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/holdings.csv.gz": "e0ce9ccbf198345b995fd7ca16daa68231547e53eee1ce2d67ea855aec533397",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/fills.csv.gz": "97b692b2835d255707c7a9857bdc5d549fb68761fb33648cd596cc0d3242a1c4",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/orders.csv.gz": "3c896333610da745f8dd40b5023c4bc5b07603ec0db64ac552fb3f7f74ab9fe8",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/stock_attribution.csv": "48191a78d99914f3e36cff3a7d89f97511c9cdf877082b3f7b8f755ad0032c7e",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/planner_daily.csv": "c0e31becb220eb5ff4739d51cfaea8dffd33c13ca44b4d189a11a74ad1e71144",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f/risk_daily.csv": "015438e07b29052b7691a6cd6f1f4f85afbc8f9d3d44a9e69f9794556caed202",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/holdings.csv.gz": "828037691f533c3194c2bd3c82b07c411542e760dc91c9a1f4db5f1cedf266b5",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/fills.csv.gz": "ce46b158f6b5177c5cd2476b1f9e5ebbe0997582954c9abe6e6c935d59415463",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/orders.csv.gz": "5a5cfc8845a95cfd24164de2a3997762fa7ff6516aeee4cf54648e7a5fdfaf12",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/stock_attribution.csv": "1d5b45081e9e96d623301d9d42a14df2cb13c6a0e6fcc50efa3752828b51b13d",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/planner_daily.csv": "1f034abb1b03f2d88ae2aa07bf6daec4f052cba89a98d2f530ca7e9af57b6eef",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c/risk_daily.csv": "015438e07b29052b7691a6cd6f1f4f85afbc8f9d3d44a9e69f9794556caed202",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/holdings.csv.gz": "4add038bd55a78449548e0ddc21fb9c3767b8e07751f8d42fee87a831736a183",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/fills.csv.gz": "3349277b5a4fc4f2def09bcfce32e3d918b320d1ae81a76f1f0e249a904dc097",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/orders.csv.gz": "539aa3fbf1d73d94ceb5e9959a354badadbacf8a3f8bf988199de527af7eb91a",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/stock_attribution.csv": "9dd7b233a0d70cf2b0fd719e050254dc9f4e6a25f428fd833367f4c84fc3f268",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/planner_daily.csv": "605725d2f1813ba7e33bdf6d8542413533356b5c32f4dd8911b463c53d3e1e7b",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558/risk_daily.csv": "015438e07b29052b7691a6cd6f1f4f85afbc8f9d3d44a9e69f9794556caed202",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/e26e1dc8757125320ff74376/holdings.csv.gz": "ff34e604e14b4f263d2ce414f33fb79c637ac20500b4f76f6d2ac579b0046191",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/e26e1dc8757125320ff74376/fills.csv.gz": "4b85bf45865bd16daeb371bf55634731c2f854f5d1c69ee676609d8c70670fb5",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/e26e1dc8757125320ff74376/orders.csv.gz": "d2cca6d14a7fec372f83035a23bcaedee5a563ed1fd7638f35661a9b819bfae6",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/e26e1dc8757125320ff74376/stock_attribution.csv": "da80b11c20370b90796c17ffb121db309f866c831466f0f13670cc43d50c9e92",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/holdings.csv.gz": "a0dfec2cbfb4a23365fb8111291055fd0834c3ed9d6fc0ed2009ebce49befd29",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/fills.csv.gz": "5fd5d9db00778489bf352c41762b6f1b67c7d43f2e9e15e98dbbb119534e3950",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/orders.csv.gz": "70f90a57c47ae3af3bbe99f1099de57ddd5d5fbb62914bdac22b280bdcbd8829",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/stock_attribution.csv": "eed721427f1cc1cfe78b4f0594f25c12dab51905b828aae0fe3fc4ff6e8a64ee",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/planner_daily.csv": "7329d61f33f02da9e107bbd82427f7ee9807a9f56b3f63d1e2b7a9082c788881",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/risk_daily.csv": "f35afb5c42fe0d28a3a88b249a1cc36d52f4b552cd076f877e3993eb6cf88d67",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95/position_exit_events.csv.gz": "4d803d3fbb392f2978c7d7d39cbcbbd10f9e2c6597309dd7b6edb634fd0e94b6",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/holdings.csv.gz": "43ab33032245adb240206bd37679c0948a52cf4e1c0950e4ce40595504a17fd5",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/fills.csv.gz": "e95c5a5d7f2a9caf69c250afa13f464dfef807846b65b71822571179357cc1dd",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/orders.csv.gz": "668e673d243e1157c4580346949817eb689778cde30946871d284c15363e4de9",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/stock_attribution.csv": "954f329c788cc40895e8acbea4c8e5bfa5c8bb3bf6eb034ac28872c784c73c9f",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/planner_daily.csv": "33a406d7644bcf0159e04d5813ea36139c22ba0edab1e2bf0e716e1617769a80",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/risk_daily.csv": "f35afb5c42fe0d28a3a88b249a1cc36d52f4b552cd076f877e3993eb6cf88d67",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610/position_exit_events.csv.gz": "cfda91e1897d5a4808d1f5e843c5d5a38460e6640730fbb08cf424a3f5eefd11",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/holdings.csv.gz": "b60b27e88d9a616a24e8b7038121eadee91bce0e3f7075370f61f7f2f4b02799",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/fills.csv.gz": "7e0a9a5f27d015018f851ebe09af7b91d327e5a83a140fcbeff0e4916d43dc1d",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/orders.csv.gz": "5bb473c51d3f0c726c2430861a3493123316695e0ed3d828d1cccbee9ee2042b",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/stock_attribution.csv": "a9bf922b911eaf39288f5182225efb4a2e7dc24d2a15ef075f839a2db2e5f80a",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/planner_daily.csv": "e844fbe789ef52151fc5836b42eabb2afa506660a2c754b225f164cbcfdbbd43",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/risk_daily.csv": "f35afb5c42fe0d28a3a88b249a1cc36d52f4b552cd076f877e3993eb6cf88d67",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222/position_exit_events.csv.gz": "f143d13bf80739aa9da8e61cde68bc35405912877015c01074587e6d816c10fe"
+  },
+  "accounts": [
+    {
+      "id": "7f84b08abcfa93cdfaf94531",
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "period": "historical",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531"
+    },
+    {
+      "id": "53d326999ec3c72fe46d0cf5",
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "period": "historical",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5"
+    },
+    {
+      "id": "7c2e998319596c86487b6a7c",
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "period": "historical",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c"
+    },
+    {
+      "id": "f49e2fe0cce5796133c7f742",
+      "name": "0050",
+      "scenario": "benchmark",
+      "period": "historical",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742"
+    },
+    {
+      "id": "829b595b259b1f5edbdbf54f",
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "period": "2026",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/829b595b259b1f5edbdbf54f"
+    },
+    {
+      "id": "1a8a116e776e84ad51d4a89c",
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "period": "2026",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/1a8a116e776e84ad51d4a89c"
+    },
+    {
+      "id": "79eb91d0d8ac24c722333558",
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "period": "2026",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/79eb91d0d8ac24c722333558"
+    },
+    {
+      "id": "e26e1dc8757125320ff74376",
+      "name": "0050",
+      "scenario": "benchmark",
+      "period": "2026",
+      "folder": "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/e26e1dc8757125320ff74376"
+    },
+    {
+      "id": "93a174b71cfcb0355045d3cb",
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "period": "historical",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb"
+    },
+    {
+      "id": "4ac60bd3676c64db9fb68e21",
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "period": "historical",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21"
+    },
+    {
+      "id": "8ce72a9410206fd1888f5039",
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "period": "historical",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039"
+    },
+    {
+      "id": "8bc49a312a02ba6ff1d8fa95",
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "period": "2026",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8bc49a312a02ba6ff1d8fa95"
+    },
+    {
+      "id": "1e8312181d64baeaf0017610",
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "period": "2026",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/1e8312181d64baeaf0017610"
+    },
+    {
+      "id": "f41e9d6e4f4bc49da12ac222",
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "period": "2026",
+      "folder": "RESULTS/c1-position-exit-confirmation-20261018/ledgers/f41e9d6e4f4bc49da12ac222"
+    }
+  ]
+}

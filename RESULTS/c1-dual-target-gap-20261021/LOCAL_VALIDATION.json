@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "affected_tests": {
+    "count": 5,
+    "result": "PASS",
+    "red": "import missing observed",
+    "green_log_sha256": "ea27b6d70a8c9558f0aac22313a5df2e4deea31e3188906d80bae6ced4ccbb6e"
+  },
+  "unaffected_tests": {
+    "count": 216,
+    "reused_source": "1aaa6e9abd6ba552f400607018c0b44b3102ac18",
+    "ci_run": 39449711710
+  },
+  "package": {
+    "status": "PASS",
+    "copied_identities": 726,
+    "unchanged_calculation_files": 17,
+    "frozen_profiles": 4,
+    "log_sha256": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f"
+  },
+  "relative_links": 19,
+  "source_hashes": 77,
+  "pair_delta_reuse_rows": 266,
+  "raw_bridge_max_error_pp": 2.1316282072803006e-14,
+  "root_granular_checks": {
+    "q6_july_top3_net_pnl": -424155.7925,
+    "q6_july_top3_share": 0.5726794334958799,
+    "q6_apr_jun_x_minus_f0": -211601.14555956586,
+    "q6_2478": [
+      {
+        "scenario": "F0",
+        "first_buy": "2026-06-12",
+        "last_sell": "2026-07-03",
+        "net_pnl": 72683.24524999999
+      },
+      {
+        "scenario": "X_local",
+        "first_buy": "2026-06-18",
+        "last_sell": "2026-07-06",
+        "net_pnl": -19179.44975
+      }
+    ]
+  },
+  "new_wallets": 0,
+  "account_replays": 0,
+  "feature_builds": 0,
+  "new_2026_data": 0,
+  "jev_api_calls": 0,
+  "observed_runtime": "UNKNOWN",
+  "tokens": "UNKNOWN",
+  "source_ci": "PENDING",
+  "supplemental_files_sha256": {
+    "raw_gap.csv": "07a0a74b482901884efecb56a7f3d7b2efca1d2f76d9821f42821a977dd8464b",
+    "REUSE_AUDIT.json": "e20f9b29b475a9c287d183aa85913f1f9e72159dcd5d726bd2bcbff107e66ce7",
+    "REPORT.md": "fe67cc9cf64e7efa5e9793783fb6fa70bcb698b4e04d8faf4f5f422592df38ad",
+    "REVIEW_RECEIPT.json": "b641c2e362cc7de809bf5ab573421eb90773d22d94ef886a0c60a147cec05eea"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "saved_hashes": 10,
+  "stock_sums": 7,
+  "linked_gap_accounts": 6,
+  "new_accounts": 0,
+  "simulations": 0,
+  "replays": 0,
+  "scope": "saved output totals/identity/linked bridge; prior independent wallet receipts reused, no account execution"
+}

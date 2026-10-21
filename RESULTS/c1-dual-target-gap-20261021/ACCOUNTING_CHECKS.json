@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "accounts": [
+    {
+      "id": "829b595b259b1f5edbdbf54f",
+      "days": 186,
+      "cash_identity_max_error": 2.3283064365386963e-10,
+      "stock_flow_nav_max_error": 5.238689482212067e-10,
+      "stock_pnl_total": 472745.4144330581,
+      "nav_profit": 472745.41443305835
+    },
+    {
+      "id": "1a8a116e776e84ad51d4a89c",
+      "days": 186,
+      "cash_identity_max_error": 1.7462298274040222e-10,
+      "stock_flow_nav_max_error": 7.712515071034431e-10,
+      "stock_pnl_total": 502105.959824592,
+      "nav_profit": 502105.9598245921
+    },
+    {
+      "id": "79eb91d0d8ac24c722333558",
+      "days": 186,
+      "cash_identity_max_error": 2.3283064365386963e-10,
+      "stock_flow_nav_max_error": 5.238689482212067e-10,
+      "stock_pnl_total": 476042.8254830581,
+      "nav_profit": 476042.8254830581
+    },
+    {
+      "id": "e26e1dc8757125320ff74376",
+      "days": 186,
+      "cash_identity_max_error": 0.0,
+      "stock_flow_nav_max_error": 3.8198777474462986e-11,
+      "stock_pnl_total": 762915.6310850787,
+      "nav_profit": 762915.6310850787
+    },
+    {
+      "id": "8bc49a312a02ba6ff1d8fa95",
+      "days": 186,
+      "cash_identity_max_error": 2.3283064365386963e-10,
+      "stock_flow_nav_max_error": 4.874891601502895e-10,
+      "stock_pnl_total": 373246.56156303216,
+      "nav_profit": 373246.561563032
+    },
+    {
+      "id": "1e8312181d64baeaf0017610",
+      "days": 186,
+      "cash_identity_max_error": 3.5061020753346384e-10,
+      "stock_flow_nav_max_error": 5.093170329928398e-10,
+      "stock_pnl_total": 371532.7418544933,
+      "nav_profit": 371532.7418544933
+    },
+    {
+      "id": "f41e9d6e4f4bc49da12ac222",
+      "days": 186,
+      "cash_identity_max_error": 2.3283064365386963e-10,
+      "stock_flow_nav_max_error": 4.3655745685100555e-10,
+      "stock_pnl_total": 377060.3417380323,
+      "nav_profit": 377060.3417380322
+    }
+  ],
+  "new_accounts": 0,
+  "simulations": 0,
+  "replays": 0,
+  "feature_builds": 0
+}

@@ -1,9 +1,7 @@
 # 目前狀態
 
-c1-state-transition-attribution-20261020 COMPLETE／原C_AIStock_1停止。成果source1aaa6e9abd6ba552f400607018c0b44b3102ac18已push核遠端，[exact-source CI39449711710](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39449711710) completed/success，實際216 tests／168.076秒及package PASS。本機12新增合成、保存產物與111連結PASS；接受b57575e與成果版分開。[REPORT](../RESULTS/c1-state-transition-attribution-20261020/REPORT.md)、[TASK](../RESULTS/c1-state-transition-attribution-20261020/TASK.md)、[STATE](CODEX_JOB_STATE.md)保存限定交付與停止。
+c1-dual-target-gap-20261021：原C_AIStock_1已接受並同步1296f9f，固定INPUT a138bdbe不改；目前共享診斷／本地核對完成，成果source待發布及exact-source CI，原Writer仍RUNNING，未稱終態。當前真實狀態見[STATE](CODEX_JOB_STATE.md)／[TASK](../RESULTS/c1-dual-target-gap-20261021/TASK.md)。
 
-九份原35bps歷史帳戶一次join產生523,935狀態事件／17,094賣出循環；九帳戶相關，不是獨立樣本，完整跨帳戶unique鍵62,196。恢復價格探針大量沒有正需求；H2真正可識別恢復scene每候選93～94件，需求→委託及委託→首成中位0/P90約1session。不支持現在普遍縮短確認或提價，沒有新規則建議／策略收益。12新增合成、package及保存事件／費用／PIT核對PASS；原204未受影響測試復用。回測／帳戶重播／特徵重建／新2026／Jev API均0。
+[REPORT](../RESULTS/c1-dual-target-gap-20261021/REPORT.md)比較六固定35bps/OHLC/Preopen候選與同引擎0050：歷史140.66～168.74倍、F0各8/9、X_local各9/9；2026 fresh截至10/12，F0+47.27～50.21%、X+37.15～37.71%，0050+76.2916%，六套未同時達雙目標。七保存2026帳戶價值流／費用／cash/NAV對帳，非新帳戶或可追回alpha；沒有新單規則建議。五新增合成、77來源hash、266原delta復用核對、package及19連結PASS；舊216受影響外測試本地復用。新策略／回測／帳戶重播／特徵／2026新資料／Jev API均0，Champion／FREEZE不變。
 
-[INPUT](CODEX_INPUT.md)為固定e949e732／bb66dee9發布正文，發布未受理敘事是當時快照；當前接受／完成證據看STATE／TASK。原研究／負結果／Champion／FREEZE不變；既有2026至10/12已曝光分類不變，外部驗收及通知沒有新證據就不代簽。
-
-前案[governance-simplification](../RESULTS/governance-simplification-20261020/REPORT.md)已COMPLETE／停止，source0270ee5／CI39404287434 PASS；本輪不再治理修整。歷史從[單一索引](../RESULTS/RESEARCH_INDEX.md)到原REPORT／TASK，未來順序見[ROADMAP](ROADMAP.md)，實盤／資料缺口見[OPEN_PROBLEMS](OPEN_PROBLEMS.md)。Gateway／Workboard／共用plugin未操作；有效runtime／tokens與省費UNKNOWN。
+前案[c1-state-transition-attribution](../RESULTS/c1-state-transition-attribution-20261020/REPORT.md)COMPLETE／停止，source1aaa6e9／CI39449711710 PASS216tests/package；[governance-simplification](../RESULTS/governance-simplification-20261020/REPORT.md)source0270ee5／CI39404287434 PASS。原研究證據原位保存；不得重跑或改稱新OOS。未見資料0，實際runtime/tokens/費用UNKNOWN，Gateway／Workboard／002未操作，外部驗收未代簽。研究順序見[ROADMAP](ROADMAP.md)，歷史從[單一索引](../RESULTS/RESEARCH_INDEX.md)到原REPORT，實盤缺口見[OPEN_PROBLEMS](OPEN_PROBLEMS.md)。

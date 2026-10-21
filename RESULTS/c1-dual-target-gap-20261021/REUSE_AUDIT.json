@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "source_hashes": 77,
+  "pair_delta_matches_original_rows": 266,
+  "pair_delta_max_error": 4.0745362639427185e-10,
+  "reused_reports": {
+    "RESULTS/c1-position-exit-confirmation-20261018/stock_attribution_delta.csv": "ce4cfd62fa762ffeb03723fbf862a0d80d064bd77f351ef4bf4f73265066febf",
+    "RESULTS/c1-position-exit-confirmation-20261018/REPORT.md": "2cceca1455065ae4b359351d11701169cb861b764038037342fbd31a2fcbc203",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/REPORT.md": "bd701b798f53a6638982e051c9d406609228ef6c76ba47674e674a2b48e5279a",
+    "RESULTS/c1-buy-fill-wallet-20261016/REPORT.md": "9bc17f5b63aa26d48d9c25b4300b61e360a098bc23577c406f3447e0e69d5828",
+    "RESULTS/c1-state-transition-attribution-20261020/REPORT.md": "5c21069b99b6aa8e2a2d41f7f974c83693e8a5bf90baa69c22ba960437587a32",
+    "RESULTS/c1-h2-20261019/REPORT.md": "4b9e8e7406c4e1622847085c26b68e222c293763a992cb416ffea5b4e8885bae",
+    "HISTORY/research_snapshots/c1_2024_2026_plan_20261013/FINDINGS_AND_IMPROVEMENT_PLAN.md": "af9f7e52fffd40381872aba6f04b1aa6824b7ffbed30d08e2245548a96cbddd6"
+  },
+  "new_accounts": 0,
+  "account_replays": 0
+}
