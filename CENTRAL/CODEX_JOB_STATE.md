@@ -1,14 +1,14 @@
-# 目前派工：歷史缺價估值與拒單核對
+# 目前派工：歷史行情完整性修復至 checkpoint
 
-task_id: c1-stale-valuation-audit-20261021
-status: COMPLETE
+task_id: c1-data-integrity-repair-20261021
+status: PUBLISHED_NOT_ADMITTED
 publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: true
+native_codex_started: false
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 13b08cb9dc3ef3825893149466f1967abde3bc7b
-dispatch_base_main: 6047fddf76ad3edf5e287214b357cd91b44a5341
-decision_source_sha: 6047fddf76ad3edf5e287214b357cd91b44a5341
-executor: 原C_AIStock_1；唯一正式Writer
+input_blob_sha: 50ebea498921b0162d1c088905670e76a65ec7a9
+dispatch_base_main: f1d43512bfcadc0b676df52943c0c1e59cee4985
+decision_source_sha: f1d43512bfcadc0b676df52943c0c1e59cee4985
+executor: 原C_AIStock_1（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 work_class: L3
 recommended_main_work_class: L3
@@ -18,41 +18,31 @@ requested_main_effort: high
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/c1-stale-valuation-audit-20261021/TASK.md
-report_path: RESULTS/c1-stale-valuation-audit-20261021/REPORT.md
-accepted_input_blob_sha: 13b08cb9dc3ef3825893149466f1967abde3bc7b
-accepted_at: 2026-10-21T02:58:23.873455+00:00
-native_receipt_turn_id: 01a15c63-221e-7340-8221-11c1f550f0ee
-completion_sha: 53c0246220bf4947cb7e5191dfb9ff54e74ed794
-writer_status: STOPPED
-writer_stopped: true
+task_path: RESULTS/c1-data-integrity-repair-20261021/TASK.md
+report_path: RESULTS/c1-data-integrity-repair-20261021/REPORT.md
+accepted_input_blob_sha: null
+accepted_at: null
+native_receipt_turn_id: null
+completion_sha: null
+writer_status: NOT_STARTED
+writer_stopped: null
 activation: USER_DO_JOB_IN_ORIGINAL_CODEX
 slack_dispatch: DISABLED_BY_USER
-predecessor_task_id: c1-dual-target-gap-20261021
-predecessor_status: BLOCKED
-predecessor_research_status: DIAGNOSTIC_COMPLETE
+continuation_policy: AUTONOMOUS_WITHIN_FIXED_SCOPE_UNTIL_MATERIAL_CHECKPOINT
+predecessor_task_id: c1-stale-valuation-audit-20261021
+predecessor_status: COMPLETE
 predecessor_writer_stopped: true
-predecessor_completion_sha: null
-predecessor_result_source_sha: 4a310332875fc30e76de20b9d91bb89be08fb6ae
-predecessor_task_path: RESULTS/c1-dual-target-gap-20261021/TASK.md
-predecessor_task_blob_sha: 26ba16914cb0eb7e597fd1a58cc8e0c1b18d5b68
-predecessor_ci_record: RESULTS/c1-dual-target-gap-20261021/CI_STATUS.json
-predecessor_cloud_ci: BLOCKED_ACCOUNT_BILLING_NOT_STARTED_39526830534
-before_input_blob_sha: a138bdbe669d2c00b1ba5904f610a2cc10c17be4
-before_state_blob_sha: d3c011dae528a53f5cbe456d39a30a79f14c7fa8
+predecessor_completion_sha: 53c0246220bf4947cb7e5191dfb9ff54e74ed794
+predecessor_task_path: RESULTS/c1-stale-valuation-audit-20261021/TASK.md
+predecessor_task_blob_sha: af1531acb3c732f2ad1f76fefd23a7b4f58c3866
+before_input_blob_sha: 13b08cb9dc3ef3825893149466f1967abde3bc7b
+before_state_blob_sha: 5cbe99b916243551354fa63a4bccc4326e00d5ee
+legacy_ci_pending_task_id: c1-dual-target-gap-20261021
+legacy_ci_pending_source_sha: 4a310332875fc30e76de20b9d91bb89be08fb6ae
+legacy_ci_pending_record: RESULTS/c1-dual-target-gap-20261021/CI_STATUS.json
 
-## 發布事實
+## 發布與接續
 
-本包僅發布，等待使用者在原Codex輸入do job；未建立執行TASK、未呼叫宿主、未發Slack，沒有新受理證據。原Writer接手才填RUNNING、接受INPUT blob與真實turn。
+本次依使用者「不要一動一動做；找原因並嘗試解決，做到下一checkpoint」指示，發布一張完整問題工單，範圍固定見INPUT。未啟動原生工作、未建立執行TASK或發Slack；等待使用者在原Codey do job。原Writer核同TASK與最新身分後，先同步真實接受／RUNNING與TASK，再定位→修復→驗證，不在普通步驟完成時另等GO。
 
-前案已交付並停止，仍BLOCKED而非COMPLETE；前案原TASK／CI證據及本base的原INPUT／STATE可追溯。本次無前案雲端CI依賴，不改舊終態或宣稱publication-check PASS。完整固定範圍與既有guard適配缺口見INPUT；若最新Writer實況與停止證據衝突，停止接手而不重送。
-
-accepted_publication_commit: 624722e9db9e85923a8a462dad56c02f6a4f2e90
-accepted_publication_state_blob_sha: 3eb53a4a3fa576872c6e74eb11f2fa837d4a6f91
-research_status: SAVED_AUDIT_COMPLETE
-
-result_source_sha: 53c0246220bf4947cb7e5191dfb9ff54e74ed794
-completed_at: 2026-10-21T03:10:08.062641+00:00
-local_validation: PASS_44_SOURCE_HASHES_1_OFFICIAL_7_ACCOUNTS_SAVED_TABLES
-cloud_ci: NOT_REQUESTED_DOCUMENT_ONLY_SKIP_CI
-validation_record: RESULTS/c1-stale-valuation-audit-20261021/VERIFIED.json
+前案TASK／STATE已核COMPLETE、停止與同一completion SHA。前案原INPUT／STATE仍在本base可回查，原報告與帳戶不改。更早雙目標案雲端CI仍帳務BLOCKED，與本包本地有效工作分開；不宣稱該CI通過或已結案。
