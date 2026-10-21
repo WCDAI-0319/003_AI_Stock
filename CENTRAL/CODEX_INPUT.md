@@ -1,64 +1,60 @@
-# C1 歷史行情資料完整性：定位、修復、驗證至決策 checkpoint
+# C1 修復後基準與策略改善：自主研究至實質 checkpoint
 
-task_id: c1-data-integrity-repair-20261021
+task_id: c1-repaired-baseline-research-20261021
 repo: WCDAI-0319/003_AI_Stock
 status: PUBLISHED_NOT_ADMITTED
-base_sha: f1d43512bfcadc0b676df52943c0c1e59cee4985
-decision_source_sha: f1d43512bfcadc0b676df52943c0c1e59cee4985
-executor: 原C_AIStock_1（Codey）；唯一正式Writer／共享資料處理與帳戶計算者
+base_sha: b0a5bdd3966b5926cda902ffd609d707412c2c24
+decision_source_sha: b0a5bdd3966b5926cda902ffd609d707412c2c24
+executor: 原C_AIStock_1（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
-task_path: RESULTS/c1-data-integrity-repair-20261021/TASK.md
-report_path: RESULTS/c1-data-integrity-repair-20261021/REPORT.md
+task_path: RESULTS/c1-repaired-baseline-research-20261021/TASK.md
+report_path: RESULTS/c1-repaired-baseline-research-20261021/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 已定位歷史來源缺價，沿既有資料流程修復並對固定策略做帳務／PIT一致性驗證；不新增策略設計。
+main_recommendation_reason: 修復後既定C1框架內的來源／PIT、帳務歸因與有限機制驗證；不改研究目標或設計新架構。
 runtime_policy_path: CENTRAL/AI_RUNTIME_LEVELS.json
 runtime_policy_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-before_input_blob_sha: 13b08cb9dc3ef3825893149466f1967abde3bc7b
-before_state_blob_sha: 5cbe99b916243551354fa63a4bccc4326e00d5ee
+before_input_blob_sha: 50ebea498921b0162d1c088905670e76a65ec7a9
+before_state_blob_sha: 5626f3a0a62b656724e90601d4e6d39e0b529277
 
-## 使用者授權與完成界線
+## 授權、前案與接續方式
 
-使用者先GO追兩日缺價原因，並進一步要求：不要一動一動拆工；發布一個涵蓋完整問題的任務，由Codey找出原因、嘗試解決，做到下一個checkpoint或值得討論的決策點。本INPUT取代尚未發布的「只查來源」構想，授權下述定位→修復→驗證完整相依流程，一般定位／實作／測試／資料核對／固定策略比較自行接續，不逐步停下問GO、不每階段另派工。
+使用者已指示「Ok, go next」，並明確要求Codex自主判斷接續，避免例行結果又停下問GO。本任務授權採用修復後資料作研究比較基準、校正失效結論、判斷落後機制與X_local價值、實作有證據的有限改善及驗證，在同一TASK內連續推進；不是只交分析建議後停止。GitHub發布→使用者在原Codey do job，不透過Slack、不由外部GPT另啟Writer。
 
-模式固定為GitHub發布→使用者到原Codex do job；不通知Slack、不自行啟動原生Writer。前案c1-stale-valuation-audit-20261021已COMPLETE／writer_stopped=true，TASK／STATE completion_sha均53c0246220bf4947cb7e5191dfb9ff54e74ed794。先復用其REPORT、SOURCE_INDEX、VERIFIED與精簡CSV，不重做七舊帳戶整批抽取。更早雙目標案4a31033仍CI帳務BLOCKED，原TASK／CI紀錄保持；不是本包本地工作前置。
+前案c1-data-integrity-repair-20261021實質修復與七帳戶影響已交付／Writer停止；source070e9553093adc7ebf276cc3269dae2694cf3d41，TASK blobd1e6f98c544b1cda8dd550964ad433d14eb172e6與STATE blob5626f3a0a62b656724e90601d4e6d39e0b529277核對一致。前案仍BLOCKED／completion_sha=null，唯一欠項為雲端CI帳務未啟動39544752929；原TASK／CI_STATUS／輸入與來源原位可追溯，不能冒稱COMPLETE／CI PASS。發布依DISPATCH_CONTRACT「已實際交付並停止」及本次新授權，使用新鮮遠端HEAD／控制blob作non-force conditional update；本機publication-check只接受COMPLETE/CANCELLED的適配缺口已知，本次不宣稱該guard PASS、不改guard或偽造終態。更早4a31033欠驗亦保留；獨立已授權研究不等CI額度恢復。
 
-接手按README／CURRENT_STATUS／本INPUT與STATE／同TASK核同版本、原Writer身份、同task去重；先一次同步RUNNING／接受INPUT blob及真實turn、TASK，再實質工作。固定INPUT發布後不改；階段紀錄只留同TASK，不另建Plan／ACK／registry。若原Writer已在執行同task只觀察，不重送。
+do job時先核最新版本、原Writer／同task去重及停止證據；同步接受INPUT blob／實際turn與RUNNING／TASK後實質工作。前案有LF/CRLF替換造成STATE延遲同步，這次更新後須回讀結構化欄位確認，未成功不聲稱已同步，不擴寫治理工具。固定INPUT不改，接手／階段／驗證留同TASK。
 
-## 一張工作表、一路推進
+## 自主推進範圍
 
-A. 定位來源與缺漏層。以2023-05-25、2025-02-06為起點，復用975／1033個相鄰有價而中間缺價集合、119持倉列及兩日拒單結果。按日期×當時交易所別（上市／上櫃／未知）×來源階段（原始列／清理／合併／公司行動／最終panel）做交叉核對，查metadata與既存建置碼、cache來源manifest／audit；核證券代碼／日期型別、資料分頁或下載缺頁、join／filter等實際證據，不能憑股號或集中缺價就猜根因。原panel external_root/cache/history_ca_aligned.npz SHA256 fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1；精確來源由前案SOURCE_INDEX與DATA/SOURCE_MANIFEST定位。003 checkout外既有AI選股/research_output、Initial_Files及TW_Stock/DATA／002已授權來源遞迴唯讀，只按manifest及必要精確路徑讀，不廣掃無關舊庫。
+1. 校正與採用研究基準。
+直接採前案新manifest、1990筆來源修復、七新歷史帳本及核帳結果；明確舊X_local9/9已被修正為8/9，舊報告保持作當時資料身分，導航／目前模型說明與Roadmap如需更新只反映真實現況，不換Champion／FREEZE。三家族×F0/X_local＝六策略版本，另加0050，共七回測帳本；不混叫七種策略。
+來源／依賴一致者全復用，不重跑前案七歷史帳戶或226項未受影響測試。2026已曝光至10/12仍僅診斷；先靜態核既存2026資料、回看特徵／long／target／Controller是否依賴修正歷史。若無影響，精確綁hash復用舊2026；若受影響，固定原規則／原財務PIT／已保存2026日期與價格，在新身份只重建必要依賴及受影響fresh帳戶，基準0050同口徑。這是本包明示允許的來源校正，不抓新2026、不從修正歷史沿用錯誤特徵卻聲稱同版本。不要為確認依賴就全面重建或另跑策略。
 
-若既存原始列不足，允許從TWSE／TPEx等官方歷史來源取得上述固定日期及必要前後觀察、對應證券當時狀態；按交易所／日期批次查，記URL、取得時間、raw hash、調整座標、單位及時點限制。這是歷史價格／交易狀態修訂來源，不倒填財報vintage、不抓2026、不讀憑證或付費購買。非官方／調整口徑衝突且無法核實就UNKNOWN，不任選有利價格。官方來源受阻先用既存來源與合法等價查法，沿既有有限重試；不得以重啟服務或改權限繞過。
+2. 共享診斷並作範圍內決策。
+以修復後保存帳本比較2017–2025全段及問題2025，另列同口徑2026；同批讀取，按候選版本×持股／目標與權重×現金／買力×進出場／未成交×成本做交互核對。先復用舊時序／成本／現金報告，只補修正造成失效與缺證之處；不因原始gross接近0050就直接宣稱降費率可達標，35bps含總摩擦保持。
+判斷X_local能否保留其歷史增益、2025／2026代價來自何種可識別條件；從事前可得標籤而非特定年份／股號描述機制。原代表risk_quota6/F0缺三份可選Controller／Planner／risk trace，先用完整持倉／訂單／成交與其他帳戶證據；不僅為補trace重跑已完成帳戶，也不讓可選trace成無限前置。
+採用基準、撤回9/9、選擇保留F0／X_local作比較、合理否決無證機制都是原Codex範圍內決定，不回使用者逐項批准。既有資料仍不能識別原因時，不把相關性當因果或靠改名字重啟負結果。
 
-B. 修復已證實的同一根因。先保留原始來源、manifest、凍結引擎／策略／帳戶及前案報告原bytes。建立003下具名工作版本、新輸入manifest與忽略DATA/local修訂panel／cache，不覆寫原raw、原SOURCE_MANIFEST或舊收益。修復可證的擷取／解析／日期／交易所合併／清理等缺漏，補入有來源證據的實際行情；真實停牌、上市前／下市後及未知仍缺價，禁止插值、價格猜補、跨日ffill偽裝真實bar、改日曆刪掉壞日或取消STALE_MARK保護來美化收益。0050 2025-06-11～17有4:1分割停牌證據，必須保留，不能一併補成可成交。
+3. 有證據才進有限改善，自行驗證至結論。
+在任何新simulation前，將機制、事前輸入、固定規則／門檻及選優方式留本TASK；不要求使用者審批一般實驗。候選形成／門檻選擇只用2017–2025與既有可用資訊，全年一致、無贏家白名單／年度切換；不能依已曝光2026反覆調參或選winner。可做至多3項有來源支持的單機制假說、總計最多6個新完整歷史策略帳戶；只有單項歷史有正證才允許最多1個額外交互整合帳戶。原修復baseline全部引用；同一規則不同別名不重算，不做大網格或多成本／買價掃描。先篩證據再花計算，無支持可如實完成負結論，但須交有理據的排除與下一問題，而非只說建議再研究。
+新帳戶用2017–2025單一連續本金1m、35bps單邊、Preopen、原OHLC、盤前15實際票與既有交割／整零股抽象；遵守原PIT與前收決策，不改執行假設／費率來做出勝績。必要features／共用資料一次建立、同fingerprint續算／復用；重建來源有新身分，不改舊來源、帳戶或凍結引擎。
+依SPEC以歷史嚴格勝0050年數優先、再複利，MDD／集中／cash／換手如實揭露；若歷史正證，只把最多2個依歷史選定的候選各做一次既存2026 fresh診斷（0050精確復用），不據結果再改規則。兩目標分列，2026截至日期與已曝光選擇偏誤明示，不稱新OOS；未達不虛構達成。資料修復依賴需要的既定baseline更新不算新機制候選，但須逐一記理由防重算。
 
-靜態檢查2017–2025全期是否同樣根因／形狀；同根因且來源可證者可批次修，另記改動清單；不要把所有自然缺價都當同類錯誤。若浮現另一個重大獨立根因，保存發現與優先級，在適當決策checkpoint交付，不無限擴大研究。允許新增版本化資料流程碼、必要重現／核對入口及受影響測試；不改凍結計算模組，必要修正以新工作版本實作並綁原策略身份。
+## 真正停點
 
-C. 驗證一致性與固定候選影響。先驗修復前後date/code／OHLCV／公司行動／單位／交易所狀態、修改列與有效來源逐項對應，排除lookahead與虛構交易；測重要邊界及舊停牌保留。沿依賴圖在新身份下重建真正受影響的價格衍生features／targets／Controller輸入，固定原公式／參數及原財務PIT來源。不能僅換執行價仍沿用錯誤價格特徵，卻稱完整修復；無法精確重建依賴即列缺口，不偷偷換模型。
+完成上述基準／機制判斷／有支持的改善與帳務驗證後，交一份完整科學checkpoint（有改善或有充分負結論皆可），不要在「基準已更新」、「發現2025落後」或一個實驗完成時停止。
+只有下列情況才需使用者取捨並停止依賴動作：需要改SPEC目標／排序或交易／公司行動／PIT假設；正式換Champion或LIVE；需新來源權限／付款／憑證／服務重啟；另發現會使比較不成立的重大資料問題；已有實驗顯示必須超出上述研究範圍。給證據、已試方式、選項及推薦方案。超界時其他獨立已授權部分照做，不整包空轉。
+前案CI待補只是驗證欠項，不作新研究全部停止理由；不盲重試／付費。這是一次有界研究checkpoint授權，不是無期限自動優化。
 
-資料驗證與新舊依賴身份成立後，允許對固定三F0／三X_local及0050，各建一個2017–2025連續帳戶，用新manifest＋相同本金1m、35bps單邊含總摩擦、Preopen、OHLC、盤前15票及原策略規則，不改參數／候選排名標準。新資料身份的驗證帳戶是本包明確授權，不是重跑舊COMPLETE；舊七帳戶baseline精確引用，不為比較重新計算。先完成代表risk_quota6/F0＋0050驗證、排除資料／帳務錯誤後，自行續做其餘五個；每帳戶精確fingerprint續算／reuse，禁止同資料重複跑、費率／路徑／參數網格、年份白名單、年度重設或挑最好修補版本。
+## 執行與交付
 
-新資料／共同features只處理一次、單一計算者。報七候選的倍數／CAGR／逐年勝0050／MDD／費用／cash與原baseline差；交叉列來源修復層×受影響證券／日×拒單／決策變化×候選影響。能對帳的數額與無法識別的因果分量分開；有需要可從新舊既存帳本做有限事件鏈差異，不額外造大量消融帳戶。2026已曝光身份維持，本包不抓取、不重跑2026，不宣稱新OOS；本次不按修正後歷史結果重新優化策略、不換Champion／FREEZE。
+原主Agent維持L3／Sol High，不默默升級；依現有Planner一次整理工作包。共享raw／特徵／帳戶只有一位資料處理／計算者，通常原Writer單線，至多2位適任既有helper負責可獨立且不重讀資料的機制／程式或帳務審查；coordinator採納／修正與統整，不為每個檔案派人。沿現行OR與L級規則，升級限具體子工作；L6仍封印。Jev唯一配置略過，observed runtime／token未知保留UNKNOWN，不造節省數字。
 
-## checkpoint：何時值得回來討論
+只寫003本包新版本策略／必要工具／受影響測試、新manifest及ignored DATA/local、RESULTS/<task>與當前STATE／CURRENT_STATUS／RESEARCH_INDEX；模型說明／Roadmap只維護狀態與版本引用。原raw、Initial_Files／002遞迴唯讀，原SOURCE_MANIFEST／來源資料、全部歷史帳戶／報告／FREEZE／Champion及舊CI紀錄不可覆寫。不改治理、workflow、Gateway、Workboard、共用plugin或Slack。
 
-一般定位／讀檔／局部修復／測試或一個帳戶完成不是停點，繼續完成上列依賴。只在下列任一情況交付checkpoint並停止：
-- 正常完成：根因具證據、修復及資料驗證完成、固定七帳戶影響量化後，交完整REPORT／TASK／manifest／來源與驗證、成果SHA，提出一項下一步建議，不直接開始新優化。
-- 真正需取捨：官方來源衝突或不可恢復；修復需要改策略／執行／公司權利假設而非資料流程；無法保存原PIT依賴；要跨2026、換Champion、付費／憑證／權限或其他超界。回報已試方法、精確證據、影響及推薦方案；已可獨立完成部分仍完成保存，不只一句BLOCKED。
-- 發現重大新資料完整性問題，導致現有修復無法支持可信績效驗證：先完成已證實處理與靜態影響範圍，交結構性取捨，不假裝所有歷史問題已解。
-
-完成的是本問題到上述checkpoint，不是無期限自動研究。實質工作缺口及外部CI欠驗分列，缺雲端額度本身不使一般本地工作停頓。
-
-## 執行、驗證與交付
-
-原Writer維持L3／Sol High；沿execution-planner一次規劃相依步驟與配置，共用資料一人讀／算。適任既有agent優先；只有可獨立驗收且不重讀整批raw／不寫同檔的工作按現行OR規則原生外派，通常至多2位helper負責修復後來源／方法與帳務核對，coordinator整合採納／修正。不是每個子步驟都派一人。子工作L4須已定位一般方法不足的具體debug理由；不默默升級主Agent，L6仍須明示授權。Jev僅依現行唯一合法選項略過，runtime／tokens未知如實UNKNOWN。不得讓路由／文書另成無限前置工程。
-
-寫入只限003新版本化資料流程／工具與受影響測試、本RESULTS/<task>、新manifest／ignored DATA/local，以及STATE／CURRENT_STATUS／RESEARCH_INDEX；ROADMAP如需只更新本checkpoint當前進度，不改目標。原raw、002、凍結引擎／參數／帳戶／報告、既有來源manifest及前案CI不可改。保留可重現差異及精簡證據，不發布整批raw或重複備份。
-
-按實際修改跑必要測試、來源／PIT／帳務／package與固定帳戶核對；程式修改有影響才做合理全測一次，未受影響證據直接復用。不每階段推送CI；先在本地完成有效工作、保存資料／程式／結果source，再做一次必要成果發布。前案GitHub Actions帳務受阻已知：本包不盲呼叫／重試雲端CI、不改workflow／帳務／權限或付費，適用CI標待補、不可報PASS；含程式／帳戶變更不可用skip ci冒充通過，純接手與敘事checkpoint可依現有政策skip。正常non-force push核遠端，保留原帳戶與否定結果，完成或真實checkpoint時保存同TASK／STATE一致狀態及原Writer停止事實。雲端驗證待補不偽稱完整release，也不重跑研究補CI。
-
-只向使用者本對話回checkpoint／完成／真正阻塞；不透過Slack、不改Gateway／Workboard／共同plugin、不自行啟動下一研究。
+交付：同身份歷史＋2026目標表、F0/X_local判斷與交互證據、預宣告假說／全部正負結果、原與新版本身份、逐日訂單／成交／持倉／現金／NAV／成本、必要來源／PIT／帳務及受影響測試。先把輸出身分／serializer路徑核妥，避免前案帳戶完成後丟可選trace；若中途失敗只復原已保存帳本，不為補文書重算策略。
+受影響檢查一次、合理全測按修改必要性；正常non-force push保存source與checkpoint，程式及帳戶變更照原CI要求如實保留雲端待補，不假稱PASS、不重試原CI、不自動改帳務或付費；純接手／敘事可skip ci。原TASK／STATE留一致真實狀態及停止事實，前案BLOCKED仍保留。checkpoint只回此對話結論／證據／一項下一步，普通步驟不再要求GO。
