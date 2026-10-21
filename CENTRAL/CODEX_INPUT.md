@@ -1,85 +1,48 @@
-# CODEX_INPUT — C1 狀態切換後的退出／再進場時序歸因
+# C1 雙目標差距與2026落後來源
 
-task_id: c1-state-transition-attribution-20261020
+task_id: c1-dual-target-gap-20261021
 repo: WCDAI-0319/003_AI_Stock
-branch: main
 status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-base_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
-publication_base_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
-decision_source_sha: ae0d0260d0bf77a1502cfa117744ffa020cfe440
-executor: 原C_AIStock_1；唯一正式Writer
-codex_session: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
+base_sha: f58fa2c6f0900d72919dd3c39a545fb403804f3a
+decision_source_sha: f58fa2c6f0900d72919dd3c39a545fb403804f3a
+executor: 原C_AIStock_1；唯一正式Writer／共享資料處理者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
-task_path: RESULTS/c1-state-transition-attribution-20261020/TASK.md
-report_path: RESULTS/c1-state-transition-attribution-20261020/REPORT.md
-work_kind: research_attribution
+task_path: RESULTS/c1-dual-target-gap-20261021/TASK.md
+report_path: RESULTS/c1-dual-target-gap-20261021/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 既有PIT、訊號／成交／交割與買力限制的機制歸因；沿現行L3映射，非治理分類，不啟用L6。
+main_recommendation_reason: 固定候選及既有帳戶下的比較、持倉損益／成本與資金歸因，涉及PIT及帳務；不是新架構設計。
 runtime_policy_path: CENTRAL/AI_RUNTIME_LEVELS.json
 runtime_policy_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
-source_thread_id: 01a1572e-0593-763b-9ada-7f17f19c20d1
-source_draft: https://wcdai.slack.com/archives/C0C866E6LJF/p1792507168315809
-source_draft_version: draft-v1
-publication_only: true
-before_input_blob_sha: 4630a0bfee2f243b16e36d5158f4292a9239bb3f
-before_state_blob_sha: c968f96a5484875b0d162ee7abe4493d59c64a65
+before_input_blob_sha: bb66dee9e3c5e942239877486a44890b22c81aaf
+before_state_blob_sha: e20f51031e9032935c54dfd0e58fae283b0ec11a
 
-## 發布與承接
+## 目標與授權
 
-本次只發布本INPUT與初始STATE，不傳訊、不啟動原Writer、不建立TASK/REPORT或開始研究。發布成功不等於受理；本發布不授予宿主grant、權限變更或原生send/replay權。原Writer後續依既有DISPATCH_CONTRACT及合法Do/Go接手，記真實接受身份及回執，未取得的值保持null/UNKNOWN，不代簽。
+使用者本對話先指示更新SPEC，新增「2026同口徑報酬高於0050」目標，重新確認Roadmap後明確指示「派工吧」。
+依固定版本f58fa2c6f0900d72919dd3c39a545fb403804f3a的SPEC／ROADMAP執行本次比較與機制診斷；本包不改策略、不新增策略回測，不自動啟動後續新規則。
+前案c1-state-transition-attribution-20261020已COMPLETE／writer_stopped=true，source1aaa6e9abd6ba552f400607018c0b44b3102ac18；其TASK／REPORT／CI原位保留。
 
-承接CENTRAL/ROADMAP.md的C1-RISK×SELECT未完成增量，不另建roadmap，不重啟治理。這一包只做機制歸因，不採策略績效回測擴張。INPUT發布後固定；新增範圍另於決策點處理。
+## 固定範圍
 
-前案governance-simplification-20261020已COMPLETE且原Writer停止；completion_sha=0270ee580d4492a17b77939e9af5ec74f883fc53，closure=ae0d0260d0bf77a1502cfa117744ffa020cfe440。原TASK/REPORT、CI39404287434與歷史指標完整留原處；原INPUT/STATE可由本base commit追溯，不改寫完成研究或負結果。
+1. 從RESEARCH_INDEX定位三套RISK_probe／risk_quota6／risk_quota6_original，各原F0與X_local，以及同成本0050的既有結果。核對receipt、版本、期間／日曆、成本及帳戶身份；主比較單邊35bps含總摩擦、Preopen、原OHLC，2017–2025與2026fresh帳戶分列。25／10bps及其他策略身份只引用既有敏感度，不混作主目標。
+2. 先整理兩期目標表：歷史倍數／CAGR／嚴格勝0050年數／MDD；2026同起訖策略與0050報酬、差額百分點、資料截止、是否達標。既有缺值保持缺口，不新算帳戶補表。2026已曝光且不完整年度，不稱新OOS或全年成果。
+3. 先讀既有2024／2026、現金／成交及最新時序歸因，列已回答與尚缺的證據，只補差異。從已保存2026帳戶明細分析選股／持倉貢獻與權重、現金／曝險、退出再進場與執行成本交互。不得將差額一律歸因未成交、現金或訊號延遲；不能把時序事件報酬相加為可追回alpha。
+4. 只從保存產物做一次共享診斷。損益／費用／現金使用明確分母與恒等式；能對回NAV的金額歸因與描述性關聯分開。只有具備可核標籤才分析產業／風格，不憑股名猜分類。不強行製造互斥分解；無可識別證據即UNKNOWN。
+5. 比較F0與X_local的歷史增益、2026代價及共同薄弱處，避免只根據歷史9/9宣布優勝。若來源不足，列精確缺檔／缺trace與最小補證方式；不為補缺重跑COMPLETE或任意取raw。
 
-## 假說
+## 交付與停止
 
-既有事前市場／個股狀態切換後，退出與再進場確認延遲，可能造成持有回吐、恢復錯失及反覆交易成本。先辨識機制是否存在及是否集中少數事件，再判斷單一規則變更是否值得研究，不預設提早退出或加快恢復較好。
-
-## 步驟與差異邊界
-
-1. 讀固定面板覆蓋、四態、X_local、H2原TASK/REPORT，核資料規則與完成範圍。由RESULTS/RESEARCH_INDEX.md定位指定報告，不整樹重讀。相同問題已完整回答就引用並停止；部分回答只做差異。ROADMAP滯後的M/I/MI全PLANNED文字不作重跑理由。
-2. 沿既有事前狀態與已保存帳戶／訂單證據追蹤「狀態切換→策略訊號→委託→成交→退出／再進場」。
-3. 分開訊號確認延遲、限價／交易限制未成、資金／票位限制。只機制歸因，不改策略、不搜新閾值、不新增完整策略回測；證據缺失UNKNOWN，不重跑已完成帳戶補齊。
-
-## 固定限制與來源
-
-- 沿既有C1資料／PIT／共同帳務、35bps主比較與原成交假設；歷史不同口徑分列。共同來源CENTRAL/SPEC.md、CENTRAL/ROADMAP.md、DATA/PROJECT_DATA_TRUST_POLICY.md與原TASK/REPORT。
-- 近期C1比較口徑維持NT$1,000,000、2017–2025不中斷連續帳戶、單邊35bps總摩擦不另疊稅費、同本金／期間／成本／引擎0050。近期9/9逐年嚴格勝0050優先再最大複利、MDD只報不選優的偏好保留；本包不新增策略收益，不以此要求新回測。舊SPEC的10bps與舊門檻保持歷史身份。
-- 每天盤前依當時可得資訊一次決定標的、股數、價格及配置；實際買賣委託含未成／ETF／整零拆票≤15票，不是持倉最多15檔。不重掃15／20／25／30。
-- 經濟現金、已交割現金、應收應付、預留／未預留買力分開；不重複花錢、不預支未成賣款，Preopen及settled政策不混用。因果/PIT與財報／營收可得時間不倒填。
-- 保留Champion／FREEZE／完成研究／負結果；不用事後峰谷定義狀態，不按曝光2026選規則或勝者，不稱新樣本外。2026至10/12已曝光及2017–2025已見研究的身份不變。
-- 不增加市場或原始資料範圍。C:/Users/User/Desktop/OPEN_AI/TW_Stock/DATA與WCDAI-0319/002_TW_Stock含子目錄唯讀；衍生資料／快取／日誌／研究結果依原workspace政策留本repo允許位置，不寫入來源資料。
-- 成交簡化沿2026/09/29 RESEARCH-EXECUTION-ABSTRACTION；OHLC／OLHC、零股、公司行動、T+2、容量等代理假設明列，不為逐筆／委託簿齊全重啟取數；研究不冒稱實盤。
-- 不操作券商／實盤／Gateway／Workboard／治理工具；不改宿主grant、權限、模型映射、治理或研究框架。不引入放空／槓桿／反向商品。不重跑Jev既有完成工作或為展示而呼叫API。
-- 模型／推理依現行AI_RUNTIME_LEVELS單一映射，observed runtime/token無證據保持UNKNOWN；L6不啟用。不複製舊治理修整分類或另建配置鏈。
-
-## 驗收與停止
-
-固定事件定義、觀察期間、狀態／資料／程式身分、UNKNOWN、重疊事件／去重；列有效事件數、確認／成交延遲分布、年度與個股集中度、稀疏及不可識別部分。
-
-列退出前後回吐、再進場前恢復錯失、反覆切換與成本，區分描述關聯與機制支持。事件收益不相加冒充策略績效，不拼接事後最佳區段，不宣稱未算的新策略收益。
-
-REPORT判支持／不支持／證據不足，至多一項有依據單機制後續建議；負結果可完成。相同問題已完整回答時以原證據引用結案，明確說明沒有新增計算。
-
-同TASK保存接受身份／方法／證據／必要驗證／成果SHA／限制／停止，STATE一致；按實際影響作必要驗證與CI，CI核成果版，未跑不PASS。沿原DISPATCH_CONTRACT保存真實終態及writer_stopped，不改前案紀錄，不另建框架／進度帳。
-
-歸因報告完成後原Writer停止，由原Agent／總管決定下一增量，不宣稱roadmap全完，不自動發布或啟動下一工作。
-
-## 授權來源（本次只執行發布）
-
-原Agent提供draft-v1，來源URL見source_draft。父對話本次明確指示沿既有外部發布者契約條件發布兩控制檔；不傳訊或啟動原Writer，官方GitHub發布若拒絕即停止，不切換actor/token/入口，不擴grant。
-
-<transcript_evidence>
-使用者主對話 2026-10-20 11:38:32 UTC：「003 回主線研究」
-使用者 Slack 2026-10-20 14:30 UTC：「<@U0C8AEV5BK8> <@U0C86KG8N5R> <@U0C96D2Q1PE> 合作推進主線」
-使用者 Slack 2026-10-20 14:36 UTC：「<@U0C86KG8N5R> <@U0C8AEV5BK8> 協助 <@U0C96D2Q1PE>」
-</transcript_evidence>
+一份REPORT＋同TASK必要執行／驗證紀錄，含：
+- 六固定候選與0050的雙目標表及同口徑證據引用。
+- 既有結論／新增診斷／未知缺口，候選×機制簡短矩陣。
+- 可對帳的主要差額來源、集中／少數事件影響、交互與不可相加限制。
+- 最多一項有證據的後續單機制建議，說明歷史代價、2026選擇偏誤及需要的最小實驗；證據不足可明確不建議新規則。只交建議，不直接實作或回測。
+- 必要受影響合成／保存產物核對及適用source CI；沒有新程式則做一次口徑／來源／連結一致性，不為文書新增全測或研究。
+主Agent維持L3，子工作依既有Planner／OR規則按可驗收工作包分級，適任既有helper優先；共享資料一位處理、同級小項合包。主Agent不默默升級，L6封印；唯一配置Jev略過。實際runtime／token缺證記一次UNKNOWN，不加新遙測框架。
+帳務／PIT／盤前15實際票及原假設不改；不新增wallet／simulation／account replay／feature build／2026帳戶／年份特例／門檻掃描，不重開H1／M/I/MI／H2或確認天數分支，不改Champion／FREEZE／治理／Gateway／Workboard／002。
+Actions因額度／帳務受阻可繼續本地有效工作，保存結果與SHA，雲端CI待補不報PASS，不盲rerun、不改workflow或自動付費。
+原Writer接手先核版本與同TASK去重、同步真實RUNNING；完成後保存一致終態／成果SHA／停止，由原Agent／總管驗收，不自開下一研究。僅引用既有DISPATCH_CONTRACT，不新增核稿附錄／進度帳。
