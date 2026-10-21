@@ -1,9 +1,9 @@
 # 目前任務：雙目標差距與2026落後來源
 
 task_id: c1-dual-target-gap-20261021
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: a138bdbe669d2c00b1ba5904f610a2cc10c17be4
 dispatch_base_main: f58fa2c6f0900d72919dd3c39a545fb403804f3a
@@ -20,15 +20,15 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 task_path: RESULTS/c1-dual-target-gap-20261021/TASK.md
 report_path: RESULTS/c1-dual-target-gap-20261021/REPORT.md
-accepted_input_blob_sha: null
-accepted_publication_state_blob_sha: null
-accepted_publication_commit: null
-accepted_at: null
+accepted_input_blob_sha: a138bdbe669d2c00b1ba5904f610a2cc10c17be4
+accepted_publication_state_blob_sha: 4e1817879d4b66004214c193b8d0e2e9b439146a
+accepted_publication_commit: 33b449f0a9413e4cfdf8c4ea5daf7cba84eed92c
+accepted_at: 2026-10-21T01:10:48.895692+00:00
 request_id: null
-native_receipt_turn_id: null
+native_receipt_turn_id: 01a15bff-f2a8-7cb1-ba5d-b58568186252
 completion_sha: null
-writer_stopped: null
-research_status: NOT_STARTED
+writer_stopped: false
+research_status: SOURCE_REVIEW
 local_validation: NOT_RUN
 cloud_ci: NOT_RUN
 predecessor_task_id: c1-state-transition-attribution-20261020
