@@ -1,13 +1,14 @@
-# 目前派工：修復後基準與策略自主研究
+# 目前派工：資金利用率與有效曝險
 
-task_id: c1-repaired-baseline-research-20261021
-status: BLOCKED
-publication_status: ADMITTED
-native_codex_started: true
+task_id: c1-capital-utilization-20261021
+status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
-dispatch_base_main: b0a5bdd3966b5926cda902ffd609d707412c2c24
-decision_source_sha: b0a5bdd3966b5926cda902ffd609d707412c2c24
+input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
+dispatch_base_main: 8a6d777ecdde705b7111e46b279bc98a0a862c17
+decision_source_sha: 8a6d777ecdde705b7111e46b279bc98a0a862c17
+roadmap_blob_sha: 6d0e8567077117a2fd76f4edcd8ca1687fb881f5
 executor: 原C_AIStock_1（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 work_class: L3
@@ -18,49 +19,31 @@ requested_main_effort: high
 runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/c1-repaired-baseline-research-20261021/TASK.md
-report_path: RESULTS/c1-repaired-baseline-research-20261021/REPORT.md
-accepted_input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
-accepted_at: 2026-10-21T04:46:40.938705+00:00
-native_receipt_turn_id: 01a15cc6-f9f8-7452-8985-acf341aae7ed
+task_path: RESULTS/c1-capital-utilization-20261021/TASK.md
+report_path: RESULTS/c1-capital-utilization-20261021/REPORT.md
+accepted_input_blob_sha: null
+accepted_at: null
+native_receipt_turn_id: null
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
-activation: USER_DO_JOB_IN_ORIGINAL_CODEX
-slack_dispatch: DISABLED_BY_USER
-continuation_policy: AUTONOMOUS_BASELINE_DIAGNOSIS_BOUNDED_IMPROVEMENT_TO_MATERIAL_CHECKPOINT
-predecessor_task_id: c1-data-integrity-repair-20261021
+writer_status: NOT_STARTED
+writer_stopped: null
+activation: ORIGINAL_PROJECT_AGENT_ADMISSION_VIA_SLACK
+continuation_policy: ROADMAP_CAPITAL_DIAGNOSIS_IMPROVEMENT_VALIDATION_TO_DECISION_POINT
+predecessor_task_id: c1-repaired-baseline-research-20261021
 predecessor_status: BLOCKED
-predecessor_research_status: REPAIR_AND_FIXED_IMPACT_COMPLETE
+predecessor_research_status: BASELINE_ADOPTED_AND_BOUNDED_IMPROVEMENT_COMPLETE
 predecessor_writer_stopped: true
 predecessor_completion_sha: null
-predecessor_result_source_sha: 070e9553093adc7ebf276cc3269dae2694cf3d41
-predecessor_task_path: RESULTS/c1-data-integrity-repair-20261021/TASK.md
-predecessor_task_blob_sha: d1e6f98c544b1cda8dd550964ad433d14eb172e6
-predecessor_ci_record: RESULTS/c1-data-integrity-repair-20261021/CI_STATUS.json
-predecessor_cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39544752929
-before_input_blob_sha: 50ebea498921b0162d1c088905670e76a65ec7a9
-before_state_blob_sha: 5626f3a0a62b656724e90601d4e6d39e0b529277
+predecessor_result_source_sha: 8e1b86d818764f877a8f2ca5157a6292b37d83d7
+predecessor_task_path: RESULTS/c1-repaired-baseline-research-20261021/TASK.md
+predecessor_task_blob_sha: be27eeca4ee553655892137ec60b9f6465dc55e1
+predecessor_ci_record: RESULTS/c1-repaired-baseline-research-20261021/CI_STATUS.json
+predecessor_cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39549299404
+before_input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
+before_state_blob_sha: 4780d4a8a4a42fdc53549b0017b5c705524fdd7c
 
 ## 發布與接續
 
-依原發布與使用者Do由原Writer受理，接手ebd6fa0已push並核遠端；不發Slack。原發布敘事不再作當前執行狀態。完整固定INPUT包含基準採用、依賴核對、機制／交互分析、有限改善及完整驗證，普通步驟不另等GO。到科學checkpoint完成或需超界決策才停止。
+使用者明示「加入並照roadmap做到下個決策點 透過slack派工」，已更新Roadmap及本次固定INPUT；當前僅發布，尚無native受理或執行TASK。發布後通知原Agent_AIStock核最新原Writer／同TASK去重，再交原thread一次；Slack送達不是受理，原Writer接手才填RUNNING、接受blob、真實turn與TASK。未知或衝突先status，不重送／另開Writer。
 
-前案已交付實質checkpoint且原Writer停止，仍BLOCKED／completion_sha=null，雲端CI未啟動並未PASS；舊INPUT／STATE在本base與原發布commit可回查，舊TASK／來源／CI原位保留。本次不宣稱本機publication-check通過、不修改guard或前案終態。接手同步後必須回讀真實RUNNING與接受欄位；若實際Writer出現新工作或身份衝突，先停止核對，不重送。
-
-accepted_publication_commit: 1cca1acb4608b054d65798d0acbb4f514473f12f
-
-accepted_publication_state_blob_sha: 0b407870d57a7e2573b79d14db1c14b695a39cc8
-
-mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
-
-research_status: BASELINE_ADOPTED_AND_BOUNDED_IMPROVEMENT_COMPLETE
-local_validation: PASS_233_TESTS_14_NEW_LEDGERS_PACKAGE
-cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39549299404
-execution_incident: TWO_ACCIDENTAL_DUPLICATES_DISCLOSED_GUARD_FIXED
-
-result_source_sha: 8e1b86d818764f877a8f2ca5157a6292b37d83d7
-stopped_at: 2026-10-21T05:25:08.344945+00:00
-ci_run: 39549299404
-ci_job: 119054572386
-cloud_ci_pass: false
+前案已交付科學checkpoint且停止，仍BLOCKED／雲端CI未啟動，舊TASK／來源／CI及本base原INPUT／STATE保持可追溯。新工作有明確使用者授權，依契約已交付並停止語意獨立發布，不修改前案終態或宣稱publication-check PASS。完整scope、計算上限、現金時點／分母、原生分工與真正停點只見INPUT。
