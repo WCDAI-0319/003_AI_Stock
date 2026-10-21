@@ -1,7 +1,7 @@
 # 目前派工：資金利用率與有效曝險
 
 task_id: c1-capital-utilization-20261021
-status: RUNNING
+status: BLOCKED
 publication_status: ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
@@ -25,9 +25,9 @@ accepted_input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
 accepted_at: 2026-10-21T07:41:02.435833+00:00
 native_receipt_turn_id: 01a15d65-a125-7133-b18b-067e56775dae
 completion_sha: null
-writer_status: RUNNING
-writer_stopped: false
-activation: ORIGINAL_PROJECT_AGENT_ADMISSION_VIA_SLACK
+writer_status: STOPPED
+writer_stopped: true
+activation: DIRECT_USER_DO_IN_ORIGINAL_CODEX
 continuation_policy: ROADMAP_CAPITAL_DIAGNOSIS_IMPROVEMENT_VALIDATION_TO_DECISION_POINT
 predecessor_task_id: c1-repaired-baseline-research-20261021
 predecessor_status: BLOCKED
@@ -56,4 +56,11 @@ slack_thread_observation: UNKNOWN_NO_CONFIRMED_CHANNEL_OR_TS
 
 research_status: CAPITAL_CAUSES_DIAGNOSED_AND_BOUNDED_RULE_REJECTED
 local_validation: PASS_240_TESTS_TWO_NEW_LEDGER_CHECKS_PACKAGE
-cloud_ci: PENDING_EXACT_SOURCE_PUSH
+cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39573870478
+
+result_source_sha: 2b352bcbb9e21c2409e79a73c02fb1b0bda2faa9
+stopped_at: 2026-10-21T09:04:25.363755+00:00
+ci_run: 39573870478
+ci_job: 119134442801
+cloud_ci_pass: false
+slack_delivery: NOT_SENT_NO_VERIFIED_TASK_THREAD_IDENTIFIER

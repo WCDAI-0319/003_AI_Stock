@@ -1,9 +1,9 @@
 # Capital utilization and effective exposure
 
 task_id: c1-capital-utilization-20261021
-status: RUNNING
-writer_status: RUNNING
-writer_stopped: false
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
 completion_sha: null
 executor: original C_AIStock_1 / Codey; sole Writer / shared-data calculator
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
@@ -51,3 +51,16 @@ Completed unique historical/F0/keep_policy_cash=True: 142.944277146x, id94715b48
 Completed unique historical/X_local/keep_policy_cash=True: 155.208809600x, id6c9305527b1290fe162c440e; one simulation, saved durable economic and diagnostic files, no transient manifest entries.
 
 Scientific checkpoint complete locally:18 saved-account cause/market/quality cross-checks;2new historical capital-safe-trim contexts rejected (F0142.944277 vs144.210275, X155.208810 vs161.430735). Cash drops only0.0784/0.1226pp; no new forward/robustness/interaction.240tests84.960s,2independent saved-fill/accounting checks,packagePASS. One call-bound existing helper FINAL integrated;0050nonaccount target fields correctedN/A only, other exact numeric values unchanged. Fixed-case lookup and markers prevent replay,2total/0reruns. Sources/oldRESULTS/INPUT preserved; proceed normal source push/exactSHA CI observation and originalWriter stop. No new search.
+
+result_source_sha: 2b352bcbb9e21c2409e79a73c02fb1b0bda2faa9
+stopped_at: 2026-10-21T09:04:25.363755+00:00
+ci_run: 39573870478
+ci_job: 119134442801
+cloud_ci_pass: false
+slack_delivery: NOT_SENT_NO_VERIFIED_TASK_THREAD_IDENTIFIER
+
+## Final checkpoint / original Writer stopped
+
+Source2b352bcbb9e21c2409e79a73c02fb1b0bda2faa9 normalpush and remoteHEAD verified. ExactSHA Actions39573870478/job119134442801 completed/failure, steps=[]; explicit account payments/spending-limit annotation prevented job start. One source observation only, no oldCI retry/dispatch, workflow/billing/permissions unchanged. Scientific checkpoint delivered and validated locally, overallBLOCKED/completion_sha=null; originalWriterSTOPPED. All predecessorTASK/source/CI remain unchanged.
+
+2unique historical simulations,0reruns,0old simulations,0newforward/robustness/interaction;18saved accounts diagnosed,24account references.240tests84.960s and2saved-fill/accounting checks/packagePASS; historical/forward/verify CLI allreuse/zero simulations. Only material reviewP2 was benchmark target-derived columns; fixed toN/A and cash/account data unchanged. No new source,2026 retuning,Champion or nextresearch. Requested main/helperSolHigh, observed/tokens/costUNKNOWN. Nativecontext supplied no verifiedSlack channel/thread_ts; no Slacksent/received/completed claim; checkpoint returned in original conversation and repo.
