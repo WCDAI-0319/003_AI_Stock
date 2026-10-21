@@ -1,0 +1,150 @@
+{
+  "status": "PASS_RAW_TO_PANEL_IDENTITY",
+  "sources": {
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2017.zip": "d895d8d992151e52e58254c484270ce4c3be9f3653151525982edfc40cadeb9a",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2018.zip": "41bc0410ed5882f4e2764776aae95f5f8f2bde71d0c7ce52b0eb8a149d0fe5ab",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2019.zip": "6ff9ef9b46b359fb2ecc3a55ad95300ae09c0355c458edfc78b7aeaa9d2b2438",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2020.zip": "108bcbb8b9da3edd15ea432110ffa435da754d79532946069f18162b8e52e94b",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2021.zip": "ce7057ce36db38ef49075f6f15c24ebec2a1133e45947810483103197dd3623f",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2022.zip": "223ddd94b573f2abe9660d2052163917415b43c1d0df629cc87f4cad807ca8f1",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2023.zip": "769b63f6e722449fb69af52f5fa4a721bc81efff1f02cbf31a57465f8eae0d1a",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2024.zip": "9192285411801b75a087fd668b855702d75b44d3ef82a398cd8aaaec35a63215",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2025.zip": "1b19ea3e0a96b7bc0865bf4f5aec2e31c869f1dd55e527e0374f945e6ca49a99",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\derived\\job3_third_revision\\i_revenue_inventory_20260922\\i_mops_revenue_issuer_panel_2017_2025.csv.gz": "12f0e1de4839b9a0ed20f722a4a17f57a1cc7f9f80e8020ac47b4172a86aac82"
+  },
+  "raw_clean_merge_checks": [
+    {
+      "year": 2017,
+      "zip_member": "yearly_2017.csv",
+      "raw_rows": 421290,
+      "selected_rows": 399471,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2018,
+      "zip_member": "yearly_2018.csv",
+      "raw_rows": 443008,
+      "selected_rows": 410520,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2019,
+      "zip_member": "yearly_2019.csv",
+      "raw_rows": 457144,
+      "selected_rows": 409926,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2020,
+      "zip_member": "yearly_2020.csv",
+      "raw_rows": 473256,
+      "selected_rows": 418522,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2021,
+      "zip_member": "yearly_2021.csv",
+      "raw_rows": 475759,
+      "selected_rows": 421434,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2022,
+      "zip_member": "yearly_2022.csv",
+      "raw_rows": 487947,
+      "selected_rows": 430793,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2023,
+      "zip_member": "yearly_2023.csv",
+      "raw_rows": 481138,
+      "selected_rows": 424193,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2024,
+      "zip_member": "yearly_2024.csv",
+      "raw_rows": 503725,
+      "selected_rows": 441553,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    },
+    {
+      "year": 2025,
+      "zip_member": "yearly_2025.csv",
+      "raw_rows": 528612,
+      "selected_rows": 457198,
+      "invalid_cleaned": 0,
+      "exact_panel_equal": {
+        "open": true,
+        "high": true,
+        "low": true,
+        "close": true,
+        "volume": true
+      }
+    }
+  ],
+  "panel_sha256": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+  "build_code": {
+    "path": "HISTORY/code_snapshots/src/data.py",
+    "sha256": "4b3e37e1e52cd7998cf9e6996238314cbf5eeb540cdc2855f9c59b1fdcb2686f"
+  },
+  "cause_boundary": "Raw archives contain no provider download/page/retry provenance; absent raw row is upstream of cleaning/pivot/actions, not proof of precise downloader bug.",
+  "official_date_classification_pending": true
+}

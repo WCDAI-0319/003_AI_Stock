@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "changed_bars": 1990,
+  "changed_by_date": {
+    "2023-05-25": 968,
+    "2025-02-06": 1022
+  },
+  "changed_fields": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume"
+  ],
+  "other_cells_unchanged": true,
+  "dates_codes_actions_eligible_unchanged": true,
+  "split_halt_preserved": true,
+  "calendar_unchanged": true,
+  "coordinate_mismatches": 0,
+  "raw_cause": "TWSE quote rows absent upstream in the supplied yearly ZIPs; archive collection/page failure mechanism UNKNOWN"
+}

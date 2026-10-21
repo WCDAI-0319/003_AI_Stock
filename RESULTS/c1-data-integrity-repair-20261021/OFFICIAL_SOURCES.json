@@ -1,0 +1,68 @@
+[
+  {
+    "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20230524&type=ALLBUT0999",
+    "retrieved_at": "2026-10-21T04:15:39.875880+00:00",
+    "sha256": "b2a45fe745baeae4af6bbcf62ee7a2a38a7a89c344f3442f9a20c5ae139700d4",
+    "bytes": 210067,
+    "path": "DATA/local/c1-data-integrity-repair-20261021/official/20230524_twse.json",
+    "exchange": "TWSE",
+    "price_coordinate": "unadjusted nominal TWD per share",
+    "volume_unit": "shares",
+    "vintage": "historical revision retrieved now; not original vendor snapshot"
+  },
+  {
+    "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20230525&type=ALLBUT0999",
+    "retrieved_at": "2026-10-21T04:14:37.959037+00:00",
+    "sha256": "c2c9c2c209080fd7e62085ed4624e390d874b4a76861adeff42420ab63f91371",
+    "bytes": 211584,
+    "path": "DATA/local/c1-data-integrity-repair-20261021/official/20230525_twse.json",
+    "exchange": "TWSE",
+    "price_coordinate": "unadjusted nominal TWD per share",
+    "volume_unit": "shares",
+    "vintage": "historical revision retrieved now; not original vendor snapshot"
+  },
+  {
+    "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20230526&type=ALLBUT0999",
+    "retrieved_at": "2026-10-21T04:15:41.706800+00:00",
+    "sha256": "7a673dbe97620de1fc266c0d8a3c145103270fc167f086e2f1a0a220365083ae",
+    "bytes": 211556,
+    "path": "DATA/local/c1-data-integrity-repair-20261021/official/20230526_twse.json",
+    "exchange": "TWSE",
+    "price_coordinate": "unadjusted nominal TWD per share",
+    "volume_unit": "shares",
+    "vintage": "historical revision retrieved now; not original vendor snapshot"
+  },
+  {
+    "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20250205&type=ALLBUT0999",
+    "retrieved_at": "2026-10-21T04:15:45.778451+00:00",
+    "sha256": "9cc94efe71d20e823434a155ee164f60eaff5a627cef55920194ec94f203ae4c",
+    "bytes": 229312,
+    "path": "DATA/local/c1-data-integrity-repair-20261021/official/20250205_twse.json",
+    "exchange": "TWSE",
+    "price_coordinate": "unadjusted nominal TWD per share",
+    "volume_unit": "shares",
+    "vintage": "historical revision retrieved now; not original vendor snapshot"
+  },
+  {
+    "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20250206&type=ALLBUT0999",
+    "retrieved_at": "2026-10-21T04:14:38.967141+00:00",
+    "sha256": "1a2a9023d0981ef0af0a3962c16ea86051240a7ad8058005c3b29d1a40f3115c",
+    "bytes": 229394,
+    "path": "DATA/local/c1-data-integrity-repair-20261021/official/20250206_twse.json",
+    "exchange": "TWSE",
+    "price_coordinate": "unadjusted nominal TWD per share",
+    "volume_unit": "shares",
+    "vintage": "historical revision retrieved now; not original vendor snapshot"
+  },
+  {
+    "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20250207&type=ALLBUT0999",
+    "retrieved_at": "2026-10-21T04:15:46.174756+00:00",
+    "sha256": "d439c58903d95b1332654cf4c9c941789bf3855cd0ad3efc774572b517760506",
+    "bytes": 229505,
+    "path": "DATA/local/c1-data-integrity-repair-20261021/official/20250207_twse.json",
+    "exchange": "TWSE",
+    "price_coordinate": "unadjusted nominal TWD per share",
+    "volume_unit": "shares",
+    "vintage": "historical revision retrieved now; not original vendor snapshot"
+  }
+]

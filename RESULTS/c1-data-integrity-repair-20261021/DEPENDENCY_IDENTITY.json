@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "sources": {
+    "CODE/historical_integrity_study_20261021.py": "2341bb11e9a8e0f8fd2ac724060aa2f9fdf62b60cb92ba0e58d0332abcc8485e",
+    "CODE/historical_quote_repair_20261021.py": "5cb038f050bad31d93bdb01d7ab8709dc943c31c71f76bd6eaf667f0ea4314b3",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/position_exit_20261018/local_exit.py": "b33926a2d08ae12db1d646358d9d15a707c089b87055171f11d4897dbec46f85",
+    "CODE/c1_integrate_20261016/integrate_engine.py": "ae1c337a9b8ddf7dc82b9635df5e87fa31465d3e5a190b4d3f6dfad03a2c5f6a"
+  },
+  "local_files": {
+    "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+    "DATA/local/c1-data-integrity-repair-20261021/guard_features.npz": "2201a76a4d3f81b0e0869b61dfd2cee431e0c168dfff04dc747f25d2fd277910",
+    "DATA/local/c1-data-integrity-repair-20261021/long_targets.npz": "3ccec6a36841a798dd8b5b575acae398e479d1f3298cb7be6728903413820b51",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "DATA/local/c1-data-integrity-repair-20261021/targets.npz": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95"
+  },
+  "financial_pit_sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a",
+  "financial_availability_pass": true,
+  "targets_unaffected_prefix_equal": true,
+  "core_target_changed_days": 66,
+  "builds": {
+    "core_features": 1,
+    "core_targets": 1,
+    "controller_features": 1,
+    "long_targets": 1,
+    "guard_features": "reused identical baseline fields from core feature computation"
+  },
+  "recipe_params": {
+    "lookback": 240,
+    "n": 6,
+    "cadence": 5,
+    "power": 1.25,
+    "score": "momentum",
+    "weighting": "score"
+  },
+  "no2026": true,
+  "baseline_recomputed": false
+}
