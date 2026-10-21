@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode=True
 sys.path.insert(0,str(ROOT/'CODE/c1_integrate_20261016'))
 import integrate_study as old
-from repaired_baseline_20261021 import extend_financial
+from repaired_baseline_20261021 import extend_financial,validate_cached_files
 rt=old.rt
 TASK='c1-repaired-baseline-research-20261021'
 D=ROOT/'RESULTS'/TASK
@@ -99,6 +99,10 @@ def prepare():
 
 class Experiment(old.Experiment):
     def __init__(self):
+        proof=read(D/'INPUT_DEPENDENCY.json');assert proof['formulas']==formula_sources()
+        assert proof['financial_extension_function_sha256']==hashlib.sha256(inspect.getsource(extend_financial).encode()).hexdigest()
+        validate_cached_files(ROOT,proof['new_local_files'])
+        validate_cached_files(ROOT,read(PREV/'DEPENDENCY_IDENTITY.json')['local_files'])
         super().__init__();self.period_cache={};self.fcache={};self.lcache={};self.gcache={};self.full_cache={}
     def data(self,period):
         if period in self.period_cache:return self.period_cache[period]

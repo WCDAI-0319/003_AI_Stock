@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "accounts": 22,
+  "new_wallets": 14,
+  "strategy_simulations": 0,
+  "saved_ledger_diagnosis_only": true,
+  "relative_bridge": "Exact additive benchmark-linked accounting, not causal recoverable cash/cost alpha",
+  "source_2026_baselines_equal": true,
+  "historical_prior_diagnosis": "historical_period_mechanisms.csv / stock_contribution_2025.csv reused"
+}

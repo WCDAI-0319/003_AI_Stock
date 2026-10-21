@@ -1,0 +1,243 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "c769f44c65b639b1fcc47891",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "c769f44c65b639b1fcc47891",
+        "days": 186,
+        "orders": 1067,
+        "fills": 739,
+        "holdings": 1695,
+        "max_daily_orders": 12,
+        "asset_multiple": 1.4727454144330583,
+        "max_drawdown": -0.425231059585511,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "3afa8af0f0395d284b68319a",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "3afa8af0f0395d284b68319a",
+        "days": 186,
+        "orders": 1049,
+        "fills": 722,
+        "holdings": 1642,
+        "max_daily_orders": 13,
+        "asset_multiple": 1.502105959824592,
+        "max_drawdown": -0.41883696422135586,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "a71ab17d50d5ef488cbd25cf",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "a71ab17d50d5ef488cbd25cf",
+        "days": 186,
+        "orders": 1073,
+        "fills": 743,
+        "holdings": 1701,
+        "max_daily_orders": 14,
+        "asset_multiple": 1.4760428254830582,
+        "max_drawdown": -0.423586779579476,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "4138a18acde7d82cd0c356c0",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "4138a18acde7d82cd0c356c0",
+        "days": 186,
+        "orders": 1055,
+        "fills": 723,
+        "holdings": 1675,
+        "max_daily_orders": 12,
+        "asset_multiple": 1.373246561563032,
+        "max_drawdown": -0.4239264444543943,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "a9b05af7160140410e72d7b9",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "a9b05af7160140410e72d7b9",
+        "days": 186,
+        "orders": 1031,
+        "fills": 701,
+        "holdings": 1660,
+        "max_daily_orders": 13,
+        "asset_multiple": 1.3715327418544934,
+        "max_drawdown": -0.4251146428361966,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "ed94cb6669bc7b609b56e95a",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "ed94cb6669bc7b609b56e95a",
+        "days": 186,
+        "orders": 1056,
+        "fills": 722,
+        "holdings": 1677,
+        "max_daily_orders": 13,
+        "asset_multiple": 1.3770603417380323,
+        "max_drawdown": -0.422330151259239,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "977394845fa388dc40e42498",
+      "period": "historical",
+      "status": "PASS",
+      "result": {
+        "name": "977394845fa388dc40e42498",
+        "days": 2194,
+        "orders": 14155,
+        "fills": 10005,
+        "holdings": 77638,
+        "max_daily_orders": 15,
+        "asset_multiple": 149.3884611672854,
+        "max_drawdown": -0.46773237752809016,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "e98f734035e088ffc3d246d2",
+      "period": "historical",
+      "status": "PASS",
+      "result": {
+        "name": "e98f734035e088ffc3d246d2",
+        "days": 2194,
+        "orders": 14101,
+        "fills": 9896,
+        "holdings": 82771,
+        "max_daily_orders": 15,
+        "asset_multiple": 160.3972784242571,
+        "max_drawdown": -0.46328883403073773,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "1def4817e24c765933ef7297",
+      "period": "historical",
+      "status": "PASS",
+      "result": {
+        "name": "1def4817e24c765933ef7297",
+        "days": 2194,
+        "orders": 16592,
+        "fills": 11511,
+        "holdings": 84611,
+        "max_daily_orders": 15,
+        "asset_multiple": 149.65606898448092,
+        "max_drawdown": -0.4703444592558941,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "8822f3fde6b921f33b9feac4",
+      "period": "historical",
+      "status": "PASS",
+      "result": {
+        "name": "8822f3fde6b921f33b9feac4",
+        "days": 2194,
+        "orders": 16396,
+        "fills": 11307,
+        "holdings": 86638,
+        "max_daily_orders": 15,
+        "asset_multiple": 137.30851245816874,
+        "max_drawdown": -0.4651574174318437,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "f31227c9db25ecec63dfc892",
+      "period": "historical",
+      "status": "PASS",
+      "result": {
+        "name": "f31227c9db25ecec63dfc892",
+        "days": 2194,
+        "orders": 16487,
+        "fills": 11540,
+        "holdings": 91082,
+        "max_daily_orders": 15,
+        "asset_multiple": 143.68369327315568,
+        "max_drawdown": -0.46552539056903885,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "4c5cc25a9719ab724a2ca472",
+      "period": "historical",
+      "status": "PASS",
+      "result": {
+        "name": "4c5cc25a9719ab724a2ca472",
+        "days": 2194,
+        "orders": 14314,
+        "fills": 10011,
+        "holdings": 83668,
+        "max_daily_orders": 15,
+        "asset_multiple": 148.74617900270576,
+        "max_drawdown": -0.4729395264305398,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "7adc7600f6995efe20aea40a",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "7adc7600f6995efe20aea40a",
+        "days": 186,
+        "orders": 1061,
+        "fills": 726,
+        "holdings": 1645,
+        "max_daily_orders": 13,
+        "asset_multiple": 1.5423012066359274,
+        "max_drawdown": -0.41097136870145334,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "7aa10bfc67df984e42534b5a",
+      "period": "2026",
+      "status": "PASS",
+      "result": {
+        "name": "7aa10bfc67df984e42534b5a",
+        "days": 186,
+        "orders": 950,
+        "fills": 664,
+        "holdings": 1692,
+        "max_daily_orders": 13,
+        "asset_multiple": 1.5084925927864672,
+        "max_drawdown": -0.4161556457897494,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    }
+  ],
+  "frozen_validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+  "fresh_adapter_sha256": "75fa550b379e8cfc657294e43566dda2e36d267ee1c0d241cf6c4de9527fe4e6",
+  "adapter_changes": [
+    {
+      "before": "assert (oo.signal_date==dates[t-1]).all() and (oo.settlement_date==due).all()",
+      "after": "assert (oo.signal_date==(dates[t-1] if t else '2025-12-31')).all() and (oo.settlement_date==due).all()"
+    },
+    {
+      "before": "years=(np.datetime64(dates[-1])-np.datetime64(dates[0])).astype(int)/365.25",
+      "after": "years=(np.datetime64(dates[-1])-np.datetime64('2025-12-31')).astype(int)/365.25"
+    }
+  ],
+  "strategy_reruns": 0,
+  "checks_are_saved_fill_replay": true
+}

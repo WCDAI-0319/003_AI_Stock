@@ -1,0 +1,175 @@
+{
+  "packet": {
+    "task_id": "c1-repaired-baseline-research-20261021",
+    "subtask_id": "bounded_method_review",
+    "role": "read_only_reviewer",
+    "objective": "Read only listed code and current TASK in existing003_AI_Stock checkout. Review declared deadband/cash_bridge/funding_veto semantics, prior-close timing, original X guards, confirmed buying-power boundary, financial source preservation, and historical-only selection/budget. Flag concrete defects. No edits, tests, Git, Slack, raw/panels/feature caches/ledgers/account results or simulations. Root is sole shared-data processor; no second writer.",
+    "read_scopes": [
+      "CODE/repaired_baseline_20261021.py",
+      "CODE/repaired_inputs_20261021.py",
+      "CODE/repaired_research_study_20261021.py",
+      "tests/test_repaired_baseline_research.py",
+      "CODE/position_exit_20261018/local_exit.py",
+      "CODE/state_entry_exit_20261017/state_execution.py",
+      "CODE/c1_p3_annual_20261015/alpha_p3.py",
+      "CODE/c1_integrate_20261016/integration_planner.py",
+      "RESULTS/c1-repaired-baseline-research-20261021/TASK.md"
+    ],
+    "write_scopes": [],
+    "dependencies": [
+      "code_and_historical_declaration_ready"
+    ],
+    "completed_dependencies": [
+      "code_and_historical_declaration_ready"
+    ],
+    "deliverable": "Concrete file/line findings or no material defect; independent scope limits and runtime UNKNOWN.",
+    "completion_criteria": [
+      "Check rules match declared historical-only hypotheses",
+      "Check original hard guards/PIT/funding constraints persist",
+      "Check no2026 selection or repeated simulation"
+    ],
+    "decomposition_reason": "Independent method review while sole root computes bounded wallets; no duplicated shared raw/feature/ledger reads",
+    "reuse": "Reuse completed transition_method_review; prior report saved, same requested SolHigh",
+    "parallel_independent": true,
+    "current_main_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "existing_agent": {
+      "agent_id": "/root/transition_method_review",
+      "status": "completed",
+      "saved": true,
+      "context_fit": true,
+      "requested_configuration": {
+        "profile": "SOL_HIGH",
+        "model": "gpt-6.1-sol",
+        "reasoning": "high"
+      }
+    },
+    "expected_wall_seconds": "UNKNOWN",
+    "expected_tokens": "UNKNOWN",
+    "route": {
+      "kind": "validate",
+      "profile": "SOL_HIGH",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "reason": null,
+      "skills": [
+        "rule_audit",
+        "validation",
+        "performance"
+      ],
+      "automatic": true,
+      "work_class": "L3",
+      "eligible_profiles": [
+        "SOL_HIGH"
+      ],
+      "recommended_main_work_class": "L3",
+      "recommended_main_profile": "SOL_HIGH",
+      "recommended_main_model": "gpt-6.1-sol",
+      "recommended_main_effort": "high",
+      "main_recommendation_reason": "Bounded same-account historical-only mechanisms and fixed financial/source update",
+      "fix_priority": null,
+      "fix_reason": null,
+      "governance_impact": null,
+      "requires_user_decision": false,
+      "execution_allowed": true,
+      "authorization_changed": false,
+      "task_id": "c1-repaired-baseline-research-20261021",
+      "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+      "runtime_plan_digest": "fd4e2604be5ea68f593a2b1ffc3e193a47a1a63a92ef096d23d3f391b3bc148a",
+      "configuration_source": "current_mapping",
+      "resolution_reused": false,
+      "native_work_started": false,
+      "observed_runtime": null,
+      "jev": {
+        "status": "not_requested"
+      },
+      "jev_triggers": [],
+      "note": "Runtime request only; task scope and actual host admission remain separate."
+    },
+    "dispatch_required": true,
+    "ready_to_dispatch": true,
+    "schedule": "parallel",
+    "reuse_decision": "reuse_requested_configuration",
+    "runtime_configuration_certification": "UNKNOWN",
+    "delegation_triggers": {
+      "parallel_independent": true,
+      "different_requested_configuration": false
+    },
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_agent_id": null,
+    "host_scope_enforcement": "read/write contract; host sandbox not certified",
+    "packet_sha256": "9c5a21fca7886aa0cab120af6c51f92b11d99efaceda06aa8816d924d0acda36"
+  },
+  "native_call": {
+    "task_id": "c1-repaired-baseline-research-20261021",
+    "subtask_id": "bounded_method_review",
+    "packet_sha256": "9c5a21fca7886aa0cab120af6c51f92b11d99efaceda06aa8816d924d0acda36",
+    "native_tool": "collaboration.followup_task",
+    "arguments": {
+      "target": "/root/transition_method_review",
+      "message": "Execute only this existing TASK subtask contract. Do not expand scope. Return findings and native runtime evidence separately; UNKNOWN stays UNKNOWN.\n{\"completed_dependencies\": [\"code_and_historical_declaration_ready\"], \"completion_criteria\": [\"Check rules match declared historical-only hypotheses\", \"Check original hard guards/PIT/funding constraints persist\", \"Check no2026 selection or repeated simulation\"], \"current_main_configuration\": {\"model\": \"gpt-6.1-sol\", \"profile\": \"SOL_HIGH\", \"reasoning\": \"high\"}, \"decomposition_reason\": \"Independent method review while sole root computes bounded wallets; no duplicated shared raw/feature/ledger reads\", \"delegation_triggers\": {\"different_requested_configuration\": false, \"parallel_independent\": true}, \"deliverable\": \"Concrete file/line findings or no material defect; independent scope limits and runtime UNKNOWN.\", \"dependencies\": [\"code_and_historical_declaration_ready\"], \"dispatch_required\": true, \"existing_agent\": {\"agent_id\": \"/root/transition_method_review\", \"context_fit\": true, \"requested_configuration\": {\"model\": \"gpt-6.1-sol\", \"profile\": \"SOL_HIGH\", \"reasoning\": \"high\"}, \"saved\": true, \"status\": \"completed\"}, \"expected_tokens\": \"UNKNOWN\", \"expected_wall_seconds\": \"UNKNOWN\", \"host_scope_enforcement\": \"read/write contract; host sandbox not certified\", \"native_agent_id\": null, \"native_work_started\": false, \"objective\": \"Read only listed code and current TASK in existing003_AI_Stock checkout. Review declared deadband/cash_bridge/funding_veto semantics, prior-close timing, original X guards, confirmed buying-power boundary, financial source preservation, and historical-only selection/budget. Flag concrete defects. No edits, tests, Git, Slack, raw/panels/feature caches/ledgers/account results or simulations. Root is sole shared-data processor; no second writer.\", \"observed_effort\": \"UNKNOWN\", \"observed_model\": \"UNKNOWN\", \"packet_sha256\": \"9c5a21fca7886aa0cab120af6c51f92b11d99efaceda06aa8816d924d0acda36\", \"parallel_independent\": true, \"read_scopes\": [\"CODE/repaired_baseline_20261021.py\", \"CODE/repaired_inputs_20261021.py\", \"CODE/repaired_research_study_20261021.py\", \"tests/test_repaired_baseline_research.py\", \"CODE/position_exit_20261018/local_exit.py\", \"CODE/state_entry_exit_20261017/state_execution.py\", \"CODE/c1_p3_annual_20261015/alpha_p3.py\", \"CODE/c1_integrate_20261016/integration_planner.py\", \"RESULTS/c1-repaired-baseline-research-20261021/TASK.md\"], \"ready_to_dispatch\": true, \"reuse\": \"Reuse completed transition_method_review; prior report saved, same requested SolHigh\", \"reuse_decision\": \"reuse_requested_configuration\", \"role\": \"read_only_reviewer\", \"route\": {\"authorization_changed\": false, \"automatic\": true, \"configuration_source\": \"current_mapping\", \"eligible_profiles\": [\"SOL_HIGH\"], \"execution_allowed\": true, \"fix_priority\": null, \"fix_reason\": null, \"governance_impact\": null, \"jev\": {\"status\": \"not_requested\"}, \"jev_triggers\": [], \"kind\": \"validate\", \"main_recommendation_reason\": \"Bounded same-account historical-only mechanisms and fixed financial/source update\", \"mapping_digest\": \"eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82\", \"native_work_started\": false, \"note\": \"Runtime request only; task scope and actual host admission remain separate.\", \"observed_runtime\": null, \"profile\": \"SOL_HIGH\", \"reason\": null, \"recommended_main_effort\": \"high\", \"recommended_main_model\": \"gpt-6.1-sol\", \"recommended_main_profile\": \"SOL_HIGH\", \"recommended_main_work_class\": \"L3\", \"requested_model\": \"gpt-6.1-sol\", \"requested_reasoning\": \"high\", \"requires_user_decision\": false, \"resolution_reused\": false, \"runtime_plan_digest\": \"fd4e2604be5ea68f593a2b1ffc3e193a47a1a63a92ef096d23d3f391b3bc148a\", \"skills\": [\"rule_audit\", \"validation\", \"performance\"], \"task_id\": \"c1-repaired-baseline-research-20261021\", \"work_class\": \"L3\"}, \"runtime_configuration_certification\": \"UNKNOWN\", \"schedule\": \"parallel\", \"subtask_id\": \"bounded_method_review\", \"task_id\": \"c1-repaired-baseline-research-20261021\", \"write_scopes\": []}"
+    },
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "host_schema_digest": "f0833cc346577a34bb8f3376c7cb9f8cc403fd97e345a345df19128ef8f95f94",
+    "host_schema_evidence_ref": "current turn declared collaboration.followup_task tool schema",
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_call_sha256": "7d1acb8039f9163e34e5670aa32c55a4d8fe19eed8540e8b0398bc4f7a1d1555"
+  },
+  "native_receipt": {
+    "task_id": "c1-repaired-baseline-research-20261021",
+    "subtask_id": "bounded_method_review",
+    "packet_sha256": "9c5a21fca7886aa0cab120af6c51f92b11d99efaceda06aa8816d924d0acda36",
+    "native_call_sha256": "7d1acb8039f9163e34e5670aa32c55a4d8fe19eed8540e8b0398bc4f7a1d1555",
+    "native_tool": "collaboration.followup_task",
+    "agent_id": "/root/transition_method_review",
+    "native_response": null,
+    "response_evidence_ref": "Original native turn01a15cc6: actual followup_task for packet9c5a21fc returned empty body; stored as null, no ACK inferred",
+    "status": "completed",
+    "report": "No material mismatch found in the declared rule semantics: deadband preserves removed-target exits; cash_bridge uses two completed UP observations and preserves stock weights; funding_veto changes only the extra X defer decision. Reviewed timing remains prior-close, original X hard guards remain active, and funding still uses confirmed buying power. Historical selection implements five singles, at most one qualified interaction, and at most two historical-selected forward diagnostics.\n\nTwo integrity findings:\n\n- **P2 — Derived caches are not validated by the runner.** `repaired_research_study_20261021.py:165` constructs `Experiment` without invoking `prepare()` validation. `repaired_inputs_20261021.py:123,132,139` loads controller/long/guard arrays without checking saved hashes. The fingerprint at `repaired_research_study_20261021.py:75` hashes the dependency JSON, so changed cache bytes could be consumed under unchanged identity. Validate the cache files before execution/reuse, including prior historical dependencies.\n- **P2 — Transient recovery file may invalidate COMPLETE.** `repaired_research_study_20261021.py:104,108,114` creates `recovery.pkl`, saves the durable result, then deletes the payload. The runtime saver examined in the prior authorized review included every directory file in COMPLETE’s manifest. If unchanged, COMPLETE references the deleted payload. Current serializer behavior requires root verification; I did not reopen runtime or results.\n\nLimits: no actual cache identity, financial contents, receipt integrity, simulation counts, or numerical results independently verified. Financial extension preserves saved values and ages them without new observations; downstream financial-feature implementation is outside this packet.\n\nRuntime evidence: nine scoped code/TASK files read; no edits, tests, shared-data/results reads, simulations, Git, or external messaging. Requested `gpt-6.1-sol/high`; observed model, effort, tokens, and runtime certification remain **UNKNOWN**.",
+    "completion_event": {
+      "type": "FINAL_ANSWER",
+      "sender": "/root/transition_method_review",
+      "payload": "No material mismatch found in the declared rule semantics: deadband preserves removed-target exits; cash_bridge uses two completed UP observations and preserves stock weights; funding_veto changes only the extra X defer decision. Reviewed timing remains prior-close, original X hard guards remain active, and funding still uses confirmed buying power. Historical selection implements five singles, at most one qualified interaction, and at most two historical-selected forward diagnostics.\n\nTwo integrity findings:\n\n- **P2 — Derived caches are not validated by the runner.** `repaired_research_study_20261021.py:165` constructs `Experiment` without invoking `prepare()` validation. `repaired_inputs_20261021.py:123,132,139` loads controller/long/guard arrays without checking saved hashes. The fingerprint at `repaired_research_study_20261021.py:75` hashes the dependency JSON, so changed cache bytes could be consumed under unchanged identity. Validate the cache files before execution/reuse, including prior historical dependencies.\n- **P2 — Transient recovery file may invalidate COMPLETE.** `repaired_research_study_20261021.py:104,108,114` creates `recovery.pkl`, saves the durable result, then deletes the payload. The runtime saver examined in the prior authorized review included every directory file in COMPLETE’s manifest. If unchanged, COMPLETE references the deleted payload. Current serializer behavior requires root verification; I did not reopen runtime or results.\n\nLimits: no actual cache identity, financial contents, receipt integrity, simulation counts, or numerical results independently verified. Financial extension preserves saved values and ages them without new observations; downstream financial-feature implementation is outside this packet.\n\nRuntime evidence: nine scoped code/TASK files read; no edits, tests, shared-data/results reads, simulations, Git, or external messaging. Requested `gpt-6.1-sol/high`; observed model, effort, tokens, and runtime certification remain **UNKNOWN**."
+    },
+    "completion_evidence_ref": "Original native turn01a15cc6: actual FINAL_ANSWER after packet9c5a21fc call, containing the two P2 findings in METHOD_REVIEW.md",
+    "runtime_observation": {
+      "model": "UNKNOWN",
+      "effort": "UNKNOWN"
+    }
+  },
+  "integration": {
+    "task_id": "c1-repaired-baseline-research-20261021",
+    "subtask_id": "bounded_method_review",
+    "native_admitted": true,
+    "agent_id": "/root/transition_method_review",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "3a8c4a4ebac60e3a7a34238dd923654a647359723c0b1a9289fe88b817a86f4b",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "No material mismatch found in the declared rule semantics: deadband preserves removed-target exits; cash_bridge uses two completed UP observations and preserves stock weights; funding_veto changes only the extra X defer decision. Reviewed timing remains prior-close, original X hard guards remain active, and funding still uses confirmed buying power. Historical selection implements five singles, at most one qualified interaction, and at most two historical-selected forward diagnostics.\n\nTwo integrity findings:\n\n- **P2 — Derived caches are not validated by the runner.** `repaired_research_study_20261021.py:165` constructs `Experiment` without invoking `prepare()` validation. `repaired_inputs_20261021.py:123,132,139` loads controller/long/guard arrays without checking saved hashes. The fingerprint at `repaired_research_study_20261021.py:75` hashes the dependency JSON, so changed cache bytes could be consumed under unchanged identity. Validate the cache files before execution/reuse, including prior historical dependencies.\n- **P2 — Transient recovery file may invalidate COMPLETE.** `repaired_research_study_20261021.py:104,108,114` creates `recovery.pkl`, saves the durable result, then deletes the payload. The runtime saver examined in the prior authorized review included every directory file in COMPLETE’s manifest. If unchanged, COMPLETE references the deleted payload. Current serializer behavior requires root verification; I did not reopen runtime or results.\n\nLimits: no actual cache identity, financial contents, receipt integrity, simulation counts, or numerical results independently verified. Financial extension preserves saved values and ages them without new observations; downstream financial-feature implementation is outside this packet.\n\nRuntime evidence: nine scoped code/TASK files read; no edits, tests, shared-data/results reads, simulations, Git, or external messaging. Requested `gpt-6.1-sol/high`; observed model, effort, tokens, and runtime certification remain **UNKNOWN**.",
+    "integration_decision": "ACCEPTED_AND_FIXED",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+    "root_verification": [
+      "Actual current new/prior derived cache bytes verified against saved hashes; validation added before Experiment consumption; changed cache rejection test RED/GREEN.",
+      "Root confirmed deleted recovery.pkl ghost entry. All14 published copies preserve producer COMPLETE/receipt and exact economic bytes; authoritative durable COMPLETE/receipt corrected metadata only.",
+      "14 independent saved-fill/accounting checks PASS; original economic results and historical freeze unchanged. EXECUTION_INCIDENT separately discloses two accidental duplicate calculations; completed-science guard repaired and final tests recorded."
+    ],
+    "root_tokens": "UNKNOWN",
+    "helper_tokens": "UNKNOWN"
+  }
+}

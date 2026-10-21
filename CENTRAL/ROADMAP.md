@@ -1,6 +1,6 @@
 # C1 完整專案 Roadmap
 
-本次[狀態時序歸因](../RESULTS/c1-state-transition-attribution-20261020/REPORT.md)只補保存事件去重與機制鏈，不做新策略／回測；未支持新規則，不把下表整階段標完成。當前交付狀態以[STATE](CODEX_JOB_STATE.md)為準。
+目前[修復後基準與有限改善checkpoint](../RESULTS/c1-repaired-baseline-research-20261021/REPORT.md)已完成本機研究與核帳：原X_local9/9撤回，修復後皆8/9、歷史最高161.430735倍；兩個F0單項149.656069／149.388461倍，交互與X改法未優於各自最佳。新兩候選2026截至10/12為+54.2301%／+50.8493%，仍輸0050+76.2916%。資料依賴更新與有限三機制已測，不把下表整個狀態辨識／SELECT／LIVE階段標完成。當前交付及CI狀態以[STATE](CODEX_JOB_STATE.md)為準；下一問題建議原股票目標權重／持有曝險品質與財務資訊陳舊，未啟動新範圍。先前[時序歸因](../RESULTS/c1-state-transition-attribution-20261020/REPORT.md)保留原身份。
 
 未來順序見本表；現在見[CURRENT_STATUS](CURRENT_STATUS.md)，逐輪成果／CI與原TASK見[歷史索引](../RESULTS/RESEARCH_INDEX.md)。本次治理不啟動研究。
 

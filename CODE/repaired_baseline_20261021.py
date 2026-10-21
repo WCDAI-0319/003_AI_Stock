@@ -4,6 +4,8 @@ Financial extension matches the existing historical-cache adapter. It does not
 add observations, refresh stale revenue or change the original120-day guard.
 """
 import numpy as np
+import hashlib
+from pathlib import Path
 
 FINANCIAL_FIELDS=('revenue_yoy_pct','prior_revenue_yoy_pct','revenue_age_days','revenue_available_at')
 
@@ -53,3 +55,17 @@ def buy_commitment(qty,marks,cash,weights,fee,cfg,policy):
     eligible=np.isfinite(marks)&(marks>0)&(errors>1e-10)&(errors>=gate*nav)
     factor=1. if cfg.get('quantity_reference')=='limit' else cfg['execution_buy_band']
     return float(errors[eligible].sum()*factor*(1+fee))
+
+def validate_cached_files(root,expected):
+    root=Path(root).resolve()
+    for name,wanted in expected.items():
+        path=(root/name).resolve()
+        if not path.is_relative_to(root):raise ValueError('cache identity path outside input root')
+        with path.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
+        if actual!=wanted:raise ValueError('cache identity changed: '+name)
+
+
+def completed_science(folder):
+    """A missing validation report must never reopen completed calculations."""
+    folder=Path(folder)
+    return (folder/'VERIFIED.json').exists() or ((folder/'HISTORICAL_FREEZE.json').exists() and (folder/'FORWARD_RESULTS.json').exists())

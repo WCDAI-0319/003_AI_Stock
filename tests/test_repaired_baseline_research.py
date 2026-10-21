@@ -1,8 +1,8 @@
-import sys,unittest
+import sys,unittest,tempfile,hashlib
 from pathlib import Path
 import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'CODE'))
-from repaired_baseline_20261021 import extend_financial, historical_rank, research_policy, cash_bridge, buy_commitment
+from repaired_baseline_20261021 import extend_financial, historical_rank, research_policy, cash_bridge, buy_commitment, validate_cached_files
 
 class RepairedResearchTests(unittest.TestCase):
     def test_financial_extension_ages_last_known_value_without_future_backfill(self):
@@ -41,5 +41,25 @@ class RepairedResearchTests(unittest.TestCase):
         q=np.array([1.,0.,0.]);m=np.array([10.,10.,np.nan]);w=np.array([.12,.3,.5]);cfg=dict(buy_min_error=.02,execution_buy_band=.99,quantity_reference='mark')
         commitment=buy_commitment(q,m,90.,w,.0035,cfg,{'stable_gate':.05})
         self.assertAlmostEqual(commitment,30*.99*1.0035)
+
+    def test_completed_science_requires_reuse_even_when_final_proof_is_missing(self):
+        from repaired_baseline_20261021 import completed_science
+        parent=Path(__file__).resolve().parents[1]/'DATA/local/tmp';parent.mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=parent) as tmp:
+            root=Path(tmp)
+            self.assertFalse(completed_science(root))
+            (root/'HISTORICAL_FREEZE.json').write_text('{}')
+            (root/'FORWARD_RESULTS.json').write_text('[]')
+            self.assertTrue(completed_science(root))
+            self.assertFalse((root/'VERIFIED.json').exists())
+
+    def test_changed_cache_is_rejected_before_it_can_keep_old_identity(self):
+        parent=Path(__file__).resolve().parents[1]/'DATA/local/tmp';parent.mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=parent) as tmp:
+            root=Path(tmp);(root/'cache').write_bytes(b'old')
+            hashes={'cache':hashlib.sha256(b'old').hexdigest()}
+            validate_cached_files(root,hashes)
+            (root/'cache').write_bytes(b'changed')
+            with self.assertRaisesRegex(ValueError,'cache identity'):validate_cached_files(root,hashes)
 
 if __name__=='__main__':unittest.main()

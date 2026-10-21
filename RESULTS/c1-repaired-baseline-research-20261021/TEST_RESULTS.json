@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "count": 233,
+  "seconds": 104.902,
+  "log_sha256": "2cc1f7458ee0a7a5aebdd5fe49600c8ac84079864c5fdb44efe4f41df96df525",
+  "command": "python -B tools/run_tests.py",
+  "prior_affected_source_full_suite": {
+    "count": 232,
+    "seconds": 99.226,
+    "status": "PASS"
+  },
+  "targeted_count": 7,
+  "targeted_seconds": 0.109,
+  "added_boundary_tests": [
+    "financial availability aging",
+    "historical ranking only",
+    "deadband scope",
+    "confirmed bridge only",
+    "eligible buy commitment",
+    "changed cache rejected",
+    "completed science reuse with missing final proof"
+  ],
+  "package_status": "PASS",
+  "package_command": "python -B tools/verify_package.py",
+  "package_result": "726 copied source identities,17 unchanged calculation files,4 frozen profiles,22 full research wallets,2 benchmarks,6 compact sensitivities; originals_checked=False; no simulation",
+  "readout_status": "PASS",
+  "strategy_simulation_repeats": 2,
+  "execution_incident": "EXECUTION_INCIDENT.json"
+}

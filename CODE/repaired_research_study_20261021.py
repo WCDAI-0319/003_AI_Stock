@@ -8,7 +8,7 @@ import sys,json,time,gc,itertools,pickle
 import numpy as np
 import pandas as pd
 from repaired_inputs_20261021 import ROOT,D,L,PREV,PL,rt,old,read,put,load,digest,checkpoint,Experiment
-from repaired_baseline_20261021 import research_policy,cash_bridge,buy_commitment,historical_rank
+from repaired_baseline_20261021 import research_policy,cash_bridge,buy_commitment,historical_rank,validate_cached_files,completed_science
 sys.path.insert(0,str(ROOT/'CODE/position_exit_20261018'))
 from local_exit import PositionController,PositionPlanner
 from state_execution import market_allowed
@@ -82,7 +82,7 @@ def run(exp,case,period,reference):
     assert folder.resolve().is_relative_to(rt.ledger_storage.OUT)
     # Test the actual serializer boundary before spending a simulation.
     rt.ledger_storage.write(L/'SERIALIZER_PROBE.json',dict(status='PASS',task=fp['task']))
-    payload=folder/'recovery.pkl'
+    payload=L/'recovery'/(key+'.pkl')  # Outside the durable wallet manifest.
     if payload.exists():
         saved=pickle.loads(payload.read_bytes());assert saved['fingerprint']==fp
         r=saved['result'];pdg=saved['planner'];events=saved['events'];study=saved['study'];seconds=saved['seconds']
@@ -101,6 +101,7 @@ def run(exp,case,period,reference):
         if period=='2026':r=rt.trim_year(r)
         seconds=time.monotonic()-start;pdg=planner.diagnostics;events=getattr(planner,'events',None);study=getattr(planner,'study_daily',None)
         folder.mkdir(parents=True,exist_ok=True)
+        payload.parent.mkdir(parents=True,exist_ok=True)
         payload.write_bytes(pickle.dumps(dict(fingerprint=fp,result=r,planner=pdg,events=events,study=study,seconds=seconds),protocol=pickle.HIGHEST_PROTOCOL))
     metrics=rt.ledger_storage.metric(r)
     assert metrics['max_daily_orders']<=15 and metrics['minimum_projected_balance']>=-1e-5
@@ -159,8 +160,19 @@ def forward(exp):
     put(D/'FORWARD_RESULTS.json',rows)
     checkpoint('Forward fixed-candidate diagnostics complete; no modification after reading results. True OOS false; saved quotes through2026-10-12 only. Proceed all-result diagnosis/accounting/package/affected tests and scientific checkpoint, no new search.')
 
+def verify_completed():
+    proof=read(D/'VERIFIED.json')
+    assert proof['status']=='PASS_LOCAL_CHECKPOINT' and proof['current_sources']==sources()
+    validate_cached_files(ROOT,read(D/'INPUT_DEPENDENCY.json')['new_local_files'])
+    validate_cached_files(ROOT,read(PREV/'DEPENDENCY_IDENTITY.json')['local_files'])
+    for entry in read(D/'LEDGER_INDEX.json')['accounts']:
+        validate_cached_files(ROOT/entry['folder'],entry['files'])
+    print('REUSE completed scientific checkpoint; zero strategy simulations',flush=True)
+
 if __name__=='__main__':
     import argparse
     sys.stdout.reconfigure(encoding='utf8')
-    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['baseline','historical','forward'],required=True);a=ap.parse_args();exp=Experiment()
-    {'baseline':baseline,'historical':historical,'forward':forward}[a.phase](exp)
+    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['baseline','historical','forward','verify'],required=True);a=ap.parse_args()
+    if a.phase=='verify' or completed_science(D):verify_completed()
+    else:
+        exp=Experiment();{'baseline':baseline,'historical':historical,'forward':forward}[a.phase](exp)

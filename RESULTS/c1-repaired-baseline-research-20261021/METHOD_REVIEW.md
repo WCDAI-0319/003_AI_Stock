@@ -1,0 +1,10 @@
+No material mismatch found in the declared rule semantics: deadband preserves removed-target exits; cash_bridge uses two completed UP observations and preserves stock weights; funding_veto changes only the extra X defer decision. Reviewed timing remains prior-close, original X hard guards remain active, and funding still uses confirmed buying power. Historical selection implements five singles, at most one qualified interaction, and at most two historical-selected forward diagnostics.
+
+Two integrity findings:
+
+- **P2 — Derived caches are not validated by the runner.** `repaired_research_study_20261021.py:165` constructs `Experiment` without invoking `prepare()` validation. `repaired_inputs_20261021.py:123,132,139` loads controller/long/guard arrays without checking saved hashes. The fingerprint at `repaired_research_study_20261021.py:75` hashes the dependency JSON, so changed cache bytes could be consumed under unchanged identity. Validate the cache files before execution/reuse, including prior historical dependencies.
+- **P2 — Transient recovery file may invalidate COMPLETE.** `repaired_research_study_20261021.py:104,108,114` creates `recovery.pkl`, saves the durable result, then deletes the payload. The runtime saver examined in the prior authorized review included every directory file in COMPLETE’s manifest. If unchanged, COMPLETE references the deleted payload. Current serializer behavior requires root verification; I did not reopen runtime or results.
+
+Limits: no actual cache identity, financial contents, receipt integrity, simulation counts, or numerical results independently verified. Financial extension preserves saved values and ages them without new observations; downstream financial-feature implementation is outside this packet.
+
+Runtime evidence: nine scoped code/TASK files read; no edits, tests, shared-data/results reads, simulations, Git, or external messaging. Requested `gpt-6.1-sol/high`; observed model, effort, tokens, and runtime certification remain **UNKNOWN**.

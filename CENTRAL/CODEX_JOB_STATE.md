@@ -2,7 +2,7 @@
 
 task_id: c1-repaired-baseline-research-20261021
 status: RUNNING
-publication_status: PUBLISHED_NOT_ADMITTED
+publication_status: ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
@@ -44,7 +44,7 @@ before_state_blob_sha: 5626f3a0a62b656724e90601d4e6d39e0b529277
 
 ## 發布與接續
 
-依使用者本次go next及自主接續指示發布，尚未啟動／受理，不發Slack；等待使用者在原Codey do job。完整固定INPUT包含基準採用、依賴核對、機制／交互分析、有限改善及完整驗證，普通步驟不另等GO。到科學checkpoint完成或需超界決策才停止。
+依原發布與使用者Do由原Writer受理，接手ebd6fa0已push並核遠端；不發Slack。原發布敘事不再作當前執行狀態。完整固定INPUT包含基準採用、依賴核對、機制／交互分析、有限改善及完整驗證，普通步驟不另等GO。到科學checkpoint完成或需超界決策才停止。
 
 前案已交付實質checkpoint且原Writer停止，仍BLOCKED／completion_sha=null，雲端CI未啟動並未PASS；舊INPUT／STATE在本base與原發布commit可回查，舊TASK／來源／CI原位保留。本次不宣稱本機publication-check通過、不修改guard或前案終態。接手同步後必須回讀真實RUNNING與接受欄位；若實際Writer出現新工作或身份衝突，先停止核對，不重送。
 
@@ -53,3 +53,8 @@ accepted_publication_commit: 1cca1acb4608b054d65798d0acbb4f514473f12f
 accepted_publication_state_blob_sha: 0b407870d57a7e2573b79d14db1c14b695a39cc8
 
 mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
+
+research_status: BASELINE_ADOPTED_AND_BOUNDED_IMPROVEMENT_COMPLETE
+local_validation: PASS_233_TESTS_14_NEW_LEDGERS_PACKAGE
+cloud_ci: PENDING_EXACT_SOURCE_PUSH
+execution_incident: TWO_ACCIDENTAL_DUPLICATES_DISCLOSED_GUARD_FIXED

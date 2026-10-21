@@ -1,0 +1,5 @@
+{
+  "status": "PENDING_EXACT_SOURCE_PUSH",
+  "source_sha": null,
+  "previous_task_ci_not_retried": true
+}

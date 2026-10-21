@@ -1,0 +1,94 @@
+{
+  "status": "CONTAINED_DISCLOSED",
+  "cause": "PowerShell sequential command continued after checkpoint generation failed on a self-referential missing VERIFIED link. Historical command fell through because old guard required VERIFIED; changed source hashes generated new identities and repeated two completed cases.",
+  "detected_by": "Unexpected additional wallet/process observation after validation error; own process36708 terminated with Stop-Process",
+  "completed_unique_design_wallets": 14,
+  "accidental_completed_duplicate_wallets": 2,
+  "actual_completed_simulations": 16,
+  "additional_inflight_simulation_started": "UNKNOWN; a third case may have started before termination; no saved numerical payload or durable wallet",
+  "actual_started_simulations_bounds": [
+    16,
+    17
+  ],
+  "unique_historical_mechanism_wallets": 6,
+  "completed_duplicate_historical_wallets": 2,
+  "duplicates": [
+    {
+      "id": "d760a6891743bfe873c98b16",
+      "scenario": "F0",
+      "mechanisms": [
+        "deadband"
+      ],
+      "multiple": 149.3884611672854,
+      "folder": "DATA/local/c1-repaired-baseline-research-20261021/wallets/d760a6891743bfe873c98b16",
+      "files": {
+        "annual_returns.json": "eddcbb6fe186afc9f6886a8cb13cb6919731453ba9be10e693bbc03e4162cb34",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "06529ddf23950d08ea5bb8b8b732139f1bf79292d9e6e524740aa08bb7ffe5cb",
+        "controller_daily.csv": "c8505eed8a3f5bdf0b266648e76940ea88542f7ae38140456304e927b831d8bc",
+        "daily_account.csv": "d49b0323e58a8d2fc6e3d68663b5c5a68345d72017986422dc27b8c0ad661d86",
+        "drawdown_episodes.json": "269945435b4643db866f27ebeeefd0c2e4098531946d0b473db27b0c8a01ba05",
+        "EXECUTION.json": "b8e33ed6c1c34921f4f175fb06a5311f47ac937052202829fae842eadc55a611",
+        "fills.csv.gz": "63e36112a3896f8e7b37064bb9449c54c5795679f1d2919033885ff61c706e43",
+        "holdings.csv.gz": "c85e3916330e60af32b7ad06afec5e728eb438a749a312f1c6b19a24e8f72499",
+        "metrics.json": "3684879ab8183897ccc037f2be83e80030243c9939d0c38463adfb8cd55db89a",
+        "orders.csv.gz": "baf770a4e6bdb81228053942cf7d0cb35e0a4c03071cfa0913962ee254a7b1c5",
+        "pending_obligations.json": "211cf6fd73ec03d93ad9cb642f0d017256f9f5063d4efe4e6c9458eb39c570d0",
+        "planner_daily.csv": "a3233f73b7d0de9656bd110b7c46f58b5e467c88d54defe7421a87f7a4b61905",
+        "risk_daily.csv": "c8505eed8a3f5bdf0b266648e76940ea88542f7ae38140456304e927b831d8bc",
+        "settlements.csv": "c71cdd40c25c2b22acfb9099473061fd46ffaf9dc40f367cfc2646a8c732be4e",
+        "state.npz": "c49b2aa508299fbceefb74f16d3e32ff28b8176be19ec1b007b91150aeb8c72b",
+        "stock_attribution.csv": "734c6fbc8f7c89798caaa29e22b64711fdf86ba0c2631cd7dafdbea23de3cd77",
+        "stock_weight_distribution.csv": "e40acf75b5686c681f3eaf669534849fdc29131a982980eb63a7ba2c54b849c8"
+      }
+    },
+    {
+      "id": "db9daaaf3c7d0696748f4692",
+      "scenario": "X_local",
+      "mechanisms": [
+        "deadband"
+      ],
+      "multiple": 160.3972784242571,
+      "folder": "DATA/local/c1-repaired-baseline-research-20261021/wallets/db9daaaf3c7d0696748f4692",
+      "files": {
+        "annual_returns.json": "7d0be496b400d3652202ec590e4bd50ee0ec5b3cf35c8c0db00fc01bd0367fd1",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "29f0e1d5c7d1948de2c32e9101d4deaae799f97c54f9ced80a580c849dd654cc",
+        "controller_daily.csv": "5346af41a98b36508b1743f11e8b3c08e0845ee17193bddf9df3437192dd9660",
+        "daily_account.csv": "296e7551a578f30b6ff947fac74dcdbf8e190c8039066b58a5e55a3c44db6d56",
+        "drawdown_episodes.json": "c49e531b3f36a44b1689fb05323bb79c5dce420f738cd0d690fb88b0c2e5e15c",
+        "EXECUTION.json": "2bea04715680c1cb90e48f8e4e7057ac0c1bae87bc3a0503b16a4a82413e5caf",
+        "fills.csv.gz": "f0fd0c3ffb2b04383f116b88cb688ce74c1a11f679dd796e4b978f409df8ad78",
+        "holdings.csv.gz": "a8e6e6ed6f070f95ddd6f3fb3776a6060fad2bdb86bae7131e7e83df3ad7eab0",
+        "metrics.json": "df5f42d09d97f283f79dee4270e5931a42073360ac715eedb84e39cb9247f4a6",
+        "orders.csv.gz": "5659eb3f68409957583d0997ad91a664ac19f66249178d86a61a1bd175dbd9b7",
+        "pending_obligations.json": "624f5cf18e2a7aaca42c91344dab69111266ddbf83e89d10c326cbe9fec5498c",
+        "planner_daily.csv": "5fb1e6c3d7fb518f2aeb060547b2e3aaf75767b1d170c91c8a1ec20cd05a6f75",
+        "position_exit_events.csv.gz": "35443f79247dfa4c9ea0e7db67e649de4d0fccf7af0406318743ce5e42edd1e5",
+        "risk_daily.csv": "5346af41a98b36508b1743f11e8b3c08e0845ee17193bddf9df3437192dd9660",
+        "settlements.csv": "b15399e0fdb0a954803eb390ec2a88bdad020279bc2ed9ca5448ea92b44c3804",
+        "state.npz": "a47f2c44d3d68149096d1b756e6e77cde70e72d73882e5d7992914ef8020b71d",
+        "stock_attribution.csv": "8a96daa49afe2365804255ea9da3cb6b2606b06b70ec063d94254d7709f7afde",
+        "stock_weight_distribution.csv": "67145652d34b38bf012c3159087311f07495198ef90475c388e39d9e3e36402e",
+        "study_daily.csv": "9bfd7946286120888eee6bf0fed0351fdec7a5ebcbd6b16ae01b4eccd56c9508"
+      }
+    }
+  ],
+  "duplicates_metrics_equal_original": true,
+  "duplicate_ledgers_preserved_ignored_local": true,
+  "overwritten_partial_results_preserved": "DATA/local/c1-repaired-baseline-research-20261021/INCIDENT_PARTIAL_SINGLE_RESULTS.json",
+  "original_single_results_restored_exact_from": "7743d8ac3a6ce5b6b2e259dbb12833acd5dcb2c8",
+  "restored_single_sha256": "7ca24f8a094e911a05bbd1d5ad8dd5c31f82d3539ceda12ac2c0a7433dd28bdd",
+  "historical_freeze_unchanged": true,
+  "original_forward_selection_and_results_unchanged": true,
+  "guard_fix": "Completed HISTORICAL_FREEZE + FORWARD_RESULTS force validation/reuse even before VERIFIED exists; missing proof fails closed. Sequential dependent commands run only after success.",
+  "guard_red": "New missing-proof completed-science test ImportError before helper implementation",
+  "guard_green": "7 targeted tests PASS0.109s",
+  "actual_cli_missing_proof_test": {
+    "expected_nonzero_exit": 1,
+    "zero_new_wallets": true,
+    "original_single_results_unchanged": true
+  },
+  "strategy_results_used_for_report": "Original14 unique scientific accounts; duplicates not ranked, selected or used for diagnostic changes",
+  "budget_deviation": "Two unintended historical repeats violate no-rerun instruction; explicitly disclosed, not reclassified as new research or omitted from execution count"
+}
