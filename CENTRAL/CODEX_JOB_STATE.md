@@ -46,3 +46,7 @@ legacy_ci_pending_record: RESULTS/c1-dual-target-gap-20261021/CI_STATUS.json
 本次依使用者「不要一動一動做；找原因並嘗試解決，做到下一checkpoint」指示，發布一張完整問題工單，範圍固定見INPUT。未啟動原生工作、未建立執行TASK或發Slack；等待使用者在原Codey do job。原Writer核同TASK與最新身分後，先同步真實接受／RUNNING與TASK，再定位→修復→驗證，不在普通步驟完成時另等GO。
 
 前案TASK／STATE已核COMPLETE、停止與同一completion SHA。前案原INPUT／STATE仍在本base可回查，原報告與帳戶不改。更早雙目標案雲端CI仍帳務BLOCKED，與本包本地有效工作分開；不宣稱該CI通過或已結案。
+
+accepted_publication_commit: f73550ef41cd8bcd5f122939e98793efd17ffd49
+accepted_publication_state_blob_sha: 1a0c809f6d1ef897e35da7dd47dfa5ff57c3b4bb
+mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82

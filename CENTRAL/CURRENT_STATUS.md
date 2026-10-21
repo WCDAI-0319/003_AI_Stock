@@ -1,6 +1,6 @@
 # 目前狀態
 
-**c1-data-integrity-repair-20261021已發布，PUBLISHED_NOT_ADMITTED，等待使用者在原C_AIStock_1（Codey）輸入do job。** 固定[INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)，L3／Sol High；尚無新受理／執行TASK，不通知Slack。
+**c1-data-integrity-repair-20261021已由原C_AIStock_1接手，RUNNING。** 固定[INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)，L3／Sol High；接受INPUT blob50ebea4；原Writer／同TASK執行中，不通知Slack。
 
 本包涵蓋完整問題：由2023-05-25與2025-02-06部分panel缺價追來源／交易所／加工層，修復可證根因到新資料身份，核受影響features／targets依賴，再比較原三F0／三X_local與0050的修復後2017–2025連續帳戶。一般定位／修復／測試／單帳戶完成自行接續，不另問GO；到「修復＋固定候選影響量化完成」或真正來源衝突／科學假設／權限取捨的checkpoint才回使用者。只修可證資料錯誤，保留停牌；不調參、不換Champion、不碰2026或舊凍結／raw；完整授權與停止點見INPUT。共享資料一人讀算，原帳戶baseline復用，新資料／工作版本另存。CI帳務受阻時本地工作繼續，雲端待補不冒稱PASS。
 
