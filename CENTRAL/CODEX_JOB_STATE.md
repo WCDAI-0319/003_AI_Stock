@@ -1,7 +1,7 @@
 # 目前派工：歷史缺價估值與拒單核對
 
 task_id: c1-stale-valuation-audit-20261021
-status: RUNNING
+status: COMPLETE
 publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
@@ -23,9 +23,9 @@ report_path: RESULTS/c1-stale-valuation-audit-20261021/REPORT.md
 accepted_input_blob_sha: 13b08cb9dc3ef3825893149466f1967abde3bc7b
 accepted_at: 2026-10-21T02:58:23.873455+00:00
 native_receipt_turn_id: 01a15c63-221e-7340-8221-11c1f550f0ee
-completion_sha: null
-writer_status: RUNNING
-writer_stopped: false
+completion_sha: 53c0246220bf4947cb7e5191dfb9ff54e74ed794
+writer_status: STOPPED
+writer_stopped: true
 activation: USER_DO_JOB_IN_ORIGINAL_CODEX
 slack_dispatch: DISABLED_BY_USER
 predecessor_task_id: c1-dual-target-gap-20261021
@@ -49,4 +49,10 @@ before_state_blob_sha: d3c011dae528a53f5cbe456d39a30a79f14c7fa8
 
 accepted_publication_commit: 624722e9db9e85923a8a462dad56c02f6a4f2e90
 accepted_publication_state_blob_sha: 3eb53a4a3fa576872c6e74eb11f2fa837d4a6f91
-research_status: SOURCE_LOCATING
+research_status: SAVED_AUDIT_COMPLETE
+
+result_source_sha: 53c0246220bf4947cb7e5191dfb9ff54e74ed794
+completed_at: 2026-10-21T03:10:08.062641+00:00
+local_validation: PASS_44_SOURCE_HASHES_1_OFFICIAL_7_ACCOUNTS_SAVED_TABLES
+cloud_ci: NOT_REQUESTED_DOCUMENT_ONLY_SKIP_CI
+validation_record: RESULTS/c1-stale-valuation-audit-20261021/VERIFIED.json

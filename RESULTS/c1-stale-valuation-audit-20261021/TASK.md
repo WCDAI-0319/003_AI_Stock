@@ -1,9 +1,9 @@
 # 歷史缺價估值與拒單核對
 
 task_id: c1-stale-valuation-audit-20261021
-status: RUNNING
-writer_stopped: false
-completion_sha: null
+status: COMPLETE
+writer_stopped: true
+completion_sha: 53c0246220bf4947cb7e5191dfb9ff54e74ed794
 executor: original C_AIStock_1 / sole Writer and shared reader
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
 native_receipt_turn_id: 01a15c63-221e-7340-8221-11c1f550f0ee
@@ -47,3 +47,16 @@ Need final source/hash/CSV/link consistency and normal skip-ci source publicatio
 ## Local validation / source ready
 
 Saved consistency PASS:44 source hashes +1 exact official HTML,7 engine-version identities,532 daily carry rows to seven summaries,121 focal stocks to day carry/NAV,8/12/4/15 focal reject tickets to303 saved rejection groups;12 relative links PASS. Original extractor already checked every focal holding of all seven against panel old/restored dates/prices and unchanged qty; next-day daily zero is supplementary, not sole recovery proof. Old221 tests reused, no synthetic/full-test/API/CI invocation. Final source publication pending; all missing-root-cause and corrected-return quantities remain UNKNOWN, which are explicit diagnostic limits, not permission to simulate.
+
+## Delivery / stop
+
+status: COMPLETE
+writer_stopped: true
+completion_sha: 53c0246220bf4947cb7e5191dfb9ff54e74ed794
+completed_at: 2026-10-21T03:10:08.062641+00:00
+local_validation: PASS_SAVED_SOURCE_AND_TABLE_CONSISTENCY
+cloud_ci: NOT_REQUESTED_DOCUMENT_ONLY_SKIP_CI
+
+Source53c0246 pushed and exact remote head verified. This task is a completed saved-file diagnostic with explicit unknown effect/root causes, not an engine repair or corrected strategy performance. All required source files were found in newly permitted existing paths; no mandatory execution remains.44 source hashes plus1 saved official announcement,7 identities,121 focal stock rows/532 daily rows/303 rejection groups and12 report links checked. Only current STATE/TASK/CURRENT_STATUS/RESEARCH_INDEX close metadata follows source; source/report/evidence immutable.
+
+Predecessor c1-dual-target-gap-20261021 remains BLOCKED, completion_sha=null, source4a31033 and221 local tests preserved; CI39526830534 not queried, restarted or declaredPASS. Its TASK blob26ba169 unchanged. No strategy/backtest/replay/feature/2026/raw-download/official-engine/workflow/SPEC/ROADMAP change, no formal tests or CI started, no Slack or next study. Original sole Writer stopped.
