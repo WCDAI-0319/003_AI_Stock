@@ -2,6 +2,7 @@
 
 task_id: c1-autonomous-roadmap-20261021
 repo: WCDAI-0319/003_AI_Stock
+target_branch: main
 status: PUBLISHED_NOT_ADMITTED
 base_sha: 0fd6a1acd0d17593af213f184a910d50476cdc37
 decision_source_sha: 0fd6a1acd0d17593af213f184a910d50476cdc37
