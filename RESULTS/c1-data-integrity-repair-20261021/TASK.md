@@ -1,8 +1,8 @@
 # C1 historical data integrity repair
 
 task_id: c1-data-integrity-repair-20261021
-status: RUNNING
-writer_stopped: false
+status: BLOCKED
+writer_stopped: true
 completion_sha: null
 executor: original C_AIStock_1; sole Writer / shared-data processor
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
@@ -64,3 +64,21 @@ Repair1990 official bars and fixed dependencies complete. Seven wallets calculat
 Six C1 terminal wealth decreases3.40-4.87%; all now8/9 annual wins, X_local former9/9 invalidated. risk_quota6/F0 144.210274712x; X_local161.430735487x.0050 terminal4.856906128 unchanged; intermediate path corrected. MDD unchanged, cash still21.80-22.41%; no optimization/2026/Champion changes. No independent per-date causal attribution without extra wallets; not claimed.
 
 Normal source push pending, then truthful cloud-validation pending / stopped checkpoint metadata. Do not start next research or retry oldCI.
+
+## Published checkpoint / Writer stop
+
+research_status: REPAIR_AND_FIXED_IMPACT_COMPLETE
+result_source_sha: 070e9553093adc7ebf276cc3269dae2694cf3d41
+completion_sha: null
+status: BLOCKED
+writer_stopped: true
+stopped_at: 2026-10-21T04:35:59.489023+00:00
+cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED
+cloud_ci_run: 39544752929
+cloud_ci_job: 119040271963
+
+Source070e955 normal push verified exact remote. One read-only exact-SHA CI observation: completed/failure with steps=[]; annotation says recent account payments failed or spending limit needs increase. No workflow dispatch/rerun, billing/permission/workflow changes or oldCI operations. CI_STATUS.json preserves observation; source research/226 local tests/accounting/package PASS separate from cloud BLOCKED. Not a code/test failure or full release. No mandatory in-scope local research remains; stop at authorized repair+fixed-impact checkpoint, not next optimization.
+
+Admission record correction: e9573b8 did publish original TASK RUNNING with accepted_at/turn and publication references, but its literal CRLF replacement did not update the LF-published STATE status/native/accepted fields. STATE therefore stayed PUBLISHED_NOT_ADMITTED through source070e955; this was an actual visibility gap, not a synchronized RUNNING receipt. Current closure fixes latest STATE by line-anchored fields, retains original accepted timestamp from TASK and actual native turn; no retroactive claim of earlier STATE synchronization. Fixed INPUT blob50ebea4 unchanged. Original Writer remained sole throughout; helper only read code.
+
+All old source/receipt/Freezes preserved; prior audit COMPLETE and old dual-target4a31033 BLOCKED/221tests retained. No new strategy/2026/Champion, Slack, external messages or next task. Root and helper are stopped/completed.

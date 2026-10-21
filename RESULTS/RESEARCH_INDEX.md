@@ -4,6 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
+| C1歷史資料完整性修復／固定影響 | 修復與七帳戶checkpoint已交付／Writer停止；source070e955、本機226tests及核帳PASS；雲端CI39544752929帳務未啟動而BLOCKED；六套均8/9、最高161.43倍，無新2026／Champion | [REPORT](c1-data-integrity-repair-20261021/REPORT.md)、[TASK](c1-data-integrity-repair-20261021/TASK.md) |
 | C1歷史缺價估值與拒單核對 | COMPLETE／原Writer停止；source53c0246；七固定帳戶、121逐股與532日級保存證據核對PASS，無回測／補價／CI；收益影響UNKNOWN | [REPORT](c1-stale-valuation-audit-20261021/REPORT.md)、[TASK](c1-stale-valuation-audit-20261021/TASK.md) |
 | C1雙目標差距／2026落後來源 | 研究交付／原Writer停止；source4a31033、本機221tests/package/帳務PASS，CI39526830534因GitHub帳務未啟動而BLOCKED；六候選2026均輸0050，無新策略 | [REPORT](c1-dual-target-gap-20261021/REPORT.md)、[TASK](c1-dual-target-gap-20261021/TASK.md) |
 | C1狀態切換退出／恢復時序歸因 | COMPLETE／原Writer停止；source1aaa6e9／CI39449711710 PASS、216tests/package；523935事件／17094循環／九原帳戶，僅描述性歸因；無新規則／2026／回測 | [報告](c1-state-transition-attribution-20261020/REPORT.md)、[TASK](c1-state-transition-attribution-20261020/TASK.md) |
