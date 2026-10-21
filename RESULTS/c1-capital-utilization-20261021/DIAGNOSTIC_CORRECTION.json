@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "issue": "Code reviewer found incompletely cleared C1-derived benchmark columns",
+  "fields_marked_na": [
+    "target_exposure",
+    "target_cash_fraction",
+    "eligible_buy_fraction",
+    "below_gate_fraction",
+    "invalid_mark_fraction",
+    "eligible_required_fraction",
+    "eligible_funding_shortage_fraction",
+    "weighted_target_fresh",
+    "weighted_target_strong"
+  ],
+  "old_hashes": {
+    "capital_daily.csv.gz": "d60f5bc2ce43486e4d7582a5b1843d80643f4eabe96ae68fe8e50ffe5df8278c",
+    "capital_cross.csv": "a119c2630afa162815994804c6b62a829d71737f3b6f431502165167a55013c4",
+    "capital_summary.csv": "66bfcf8ee6dad3cddb08031e2cd3b44efa19a68b876fa662c3312bde923bcd2d"
+  },
+  "new_hashes": {
+    "capital_daily.csv.gz": "f735b68ecd4c0d4680813cd08c807ccff87c1400598839dbf5c860f7e3623173",
+    "capital_cross.csv": "aedd17c9b46051b70710a7934f62eefb892f4d04418900a260b071263efad1a5",
+    "capital_summary.csv": "2e4e885a1bbf34b4e3799782ec8f96a68a39e563eeb9204485ca678c4d172918"
+  },
+  "originals_preserved_ignored": true,
+  "strategy_simulations": 0,
+  "account_fields_changed": false,
+  "reran_shared_diagnosis": false,
+  "parse_mode": "round_trip preserving all other exact numeric values"
+}

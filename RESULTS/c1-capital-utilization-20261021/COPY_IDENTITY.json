@@ -1,0 +1,11 @@
+{
+  "status": "PASS_ONE_INSERTION",
+  "original_file": "CODE/c1_integrate_20261016/integration_planner.py",
+  "original_file_sha256": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+  "original_plan_source_sha256": "a2950f71aa00f69d5c04651f61dfcfc2d6d39c5ebc401bde7f076202a16ce425",
+  "copied_plan_source_sha256": "6574cb40600b7e0bea60df7d518aabf1b9d539a3e92af562c24da303c41133c5",
+  "new_file": "CODE/capital_planner_20261021.py",
+  "new_file_sha256": "8d2ba894bf74dd76f30e61049b41f32c0870a21218a0eaaccc278cee8d149897",
+  "only_plan_diff": "valid &= ~_capital_hold before original BUY/SELL ranking; no original clause removed",
+  "original_unchanged": true
+}

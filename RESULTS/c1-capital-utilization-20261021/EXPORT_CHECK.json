@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "new_unique_wallets": 2,
+  "referenced_wallets": 22,
+  "total_index_accounts": 24,
+  "all_new_economic_bytes_exact": true,
+  "shared_diagnosed_accounts": 18,
+  "no_new_forward_wallets": true,
+  "interactions": 0,
+  "robustness": 0,
+  "reason": "Both predeclared main contexts failed historical positivity; no arbitrary replacement, interaction or forward run",
+  "source_fingerprints_preserved": true,
+  "transients_outside_complete": true,
+  "strategy_simulation_repeats": 0
+}

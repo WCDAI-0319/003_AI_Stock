@@ -1,0 +1,111 @@
+{
+  "task": "c1-capital-utilization-20261021",
+  "declared_before_any_new_strategy_simulation": true,
+  "at": "2026-10-21T07:56:32.557779+00:00",
+  "evidence": {
+    "shared_saved_accounts": 18,
+    "old_wallet_simulations": 0,
+    "historical_F0_cash_parts_priorNAV": {
+      "unreserved": 0.053429,
+      "unfilled": 0.057882,
+      "same_day_new_sells": 0.113194,
+      "filled_price_saving": 0.000601,
+      "unavailable": 0
+    },
+    "original_historical_X_saved_order_probe": {
+      "strict_capital_safe_partial_sell_tickets": 136,
+      "dates": 65,
+      "all_buys_funded_without_policy_cash_buffer_tickets": 403,
+      "dates_loose": 162
+    },
+    "prior_touch_proxy": "Reservation-weighted 0.5..0.75 vs0.25..0.5 touch buckets actual fill ordering agrees only4/9years; inadequate stable support for new allocation priority. Descriptive only, no independence assumption."
+  },
+  "selected_family": "risk_quota6; fixed from corrected historical F0/X maximum, not forward comparison",
+  "mechanism": {
+    "name": "capital_safe_trim_hold",
+    "question": "When preopen cash already covers all eligible primary BUY commitments plus original policy cash target, must we sell a still-targeted hard-safe strong holding merely to reduce its discretionary overweight?",
+    "rule": "Preopen only. Original market UP on two completed observations, original per-stock local_safe (known original core AND long hard guards, no inherited risk, probe restored1, not blocked), target>0 and qty>0, actual value>target value. Hold only its discretionary partial SELL when confirmed minus eligible BUY commitment minus original target-cash budget >=-1e-6. Actual target weights, all BUY price/eligibility/size rules, removed-target exits, hard/unknown/risk exits, original X extra confirmation, cash reservation/ticket caps unchanged. No instantaneous sale credit.",
+    "eligible_buy_commitment": "Same original buy/stable thresholds, marks, quantity reference, BUY band and35bps; all eligible primary demand before lot/ticket clipping; no future prices",
+    "cash_target": "max(0,1-sum(original effective weights))*preopenNAV; not EOD bank cash or reservation sum",
+    "epsilon": "original funding numerical1e-6 only; no new optimized numeric threshold",
+    "new_vs_old": "Not deadband: no new global BUY/SELL size gate. Not X defer/funding_veto: only still-targeted partial trims, no removed-target defer change. Not ETF bridge/slot sweep or price increase: no new target or price.",
+    "bases": [
+      "F0",
+      "X_local"
+    ]
+  },
+  "rejected_without_simulation": [
+    {
+      "name": "touch_probability_funding_rank",
+      "reason": "Weak/inconsistent historical year ordering; existing unfilled-reserve is real but not evidence this proxy gives effective profitable exposure. No new funding rank experiment."
+    },
+    {
+      "name": "more_ETF_or_same_price_sweeps",
+      "reason": "Existing bridge/slot/price research already tested; original direct target cash below10%mean and forward below5%, unreserved cash small; blanket investment ignores genuine defensive/no-target constraints."
+    },
+    {
+      "name": "same_day_sale_credit_or_settled_change",
+      "reason": "Would change hardPreopen funding/execution assumptions, outside authorized scope; no attempt."
+    },
+    {
+      "name": "buy_quantity_at_limit",
+      "reason": "Filled-price-saving component only~0.0601%priorNAV historically; not maincash source, insufficient support for new sizing setting."
+    },
+    {
+      "name": "financial_refresh",
+      "reason": "No new financial source authorized; diagnose saved freshness only; stale alone not causally identified."
+    }
+  ],
+  "historical_singles_budget": 6,
+  "declared_singles": 2,
+  "historical_singles": [
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "mechanisms": [
+        "capital_safe_trim_hold"
+      ],
+      "keep_policy_cash": true
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "mechanisms": [
+        "capital_safe_trim_hold"
+      ],
+      "keep_policy_cash": true
+    }
+  ],
+  "interaction_budget": 1,
+  "interaction": "No interaction: only one distinct supported mechanism; do not re-combine old bridge/deadband under new name",
+  "ranking": "Historical annual wins vs same35bps0050 first, then full compounded wealth; MDD disclosed only; all positive/negative outputs retained",
+  "positive": "More historical wins than own base or same wins and assetmultiple>ownbase+1e-9",
+  "robustness": {
+    "budget": 2,
+    "choice": "Only if new main rule historical-positive: for best historical positive main context run one adjacent-condition wallet with keep_policy_cash=False (require confirmed covers all eligibleBUY; original known-market/hard guards preserved). Fixed main rule is not replaced by robustness output. Existing annual partition report always reused.",
+    "max_new_wallets": 1
+  },
+  "forward": {
+    "max_candidates": 2,
+    "selection": "At most two positive main singles by historical ranking; freeze after historical+necessary robustness, each once same saved2026fresh through10/12; do not tune/replace from forward results",
+    "true_new_oos": false
+  },
+  "common": {
+    "initial_capital": 1000000,
+    "cost_bps_single_side": 35,
+    "funding": "preopen",
+    "path": "OHLC",
+    "ticket_cap": 15,
+    "source": "same corrected manifests/caches as prior task",
+    "engine_changed": false,
+    "champion_changed": false
+  },
+  "numerical_identity": "Stable task/case/period/input/parameters plus numerical source closure. Actual full producing sources also stored. Completed case key checked before any source change or invocation; report/metadata/source-guard changes must not cause replay.",
+  "observations": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "tokens": "UNKNOWN"
+  }
+}

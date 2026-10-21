@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "94715b4865f18101d24e4daa",
+      "status": "PASS",
+      "result": {
+        "name": "94715b4865f18101d24e4daa",
+        "days": 2194,
+        "orders": 16392,
+        "fills": 11461,
+        "holdings": 89207,
+        "max_daily_orders": 15,
+        "asset_multiple": 142.9442771463411,
+        "max_drawdown": -0.4676449509527997,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "6c9305527b1290fe162c440e",
+      "status": "PASS",
+      "result": {
+        "name": "6c9305527b1290fe162c440e",
+        "days": 2194,
+        "orders": 16245,
+        "fills": 11303,
+        "holdings": 87992,
+        "max_daily_orders": 15,
+        "asset_multiple": 155.20880959995912,
+        "max_drawdown": -0.4581280408484707,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    }
+  ],
+  "frozen_validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+  "saved_fill_replay_only": true,
+  "strategy_simulations": 0
+}

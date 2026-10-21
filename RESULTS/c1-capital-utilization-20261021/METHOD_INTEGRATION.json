@@ -1,0 +1,173 @@
+{
+  "packet": {
+    "task_id": "c1-capital-utilization-20261021",
+    "subtask_id": "capital_method_review",
+    "role": "read_only_reviewer",
+    "objective": "Read ONLY listed code/declaration/TASK. Review cash-parts conservation and timing, target reconstruction/safe-gate semantics, preservation of original hard guards and true exits, no future input, stable completed-case no-rerun behavior, producer manifest durability. Flag concrete material defects. No edits/tests/Git/Slack/data/cache/ledgers/account-result reads or simulations. Root alone calculates shared data. Do not repeat previous task findings unless still applicable.",
+    "read_scopes": [
+      "CODE/capital_utilization_20261021.py",
+      "CODE/capital_planner_20261021.py",
+      "CODE/capital_study_20261021.py",
+      "tools/capital_diagnosis_20261021.py",
+      "tests/test_capital_utilization.py",
+      "CODE/position_exit_20261018/local_exit.py",
+      "CODE/state_entry_exit_20261017/state_execution.py",
+      "CODE/c1_integrate_20261016/integration_planner.py",
+      "RESULTS/c1-capital-utilization-20261021/DECLARATION.json",
+      "RESULTS/c1-capital-utilization-20261021/TASK.md"
+    ],
+    "write_scopes": [],
+    "dependencies": [
+      "new_code_and_declaration_ready"
+    ],
+    "completed_dependencies": [
+      "new_code_and_declaration_ready"
+    ],
+    "deliverable": "Concrete file/line material findings or no material issue, limits and actual runtime evidence separately",
+    "completion_criteria": [
+      "Fixed rule matches declaration and uses prior data only",
+      "Hard exits/guards and confirmed reservations preserved",
+      "Cash decomposition is same-denominator accounting not causal alpha",
+      "Completed account cannot rerun from metadata edits"
+    ],
+    "decomposition_reason": "Independent code-only review while sole root exports and checks saved new economic ledgers",
+    "reuse": "Existing completed transition_method_review report saved; same requested SolHigh context-fit",
+    "expected_wall_seconds": "UNKNOWN",
+    "expected_tokens": "UNKNOWN",
+    "parallel_independent": true,
+    "current_main_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "existing_agent": {
+      "agent_id": "/root/transition_method_review",
+      "status": "completed",
+      "saved": true,
+      "context_fit": true,
+      "requested_configuration": {
+        "profile": "SOL_HIGH",
+        "model": "gpt-6.1-sol",
+        "reasoning": "high"
+      }
+    },
+    "route": {
+      "kind": "validate",
+      "profile": "SOL_HIGH",
+      "requested_model": "gpt-6.1-sol",
+      "requested_reasoning": "high",
+      "reason": null,
+      "skills": [
+        "rule_audit",
+        "validation",
+        "performance"
+      ],
+      "automatic": true,
+      "work_class": "L3",
+      "eligible_profiles": [
+        "SOL_HIGH"
+      ],
+      "recommended_main_work_class": "L3",
+      "recommended_main_profile": "SOL_HIGH",
+      "recommended_main_model": "gpt-6.1-sol",
+      "recommended_main_effort": "high",
+      "main_recommendation_reason": "Root validates shared saved accounts while isolated helper reviews capital rule and no-replay boundaries",
+      "fix_priority": null,
+      "fix_reason": null,
+      "governance_impact": null,
+      "requires_user_decision": false,
+      "execution_allowed": true,
+      "authorization_changed": false,
+      "task_id": "c1-capital-utilization-20261021",
+      "mapping_digest": "eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82",
+      "runtime_plan_digest": "b3da856ec3e3951379338623c5137d6d5b41652a267b7f2c7af055cf42c99f05",
+      "configuration_source": "current_mapping",
+      "resolution_reused": false,
+      "native_work_started": false,
+      "observed_runtime": null,
+      "jev": {
+        "status": "not_requested"
+      },
+      "jev_triggers": [],
+      "note": "Runtime request only; task scope and actual host admission remain separate."
+    },
+    "dispatch_required": true,
+    "ready_to_dispatch": true,
+    "schedule": "parallel",
+    "reuse_decision": "reuse_requested_configuration",
+    "runtime_configuration_certification": "UNKNOWN",
+    "delegation_triggers": {
+      "parallel_independent": true,
+      "different_requested_configuration": false
+    },
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_agent_id": null,
+    "host_scope_enforcement": "read/write contract; host sandbox not certified",
+    "packet_sha256": "47de01149e84087eb85b58af188d8e39733a5d30296c5f69b07fbd760f05d431"
+  },
+  "native_call": {
+    "task_id": "c1-capital-utilization-20261021",
+    "subtask_id": "capital_method_review",
+    "packet_sha256": "47de01149e84087eb85b58af188d8e39733a5d30296c5f69b07fbd760f05d431",
+    "native_tool": "collaboration.followup_task",
+    "arguments": {
+      "target": "/root/transition_method_review",
+      "message": "Execute only this existing TASK subtask contract. Do not expand scope. Return findings and native runtime evidence separately; UNKNOWN stays UNKNOWN.\n{\"completed_dependencies\": [\"new_code_and_declaration_ready\"], \"completion_criteria\": [\"Fixed rule matches declaration and uses prior data only\", \"Hard exits/guards and confirmed reservations preserved\", \"Cash decomposition is same-denominator accounting not causal alpha\", \"Completed account cannot rerun from metadata edits\"], \"current_main_configuration\": {\"model\": \"gpt-6.1-sol\", \"profile\": \"SOL_HIGH\", \"reasoning\": \"high\"}, \"decomposition_reason\": \"Independent code-only review while sole root exports and checks saved new economic ledgers\", \"delegation_triggers\": {\"different_requested_configuration\": false, \"parallel_independent\": true}, \"deliverable\": \"Concrete file/line material findings or no material issue, limits and actual runtime evidence separately\", \"dependencies\": [\"new_code_and_declaration_ready\"], \"dispatch_required\": true, \"existing_agent\": {\"agent_id\": \"/root/transition_method_review\", \"context_fit\": true, \"requested_configuration\": {\"model\": \"gpt-6.1-sol\", \"profile\": \"SOL_HIGH\", \"reasoning\": \"high\"}, \"saved\": true, \"status\": \"completed\"}, \"expected_tokens\": \"UNKNOWN\", \"expected_wall_seconds\": \"UNKNOWN\", \"host_scope_enforcement\": \"read/write contract; host sandbox not certified\", \"native_agent_id\": null, \"native_work_started\": false, \"objective\": \"Read ONLY listed code/declaration/TASK. Review cash-parts conservation and timing, target reconstruction/safe-gate semantics, preservation of original hard guards and true exits, no future input, stable completed-case no-rerun behavior, producer manifest durability. Flag concrete material defects. No edits/tests/Git/Slack/data/cache/ledgers/account-result reads or simulations. Root alone calculates shared data. Do not repeat previous task findings unless still applicable.\", \"observed_effort\": \"UNKNOWN\", \"observed_model\": \"UNKNOWN\", \"packet_sha256\": \"47de01149e84087eb85b58af188d8e39733a5d30296c5f69b07fbd760f05d431\", \"parallel_independent\": true, \"read_scopes\": [\"CODE/capital_utilization_20261021.py\", \"CODE/capital_planner_20261021.py\", \"CODE/capital_study_20261021.py\", \"tools/capital_diagnosis_20261021.py\", \"tests/test_capital_utilization.py\", \"CODE/position_exit_20261018/local_exit.py\", \"CODE/state_entry_exit_20261017/state_execution.py\", \"CODE/c1_integrate_20261016/integration_planner.py\", \"RESULTS/c1-capital-utilization-20261021/DECLARATION.json\", \"RESULTS/c1-capital-utilization-20261021/TASK.md\"], \"ready_to_dispatch\": true, \"reuse\": \"Existing completed transition_method_review report saved; same requested SolHigh context-fit\", \"reuse_decision\": \"reuse_requested_configuration\", \"role\": \"read_only_reviewer\", \"route\": {\"authorization_changed\": false, \"automatic\": true, \"configuration_source\": \"current_mapping\", \"eligible_profiles\": [\"SOL_HIGH\"], \"execution_allowed\": true, \"fix_priority\": null, \"fix_reason\": null, \"governance_impact\": null, \"jev\": {\"status\": \"not_requested\"}, \"jev_triggers\": [], \"kind\": \"validate\", \"main_recommendation_reason\": \"Root validates shared saved accounts while isolated helper reviews capital rule and no-replay boundaries\", \"mapping_digest\": \"eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82\", \"native_work_started\": false, \"note\": \"Runtime request only; task scope and actual host admission remain separate.\", \"observed_runtime\": null, \"profile\": \"SOL_HIGH\", \"reason\": null, \"recommended_main_effort\": \"high\", \"recommended_main_model\": \"gpt-6.1-sol\", \"recommended_main_profile\": \"SOL_HIGH\", \"recommended_main_work_class\": \"L3\", \"requested_model\": \"gpt-6.1-sol\", \"requested_reasoning\": \"high\", \"requires_user_decision\": false, \"resolution_reused\": false, \"runtime_plan_digest\": \"b3da856ec3e3951379338623c5137d6d5b41652a267b7f2c7af055cf42c99f05\", \"skills\": [\"rule_audit\", \"validation\", \"performance\"], \"task_id\": \"c1-capital-utilization-20261021\", \"work_class\": \"L3\"}, \"runtime_configuration_certification\": \"UNKNOWN\", \"schedule\": \"parallel\", \"subtask_id\": \"capital_method_review\", \"task_id\": \"c1-capital-utilization-20261021\", \"write_scopes\": []}"
+    },
+    "requested_configuration": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    "host_schema_digest": "ecde1d3c9fd4495996b4d641c664e11d76b33039f059f6287928e4a2ea71d20a",
+    "host_schema_evidence_ref": "Current actual collaboration.followup_task tool declaration: target string and message string",
+    "native_work_started": false,
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "native_call_sha256": "8c97a0fd043dc6a6e13e7638e192d5e0e365039591b239b8b7f93f7acfc47c1b"
+  },
+  "native_receipt": {
+    "task_id": "c1-capital-utilization-20261021",
+    "subtask_id": "capital_method_review",
+    "packet_sha256": "47de01149e84087eb85b58af188d8e39733a5d30296c5f69b07fbd760f05d431",
+    "native_tool": "collaboration.followup_task",
+    "agent_id": "/root/transition_method_review",
+    "native_call_sha256": "8c97a0fd043dc6a6e13e7638e192d5e0e365039591b239b8b7f93f7acfc47c1b",
+    "native_response": null,
+    "response_evidence_ref": "Current actual native turn01a15d65 followup_task for packet47de0114 returned empty body; no ACK invented",
+    "status": "completed",
+    "report": "**P2 — Benchmark target-derived diagnostics use C1 weights.** `tools/capital_diagnosis_20261021.py:98-120` applies reconstructed probe-controller weights to the 0050 account. Lines `125-127` clear only four fields; commitment, funding-shortage, invalid-mark, freshness and STRONG-weight fields remain mislabeled as benchmark diagnostics. Mark every probe-derived benchmark field N/A or reconstruct its actual target. Root acknowledged this finding; correction was not independently verified.\n\nNo other material issue found within the permitted code:\n\n- Cash parts telescope exactly to closing economic cash and use the same prior-NAV denominator; target cash remains a separate, overlapping policy quantity.\n- Touch statistics exclude the current session. Trim holds require prior-state safety, confirmed funding and positive targets, preserving genuine exits and original X confirmation.\n- Completed cases are checked before source hashing; interrupted starts fail closed. Recovery payloads now sit outside wallet manifests, and COMPLETE is rebuilt over durable files.\n- Selection uses historical results only; robustness cannot replace the main candidate.\n\nLimits: no data, ledger, result, cache or source-identity validation performed. Imported cache/receipt validators were outside the allowed files. These findings do not certify numerical results or actual simulation counts.\n\nRuntime evidence: ten scoped files read only; no edits, tests, simulations, Git or external messaging. Requested `gpt-6.1-sol/high`; observed model, effort, tokens and runtime certification: **UNKNOWN**.",
+    "completion_event": {
+      "type": "FINAL_ANSWER",
+      "sender": "/root/transition_method_review",
+      "payload": "**P2 — Benchmark target-derived diagnostics use C1 weights.** `tools/capital_diagnosis_20261021.py:98-120` applies reconstructed probe-controller weights to the 0050 account. Lines `125-127` clear only four fields; commitment, funding-shortage, invalid-mark, freshness and STRONG-weight fields remain mislabeled as benchmark diagnostics. Mark every probe-derived benchmark field N/A or reconstruct its actual target. Root acknowledged this finding; correction was not independently verified.\n\nNo other material issue found within the permitted code:\n\n- Cash parts telescope exactly to closing economic cash and use the same prior-NAV denominator; target cash remains a separate, overlapping policy quantity.\n- Touch statistics exclude the current session. Trim holds require prior-state safety, confirmed funding and positive targets, preserving genuine exits and original X confirmation.\n- Completed cases are checked before source hashing; interrupted starts fail closed. Recovery payloads now sit outside wallet manifests, and COMPLETE is rebuilt over durable files.\n- Selection uses historical results only; robustness cannot replace the main candidate.\n\nLimits: no data, ledger, result, cache or source-identity validation performed. Imported cache/receipt validators were outside the allowed files. These findings do not certify numerical results or actual simulation counts.\n\nRuntime evidence: ten scoped files read only; no edits, tests, simulations, Git or external messaging. Requested `gpt-6.1-sol/high`; observed model, effort, tokens and runtime certification: **UNKNOWN**."
+    },
+    "completion_evidence_ref": "Actual FINAL_ANSWER in current01a15d65 after packet47de0114 call and root benchmark correction acknowledgment; not old9c5a21fc report",
+    "runtime_observation": {
+      "model": "UNKNOWN",
+      "effort": "UNKNOWN"
+    }
+  },
+  "integration": {
+    "task_id": "c1-capital-utilization-20261021",
+    "subtask_id": "capital_method_review",
+    "native_admitted": true,
+    "agent_id": "/root/transition_method_review",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "de4a5a1cac0761e72451e2c0f9603a7ae6a5d8e082a09ee69e8babf31abf0a37",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "**P2 — Benchmark target-derived diagnostics use C1 weights.** `tools/capital_diagnosis_20261021.py:98-120` applies reconstructed probe-controller weights to the 0050 account. Lines `125-127` clear only four fields; commitment, funding-shortage, invalid-mark, freshness and STRONG-weight fields remain mislabeled as benchmark diagnostics. Mark every probe-derived benchmark field N/A or reconstruct its actual target. Root acknowledged this finding; correction was not independently verified.\n\nNo other material issue found within the permitted code:\n\n- Cash parts telescope exactly to closing economic cash and use the same prior-NAV denominator; target cash remains a separate, overlapping policy quantity.\n- Touch statistics exclude the current session. Trim holds require prior-state safety, confirmed funding and positive targets, preserving genuine exits and original X confirmation.\n- Completed cases are checked before source hashing; interrupted starts fail closed. Recovery payloads now sit outside wallet manifests, and COMPLETE is rebuilt over durable files.\n- Selection uses historical results only; robustness cannot replace the main candidate.\n\nLimits: no data, ledger, result, cache or source-identity validation performed. Imported cache/receipt validators were outside the allowed files. These findings do not certify numerical results or actual simulation counts.\n\nRuntime evidence: ten scoped files read only; no edits, tests, simulations, Git or external messaging. Requested `gpt-6.1-sol/high`; observed model, effort, tokens and runtime certification: **UNKNOWN**.",
+    "integration_decision": "ACCEPTED_AND_FIXED",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+    "root_verification": "All nine C1-derived0050 target/eligibility/freshness columns now N/A in code and saved tables; exact other numeric fields preserved via round-trip parsing. Original cash/account/performance files unchanged. No ledger replay or shared diagnosis rerun; DIAGNOSTIC_CORRECTION binds before/after hashes.",
+    "root_tokens": "UNKNOWN",
+    "helper_tokens": "UNKNOWN"
+  }
+}

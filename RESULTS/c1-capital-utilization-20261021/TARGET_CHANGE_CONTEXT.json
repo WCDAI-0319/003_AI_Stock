@@ -1,0 +1,8 @@
+{
+  "mean_daily_half_L1_target_change": 0.17124441711251517,
+  "target_change_is_not_actual_trading_or_causal_return": true,
+  "warmup_no_target_days": 61,
+  "post_warmup_F0_mean_cash": 0.20193078841947967,
+  "financial_freshness_uses_original_120day_rule": true,
+  "financial_update_or_forward_tuning": false
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "full_tests": 240,
+  "seconds": 84.96,
+  "log_sha256": "940da8182cb5ceeaab5d0c9a03dea51f37b03ccac7b3237a6886e88882215eda",
+  "new_tests": 7,
+  "red_before_implementation": true,
+  "targeted_green_seconds": 0.036,
+  "cases": [
+    "cash money telescope and reservation errors",
+    "prior-only touch probability and action gaps",
+    "hard-safe trim/full capital requirement and genuine exit",
+    "adjacent cash condition without target mutation",
+    "actual inactive Planner order equivalence"
+  ],
+  "original233_unchanged_tests_reused_until_final_reasonable_full_suite": true,
+  "package_status": "PASS",
+  "package": "726 source identities;17 frozen calculation files;4profiles;original22research/2benchmark/6sensitivity; no simulation",
+  "independent_new_saved_fill_checks": 2,
+  "new_strategy_simulations": 2,
+  "simulation_reruns": 0,
+  "new_forward_simulations": 0
+}

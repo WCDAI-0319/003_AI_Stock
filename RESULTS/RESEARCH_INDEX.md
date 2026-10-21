@@ -3,6 +3,7 @@
 本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
+| C1資金利用率／有效曝險 | 本機checkpoint：18保存帳戶守恆／市場×品質交叉，2新歷史部分減碼hold均退步（F0142.94、X155.21倍），保留原版；240tests／2核帳／package PASS，0重跑／新2026；精確source CI與停止見TASK | [REPORT](c1-capital-utilization-20261021/REPORT.md)、[TASK](c1-capital-utilization-20261021/TASK.md)、[帳戶](c1-capital-utilization-20261021/LEDGER_INDEX.json) |
 |---|---|---|
 | C1修復後基準／有界三機制改善 | checkpoint已交付／Writer停止，source8e1b86d；CI39549299404帳務未啟動而BLOCKED／completion null；233tests／14獨立新帳戶核帳／package PASS，另2次意外重跑已揭露並修防護；7修復歷史＋0050forward引用，6來源更新fresh＋5歷史單項＋1交互＋2先選2026；歷史最佳X161.43倍／8勝，新F0最高149.66倍、2026+54.23%仍輸0050；CI與停止狀態見TASK | [REPORT](c1-repaired-baseline-research-20261021/REPORT.md)、[TASK](c1-repaired-baseline-research-20261021/TASK.md)、[帳戶](c1-repaired-baseline-research-20261021/LEDGER_INDEX.json) |
 | C1歷史資料完整性修復／固定影響 | 修復與七帳戶checkpoint已交付／Writer停止；source070e955、本機226tests及核帳PASS；雲端CI39544752929帳務未啟動而BLOCKED；六套均8/9、最高161.43倍，無新2026／Champion | [REPORT](c1-data-integrity-repair-20261021/REPORT.md)、[TASK](c1-data-integrity-repair-20261021/TASK.md) |

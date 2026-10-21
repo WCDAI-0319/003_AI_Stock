@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "method": "External fixed probe/cash Controller only; constant unused NAV input; no Planner/engine/account replay; prior targets once per period; every saved available trace sum matched",
+  "checks": [
+    {
+      "id": "768408c9978b070a914edb3b",
+      "status": "OPTIONAL_TRACE_MISSING_NO_ACCOUNT_RERUN"
+    },
+    {
+      "id": "c692c3cb42bea14520c520ad",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "64aa62a2c764155eede1be33",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "8049661a1eae1fd4793c3823",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "94522ebf593b0ec2dcdca1fe",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "392414cfd80b41f0cf0f3dc7",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "c769f44c65b639b1fcc47891",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "3afa8af0f0395d284b68319a",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "a71ab17d50d5ef488cbd25cf",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "4138a18acde7d82cd0c356c0",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "a9b05af7160140410e72d7b9",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "ed94cb6669bc7b609b56e95a",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "977394845fa388dc40e42498",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "1def4817e24c765933ef7297",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "7adc7600f6995efe20aea40a",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    },
+    {
+      "id": "7aa10bfc67df984e42534b5a",
+      "status": "PASS_EXTERNAL_TARGET_SUM",
+      "max_absolute_delta": 0.0
+    }
+  ],
+  "optional_missing_trace_not_rerun": true
+}
