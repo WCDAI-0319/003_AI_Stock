@@ -1,6 +1,6 @@
 # 目前狀態
 
-**c1-repaired-baseline-research-20261021已發布，PUBLISHED_NOT_ADMITTED，等待使用者在原C_AIStock_1（Codey）do job。** [INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)固定，L3／Sol High；尚未啟動、不透過Slack。
+**c1-repaired-baseline-research-20261021已由原C_AIStock_1接手，RUNNING。** [INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)固定，L3／Sol High；接受INPUT blob4f8a4aa；原Writer執行中、不透過Slack。
 
 本包依使用者「go next、Codex自主判斷接續」授權，把修復後資料作研究基準，校正舊X_local9/9結論，核2026對修訂歷史的依賴，再比較F0／X_local與2025／2026落後機制。具事前證據才進有限單機制／交互驗證，先歷史選定、已曝光2026僅診斷。基準採用、資料依賴核對、一般局部實作／驗證及否決無證方案均自行接續；不每一步等GO。完整預算、資料／策略／寫入邊界與真正停點只見INPUT。
 

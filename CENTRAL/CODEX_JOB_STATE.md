@@ -1,9 +1,9 @@
 # 目前派工：修復後基準與策略自主研究
 
 task_id: c1-repaired-baseline-research-20261021
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
 dispatch_base_main: b0a5bdd3966b5926cda902ffd609d707412c2c24
@@ -20,12 +20,12 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 task_path: RESULTS/c1-repaired-baseline-research-20261021/TASK.md
 report_path: RESULTS/c1-repaired-baseline-research-20261021/REPORT.md
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
+accepted_at: 2026-10-21T04:46:40.938705+00:00
+native_receipt_turn_id: 01a15cc6-f9f8-7452-8985-acf341aae7ed
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: RUNNING
+writer_stopped: false
 activation: USER_DO_JOB_IN_ORIGINAL_CODEX
 slack_dispatch: DISABLED_BY_USER
 continuation_policy: AUTONOMOUS_BASELINE_DIAGNOSIS_BOUNDED_IMPROVEMENT_TO_MATERIAL_CHECKPOINT
@@ -47,3 +47,9 @@ before_state_blob_sha: 5626f3a0a62b656724e90601d4e6d39e0b529277
 依使用者本次go next及自主接續指示發布，尚未啟動／受理，不發Slack；等待使用者在原Codey do job。完整固定INPUT包含基準採用、依賴核對、機制／交互分析、有限改善及完整驗證，普通步驟不另等GO。到科學checkpoint完成或需超界決策才停止。
 
 前案已交付實質checkpoint且原Writer停止，仍BLOCKED／completion_sha=null，雲端CI未啟動並未PASS；舊INPUT／STATE在本base與原發布commit可回查，舊TASK／來源／CI原位保留。本次不宣稱本機publication-check通過、不修改guard或前案終態。接手同步後必須回讀真實RUNNING與接受欄位；若實際Writer出現新工作或身份衝突，先停止核對，不重送。
+
+accepted_publication_commit: 1cca1acb4608b054d65798d0acbb4f514473f12f
+
+accepted_publication_state_blob_sha: 0b407870d57a7e2573b79d14db1c14b695a39cc8
+
+mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
