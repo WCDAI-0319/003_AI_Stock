@@ -1,6 +1,6 @@
 # 目前狀態
 
-**c1-repaired-baseline-research-20261021本機科學checkpoint已完成，原Writer正保存source與核精確SHA的既有CI，尚未宣稱整體COMPLETE。** [INPUT](CODEX_INPUT.md)固定、[STATE](CODEX_JOB_STATE.md)為準，L3／Sol High；接受INPUT blob4f8a4aa；不透過Slack。
+**c1-repaired-baseline-research-20261021科學checkpoint已交付、原Writer已停止；整體BLOCKED，completion_sha=null。** 成果source[8e1b86d](https://github.com/WCDAI-0319/003_AI_Stock/commit/8e1b86d818764f877a8f2ca5157a6292b37d83d7)已push。其[CI39549299404](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39549299404)因帳務／額度未啟動任何步驟，未PASS、不重試。 [INPUT](CODEX_INPUT.md)固定、[STATE](CODEX_JOB_STATE.md)為準，L3／Sol High；接受INPUT blob4f8a4aa；不透過Slack。
 
 本包依使用者「go next、Codex自主判斷接續」授權，把修復後資料作研究基準，校正舊X_local9/9結論，核2026對修訂歷史的依賴，再比較F0／X_local與2025／2026落後機制。具事前證據才進有限單機制／交互驗證，先歷史選定、已曝光2026僅診斷。基準採用、資料依賴核對、一般局部實作／驗證及否決無證方案均自行接續；不每一步等GO。完整預算、資料／策略／寫入邊界與真正停點只見INPUT。
 

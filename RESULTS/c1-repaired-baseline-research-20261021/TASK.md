@@ -1,8 +1,8 @@
 # Repaired C1 baseline and bounded strategy research
 
 task_id: c1-repaired-baseline-research-20261021
-status: RUNNING
-writer_stopped: false
+status: BLOCKED
+writer_stopped: true
 completion_sha: null
 executor: original C_AIStock_1; sole Writer / shared-data calculator
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
@@ -100,3 +100,18 @@ Completed historical risk_quota6/X_local/deadband: 160.397278424x, iddb9daaaf3c7
 EXECUTION INCIDENT DISCLOSED: checkpoint link check failed before VERIFIED existed, but a shell sequential command erroneously continued into historical. Two accidental duplicates F0/X deadband completed under changed validation-source fingerprint; process36708 stopped, possible third in-flight start UNKNOWN/no saved wallet. Actual16 complete simulations (14unique +2duplicates), starts16..17. Original5 SINGLE_RESULTS restored byte-exact from7743; duplicate/partial evidence kept ignored local, originalfreeze/selectedforward/economic published22 accounts unchanged. Added completed-science fail-closed guard independent of VERIFIED, seventh test RED/GREEN, actual historical CLI with missingproof now nonzero/no new wallets. No more strategy execution. This violates no-rerun instruction and must appear in final report; not hidden as metadata.
 
 Scientific checkpoint locally complete: adopted seven repaired historical accounts; source-updated six fresh baselines with identical saved NAV, five single historical mechanisms +one qualified interaction, historical-selected two forward diagnostics. Global best remainsX161.430735/8wins; F0 bridge149.656069 anddeadband149.388461 retain local positives,2026+54.2301/+50.8493% fail0050+76.2916.233finaltests,14new saved-fill/accounting checks,package,435protected file identities and relative links PASS. One actual call-bound helper FINAL integrated, bothP2 fixed/verified; economicbytes/producerchronology/freeze preserved. EXECUTION_INCIDENT disclosed:16completed (14unique +2accidentalduplicates),started16..17; guardfixed actualmissingproofCLI failsclosed. No new source or Champion. Push normal source next, observe exactSHA CI once, then truthful sameTASK stop; no new optimization.
+
+writer_status: STOPPED
+research_status: BASELINE_ADOPTED_AND_BOUNDED_IMPROVEMENT_COMPLETE
+
+result_source_sha: 8e1b86d818764f877a8f2ca5157a6292b37d83d7
+stopped_at: 2026-10-21T05:25:08.344945+00:00
+ci_run: 39549299404
+ci_job: 119054572386
+cloud_ci_pass: false
+
+## Final checkpoint and stop
+
+Source8e1b86d818764f877a8f2ca5157a6292b37d83d7 pushed normally and remote HEAD verified. Exact source Actions39549299404 /job119054572386 completed/failure with steps=[]; annotation explicitly account payments/spending limit prevented job start. One read-only source observation, no old CI rerun/dispatch, no workflow/billing changes. OverallBLOCKED/completion_sha=null, scientific checkpoint delivered, originalWriterSTOPPED. Prior task remainsBLOCKED unchanged.
+
+Final local233tests104.902s,14original unique new accounts accountingPASS, packagePASS,153relative links and435protected identitiesPASS. Completed-checkpoint verify and historical CLI bothREUSE/zero simulations after proof; earlier missingproof CLI failsclosed after fix. EXECUTION_INCIDENT retains actual16completed (14unique+2accidentalduplicates),started16..17; no duplicate result used for historical selection, originalsciencefreeze unchanged. Root/helper requestedSolHigh, observed/token/costUNKNOWN; Jev no call. No next study/source update/Champion/LIVE authorized by closure.

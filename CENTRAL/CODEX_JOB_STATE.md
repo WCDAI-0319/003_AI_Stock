@@ -1,7 +1,7 @@
 # 目前派工：修復後基準與策略自主研究
 
 task_id: c1-repaired-baseline-research-20261021
-status: RUNNING
+status: BLOCKED
 publication_status: ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
@@ -24,8 +24,8 @@ accepted_input_blob_sha: 4f8a4aaf09695fd1d367f2397f3788dd67bff045
 accepted_at: 2026-10-21T04:46:40.938705+00:00
 native_receipt_turn_id: 01a15cc6-f9f8-7452-8985-acf341aae7ed
 completion_sha: null
-writer_status: RUNNING
-writer_stopped: false
+writer_status: STOPPED
+writer_stopped: true
 activation: USER_DO_JOB_IN_ORIGINAL_CODEX
 slack_dispatch: DISABLED_BY_USER
 continuation_policy: AUTONOMOUS_BASELINE_DIAGNOSIS_BOUNDED_IMPROVEMENT_TO_MATERIAL_CHECKPOINT
@@ -56,5 +56,11 @@ mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
 
 research_status: BASELINE_ADOPTED_AND_BOUNDED_IMPROVEMENT_COMPLETE
 local_validation: PASS_233_TESTS_14_NEW_LEDGERS_PACKAGE
-cloud_ci: PENDING_EXACT_SOURCE_PUSH
+cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39549299404
 execution_incident: TWO_ACCIDENTAL_DUPLICATES_DISCLOSED_GUARD_FIXED
+
+result_source_sha: 8e1b86d818764f877a8f2ca5157a6292b37d83d7
+stopped_at: 2026-10-21T05:25:08.344945+00:00
+ci_run: 39549299404
+ci_job: 119054572386
+cloud_ci_pass: false
