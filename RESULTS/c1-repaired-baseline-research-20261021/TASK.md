@@ -68,3 +68,27 @@ Completed 2026 risk_quota6/X_local/source-corrected baseline: 1.371532742x, ida9
 Completed 2026 risk_quota6_original/X_local/source-corrected baseline: 1.377060342x, ided94cb6669bc7b609b56e95a; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
 
 Six fixed2026 C1 source-corrected fresh wallets saved once; they match old period returns (F0+47.27/+50.21/+47.60%, X+37.32/+37.15/+37.71%) despite changed historical inputs; no inherited historical wealth. Core forward rows0 changed, anchor weights differ, r240950 cells/coverage2405cells and shadow features depend on repaired prefix; long forward targets identical. This is a verified fixed-source update, not new2026 data or tuning. Initial historical runner attempt stopped before any simulation due params top-level missing in prior repaired receipt; actual params exist in fingerprint, bounded adapter fix needed. Preserve baseline producing source before change; no baseline rerun.
+
+Completed historical risk_quota6/F0/deadband: 149.388461167x, id977394845fa388dc40e42498; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Completed historical risk_quota6/X_local/deadband: 160.397278424x, ide98f734035e088ffc3d246d2; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Completed historical risk_quota6/F0/cash_bridge: 149.656068984x, id1def4817e24c765933ef7297; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Completed historical risk_quota6/X_local/cash_bridge: 137.308512458x, id8822f3fde6b921f33b9feac4; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Completed historical risk_quota6/X_local/funding_veto: 143.683693273x, idf31227c9db25ecec63dfc892; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Interaction declared BEFORE simulation: same-base individually positive singles 977394845fa388dc40e42498 and 1def4817e24c765933ef7297 selected by prespecified sum of historical rank ordinals. Rules union ['cash_bridge', 'deadband'], no parameters changed; only one interaction.
+
+Completed historical risk_quota6/F0/cash_bridge+deadband: 148.746179003x, id4c5cc25a9719ab724a2ca472; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Independent code-only review dispatched once via actual collaboration.followup_task to existing completed /root/transition_method_review, same known requested SOL_HIGH/gpt-6.1-sol/high; packet9c5a21fc and call saved ignored local. Tool empty response preserved null, no inventedACK. Root alone reads shared data/runs accounts, helper no raw/features/ledger reads/edits/tests. Actual completion event required before integration.
+
+Completed 2026 risk_quota6/F0/cash_bridge: 1.542301207x, id7adc7600f6995efe20aea40a; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Completed 2026 risk_quota6/F0/deadband: 1.508492593x, id7aa10bfc67df984e42534b5a; one simulation; saved full economic and optional diagnostic traces; local invariants PASS.
+
+Forward fixed-candidate diagnostics complete; no modification after reading results. True OOS false; saved quotes through2026-10-12 only. Proceed all-result diagnosis/accounting/package/affected tests and scientific checkpoint, no new search.
+
+Bounded science calculation complete:5 singles +1 qualifying interaction,2 historical-selected forward diagnostics; no tuning after exposure. helper P2s accepted: (a) actual derived caches must be validated before consuming, (b) root confirmed current COMPLETE listed subsequently-deleted transient recovery.pkl. All economic files saved; pure artifact/cache-validation repair follows, zero strategy reruns. Preserve pre-fix source and original metadata bytes; final manifests must exclude transient payload, source fingerprints retain actual producer chronology.

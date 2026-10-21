@@ -69,7 +69,7 @@ def original_forward_refs():
 def run(exp,case,period,reference):
     panel,w,_,cal,offset,ids,_=exp.data(period);settings=exp.catalog['strategies']['preopen']['settings'];recipe=exp.baselines['preopen']['recipe']
     fp0=reference['fingerprint'];assert settings==fp0['settings'] and recipe==fp0.get('recipe',fp0.get('baseline_recipe'))
-    params=reference['params'];mechanisms=case['mechanisms']
+    params=reference.get('params',fp0['params']);mechanisms=case['mechanisms']
     assert set(mechanisms)<=set(['deadband','cash_bridge','funding_veto'])
     assert 'funding_veto' not in mechanisms or case['scenario']=='X_local'
     fp=dict(task='c1-repaired-baseline-research-20261021',case=case,period=period,inputs=ids,dependency_sha256=rt.sha(D/'INPUT_DEPENDENCY.json'),reference_id=reference['id'],reference_receipt_sha256=rt.sha(ROOT/reference['folder']/'receipt.json'),settings=settings,recipe=recipe,params=params,bps=35,path='OHLC',funding='preopen',initial_capital=1_000_000,ticket_cap=15,sources=sources())
