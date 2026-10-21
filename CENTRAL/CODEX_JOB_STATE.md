@@ -1,9 +1,9 @@
 # 目前派工：歷史缺價估值與拒單核對
 
 task_id: c1-stale-valuation-audit-20261021
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 13b08cb9dc3ef3825893149466f1967abde3bc7b
 dispatch_base_main: 6047fddf76ad3edf5e287214b357cd91b44a5341
@@ -20,12 +20,12 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 task_path: RESULTS/c1-stale-valuation-audit-20261021/TASK.md
 report_path: RESULTS/c1-stale-valuation-audit-20261021/REPORT.md
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 13b08cb9dc3ef3825893149466f1967abde3bc7b
+accepted_at: 2026-10-21T02:58:23.873455+00:00
+native_receipt_turn_id: 01a15c63-221e-7340-8221-11c1f550f0ee
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: RUNNING
+writer_stopped: false
 activation: USER_DO_JOB_IN_ORIGINAL_CODEX
 slack_dispatch: DISABLED_BY_USER
 predecessor_task_id: c1-dual-target-gap-20261021
@@ -46,3 +46,7 @@ before_state_blob_sha: d3c011dae528a53f5cbe456d39a30a79f14c7fa8
 本包僅發布，等待使用者在原Codex輸入do job；未建立執行TASK、未呼叫宿主、未發Slack，沒有新受理證據。原Writer接手才填RUNNING、接受INPUT blob與真實turn。
 
 前案已交付並停止，仍BLOCKED而非COMPLETE；前案原TASK／CI證據及本base的原INPUT／STATE可追溯。本次無前案雲端CI依賴，不改舊終態或宣稱publication-check PASS。完整固定範圍與既有guard適配缺口見INPUT；若最新Writer實況與停止證據衝突，停止接手而不重送。
+
+accepted_publication_commit: 624722e9db9e85923a8a462dad56c02f6a4f2e90
+accepted_publication_state_blob_sha: 3eb53a4a3fa576872c6e74eb11f2fa837d4a6f91
+research_status: SOURCE_LOCATING
