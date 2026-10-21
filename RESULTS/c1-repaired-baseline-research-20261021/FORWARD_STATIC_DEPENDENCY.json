@@ -1,0 +1,11 @@
+{
+  "status": "AFFECTED_FIXED_BASELINES_REQUIRE_NEW_IDENTITY",
+  "core_changed_history_days": 66,
+  "last_changed_history_target_date": "2025-12-31",
+  "prior_close_anchor_target_equal": false,
+  "raw_forward_dates": 186,
+  "actual_cutoff": "2026-10-12",
+  "benchmark_reuse_reason": "0050 fresh rules use only unchanged anchor/forward prices/actions/eligible, fixed cfg and calendar; no core/long/risk dependence",
+  "c1_reason": "Core lifecycle targets differ through2025-12-31; inherited long/Controller shadow and240-observation features consume corrected historical prefix. Do not reuse stale forward target state.",
+  "new_source_downloads": 0
+}

@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "formulas": {
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/research_70x/signals70.py": "a56180bb1d1db6c1a1570575b907f30c3c81d5208a877a8bf203fcc81432dca2",
+    "CODE/research_70x/signals70_stage2.py": "d329d97c3be3b691955fedcbdde9e49a8ac4433cc2025e8c83f8ceee947e74e7",
+    "CODE/research_70x/signals70_stage4.py": "4de5287a4814b02fa617de83ad746410f68ca83a7fd7cece48f5ced54a3602ee",
+    "CODE/src/signals.py": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07",
+    "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea"
+  },
+  "financial_extension_function_sha256": "ddc85c072f5c749799192095c39a5880a57849a17be23c525e90756fb6e4e808",
+  "new_local_files": {
+    "DATA/local/c1-repaired-baseline-research-20261021/combined_controller.npz": "61a90200f908b8ef917ed75ff76c996e61868699d0c61af297dc2925043867ba",
+    "DATA/local/c1-repaired-baseline-research-20261021/combined_guard.npz": "56f065d4bdf479f37a9ad0b3a4def3a4b0bf435fdab24b2be90e43c08a6b8d23",
+    "DATA/local/c1-repaired-baseline-research-20261021/combined_long.npz": "cce144400c3d1c1944cfcac363b4524f6fba0b69f143db2e40e84b848c77ab19",
+    "DATA/local/c1-repaired-baseline-research-20261021/combined_panel.npz": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "DATA/local/c1-repaired-baseline-research-20261021/combined_targets.npz": "ce99b0127b18e104bd9c47ce6548265613c44f8f4f33bbb2aa551f24f4302e9b"
+  },
+  "prior_corrected_history_manifest_sha256": "04055804a26412ddc22ffe9e5cb9422e1c5f9896c8635384343be5f4b5d1780e",
+  "original_combined_panel_sha256": "c2588ef32909f98aec82ac77d4d013969f060537939bc4c563a104b4667f90d5",
+  "original_combined_targets_sha256": "8bb0707aa72cedfaa3b45f22e67e3510f589402a86dbad01e1ccedb4d486329b",
+  "saved_forward_tail_hashes": {
+    "dates": "ec75a54f97f51ef2950998fd7f6b09f9ba849cea45330415edbe0813752b8ae3",
+    "open": "d1a6b7adda8ade66ddeeb419d0df475e9ed1a16acf4f29f6f75f976619a462c3",
+    "high": "19fa7e1335097d73128202e0f5525b2a7318ac441d0b1730009518102e36bacc",
+    "low": "43e76c23e3e995d7a304f0192d74baeccdded62ba9dd8431804c03eaa74deaa8",
+    "close": "d7f0ebd9c123712a8ea339639aae67dfd6ef988adf065e330e1fd3a725575a83",
+    "volume": "c41b13c641de94a22b73ebef0e0f0b2489e5aede09b3effb75d8155755189f39",
+    "actions": "5082a9f81bddbf108727980e7ac64a0a2516b3fd5af640f2fbf2a207888628b0",
+    "eligible": "86f1d0bb588ff930b47e263daefce23a1bcc0849af12640371faa0f375442f28"
+  },
+  "forward_core_target_changed_days": 0,
+  "historical_target_and_controller_prefix_equal": true,
+  "historical_long_prefix_equal": true,
+  "financial_pit_sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a",
+  "financial_vintage_unchanged": true,
+  "financial_coverage": [
+    {
+      "date": "2025-01-02",
+      "eligible": 965,
+      "fresh_known": 961
+    },
+    {
+      "date": "2025-12-31",
+      "eligible": 966,
+      "fresh_known": 962
+    },
+    {
+      "date": "2026-01-02",
+      "eligible": 964,
+      "fresh_known": 960
+    },
+    {
+      "date": "2026-10-12",
+      "eligible": 962,
+      "fresh_known": 0
+    }
+  ],
+  "old2026_no_longer_same_input": true,
+  "new_source_downloads": 0
+}

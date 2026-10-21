@@ -1,0 +1,45 @@
+{
+  "task": "c1-repaired-baseline-research-20261021",
+  "assets": {
+    "historical_panel": {
+      "relative_path": "DATA/local/c1-data-integrity-repair-20261021/panel.npz",
+      "sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "bytes": 51950527
+    },
+    "historical_targets": {
+      "relative_path": "DATA/local/c1-data-integrity-repair-20261021/targets.npz",
+      "sha256": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+      "bytes": 188735,
+      "targets_values_sha256": "30e58a04227e9409d10c224560bb5a362505920ef31964ff8515a76ed08611fa"
+    },
+    "combined_panel": {
+      "relative_path": "DATA/local/c1-repaired-baseline-research-20261021/combined_panel.npz",
+      "sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+      "bytes": 55288380
+    },
+    "combined_targets": {
+      "relative_path": "DATA/local/c1-repaired-baseline-research-20261021/combined_targets.npz",
+      "sha256": "ce99b0127b18e104bd9c47ce6548265613c44f8f4f33bbb2aa551f24f4302e9b",
+      "bytes": 204647,
+      "targets_values_sha256": "172053ba5589911c4e492ca29c7a3a3eb2b3d585c17eb26d8691ed07e8383539"
+    }
+  },
+  "historical_cutoff": "2025-12-31",
+  "calendars": {
+    "historical": {
+      "repository_path": "DATA/calendars/historical.json",
+      "sha256": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "2026": {
+      "repository_path": "DATA/calendars/2026.json",
+      "sha256": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9"
+    }
+  },
+  "original_registry_unchanged": true,
+  "financial_pit_source": {
+    "path": "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\research_70x\\revenue_asof_history.npz",
+    "sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a"
+  },
+  "repair_evidence": "RESULTS/c1-data-integrity-repair-20261021/quote_changes.csv",
+  "actual_forward_cutoff": "2026-10-12"
+}
