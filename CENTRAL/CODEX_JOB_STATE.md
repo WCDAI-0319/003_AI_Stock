@@ -1,9 +1,9 @@
 # 目前派工：資金利用率與有效曝險
 
 task_id: c1-capital-utilization-20261021
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
 dispatch_base_main: 8a6d777ecdde705b7111e46b279bc98a0a862c17
@@ -21,12 +21,12 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 task_path: RESULTS/c1-capital-utilization-20261021/TASK.md
 report_path: RESULTS/c1-capital-utilization-20261021/REPORT.md
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
+accepted_at: 2026-10-21T07:41:02.435833+00:00
+native_receipt_turn_id: 01a15d65-a125-7133-b18b-067e56775dae
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: RUNNING
+writer_stopped: false
 activation: ORIGINAL_PROJECT_AGENT_ADMISSION_VIA_SLACK
 continuation_policy: ROADMAP_CAPITAL_DIAGNOSIS_IMPROVEMENT_VALIDATION_TO_DECISION_POINT
 predecessor_task_id: c1-repaired-baseline-research-20261021
@@ -47,3 +47,9 @@ before_state_blob_sha: 4780d4a8a4a42fdc53549b0017b5c705524fdd7c
 使用者明示「加入並照roadmap做到下個決策點 透過slack派工」，已更新Roadmap及本次固定INPUT；當前僅發布，尚無native受理或執行TASK。發布後通知原Agent_AIStock核最新原Writer／同TASK去重，再交原thread一次；Slack送達不是受理，原Writer接手才填RUNNING、接受blob、真實turn與TASK。未知或衝突先status，不重送／另開Writer。
 
 前案已交付科學checkpoint且停止，仍BLOCKED／雲端CI未啟動，舊TASK／來源／CI及本base原INPUT／STATE保持可追溯。新工作有明確使用者授權，依契約已交付並停止語意獨立發布，不修改前案終態或宣稱publication-check PASS。完整scope、計算上限、現金時點／分母、原生分工與真正停點只見INPUT。
+
+accepted_publication_commit: 39fa8a644010596e450f9ea2d7618e81290e1b5b
+accepted_publication_state_blob_sha: 003d20626dd05004b5d2254f14c71cda499aad37
+mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
+admission_source: DIRECT_USER_DO_IN_ORIGINAL_CODEX
+slack_thread_observation: UNKNOWN_NO_CONFIRMED_CHANNEL_OR_TS
