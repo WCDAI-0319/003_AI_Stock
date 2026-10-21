@@ -1,7 +1,7 @@
 # 目前任務：雙目標差距與2026落後來源
 
 task_id: c1-dual-target-gap-20261021
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
@@ -27,10 +27,10 @@ accepted_at: 2026-10-21T01:10:48.895692+00:00
 request_id: null
 native_receipt_turn_id: 01a15bff-f2a8-7cb1-ba5d-b58568186252
 completion_sha: null
-writer_stopped: false
+writer_stopped: true
 research_status: DIAGNOSTIC_COMPLETE
-local_validation: PASS_5_AFFECTED_SAVED_OUTPUT_PACKAGE_19_LINKS
-cloud_ci: PENDING_EXACT_SOURCE
+local_validation: PASS_221_TESTS_PACKAGE_SOURCE_ACCOUNTING_19_LINKS
+cloud_ci: BLOCKED_ACCOUNT_BILLING_NOT_STARTED_39526830534
 predecessor_task_id: c1-state-transition-attribution-20261020
 predecessor_status: COMPLETE
 predecessor_writer_stopped: true
@@ -43,3 +43,9 @@ before_state_blob_sha: e20f51031e9032935c54dfd0e58fae283b0ec11a
 ## 發布事實
 
 僅發布本task固定INPUT及初始STATE，未建立TASK、未受理或執行研究；原Agent核宿主Writer及同task紀錄後，依使用者本次GO交原Codex一次。發布不是native受理，原Writer真接手才填接受／RUNNING與TASK。前案證據原位保留；完整範圍只見INPUT，不複製結案或研究正文。
+
+result_source_sha: 4a310332875fc30e76de20b9d91bb89be08fb6ae
+writer_status: STOPPED
+stopped_at: 2026-10-21T01:25:28.528945+00:00
+blocker: GitHub account billing/spending eligibility; verify job never started. Research delivered; cloud validation remains pending.
+ci_record: RESULTS/c1-dual-target-gap-20261021/CI_STATUS.json

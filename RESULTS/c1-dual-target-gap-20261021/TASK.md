@@ -1,8 +1,8 @@
 # C1 dual target gap / 2026 attribution
 
 task_id: c1-dual-target-gap-20261021
-status: RUNNING
-writer_stopped: false
+status: BLOCKED
+writer_stopped: true
 completion_sha: null
 executor: original C_AIStock_1 / sole Writer and shared-data analyst
 codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
@@ -44,3 +44,17 @@ Prior total stock P&L/pair deltas/cash values reused as cross-checks; new findin
 Reused completed transition_method_review via prepared native followup exactly once. Actual native response empty/null, not fabricated; later matching FINAL_ANSWER verifies completion under integrate_subtask; observed runtime/tokens UNKNOWN. No material accounting defect; accepted P3 period wording correction from whole-year to period. Helper did not read day-level ledgers or recompute shared data. Root separately verified the annual-year claims, July stock concentrations and2478 dated value flows from saved diagnostic tables / original annual receipts. Root caught draft Apr-Jun X-F0 prose typo and corrected to-211,601 (not-210,675); calculation tables unchanged.
 
 77 used source hashes match;2662026 pair-stock deltas match existing original diagnostic to4.1e-10 NT$, explicitly a reuse cross-check. Seven daily value-flow/cash/fee/NAV reconciliations PASS; raw terminal gross/fee gap and benchmark-linked bridge kept distinct. Five new affected tests PASS; original216 unaffected reused from exact-source CI39449711710 locally. Package PASS726 identities/17 unchanged calculation files/4 freezes/no simulation. No new backtest or2026 data.
+
+## Final checkpoint / original Writer stopped
+
+research_status: DIAGNOSTIC_COMPLETE
+result_source_sha: 4a310332875fc30e76de20b9d91bb89be08fb6ae
+cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED
+ci_run:39526830534
+ci_job:118983351624
+local_fallback: PASS_221_TESTS_94.713_SECONDS
+stopped_at: 2026-10-21T01:25:28.528945+00:00
+
+Source4a31033 published / remote verified. Exact-source push CI completed/failure before any step: GitHub annotation says recent account payments failed or spending limit needs increase. No test result exists in that cloud run; do not label PASS or code-test failure. User INPUT expressly permits local progress and saving results while CI billing-blocked. Ran existing full synthetic suite once as local integration fallback:221 tests/94.713s PASS, no study/replay; package PASS from current unchanged source. Both periods additionally share the same four core engine/execution/settlement file hashes across all seven accounts. CI_STATUS holds exact run/job/source, annotation and local log digest; LOCAL_VALIDATION remains immutable pre-source/PENDING snapshot.
+
+Research report and all accounting evidence delivered; cloud validation is the only unresolved item, so overall TASK/STATE remain BLOCKED, completion_sha null. Original Writer stopped, no new research or successor started. No cloud retry, workflow/model/permissions/billing settings change, payment, Gateway/Workboard or002 operation. Minimal continuation after external billing repair: validate this same source/checkpoint and existing workflow against4a31033, not rerun research or replace Writer. External Agent acceptance/Slack delivery not evidenced and not claimed.

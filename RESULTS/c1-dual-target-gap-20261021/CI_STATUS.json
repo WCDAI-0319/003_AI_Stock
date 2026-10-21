@@ -1,0 +1,48 @@
+{
+  "source": "4a310332875fc30e76de20b9d91bb89be08fb6ae",
+  "run_id": 39526830534,
+  "job_id": 118983351624,
+  "run_conclusion": "failure",
+  "check_conclusion": "failure",
+  "steps": [],
+  "annotations": [
+    {
+      "annotation_level": "failure",
+      "title": "",
+      "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+    },
+    {
+      "annotation_level": "notice",
+      "title": "",
+      "message": "\"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748\""
+    }
+  ],
+  "status": "BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED",
+  "cloud_ci_pass": false,
+  "local_fallback": {
+    "status": "PASS",
+    "tests": 221,
+    "elapsed_seconds": 94.713,
+    "log_sha256": "682d52ae21f03547c87d9f726b42de8d23a19af6e337c6feefae5a0205c90022",
+    "platform": "Windows local; not a cloud PASS"
+  },
+  "engine_identity_check": {
+    "status": "PASS",
+    "common_engine_hashes": {
+      "historical": {
+        "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+        "CODE/c1_execution_activation_20261014/execution_policy.py": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6",
+        "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+        "CODE/c1_independent_cash/contingent_cash.py": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6"
+      },
+      "2026": {
+        "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+        "CODE/c1_execution_activation_20261014/execution_policy.py": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6",
+        "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+        "CODE/c1_independent_cash/contingent_cash.py": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6"
+      }
+    }
+  },
+  "next_action": "Restore existing GitHub account billing/spending eligibility outside this task, then run existing workflow against exact source4a310332875fc30e76de20b9d91bb89be08fb6ae; no blind rerun or payment/settings changes authorized.",
+  "observed_at": "2026-10-21T01:25:28.528945+00:00"
+}

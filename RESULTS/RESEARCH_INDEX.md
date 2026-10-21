@@ -4,7 +4,7 @@
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 |---|---|---|
-| C1雙目標差距／2026落後來源 | 共享診斷及本地核對完成、source CI待核；六固定候選歷史達70倍、2026截至10/12均輸0050；無新帳戶／策略／規則建議 | [REPORT](c1-dual-target-gap-20261021/REPORT.md)、[TASK](c1-dual-target-gap-20261021/TASK.md) |
+| C1雙目標差距／2026落後來源 | 研究交付／原Writer停止；source4a31033、本機221tests/package/帳務PASS，CI39526830534因GitHub帳務未啟動而BLOCKED；六候選2026均輸0050，無新策略 | [REPORT](c1-dual-target-gap-20261021/REPORT.md)、[TASK](c1-dual-target-gap-20261021/TASK.md) |
 | C1狀態切換退出／恢復時序歸因 | COMPLETE／原Writer停止；source1aaa6e9／CI39449711710 PASS、216tests/package；523935事件／17094循環／九原帳戶，僅描述性歸因；無新規則／2026／回測 | [報告](c1-state-transition-attribution-20261020/REPORT.md)、[TASK](c1-state-transition-attribution-20261020/TASK.md) |
 | 治理去重／真實followup回收（governance-simplification-20261020） | COMPLETE／原Writer停止；source0270ee5／CI39404287434 PASS；204tests/package/139連結與真實兩事件回收；研究／新API0，usage UNKNOWN | [報告](governance-simplification-20261020/REPORT.md)、[TASK](governance-simplification-20261020/TASK.md) |
 | 原面板股票×日覆蓋/轉移（c1-state-coverage-20261019） | 2040×2194＝4,475,760；已知3,560,984/UNKNOWN914,776，僅面板診斷，9日曆間隔含只交割日；COMPLETE/stopped、sourcea62cd2d CI39252961036 PASS；零帳戶/模擬/2026，整體狀態Roadmap未完成 | [報告](c1-state-coverage-20261019/REPORT.md)、[TASK](c1-state-coverage-20261019/TASK.md) |
