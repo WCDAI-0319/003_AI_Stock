@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "scope": "saved source/holding to daily carry/NAV/last+restored quotes/status aggregate consistency, not a wallet replay",
+  "accounts": [
+    {
+      "id": "7f84b08abcfa93cdfaf94531",
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "carry_value_max_error": 7.450580596923828e-09,
+      "days": 2194,
+      "focal_rows": 109
+    },
+    {
+      "id": "53d326999ec3c72fe46d0cf5",
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "carry_value_max_error": 7.450580596923828e-09,
+      "days": 2194,
+      "focal_rows": 119
+    },
+    {
+      "id": "7c2e998319596c86487b6a7c",
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "carry_value_max_error": 0.0,
+      "days": 2194,
+      "focal_rows": 111
+    },
+    {
+      "id": "f49e2fe0cce5796133c7f742",
+      "name": "0050",
+      "scenario": "benchmark",
+      "carry_value_max_error": 0.0,
+      "days": 2194,
+      "focal_rows": 2
+    },
+    {
+      "id": "93a174b71cfcb0355045d3cb",
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "carry_value_max_error": 0.0,
+      "days": 2194,
+      "focal_rows": 111
+    },
+    {
+      "id": "4ac60bd3676c64db9fb68e21",
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "carry_value_max_error": 7.450580596923828e-09,
+      "days": 2194,
+      "focal_rows": 114
+    },
+    {
+      "id": "8ce72a9410206fd1888f5039",
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "carry_value_max_error": 7.450580596923828e-09,
+      "days": 2194,
+      "focal_rows": 115
+    }
+  ],
+  "source_files": 44,
+  "outputs": {
+    "additional_quote_windows.csv": "08890768c002971802b3cc9ff864fecdeea74fd2d5d99b678065de62ce8bcfd3",
+    "calendar_panel.csv": "e94bd793d5ef6230200c890840226cacdb4ad2a4f1da230c58d3dc1e070da9e6",
+    "focal_controller_planner.csv": "ba4769f00a22f04d69629694bee953553a429c94a10f81230655e755f9cfa190",
+    "focal_orders.csv": "aa6077934520bd46d931ad3f014f6afc38f6d80f2a21b9b514f05de70294c7d5",
+    "focal_stocks.csv": "c68f4e242f6579648e6b96055f31df3f9853d00e9913bce78efec2dc65394f8a",
+    "rejections.csv": "47c061c0d59292bfc0a6c6751067928f27f1e0b23ffe61412c8888b4e52c7b8d",
+    "stale_days.csv": "0edce7ca4664588a1ec7654bbde78b08a3741ae120831a7e5581303d691f6045",
+    "summary.csv": "f122fb942e8d1c7d29468c8f8783c9e88e6f4c1f4f7c6f30317f2b2acf791ec6"
+  },
+  "extractor_sha256": "e4e56ebf7e350dcb2dd8a8d87ab9b0dcb7808eb908cf39b47d5b07669b6bd01e",
+  "new_simulations": 0,
+  "replays": 0,
+  "feature_builds": 0,
+  "new_2026_reads": 0,
+  "ci_calls": 0,
+  "old221_tests": "REUSED_UNAFFECTED_4a31033_LOCAL_VALIDATION_AND_CI_STATUS",
+  "cloud_ci": "NOT_REQUESTED_THIS_DIAGNOSTIC",
+  "root_runtime": "UNKNOWN",
+  "helper_count": 0,
+  "tokens": "UNKNOWN",
+  "additional_checks": [
+    "All INVALID_BAR group codes have a nonfinite OHLCV component",
+    "Saved official0050 split/stop-trading announcement exact hash",
+    "No whole-ledger extraction rerun; only added two narrow quote windows and rejection classification"
+  ],
+  "final_saved_consistency": "PASS",
+  "relative_links": 12,
+  "source_index_sha256": "8d5bfe89427ca8113761fa81d33a28ac04032b881aff704f7e4177c733f4870d",
+  "report_sha256": "280f2d6392c4688760231bc282e17efd99093ee46363954b9ebcf49feec839c0",
+  "official_source_files": 1,
+  "checks": [
+    "44 source bytes and one exact official announcement hash",
+    "7 frozen engine-version identities",
+    "532 carry daily rows ->7 summary statistics",
+    "121 focal code old/restored quotes verified by extractor, value/weight ->daily/NAV",
+    "focal order8/12/4/15 ticket status ->full rejection groups",
+    "No quote repair, wallet execution, old tests or CI"
+  ],
+  "all_candidate_focal_restore": [
+    "2023-05-26",
+    "2025-02-07"
+  ]
+}

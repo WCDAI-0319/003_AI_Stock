@@ -1,0 +1,3 @@
+date,panel_row,in_settlement_calendar,settlement_only,good_close_count,previous_good,next_good,missing_between_two_good,benchmark_ohlcv_nan,positive_volume_good_close,classification
+2023-05-25,1558,True,False,792,1760,1768,975,True,792,PARTIAL_PANEL_GAP_SOURCE_CAUSE_UNKNOWN
+2025-02-06,1969,True,False,820,1849,1851,1033,True,820,PARTIAL_PANEL_GAP_SOURCE_CAUSE_UNKNOWN

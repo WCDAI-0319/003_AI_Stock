@@ -35,3 +35,15 @@ plan_digest: 9e16e6d1b294419541cd66eb7201095572225aad442852a4df0b65699f048226
 | 保存核對及發布／證據 | root | 來源hash、日期/status/金額一致性；normal push skip ci、終態停止 | 既有221測試復用；零新CI、simulation/replay；外部驗收不代簽 |
 
 本包L3一次解析，Jev唯一配置略過、API0；runtime/token/cost未知只記UNKNOWN。流程相依且同級，未出現可獨立驗收且不重讀共享資料的子工作，不另派helper或固定第二審批。估計與實際成本皆UNKNOWN。無新治理／lock／ACK或registry。完成或真實缺口皆保存同TASK。
+
+## Checkpoint: shared extraction and interpretation saved
+
+Acceptance7ea96d0 pushed/remote confirmed. New external cache permission used only exact existing SOURCE_MANIFEST historical panel and calendar, plus seven fixed historical ledgers. One ledger-wide extraction:532 saved account-stale-day rows,121 focal stock rows (119 C1 +2 benchmark),303 rejection date/status groups. All seven input and receipt identities/holdings sums match, focal old/restore quotes checked per code. Narrow follow-up only added0050 split and6120 long-missing quote windows plus original44 source hashes and one exact saved official HTML; no second ledger extraction or new price data.
+
+Root sole L3 data reader; no independent subwork without duplicate reading, helper0. Existing221 tests reused; no tests/study/CI/API/Slack. Raw original panel located outside003 under same research_output, unlike prior dialogue-only003 read boundary; all original sources remain read-only. Existing cache metadata and exact official0050 split announcement verify actual stop-trading June11-17 with4:1 June18 action; focal May25/Feb6 remain partial-panel-gap cause UNKNOWN. Full calendar completeness and6120 cause not certified. Preserve original KPI, explicitly no corrected multiple or zero-effect inference.
+
+Need final source/hash/CSV/link consistency and normal skip-ci source publication, then same-TASK completion_sha/stop record. No new governed gate or CI retry.
+
+## Local validation / source ready
+
+Saved consistency PASS:44 source hashes +1 exact official HTML,7 engine-version identities,532 daily carry rows to seven summaries,121 focal stocks to day carry/NAV,8/12/4/15 focal reject tickets to303 saved rejection groups;12 relative links PASS. Original extractor already checked every focal holding of all seven against panel old/restored dates/prices and unchanged qty; next-day daily zero is supplementary, not sole recovery proof. Old221 tests reused, no synthetic/full-test/API/CI invocation. Final source publication pending; all missing-root-cause and corrected-return quantities remain UNKNOWN, which are explicit diagnostic limits, not permission to simulate.
