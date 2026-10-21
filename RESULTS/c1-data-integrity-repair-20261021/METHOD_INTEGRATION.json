@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-data-integrity-repair-20261021",
+  "subtask_id": "repair_method_review",
+  "native_admitted": true,
+  "agent_id": "/root/transition_method_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "3b5d45c921874030ab3495e0f947242c04d480afbc3a4cc83a8609509eb0f7a8",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "**P2 — Recorded recipe can differ from the executed recipe.** In `CODE/historical_integrity_study_20261021.py:153`, the new fingerprint records the baseline receipt’s recipe. At `:165`, controller construction instead uses live `self.baselines`, loaded from `MODEL/c1_p3_annual_20261015/strategies.json` by `CODE/c1_frcs_20261016/study.py:54,62`. No check binds that live recipe to the receipt recipe. The assertion at `historical_integrity_study_20261021.py:132` only compares it with that same live configuration. Assert equality before execution and bind the effective long-target parameters, including `power=1.25`, to that recipe.\n\nNo additional direct PIT or repair-boundary defect found in the permitted code: the repair restricts dates, requires omission provenance, rejects overwrites, preserves axes/actions/eligibility, and checks the 0050 halt. Financial input bytes are pinned and availability dates checked; reviewed controllers consume `j=t−1`.\n\nUnverified limits:\n\n- `code_sources():30-31` omits runtime and inherited study adapters used by this entry; build reuse (`:36-40`) also precedes frozen-source verification. The dependency identity alone therefore does not certify the full execution-source closure. Whether inherited initialization supplies equivalent checks is outside the permitted source set.\n- The imported legacy feature implementation and actual financial/raw/cache contents were outside scope.\n\nRuntime evidence: scoped code reads only; no edits, tests, accounts, computation, Git, or shared-data reads. Requested configuration: `gpt-6.1-sol/high`. Observed model, effort, token usage, and runtime certification: **UNKNOWN**.",
+  "integration_decision": "ACCEPTED_AND_FIXED_BY_ROOT",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "parent_verification": "Recipe and full long-target parameter equality now asserted; all seven actual recipes verified, including recovered first wallet. Expanded execution_sources + verify_build bind runtime/inherited adapters and exact unchanged dependency files against producing source6f97f23; frozen verification before reuse. No numerical formula change or wallet rerun."
+}

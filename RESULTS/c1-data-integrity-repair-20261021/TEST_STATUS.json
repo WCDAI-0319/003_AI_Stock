@@ -1,0 +1,18 @@
+{
+  "status": "PASS_LOCAL",
+  "test_count": 226,
+  "seconds": 84.669,
+  "full_suite_runs": 1,
+  "log_sha256": "695ebcdc2e9525c4dba1f11906d55015321b73c6978f99773ff07b3237519144",
+  "new_boundary_tests": 5,
+  "new_boundary_red": "expected missing repair implementation before implementation",
+  "new_boundary_green": "5/5",
+  "package_status": "PASS",
+  "package_log_sha256": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f",
+  "package_summary": "PACKAGE PASS: 726 copied source identities,17 unchanged calculation files,4 frozen profiles,22 full research wallets,2 benchmarks,6 compact sensitivities; originals_checked=False; no simulation",
+  "cloud_ci": "PENDING_NOT_REQUESTED_OR_RETRIED_BY_THIS_TASK",
+  "cloud_ci_pass": false,
+  "legacy_ci_task": "c1-dual-target-gap-20261021",
+  "legacy_ci_run": "39526830534",
+  "legacy_ci_reason": "known account billing / spending limit prevented job start; original receipt unchanged"
+}

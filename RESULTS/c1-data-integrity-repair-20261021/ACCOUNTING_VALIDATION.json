@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+  "checks": [
+    {
+      "id": "768408c9978b070a914edb3b",
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "result": {
+        "name": "risk_quota6/F0",
+        "days": 2194,
+        "orders": 16489,
+        "fills": 11542,
+        "holdings": 91060,
+        "max_daily_orders": 15,
+        "asset_multiple": 144.21027471199363,
+        "max_drawdown": -0.46559634906313063,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "f0456eb562b3aedcd364d7d2",
+      "name": "0050",
+      "scenario": "benchmark",
+      "result": {
+        "name": "0050/benchmark",
+        "days": 2194,
+        "orders": 5,
+        "fills": 5,
+        "holdings": 2193,
+        "max_daily_orders": 2,
+        "asset_multiple": 4.856906128024812,
+        "max_drawdown": -0.3394619873363173,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "c692c3cb42bea14520c520ad",
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "result": {
+        "name": "RISK_probe/F0",
+        "days": 2194,
+        "orders": 17175,
+        "fills": 12010,
+        "holdings": 83523,
+        "max_daily_orders": 15,
+        "asset_multiple": 135.86173694744264,
+        "max_drawdown": -0.47653413643859854,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "64aa62a2c764155eede1be33",
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "result": {
+        "name": "risk_quota6_original/F0",
+        "days": 2194,
+        "orders": 17254,
+        "fills": 12058,
+        "holdings": 82986,
+        "max_daily_orders": 15,
+        "asset_multiple": 135.59449403618942,
+        "max_drawdown": -0.479441959932839,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "8049661a1eae1fd4793c3823",
+      "name": "RISK_probe",
+      "scenario": "X_local",
+      "result": {
+        "name": "RISK_probe/X_local",
+        "days": 2194,
+        "orders": 17001,
+        "fills": 11839,
+        "holdings": 84630,
+        "max_daily_orders": 15,
+        "asset_multiple": 154.4412147425979,
+        "max_drawdown": -0.4611515550276909,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "94522ebf593b0ec2dcdca1fe",
+      "name": "risk_quota6",
+      "scenario": "X_local",
+      "result": {
+        "name": "risk_quota6/X_local",
+        "days": 2194,
+        "orders": 16354,
+        "fills": 11399,
+        "holdings": 86497,
+        "max_daily_orders": 15,
+        "asset_multiple": 161.43073548739343,
+        "max_drawdown": -0.45447490520633615,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "392414cfd80b41f0cf0f3dc7",
+      "name": "risk_quota6_original",
+      "scenario": "X_local",
+      "result": {
+        "name": "risk_quota6_original/X_local",
+        "days": 2194,
+        "orders": 17031,
+        "fills": 11849,
+        "holdings": 87010,
+        "max_daily_orders": 15,
+        "asset_multiple": 158.20887724219884,
+        "max_drawdown": -0.46203588148986885,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "new_strategy_simulations": 7,
+  "old_account_simulations": 0,
+  "accounting_checks": "saved-fill replay only; no new decisions/strategies",
+  "assumptions": "synthetic corporate units/OHLC proxy/daily client netting retained"
+}

@@ -4,7 +4,7 @@ Run --phase build, then --phase accounts, then --phase verify. No2026 or search.
 Official responses are explicit archived inputs, never downloaded by this entry.
 """
 from pathlib import Path
-import sys,json,hashlib,argparse,time,gc
+import sys,json,hashlib,argparse,time,gc,subprocess
 import numpy as np
 import pandas as pd
 
@@ -18,6 +18,7 @@ TASK='c1-data-integrity-repair-20261021'
 D=ROOT/'RESULTS'/TASK
 LOCAL=ROOT/'DATA/local'/TASK
 EXT=ROOT.parent
+BUILD_SOURCE_COMMIT='6f97f2355d32f54d7a3084517e73d09d6025bb17'
 def read(p):return json.loads(Path(p).read_text(encoding='utf8'))
 def put(p,x):
     p=Path(p).resolve()
@@ -29,14 +30,45 @@ def load(p):
     with np.load(p,allow_pickle=False) as z:return dict(z)
 def code_sources():
     return {p.relative_to(ROOT).as_posix():rt.sha(p) for p in [Path(__file__),ROOT/'CODE/historical_quote_repair_20261021.py',ROOT/'CODE/c1_independent_cash/signals_cash.py',ROOT/'CODE/c1_p2_annual_20261015/alpha.py',ROOT/'CODE/c1_p3_annual_20261015/alpha_p3.py',ROOT/'CODE/position_exit_20261018/local_exit.py',ROOT/'CODE/c1_integrate_20261016/integrate_engine.py']}
+def execution_sources():
+    result=dict(old.sources(),**code_sources())
+    result.update({x['destination']:rt.sha(ROOT/x['destination']) for x in read(ROOT/'DATA/CODE_SOURCE_IDENTITY.json')['files']})
+    for name in ['CODE/position_exit_20261018/local_exit.py','CODE/state_entry_exit_20261017/state_execution.py','MODEL/c1_p3_annual_20261015/strategies.json']:
+        result[name]=rt.sha(ROOT/name)
+    return result
+def verify_build(proof):
+    rt.verify_calculation_sources()
+    # Existing output bytes remain bound to the producing revision. Only this
+    # runner's serializer/source-check changes followed the one shared build.
+    for name,h in proof['sources'].items():
+        if rt.sha(ROOT/name)==h:continue
+        assert name=='CODE/historical_integrity_study_20261021.py'
+        raw=subprocess.check_output(['git','show',BUILD_SOURCE_COMMIT+':'+name],cwd=ROOT)
+        assert hashlib.sha256(raw).hexdigest()==h
+    for name,h in execution_sources().items():
+        if name=='CODE/historical_integrity_study_20261021.py':continue
+        raw=subprocess.check_output(['git','show',BUILD_SOURCE_COMMIT+':'+name],cwd=ROOT)
+        assert hashlib.sha256(raw).hexdigest()==h,'dependency changed since build: '+name
+    for name,h in proof['local_files'].items():assert rt.sha(ROOT/name)==h
 def checkpoint(text):
     with (D/'TASK.md').open('a',encoding='utf8',newline='') as f:f.write('\r\n'+text+'\r\n')
+
+def verify_saved():
+    """Check completed receipts/bytes; reuse accounting/tests, never simulate."""
+    proof=read(D/'VERIFIED.json')
+    assert proof['status']=='PASS_LOCAL_CHECKPOINT'
+    assert proof['execution_sources']==execution_sources(),'checked code changed'
+    verify_build(read(D/'DEPENDENCY_IDENTITY.json'))
+    assert proof['account_index_sha256']==rt.sha(D/'LEDGER_INDEX.json')
+    for account in read(D/'LEDGER_INDEX.json')['accounts']:
+        for name,h in account['files'].items():assert rt.sha(ROOT/account['folder']/name)==h
+    print('REUSE verified seven wallets / local accounting /226 tests; no simulations',flush=True)
+    return proof
 
 def build():
     if (D/'DEPENDENCY_IDENTITY.json').exists():
         proof=read(D/'DEPENDENCY_IDENTITY.json')
-        for name,h in proof['local_files'].items():assert rt.sha(ROOT/name)==h
-        assert proof['sources']==code_sources()
+        verify_build(proof)
         print('REUSE verified revision/dependencies');return
     rt.verify_calculation_sources()
     original=load(EXT/'cache/history_ca_aligned.npz')
@@ -135,8 +167,10 @@ class RepairedExperiment(old.Experiment):
         return Controller(f,self.data(period)[0]['codes'],recipe,self.shared_long['targets'],self.shared_long['ready'])
 
 def accounts():
-    proof=read(D/'DEPENDENCY_IDENTITY.json');assert proof['sources']==code_sources()
-    for path,h in proof['local_files'].items():assert rt.sha(ROOT/path)==h
+    proof=read(D/'DEPENDENCY_IDENTITY.json');verify_build(proof)
+    if (D/'VERIFIED.json').exists():
+        verify_saved();return
+    rt.ledger_storage.OUT=LOCAL.resolve()  # New working-version output binding only.
     exp=RepairedExperiment();panel,w,_,cal,_,ids,_=exp.data('historical')
     assert panel['dates'][-1]=='2025-12-31'
     baselines=read(ROOT/'RESULTS/c1-stale-valuation-audit-20261021/SOURCE_INDEX.json')['accounts']
@@ -150,8 +184,20 @@ def accounts():
     for base in ordered:
         receipt=read(ROOT/base['folder']/'receipt.json');fp0=receipt['fingerprint'];benchmark=base['name']=='0050'
         params=receipt.get('params');scenario=base['scenario']
-        fp=dict(task=TASK,baseline_id=base['id'],baseline_receipt_sha256=rt.sha(ROOT/base['folder']/'receipt.json'),inputs=ids,dependency_sha256=rt.sha(D/'DEPENDENCY_IDENTITY.json'),sources=code_sources(),settings=fp0['settings'],recipe=fp0.get('recipe',fp0.get('baseline_recipe')),params=params,scenario=scenario,bps=35,funding='preopen',path='OHLC',period='historical',initial_capital=1000000,full=True)
+        recipe=fp0.get('recipe',fp0.get('baseline_recipe'))
+        if not benchmark:
+            assert exp.baselines['preopen']['recipe']==recipe
+            from alpha_p3 import DEFAULT
+            assert dict(DEFAULT,**recipe.get('long',{}))==proof['recipe_params']
+        recovered=D/'SERIALIZATION_RECOVERY.json'
+        if recovered.exists() and read(recovered)['baseline_id']==base['id']:
+            row=read(ROOT/read(recovered)['folder']/'receipt.json')
+            assert row['fingerprint']['inputs']==ids and row['fingerprint']['settings']==fp0['settings'] and row['fingerprint']['recipe']==recipe
+            for n,h in row['files'].items():assert rt.sha(ROOT/row['folder']/n)==h
+            rows.append(row);print('REUSE recovered completed wallet',base['name'],scenario,flush=True);continue
+        fp=dict(task=TASK,baseline_id=base['id'],baseline_receipt_sha256=rt.sha(ROOT/base['folder']/'receipt.json'),inputs=ids,dependency_sha256=rt.sha(D/'DEPENDENCY_IDENTITY.json'),sources=execution_sources(),settings=fp0['settings'],recipe=recipe,params=params,scenario=scenario,bps=35,funding='preopen',path='OHLC',period='historical',initial_capital=1000000,full=True)
         key=digest(fp)[:24];folder=LOCAL/'accounts'/key
+        assert folder.resolve().is_relative_to(rt.ledger_storage.OUT.resolve())
         if (folder/'receipt.json').exists():
             row=read(folder/'receipt.json');assert row['fingerprint']==fp
             for n,h in row['files'].items():assert rt.sha(folder/n)==h
@@ -189,5 +235,5 @@ def accounts():
 
 if __name__=='__main__':
     sys.stdout.reconfigure(encoding='utf8')
-    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['build','accounts'],required=True);a=ap.parse_args()
-    build() if a.phase=='build' else accounts()
+    ap=argparse.ArgumentParser();ap.add_argument('--phase',choices=['build','accounts','verify'],required=True);a=ap.parse_args()
+    {'build':build,'accounts':accounts,'verify':verify_saved}[a.phase]()

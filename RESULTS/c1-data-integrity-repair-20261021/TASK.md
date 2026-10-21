@@ -44,3 +44,23 @@ Revision/dependencies complete: new input manifest, unchanged financial PIT cach
 Independent code-only method review dispatched once via collaboration.followup_task to existing completed /root/transition_method_review; requested SOL_HIGH/gpt-6.1-sol/high matches prior report. Packet0eba9431 and exact native call saved ignored DATA/local; tool returned null (not invented ACK). Subsequent actual MESSAGE confirms reviewer started scoped code reads. No shared raw/panel/feature/ledger reads or tests delegated. Root remains sole data processor/calculator. Original runtime observed UNKNOWN.
 
 First representative wallet numerically completed with prefix/attribution/ticket/funding checks before serializer rejected task-local path: ledger_storage.OUT still DATA/local/outputs. Saved daily/orders/fills/holdings/settlements/attribution/state intact; do not simulate again. Recover remaining receipt/metrics from exact saved arrays; Controller/Planner diagnostic trace was not retained and must be disclosed. Set only new-version runtime output binding and preserve producing source revision. Method review P2 recipe binding and closure coverage accepted for correction before next wallet.
+
+Fixed wallet 0050/benchmark complete: 4.856906128x; receipt f0456eb562b3aedcd364d7d2; unaffected NAV prefix and ticket/funding/attribution checks PASS. No baseline replay.
+
+Fixed wallet RISK_probe/F0 complete: 135.861736947x; receipt c692c3cb42bea14520c520ad; unaffected NAV prefix and ticket/funding/attribution checks PASS. No baseline replay.
+
+Fixed wallet risk_quota6_original/F0 complete: 135.594494036x; receipt 64aa62a2c764155eede1be33; unaffected NAV prefix and ticket/funding/attribution checks PASS. No baseline replay.
+
+Fixed wallet RISK_probe/X_local complete: 154.441214743x; receipt 8049661a1eae1fd4793c3823; unaffected NAV prefix and ticket/funding/attribution checks PASS. No baseline replay.
+
+Fixed wallet risk_quota6/X_local complete: 161.430735487x; receipt 94522ebf593b0ec2dcdca1fe; unaffected NAV prefix and ticket/funding/attribution checks PASS. No baseline replay.
+
+Fixed wallet risk_quota6_original/X_local complete: 158.208877242x; receipt 392414cfd80b41f0cf0f3dc7; unaffected NAV prefix and ticket/funding/attribution checks PASS. No baseline replay.
+
+## Local checkpoint ready for source publication
+
+Repair1990 official bars and fixed dependencies complete. Seven wallets calculated exactly once; old baseline0 simulations. Original first serializer interruption recovered saved files without resimulation; optional Controller/Planner/risk trace lost and disclosed, economic ledgers complete. All seven independent saved-fill accounting checks PASS; full226 tests PASS84.669s once, package PASS,44 prior sources unchanged,121 focal stocks covered,22 report links, seven account hashes and exact recipe/long parameters checked. Completed CLI verify/accounts reuse confirmed zero simulations. Method helper actual FINAL_ANSWER integrated call-bound; P2 recipe and source/reuse checks fixed by root; no helper raw reads or edits. Root/source model observations and token costs UNKNOWN.
+
+Six C1 terminal wealth decreases3.40-4.87%; all now8/9 annual wins, X_local former9/9 invalidated. risk_quota6/F0 144.210274712x; X_local161.430735487x.0050 terminal4.856906128 unchanged; intermediate path corrected. MDD unchanged, cash still21.80-22.41%; no optimization/2026/Champion changes. No independent per-date causal attribution without extra wallets; not claimed.
+
+Normal source push pending, then truthful cloud-validation pending / stopped checkpoint metadata. Do not start next research or retry oldCI.

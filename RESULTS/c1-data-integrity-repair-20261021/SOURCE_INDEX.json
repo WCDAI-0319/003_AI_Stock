@@ -1,0 +1,222 @@
+{
+  "task": "c1-data-integrity-repair-20261021",
+  "original_unchanged_sources": {
+    "DATA/SOURCE_MANIFEST.json": "6ffdd9c1ebf169a6204d4c67e33b34f2d6a3764c214832af9f3e65b13f03201f",
+    "external_root/cache/history_ca_aligned.npz": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+    "DATA/calendars/historical.json": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/LEDGER_INDEX.json": "4a3e79fbf3198513f4de0c74c2bd8bf01ed63706701c560aa3f8a58e58c1b474",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/HISTORICAL.json": "e368d721afbbdd8a3bf355965dd70dd71825c3d034ed068e5a21c119053db287",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/receipt.json": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/receipt.json": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/receipt.json": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/receipt.json": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974",
+    "RESULTS/c1-position-exit-confirmation-20261018/LEDGER_INDEX.json": "9a830f4578d1fa6a2219f7b8f3dab172fff727355e7002bf846d464bd55f6396",
+    "RESULTS/c1-position-exit-confirmation-20261018/HISTORICAL.json": "6df3ba90da208932fdae205c0459e3813cd4ecdda0d8c5eb9fb8e4d4c5c4a787",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/receipt.json": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/receipt.json": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/receipt.json": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/holdings.csv.gz": "2af5783d6bf76852e427867db21898ec29c101a029b4fb5cf15555892cb40a21",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/orders.csv.gz": "3e7668548079a4ad5ea0a12f04d5d7e4c299e8ead816866092cec5dae4bad590",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7f84b08abcfa93cdfaf94531/daily_account.csv": "5f6bacc6cb3ba51f956cbcf034cb3bf6b0bdb1a6ecc75426020ec62ab6442a03",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/holdings.csv.gz": "801374087bc90a349ef6ded418e9076df3d8260e70342a4f0974ea4d82080e63",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/orders.csv.gz": "43bff8def69c7afb1d25b5c9efe01c175a229534c571e26e3649a95312324e4a",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/daily_account.csv": "70d2948ee1612afd051dadca295c92e9e449b5b123a4646b65b654b7d3c34cae",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/controller_daily.csv": "378511d43e1117324459832f5465ddf97da29d3ae7364c557970597d645fc458",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/53d326999ec3c72fe46d0cf5/planner_daily.csv": "3d838ab7311e622e5e4578a2fcf0a9ae44154ccf36f928824db20ca0926721d1",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/holdings.csv.gz": "b46e71eff40b78585d702feae345f844b73868af221d088d61fec30bfb31f990",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/orders.csv.gz": "91cd9d29e9c7e132b7195e32a4f173661af36e804f95f6a8e91d87c55e6de791",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/7c2e998319596c86487b6a7c/daily_account.csv": "810fee021124b9ab0c88c394b586b2c0b0ab83ae21613e139e7e711537d59465",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/holdings.csv.gz": "0446276f2587d50034583d66360ebed6e832db0ea1b5e7467e8f07812dcb759c",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/orders.csv.gz": "6228df82bc7fd18ae8de15ca33c38d10dcb562842be3faaf9d066e63172aadc3",
+    "RESULTS/c1-preopen-35bps-candidates-20261016/ledgers/f49e2fe0cce5796133c7f742/daily_account.csv": "8f7c200568cfe01bb4e0cbba2bb05f039d8b9ef4be64365238cd451dc0b3fbd0",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/holdings.csv.gz": "c30522f58e655e7173ad6b070a3791db3cb7523dc51083901032799d7a46acf7",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/orders.csv.gz": "1b8470d065d6c85f58f21191fe1d18fbfaaf59504ced32774d812d6b0533e3e1",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/93a174b71cfcb0355045d3cb/daily_account.csv": "5554af242c6167a89a18a81acfea65c00913559ecb678ab548eaf03aaff69fd7",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/holdings.csv.gz": "8fe52163a1c837230a521cb703f125cd41f4aad13d904fcc93eb3af67a17a7bb",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/orders.csv.gz": "9e09de96af4d01bb37cba491277a71bbec4efb39735a3e994a7ef33582581861",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/4ac60bd3676c64db9fb68e21/daily_account.csv": "8244f9fc3b3a9bb18f97cc8ec52f284dcd6ea8f90f363ea8a421fa9063db8b20",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/holdings.csv.gz": "5054c7edea9f4ec77a4e10f19099d44cf34d6f93f25abd6d664fbc440f85a68a",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/orders.csv.gz": "2966f712ddbf92b7ce1b67114c4d0345d700853f07d110c7abd74c2b1c48a048",
+    "RESULTS/c1-position-exit-confirmation-20261018/ledgers/8ce72a9410206fd1888f5039/daily_account.csv": "92415fe1c69a923e44f3aea1952b8bf01fe667a35a191158ca9b445031426967",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "CODE/repository_runtime.py": "56d1b4c7b32d9bc25a846f795361a4db6fc0e2c2b64da2b3dd55685da8d7959d",
+    "RESULTS/c1-integrate-preopen-jev-20261016/REPORT.md": "023b94986350d6b46a721594caf0208cb8dd2f048dd61e126386de2c5414b973",
+    "external_root/cache/history_alignment_correction.json": "bd020b7e152b50ab3869bf767d00a89d38f0f57280caef12abdc9ad06dd526f8",
+    "external_root/cache/supplementary_evidence.json": "15b69e76afba1ddd375ec3ffcc6440d737413ac6afc2bb4af7c4bb516dfc1997",
+    "external_root/cache/data_audit.json": "10c7c31911c1cecb0dc912f945dfdb736889fcae16b1670cb7ad363521de965a",
+    "external_root/cache/history_events.csv": "ae2b72c29fc5006ffed24e602491ab945eb0b895d31abc25d3f936464a2cd825"
+  },
+  "raw_zip_and_classification_sources": {
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2017.zip": "d895d8d992151e52e58254c484270ce4c3be9f3653151525982edfc40cadeb9a",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2018.zip": "41bc0410ed5882f4e2764776aae95f5f8f2bde71d0c7ce52b0eb8a149d0fe5ab",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2019.zip": "6ff9ef9b46b359fb2ecc3a55ad95300ae09c0355c458edfc78b7aeaa9d2b2438",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2020.zip": "108bcbb8b9da3edd15ea432110ffa435da754d79532946069f18162b8e52e94b",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2021.zip": "ce7057ce36db38ef49075f6f15c24ebec2a1133e45947810483103197dd3623f",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2022.zip": "223ddd94b573f2abe9660d2052163917415b43c1d0df629cc87f4cad807ca8f1",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2023.zip": "769b63f6e722449fb69af52f5fa4a721bc81efff1f02cbf31a57465f8eae0d1a",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2024.zip": "9192285411801b75a087fd668b855702d75b44d3ef82a398cd8aaaec35a63215",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\Initial_Files\\yearly_2025.zip": "1b19ea3e0a96b7bc0865bf4f5aec2e31c869f1dd55e527e0374f945e6ca49a99",
+    "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\derived\\job3_third_revision\\i_revenue_inventory_20260922\\i_mops_revenue_issuer_panel_2017_2025.csv.gz": "12f0e1de4839b9a0ed20f722a4a17f57a1cc7f9f80e8020ac47b4172a86aac82"
+  },
+  "official_sources": [
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20230524&type=ALLBUT0999",
+      "retrieved_at": "2026-10-21T04:15:39.875880+00:00",
+      "sha256": "b2a45fe745baeae4af6bbcf62ee7a2a38a7a89c344f3442f9a20c5ae139700d4",
+      "bytes": 210067,
+      "path": "DATA/local/c1-data-integrity-repair-20261021/official/20230524_twse.json",
+      "exchange": "TWSE",
+      "price_coordinate": "unadjusted nominal TWD per share",
+      "volume_unit": "shares",
+      "vintage": "historical revision retrieved now; not original vendor snapshot"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20230525&type=ALLBUT0999",
+      "retrieved_at": "2026-10-21T04:14:37.959037+00:00",
+      "sha256": "c2c9c2c209080fd7e62085ed4624e390d874b4a76861adeff42420ab63f91371",
+      "bytes": 211584,
+      "path": "DATA/local/c1-data-integrity-repair-20261021/official/20230525_twse.json",
+      "exchange": "TWSE",
+      "price_coordinate": "unadjusted nominal TWD per share",
+      "volume_unit": "shares",
+      "vintage": "historical revision retrieved now; not original vendor snapshot"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20230526&type=ALLBUT0999",
+      "retrieved_at": "2026-10-21T04:15:41.706800+00:00",
+      "sha256": "7a673dbe97620de1fc266c0d8a3c145103270fc167f086e2f1a0a220365083ae",
+      "bytes": 211556,
+      "path": "DATA/local/c1-data-integrity-repair-20261021/official/20230526_twse.json",
+      "exchange": "TWSE",
+      "price_coordinate": "unadjusted nominal TWD per share",
+      "volume_unit": "shares",
+      "vintage": "historical revision retrieved now; not original vendor snapshot"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20250205&type=ALLBUT0999",
+      "retrieved_at": "2026-10-21T04:15:45.778451+00:00",
+      "sha256": "9cc94efe71d20e823434a155ee164f60eaff5a627cef55920194ec94f203ae4c",
+      "bytes": 229312,
+      "path": "DATA/local/c1-data-integrity-repair-20261021/official/20250205_twse.json",
+      "exchange": "TWSE",
+      "price_coordinate": "unadjusted nominal TWD per share",
+      "volume_unit": "shares",
+      "vintage": "historical revision retrieved now; not original vendor snapshot"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20250206&type=ALLBUT0999",
+      "retrieved_at": "2026-10-21T04:14:38.967141+00:00",
+      "sha256": "1a2a9023d0981ef0af0a3962c16ea86051240a7ad8058005c3b29d1a40f3115c",
+      "bytes": 229394,
+      "path": "DATA/local/c1-data-integrity-repair-20261021/official/20250206_twse.json",
+      "exchange": "TWSE",
+      "price_coordinate": "unadjusted nominal TWD per share",
+      "volume_unit": "shares",
+      "vintage": "historical revision retrieved now; not original vendor snapshot"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20250207&type=ALLBUT0999",
+      "retrieved_at": "2026-10-21T04:15:46.174756+00:00",
+      "sha256": "d439c58903d95b1332654cf4c9c941789bf3855cd0ad3efc774572b517760506",
+      "bytes": 229505,
+      "path": "DATA/local/c1-data-integrity-repair-20261021/official/20250207_twse.json",
+      "exchange": "TWSE",
+      "price_coordinate": "unadjusted nominal TWD per share",
+      "volume_unit": "shares",
+      "vintage": "historical revision retrieved now; not original vendor snapshot"
+    }
+  ],
+  "input_manifest_sha256": "04055804a26412ddc22ffe9e5cb9422e1c5f9896c8635384343be5f4b5d1780e",
+  "new_local_files": {
+    "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+    "DATA/local/c1-data-integrity-repair-20261021/guard_features.npz": "2201a76a4d3f81b0e0869b61dfd2cee431e0c168dfff04dc747f25d2fd277910",
+    "DATA/local/c1-data-integrity-repair-20261021/long_targets.npz": "3ccec6a36841a798dd8b5b575acae398e479d1f3298cb7be6728903413820b51",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "DATA/local/c1-data-integrity-repair-20261021/targets.npz": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95"
+  },
+  "execution_sources": {
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/c1_p3_annual_20261015/study_p3.py": "020f71aeb2ba932288cbae0ae87c21b4bc099f324b24a8624d547731eb21a459",
+    "CODE/c1_p4_walkforward_20261016/prefix.py": "54694a9aea42b99d07fa1974b99250cb5655d8f5523215bf81c8b781a59ac691",
+    "CODE/c1_p4_walkforward_20261016/study_p4.py": "beca8f2d6643a77f049a286adab920acef7fbaaf424f7d15cf0088e8ca54fc42",
+    "CODE/run_c1_p4.py": "96a37d182490620dd491ebac387ba015ef43e083e43faee163b2c2a6c2fd4cb0",
+    "CODE/c1_frcs_20261016/planner_new.py": "0f7e601dc6fda7d10363a9dead1d3642c2eae37e6a064660a067409503c38595",
+    "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+    "CODE/c1_frcs_20261016/study.py": "13fd6bc2899185eaa27d511eb2db61b1473c1180717cba3a6c0c987e3becabe9",
+    "CODE/run_c1_frcs.py": "f78696e625a557188b7d9c27ed512ef71b2926bfc851898bd98f657fbd9f3765",
+    "CODE/c1_integrate_20261016/integrate_engine.py": "ae1c337a9b8ddf7dc82b9635df5e87fa31465d3e5a190b4d3f6dfad03a2c5f6a",
+    "CODE/c1_integrate_20261016/integrate_study.py": "c63a40c3b4df18f582ab08aba957ca1bb11c04fcbb0d89b83055aaaf3c200105",
+    "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+    "CODE/run_c1_integrate.py": "46bb153104072029ae5a261507afc28072a82f889ff3db0e0c9beffd88c144b1",
+    "CODE/historical_integrity_study_20261021.py": "03f24576720e63442cffa92def9d6807a364920c8e49bc4b64349b7cbe490386",
+    "CODE/historical_quote_repair_20261021.py": "5cb038f050bad31d93bdb01d7ab8709dc943c31c71f76bd6eaf667f0ea4314b3",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/c1_p2_annual_20261015/alpha.py": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b",
+    "CODE/position_exit_20261018/local_exit.py": "b33926a2d08ae12db1d646358d9d15a707c089b87055171f11d4897dbec46f85",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "CODE/c1_execution_activation_20261014/execution_policy.py": "931614cd76d82409b7ba9ebdd72cad3170e25dbef574d58f1f92c47a10e63ee6",
+    "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+    "CODE/c1_independent_cash/engine_contingent.py": "a044d5f5e8391364398624ab3d07142c30d957615b7964e79404031e56ad09cf",
+    "CODE/c1_independent_cash/execution_cash.py": "fdb4d227eb6426f92a4ce609bf83bbbdcccd631fa198991f3c9b5b7ed7ef131d",
+    "CODE/c1_independent_cash/contingent_cash.py": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6",
+    "CODE/c1_independent_cash/common_actions.py": "9eaea1437dd7f96d1fc09a2850476a2c66c91e283a7783b71f28f962d56a27f6",
+    "CODE/research_70x/signals70.py": "a56180bb1d1db6c1a1570575b907f30c3c81d5208a877a8bf203fcc81432dca2",
+    "CODE/research_70x/signals70_stage2.py": "d329d97c3be3b691955fedcbdde9e49a8ac4433cc2025e8c83f8ceee947e74e7",
+    "CODE/research_70x/signals70_stage4.py": "4de5287a4814b02fa617de83ad746410f68ca83a7fd7cece48f5ced54a3602ee",
+    "CODE/src/signals.py": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07",
+    "CODE/src/data.py": "4b3e37e1e52cd7998cf9e6996238314cbf5eeb540cdc2855f9c59b1fdcb2686f",
+    "CODE/c1_risk_2341_20261014/risk_rules.py": "a71013bcc0a002e8cec90cbad4847038e8a1ecdd7eeafb7cc572ebe723355353",
+    "CODE/c1_risk_2341_20261014/verify_ledgers.py": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+    "CODE/c1_corrected_20261013/engine_corrected.py": "eed7c05204b8a7da0421c1a190ffa04ff3963968e440e21bc874ffb4595d2391",
+    "CODE/c1_corrected_20261013/run_c1.py": "30d5d96b46edd6245f78aa2f8cb852ff4e435a8947fc00eb319393cdff9bbdde",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "MODEL/c1_p3_annual_20261015/strategies.json": "a78be9b75c13af4bf19c518ab29400d7c7a8adb91037a1f4b1585137c5e45bfb"
+  },
+  "baseline_receipts": [
+    {
+      "id": "53d326999ec3c72fe46d0cf5",
+      "receipt_sha256": "d94b7c9d2ba208a28b3edc400614781875c36015687f9afe6c9eff1e5057340f",
+      "files": 18
+    },
+    {
+      "id": "f49e2fe0cce5796133c7f742",
+      "receipt_sha256": "01caedbad0e7553021be2d2d5216a08b6e983b602a9c61636997929fddd7f974",
+      "files": 16
+    },
+    {
+      "id": "7f84b08abcfa93cdfaf94531",
+      "receipt_sha256": "da7fb72ddc603f09126ca1152086e7d277f98489ad47d8695cff50b25da69ee6",
+      "files": 18
+    },
+    {
+      "id": "7c2e998319596c86487b6a7c",
+      "receipt_sha256": "9aac73ca980ec07775ffb6138b59d46743b93e515f69ce54be0eba02e0c54dac",
+      "files": 18
+    },
+    {
+      "id": "93a174b71cfcb0355045d3cb",
+      "receipt_sha256": "f2749af0e75466bbe3c9a59cfad0fbe5a1a8bf794556d1fbd74fcb86ca6840df",
+      "files": 20
+    },
+    {
+      "id": "4ac60bd3676c64db9fb68e21",
+      "receipt_sha256": "a16449e8629ccfe085c4fe61f580236a22e906ed75a2d7ed1e81d34acd690439",
+      "files": 20
+    },
+    {
+      "id": "8ce72a9410206fd1888f5039",
+      "receipt_sha256": "d3317bb958f95060cbf72ff4fcbf338d66be091cd6ed3bda8554e92ec94ef39e",
+      "files": 20
+    }
+  ],
+  "numerical_build_source_commit": "6f97f2355d32f54d7a3084517e73d09d6025bb17",
+  "source_compatibility": "Original numerical build and first wallet producer preserved at6f97f23. Later runner changes: output root binding, recipe/long-param assertions, expanded closure verification and completed-result reuse only. No signal/controller/planner/engine formula changed; actual seven recipes validated. Earlier runner fingerprints remain original, not rewritten.",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "raw_originals_read_only": true,
+  "new_quote_cutoff": "2025-12-31",
+  "new2026_quote_reads": 0
+}
