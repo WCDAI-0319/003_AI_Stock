@@ -4,6 +4,7 @@ task_id: c2-select-freshness-quality-20261022
 status: PUBLISHED_NOT_ADMITTED
 publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
+input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: e1872a0e9d0b68089ecba7a1b773ee63381266fb
 executor: C_AIStock_2（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
