@@ -1,6 +1,6 @@
 # 目前狀態
 
-**c1-autonomous-roadmap-20261021已發布、待原Agent經Slack正式交原Writer受理。** [固定INPUT](CODEX_INPUT.md)／[STATE](CODEX_JOB_STATE.md)／[Roadmap](ROADMAP.md)為準；Slack送達不是native受理，尚未開新Writer或聲稱RUNNING。
+**c1-autonomous-roadmap-20261021已由原Writer首次真實受理，RUNNING。** 本次第二次受保護續接允許建立初始TASK；接受INPUT blob2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0，實際turn01a160b9-8ec1-7992-87ff-7a36a746b5c1，接受時間2026-10-22T07:11:10.190699+08:00。原20及第一次補證的送達／拒接保留，未倒填研究啟動。STATE/TASK已回讀；原Slack thread識別已記錄，送達不等於完成。
 
 使用者已授權沿Roadmap自主接續至真正決策點：普通無效方案、採否與下一個範圍內假說由Codey／原Agent選路；實質分歧交既有ClawCommander。先查核心換檔與權重更新是否支付35bps單邊／70bps來回成本，連結資金空窗、成交與目標品質；再按證據沿SELECT×CAPITAL×RISK×INTEGRATE續作。內部科學checkpoint不再逐步要求使用者GO；範圍、預算與真正停點集中於INPUT。
 

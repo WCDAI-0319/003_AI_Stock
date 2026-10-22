@@ -1,9 +1,9 @@
 # 目前派工：C1 自主主線接續
 
 task_id: c1-autonomous-roadmap-20261021
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0
 dispatch_base_main: 0fd6a1acd0d17593af213f184a910d50476cdc37
@@ -23,12 +23,12 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 task_path: RESULTS/c1-autonomous-roadmap-20261021/TASK.md
 report_path: RESULTS/c1-autonomous-roadmap-20261021/REPORT.md
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0
+accepted_at: 2026-10-21T23:11:10.190699+00:00
+native_receipt_turn_id: 01a160b9-8ec1-7992-87ff-7a36a746b5c1
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: RUNNING
+writer_stopped: false
 activation: SLACK_ORIGINAL_PROJECT_AGENT
 continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
 predecessor_task_id: c1-capital-utilization-20261021
@@ -49,3 +49,11 @@ before_state_blob_sha: b0b269aa844d0a0bbd346126e33bed224e3af8f9
 目前僅發布，Slack送達與原生受理分開。原Agent核對原Writer與同task去重後只交一次；受理後先保存真實RUNNING／accepted blob／native turn及TASK並回讀。本次Slack根thread識別由通知補給，須帶入原Writer TASK；Writer無Slack工具則原Agent接球回報。不捏造受理／送達，不繞權威拒絕。
 
 前案已交付並停止，CI帳務待補、BLOCKED與completion_sha=null保持。本base保留舊INPUT／STATE，舊TASK／成果／CI不改；新使用者授權獨立發布，未執行或宣稱只允許COMPLETE/CANCELLED的publication-check通過。
+
+accepted_publication_commit: 77b65c0fdad228aca0a033035e79fb589e3ea0fe
+accepted_publication_state_blob_sha: ea186ba4fe06c3c8d447f827fe68fe048b02e421
+accepted_at_taipei: 2026-10-22T07:11:10.190699+08:00
+mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
+admission_source: PROJECT_PAIRS_EVIDENCE_SECOND_00000020
+report_channel_id: C0C866E6LJF
+report_thread_ts: 1792583514.025689
