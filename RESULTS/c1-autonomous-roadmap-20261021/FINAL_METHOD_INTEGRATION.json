@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-autonomous-roadmap-20261021",
+  "subtask_id": "rotation_final_review",
+  "native_admitted": true,
+  "agent_id": "/root/rotation_method_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "89a6cac628891b258a2240a84bcf86008d403c661e7a50fdfe8226b22342431b",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Static review found one validation-cache weakness:\n\n- **P2 — Bind saved accounting PASS checks to validator/input identity.** `tools/rotation_export_20261022.py:46–52` reuses checks solely when account-file hashes match. If a partial export resumes after the validator, fresh adapter, panel or calendar changes, it can combine earlier and current checks while recording one current validator hash. Match these identities before reusing accounting checks; this requires no strategy rerun. An actual stale-cache instance remains UNKNOWN because evidence files were outside this review’s scope.\n\nNo other material issue found. Matching original receipt parameters are retained (`rotation_study_20261022.py:89,102–105`); declared interactions use existing helpers; OLHC native control retains original raw targets; full historical prefixes and core dependencies are rebuilt before forward slicing; completed scientific cases remain reusable across source changes. Exported ledgers retain exact copied bytes and the independent verifier checks saved fills, cash, settlement, caps and attribution.\n\nRoot’s supplied `core_market` recipe verification resolves the earlier conditional slow-feature concern.\n\nNative evidence: read-only shell commands against permitted files returned exit code 0. No edits, tests, imports, simulations, Git, Slack, data/cache/ledger or numerical result reads. Actual model, effort, runtime configuration certification and native runtime identity remain UNKNOWN.",
+  "integration_decision": "ADOPTED_P2_FIXED; reproduced missing exported reusable_checks API RED, two identity boundaries GREEN. Cache now binds frozen validator, exact adapter, historical/combined panel and both calendars. Same15 saved-fill/accounting checks repeated under bound identities; no numerical strategy replay. core_market conditional not applicable.",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

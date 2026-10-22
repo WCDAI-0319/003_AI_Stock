@@ -1,0 +1,47 @@
+{
+  "historical / core_membership_drift": {
+    "parent_inputs": {
+      "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "dependency_proof": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030",
+    "generated_context_path": "DATA/local/c1-autonomous-roadmap-20261021/contexts/historical_core_membership_drift.npz",
+    "generated_context_sha256": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "mode": "core_membership_drift",
+    "raw_membership_exact": true,
+    "raw_exposure_exact": true,
+    "prefix_causal": true,
+    "shadow_dependency_updated": true
+  },
+  "historical / native_baseline": {
+    "parent_inputs": {
+      "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    "dependency_proof": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030",
+    "generated_context_path": "DATA/local/c1-autonomous-roadmap-20261021/contexts/historical_native_baseline.npz",
+    "generated_context_sha256": "50d093a6b176d3c1cd166f126a7c842519845d0f6c3635b232bbda508fc30ff5",
+    "mode": "native_baseline",
+    "raw_membership_exact": true,
+    "raw_exposure_exact": true,
+    "prefix_causal": true,
+    "shadow_dependency_updated": true
+  },
+  "2026 / core_membership_drift": {
+    "parent_inputs": {
+      "combined_panel": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+      "combined_targets": "ce99b0127b18e104bd9c47ce6548265613c44f8f4f33bbb2aa551f24f4302e9b",
+      "calendar": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9"
+    },
+    "dependency_proof": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030",
+    "generated_context_path": "DATA/local/c1-autonomous-roadmap-20261021/contexts/2026_core_membership_drift.npz",
+    "generated_context_sha256": "fab36596538475d6a345f203d39646c9ebb44a3b9235222bd82085b917e8f803",
+    "mode": "core_membership_drift",
+    "raw_membership_exact": true,
+    "raw_exposure_exact": true,
+    "prefix_causal": true,
+    "shadow_dependency_updated": true
+  }
+}

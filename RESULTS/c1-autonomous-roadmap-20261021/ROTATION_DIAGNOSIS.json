@@ -1,0 +1,104 @@
+{
+  "task": "c1-autonomous-roadmap-20261021",
+  "status": "PASS",
+  "sources": {
+    "DATA/local/c1-capital-utilization-20261021/historical_context.npz": "87a6baab593d7f191e7a8990648d75fd302c642894bd599750029cbe32a45add",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/receipt.json": "5c6046b29bb4d639bc3578ffb12bb079c93ab8ae275ce9b2d813782ca591eb6e",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/orders.csv.gz": "67232992ce932f0d5644f1ae83a0a6ba9a0dcad8e2956c5bfb043d3d45a7c47d",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/fills.csv.gz": "5689caee3510dc6fbf638983d81529cac3a5ce2d93463108ad26b69fdb9b3b8d",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/holdings.csv.gz": "aa7b556018c7a157035755951a0a420c3c948975658635a03145ce0c011aa07b",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/daily_account.csv": "2f5c89673821807ebac7daca35ef5c754886d1db8f7b39d4646c37ea239056df",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/94522ebf593b0ec2dcdca1fe/receipt.json": "c4f4dff366cb3aae8c034bbd08eea467c04118cf8c161312bccbdfb0cb31d6cd",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/94522ebf593b0ec2dcdca1fe/orders.csv.gz": "880396d1147f80251459c9b32f098e344a66be393811225d3d6190a2426ac369",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/94522ebf593b0ec2dcdca1fe/fills.csv.gz": "e6ece32c20c342a637fb0e086ab4be7691a6592c1099abbd4960a3036fe2a03b",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/94522ebf593b0ec2dcdca1fe/holdings.csv.gz": "946a54c26c8a5e63f722455b47f0e156873d73d1b07fd5d8d7600e402c4bf9a5",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/94522ebf593b0ec2dcdca1fe/daily_account.csv": "78f3888c47cf7d9f24c1f9c5c0474403b7c6857dda3d78e6b1ccd351791c15f2",
+    "DATA/local/c1-capital-utilization-20261021/2026_context.npz": "eac28f3a87530930ae00153445614236d1795cd4028c7efa239c2b27f06cefd9",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/3afa8af0f0395d284b68319a/receipt.json": "fd545a3dcb6dc47abc39a194a66d50e537a9314fcc85dcfc0c1b859bf01d6438",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/3afa8af0f0395d284b68319a/orders.csv.gz": "595d8ad0dc8ef9825a9d1cf423e10acfdfa1d46c160d1fc4aeb987821af34402",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/3afa8af0f0395d284b68319a/fills.csv.gz": "8516b0e7064c7f922f4cae0480ad966c929853d9f3b4fd33d46edebd27e0f8d9",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/3afa8af0f0395d284b68319a/holdings.csv.gz": "64d93be4090830458cbe043e970d3136652332ed0c42e85c06751c073cce2d4b",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/3afa8af0f0395d284b68319a/daily_account.csv": "a8024faf0e38ab1893f2600c998d514f2626b13dd164428468d97f9ec3aee924",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/a9b05af7160140410e72d7b9/receipt.json": "e30d2e5e2ebe60cf52c8cd77354690d8dfbb059c837ca022d12d0865e678b72b",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/a9b05af7160140410e72d7b9/orders.csv.gz": "d5a3096e9e45504ac0d1e740126451439a7fdd4149ec3bb590f7eb4df62aaa02",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/a9b05af7160140410e72d7b9/fills.csv.gz": "d3a82446473a23b27b758523b2ffcd7bfa16a8e6a6e7579e954524f2a6677982",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/a9b05af7160140410e72d7b9/holdings.csv.gz": "a55d8b23180d475bd962b943ab1dcff84503ce2fbc09b4c6149938609ace24f3",
+    "RESULTS/c1-repaired-baseline-research-20261021/ledgers/a9b05af7160140410e72d7b9/daily_account.csv": "53e6e890095eafdd577d6fe80b493f9f44399b599394165e45339fa9ebe885c2",
+    "tools/rotation_diagnosis_20261022.py": "71cb37e5f1c077179bd155009e70aab50f576d8f33a145bc1d5bc46f12e25bb9",
+    "RESULTS/c1-capital-utilization-20261021/DIAGNOSIS.json": "b844dd77c9188e7e12a470388bd5dc3b891f94b6b309cd504292166707bd3db0",
+    "RESULTS/c1-data-integrity-repair-20261021/INPUT_MANIFEST.json": "04055804a26412ddc22ffe9e5cb9422e1c5f9896c8635384343be5f4b5d1780e",
+    "RESULTS/c1-repaired-baseline-research-20261021/INPUT_DEPENDENCY.json": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030",
+    "RESULTS/c1-autonomous-roadmap-20261021/PRODUCER_SOURCE/rotation_economics_diagnosis.py": "9655f7e7a7bee295a763ad878a496ae09b938bef0ff8639d728fb31b60342efd"
+  },
+  "outputs": {
+    "target_events.csv.gz": "2b104fc1cb2f146b8b6a65ae1d5db1e47b2b511a4c4f5bc129139a974946eddb",
+    "rotation_orders.csv.gz": "8d5d5f7019e451d360ee6fa2d8f64a5db532c2c46adc733ac14d3a82e84915a7",
+    "sale_rebuy_gaps.csv.gz": "6d268bbeef3aeab5017fd7ce1d684576d5d475e0a833dfb4afc089a6bfdec884",
+    "target_economics.csv": "cf5fd9c635ca0a1bbad6ebf8c196e0084199eb8a1711bb46c2abc964bcd1c0de",
+    "target_quality_economics.csv": "791eaf251ea49a4c17d202b4767e8e6a67ae4f732e5e392ca7720fe008873f18",
+    "trade_economics.csv": "a4ae81e49b7d17df89543e97f328c8eb16bb86faf619ba879187865425664ee4",
+    "rotation_costs.csv": "90b4d8553a2b094c606af9246f55d439b65d3f787827be48e75178cdda929127",
+    "same_day_replacement.csv": "ac7960b088d73867cb4a0fa0ab21b30e122af29891b49a4155d370adbf273e46"
+  },
+  "checks": [
+    {
+      "period": "historical",
+      "scenario": "F0",
+      "orders": 16489,
+      "fills": 11542,
+      "fee_sum": 67010991.01917499,
+      "merged_fee_sum": 67010991.01917501,
+      "status": "PASS"
+    },
+    {
+      "period": "historical",
+      "scenario": "X_local",
+      "orders": 16354,
+      "fills": 11399,
+      "fee_sum": 69825404.090785,
+      "merged_fee_sum": 69825404.090785,
+      "status": "PASS"
+    },
+    {
+      "period": "2026",
+      "scenario": "F0",
+      "orders": 1049,
+      "fills": 722,
+      "fee_sum": 248578.910125,
+      "merged_fee_sum": 248578.910125,
+      "status": "PASS"
+    },
+    {
+      "period": "2026",
+      "scenario": "X_local",
+      "orders": 1031,
+      "fills": 701,
+      "fee_sum": 233616.770625,
+      "merged_fee_sum": 233616.770625,
+      "status": "PASS"
+    }
+  ],
+  "old_wallet_replays": 0,
+  "new_strategy_simulations": 0,
+  "new_data": 0,
+  "horizons": [
+    5,
+    20
+  ],
+  "fee_single_side": 0.0035,
+  "nominal_roundtrip_bps": 70,
+  "exact_required_gross": 0.00702458605117906,
+  "timing": "decision t prior index[t-1] to index[t+h-1]; prior market/stock/fresh tags; outcomes descriptive only",
+  "limits": [
+    "Overlapping events/horizons are dependent, not independent trials",
+    "Signed removed-stock return minus70bps is a screening description, not replacement alpha",
+    "Entry/exit effective targets include core+long+policy; sleeve membership does not causally attribute final trade",
+    "No hypothetical target return is a realizable account",
+    "Observed sale to next BUY gaps do not trace fungible cash ownership",
+    "Censored/unknown horizons are excluded with coverage counts, never zero-filled"
+  ],
+  "producer_source_locations": {
+    "CODE/rotation_economics_20261022.py": "RESULTS/c1-autonomous-roadmap-20261021/PRODUCER_SOURCE/rotation_economics_diagnosis.py"
+  },
+  "source_note": "Diagnostic function bytes unchanged; later pure allocation functions extend original module. Exact diagnostic producer retained with original hash; saved diagnostic numerical outputs unchanged, no re-reading accounts or simulations for source metadata."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "new_unique_accounts": 15,
+  "historical": 11,
+  "forward": 4,
+  "references": 24,
+  "old_wallet_reruns": 0,
+  "new_wallet_repeats": 0,
+  "all_published_bytes_exact": true,
+  "transient_payloads_outside_manifest": true,
+  "new_data": 0,
+  "original_input_manifest_sha256": "01e0bdd8fa24557a71325f9fdfcf89f79ef143ed2c2ab2a2626e45bc10665ced"
+}

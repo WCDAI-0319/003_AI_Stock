@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "full_suite": {
+    "tests": 253,
+    "seconds": 148.149,
+    "command": "python -B tools/run_tests.py",
+    "strategy_replays": 0,
+    "after_validation_cache_fix": true
+  },
+  "post_review_cache_fix": {
+    "tests": 2,
+    "status": "PASS",
+    "command": "python -B -m unittest discover -s tests -p test_rotation_validation_cache.py",
+    "red_observed": true,
+    "root_cause": "Saved accounting cache omitted validator/adapter/panel/calendar identity; source identity match now mandatory before reuse"
+  },
+  "boundary_tests_total": 15,
+  "existing240_reused_via_full_suite": true,
+  "previous_full_suite": {
+    "tests": 251,
+    "seconds": 153.427,
+    "command": "python -B tools/run_tests.py",
+    "strategy_replays": 0
+  },
+  "final_published_receipt_guard": {
+    "red_failures_observed": 2,
+    "status": "PASS",
+    "affected_economics_tests": 13,
+    "affected_cache_tests": 2,
+    "change": "Published receipt fallback and published index fail-closed when ignored cache/receipt absent; does not alter numerical strategy rules"
+  }
+}

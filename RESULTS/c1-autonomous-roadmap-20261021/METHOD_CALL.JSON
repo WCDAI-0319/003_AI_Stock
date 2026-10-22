@@ -1,0 +1,24 @@
+{
+  "task_id": "c1-autonomous-roadmap-20261021",
+  "subtask_id": "rotation_method_review",
+  "packet_sha256": "4ce55878e4959fbb2c0050a4432ad19aa8dc7c8428f02c06cd0ffb22a99a8f61",
+  "native_tool": "collaboration.spawn_agent",
+  "arguments": {
+    "task_name": "rotation_method_review",
+    "message": "Execute only this existing TASK subtask contract. Do not expand scope. Return findings and native runtime evidence separately; UNKNOWN stays UNKNOWN.\n{\"completed_dependencies\": [\"code_ready\"], \"completion_criteria\": [\"Original membership/exposure and t-1 timing preserved\", \"Core-dependent features updated, no old-source mismatch\", \"No-repeat survives metadata/source change\", \"Descriptive target/trade result not causal alpha\"], \"current_main_configuration\": {\"model\": \"gpt-6.1-sol\", \"profile\": \"SOL_HIGH\", \"reasoning\": \"high\"}, \"decomposition_reason\": \"Independent review while sole root validates and exports numerical results, no shared-state computation\", \"delegation_triggers\": {\"different_requested_configuration\": false, \"parallel_independent\": true}, \"deliverable\": \"File/line concrete material findings, limits and native runtime evidence separately\", \"dependencies\": [\"code_ready\"], \"dispatch_required\": true, \"expected_tokens\": \"UNKNOWN\", \"expected_wall_seconds\": \"UNKNOWN\", \"host_scope_enforcement\": \"read/write contract; host sandbox not certified\", \"native_agent_id\": null, \"native_work_started\": false, \"objective\": \"Project root is cwd/research_output/003_AI_Stock when cwd is AI stock parent; use listed relative paths under003. Read ONLY listed code/tests/declaration/TASK. Review anchor/drift timing/support/exposure, dependent core shadow, unchanged guards, diagnostic causal limits and no-repeat durable manifests. No edits/tests/Git/Slack/data/cache/ledger/result reads or simulations. Concrete material file/line defects or no issue; runtime observed UNKNOWN.\", \"observed_effort\": \"UNKNOWN\", \"observed_model\": \"UNKNOWN\", \"packet_sha256\": \"4ce55878e4959fbb2c0050a4432ad19aa8dc7c8428f02c06cd0ffb22a99a8f61\", \"parallel_independent\": true, \"read_scopes\": [\"CODE/rotation_economics_20261022.py\", \"CODE/rotation_study_20261022.py\", \"tools/rotation_diagnosis_20261022.py\", \"tests/test_rotation_economics.py\", \"CODE/repaired_inputs_20261021.py\", \"CODE/c1_p3_annual_20261015/alpha_p3.py\", \"CODE/position_exit_20261018/local_exit.py\", \"RESULTS/c1-autonomous-roadmap-20261021/ROUND1_DECLARATION.json\", \"RESULTS/c1-autonomous-roadmap-20261021/TASK.md\"], \"ready_to_dispatch\": true, \"reuse\": \"No live non-root agent in current collaboration.list_agents; prior saved reviewer identity not available in this tree\", \"reuse_decision\": \"new_agent_required\", \"role\": \"read_only_reviewer\", \"route\": {\"authorization_changed\": false, \"automatic\": true, \"configuration_source\": \"current_mapping\", \"eligible_profiles\": [\"SOL_HIGH\"], \"execution_allowed\": true, \"fix_priority\": null, \"fix_reason\": null, \"governance_impact\": null, \"jev\": {\"status\": \"not_requested\"}, \"jev_triggers\": [], \"kind\": \"validate\", \"main_recommendation_reason\": \"Root sole calculator; independent code-only review in parallel with saved ledger export\", \"mapping_digest\": \"eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82\", \"native_work_started\": false, \"note\": \"Runtime request only; task scope and actual host admission remain separate.\", \"observed_runtime\": null, \"profile\": \"SOL_HIGH\", \"reason\": null, \"recommended_main_effort\": \"high\", \"recommended_main_model\": \"gpt-6.1-sol\", \"recommended_main_profile\": \"SOL_HIGH\", \"recommended_main_work_class\": \"L3\", \"requested_model\": \"gpt-6.1-sol\", \"requested_reasoning\": \"high\", \"requires_user_decision\": false, \"resolution_reused\": false, \"runtime_plan_digest\": \"aeb7cc6e24ed6990724197eaac286b68128776e49dd2dc6e65e3b641226d31f6\", \"skills\": [\"rule_audit\", \"validation\", \"performance\"], \"task_id\": \"c1-autonomous-roadmap-20261021\", \"work_class\": \"L3\"}, \"runtime_configuration_certification\": \"UNKNOWN\", \"schedule\": \"parallel\", \"subtask_id\": \"rotation_method_review\", \"task_id\": \"c1-autonomous-roadmap-20261021\", \"write_scopes\": []}",
+    "fork_turns": "none",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "requested_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "host_schema_digest": "9405f49289954a982e6db3cd718991c641cdba9e774f42ac307779990c5c2258",
+  "host_schema_evidence_ref": "Current actual collaboration.spawn_agent schema",
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_call_sha256": "746c7ddc56f569a118b1495df7197f1464f208191865dca0960eeb9a731c20d5"
+}

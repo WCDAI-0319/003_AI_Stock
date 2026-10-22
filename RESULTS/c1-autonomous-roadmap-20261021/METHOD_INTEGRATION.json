@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-autonomous-roadmap-20261021",
+  "subtask_id": "rotation_method_review",
+  "native_admitted": true,
+  "agent_id": "/root/rotation_method_review",
+  "native_tool": "collaboration.spawn_agent",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "40b3ea679c425a203bb373fdeed158a229c07c1d22ca0a03b6fc2489810fb382",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "No definite material defect found within the allowed static review.\n\n- Anchor/drift preserves raw membership and exposure; drift uses completed-row prices. `alpha_p3.py:60` consumes decision `t-1`.\n- `rotation_study_20261022.py:60–66` rebuilds full-history core shadow dependencies and checks original equivalence and prefix invariance.\n- `rotation_study_20261022.py:39–50,82–90` checks stable scientific identity before source fingerprints; completed cases reuse validated manifests, saved numerical payloads recover without simulation, and incomplete starts fail closed.\n- Diagnostic timing, censoring, fees and descriptive limitations are explicit in `rotation_economics_20261022.py:40–50` and `rotation_diagnosis_20261022.py:135–139`.\n\nUnresolved conditional: `repaired_inputs_20261021.py:139–140` explicitly merges `slow_r20/60`, whereas `rotation_study_20261022.py:96` passes `f` directly. If the selected recipe uses `slow_core`, those keys must already exist in `f`; the selected recipe and inherited feature method were outside the allowed reads. This remains UNKNOWN, not a confirmed defect.\n\nNative evidence: reviewer executed only read commands against listed files; all returned exit code 0. No edits, tests, imports, simulations, Git, Slack, data/cache/ledger or result reads occurred. Actual model, effort, configuration certification and native runtime identity remain UNKNOWN.",
+  "integration_decision": "ADOPTED_NO_MATERIAL_DEFECT; root verified fixed recipe source=core_market in MODEL/c1_p3_annual_20261015/strategies.json, so slow_core conditional not applicable. No new future/guard assumption.",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

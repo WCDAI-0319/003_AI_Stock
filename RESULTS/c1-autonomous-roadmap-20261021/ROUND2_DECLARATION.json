@@ -1,0 +1,42 @@
+{
+  "task": "c1-autonomous-roadmap-20261021",
+  "round": 2,
+  "declared_before_simulation": true,
+  "cases": [
+    {
+      "name": "RISK_probe",
+      "scenario": "F0",
+      "mechanism": "core_membership_drift"
+    },
+    {
+      "name": "risk_quota6_original",
+      "scenario": "F0",
+      "mechanism": "core_membership_drift"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "mechanism": "core_membership_drift+deadband"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "mechanism": "core_membership_drift+cash_bridge"
+    }
+  ],
+  "rationale": "Round1 drift/F0 positive158.476878 vs144.210275; same membership/native exposure, reduced orders. Validate transfer to two original probe families, and causal interactions with two independently historical-positive original F0 increments. These are new combined science identities, not reruns of original singles. X variants failed and are not extended.",
+  "interactions": {
+    "deadband": "Exact prior5pct stable gate only, existing research_policy function; no new sweep",
+    "cash_bridge": "Exact prior UP2 original exposure<90pct0050 bridge with20pct cap; existing BridgeController, altered core shadow consistent"
+  },
+  "selection": "Annual wins then wealth, positive vs own same-family originalF0; interaction also compared to new drift/F0 parent; no2026 read in choosing.",
+  "budgets": {
+    "prior_historical": 4,
+    "new_historical": 4,
+    "cumulative_historical": 8,
+    "max_total": 18,
+    "max_this_round": 6,
+    "forward_so_far": 0
+  },
+  "continuation": "Round3 only needed historical robustness/ablation on selected positive, no arbitrary grid; freeze max4 new forward identities before any forward simulation."
+}

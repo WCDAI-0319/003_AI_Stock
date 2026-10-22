@@ -1,0 +1,39 @@
+{
+  "task": "c1-autonomous-roadmap-20261021",
+  "round": 3,
+  "declared_before_simulation": true,
+  "cases": [
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "mechanism": "native_baseline",
+      "path": "OLHC"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "mechanism": "core_membership_drift",
+      "path": "OLHC"
+    },
+    {
+      "name": "risk_quota6",
+      "scenario": "F0",
+      "mechanism": "core_membership_drift+deadband",
+      "path": "OLHC"
+    }
+  ],
+  "purpose": "Fixed35bps path robustness for historical-selected positive allocation mechanisms; native baseline on corrected input has no saved OLHC science identity. Three new necessary robustness wallets count in18 cap. All use ORIGINAL filled-price engine under declared OLHC, not new execution assumptions.",
+  "rationale": "Round2 transfers drift improvement across all3 families. Deadband interaction159.654531 > drift158.476878 positive small; bridge154.828916 < drift parent so reject bridge interaction though above native144.210275. No both interaction, no parameter scan, no extra X candidates.",
+  "selection": "Compare sameOLHC baseline and each other, annual wins then multiple. If main supported, freeze top four own-baseline positive OHLC candidates excluding parent-negative bridge interaction and near-duplicates solely for parameter exploration: main drift/deadband plus unchanged drift across2 other original families. Max4 saved2026 unique fixeddiagnostics. Path robustness does not retune main rule.",
+  "budgets": {
+    "prior_historical": 8,
+    "new_historical": 3,
+    "cumulative": 11,
+    "max_total": 18,
+    "rounds_total": 3,
+    "max_rounds": 3,
+    "forward_so_far": 0,
+    "max_forward": 4
+  },
+  "decision_boundary": "After saved forward readout and necessary verification, three research rounds exhausted. No fourth round or new hypothesis without originalAgent/ClawCommander value review under fixedINPUT; concrete next scopes/costs required for any added budget, no generic GO. Champion unchanged, no live/source/PIT update."
+}

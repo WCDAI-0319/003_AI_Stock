@@ -74,3 +74,65 @@ Accepted now 2026-10-22T09:30:55+00:00 (2026-10-22T17:30:55+08:00), current nati
 Original cwd retained. Initial HEAD77b65c0 had exactly the four handoff files as changes; all four matched publication34edc054 byte identities, including previously untracked TASK e7399ff8466378208d06753ca2b197177643eb95. Verified ancestor and full staged tree equality before advancing the local branch with soft reset, preserving worktree bytes; clean thereafter. GitHub fetch and ls-remote confirmed publication at origin/main. GitHub plugin fetch_file unavailable; existing Git transport used, no new credentials. C1 stopped evidence remains the preserved handoff section above; no C1 resume or parallel data calculator launched.
 
 This is actual local admission, with remote acceptance contingent on the early non-force push and readback. Prior C1 Actual admission and Current writer handoff sections are historical; the structured header and this section describe current C2. Frozen INPUT remains unchanged. First read-only stage will reuse repaired ledgers/targets and quantify rotation/weight costs and holding outcomes; no new simulation declared or run yet, budgets 0/18 historical, 0/4 saved2026 diagnostics. No new lock, ACK, preflight, task or governance process. Report route remains channel C0C866E6LJF / thread1792583514.025689; no Slack sender tool available here, so no Slack delivery claimed; original Agent owns pickup.
+
+## C2 design and first read-only scientific stage
+
+Remote admission commit c973c7fbf84145678d4c60295acb7c5ec6bdce40 pushed non-force and ls-remote matched. No Slack delivery claimed. Existing project research/optimize/performance/validation and execution-planner applied. Bounded diagnostic extends saved ledger readout, no new architecture; autonomous design/hypothesis selection explicitly granted by fixed INPUT overrides generic per-design GO. All shared-data reads/calculation root single-line; no independent helper needed until method/code review.
+
+Before diagnostic calculation: classify effective target deltas by original core/long memberships, weight-only changes, policy/risk zeroing and unchanged-target drift. Read saved prior-observation context and repaired sources with hashes. Record 5 and 20 observation-day forward total-return-index descriptions and exact 35bps buy/sell fee ratio for additions; signed removed-stock opportunity with explicit nominal70bps debit is descriptive, not replacement alpha. Compare gross basket addition/removal returns on same dates without double-counting shared traded notional; no future label enters a rule. Incomplete horizons remain censored; unknown quotes are missing, not zero. Cross target changes with prior-known market/stock/freshness, actual orders/fills, cash and sale/rebuy gaps. Existing historical F0/X representative family chosen by prior historical ranking, not new2026. Saved2026 may be described but cannot choose rules. Root reuses hashed contexts, no original engine/account simulation in this stage. Any genuinely new simulation requires a subsequent same-TASK fixed declaration and stable case key; 0/18 and 0/4 consumed.
+
+## Round1 predeclaration / implementation plan
+
+Saved-target/actual-trade 5/20-day same-date matched descriptions completed with hashes, 0 account simulations. Core-only source changes dominate effective weight-update activity; original raw-core membership unchanged1408/2193 transitions but336.6944 total L1 reweighting in those dates. Original score-refresh allocation is the next finite mechanism. ROUND1_DECLARATION fixes two ORIGINAL-membership-preserving variants, F0/X each, four historical accounts; before any simulation. Generic writing-plans/TDD applied within this existing TASK (no new Plan/Writer).
+
+Plan: (1) add meaningful prefix/support/exposure and price-drift/same-membership/reset tests RED then pure transform GREEN; (2) recompute new core-dependent shadow only with exact formula equivalence, hash generated context and immutable parents; (3) stable science-key receipt/STARTED/payload guard before loading expensive inputs; four unique35bps cases root single-line, append numerical success immediately; (4) independent code-only review concurrent with root saved-fill accounting/export; (5) historical ranking/continuation; new2026 only after freeze and within4. Main requestedL3/SolHigh, observedUNKNOWN; Jev unique route skip; no raw/financial downloads.
+
+Unique historical/F0/core_membership_anchor/OHLC 3a30a3703b80da560c782f68: 135.480455231x; one numerical simulation, durable payload and full economic ledgers saved, 5.312s. No old wallet replay.
+
+Unique historical/X_local/core_membership_anchor/OHLC 2397cf37f3096a6093b87d19: 129.363248491x; one numerical simulation, durable payload and full economic ledgers saved, 7.969s. No old wallet replay.
+
+Unique historical/F0/core_membership_drift/OHLC 065b559af1a34c36f5b1fb17: 158.476878221x; one numerical simulation, durable payload and full economic ledgers saved, 5.125s. No old wallet replay.
+
+Unique historical/X_local/core_membership_drift/OHLC 1893674e88baf4de976cc0d8: 140.155271612x; one numerical simulation, durable payload and full economic ledgers saved, 7.828s. No old wallet replay.
+
+Round1 complete4/18historical, no reruns/new2026. Only drift/F0 positive158.476878x/8wins vs144.210275;2025+49.4133pct now beats0050,2019 becomes failing year, so no9/9. Round2 before simulations: two original-family replication and two pre-supported interactions with original deadband/bridge (4new historical cases, max8/18 cumulative), fixed in ROUND2_DECLARATION. Main2026 remains unread for candidate selection. Round1 numerical producer source bytes reconstructed and verified exactly against saved producer hash, retained in PRODUCER_SOURCE because later runner extends names/interaction/reuse; no numerical rerun.
+
+Unique historical/F0/core_membership_drift/OHLC 28dab238120d37e7bfac2e02: 139.599943099x; one numerical simulation, durable payload and full economic ledgers saved, 5.203s. No old wallet replay.
+
+Unique historical/F0/core_membership_drift/OHLC b476fc3e69f3ac9b56c4ed2f: 143.363312044x; one numerical simulation, durable payload and full economic ledgers saved, 5.391s. No old wallet replay.
+
+Unique historical/F0/core_membership_drift+deadband/OHLC 5e605028fedda8858d743c5e: 159.654530871x; one numerical simulation, durable payload and full economic ledgers saved, 5.031s. No old wallet replay.
+
+Unique historical/F0/core_membership_drift+cash_bridge/OHLC 627ecffefa94984cd7be5b3b: 154.828915934x; one numerical simulation, durable payload and full economic ledgers saved, 5.281s. No old wallet replay.
+
+Round2 complete4 additional historical, cumulative8/18, no reruns. Drift transfers positively to originalRISK_probe139.599943 and quota6_original143.363312 vs135.861737/135.594494. Deadband interaction159.654531 marginally improves drift parent158.476878; bridge154.828916 underperforms parent and rejected for forward. Round3 fixed3 OLHC robustness cases in ROUND3_DECLARATION, total11historical maximum, no arbitrary sweep. Correction to prior checkpoint: failing year of drift/F0 is2019 (29.7663pct vs005033.4974pct), not2024; annual files authoritative. No annual-specific rules introduced.
+
+Unique historical/F0/native_baseline/OLHC 9cc899e652960cb85a8f1e13: 142.872049335x; one numerical simulation, durable payload and full economic ledgers saved, 5.891s. No old wallet replay.
+
+Unique historical/F0/core_membership_drift/OLHC 990360f75f8811790a61482a: 157.624270043x; one numerical simulation, durable payload and full economic ledgers saved, 5.187s. No old wallet replay.
+
+Unique historical/F0/core_membership_drift+deadband/OLHC cf2d43a4f9d1aeb83fdc109f: 158.440164270x; one numerical simulation, durable payload and full economic ledgers saved, 5.000s. No old wallet replay.
+
+Round3 complete3 fixed35bps OLHC robustness wallets, cumulative11/18 historical and3/3 rounds. SameOLHC native142.872049, drift157.624270, drift+deadband158.440164; both positive versus corrected same-path parent, deadband marginal incremental positive preserved. All8wins, failing2019 remains. Round2 bridge interaction rejected versus drift parent; no fourth round/new hypothesis. Historical-only freeze next selects4 existingOHLC candidates (drift3original families plus main drift+deadband) before any new2026 read or simulation. Three rounds exhausted is a real upper value-review boundary after diagnostics/validation, not an ordinary negative checkpoint.
+
+Historical freeze saved BEFORE new2026 simulation; four fixed cases selected by original declaration, source hashes fixed;11historical/3rounds,0/4forward. No post-forward rule/selection changes allowed.
+
+Unique 2026/F0/core_membership_drift+deadband/OHLC 6e7d744aafe2ef23faf5716f: 1.564101219x; one numerical simulation, durable payload and full economic ledgers saved, 0.375s. No old wallet replay.
+
+Unique 2026/F0/core_membership_drift/OHLC 9f40f8a658692d83fb44f78c: 1.538671164x; one numerical simulation, durable payload and full economic ledgers saved, 0.422s. No old wallet replay.
+
+Unique 2026/F0/core_membership_drift/OHLC 2358e1fcd16f10cd351e6146: 1.548734519x; one numerical simulation, durable payload and full economic ledgers saved, 0.406s. No old wallet replay.
+
+Unique 2026/F0/core_membership_drift/OHLC 6c0b341b76d9fff6c20e9cba: 1.544747343x; one numerical simulation, durable payload and full economic ledgers saved, 0.391s. No old wallet replay.
+
+## Method review and validation repair
+
+One isolated /root/rotation_method_review spawned with exact acceptedSOL_HIGH/L3 mapping; two current native call-boundFINAL_ANSWER events integrated, event digests in METHOD_INTEGRATION and FINAL_METHOD_INTEGRATION; no stale reviewer event reuse. Original followup response empty preserved null. Neither call accesses raw/features/ledger numerical files or writes. First slow_core caveat resolved by root verifying actual core_market recipe. Second P2 cache weakness accepted and fixed with RED/GREEN two identity tests; fullvalidator/panel/calendar/adapter provenance required before savedPASS reuse. First15 accounting checks passed; post-repair complete saved-fill revalidation required and tracked separately, never strategy simulation. Existing full251tests passed; final suite after actual new cache change pending. Requested roots/helperSolHigh, observed/token/costUNKNOWN.
+
+## Final local evidence and concrete upper handoff
+
+11unique historical wallets including3 OLHC robustness,4historically frozen exposed2026; 3/3rounds and4/4forward used, no old/new wallet re-simulation. Historical spare7wallets do not authorize a fourth round. Core drift/F0 and original-deadband interaction are local positives, not overall9/9/forward target success. Candidate159.654531x/8wins,2026+56.4101vs0050+76.2916, historicalMDD53.33pct vsnative46.56. OriginalX161.430735 still historical best; Champion/FREEZE unchanged. All15 saved accounts independently verified twice, second validation binds exact frozen validator/adapter/panels/calendars; no account-engine rerun. Final full253tests148.149s PASS; final published-cache absence guard adds2RED/GREEN tests, all15affected boundariesPASS. PackagePASS. Exact numerical producers for three rounds and forward retained; later runner differences are reuse-only guards.
+
+Review root found a portability/rerun gap: ignored wallet absence previously ignored published results. completed() now reuses exact published receipt and refuses a known published science identity if receipt bytes missing; must restore exact bytes, not simulate. Two regressions reproduced before fix; original numerical outputs/freeze/producer unchanged. Current runtime never upgrades.
+
+Handoff receiver originalAgent_AIStock and ClawCommander; current Slack channelC0C866E6LJF/thread1792583514.025689. No native Slack sender here, so no delivery/receipt claim. Recommend retain main drift/deadband and plain drift as local candidates, reject anchor/X/bridge interaction; use saved2019 annual gap and unchanged financial freshness evidence for upper value review. OptionA no newbudget: retain or reject using this evidence. OptionB only if upper finds specific positive value: propose an additional bounded SELECT/PIT-target-quality batch with explicit sources/available_at evidence, extra rounds/wallet ceiling and cost before any new simulations. No fourth round, source refresh, new forward tuning, Champion/LIVE or bare request for GO from this Writer. Current exactsource cloud CI still separate.

@@ -1,0 +1,35 @@
+{
+  "task": "c1-autonomous-roadmap-20261021",
+  "round": 1,
+  "declared_before_simulation": true,
+  "mechanisms": [
+    "core_membership_anchor",
+    "core_membership_drift"
+  ],
+  "scenarios": [
+    "F0",
+    "X_local"
+  ],
+  "historical_accounts": 4,
+  "rules": {
+    "core_membership_anchor": "At each completed raw-core row, exact original constituent set and total exposure; if set changes reset original score proportions, else retain previous proportions scaled to ORIGINAL current exposure. No new member/rank/exit/freshness rule.",
+    "core_membership_drift": "Same membership-reset rule, but unchanged-set proportions grow by total-return index ratio from previous completed observation to current; invalid positive-held price ratio resets to original native proportions. Scale to ORIGINAL current exposure. No future quotes."
+  },
+  "dependency": "Recompute only core-dependent shadow, shadow_r20/60 and core_ma20 from new full raw target history; all price/liquidity/long/guard/financial features exact shared original caches. New controller uses new shadow for original dynamic core/long switch. Existing long basket/weights and risk/Planner/BUY pricing/cash/tickets unchanged. Forward transform full historical prefix before saved2026, never cold-start source transformation.",
+  "evidence": "Saved historical core same-membership1408/2193 transitions generates336.6944 L1 of865.1688 total; effective WEIGHT_UPDATE absdelta434.6991 is core-only of475.5551 total. Actual relative replacement descriptions weak; not causal alpha or forecast. Original weight score is daily cross-sectional, root tests finite allocation retention rather than all-sale suppression.",
+  "novelty": "Not deadband (Planner thresholds unchanged), capital_safe_trim_hold (no funding-conditioned SELL veto), X absence confirmation, buy repricing or cash bridge. Original core buffer3_fixed selection unchanged every row; not historical buffer3_drift lifecycle that changes retained selection/entry allocations. This new identity keeps the ORIGINAL buffer3_fixed membership and exposure exactly while decoupling within-membership score reweighting.",
+  "historical_selection": "Strict annual wins vs same35bps0050, then multiple; positive only improves wins or same wins and improves own baseline. No MDD sorting. 2026 excluded from rule selection, though previously exposed descriptive results disclosed.",
+  "continuation": "If a mechanism positive in at least one scenario, consider one independent sibling context/required robustness in round2 within18 budget; if none positive, preserve negatives and inspect remaining original-core/long integration evidence, do not ask GO. Max4 historically selected fixed new2026 accounts over whole task.",
+  "fixed": {
+    "capital": 1000000,
+    "cost_bps": 35,
+    "path": "OHLC",
+    "funding": "preopen",
+    "ticket_cap": 15,
+    "calendar": "original",
+    "hard_exit": "original",
+    "PIT": "original",
+    "old_source_immutable": true
+  },
+  "simulations_so_far": 0
+}

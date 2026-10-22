@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "task": "c1-autonomous-roadmap-20261021",
+  "research_rounds": 3,
+  "max_rounds": 3,
+  "historical": 11,
+  "max_historical": 18,
+  "forward": 4,
+  "max_forward": 4,
+  "stable_keys": 15,
+  "started_markers": 15,
+  "durable_numerical_payloads": 15,
+  "unique_receipts": 15,
+  "old_wallet_simulations": 0,
+  "duplicate_wallet_simulations": 0,
+  "new_data_downloads": 0,
+  "original_input_blob": "d98b030d96d41c49594080c64bb8b7e94e6ec477",
+  "producer_versions_exact": true,
+  "champion_changed": false
+}
