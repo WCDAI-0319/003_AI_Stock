@@ -1,77 +1,46 @@
-# 目前派工：C1 自主主線接續
+# Codex Job State
 
-task_id: c1-autonomous-roadmap-20261021
-status: BLOCKED
+task_id: c2-select-freshness-quality-20261022
+status: PUBLISHED_NOT_ADMITTED
 publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: true
-input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
-dispatch_base_main: 0fd6a1acd0d17593af213f184a910d50476cdc37
-decision_source_sha: 0fd6a1acd0d17593af213f184a910d50476cdc37
-roadmap_blob_sha: 107ced25afed430a4e6b0062a92a42f626213858
+native_codex_started: false
+input_blob_sha: e1872a0e9d0b68089ecba7a1b773ee63381266fb
 executor: C_AIStock_2（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-project_agent_slack_id: U0C96D2Q1PE
-research_escalation_slack_id: U0C86KG8N5R
+accepted_input_blob_sha: null
+accepted_at: null
+native_receipt_turn_id: null
+task_path: RESULTS/c2-select-freshness-quality-20261022/TASK.md
+report_path: RESULTS/c2-select-freshness-quality-20261022/REPORT.md
+completion_sha: null
+writer_status: NOT_STARTED
+writer_stopped: null
+activation: SLACK_ORIGINAL_PROJECT_AGENT
+continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
+report_channel_id: C0C866E6LJF
+report_thread_ts: 1792583514.025689
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-runtime_mapping_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
-task_path: RESULTS/c1-autonomous-roadmap-20261021/TASK.md
-report_path: RESULTS/c1-autonomous-roadmap-20261021/REPORT.md
-accepted_input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
-accepted_at: 2026-10-22T09:30:55+00:00
-native_receipt_turn_id: 01a162f1-63c2-7af2-977b-abf80fbe3bdf
-completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
-activation: SLACK_ORIGINAL_PROJECT_AGENT
-continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
-predecessor_task_id: c1-capital-utilization-20261021
-predecessor_status: BLOCKED
-predecessor_research_status: CAPITAL_CAUSES_DIAGNOSED_AND_BOUNDED_RULE_REJECTED
-predecessor_writer_stopped: true
-predecessor_completion_sha: null
-predecessor_result_source_sha: 2b352bcbb9e21c2409e79a73c02fb1b0bda2faa9
-predecessor_task_path: RESULTS/c1-capital-utilization-20261021/TASK.md
-predecessor_task_blob_sha: 61fdbd38e098469b3ef02af2e9f6675575d47af7
-predecessor_ci_record: RESULTS/c1-capital-utilization-20261021/CI_STATUS.json
-predecessor_cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39573870478
-before_input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
-before_state_blob_sha: b0b269aa844d0a0bbd346126e33bed224e3af8f9
-
-使用者明示Slack派工至真正決策點，普通負結果／下一假說由Codey與原Agent自主續作，實質分歧交既有ClawCommander；不每個科學checkpoint要求使用者GO。完整範圍與預算只見固定INPUT，不新增治理層。
-
-同TASK依使用者明示改派至C_AIStock_2，目前僅發布改派、尚未受理；本檔accepted／native欄位只描述目前C2執行者，不否認C1原真受理。C1原快照、停止核對與改派批准見同TASK歷史來源。原Agent核當前路由及同task去重後沿既有合法入口處理；真受理後才保存C2的RUNNING／accepted blob／native turn並回讀。原Slack回報位置保持；不重播或改寫舊20／26，不捏造受理／送達，不繞權威拒絕。
-
-前案已交付並停止，CI帳務待補、BLOCKED與completion_sha=null保持。本base保留舊INPUT／STATE，舊TASK／成果／CI不改；新使用者授權獨立發布，未執行或宣稱只允許COMPLETE/CANCELLED的publication-check通過。
-
-accepted_publication_commit: 34edc054456d12eaa6f1aaaaf5257047af09584c
-accepted_publication_state_blob_sha: 3f1fbb66123a34a5b0e640bcbeb42d07d6134988
-accepted_at_taipei: 2026-10-22T17:30:55+08:00
-mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
-admission_source: project-pairs:00000029 / claw_aistock; source Codex chat 01a160b8-f413-7170-a82e-729cadcca952
-report_channel_id: C0C866E6LJF
-report_thread_ts: 1792583514.025689
-
-C2本回合已真實受理；上方改派尚未受理敘事保留作發布歷史，最新結構欄位與同TASK的C2 actual admission為準。遠端是否同步以接手commit/push及回讀為準，非舊C1回執。
-
-research_status: SCIENCE_COMPLETE_AT_THREE_ROUND_VALUE_REVIEW_BOUNDARY
-research_rounds_used: 3
-historical_wallets_used: 11
-forward_wallets_used: 4
-cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39760838920
-slack_delivery: NOT_SENT_BY_NATIVE_WRITER_ORIGINAL_AGENT_PICKUP
-
-result_source_sha: 987eec0220be428e042713d70ebbb4e7d2ef2217
-stopped_at: 2026-10-22T10:09:50+00:00
-stopped_at_taipei: 2026-10-22T18:09:50+08:00
-ci_run: 39760838920
-ci_job: 119764306364
+runtime_policy_path: CENTRAL/AI_RUNTIME_LEVELS.json
+runtime_policy_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
+research_rounds_used: 0
+historical_wallets_used: 0
+forward_wallets_used: 0
+cloud_ci: NOT_STARTED
 cloud_ci_pass: false
 decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
-research_stop_reason: THREE_RESEARCH_ROUNDS_AND_FOUR_EXPOSED_FORWARD_DIAGNOSTICS_EXHAUSTED_TARGETS_UNMET
+
+## 發布，尚未受理
+
+這是使用者批准、原Agent與ClawCommander共同核收的唯一新單c2-select-freshness-quality-20261022；指定原C_AIStock_2，尚無本task的native回執。INPUT固定新SELECT財務新鮮度／PIT→目標品質→35bps單邊成本後淨價值，最多2輪／6新增歷史帳戶／0新增2026診斷。這裡的三個0只計本新task，不重算或清除任何舊task。
+
+原Agent沿既有合法入口核INPUT／STATE blob與當前Writer／去重後交原C2；本次發布沒有dispatch。由C2真受理時填本次accepted_input_blob_sha／accepted_at／native turn並建立上列TASK，單次保存並回讀RUNNING；不能搬用舊29或C1/C2其他任務的接受證據。新TASK／REPORT尚未產生，路徑不代表檔案已交付。
+
+## 前案事實原位保留
+
+前案c1-autonomous-roadmap-20261021在base a281f32068d1692b4fd5e86c71446e12efdac7c5的STATE及RESULTS/c1-autonomous-roadmap-20261021/TASK.md一致BLOCKED／writer_status=STOPPED／writer_stopped=true，stopped_at=2026-10-22T10:09:50+00:00，completion_sha=null。該TASK blob為b547c465c2e9f5c5ed38d9e972bfbb6956408462，前案STATE blob為8e38ad663ef7aa3461538809dd19e69126690a51；不修改這些歷史紀錄。
+
+前案research_status=SCIENCE_COMPLETE_AT_THREE_ROUND_VALUE_REVIEW_BOUNDARY，3輪／11歷史／4曝光2026診斷已用；result_source_sha=987eec0220be428e042713d70ebbb4e7d2ef2217，REPORT blob=6d73895fb374a25626ad04168083d5698404bd9c。前案CI run39760838920／job119764306364為BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED，沒有source CI PASS或完成SHA。新單不恢復前案、不重送29、不改其scope／帳戶／接受歷史，也不以本新單狀態替代前案終態。

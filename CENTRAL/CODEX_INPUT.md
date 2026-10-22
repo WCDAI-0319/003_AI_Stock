@@ -1,65 +1,71 @@
-# C1 自主主線接續：換檔淨價值、資金與有效曝險
+# C2 新研究包：SELECT 財務新鮮度、PIT 可得性與目標品質
 
-task_id: c1-autonomous-roadmap-20261021
+task_id: c2-select-freshness-quality-20261022
 repo: WCDAI-0319/003_AI_Stock
 target_branch: main
 status: PUBLISHED_NOT_ADMITTED
-base_sha: 0fd6a1acd0d17593af213f184a910d50476cdc37
-decision_source_sha: 0fd6a1acd0d17593af213f184a910d50476cdc37
-roadmap_blob_sha: 107ced25afed430a4e6b0062a92a42f626213858
+base_sha: a281f32068d1692b4fd5e86c71446e12efdac7c5
+decision_source_sha: a281f32068d1692b4fd5e86c71446e12efdac7c5
+roadmap_blob_sha: 4d89da13c849be8b55ab86d41f90b912c057ea60
 executor: C_AIStock_2（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 project_agent_slack_id: U0C96D2Q1PE
 research_escalation_slack_id: U0C86KG8N5R
-task_path: RESULTS/c1-autonomous-roadmap-20261021/TASK.md
-report_path: RESULTS/c1-autonomous-roadmap-20261021/REPORT.md
+task_path: RESULTS/c2-select-freshness-quality-20261022/TASK.md
+report_path: RESULTS/c2-select-freshness-quality-20261022/REPORT.md
+report_channel_id: C0C866E6LJF
+report_thread_ts: 1792583514.025689
 work_class: L3
 recommended_main_work_class: L3
-main_recommendation_reason: 既有C1框架內資料／PIT／帳務、換股與資金機制研究及有限實作，非重建架構。
+main_recommendation_reason: 既有C1框架內SELECT財務PIT可得性、目標品質及成本後淨價值的有限增量，不重建架構。
 runtime_policy_path: CENTRAL/AI_RUNTIME_LEVELS.json
 runtime_policy_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-before_input_blob_sha: b90a0d46e3799e928499366020af6e33c9a9325a
-before_state_blob_sha: b0b269aa844d0a0bbd346126e33bed224e3af8f9
+before_input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
+before_state_blob_sha: 8e38ad663ef7aa3461538809dd19e69126690a51
 
-## 使用者授權與真正決策點
+## 新單授權、承接與獨立計數
 
-使用者本輪明確要求「請走Slack派工到下一個決策點；這次不值得停，我也只能說繼續，請自主判斷或交上一層確定」。本INPUT授權沿同一C1 Roadmap使命，在本TASK內跨一般研究輪次自主接續；不是再查一個小假說就停止。採修復基準、否決無效方案、選範圍內下一機制、一般實作／測試／保存及CI待補都是執行／研究判斷，不能再要求使用者回GO。
+使用者明確要求形成新的開工單，內容承接上一單的新方向／新結論延伸，亦可結合Roadmap下一節點；並已同意實跑此新單路徑。既有ClawCommander選定本包：SELECT財務新鮮度／PIT可得性→目標品質→35bps單邊成本後淨價值。唯一新task為c2-select-freshness-quality-20261022；不是舊29的重試，不發布已作廢的其他草案，不恢復上一單研究。
 
-Codey負責實作、證據與局部選路，原Agent_AIStock負責專案研究接續。Codey無法選路時，原Agent先判斷；實質研究分歧或需跨環節優先級由既有ClawCommander在本INPUT／SPEC內裁定後交回同一Writer。不常態每步請上層ACK、不得另造總管／Writer，也不以使用者沒說繼續當停點。上層不能偽造受理、解封L6、改目標／硬假設或無限擴張；研究授權不授權熱載／重啟／timer維修。
+前案c1-autonomous-roadmap-20261021已交付並停止，STATE與同TASK均記writer_stopped=true，停止時間2026-10-22T10:09:50+00:00。成果source987eec0220be428e042713d70ebbb4e7d2ef2217、closure a281f32068d1692b4fd5e86c71446e12efdac7c5；完整REPORT blob6d73895fb374a25626ad04168083d5698404bd9c／11448 bytes，第74行的SELECT財務／目標品質方向為本包起點。前案3輪／11歷史／4曝光2026診斷、BLOCKED／completion_sha=null及CI39760838920帳務未啟動全部原位保留；不歸零、不改成COMPLETE／CI PASS，不宣稱本機publication-check已通過。
 
-僅以下事項需使用者真正決策：改SPEC目標／排序、交易／資金／公司權利或PIT硬假設；正式Champion／LIVE；付費／憑證／權限／服務重啟；不可恢復來源衝突或重大資料問題使比較無效；本批研究預算用完且上層以證據判定有必要新增具體成本／研究範圍。報已試方式、選項／代價／推薦，不只問是否繼續。若目標及必要驗證已達成，可正常交付；若在授權內已無值得驗證的假說，須先交原Agent／總管作保留／淘汰或下一路徑決策，不直接把普通負結果丟回使用者。
+本新task獨立計數：最多2個內部研究輪次，合計最多6個新增歷史策略／必要對照、消融或穩健性帳戶，0個新增2026診斷。上限不是必跑數；舊已完成科學身份只復用，不改名算作新成果，不因新task或producer hash變化重跑。上一單剩餘歷史名額不挪入本單，也不把上一單上限當跨task總額。
 
-## 前案、入口與交付回路
+## 研究問題與既有證據
 
-前案c1-capital-utilization-20261021科學checkpoint已交付、Writer停止；source2b352bcbb9e21c2409e79a73c02fb1b0bda2faa9，TASK blob61fdbd38e098469b3ef02af2e9f6675575d47af7／STATE blobb0b269aa844d0a0bbd346126e33bed224e3af8f9核實。仍BLOCKED／completion_sha=null，CI39573870478帳務未啟動，不能偽稱COMPLETE／PASS。舊INPUT／TASK／成果／CI在本base與原commit保留。依契約「已實際交付並停止」及新使用者授權發布，本機publication-check只允許COMPLETE/CANCELLED之缺口不宣稱PASS，不改guard或前案終態。
+依現行ROADMAP節點4「條件化單機制」做SELECT增量，只有單項歷史正證才進節點5「必要交互」，且仍計入本單2輪／6帳戶。先引用上一REPORT、ANNUAL_RETURNS、ROTATION_DIAGNOSIS、INPUT_DEPENDENCIES、HISTORICAL_FREEZE、KPI與保存帳戶，判斷已回答及尚未回答的問題；不先重算歷史。
 
-使用者恢復Slack正式派工。原Agent核新task／commit／兩blob、原Writer最新狀態與去重後，沿既有合法入口只交原thread一次。先前00000015唯讀維護／舊研究不是新任務，本次新GO不是重送其拒絕。若權威或工具拒絕，保存實際原因交既有ClawCommander協調；不改actor／權限／request繞過或要求使用者反覆do job。
-原Writer真接手先同步RUNNING／accepted_input_blob_sha／原生turn及同TASK並回讀。Slack已送不算native受理。入口通知將提供確切channel與本次thread_ts；原Agent將這兩個既有識別值完整帶給原Writer，在本TASK保存回報位置。若Writer宿主不能發Slack，完成事件由原Agent讀同TASK／source接球並回同thread，不能因缺發訊工具而消失，不能借身份代發或捏造送達。普通內部輪次在TASK記錄即可。
+上一單core drift與drift＋原deadband是局部候選，不是整體達標；drift＋deadband歷史159.654531倍／8勝、2019仍落後，2026曝光段+56.4101%低於同成本0050+76.2916%，歷史MDD53.33%較原F0的46.56%更深。原X161.430735倍仍是歷史最高，Champion／FREEZE不變。這些差距只是研究入口，不預設財務新鮮度就是根因；不可針對失敗年份特調、按年份切策略或建立贏家白名單。
 
-## 首輪：換股與權重更新的淨經濟價值
+先查既存財務／公告資料的available_at、版本及修訂界限，區分當時可知、事後修訂與無法識別。不可倒填vintage；無法建立PIT可得性就記UNKNOWN，保留限制並由原Agent／ClawCommander依保存證據判斷可做的目標品質工作，不虛構已驗財務門檻、不為補齊raw停掉其他範圍內可完成項目。
 
-復用前案18帳戶守恆與24帳戶引用／240測試：2026代表F0收盤cash22.89%，同盤前NAV分母現金組成為當日新賣款11.29%、未成BUY預留9.05%、未預留2.68%、價差節餘0.0715%、額外不可用約0。此為當前Preopen抽象，不是券商買力認證；不可加上原target cash當互斥第六項。
-從原核心目標換檔／權重更新出發，共享讀取修復後保存目標／訂單／成交／持倉／資金／費用，區分進出池、核心／long袖套權重變動、持續持股調整、風控退出與額外確認。查哪些更新在事前可辨識且有足夠收益支付單邊35bps／往返70bps、帶來何種現金空窗與再進場代價。不得把所有賣款當浪費、所有費用當可省，也不能用之後贏家／事後峰谷定義交易規則。目標差／機會報酬是描述，不冒稱可追回alpha；因果效果需同一完整新帳戶驗證。
+在全歷史期間以事前可知資料核對財務新鮮度／目標品質與入池、替換、持有及成交後淨價值的關係；描述標籤不是因果收益，也不是可追回alpha。有可得來源和真正新機制支持後，才在同TASK預宣告固定規則、參數、歷史比較與選優法，做有限單機制；沒有支持就保存否定／UNKNOWN結論，不強跑或擴成大網格。
 
-## 後續自主輪次：沿SELECT×CAPITAL×RISK×INTEGRATE
+不重掃anchor、X漂移、drift＋bridge已否定方案，亦不重掃既有提價、確認天數或把舊240日袖套改名。既存2026只引用已保存報告作背景；本包不新增2026診斷、策略模擬、行情拉取或規則選擇，不把已曝光期間重切成新OOS。真正未見FORWARD、LIVE或其他策略專案不在本單。
 
-依首輪結果，自行選同Roadmap可驗的核心配置／權重與入池替換、資金需求／預留／成交、持有與再進場等新機制；按當時已知市場×個股／財務新鮮度×目標／資金原因交叉，不只單點調參。普通一輪無效即保留否定結果，選有證下一條；不每輪結案等GO、不硬做無證交互、不把舊方案改名重掃。
-先查索引復用高買價H1/F1／M/I/MI、恢復H2、X確認／消融、cash_bridge、deadband、funding_veto、capital_safe_trim_hold等正負例。新假說必須說明與舊案真正差異、有來源支持，於任何新simulation前在同TASK留固定規則／參數與歷史選優法；不要求使用者審每個設計。
+## 硬邊界與來源
 
-本批最多3個內部研究輪次，全部新增歷史策略與必要穩健性帳戶合計最多18個；每輪最多3個單機制／6個歷史帳戶，必要交互／穩健性也計入18。上限不是必跑數，否定無證方案不耗計算。每輪科學checkpoint只保存成果、原Agent自主判斷接續；不得為修metadata、驗證缺檔或producer hash變化重跑同一科學身份。預算將盡時先由原Agent／總管作價值審查，能用保存證據／已計結果回答就不加算；不可私加上限，確須新增成本或範圍才提具體決策。
-歷史選定的新候選合計最多4個各一次既存2026 fresh診斷，選定與freeze在診斷前完成；無歷史正證不為湊數跑2026。2026截至10/12已曝光，不據它挑門檻／反選或稱新OOS。修復後原六歷史與2026基準精確復用，必要新版本依賴要先核來源身份，不混用舊錯誤cache。
-固定2017–2025連續本金1m、35bps單邊含總摩擦、Preopen／原OHLC／整零股與公司行動抽象、盤前一次決策／15實際票／T+2／無未成交賣款信用／不重複預留／PIT。原財務陳舊可於SELECT中核對；允許唯讀追既存來源，若需公開免費官方歷史財務／公告補證，限既有研究期間與已曝光截止、另版本manifest、核實available_at及修訂限制，不倒填vintage、不取新2026價格或延長截止。不確定當時可得性就UNKNOWN，需改PIT假設由上層評估是否保留原方法或交真正決策，其他可做項繼續。
-所有比較按SPEC歷史逐年嚴格勝0050年數優先、再複利，MDD／集中／cash／換手完整揭露；至少70倍與2026嚴格勝0050分列。只降低cash／費用不等於成功，牛熊／恢復代價與交互非線性如實報；不按年份換策略、不設贏家白名單、不強行滿倉、不改Champion。
+沿原SPEC：2017–2025連續本金NT$1m、35bps單邊總摩擦、Preopen／原OHLC與整零股／公司行動抽象、盤前一次決策、實際買賣委託含未成與拆票每日最多15票、T+2、無未成交賣款信用、不重複預留、PIT。必要OLHC穩健性另列並計入6帳戶，不以低成本或不同起訖冒充主比較。
 
-## 執行與驗證
+選優先看歷史逐年嚴格勝同成本／期間／本金／引擎0050的年數，再看複利；MDD、集中、現金、換手完整揭露，不把MDD新增為C1選優門檻。歷史至少70倍及2026嚴格勝0050的全專案目標保持，但本包0新增2026診斷，不能以本單歷史結果宣稱整體達標。
 
-原主L3／Sol High不默默升級，按既有execution-planner一次規劃並在同TASK續批；子L4/L5需具體理由、L6仍須使用者明示。共享raw／features／帳戶一位資料計算者，最多2位適任既有helper負責可獨立的程式／方法或保存產物核對，避免重讀／同檔衝突，coordinator採納統整。Jev唯一配置略過，runtime／tokens缺證UNKNOWN。
-寫入僅003新工作版本／必要工具與測試／本RESULTS／新manifest／ignored DATA/local及當前STATE／CURRENT_STATUS／RESEARCH_INDEX／Roadmap進度；原raw、002與Initial_Files遞迴唯讀，舊SOURCE_MANIFEST、帳戶／報告、凍結計算模組、Champion／FREEZE、CI紀錄不改，不重建治理／外掛或動Gateway／Workboard。
+既存來源與純外生訊號依精確身份共用，持倉依賴目標須依新帳戶重算。若確需原授權範圍內公開免費官方歷史財務／公告補證，限既有研究期間與截止、另存版本manifest、核實available_at及修訂限制，不覆寫原raw或倒填來源；無證據就UNKNOWN。不得購買資料、申請／讀取新憑證、使用付費API、取新2026價格或延長截止。改目標、PIT／資金等硬假設、Champion／LIVE、付費／權限／服務重啟或重大不可恢復來源衝突，須另交真正決策，不自行擴權。
 
-每次研究啟動先查既有case、STARTED／completed-science與fingerprint；即使VERIFIED缺失也fail closed，對命令退出碼逐次檢查，禁止錯誤後順序啟動下一策略。保存完整經濟帳本與必要trace／source producer，修manifest／cache／驗證用讀保存產物復原，不為文書重跑。合理受影響測試／來源／PIT／獨立保存成交核帳與package一次，未受影響240測試復用，不每個小步全測。
-正常non-force push與必要source綁定；雲端Actions帳務仍受阻時研究照做，CI單獨待補，不假PASS、不盲重試／付款／改workflow。原已完成科學結果不得因雲端欠驗重算。內部checkpoint不假稱整包已COMPLETE；原Writer安全交接／研究達成／真正決策時保存真實TASK／STATE及停止，原Agent接球。
+寫入僅003的新工作版本、必要工具／測試、本RESULTS、新manifest、ignored DATA/local及當前STATE／CURRENT_STATUS／RESEARCH_INDEX／Roadmap進度。原raw、002與Initial_Files遞迴唯讀；舊SOURCE_MANIFEST、帳戶、報告、凍結計算模組、Champion／FREEZE與CI紀錄不改。不得重建治理／外掛或動Gateway、Workboard、timer。
 
-使用者只收實質成果、必要選項與真正阻塞；普通下一步由Codey→原Agent→必要時ClawCommander裁定並接續。原Agent須回本次Slack thread實際task／native受理與主要決策結果，不能只回「待使用者繼續」。
+## 執行、保存與驗收
+
+原C_AIStock_2為唯一主要Writer／共享raw、features與帳戶計算者；主L3／SOL_HIGH／gpt-6.1-sol／high不默默升級，observed runtime／tokens／cost缺證UNKNOWN。沿現行execution-planner一次規劃同TASK，按既有Skills及映射合理使用最多2位適任隔離helper；同檔與共享計算不得雙寫，L4／L5需具體理由，L6仍須使用者明示。Jev唯一配置略過，不為展示讀key或呼叫API。
+
+真正受理時先讀現行入口及前案成果，記本次INPUT blob、accepted_at、C2本次native turn及新TASK，實質修改／長計算前單次同步真RUNNING並回讀。發布與Slack送達都不等於native受理；不得沿用舊29、C1或其他task回執。任務回報沿header的既有專用欄位與原Agent／ClawCommander接球，缺sender不得假稱送達。
+
+每次新計算前查穩定科學case、STARTED／completed-science／已發布receipt與fingerprint；已有payload或已完成案例只復用或按原身份復原，即使VERIFIED缺失也不重跑。STARTED而無數值payload則fail closed；依序檢查命令exit code，錯誤後不得順序啟動下一策略。暫存payload與durable manifest分離；文書、cache或producer身份修補不能變成重算策略的理由。
+
+交付須分清：(1)PIT來源／新鮮度可識別、不可識別及其界限；(2)目標品質與成本後淨價值的已知／描述／因果證據；(3)如有新帳戶，固定假說、所有正負結果、同成本基準／逐年與完整KPI、數值來源和預算使用；(4)合理受影響測試、PIT／來源核對、保存成交獨立核帳與package；(5)採納／否定／UNKNOWN及下一個具體研究選擇。未受影響且適用的既有驗證可復用，不每小步全測，不為補CI重算。
+
+普通負結果、範圍內下一機制或一般修復由Codey／原Agent自主處理，有實質分歧交既有ClawCommander，不逐步要求使用者GO。2輪或6歷史帳戶用完、已無有證據的範圍內假說，或遇真正硬邊界時，保存成果與真停止，交原Agent／總管做下一張新單的具體價值審查；本包不自行加額、不回到舊task續跑。完成此包不等於整個專案完成。
+
+沿正常non-force push及原source CI契約；既有雲端帳務未啟動獨立標BLOCKED，不假PASS、不重試舊CI、不付款或改workflow。完成／中止時STATE與同TASK如實保存狀態、成果source及停止；原Agent負責回收並向使用者交付成果與真正取捨。

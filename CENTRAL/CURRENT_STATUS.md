@@ -1,5 +1,11 @@
 # 目前狀態
 
+**新單c2-select-freshness-quality-20261022已發布，指定C_AIStock_2，尚未原生受理或開工。** 本包承接上一單成果及Roadmap節點4的SELECT財務新鮮度／PIT可得性→目標品質→35bps單邊成本後淨價值；有單項歷史正證才做節點5必要交互。新task獨立上限為2個研究輪次、6個新增歷史帳戶、0新增2026診斷；主L3／Sol High及原研究硬邊界不變。現行範圍見[INPUT](CODEX_INPUT.md)，真實受理與後續狀態見[STATE](CODEX_JOB_STATE.md)及受理時建立的[TASK](../RESULTS/c2-select-freshness-quality-20261022/TASK.md)。新單不等於舊29重試，沒有C2新native回執前不稱RUNNING。
+
+上一單已交付並停止；其3輪／11歷史／4曝光2026診斷、BLOCKED／completion_sha=null與CI帳務欠驗照留，不歸零或變造PASS。原Agent／ClawCommander沿既有分工完成正式派工、收回真回執及成果；本次只發布新控制單，未改治理規範、權限或服務。
+
+## 上一單保存成果與歷史
+
 **本批三輪科學成果已發布，C2唯一Writer已停止；整體BLOCKED／completion_sha=null。** 成果source[987eec0](https://github.com/WCDAI-0319/003_AI_Stock/commit/987eec0220be428e042713d70ebbb4e7d2ef2217)；[CI39760838920](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39760838920)帳務／額度未啟動任何步驟，未PASS、不重試。 最終停止／整體狀態見[STATE](CODEX_JOB_STATE.md)與同[TASK](../RESULTS/c1-autonomous-roadmap-20261021/TASK.md)。局部新候選risk_quota6/F0核心同成分自然漂移＋原deadband，歷史159.654531倍／8勝；2026截至10/12為+56.4101%，低於0050+76.2916%，超額−19.8815pp。歷史MDD53.33%較原F0的46.56%更深；原X161.430735倍仍是歷史最高，Champion／FREEZE不改。[REPORT](../RESULTS/c1-autonomous-roadmap-20261021/REPORT.md)／[KPI](../RESULTS/c1-autonomous-roadmap-20261021/KPI.csv)。
 
 新增11歷史策略／必要OLHC穩健性＋4個歷史先凍結的曝光2026，0舊帳戶策略重播、0新帳戶重跑、0新raw。Anchor及X漂移否決；漂移跨原三家族局部正向，deadband交互小幅改善，bridge交互不勝漂移父項。15新帳戶首次與修補後身分綁定的獨立保存成交核帳全部PASS；全測與source CI分列同TASK。
