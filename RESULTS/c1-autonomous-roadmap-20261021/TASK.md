@@ -1,18 +1,18 @@
-# C1 autonomous Roadmap / actual first admission
+# C1 autonomous Roadmap / C2 handoff pending
 
 task_id: c1-autonomous-roadmap-20261021
-status: RUNNING
-writer_status: RUNNING
-writer_stopped: false
+status: PUBLISHED_NOT_ADMITTED
+writer_status: NOT_STARTED
+writer_stopped: null
 completion_sha: null
-executor: original C_AIStock_1 / Codey; sole Writer and shared-data calculator
-codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
-native_receipt_turn_id: 01a160b9-8ec1-7992-87ff-7a36a746b5c1
-accepted_at: 2026-10-21T23:11:10.190699+00:00
-accepted_at_taipei: 2026-10-22T07:11:10.190699+08:00
-accepted_input_blob_sha: 2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0
-accepted_publication_commit: 77b65c0fdad228aca0a033035e79fb589e3ea0fe
-accepted_publication_state_blob_sha: ea186ba4fe06c3c8d447f827fe68fe048b02e421
+executor: C_AIStock_2 / Codey; sole Writer and shared-data calculator
+codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_receipt_turn_id: null
+accepted_at: null
+accepted_at_taipei: null
+accepted_input_blob_sha: null
+accepted_publication_commit: null
+accepted_publication_state_blob_sha: null
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_model: UNKNOWN
@@ -24,6 +24,18 @@ report_channel_id: C0C866E6LJF
 report_thread_ts: 1792583514.025689
 project_agent_slack_id: U0C96D2Q1PE
 research_escalation_slack_id: U0C86KG8N5R
+
+## Current writer handoff
+
+Same task, C_AIStock_1 to C_AIStock_2 only; research scope, budget and original delivery evidence are unchanged. Current header fields describe C2 pending admission, not a reversal of C1 actual admission. C2 has no accepted INPUT, acceptance time or native receipt yet.
+
+Owner approval: Slack message 1792639126.372659 (do it), responding to the handoff plan in 1792634102.128659: preserve C1 admission history, verify no relevant in-flight writer, and consistently transfer this task controls, route and notification to C2. Do not resume C1, replay or alter old request 26, or change research scope.
+
+Original C1 admission snapshot: [parent commit](https://github.com/WCDAI-0319/003_AI_Stock/commit/8376820221b9308a9209787d9fb24b5c1d6feb6f), with this TASK and CENTRAL/CODEX_JOB_STATE.md and CENTRAL/CURRENT_STATUS.md preserved byte-for-byte. Original accepted INPUT remains blob 2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0 at commit 77b65c0fdad228aca0a033035e79fb589e3ea0fe; this pending assignment revision is INPUT blob d98b030d96d41c49594080c64bb8b7e94e6ec477.
+
+Fresh writer/lock/route handoff evidence: Original01 completed turn 01a162b0-288a-7613-bac4-fad9f4d7ed86; its 2026-10-22 08:25 verification, relayed through helper thread 01a13cf7-54a7-73b0-9a44-1b02a12b601a, reported C1 and C2 both notLoaded with their last turns completed, and all three C1 source files byte-identical to the preserved snapshots (STATE 3389 bytes, CURRENT_STATUS 2723 bytes, TASK 6531 bytes; matching supplied SHA-256 values). These observations establish the reported thread states and source bytes, not a global proof about future detached side effects; no separate fresh lock/process scan was supplied in this report. Project route and native dispatch remain subsequent coordinated steps.
+
+The original admission and research-plan sections below are retained verbatim from C1. Their historical first-admission statements are not C2 admission evidence; only a real subsequent C2 receipt can establish that.
 
 ## Actual admission, no backfill
 

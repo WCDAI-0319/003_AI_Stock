@@ -1,16 +1,16 @@
 # 目前派工：C1 自主主線接續
 
 task_id: c1-autonomous-roadmap-20261021
-status: RUNNING
-publication_status: ADMITTED
-native_codex_started: true
+status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0
+input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
 dispatch_base_main: 0fd6a1acd0d17593af213f184a910d50476cdc37
 decision_source_sha: 0fd6a1acd0d17593af213f184a910d50476cdc37
 roadmap_blob_sha: 107ced25afed430a4e6b0062a92a42f626213858
-executor: 原C_AIStock_1（Codey）；唯一正式Writer／共享資料計算者
-codex_thread_id: 01a1318f-191d-71e2-aab7-52a5f0f6d9f2
+executor: C_AIStock_2（Codey）；唯一正式Writer／共享資料計算者
+codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 project_agent_slack_id: U0C96D2Q1PE
 research_escalation_slack_id: U0C86KG8N5R
 work_class: L3
@@ -23,12 +23,12 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 task_path: RESULTS/c1-autonomous-roadmap-20261021/TASK.md
 report_path: RESULTS/c1-autonomous-roadmap-20261021/REPORT.md
-accepted_input_blob_sha: 2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0
-accepted_at: 2026-10-21T23:11:10.190699+00:00
-native_receipt_turn_id: 01a160b9-8ec1-7992-87ff-7a36a746b5c1
+accepted_input_blob_sha: null
+accepted_at: null
+native_receipt_turn_id: null
 completion_sha: null
-writer_status: RUNNING
-writer_stopped: false
+writer_status: NOT_STARTED
+writer_stopped: null
 activation: SLACK_ORIGINAL_PROJECT_AGENT
 continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
 predecessor_task_id: c1-capital-utilization-20261021
@@ -46,14 +46,14 @@ before_state_blob_sha: b0b269aa844d0a0bbd346126e33bed224e3af8f9
 
 使用者明示Slack派工至真正決策點，普通負結果／下一假說由Codey與原Agent自主續作，實質分歧交既有ClawCommander；不每個科學checkpoint要求使用者GO。完整範圍與預算只見固定INPUT，不新增治理層。
 
-目前僅發布，Slack送達與原生受理分開。原Agent核對原Writer與同task去重後只交一次；受理後先保存真實RUNNING／accepted blob／native turn及TASK並回讀。本次Slack根thread識別由通知補給，須帶入原Writer TASK；Writer無Slack工具則原Agent接球回報。不捏造受理／送達，不繞權威拒絕。
+同TASK依使用者明示改派至C_AIStock_2，目前僅發布改派、尚未受理；本檔accepted／native欄位只描述目前C2執行者，不否認C1原真受理。C1原快照、停止核對與改派批准見同TASK歷史來源。原Agent核當前路由及同task去重後沿既有合法入口處理；真受理後才保存C2的RUNNING／accepted blob／native turn並回讀。原Slack回報位置保持；不重播或改寫舊20／26，不捏造受理／送達，不繞權威拒絕。
 
 前案已交付並停止，CI帳務待補、BLOCKED與completion_sha=null保持。本base保留舊INPUT／STATE，舊TASK／成果／CI不改；新使用者授權獨立發布，未執行或宣稱只允許COMPLETE/CANCELLED的publication-check通過。
 
-accepted_publication_commit: 77b65c0fdad228aca0a033035e79fb589e3ea0fe
-accepted_publication_state_blob_sha: ea186ba4fe06c3c8d447f827fe68fe048b02e421
-accepted_at_taipei: 2026-10-22T07:11:10.190699+08:00
+accepted_publication_commit: null
+accepted_publication_state_blob_sha: null
+accepted_at_taipei: null
 mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
-admission_source: PROJECT_PAIRS_EVIDENCE_SECOND_00000020
+admission_source: null
 report_channel_id: C0C866E6LJF
 report_thread_ts: 1792583514.025689

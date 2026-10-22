@@ -1,6 +1,6 @@
 # 目前狀態
 
-**c1-autonomous-roadmap-20261021已由原Writer首次真實受理，RUNNING。** 本次第二次受保護續接允許建立初始TASK；接受INPUT blob2777d6c4aec8d2e9adb2ecbbea11a53f4af243f0，實際turn01a160b9-8ec1-7992-87ff-7a36a746b5c1，接受時間2026-10-22T07:11:10.190699+08:00。原20及第一次補證的送達／拒接保留，未倒填研究啟動。STATE/TASK已回讀；原Slack thread識別已記錄，送達不等於完成。
+**c1-autonomous-roadmap-20261021同TASK改派至C_AIStock_2，目前尚未受理。** C1原真實受理歷史完整保存在交接父commit與同TASK；停止及交接核對見TASK，不以C1舊turn冒充C2啟動。目前INPUT／STATE／TASK只指定C2待接手，研究範圍與預算不變；須取得C2真實受理回執才改為RUNNING。原Slack回報thread保持，舊20／26與其他interrupted紀錄不改、不重播。
 
 使用者已授權沿Roadmap自主接續至真正決策點：普通無效方案、採否與下一個範圍內假說由Codey／原Agent選路；實質分歧交既有ClawCommander。先查核心換檔與權重更新是否支付35bps單邊／70bps來回成本，連結資金空窗、成交與目標品質；再按證據沿SELECT×CAPITAL×RISK×INTEGRATE續作。內部科學checkpoint不再逐步要求使用者GO；範圍、預算與真正停點集中於INPUT。
 
@@ -10,4 +10,4 @@
 
 修復後歷史最佳X161.430735倍／8勝；F0 cash_bridge149.656069倍、2026+54.2301%，deadband149.388461倍、+50.8493%；0050為+76.2916%，尚未同時達標。2026截至10/12已曝光，僅診斷不調參。舊缺價修復、原Champion／FREEZE／帳戶與各前案CI欠驗均保持，歷史由[索引](../RESULTS/RESEARCH_INDEX.md)導航。
 
-主L3／Sol High，observed runtime UNKNOWN；一位原Writer共享計算。正常non-force push與本機研究可繼續，GitHub CI單獨待補。目標／硬假設、正式Champion／LIVE、付費權限或重大不可恢復資料衝突等真正取捨才交使用者，無需再回泛泛「繼續」。
+主L3／Sol High，observed runtime UNKNOWN；共享計算仍限一位Writer。C2真受理前不宣稱研究已恢復；受理後正常non-force push與本機研究可繼續，GitHub CI單獨待補。目標／硬假設、正式Champion／LIVE、付費權限或重大不可恢復資料衝突等真正取捨才交使用者，無需再回泛泛「繼續」。
