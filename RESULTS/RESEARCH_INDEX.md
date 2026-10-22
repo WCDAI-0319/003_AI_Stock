@@ -3,7 +3,7 @@
 本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
-| C1自主三輪：換檔成本／核心配置 | 11新增歷史＋4歷史先凍結的曝光2026，0重跑；新F0漂移＋deadband159.654531倍／8勝、2026+56.4101%仍輸0050；15保存成交核帳PASS，3輪／4診斷已用完的真正價值審查點，原X／Champion不改；精確source CI／停止見TASK | [REPORT](c1-autonomous-roadmap-20261021/REPORT.md)、[TASK](c1-autonomous-roadmap-20261021/TASK.md)、[帳戶](c1-autonomous-roadmap-20261021/LEDGER_INDEX.json) |
+| C1自主三輪：換檔成本／核心配置 | 11新增歷史＋4歷史先凍結的曝光2026，0重跑；新F0漂移＋deadband159.654531倍／8勝、2026+56.4101%仍輸0050；15保存成交核帳PASS，3輪／4診斷已用完的真正價值審查點，原X／Champion不改；source987eec0／CI39760838920帳務未啟動；C2已停止／整體BLOCKED，見TASK | [REPORT](c1-autonomous-roadmap-20261021/REPORT.md)、[TASK](c1-autonomous-roadmap-20261021/TASK.md)、[帳戶](c1-autonomous-roadmap-20261021/LEDGER_INDEX.json) |
 | C1資金利用率／有效曝險 | checkpoint交付／Writer停止，source2b352bc，CI39573870478帳務未啟動而BLOCKED；18保存帳戶守恆／市場×品質交叉，2新歷史部分減碼hold均退步（F0142.94、X155.21倍），保留原版；240tests／2核帳／package PASS，0重跑／新2026；精確source CI與停止見TASK | [REPORT](c1-capital-utilization-20261021/REPORT.md)、[TASK](c1-capital-utilization-20261021/TASK.md)、[帳戶](c1-capital-utilization-20261021/LEDGER_INDEX.json) |
 |---|---|---|
 | C1修復後基準／有界三機制改善 | checkpoint已交付／Writer停止，source8e1b86d；CI39549299404帳務未啟動而BLOCKED／completion null；233tests／14獨立新帳戶核帳／package PASS，另2次意外重跑已揭露並修防護；7修復歷史＋0050forward引用，6來源更新fresh＋5歷史單項＋1交互＋2先選2026；歷史最佳X161.43倍／8勝，新F0最高149.66倍、2026+54.23%仍輸0050；CI與停止狀態見TASK | [REPORT](c1-repaired-baseline-research-20261021/REPORT.md)、[TASK](c1-repaired-baseline-research-20261021/TASK.md)、[帳戶](c1-repaired-baseline-research-20261021/LEDGER_INDEX.json) |

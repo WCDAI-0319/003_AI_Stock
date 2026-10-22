@@ -1,12 +1,12 @@
 # 目前狀態
 
-**本批固定三輪科學研究已完成，C2正保存成果與核精確source CI。** 最終停止／整體狀態見[STATE](CODEX_JOB_STATE.md)與同[TASK](../RESULTS/c1-autonomous-roadmap-20261021/TASK.md)。局部新候選risk_quota6/F0核心同成分自然漂移＋原deadband，歷史159.654531倍／8勝；2026截至10/12為+56.4101%，低於0050+76.2916%，超額−19.8815pp。歷史MDD53.33%較原F0的46.56%更深；原X161.430735倍仍是歷史最高，Champion／FREEZE不改。[REPORT](../RESULTS/c1-autonomous-roadmap-20261021/REPORT.md)／[KPI](../RESULTS/c1-autonomous-roadmap-20261021/KPI.csv)。
+**本批三輪科學成果已發布，C2唯一Writer已停止；整體BLOCKED／completion_sha=null。** 成果source[987eec0](https://github.com/WCDAI-0319/003_AI_Stock/commit/987eec0220be428e042713d70ebbb4e7d2ef2217)；[CI39760838920](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39760838920)帳務／額度未啟動任何步驟，未PASS、不重試。 最終停止／整體狀態見[STATE](CODEX_JOB_STATE.md)與同[TASK](../RESULTS/c1-autonomous-roadmap-20261021/TASK.md)。局部新候選risk_quota6/F0核心同成分自然漂移＋原deadband，歷史159.654531倍／8勝；2026截至10/12為+56.4101%，低於0050+76.2916%，超額−19.8815pp。歷史MDD53.33%較原F0的46.56%更深；原X161.430735倍仍是歷史最高，Champion／FREEZE不改。[REPORT](../RESULTS/c1-autonomous-roadmap-20261021/REPORT.md)／[KPI](../RESULTS/c1-autonomous-roadmap-20261021/KPI.csv)。
 
 新增11歷史策略／必要OLHC穩健性＋4個歷史先凍結的曝光2026，0舊帳戶策略重播、0新帳戶重跑、0新raw。Anchor及X漂移否決；漂移跨原三家族局部正向，deadband交互小幅改善，bridge交互不勝漂移父項。15新帳戶首次與修補後身分綁定的獨立保存成交核帳全部PASS；全測與source CI分列同TASK。
 
 已到固定3/3輪與4/4診斷上限的真正價值審查點，11/18歷史額度不是第四輪授權。建議原Agent_AIStock／既有ClawCommander先保留局部候選，依原2019缺口與財務PIT／目標品質證據決定是否值得具體追加輪次／帳戶；能用保存成果回答就不加算，不只要求使用者「繼續」。原INPUT固定不改；本Writer沒有Slack sender，原channel C0C866E6LJF／thread1792583514.025689由原Agent接球，未假稱Slack送達。以下保留受理與前案脈絡，最新結果以上段及同TASK為準。
 
-**c1-autonomous-roadmap-20261021已由C_AIStock_2於本回合真實受理，RUNNING。** C1原真實受理歷史完整保存在交接父commit與同TASK；停止及交接核對見TASK，不以C1舊turn冒充C2啟動。INPUT固定不改；STATE／同TASK記本次00000029、原生turn及接受時間，研究範圍與預算不變。原Slack回報thread保持，舊20／26與其他interrupted紀錄不改、不重播。
+**受理歷史：c1-autonomous-roadmap-20261021由C_AIStock_2於本回合受理，當時為RUNNING。** C1原真實受理歷史完整保存在交接父commit與同TASK；停止及交接核對見TASK，不以C1舊turn冒充C2啟動。INPUT固定不改；STATE／同TASK記本次00000029、原生turn及接受時間，研究範圍與預算不變。原Slack回報thread保持，舊20／26與其他interrupted紀錄不改、不重播。
 
 使用者已授權沿Roadmap自主接續至真正決策點：普通無效方案、採否與下一個範圍內假說由Codey／原Agent選路；實質分歧交既有ClawCommander。先查核心換檔與權重更新是否支付35bps單邊／70bps來回成本，連結資金空窗、成交與目標品質；再按證據沿SELECT×CAPITAL×RISK×INTEGRATE續作。內部科學checkpoint不再逐步要求使用者GO；範圍、預算與真正停點集中於INPUT。
 

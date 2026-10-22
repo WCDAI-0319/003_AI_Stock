@@ -1,5 +1,51 @@
 {
-  "status": "PENDING_EXACT_SOURCE_PUSH",
-  "source_sha": null,
-  "no_previous_ci_rerun": true
+  "source_sha": "987eec0220be428e042713d70ebbb4e7d2ef2217",
+  "observed_at": "2026-10-22T10:08:41.845516+00:00",
+  "method": "Single read-only exact-SHA Actions observation; no dispatch or rerun; in-memory existing Git credential only",
+  "runs": [
+    {
+      "id": 39760838920,
+      "head_sha": "987eec0220be428e042713d70ebbb4e7d2ef2217",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39760838920",
+      "name": "Package and synthetic tests",
+      "jobs": [
+        {
+          "id": 119764306364,
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [],
+          "annotations": [
+            {
+              "path": ".github",
+              "blob_href": "https://github.com/WCDAI-0319/003_AI_Stock/blob/987eec0220be428e042713d70ebbb4e7d2ef2217/.github",
+              "start_line": 1,
+              "start_column": null,
+              "end_line": 1,
+              "end_column": null,
+              "annotation_level": "failure",
+              "title": "",
+              "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
+              "raw_details": ""
+            },
+            {
+              "path": ".github",
+              "blob_href": "https://github.com/WCDAI-0319/003_AI_Stock/blob/987eec0220be428e042713d70ebbb4e7d2ef2217/.github",
+              "start_line": 1,
+              "start_column": null,
+              "end_line": 1,
+              "end_column": null,
+              "annotation_level": "notice",
+              "title": "",
+              "message": "\"The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748\"",
+              "raw_details": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED",
+  "previous_task_ci_not_retried": true
 }

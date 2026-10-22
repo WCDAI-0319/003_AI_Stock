@@ -1,7 +1,7 @@
 # 目前派工：C1 自主主線接續
 
 task_id: c1-autonomous-roadmap-20261021
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
@@ -27,8 +27,8 @@ accepted_input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
 accepted_at: 2026-10-22T09:30:55+00:00
 native_receipt_turn_id: 01a162f1-63c2-7af2-977b-abf80fbe3bdf
 completion_sha: null
-writer_status: ACTIVE
-writer_stopped: false
+writer_status: STOPPED
+writer_stopped: true
 activation: SLACK_ORIGINAL_PROJECT_AGENT
 continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
 predecessor_task_id: c1-capital-utilization-20261021
@@ -64,5 +64,14 @@ research_status: SCIENCE_COMPLETE_AT_THREE_ROUND_VALUE_REVIEW_BOUNDARY
 research_rounds_used: 3
 historical_wallets_used: 11
 forward_wallets_used: 4
-cloud_ci: PENDING_EXACT_SOURCE_PUSH
+cloud_ci: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED_39760838920
 slack_delivery: NOT_SENT_BY_NATIVE_WRITER_ORIGINAL_AGENT_PICKUP
+
+result_source_sha: 987eec0220be428e042713d70ebbb4e7d2ef2217
+stopped_at: 2026-10-22T10:09:50+00:00
+stopped_at_taipei: 2026-10-22T18:09:50+08:00
+ci_run: 39760838920
+ci_job: 119764306364
+cloud_ci_pass: false
+decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
+research_stop_reason: THREE_RESEARCH_ROUNDS_AND_FOUR_EXPOSED_FORWARD_DIAGNOSTICS_EXHAUSTED_TARGETS_UNMET
