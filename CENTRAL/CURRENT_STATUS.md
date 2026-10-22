@@ -1,6 +1,6 @@
 # 目前狀態
 
-**新單c2-select-freshness-quality-20261022已發布，指定C_AIStock_2，尚未原生受理或開工。** 本包承接上一單成果及Roadmap節點4的SELECT財務新鮮度／PIT可得性→目標品質→35bps單邊成本後淨價值；有單項歷史正證才做節點5必要交互。新task獨立上限為2個研究輪次、6個新增歷史帳戶、0新增2026診斷；主L3／Sol High及原研究硬邊界不變。現行範圍見[INPUT](CODEX_INPUT.md)，真實受理與後續狀態見[STATE](CODEX_JOB_STATE.md)及受理時建立的[TASK](../RESULTS/c2-select-freshness-quality-20261022/TASK.md)。新單不等於舊29重試，沒有C2新native回執前不稱RUNNING。
+**新單c2-select-freshness-quality-20261022已由原C_AIStock_2於本次00000037真實受理，RUNNING。** 本包承接上一單成果及Roadmap節點4的SELECT財務新鮮度／PIT可得性→目標品質→35bps單邊成本後淨價值；有單項歷史正證才做節點5必要交互。新task獨立上限為2個研究輪次、6個新增歷史帳戶、0新增2026診斷；主L3／Sol High及原研究硬邊界不變。現行範圍見[INPUT](CODEX_INPUT.md)，真實受理與後續狀態見[STATE](CODEX_JOB_STATE.md)及受理時建立的[TASK](../RESULTS/c2-select-freshness-quality-20261022/TASK.md)。本次native turn／接受blob與時間見STATE／同TASK；不沿用舊29或前兩次UNKNOWN回執。
 
 上一單已交付並停止；其3輪／11歷史／4曝光2026診斷、BLOCKED／completion_sha=null與CI帳務欠驗照留，不歸零或變造PASS。原Agent／ClawCommander沿既有分工完成正式派工、收回真回執及成果；本次只發布新控制單，未改治理規範、權限或服務。
 

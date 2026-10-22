@@ -1,21 +1,21 @@
 # Codex Job State
 
 task_id: c2-select-freshness-quality-20261022
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: e1872a0e9d0b68089ecba7a1b773ee63381266fb
 executor: C_AIStock_2（Codey）；唯一正式Writer／共享資料計算者
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: e1872a0e9d0b68089ecba7a1b773ee63381266fb
+accepted_at: 2026-10-22T16:17:13+00:00
+native_receipt_turn_id: 01a16465-6be4-79a3-8e2e-4805609b727e
 task_path: RESULTS/c2-select-freshness-quality-20261022/TASK.md
 report_path: RESULTS/c2-select-freshness-quality-20261022/REPORT.md
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: ACTIVE
+writer_stopped: false
 activation: SLACK_ORIGINAL_PROJECT_AGENT
 continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
 report_channel_id: C0C866E6LJF
@@ -45,3 +45,12 @@ decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
 前案c1-autonomous-roadmap-20261021在base a281f32068d1692b4fd5e86c71446e12efdac7c5的STATE及RESULTS/c1-autonomous-roadmap-20261021/TASK.md一致BLOCKED／writer_status=STOPPED／writer_stopped=true，stopped_at=2026-10-22T10:09:50+00:00，completion_sha=null。該TASK blob為b547c465c2e9f5c5ed38d9e972bfbb6956408462，前案STATE blob為8e38ad663ef7aa3461538809dd19e69126690a51；不修改這些歷史紀錄。
 
 前案research_status=SCIENCE_COMPLETE_AT_THREE_ROUND_VALUE_REVIEW_BOUNDARY，3輪／11歷史／4曝光2026診斷已用；result_source_sha=987eec0220be428e042713d70ebbb4e7d2ef2217，REPORT blob=6d73895fb374a25626ad04168083d5698404bd9c。前案CI run39760838920／job119764306364為BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED，沒有source CI PASS或完成SHA。新單不恢復前案、不重送29、不改其scope／帳戶／接受歷史，也不以本新單狀態替代前案終態。
+
+accepted_publication_commit: 7ab87110ef51c8bdd450589212c5aafa2cc0a53c
+accepted_publication_state_blob_sha: 867eaa192a699ab2853f39717a643d7f33981155
+accepted_at_taipei: 2026-10-23T00:17:13+08:00
+admission_source: project-pairs:00000037 / claw_aistock via source chat01a160b8-f413-7170-a82e-729cadcca952
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+
+Current real C2 admission above supersedes pending publication narrative below the header; prior UNKNOWN transport receipts are not rewritten.
