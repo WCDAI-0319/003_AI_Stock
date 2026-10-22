@@ -1,9 +1,9 @@
 # 目前派工：C1 自主主線接續
 
 task_id: c1-autonomous-roadmap-20261021
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
 dispatch_base_main: 0fd6a1acd0d17593af213f184a910d50476cdc37
@@ -23,12 +23,12 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 task_path: RESULTS/c1-autonomous-roadmap-20261021/TASK.md
 report_path: RESULTS/c1-autonomous-roadmap-20261021/REPORT.md
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
+accepted_at: 2026-10-22T09:30:55+00:00
+native_receipt_turn_id: 01a162f1-63c2-7af2-977b-abf80fbe3bdf
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: ACTIVE
+writer_stopped: false
 activation: SLACK_ORIGINAL_PROJECT_AGENT
 continuation_policy: INTERNAL_SCIENTIFIC_CHECKPOINTS_AUTONOMOUS_PROJECT_AGENT_UPPER_REVIEW
 predecessor_task_id: c1-capital-utilization-20261021
@@ -50,10 +50,12 @@ before_state_blob_sha: b0b269aa844d0a0bbd346126e33bed224e3af8f9
 
 前案已交付並停止，CI帳務待補、BLOCKED與completion_sha=null保持。本base保留舊INPUT／STATE，舊TASK／成果／CI不改；新使用者授權獨立發布，未執行或宣稱只允許COMPLETE/CANCELLED的publication-check通過。
 
-accepted_publication_commit: null
-accepted_publication_state_blob_sha: null
-accepted_at_taipei: null
+accepted_publication_commit: 34edc054456d12eaa6f1aaaaf5257047af09584c
+accepted_publication_state_blob_sha: 3f1fbb66123a34a5b0e640bcbeb42d07d6134988
+accepted_at_taipei: 2026-10-22T17:30:55+08:00
 mapping_digest: eac030bbc08dab928665c5dfc3d4a7e3d53d31fc3dc9adb07db993ecb60ccc82
-admission_source: null
+admission_source: project-pairs:00000029 / claw_aistock; source Codex chat 01a160b8-f413-7170-a82e-729cadcca952
 report_channel_id: C0C866E6LJF
 report_thread_ts: 1792583514.025689
+
+C2本回合已真實受理；上方改派尚未受理敘事保留作發布歷史，最新結構欄位與同TASK的C2 actual admission為準。遠端是否同步以接手commit/push及回讀為準，非舊C1回執。

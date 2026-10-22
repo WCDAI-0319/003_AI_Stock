@@ -1,18 +1,18 @@
 # C1 autonomous Roadmap / C2 handoff pending
 
 task_id: c1-autonomous-roadmap-20261021
-status: PUBLISHED_NOT_ADMITTED
-writer_status: NOT_STARTED
-writer_stopped: null
+status: RUNNING
+writer_status: ACTIVE
+writer_stopped: false
 completion_sha: null
 executor: C_AIStock_2 / Codey; sole Writer and shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-native_receipt_turn_id: null
-accepted_at: null
-accepted_at_taipei: null
-accepted_input_blob_sha: null
-accepted_publication_commit: null
-accepted_publication_state_blob_sha: null
+native_receipt_turn_id: 01a162f1-63c2-7af2-977b-abf80fbe3bdf
+accepted_at: 2026-10-22T09:30:55+00:00
+accepted_at_taipei: 2026-10-22T17:30:55+08:00
+accepted_input_blob_sha: d98b030d96d41c49594080c64bb8b7e94e6ec477
+accepted_publication_commit: 34edc054456d12eaa6f1aaaaf5257047af09584c
+accepted_publication_state_blob_sha: 3f1fbb66123a34a5b0e640bcbeb42d07d6134988
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_model: UNKNOWN
@@ -66,3 +66,11 @@ All dependent shared-data work stays single-line with root; cached contexts reus
 Stable scientific case key checked BEFORE metadata/source fingerprint work. Completed accounts verify/reuse even if VERIFIED missing; STARTED without saved numerical payload fails closed. Numerical recovery outside durable manifest; dependent command exit codes checked before next strategy process. Report/code hygiene fixes never reopen an old case.
 
 No new research simulation or hypothesis declared yet. First work is saved target-rotation net-value diagnosis. Ordinary internal scientific checkpoints remainRUNNING and continue under this sameTASK; goal attained, unavoidable source/hard-assumption boundary, or exhausted budget requiring concrete added scope is the real decision point. Slack sender unavailable in nativeWriter is not a research blocker: original Agent owns same-thread pickup from thisTASK/source; no delivery claim without actual sender receipt.
+
+## C2 actual admission / request 00000029
+
+Accepted now 2026-10-22T09:30:55+00:00 (2026-10-22T17:30:55+08:00), current native turn 01a162f1-63c2-7af2-977b-abf80fbe3bdf, observed inProgress through read_thread on this same chat. Source is the current project-pairs:00000029 delivery from claw_aistock via chat 01a160b8-f413-7170-a82e-729cadcca952; source identity is host-supplied, not independent Slack authentication. Fixed GitHub publication 34edc054456d12eaa6f1aaaaf5257047af09584c, INPUT blob d98b030d96d41c49594080c64bb8b7e94e6ec477, STATE blob 3f1fbb66123a34a5b0e640bcbeb42d07d6134988, STATE SHA256 eb7940a4f4c9063b0ed8c3f641097f3421be24e4b9b25e8ce7eecf48f629464f verified. Existing requested L3 / gpt-6.1-sol / high is retained; effective runtime and tokens remain UNKNOWN. No historical receipt is reused as C2 start.
+
+Original cwd retained. Initial HEAD77b65c0 had exactly the four handoff files as changes; all four matched publication34edc054 byte identities, including previously untracked TASK e7399ff8466378208d06753ca2b197177643eb95. Verified ancestor and full staged tree equality before advancing the local branch with soft reset, preserving worktree bytes; clean thereafter. GitHub fetch and ls-remote confirmed publication at origin/main. GitHub plugin fetch_file unavailable; existing Git transport used, no new credentials. C1 stopped evidence remains the preserved handoff section above; no C1 resume or parallel data calculator launched.
+
+This is actual local admission, with remote acceptance contingent on the early non-force push and readback. Prior C1 Actual admission and Current writer handoff sections are historical; the structured header and this section describe current C2. Frozen INPUT remains unchanged. First read-only stage will reuse repaired ledgers/targets and quantify rotation/weight costs and holding outcomes; no new simulation declared or run yet, budgets 0/18 historical, 0/4 saved2026 diagnostics. No new lock, ACK, preflight, task or governance process. Report route remains channel C0C866E6LJF / thread1792583514.025689; no Slack sender tool available here, so no Slack delivery claimed; original Agent owns pickup.
