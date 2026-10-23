@@ -1,9 +1,9 @@
 # Codex Job State
 
 task_id: c2-saved-evidence-review-20261024
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 input_path: CENTRAL/CODEX_INPUT.md
@@ -11,14 +11,14 @@ input_blob_sha: 2f9836db1375c450582d885736b55a844d550fed
 executor: C_AIStock_2 / Codey
 codex_session: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 2f9836db1375c450582d885736b55a844d550fed
+accepted_at: 2026-10-23T18:50:27.687544+00:00
+native_receipt_turn_id: 01a16a18-558f-7063-bf2e-fe0daa5e70af
 task_path: RESULTS/c2-saved-evidence-review-20261024/TASK.md
 report_path: RESULTS/c2-saved-evidence-review-20261024/REPORT.md
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: ACTIVE
+writer_stopped: false
 research_source_commit: 332ebe985b527800a156263fb1e5b274c1b7d183
 validation_source_commit: e025d387fb6be7a3dbb849b3f4a3e3d99a609d57
 validation_closure_commit: d52d779dc7b86ebfbcd68a237a5b3424d6399768
@@ -62,3 +62,11 @@ decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
 前單STATE記 local_tests PASS_266_TESTS_EXIT_0、local_package PASS_EXIT_0；這是已讀STATE記載，發布者未核讀完整測試／package回執，也未重驗。審查Writer需把保存記載與實際合法核讀情形分開，不能將摘要直接升格完整驗收。
 
 研究來源332ebe985b527800a156263fb1e5b274c1b7d183保存2研究輪／6歷史帳戶／0新增2026及既有否定結果。該研究整體BLOCKED／completion_sha null，source d10f119e2531d7e3978c5a3861049db969010396 的CI39946714777／job120391040818因帳務未啟動、0steps、未PASS；本地驗證完成沒有改成雲端CI通過。本單不重寫這些數值、歷史、PIT界限或欠項。
+
+## 真實受理
+
+accepted_publication_commit: 112ff15c04318f9cc20272a568bc3d10d68c3a9e
+accepted_state_sha256: 6da16494ad77fae83eca804e25168b43fce6e78902f80a2e641120b193f20cbc
+admission_source: project-pairs:00000047 / source chat01a1681e-8a62-7771-b04a-9fd48d2401c2
+
+本次新native turn已由read_thread觀察inProgress；不是46／37回執。原工作目錄乾淨、同TASK不存在，固定GitHub INPUT／STATE身分吻合，遠端main為112ff15。僅兩控制文件fast-forward；原Writer未變，無其他本單受理證據，故單次受理。上方發布未受理敘事保留為歷史，以目前結構化欄位為準。
