@@ -2,8 +2,8 @@
 
 task_id: c2-select-freshness-quality-20261022
 status: BLOCKED
-writer_status: ACTIVE
-writer_stopped: false
+writer_status: STOPPED
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; sole Writer and shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -69,3 +69,19 @@ Unique historical drift_deadband_F0 / knownweakBUYveto: 166.658124576x; id1c1536
 ## 限定收尾核對（原研究回合已停止）
 
 本次project-pairs:00000037限定收尾，source chat01a1681e-8a62-7771-b04a-9fd48d2401c2。沿用本TASK、原唯一Writer與固定INPUT；未重跑研究／核帳／測試，不新增回合、帳戶或2026範圍。保存ROUND1_RESULTS有2帳戶、ROUND2_RESULTS有4帳戶，合計2輪／6歷史／0新2026；ACCOUNTING_VALIDATION六份PASS所列120個檔案雜湊及manifest綁定相符。停止原因為2輪／6帳戶硬上限。REPORT及CLOSURE_EVIDENCE已整理。本單全套tests／package、正式helper完成整合回執未保存，UNKNOWN；正式任務BLOCKED／completion_sha=null。source CI及最終Writer停止欄位於提交後記實，不以原生回合結束當完成。前段發布未受理、零計數及早期計畫為歷史敘事，現況以結構化欄位與本段為準。
+
+## 正式停止與來源發布
+
+result_source_sha: d10f119e2531d7e3978c5a3861049db969010396
+research_status: SAVED_RESULTS_AT_TWO_ROUND_SIX_ACCOUNT_BOUNDARY
+research_stop_reason: FIXED_TWO_ROUND_SIX_HISTORICAL_ACCOUNT_CAP
+stopped_at: 2026-10-23T11:32:42.982922+00:00
+stopped_at_taipei: 2026-10-23T19:32:42.982922+08:00
+cloud_ci_source_sha: d10f119e2531d7e3978c5a3861049db969010396
+cloud_ci_run_id: 39946714777
+cloud_ci_job_id: 120391040818
+cloud_ci_status: BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED
+cloud_ci_pass: false
+closure_status: LIMITED_DOCUMENT_CLOSURE_PUBLISHED_WITH_GAPS
+
+成果source已正常non-force push並回讀遠端head一致。本單CI39946714777／job120391040818因帳務／額度未啟動任何步驟，0steps，不能稱PASS；只觀察一次，未dispatch或重試。正式任務BLOCKED／completion_sha=null；本單完整tests／package保存回執欠缺也未解除。限定收尾已結束，原Writer停止，不留下研究續跑。原Agent沿原串回ClawCommander；此處未代發Slack、未證明上層收件。最後純敘事closure可skip CI，引用此source CI，不冒稱closure自身PASS。

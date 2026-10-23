@@ -17,5 +17,9 @@
   "full_test_suite": "UNKNOWN_NO_SAVED_FULL_SUITE_RECEIPT",
   "package_check": "UNKNOWN_NO_SAVED_CURRENT_RECEIPT",
   "helper_formal_integration": "UNKNOWN_NO_SAVED_BOUND_COMPLETION_RECEIPT",
-  "ci": "NOT_YET_OBSERVED_FOR_NEW_SOURCE"
+  "ci": "BLOCKED_ACCOUNT_BILLING_JOB_NOT_STARTED",
+  "result_source_sha": "d10f119e2531d7e3978c5a3861049db969010396",
+  "ci_run_id": 39946714777,
+  "writer_stopped": true,
+  "stopped_at": "2026-10-23T11:32:42.982922+00:00"
 }

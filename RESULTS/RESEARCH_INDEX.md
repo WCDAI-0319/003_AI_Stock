@@ -3,7 +3,7 @@
 本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
-| C2 SELECT freshness／價格品質 | 2輪／6新增歷史／0新2026；主規則166.306636倍、8/9；六保存核帳PASS雜湊吻合；PIT proxy版本UNKNOWN，tests／package欠驗、source CI另列，整體BLOCKED | [REPORT](c2-select-freshness-quality-20261022/REPORT.md)、[TASK](c2-select-freshness-quality-20261022/TASK.md)、[帳戶](c2-select-freshness-quality-20261022/LEDGER_INDEX.json) |
+| C2 SELECT freshness／價格品質 | 2輪／6新增歷史／0新2026；主規則166.306636倍、8/9；六保存核帳PASS雜湊吻合；PIT proxy版本UNKNOWN，tests／package欠驗；sourced10f119已push、CI39946714777帳務0steps未PASS，Writer停止／整體BLOCKED | [REPORT](c2-select-freshness-quality-20261022/REPORT.md)、[TASK](c2-select-freshness-quality-20261022/TASK.md)、[帳戶](c2-select-freshness-quality-20261022/LEDGER_INDEX.json) |
 | C1自主三輪：換檔成本／核心配置 | 11新增歷史＋4歷史先凍結的曝光2026，0重跑；新F0漂移＋deadband159.654531倍／8勝、2026+56.4101%仍輸0050；15保存成交核帳PASS，3輪／4診斷已用完的真正價值審查點，原X／Champion不改；source987eec0／CI39760838920帳務未啟動；C2已停止／整體BLOCKED，見TASK | [REPORT](c1-autonomous-roadmap-20261021/REPORT.md)、[TASK](c1-autonomous-roadmap-20261021/TASK.md)、[帳戶](c1-autonomous-roadmap-20261021/LEDGER_INDEX.json) |
 | C1資金利用率／有效曝險 | checkpoint交付／Writer停止，source2b352bc，CI39573870478帳務未啟動而BLOCKED；18保存帳戶守恆／市場×品質交叉，2新歷史部分減碼hold均退步（F0142.94、X155.21倍），保留原版；240tests／2核帳／package PASS，0重跑／新2026；精確source CI與停止見TASK | [REPORT](c1-capital-utilization-20261021/REPORT.md)、[TASK](c1-capital-utilization-20261021/TASK.md)、[帳戶](c1-capital-utilization-20261021/LEDGER_INDEX.json) |
 |---|---|---|
