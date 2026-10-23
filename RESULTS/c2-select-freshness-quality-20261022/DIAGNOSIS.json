@@ -1,0 +1,74 @@
+{
+  "task": "c2-select-freshness-quality-20261022",
+  "status": "PASS_DESCRIPTIVE_ONLY",
+  "outputs": {
+    "SOURCE_AUDIT.json": "728d29619e2106a9dfd87cb984a62d07f6eb7f7bc3678e300dd18caa1eb1dccf",
+    "quality_orders.csv.gz": "61d8705ad0084a7e881b19c219daffa6b8444f01046bdcb75a98e9b6a16846cf",
+    "quality_cross.csv": "0c19abdf7634b78f4c94c0addec60500d3274e2eb2a6d78f0d413bf8b7a9f711",
+    "native_target_financial_coverage.csv.gz": "324385cca64787627ad9c38252e5f0b63109288009493ca3c5419163de1bc790"
+  },
+  "project_sources": {
+    "DATA/local/c1-capital-utilization-20261021/historical_context.npz": "87a6baab593d7f191e7a8990648d75fd302c642894bd599750029cbe32a45add",
+    "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/receipt.json": "5c6046b29bb4d639bc3578ffb12bb079c93ab8ae275ce9b2d813782ca591eb6e",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/daily_account.csv": "2f5c89673821807ebac7daca35ef5c754886d1db8f7b39d4646c37ea239056df",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/orders.csv.gz": "67232992ce932f0d5644f1ae83a0a6ba9a0dcad8e2956c5bfb043d3d45a7c47d",
+    "RESULTS/c1-data-integrity-repair-20261021/ledgers/768408c9978b070a914edb3b/fills.csv.gz": "5689caee3510dc6fbf638983d81529cac3a5ce2d93463108ad26b69fdb9b3b8d",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/065b559af1a34c36f5b1fb17/receipt.json": "de712d9b9cb98c23326fe7e1e2a719d374e526b0b974caa658e7cca53d5977df",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/065b559af1a34c36f5b1fb17/daily_account.csv": "28f8f06c6ac8269fedd87c18d94eaa12284f3855b83b907ab8f45c9c774096a2",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/065b559af1a34c36f5b1fb17/orders.csv.gz": "9333508f476370aa424b8a85d608b83cfbfd819453bf33ac72f78756d3dfa732",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/065b559af1a34c36f5b1fb17/fills.csv.gz": "9504ee9ed12e77dc9742774951c3bf67acc1dc6bfdb9d0d659b2ca6737b39e41",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/5e605028fedda8858d743c5e/receipt.json": "85f5b99d8f6dfd12b773ab7e2ae9efa808be3734c15f08e032113820817e13c3",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/5e605028fedda8858d743c5e/daily_account.csv": "3f39a60f1961b59bf9ddf68ed9890a63df796a9d97bb904594e45d0819a495c6",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/5e605028fedda8858d743c5e/orders.csv.gz": "35d31c1879f0ff91c25276f8e596cd201d162454c92ac55d24b0ba4f0561f17b",
+    "RESULTS/c1-autonomous-roadmap-20261021/ledgers/5e605028fedda8858d743c5e/fills.csv.gz": "6db48e36158607e9940427a66f0d602635c1cccf447954edd5921237ca673b5e",
+    "CODE/select_freshness_20261023.py": "4a8c6f36d91101ae8f8674e9baf500357e2a61c73c26d53ed68d5cc37168de26",
+    "tools/select_freshness_diagnosis_20261023.py": "cfb0190face991b16812758887589142fe37c2e34e54f3c8325a40620d733886"
+  },
+  "external_financial_source": {
+    "cache_sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a",
+    "source_sha256": "12f0e1de4839b9a0ed20f722a4a17f57a1cc7f9f80e8020ac47b4172a86aac82",
+    "manifest_sha256": "a0f85837a7dabbfeec3b652a78ee1eef1ef3356cc9005575d00d8bfb02d1ec6f"
+  },
+  "checks": [
+    {
+      "id": "768408c9978b070a914edb3b",
+      "orders": 16489,
+      "fills": 11542,
+      "fees": 67010991.01917501,
+      "source_fees": 67010991.01917499,
+      "status": "PASS_EXACT_SAVED_MERGE"
+    },
+    {
+      "id": "065b559af1a34c36f5b1fb17",
+      "orders": 12572,
+      "fills": 8704,
+      "fees": 53666161.034885004,
+      "source_fees": 53666161.034885004,
+      "status": "PASS_EXACT_SAVED_MERGE"
+    },
+    {
+      "id": "5e605028fedda8858d743c5e",
+      "orders": 11290,
+      "fills": 7930,
+      "fees": 53319644.457905,
+      "source_fees": 53319644.457904994,
+      "status": "PASS_EXACT_SAVED_MERGE"
+    }
+  ],
+  "historical_accounts_reused": 3,
+  "old_strategy_replays": 0,
+  "new_strategy_simulations": 0,
+  "new2026_reads": 0,
+  "new_downloads": 0,
+  "timing": "Financial source rows at t-1; returns from t-1 to t+h-1. Completed current bar never enters a rule. Posthoc outcomes are descriptive only.",
+  "limits": [
+    "Modeled monthly clock is not original announcement or vintage certification",
+    "Financial missing values remain distinct from known negative/other",
+    "Reference excess less70bps is not achievable account alpha or independently additive PnL",
+    "Repeated accounts/stocks/horizons overlap, no independent significance claim",
+    "Late/unknown endpoints omitted with known counts",
+    "STRONG/WEAK codes are original price-state labels, not financial quality certification",
+    "Only historical arrays/account files were opened; no new2026 diagnosis or strategy simulation"
+  ]
+}

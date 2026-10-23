@@ -1,0 +1,11 @@
+{
+  "status": "PASS_SAVED_AUCTION_FILLS",
+  "id": "f0456eb562b3aedcd364d7d2",
+  "fills": 5,
+  "event_times": [
+    0.0,
+    4.0
+  ],
+  "case_path": "OHLC/OLHC same fixed auction prices",
+  "new_benchmark_simulations": 0
+}

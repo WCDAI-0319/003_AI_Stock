@@ -1,0 +1,16 @@
+{
+  "task": "c2-select-freshness-quality-20261022",
+  "period": "2017-01-03/2025-12-31",
+  "source": "Original corrected historical inputs only; financial first-vintage remainsUNKNOWN",
+  "assets": {
+    "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+    "DATA/local/c1-data-integrity-repair-20261021/guard_features.npz": "2201a76a4d3f81b0e0869b61dfd2cee431e0c168dfff04dc747f25d2fd277910",
+    "DATA/local/c1-data-integrity-repair-20261021/long_targets.npz": "3ccec6a36841a798dd8b5b575acae398e479d1f3298cb7be6728903413820b51",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "DATA/local/c1-data-integrity-repair-20261021/targets.npz": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95"
+  },
+  "stock_label_provenance": "All4475760cells exactly equal original classify at t-1; no current/future bars",
+  "stock_provenance_pass": true,
+  "new2026_array_reads": 0,
+  "new_downloads": 0
+}

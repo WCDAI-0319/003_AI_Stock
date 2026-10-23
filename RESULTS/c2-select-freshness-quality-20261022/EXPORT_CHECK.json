@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "new_historical": 6,
+  "references": 5,
+  "all_published_bytes_exact": true,
+  "old_wallet_simulations": 0,
+  "new_wallet_repeats": 0,
+  "new2026": 0
+}

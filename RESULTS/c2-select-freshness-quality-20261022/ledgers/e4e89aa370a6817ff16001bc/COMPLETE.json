@@ -1,0 +1,129 @@
+{
+  "completed_at_utc": "2026-10-22T16:34:03.941972+00:00",
+  "fingerprint": {
+    "case": {
+      "task": "c2-select-freshness-quality-20261022",
+      "period": "historical",
+      "base_context": "native_F0",
+      "mechanism": "known_weak_first_buy_veto",
+      "path": "OHLC",
+      "bps": 35
+    },
+    "inputs": {
+      "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+      "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+      "DATA/local/c1-data-integrity-repair-20261021/guard_features.npz": "2201a76a4d3f81b0e0869b61dfd2cee431e0c168dfff04dc747f25d2fd277910",
+      "DATA/local/c1-data-integrity-repair-20261021/long_targets.npz": "3ccec6a36841a798dd8b5b575acae398e479d1f3298cb7be6728903413820b51",
+      "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "DATA/local/c1-data-integrity-repair-20261021/targets.npz": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+      "DATA/local/c1-capital-utilization-20261021/historical_context.npz": "87a6baab593d7f191e7a8990648d75fd302c642894bd599750029cbe32a45add"
+    },
+    "settings": {
+      "cfg": {
+        "family": "mixture",
+        "mixture": "m10_20_60",
+        "lookback": 60,
+        "n": 6,
+        "period": 1,
+        "revenue": "i1_i2",
+        "trend": 60,
+        "market_trend": 60,
+        "floor": 0.95,
+        "exposure": 1.0,
+        "price_min": 5.0,
+        "liquidity_min": 20000000.0,
+        "universe": 500,
+        "weighting": "score",
+        "lifecycle": "buffer3_fixed",
+        "refill": "partial",
+        "etf_filter": "none",
+        "activity": "none",
+        "weight_power": 0.75,
+        "cash_target_buffer": 0.0,
+        "execution_buy_band": 0.99,
+        "execution_sell_band": 1.005,
+        "execution_min_error": 0.01,
+        "max_orders": 15,
+        "buy_min_error": 0.02,
+        "sell_min_error": 0.01,
+        "priority": "sell_first",
+        "allocation": "proportional",
+        "quantity_reference": "mark",
+        "cash_mode": "none",
+        "action_budget": 8,
+        "funding_mode": "contingent",
+        "intraday_assumption": "declared_sequence_touch",
+        "planned_funding": "whole_targets"
+      },
+      "funding": "preopen",
+      "policy": {
+        "exit_first": true,
+        "exit_band": 1.0,
+        "stable_gate": 0.03,
+        "parking_max": 0.2,
+        "parking_buffer": 0.02,
+        "parking_buy_band": 1.0
+      },
+      "risk": {},
+      "bps": 10,
+      "path": "OHLC"
+    },
+    "applied_policy": {
+      "exit_first": true,
+      "exit_band": 1.0,
+      "stable_gate": 0.03,
+      "parking_max": 0.2,
+      "parking_buffer": 0.02,
+      "parking_buy_band": 1.0
+    },
+    "recipe": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.75,
+      "low": 0.0,
+      "market_gate": true,
+      "long": {
+        "power": 1.25
+      }
+    },
+    "parent_id": "768408c9978b070a914edb3b",
+    "parent_receipt_sha256": "5c6046b29bb4d639bc3578ffb12bb079c93ab8ae275ce9b2d813782ca591eb6e",
+    "producer_sources": {
+      "CODE/select_quality_planner_20261023.py": "a02c7858f97cc1f6af0d685d9a106c2827eb57b3c6322113cd4b447091a7acc9",
+      "CODE/select_quality_study_20261023.py": "f36718ba4e2f9d487d461d7654930ccc3eea5130e24826cd233d5805f5e27e3a",
+      "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+      "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+      "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+      "CODE/repository_runtime.py": "56d1b4c7b32d9bc25a846f795361a4db6fc0e2c2b64da2b3dd55685da8d7959d"
+    },
+    "declaration_sha256": "88a9a40a8f94ef9a6cead4a23182fd46908b1435c405c4d8e3093e46fb6758ff",
+    "initial_capital": 1000000,
+    "funding": "preopen",
+    "ticket_cap": 15,
+    "new2026_reads": 0
+  },
+  "files": {
+    "annual_returns.json": "290e773af824af6d063fba12c7fa2342d08ff889c58830d98140dd493d5e940b",
+    "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+    "controller_daily.csv": "c8505eed8a3f5bdf0b266648e76940ea88542f7ae38140456304e927b831d8bc",
+    "daily_account.csv": "dd7857501c75c6f9e53f6b3a724c442bc744f9a918cc30f2a9a45c755ccbb0cc",
+    "drawdown_episodes.json": "d54c2c079409103f15834eec616b279134e6808b5b5f6f4af779cd8318bf2c8c",
+    "EXECUTION.json": "d8faf23d9a02a89b7126b27642985041e83e0b103b4452839ccac265586637ab",
+    "fills.csv.gz": "f595313f5ffaf148e4daace4278761bc924bba2753254fae1d4b62bd2d75b20f",
+    "holdings.csv.gz": "71454e8769d3cafc03ad26068f85b1b64ca83bcd580e7ba3a14559f64a52b9ee",
+    "metrics.json": "3d1eb16a7424c2ee1c1a4a12ea13318225a3123b9c42b5ad0d20acf7c8fd1b63",
+    "orders.csv.gz": "e4b1cf1740cf295393611e476e0b6aecd797e60a4c875e99743473617c9a28a7",
+    "pending_obligations.json": "4e2b133b625587aa2b87ad24083cce92fe1e2064ed132957cc289f0df089135e",
+    "planner_daily.csv": "076dfc05ed8a03da08bd128378a25212cabc663d5ee86a0b40cc87ccda23631b",
+    "quality_daily.csv": "fdcf794e937995ea48da88592c6293a53f214e5b0ba0551ed395d4b2d1d89019",
+    "risk_daily.csv": "c8505eed8a3f5bdf0b266648e76940ea88542f7ae38140456304e927b831d8bc",
+    "settlements.csv": "6685479b72a3ea03a5748e6b883c938d9c51293a34438db98aec0ef57f009cda",
+    "state.npz": "7f30ff3b1f6e88160fe017589f068c580b43c633804219ee722371993a4041d1",
+    "stock_attribution.csv": "f6725b438e3372ebfc7ae49e4f3bb91fe847c88d6290d2a86eb9e1ba5775b3f7",
+    "stock_weight_distribution.csv": "f69e0c816f4aed6fe02b372dde3d6328a5bfa298164eb14dc6c1b54a2e4ac011"
+  },
+  "payload_outside_manifest": true
+}

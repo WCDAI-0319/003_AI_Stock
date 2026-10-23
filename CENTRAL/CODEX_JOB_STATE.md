@@ -1,8 +1,8 @@
 # Codex Job State
 
 task_id: c2-select-freshness-quality-20261022
-status: RUNNING
-publication_status: PUBLISHED_NOT_ADMITTED
+status: BLOCKED
+publication_status: ADMITTED
 native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: e1872a0e9d0b68089ecba7a1b773ee63381266fb
@@ -27,8 +27,8 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 runtime_policy_path: CENTRAL/AI_RUNTIME_LEVELS.json
 runtime_policy_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
-research_rounds_used: 0
-historical_wallets_used: 0
+research_rounds_used: 2
+historical_wallets_used: 6
 forward_wallets_used: 0
 cloud_ci: NOT_STARTED
 cloud_ci_pass: false
@@ -54,3 +54,7 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 
 Current real C2 admission above supersedes pending publication narrative below the header; prior UNKNOWN transport receipts are not rewritten.
+
+## 限定收尾核對（原研究回合已停止）
+
+本次project-pairs:00000037限定收尾，source chat01a1681e-8a62-7771-b04a-9fd48d2401c2。沿用本TASK、原唯一Writer與固定INPUT；未重跑研究／核帳／測試，不新增回合、帳戶或2026範圍。保存ROUND1_RESULTS有2帳戶、ROUND2_RESULTS有4帳戶，合計2輪／6歷史／0新2026；ACCOUNTING_VALIDATION六份PASS所列120個檔案雜湊及manifest綁定相符。停止原因為2輪／6帳戶硬上限。REPORT及CLOSURE_EVIDENCE已整理。本單全套tests／package、正式helper完成整合回執未保存，UNKNOWN；正式任務BLOCKED／completion_sha=null。source CI及最終Writer停止欄位於提交後記實，不以原生回合結束當完成。前段發布未受理、零計數及早期計畫為歷史敘事，現況以結構化欄位與本段為準。

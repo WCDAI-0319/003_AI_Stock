@@ -1,0 +1,24 @@
+{
+  "task": "c2-select-freshness-quality-20261022",
+  "round": 1,
+  "declared_before_any_simulation": true,
+  "mechanism": "known_weak_buy_veto",
+  "cases": [
+    "native_F0",
+    "core_drift_deadband_F0"
+  ],
+  "historical_wallets": 2,
+  "forward_wallets": 0,
+  "rules": "Use original prior-close price-state WEAK: coverage20 known, adjustedindex<MA20 and relative20vs0050<0. Suppress only positive desired BUY error in original IntegrationPlanner before funding/parking/priority/quantity calculations. Keep raw/effective targets, prices, sell/exit/guard/restore, native funding/15tickets/calendar unchanged. Original allowed demand can consume freed buying power; actual subsequent wallet handles all cash/positions. UNKNOWN is unchanged, not blocked; ETF excluded. No financial freshness/vintage rule changed.",
+  "evidence": "All raw194254financial rows are PIT_PROXY_RESEARCH_ONLY, original announcement/vintage UNKNOWN. Modeledcache exactly joined3882615knowncells. Existing historical native targets: confirmedavg84.8574pct,other7.2039pct, stale/no-record/incomplete zero. No age-gate/new-vintage experiment justified. NativeF0 WEAK filledBUY25tickets/15stockdays/13codes across6years, known20observations all25; excess-reference net after70bps negative in each representedyear. This is sparse dependent screening evidence, not significance or realizablealpha.",
+  "novelty": "OldM/I/MI changed eligible FIRST_ENTRY limitprice .99 to1.00; this quality rule leavesprices unchanged and suppresses knownweakpositive demand before funding, including adds. Different from riskprobe severe relative<-15pct veto, cash-safe trim, anchor, X drift/bridge or240daylong selection. No sweep of thresholds/years/tickers.",
+  "shared_inputs": "Only repaired2017-2025 panel/rawtargets, cached controller/long and saved historical original states; drift/deadbandcontext exact producer from prior source. Core shadow for drift reused exact saved historical derivedcontext. No combined/forward arrays or Experiment initializer that hashes2026 caches.",
+  "selection": "Annual strict winsvs0050 then multiple, positive only better own samebase win count or equalwins higherwealth. MDD/cash/concentration reported. A positive family alone may enter round2 required context/ablation/OLHC checks within6total; negatives retained, no forced next hypothesis. No2026diagnosis even ifpositive.",
+  "budgets": {
+    "max_rounds": 2,
+    "max_historical": 6,
+    "new_round1_historical": 2,
+    "new2026": 0
+  },
+  "PIT": "Original monthly modeled clock/vintage proxy retained, no new certification or backfill"
+}

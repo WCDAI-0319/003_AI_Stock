@@ -1,0 +1,21 @@
+{
+  "task": "c2-select-freshness-quality-20261022",
+  "observed_at": "2026-10-23T11:31:05.870984+00:00",
+  "scope": "Saved artifacts and metadata only; no strategy, accounting, diagnostic, tests or data-array execution",
+  "round1_saved_accounts": 2,
+  "round2_saved_accounts": 4,
+  "research_rounds_used": 2,
+  "historical_wallets_used": 6,
+  "forward_wallets_used": 0,
+  "new2026_evidence": "All six saved cases historical; both declarations, EXPORT_CHECK and INPUT_MANIFEST explicitly zero. This closure did not read 2026 arrays.",
+  "accounting_receipts_saved_pass": 6,
+  "accounting_artifact_hashes_checked": 120,
+  "input_manifest_binding": "MATCH",
+  "input_blob": "e1872a0e9d0b68089ecba7a1b773ee63381266fb",
+  "closure_new_simulations": 0,
+  "closure_new_calculations": 0,
+  "full_test_suite": "UNKNOWN_NO_SAVED_FULL_SUITE_RECEIPT",
+  "package_check": "UNKNOWN_NO_SAVED_CURRENT_RECEIPT",
+  "helper_formal_integration": "UNKNOWN_NO_SAVED_BOUND_COMPLETION_RECEIPT",
+  "ci": "NOT_YET_OBSERVED_FOR_NEW_SOURCE"
+}

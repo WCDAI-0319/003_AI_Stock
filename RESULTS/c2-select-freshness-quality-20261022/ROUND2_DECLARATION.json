@@ -1,0 +1,40 @@
+{
+  "task": "c2-select-freshness-quality-20261022",
+  "round": 2,
+  "declared_before_simulation": true,
+  "cases": [
+    {
+      "context": "native_F0",
+      "mechanism": "known_weak_buy_veto",
+      "path": "OLHC"
+    },
+    {
+      "context": "drift_deadband_F0",
+      "mechanism": "known_weak_buy_veto",
+      "path": "OLHC"
+    },
+    {
+      "context": "native_F0",
+      "mechanism": "known_weak_first_buy_veto",
+      "path": "OHLC"
+    },
+    {
+      "context": "drift_deadband_F0",
+      "mechanism": "known_weak_first_buy_veto",
+      "path": "OHLC"
+    }
+  ],
+  "rationale": "Round1 all-weak-positiveBUYveto improves both native149.284283vs144.210275 and driftdeadband166.306636vs159.654531, both8wins. Final4 wallets are required same-rule OLHC robustness (use saved corrected native/drift parents, no parentreruns) and first-entry-only causal ablation on both contexts. No threshold/year/ticker scan, financialvintage or2026change.",
+  "first_only": "Same originalknownWEAK mask, but zero positiveBUYerror only if current actualquantity<1; existingposition additions remainoriginal. TrueSELL/exit/unknown andETF unaffected. Compare to allBUY main as explanatory ablation, not newselectiongrid.",
+  "selection": "Select mainallBUY policies by predeclared annualwins/wealth vs ownbase, OLHC effect sign disclosed. First-only ablations explain source ofeffect and are not posthoc replacements of main candidate. No2026 evaluation or extrapolation.",
+  "budgets": {
+    "round1": 2,
+    "round2": 4,
+    "total_historical": 6,
+    "max_historical": 6,
+    "research_rounds": 2,
+    "max_rounds": 2,
+    "new2026": 0
+  },
+  "stop": "After required verification,2round/6historical budget true boundary, save stop and originalAgent/ClawCommander decision brief. No additional account or forward study."
+}
