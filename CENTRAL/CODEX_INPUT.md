@@ -1,5 +1,5 @@
-# Codex Input — 既有成果本機驗證
-task_id: c2-local-validation-20261023
+# Codex Input — 保存證據審查
+task_id: c2-saved-evidence-review-20261024
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
@@ -9,32 +9,43 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-validation_base_sha: 332ebe985b527800a156263fb1e5b274c1b7d183
-predecessor_task_id: c2-select-freshness-quality-20261022
+research_source_commit: 332ebe985b527800a156263fb1e5b274c1b7d183
+validation_source_commit: e025d387fb6be7a3dbb849b3f4a3e3d99a609d57
+validation_closure_commit: d52d779dc7b86ebfbcd68a237a5b3424d6399768
+roadmap_path: CENTRAL/ROADMAP.md
+roadmap_source_commit: d52d779dc7b86ebfbcd68a237a5b3424d6399768
+roadmap_blob_sha: 4d89da13c849be8b55ab86d41f90b912c057ea60
+predecessor_task_id: c2-local-validation-20261023
 research_rounds_limit: 0
 historical_wallets_limit: 0
 forward_wallets_limit: 0
 report_channel_id: C0C866E6LJF
 report_thread_ts: 1792583514.025689
 
-## 唯一目標
+## 目標與固定來源
 
-只補前案已保存成果所缺的既有本地 tests／package 執行回執。以 commit 332ebe985b527800a156263fb1e5b274c1b7d183 為驗證基準，沿原 repo、原 C2 與既有工作目錄；這是獨立驗證單，不恢復前案研究或重用37/finalize。
+原 Writer 在自己既有合法範圍讀保存研究及驗證成果，完成 PIT 證據界限、六個保存候選／帳戶的機制映射與採否、最小缺口及下一 roadmap 節點推薦。六個帳戶不能說成六個獨立機制。採本 task_id，不用撤下的 c2-pit-select-evidence-review-20261024。
 
-## 執行範圍
+研究只引上述332ebe9版本的保存數值；本地驗證來源e025d38及收尾d52d779分列。Roadmap以此發布前所核d52d779／blob4d89da13c849be8b55ab86d41f90b912c057ea60為真版本；若讀取時已更新，於TASK記實際讀到的commit/blob與相關差異，不擴範圍或自行改INPUT。原Agent與ClawCommander已選定本次證據審查，並非授權另做研究計算。
 
-先按 README、DISPATCH_CONTRACT、WORKSPACE_POLICY、固定 INPUT／STATE 及同 TASK 接手。原 Writer 核最新 main／工作目錄／在途與既有結果，保留無關 dirty 內容；真受理後單次同步本單 STATE／初始 TASK，不倒填。主配置沿既有 L3／Sol High，不宣稱 observed runtime 已驗。
+## 執行與判斷
 
-先核可精確復用的既有本地測試與 package 回執；已有適用且有完整來源、命令、exit code 的結果直接引用。只補欠缺的既有驗證：README 指定 python tools/run_tests.py（既有合成／單元測試）及 python tools/verify_package.py（套件身分核對，不重跑回測）。執行前確認實際入口仍為上述用途；若會啟動研究／帳戶模擬或範圍外副作用，停該動作、如實回報。沿原 Python 環境，不安裝新依賴、建立憑證或改宿主。
+沿README／DISPATCH_CONTRACT／WORKSPACE_POLICY、固定INPUT／STATE及同TASK接手。核原C2／最新main／工作目錄，保留無關變更，真受理後由原C2記本次接受blob、時間與新native turn；不得移用46、37或其他回執。維持L3／gpt-6.1-sol high，observed runtime無證據仍UNKNOWN。
 
-保存實際 source SHA／dirty 差異、命令、開始／結束時間、exit code、通過／失敗數、package 結果與必要輸出位置／hash。每條命令核 exit code，不把後續成功覆蓋先前失敗；無證據維持 UNKNOWN。失敗先保存具體原因，這張單不授權改研究方法、策略、原測試預期或偽造 PASS。
+只讀必要保存成果，列PIT當時可得時間、修訂／vintage已知與UNKNOWN；不倒填可得性。逐候選列固定基準、已保存扣成本績效／勝年數、目標品質、換股淨價值、穩健性、採納／保留／否定／UNKNOWN與具體理由，標清共同機制、控制／路徑變體及不能獨立視為機制的帳戶。缺保存數值就列缺口，不現算或補造。
+
+保留anchor、X漂移、bridge既有否定結論，不改名重掃，不以曝光2026選規則。有單項正證才建議roadmap節點5必要交互；值得保留且確有穩健性缺口才建議節點6。不足就列精確缺口與最小後續，不能為湊下一單強選題或自行啟動計算。
+
+分列研究證據、本地驗證、遠端CI、上層驗收。前單STATE記266 tests／package exit0與是否實際核讀完整回執分開；只讀既存回執，沒讀到就UNKNOWN，不能把摘要當完整核驗或重跑。遠端CI歷史欠項原樣保留，不以本地PASS冒充CI或全專案完成。
 
 ## 硬邊界
 
-零新增研究輪次、零新增帳戶、零新增2026；不得重算或重播六個既有帳戶、重新核帳、回測、選參數或下載新資料。既有數值、PIT界限、Champion／FREEZE、原成果與歷史保持。不得重試或觸發 GitHub CI，不改 workflow／計費；雲端 CI 原帳務 BLOCKED、0steps、未PASS與前案 completion_sha=null 原樣保留。不得重送37、再消耗finalize、回放舊請求或另開研究 Writer。不得修改 timer、Gateway、模型、憑證或安全權限。
+研究rounds／historical wallets／forward wallets全部0。零重算、零重驗，不跑tests、package、核帳、模擬、回測、選參；不加資料、不作2026診斷、不重試CI或finalize。不升Champion／LIVE，不改宿主、權限、憑證、模型或研究方法；不啟新Writer，不重送舊request。保存原成果、計數、歷史與CI欠項。
 
-## 交付與停止
+不得替受拒讀取者轉交研究原文、完整回執或私人原始資料；對上只交必要結論、限制與來源引用。若自己合法入口被拒，停該動作並記精確缺口，不換入口／身分繞讀。
 
-在 RESULTS/c2-local-validation-20261023/TASK.md 記真實接手及執行，在 REPORT.md 簡述可復用證據、補做項目、實測結果與剩餘缺口；必要完整輸出留原忽略 DATA/local 路徑並記可核引用，不另建治理帳本。只提交本單必要驗證回執與狀態，沿普通 non-force push／讀回；純文件驗證回執可 [skip ci]，不以該提交冒充 CI PASS。
+## 寫入與交付
 
-若本地 tests／package 實測通過，可宣告本單「本地驗證完成」，但不得把前案或整個專案雲端 CI 改稱通過；若有失敗／缺環境則真實 BLOCKED。結束時同 TASK／STATE 記實際停止、結果與來源，原 Agent 向 ClawCommander 回報本地及雲端兩者狀態。這張單不授權下一輪研究或自動追加工作。
+只寫RESULTS/c2-saved-evidence-review-20261024/TASK.md、REPORT.md及本單必要CENTRAL/CODEX_JOB_STATE.md；不得修改INPUT、CURRENT_STATUS、ROADMAP、研究原文或其他文件，不增治理檔。TASK保存真受理、來源、採用／UNKNOWN和停止；REPORT整理上述決策表、PIT界限、最小缺口與推薦。普通non-force push／完整讀回，沿現有文件-only [skip ci]做法，不觸發付費或補跑CI，不宣稱closure自身CI PASS。
+
+完成後如實填本單終態／來源／writer_stopped並停止。此單不授權下一輪計算；原Agent收結果、向原ClawCommander交必要結論及來源，總管裁定接續。不要以推薦等同已准入下一單。
