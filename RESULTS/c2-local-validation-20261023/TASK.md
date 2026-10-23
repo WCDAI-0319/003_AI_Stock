@@ -41,3 +41,14 @@ Existing predecessor CLOSURE_EVIDENCE says full tests/package UNKNOWN. Prior c1-
 | Report/results | root L3 | same TASK/REPORT/receipt only, normalpush [skip ci] | report real failures unchanged; stop; originalAgent toClawCommander |
 
 Full command outputs and process records stay under ignored DATA/local/c2-local-validation-20261023; public receipts bind their hashes. No strategy, account, accounting,2026 diagnostic/data download, CI action, environment repair, strategy modification or test repair authorized. Original CI39946714777 billing blocker and predecessor completionnull retained; this task does not finalize prior research or project. Main/helper token/cost and effective runtime UNKNOWN. No helper launched or Jev call needed for exact existing result validation.
+
+## Actual execution results
+
+Admission8d7a7ae9712479beaa66c17b641193ee593d8813 normalpush and remotehead matched before execution. Original Python3.12 executable used; no install/configuration/permission changes. No exact reusable full current-source receipts existed, so each original command executed once. Complete raw commands/executable/cwd/start/end/exit retained in ignored local receipt; public VALIDATION_RECEIPT binds the raw receipt, entrypoints, code/test/package Git trees and full published output hashes.
+
+- `python tools/run_tests.py`: exit0;266 tests,0failures/0errors/0skipped; OK. Start2026-10-23T15:08:31.317589+00:00; end15:11:09.836059+00:00; process158.515seconds (unittest reports156.692seconds).
+- `python tools/verify_package.py`: exit0;PACKAGE PASS. Start2026-10-23T15:11:09.838057+00:00; end15:11:11.441547+00:00;1.610seconds.726 copied identities,17 unchanged calculation files,4 frozen profiles,22 full wallets/2benchmarks/6compact sensitivities checked as stored package hashes, no simulation, originals_checked=False.
+
+No command failure or retry. Test/package source trees match332ebe985b527800a156263fb1e5b274c1b7d183; executionHEAD8d7a7ae, tracked dirty before/after empty. No strategy/tests/expectations/environment changed. Synthetic test fixtures only; no historical strategy/account replay, accounting rerun, new research/2026 diagnostic or data download. Existing package hashes include stored original artifacts, not a new2026 evaluation. Source CI not requested, no Actions observation/dispatch/rerun/finalize.
+
+This task's local validation PASS does not rewrite predecessor UNKNOWN at its historical closure, its originalTASK/REPORT/CI, or project completion. Predecessor CI39946714777 billing/0steps/notPASS and completion_sha=null remain unchanged. Actual local receipt/report publication and final stop will be recorded below; native turn remains inProgress until host ends it.

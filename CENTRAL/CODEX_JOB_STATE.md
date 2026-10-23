@@ -36,8 +36,8 @@ runtime_policy_blob_sha: 4f56db0ddceb9fc2185ec4a3a01661a9563e9d5c
 research_rounds_used: 0
 historical_wallets_used: 0
 forward_wallets_used: 0
-local_tests: NOT_RUN_FOR_THIS_TASK
-local_package: NOT_RUN_FOR_THIS_TASK
+local_tests: PASS_266_TESTS_EXIT_0
+local_package: PASS_EXIT_0
 cloud_ci: NOT_REQUESTED_NO_RETRY_ALLOWED
 cloud_ci_pass: false
 decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
@@ -61,3 +61,7 @@ accepted_state_sha256: 79455608efef9bc6021d48e7ba49abffcb04959ccf2f9e90f459e7fa0
 admission_source: project-pairs:00000046 / source chat01a1681e-8a62-7771-b04a-9fd48d2401c2
 
 固定GitHub提交直接fetch／show驗證，原工作目錄332ebe9乾淨，僅兩控制文件fast-forward至發布版本。測試／套件來源與指定基準相同，原Writer未變。本段及結構化欄位取代前段未受理發布敘事；不重寫前案TASK／REPORT／CI。
+
+## 本機驗證結果
+
+266 tests／0 failures／0 errors／0 skipped，exit0；package PASS／exit0。完整來源、命令、時間、輸出及hash見本TASK／VALIDATION_RECEIPT。只補這兩項既有驗證，各一次；前案CI39946714777帳務阻擋／0steps／未PASS及前案completion_sha=null不變，本單未觸發或重試CI。
