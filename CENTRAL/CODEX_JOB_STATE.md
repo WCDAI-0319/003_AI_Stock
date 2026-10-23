@@ -1,22 +1,22 @@
 # Codex Job State
 
 task_id: c2-local-validation-20261023
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 0acf836f63b5502345a1ad7fa4cc4848371eebd2
 executor: C_AIStock_2 / Codey
 codex_session: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 0acf836f63b5502345a1ad7fa4cc4848371eebd2
+accepted_at: 2026-10-23T15:07:58.104291+00:00
+native_receipt_turn_id: 01a1694c-260c-7292-9b8c-e5d52229d9d0
 task_path: RESULTS/c2-local-validation-20261023/TASK.md
 report_path: RESULTS/c2-local-validation-20261023/REPORT.md
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: ACTIVE
+writer_stopped: false
 validation_base_sha: 332ebe985b527800a156263fb1e5b274c1b7d183
 predecessor_task_id: c2-select-freshness-quality-20261022
 predecessor_state_blob_sha: 783bb902c35df45a667f16e2803a27dd436523d3
@@ -53,3 +53,11 @@ decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
 在基準 commit 332ebe985b527800a156263fb1e5b274c1b7d183，前案 c2-select-freshness-quality-20261022 的 STATE／TASK 均為 BLOCKED、writer_status STOPPED、writer_stopped true、completion_sha null；停止時間 2026-10-23T11:32:42.982922+00:00。官方原 C2 最新收尾 turn 01a16885-54fe-7612-87d1-d157951a9828 completed、thread idle；發布前未見本新 task 的派送紀錄。
 
 前案已保存2輪／6歷史／0新2026，限定收尾發布。其成果 source d10f119e2531d7e3978c5a3861049db969010396、CI39946714777／job120391040818 為帳務未啟動、0steps、未PASS，且完整本地 tests／package 回執欠缺。這些 BLOCKED／UNKNOWN 與前案原 TASK／STATE 在 Git 歷史保留，不修改原 REPORT、成果、CI 或37歷史。此新單只針對本地欠驗取得真實回執，不代表前案已全面驗收。
+
+## 本次真實受理
+
+accepted_publication_commit: 78912b301f3e84e188526113d7bede0940ae5409
+accepted_state_sha256: 79455608efef9bc6021d48e7ba49abffcb04959ccf2f9e90f459e7fa0d9d8c57
+admission_source: project-pairs:00000046 / source chat01a1681e-8a62-7771-b04a-9fd48d2401c2
+
+固定GitHub提交直接fetch／show驗證，原工作目錄332ebe9乾淨，僅兩控制文件fast-forward至發布版本。測試／套件來源與指定基準相同，原Writer未變。本段及結構化欄位取代前段未受理發布敘事；不重寫前案TASK／REPORT／CI。
