@@ -1,0 +1,68 @@
+{
+  "task": "c2-prefix70-paired-20261026",
+  "status": "PAIRED_PREFIX_DERIVATION_COMPLETE",
+  "freeze_sha256": "6ac6fbfe41c56be30c7a0ad98b68bd75a102d71fb3b4134c930660650fbd0268",
+  "sources_sha256": "1b3afb50d5863967b0d88e344ed3d11c757e783e9fab7b3ce75ae2f1bb4aebb8",
+  "method": "Use first frozen n stored daily NAV values with original engine_cash.performance(initial_date=d1); no terminal liquidation, independent reset or strategy rerun. Prefix metrics newly derived, not pre-existing exact-prefix results.",
+  "exact_prefix_receipt_reused": false,
+  "saved_wallets_reused": 2,
+  "research_rounds_used": 1,
+  "new_historical_accounts": 0,
+  "new_forward_accounts": 0,
+  "new2026_diagnostics": 0,
+  "old_strategy_replays": 0,
+  "rows": [
+    {
+      "role": "candidate_A",
+      "id": "a6a751acb76aa81e048802d0",
+      "start": "2017-01-03",
+      "end": "2023-04-20",
+      "sessions": 1535,
+      "initial_capital": 1000000,
+      "end_nav": 49671293.969152264,
+      "cost_net_multiple": 49.671293969152266,
+      "cost_net_return": 48.671293969152266,
+      "cagr": 0.8603015328182748,
+      "mdd_signed": -0.5307794628365612,
+      "mdd_loss_magnitude": 0.5307794628365612,
+      "elapsed_calendar_days": 2298,
+      "method": "NEW_PREFIX_METRIC_DERIVATION_FROM_SAVED_WALLET",
+      "new_wallet": false
+    },
+    {
+      "role": "matched_parent",
+      "id": "5e605028fedda8858d743c5e",
+      "start": "2017-01-03",
+      "end": "2023-04-20",
+      "sessions": 1535,
+      "initial_capital": 1000000,
+      "end_nav": 48574640.103999466,
+      "cost_net_multiple": 48.574640103999464,
+      "cost_net_return": 47.574640103999464,
+      "cagr": 0.8537119753567357,
+      "mdd_signed": -0.5333345321905818,
+      "mdd_loss_magnitude": 0.5333345321905818,
+      "elapsed_calendar_days": 2298,
+      "method": "NEW_PREFIX_METRIC_DERIVATION_FROM_SAVED_WALLET",
+      "new_wallet": false
+    }
+  ],
+  "delta": {
+    "end_nav": 1096653.8651527986,
+    "cost_net_multiple": 1.0966538651528026,
+    "cost_net_return": 1.0966538651528026,
+    "cagr": 0.006589557461539108,
+    "mdd_signed": 0.0025550693540206115,
+    "mdd_loss_magnitude": -0.0025550693540206115,
+    "definition": "A minus matched parent; larger MDD loss magnitude means deeper drawdown; no MDD adoption gate"
+  },
+  "completed_at": "2026-10-25T23:10:55.464495+00:00",
+  "elapsed_substantive_seconds": 167.02111268043518,
+  "limitations": [
+    "Already exposed2017-2025 history, not new OOS",
+    "Original PIT proxy/vintage, research actions/OHLC/oddlot/settlement/buying-power assumptions remain",
+    "Original saved-fill accounting receipts reused, not replayed in this task",
+    "No independent new-prefix engine rerun; original causal saved path prefix plus unchanged performance formula",
+    "No current sourceCI or upper acceptance certification"
+  ]
+}

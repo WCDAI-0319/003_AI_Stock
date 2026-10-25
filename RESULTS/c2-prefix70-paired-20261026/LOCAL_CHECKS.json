@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "tests": [
+    "Frozen inclusive prefix length/end boundary, ignored invalid future tail",
+    "Original performance metric toy: multiple0.9/MDD-0.25/calendar CAGR",
+    "Wrong cutoff rejected, no silent shrink"
+  ],
+  "new_strategy_simulations": 0,
+  "new_accounting_replays": 0,
+  "full_tests": "NOT_RUN_NOT_CHANGED",
+  "package": "NOT_RUN_NOT_CHANGED",
+  "metric_source_sha256": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71"
+}

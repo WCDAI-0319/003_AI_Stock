@@ -32,11 +32,11 @@ predecessor_completion_sha: f9378baf3a3ffb141fade870641812eec5445dcb
 research_source_commit: 332ebe985b527800a156263fb1e5b274c1b7d183
 candidate_a_account_id: a6a751acb76aa81e048802d0
 candidate_a_saved_receipt_sha256: f577e73ac938746edb01b10436f8eec4f7ff1ba275b28db25066d361cc7a84a4
-matched_parent_account_id: UNKNOWN_TO_RESOLVE_IN_SAME_TASK
-matched_parent_receipt_sha256: UNKNOWN_TO_RESOLVE_IN_SAME_TASK
+matched_parent_account_id: 5e605028fedda8858d743c5e
+matched_parent_receipt_sha256: 85f5b99d8f6dfd12b773ab7e2ae9efa808be3734c15f08e032113820817e13c3
 prefix_rule: FIRST_FLOOR_70_PERCENT_COMMON_HISTORICAL_TRADING_DAYS
-prefix_start_date: UNKNOWN_TO_FREEZE_BEFORE_PERFORMANCE_COMPARISON
-prefix_end_date: UNKNOWN_TO_FREEZE_BEFORE_PERFORMANCE_COMPARISON
+prefix_start_date: 2017-01-03
+prefix_end_date: 2023-04-20
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -50,12 +50,12 @@ research_rounds_limit: 1
 historical_wallets_limit: 2
 forward_wallets_limit: 0
 total_wall_minutes_limit: 60
-research_rounds_used: 0
+research_rounds_used: 1
 historical_wallets_used: 0
 forward_wallets_used: 0
-local_tests: NOT_RUN
-local_package: NOT_RUN
-cloud_ci: NOT_REQUESTED
+local_tests: AFFECTED_TOY_CHECKS_PASS_FULL_SUITE_NOT_RUN
+local_package: NOT_RUN_UNCHANGED
+cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
 activation: SLACK_ORIGINAL_PROJECT_AGENT
 report_channel_id: C0C866E6LJF
@@ -91,3 +91,13 @@ accepted_state_sha256: b126e4145ae1cb0c3059d760e91bce5ede84d12dcd956cfb568a841a6
 admission_source: project-pairs:00000053 / source chat01a17400-155f-7333-82e6-4b00b0feefc0
 
 固定GitHub提交直接fetch/show核身分；原checkout ae90099乾淨，同task不存在，僅兩控制文件fast-forward；原C2唯一Writer。read_thread實見本次新turn inProgress，不沿用47／50。早期發布敘事保留，現況以結構化欄位為準。受理單次同步遠端後才做階段一。
+
+## 本單固定前綴成果
+
+common_historical_trading_days: 2194
+prefix_trading_days: 1535
+substantive_elapsed_seconds: 377.658976
+research_status: SCIENCE_COMPLETE_FIXED_PREFIX_PAIR
+method: NEW_METRIC_DERIVATION_FROM_TWO_SAVED_CAUSAL_NAV_SERIES_NO_SIMULATION
+
+來源與日期先凍結後讀前綴績效；A49.671294倍／CAGR86.030153%／MDD53.077946%，匹配父項48.574640倍／85.371198%／53.333453%。MDD只報取捨。本單1輪、0新歷史帳戶、0新增2026；三項局部toy核驗PASS，未整套tests/package／重新核帳，未開CI或finalize。詳本單REPORT／FREEZE／SOURCES／RUN_RECEIPT。計算已停止，待同單成果來源發布及Writer停止欄位；不自動接下一單。

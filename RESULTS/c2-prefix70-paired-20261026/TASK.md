@@ -18,7 +18,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 0
+research_rounds_used: 1
 historical_wallets_used: 0
 forward_wallets_used: 0
 research_rounds_limit: 1
@@ -42,3 +42,71 @@ project-pairs:00000053, source chat01a17400-155f-7333-82e6-4b00b0feefc0, host-su
 | Publish/results | root L3 | only newRESULTS task and currentSTATE; logs inignoredDATA/local | exactsource/localchecks/CI/upper separate; normalpush skipCI per fixedINPUT noCI instruction, stoppedWriter |
 
 Substantive timer starts with Stage1 after remote admission readback; both stages/checks together <=3600seconds. No independent helper work required; original sole calculation. Project research/performance/validation skills apply; fixed design, no new hypothesis/threshold. Old results/counters, PITproxy/2026exposure andCI39946714777 billing0steps/notPASS remain untouched. MDD is a reported tradeoff, not newgate or selectionrule. No denied access bypass or raw/fullreceipt forwarding; upper summary only. This is already exposed historical robustness, not holdout/OOS. Permission/input denial or source gap stops affected work without substitution. No REPORT access needed for source resolution.
+
+## Stage1 date/source freeze before prefix performance
+
+{
+  "task": "c2-prefix70-paired-20261026",
+  "frozen_at": "2026-10-25T23:09:38.168017+00:00",
+  "phase": "FROZEN_BEFORE_PREFIX_NAV_READ_OR_COMPARISON",
+  "rule": "n=(70*N)//100; first d1..dn inclusive; no omitted days/no outcome selection",
+  "N": 2194,
+  "n": 1535,
+  "full_start": "2017-01-03",
+  "full_end": "2025-12-31",
+  "prefix_start": "2017-01-03",
+  "prefix_end": "2023-04-20",
+  "accounts": [
+    {
+      "role": "candidate_A",
+      "id": "a6a751acb76aa81e048802d0",
+      "receipt_sha256": "f577e73ac938746edb01b10436f8eec4f7ff1ba275b28db25066d361cc7a84a4"
+    },
+    {
+      "role": "matched_parent",
+      "id": "5e605028fedda8858d743c5e",
+      "receipt_sha256": "85f5b99d8f6dfd12b773ab7e2ae9efa808be3734c15f08e032113820817e13c3"
+    }
+  ],
+  "source_commit": "332ebe985b527800a156263fb1e5b274c1b7d183",
+  "sources_sha256": "1b3afb50d5863967b0d88e344ed3d11c757e783e9fab7b3ce75ae2f1bb4aebb8",
+  "date_axis_sha256": "a5a55aa0153500c44efe24eccd02b4b5c4f6cfd6e256b427d7c1e6ec5b127443",
+  "initial_capital": 1000000,
+  "path": "OHLC",
+  "bps": 35,
+  "funding": "preopen",
+  "historical_already_exposed": true,
+  "new2026": 0,
+  "timer": {
+    "started_at": "2026-10-25T23:08:08.443382+00:00",
+    "started_epoch": 1792969688.4433827,
+    "limit_seconds": 3600
+  }
+}
+
+Only date columns/provenance parsed; no prefix NAV or return comparison before this durable freeze. Parent is resolved directly from A fingerprint.parent_id and parent_receipt_sha256, not guessed. Entire daily axes exactly equal original panel dates; no gaps removed. Same manifest/calendar/engine/init/cost/path/context; sources recorded separately.
+
+## Stage2 start after immutable freeze
+
+research_rounds_used: 1
+new_historical_accounts: 0
+method: DERIVED_FROM_TWO_SAVED_PREFIX_NAV_SERIES_NOT_EXACT_PREFIX_RECEIPT_REUSE
+started_at: 2026-10-25T23:10:55.448614+00:00
+Only the two frozen account NAV series will be read, not new strategies, prices or2026. Three affected toy checks passed before production extraction.
+
+## Fixed paired result / required checks complete
+
+substantive_started_at: 2026-10-25T23:08:08.443382+00:00
+substantive_ended_at: 2026-10-25T23:14:26.102358+00:00
+substantive_elapsed_seconds: 377.658976
+research_status: SCIENCE_COMPLETE_FIXED_PREFIX_PAIR
+research_rounds_used: 1
+historical_wallets_used: 0
+saved_wallets_reused: 2
+forward_wallets_used: 0
+
+A49.671293969x versusparent48.574640104x; CAGR0.860301533 versus0.853711975; MDDsigned-0.530779463 versus-0.533334532. Differences A-minusparent preservedCOMPARISON, MDDlossdifference-0.002555069354. One newly derived paired metric analysis, no strategy/account replay. No exact-prefix receipt available in relevant savedidentity search; original full receipts reused only for NAV/provenance, not as prefix results. Original performance function used, no terminal liquidation/reset.
+
+Three affected toy checks PASS, nofulltests/package, original two savedaccountingPASS matched exactdaily hashes and reused withoutreplay. Source/date/fee/init/provenance/freezechecks passed; original CODE/MODEL/tests unchanged. Required checks and bothstages within60min, calculation stopped. REPORT/RUN_RECEIPT/VERIFICATION preserve actualmethods andremainingPIT/execution/CI/upper UNKNOWN. No extra study,2026, newdata, API/helper/permission, CI/finalize. MDD is tradeoff only; no automatic adoption. Source push andfinalWriterstop recorded after publication.
+
+Admission remote receipt:1353afbf07533af46319d899902c4ceb21fd7396 pushed and read back before substantive timer started. Source/required checks complete; subsequent operations are publication/stop only.

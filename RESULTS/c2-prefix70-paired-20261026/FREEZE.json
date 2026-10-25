@@ -1,0 +1,38 @@
+{
+  "task": "c2-prefix70-paired-20261026",
+  "frozen_at": "2026-10-25T23:09:38.168017+00:00",
+  "phase": "FROZEN_BEFORE_PREFIX_NAV_READ_OR_COMPARISON",
+  "rule": "n=(70*N)//100; first d1..dn inclusive; no omitted days/no outcome selection",
+  "N": 2194,
+  "n": 1535,
+  "full_start": "2017-01-03",
+  "full_end": "2025-12-31",
+  "prefix_start": "2017-01-03",
+  "prefix_end": "2023-04-20",
+  "accounts": [
+    {
+      "role": "candidate_A",
+      "id": "a6a751acb76aa81e048802d0",
+      "receipt_sha256": "f577e73ac938746edb01b10436f8eec4f7ff1ba275b28db25066d361cc7a84a4"
+    },
+    {
+      "role": "matched_parent",
+      "id": "5e605028fedda8858d743c5e",
+      "receipt_sha256": "85f5b99d8f6dfd12b773ab7e2ae9efa808be3734c15f08e032113820817e13c3"
+    }
+  ],
+  "source_commit": "332ebe985b527800a156263fb1e5b274c1b7d183",
+  "sources_sha256": "1b3afb50d5863967b0d88e344ed3d11c757e783e9fab7b3ce75ae2f1bb4aebb8",
+  "date_axis_sha256": "a5a55aa0153500c44efe24eccd02b4b5c4f6cfd6e256b427d7c1e6ec5b127443",
+  "initial_capital": 1000000,
+  "path": "OHLC",
+  "bps": 35,
+  "funding": "preopen",
+  "historical_already_exposed": true,
+  "new2026": 0,
+  "timer": {
+    "started_at": "2026-10-25T23:08:08.443382+00:00",
+    "started_epoch": 1792969688.4433827,
+    "limit_seconds": 3600
+  }
+}

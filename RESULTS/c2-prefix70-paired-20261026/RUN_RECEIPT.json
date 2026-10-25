@@ -1,0 +1,29 @@
+{
+  "task": "c2-prefix70-paired-20261026",
+  "substantive_start": "2026-10-25T23:08:08.443382+00:00",
+  "substantive_end": "2026-10-25T23:14:26.102358+00:00",
+  "elapsed_seconds_through_required_verification": 377.65897583961487,
+  "limit_seconds": 3600,
+  "commands": [
+    {
+      "command": "python -B RESULTS/c2-prefix70-paired-20261026/freeze_sources.py",
+      "exit_code": 0,
+      "output": "FREEZE.json / SOURCES.json / COMMON_TRADING_DATES.csv",
+      "observed_evidence": "Actual exec command returned exit0; FREEZE frozen_at marks durable phase1 completion"
+    },
+    {
+      "command": "python -B RESULTS/c2-prefix70-paired-20261026/derive_prefix.py",
+      "exit_code": 0,
+      "output": "COMPARISON.json / CSV / PREFIX_NAV.csv / LOCAL_CHECKS.json",
+      "observed_evidence": "Actual exec command returned exit0; COMPARISON completed_at marks phase2 completion"
+    }
+  ],
+  "research_rounds_used": 1,
+  "new_historical_accounts": 0,
+  "saved_wallets_reused": 2,
+  "new2026": 0,
+  "analysis_repeats": 0,
+  "local_checks": "PASS_WITHIN_BUDGET",
+  "science_stopped": true,
+  "no_further_computation": true
+}

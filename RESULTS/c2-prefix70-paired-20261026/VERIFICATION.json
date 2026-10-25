@@ -1,0 +1,40 @@
+{
+  "status": "PASS_AFFECTED_LOCAL_DERIVATION_ONLY",
+  "date_axis": "Both full2194 daily axes exactly equal original panel dates, strict/no2026/no drops",
+  "freeze_before_performance": true,
+  "prefix_rows_per_account": 1535,
+  "metric_source": "Original engine_cash.performance unchanged",
+  "saved_accounting_receipts": [
+    {
+      "id": "a6a751acb76aa81e048802d0",
+      "path": "RESULTS/c2-select-freshness-quality-20261022/ACCOUNTING_VALIDATION.json",
+      "receipt_sha256": "724047dd0bbe75d4fd4f896f29bb7fb4502209ba2790aec7fc6b26ab48e14d44",
+      "status": "EXACT_SAVED_PASS_REUSED_NO_REPLAY",
+      "daily_sha256": "0a7ef266a066785e25a30da6f70c4262dc0b57c9fd50b362f11b1485f187a74e"
+    },
+    {
+      "id": "5e605028fedda8858d743c5e",
+      "path": "RESULTS/c1-autonomous-roadmap-20261021/ACCOUNTING_VALIDATION.json",
+      "receipt_sha256": "446ea3c628dc9f5876c48e2f19727c36f9f3d91d4e2efbc00860c220173a5265",
+      "status": "EXACT_SAVED_PASS_REUSED_NO_REPLAY",
+      "daily_sha256": "3f39a60f1961b59bf9ddf68ed9890a63df796a9d97bb904594e45d0819a495c6"
+    }
+  ],
+  "old_accounting_replays": 0,
+  "new_simulations": 0,
+  "full_tests": "NOT_RUN_UNCHANGED",
+  "package": "NOT_RUN_UNCHANGED",
+  "cloud_ci": "NOT_REQUESTED_NO_CI_ALLOWED_BY_INPUT",
+  "upper_acceptance": "UNKNOWN",
+  "files": {
+    "FREEZE.json": "6ac6fbfe41c56be30c7a0ad98b68bd75a102d71fb3b4134c930660650fbd0268",
+    "SOURCES.json": "1b3afb50d5863967b0d88e344ed3d11c757e783e9fab7b3ce75ae2f1bb4aebb8",
+    "COMMON_TRADING_DATES.csv": "a5a55aa0153500c44efe24eccd02b4b5c4f6cfd6e256b427d7c1e6ec5b127443",
+    "PREFIX_NAV.csv": "e9238e9d875c717eaa6bca8209b1ac55746a784beea8d4a24e6fbe13d789626c",
+    "COMPARISON.csv": "3e726b6e6370c786c04fd6e99ff80ee9e9d46e5066ec22ffd0100a7e026c53a9",
+    "COMPARISON.json": "3619db2aa990ef57233c999c09974eaba84dbc54905235077f26f4292bd3f44f",
+    "LOCAL_CHECKS.json": "67a02bb5ef1424b94a0d9e4cd92bc7b3fb3bfbd78ac1a7f991bfa7e884f96894",
+    "freeze_sources.py": "f57a8f2f7569a6ac1dba1a0a425abfd50d86a9ef395590b8cbb41f48cad87e1a",
+    "derive_prefix.py": "c9afb1439555399d8b5a47f83dcfad6a61304d679b8865ec4b8729c4e219139b"
+  }
+}
