@@ -1,9 +1,9 @@
 # Codex Job State
 
 task_id: c2-prefix70-paired-20261026
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 input_path: CENTRAL/CODEX_INPUT.md
@@ -11,16 +11,16 @@ input_blob_sha: 14ff253783291ba6ffd2d69f56445fcff5b09382
 executor: C_AIStock_2 / Codey
 codex_session: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-accepted_input_blob_sha: null
-accepted_at: null
-accepted_publication_commit: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 14ff253783291ba6ffd2d69f56445fcff5b09382
+accepted_at: 2026-10-25T23:07:42.869600+00:00
+accepted_publication_commit: 85a467e83020e0b320a565734213ffc66dfaddc8
+native_receipt_turn_id: 01a17550-b36d-7f10-9b03-193f35c94cd1
 task_path: RESULTS/c2-prefix70-paired-20261026/TASK.md
 report_path: RESULTS/c2-prefix70-paired-20261026/REPORT.md
 completion_sha: null
 result_source_sha: null
-writer_status: NOT_ADMITTED
-writer_stopped: null
+writer_status: ACTIVE
+writer_stopped: false
 publication_base_commit: ae90099638f6b3ea236ef41b077cbb93260a5401
 previous_input_blob_sha: 2f9836db1375c450582d885736b55a844d550fed
 predecessor_task_id: c2-saved-evidence-review-20261024
@@ -84,3 +84,10 @@ decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
 
 原研究 source 332ebe985b527800a156263fb1e5b274c1b7d183 的 2 輪／6 歷史帳戶／0 新增 2026 與原研究 BLOCKED／completion_sha=null 歷史不變；本單計數另列，不歸零舊預算。既存本地驗證來源 e025d387fb6be7a3dbb849b3f4a3e3d99a609d57／closure d52d779dc7b86ebfbcd68a237a5b3424d6399768 與原 CI 39946714777 帳務未啟動、0 steps、未 PASS 的欠項各自保留。本單未執行 tests／package 或 CI，不以保存摘要冒稱本次驗證 PASS。
 
+
+## 本次真受理
+
+accepted_state_sha256: b126e4145ae1cb0c3059d760e91bce5ede84d12dcd956cfb568a841a628413bb
+admission_source: project-pairs:00000053 / source chat01a17400-155f-7333-82e6-4b00b0feefc0
+
+固定GitHub提交直接fetch/show核身分；原checkout ae90099乾淨，同task不存在，僅兩控制文件fast-forward；原C2唯一Writer。read_thread實見本次新turn inProgress，不沿用47／50。早期發布敘事保留，現況以結構化欄位為準。受理單次同步遠端後才做階段一。
