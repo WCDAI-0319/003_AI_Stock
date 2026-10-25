@@ -61,3 +61,17 @@ stopped_at_taipei: 2026-10-24T02:56:10.311266+08:00
 stop_reason: SAVED_EVIDENCE_REVIEW_DELIVERED_NO_FURTHER_EXECUTION_AUTHORIZED
 
 source已正常non-force push至main，遠端head一致，三份允許文件已完整Git讀回並與本機bytes相同。本單COMPLETE只表示本次限定審查交付；原Writer停止，沒有下一輪在跑或READY。零研究／帳戶／2026、零tests／package／核帳重驗、零CI／finalize。本地PASS引用既存回執，原研究CI欠項／completionnull與PIT界限不變。本單純文件提交[skip ci]，沒有自身CI PASS宣稱。原Agent／ClawCommander是否收件／驗收仍UNKNOWN，此處未代發Slack或轉送完整原研究／回執。
+
+## Bounded handoff supplement — saved non-REPORT evidence only
+
+supplemented_at_taipei: 2026-10-26T05:20:38.451734+08:00
+supplement_source: project-pairs:00000047 / source chat01a17400-155f-7333-82e6-4b00b0feefc0
+supplement_scope: HANDOFF_METADATA_ONLY_NOT_ADMISSION_REPLAY
+
+- Candidate A (primary integrated context) exact saved account ID: `a6a751acb76aa81e048802d0`; case: `known_weak_buy_veto / drift_deadband_F0 / OHLC / historical /35bps`. This account ID identifies one context of A, not six independent mechanisms.
+- Saved hash: receipt.json SHA-256 `f577e73ac938746edb01b10436f8eec4f7ff1ba275b28db25066d361cc7a84a4`, quoted from `RESULTS/c2-select-freshness-quality-20261022/LEDGER_INDEX.json` entry for that account, fixed research commit `332ebe985b527800a156263fb1e5b274c1b7d183`. Receipt source: `RESULTS/c2-select-freshness-quality-20261022/ledgers/a6a751acb76aa81e048802d0/receipt.json`; Git blob `d090ebf1a4d1039e4a92e7c3ac299c231946cf2c`. The SHA-256 is an already saved receipt-artifact hash, not a newly computed/revalidated hash or a universal hash of every A variant.
+- Fixed historical prefix cut point: UNKNOWN_NOT_PREDECLARED. Existing TASK at `a034c9d09bd8a59d9a6f5a3c221b3a910d96f03d` explicitly records a possible predeclared historical prefix question, and no new cutoff/budget/calculation authorized or started. No saved fixed cut point is established by the permitted evidence; do not substitute a full-period end date, pick a year, or consult REPORT to fill it.
+- Minimum proposal established by saved TASK: one fixed historical-prefix comparison of A against its own matched parent, conditional on upper-level value review and exact receipt reuse first. Unit: one paired comparison question; it does not establish a number of newly computed accounts. Actual prefix dates, required new-wallet count, research-round budget and runtime/computation cap: UNKNOWN_NOT_FIXED_IN_SAVED_EVIDENCE. Current supplement allowance/execution:0 research rounds,0 historical/forward accounts,0 new2026,0 tests/package/accounting/simulation/backtest/optimization/revalidation/CI/finalize. No numerical future cap or dispatch is created.
+- Required cut point/limits are missing: stop dependent handoff preparation here. Original Agent/Commander must establish any later concrete proposal/authorization through their existing lawful scope; this supplement does not grant computation, new data access, replay or subsequent dispatch. No REPORT text was read/copied in this supplement; no raw receipt, private chat, credentials or data forwarded.
+
+Original COMPLETE/STOPPED/writer_stopped=true, acceptance/turn `01a16a18-558f-7063-bf2e-fe0daa5e70af`, INPUT blob `2f9836db1375c450582d885736b55a844d550fed`, completion/result source `f9378baf3a3ffb141fade870641812eec5445dcb`, receipts/counters/results/history remain unchanged. Only this section is appended to the two permitted files; normal non-force document push uses [skip ci]. No new admission, original research revival, model/permission/method/Champion/LIVE change or next work. Stop after supplement; upper receipt/acceptance is not claimed.
