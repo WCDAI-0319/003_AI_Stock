@@ -1,11 +1,11 @@
 # Fixed earliest 70% historical prefix paired study
 
 task_id: c2-prefix70-paired-20261026
-status: RUNNING
-writer_status: ACTIVE
-writer_stopped: false
-completion_sha: null
-result_source_sha: null
+status: COMPLETE
+writer_status: STOPPED
+writer_stopped: true
+completion_sha: 95fa3cd7658830a79ff48ab9853fc99b66d9d15e
+result_source_sha: 95fa3cd7658830a79ff48ab9853fc99b66d9d15e
 executor: C_AIStock_2 / Codey; original sole Writer/calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_receipt_turn_id: 01a17550-b36d-7f10-9b03-193f35c94cd1
@@ -110,3 +110,12 @@ A49.671293969x versusparent48.574640104x; CAGR0.860301533 versus0.853711975; MDD
 Three affected toy checks PASS, nofulltests/package, original two savedaccountingPASS matched exactdaily hashes and reused withoutreplay. Source/date/fee/init/provenance/freezechecks passed; original CODE/MODEL/tests unchanged. Required checks and bothstages within60min, calculation stopped. REPORT/RUN_RECEIPT/VERIFICATION preserve actualmethods andremainingPIT/execution/CI/upper UNKNOWN. No extra study,2026, newdata, API/helper/permission, CI/finalize. MDD is tradeoff only; no automatic adoption. Source push andfinalWriterstop recorded after publication.
 
 Admission remote receipt:1353afbf07533af46319d899902c4ceb21fd7396 pushed and read back before substantive timer started. Source/required checks complete; subsequent operations are publication/stop only.
+
+## 本單交付停止
+
+stopped_at: 2026-10-25T23:16:01.717790+00:00
+stopped_at_taipei: 2026-10-26T07:16:01.717790+08:00
+stop_reason: FIXED_PREFIX_PAIR_AND_REQUIRED_EVIDENCE_COMPLETE_NO_ADDITIONAL_COMPUTATION
+upper_acceptance: UNKNOWN
+
+本單COMPLETE僅此固定前綴比較交付，原Writer已停止。成果source 95fa3cd7658830a79ff48ab9853fc99b66d9d15e 正常non-force push至003 main，遠端head一致，本單全部交付物與STATE完整Git讀回匹配。1輪分析、0新歷史帳戶、0新2026；兩保存帳戶僅新導出前綴指標，不冒稱既存exact-prefix結果或獨立新帳戶回測。兩階段／必要核驗377.659秒，未超60分鐘，之後只做保存發布停止。局部toy／身分／日期／凍結檢查PASS，不是整套tests/package／新核帳／source CI PASS。本單依INPUT禁開CI，所有提交skip，不重試原CI或finalize。舊CI39946714777帳務0steps未PASS、PITproxy及前案歷史保持；上層核收UNKNOWN。此處未代發Slack或轉交受拒原文／完整回執／raw；原Agent交必要摘要與來源由總管裁定。沒有第二輪、下一題或Champion/LIVE自動採納。
