@@ -50,3 +50,13 @@ accepted_publication_commit: 87d523ef4ce024d43c0c0f186993d1f37695eeed
 admission_source: Current human Do in original C2 chat
 
 最新GitHub INPUT／STATE已讀，原工作目錄18db5f7乾淨、本單路徑不存在，僅兩控制文件fast-forward。本次read_thread實見新turn inProgress；前一個Do turn為interrupted且未見工具執行，不移用其回執。本單單次受理，非重送56／53／47／37，不新增Writer。現況以結構化欄位為準，舊發布敘事留作歷史。
+
+## 既存KPI補交已整理
+
+summary_source_sha: 23c76b8cc537e6bd888606afa3dedee8ed1b3d98
+summary_source_blob_sha: 377ddc8275c3f770d66a26b1635c9d27628151bd
+work_performed: SAVED_KPI_AND_STORED_DELTAS_DOCUMENT_DELIVERY_ONLY
+slack_delivery: UNKNOWN_NOT_SENT_HERE
+root_acceptance: UNKNOWN
+
+兩段KPI／既存差值與一項下一步建議存同單RESULT_SUMMARY.md；0研究／新帳戶／2026，未重算或重驗，原方法／結果／CI欠項不變。原Agent直接回Root，本TASK留接球摘要，不增總管批准或治理。發布後保存source／停止，不啟動建議中的研究。
