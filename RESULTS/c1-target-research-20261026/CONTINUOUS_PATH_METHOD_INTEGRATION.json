@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "fip-primary-method-research",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "d2caa417fefd1d2dc2ff83043938818e4175916e918743677c315885726ca39e",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "KEEP_ASSIGNED_SOURCE_ACCESS_GAP_NO_HELPER_POLICY_APPROVAL",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_followup": "Root independently obtained primaryauthors2012slides fromSWUFE and institutional2012record, verifying older-version IDformula.2014fulltext/zeroandmissing details remain UNKNOWN. Root separately proposes declared60session/zero-convention/ID<0 adaptation, not replication; helper didnot approve/test it."
+}

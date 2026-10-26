@@ -1,0 +1,21 @@
+{
+  "batch": 25,
+  "declared_at": "2026-10-26T10:59:38.442458+00:00",
+  "kind": "POSITIVE_MECHANISM_FIXED_CONTEXT_TRANSFER_INPUT_DIAGNOSIS",
+  "design": "NET_SHADOW_CONTEXT_TRANSFER.md",
+  "design_sha256": "f99f8b5b7123c08ad8842d732d354a714aa9faeb154ead81caa1acf0d05efe03",
+  "module_sha256": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "parent_historical_id": "c7c57a57e07f1034009d8d13",
+  "parent_receipt_sha256": "80ed0154a3e9e0f7bf1b997c524821aef05ca2915fa6c5b8d2c3418e0a84c3ad",
+  "positive_mechanism_evidence": {
+    "OHLC": "8f329b1f8fdc702d0919b7be",
+    "OLHC": "6427875a47a390d0868fd1d0"
+  },
+  "rule": "Same new-positive net shadow math applied to different saved fullA193x8/allQ parent, only4modeledfields. Preserve full-drift raw/long/allQ/probe/recycle/hardrules. Zero-fee/prefix/savedrisk andstate effect only,no returnscoring or2026 read.",
+  "new_native_long_generation": 0,
+  "new_source_or_quotes": 0,
+  "source_correction_replay": 0,
+  "screen": "If allidentities/clock/positive-reference checks and some target effect, may separately predeclareonehistory. Not performance evidence; noparameter variants."
+}

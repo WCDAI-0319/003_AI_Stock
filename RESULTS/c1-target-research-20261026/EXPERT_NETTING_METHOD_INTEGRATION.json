@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "expert-netting-method-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "becd503acc03802cafd998592b878248f8200784130bb321530d6dc3180ee1de",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "REJECT_PROPOSAL_NO_NUMERICAL_DIAGNOSIS_OR_WALLET",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_verification": "Root reread existing Planner32/55/56 andP3targetcomposition; confirms single error perasset fromone target/holdings/NAV and unified reservation. Claimed redundant expertorders are not an identified currentparent defect. No numericaltesting or rescan allowed to invent evidence. Remaining mix would violate fixednegative boundary without independentbasis.",
+  "next": "Preserve original task/writer/evidence and explicit method-evidence gap; no allstrategiesexhausted or completion claim."
+}

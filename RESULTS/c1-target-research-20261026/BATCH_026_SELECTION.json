@@ -1,0 +1,16 @@
+{
+  "batch": 26,
+  "status": "REJECTED",
+  "id": "8a5c666d38bae461deb6bcb3",
+  "multiple": 144.7354358446437,
+  "wins": 9,
+  "matched_parent_id": "c7c57a57e07f1034009d8d13",
+  "matched_parent_multiple": 193.0909225697817,
+  "matched_parent_wins": 8,
+  "current_best9_multiple": 178.05427629532156,
+  "reason": "9wins improved from matched8, but144.735436x below predeclared global9winbest178.054276; fixed wealth screen fails. No OLHC-parent/candidate accounts or own2026, no parameters revised.",
+  "new_forward": 0,
+  "no_OLHC_followup": true,
+  "accounting": "PASS",
+  "limits": "Finite transfer negative; not general failure of cost-aware signals or impossibility."
+}

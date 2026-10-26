@@ -1,0 +1,10 @@
+{
+  "kind": "METADATA_ONLY_CORRECTION",
+  "original_declaration_sha256": "c51e2391ca8b82fddcb271893c3c8dfd3553ff59cb787f91a17b47556458a119",
+  "parent_id": "c7c57a57e07f1034009d8d13",
+  "actual_receipt_sha256": "80ed0154a3e9e0f7bf1b997c524821aef05ca2915fa6c5b8d2c3418e0a84c3ad",
+  "declared_parent_multiple": 193.0909225727734,
+  "exact_saved_parent_multiple": 193.0909225697817,
+  "selection_affected": false,
+  "reason": "Parent193x8 narrative field overprecision corrected to saved receipt; selection used exact fixed global9win178.054276 not this narrative scalar. Original declaration/payload/receipt/results preserved, no rerun."
+}

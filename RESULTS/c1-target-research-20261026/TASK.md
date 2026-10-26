@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: RUNNING
-writer_status: ACTIVE
-writer_stopped: false
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -17,13 +17,13 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 17
-historical_wallets_used: 16
-forward_wallets_used: 6
-current_selected_version: confirmed_regime_first_quality_strong_recycle
+research_rounds_used: 29
+historical_wallets_used: 27
+forward_wallets_used: 7
+current_selected_version: net_shadow_first_quality_strong_recycle
 current_historical_wins: 9
-current_historical_multiple: 160.32657409440688
-current_2026_return: 0.7160200180353704
+current_historical_multiple: 178.05427629532156
+current_2026_return: 0.6303453499154881
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 
@@ -289,3 +289,41 @@ STARTED B024 ownnet-shadow2026 id5f681fcc7410bf398165a7a8; frozenhistory/OLHC,or
 DONE B024 ownnet-shadow2026 id5f681fcc7410bf398165a7a8 return0.6303453499154881 benchmark0.7629156310850786 passFalse; no additionaldiagnostic/reselection.
 
 Checkpoint5:net178.054276x9/OLHC175.001828x9,ownonce2026+63.034535%FAIL;32accountingPASS/51tests/packagePASS;25units(22accountbatches/3diag).No mixingoldsourcecorrected160/71.602policy. Nextunchangedpositivecostmechanism transfer to oldfullA193x8allQ historicalcontext,stillRUNNING.
+
+B025 fixed-context transfer input diagnosis declared after net-cost historical positive in two paths. Saved originalA193x8allQ parent exact; only4features from sameunchanged net model. No2026/newsource/fee-windowmix edits,zero wallets.
+
+B025 net-shadow input diagnosis:targetchange269 routerfractionchange269; zero-fee/prefix/savedrisk/stockclassesPASS,zero wallet/forward.
+
+B026 one normal OHLC transfer candidate declared after269causalinputtargetchanges. Only4netfeatures vsoriginalA193x8allQparent; need9wins/>=70/wealth>global9win178.054276. No2026 inthisbatch.
+
+STARTED B026 OHLC one normalhistorical net-shadow id8a5c666d38bae461deb6bcb3; independent continuous1m same35bps/no forward.
+
+DONE B026 net-shadow OHLC id8a5c666d38bae461deb6bcb3 multiple144.7354358446437 wins9; historicalselectionstillrequired/noautomaticforward.
+
+B026REJECTED:netfullA144.735436x9 improves old8wins but below fixedglobal9winwealth178.054276;zeroOLHC/own2026,novariants. SavedfillaccountingPASS33total.
+
+B027 sign-path input diagnosis declared after rootverified older primaryformula, helperfulltextaccessgap retained.4testsPASS,0wallet/forward; new60day/zero/missing conventions explicit, originalsource only.
+
+B027 sign-path input effect:active647 filterdays647 rawchanged945;400rowID/native/drift/netprefixPASS,zero wallet/forward.
+
+B028 one normal historical sign-path candidate declared after647knownfilterdays/945rawtargetchange and400rowprefixchecks. Need9/>=70/wealth>178.054276; noforward authorized andno variant scan.
+
+STARTED B028 one normal historical sign-path candidate id4eb87cae5d792a90c39490e8; no own2026/newsource or parameter scan.
+
+DONE B028 sign-path id4eb87cae5d792a90c39490e8 multiple136.9874932351327 wins8; fixedhistoricalselectionrequired/noautomaticforward.
+
+B028REJECTED:signpath136.987493x8, fixedhistoricalscreenfails;noown2026/noIDvariants. SavedfillaccountingPASS34total.
+
+Checkpoint6:34accountingPASS/55tests/packagePASS,29units;latestfrozennet178x9 own2026+63.034535%FAIL. FullAtransfer144x9/signpath136x8 rejected noownforward/variants. Existingstructuralhelper nettingmethodreviewactuallydispatchedpending, no newwallet/forward authority. SameoriginalC2L3continues,notCOMPLETE.
+
+Expert-netting proposalREJECTEDbeforeanynumericaldiagnosis/wallet:existingPlanneralreadyone-perasseterrorandreservation, no redundantdemanddefect; remainingdynamicmix lacksindependentbasis undernegative boundary. Root sourceverified; noaccount/forward. Method evidencegap requires existingAgent/ClawCommander researchdirection,notordinaryGO/noexhaustionclaim.
+
+## Same-task method blocker after checkpoint6
+
+blocker_type: METHOD_EVIDENCE_REQUIRED
+stopped_at: 2026-10-26T11:37:50.162599+00:00
+handoff_path: RESULTS/c1-target-research-20261026/METHOD_BLOCKER_AND_HANDOFF.md
+
+Expert-netting review actually completed/rejected:existingPlanneralreadyonefinalerror/asset and unifiedreservations, no identifiedduplicate-demand defect; remainingdynamicmix lacks independentbasis underdeclared stoprules. Root verifiedsource. No netting numericaldiagnosis/wallet/forward.11actualmethodfinals9CALL_BOUND2formalunbound; allhelpersdone. Current supported hypotheses evaluated, no grounded lawfulnextcandidate identified; this is a method-evidence gap,notround/quota/CIstopor universalimpossibility. Preserve34accountingPASS/55tests/packagePASS,normal178x9and own2026+63.034535%FAIL,sourceexception1/1,originalowner/task/input unchanged. ExistingAgent/ClawCommander needs adjudicate a different mechanism plus legalhistoricalevidence beforeoriginalwritercontinues; no newroutineGO/task/writer or blindvariants. NumericalwriterSTOPPED,goalfalse,completion_sha=null; no backgroundprocess/Slackdelivery claim.
+
+Final checkpoint6 methodhandoff:BLOCKED/METHOD_EVIDENCE_REQUIRED,originalowner retained/numericalwriterSTOPPED,goalfalse/completionnull. ExistingAgent/ClawCommander independentnewmechanism/evidence needed; no routineGO/newtask/sourceexceptionrenewal. All34PASS/55tests/package retained, no science replay or netting numericalwork. Full METHOD_BLOCKER_AND_HANDOFF saved; SlackdeliveryUNKNOWN.

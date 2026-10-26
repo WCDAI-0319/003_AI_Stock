@@ -1,0 +1,19 @@
+{
+  "batch": 27,
+  "declared_at": "2026-10-26T11:14:39.008875+00:00",
+  "kind": "NEW_CONTINUOUS_PATH_CORE_INPUT_DIAGNOSIS",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "parent_multiple": 178.05427629532156,
+  "design": "CONTINUOUS_PATH_DESIGN.md",
+  "design_sha256": "92ef3e0134996518f063de9dd27a842f4ca6f4669293f3469af50265c95b5bee",
+  "module_sha256": "daf6cd27500199813547659aa6678c6cdb2bd8c1211095a9431d0ccff9c5c28c",
+  "net_model_sha256": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "rule": "One root-adapted60observedreturn ID<0 coreeligibility seam BEFORE financialpercentile. AnyoriginaleligibleUNKNOWN bypassnewfilterthatday, ownmembershipstate retained. Originalfinancial/guards/parameters unchanged, newcore/drift/conditional/netshadow dependencies recomputed. Diagnose rawmembership/output effect and400rowprefix only,no returns or2026.",
+  "screen": "Some filtered originaleligible names and some changed rawtargets with source/causal checks, otherwise declinezero wallets. Mechanismoperation not profitability.",
+  "tests": "4 new testsPASS after missing-module RED: same cumulativegain different signpath, explicitzerodenominator, strictobserved/missing/prefix, actualcoreseam/unknown-day bypass",
+  "source_correction_replay": 0,
+  "new_quotes": 0,
+  "limits": "2012primaryslides/formula, not2014full-paper replication.60day/zero/missing/filter choices are new assumptions. No sourcePITupgrade or newOOS."
+}

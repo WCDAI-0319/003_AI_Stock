@@ -1,0 +1,11 @@
+{
+  "status": "REJECTED",
+  "id": "4eb87cae5d792a90c39490e8",
+  "wins": 8,
+  "multiple": 136.9874932351327,
+  "parent_multiple": 178.05427629532156,
+  "reason": "136.987493x8 fails fixed9win/strictwealthparent178 screen; no own2026 or further horizon/threshold/zero/missing/rank variants",
+  "new_forward_accounts": 0,
+  "accounting": "PASS",
+  "limits": "One declared older-formula adaptation failure does not reject original paper generally."
+}

@@ -1,0 +1,31 @@
+{
+  "batch": 28,
+  "declared_at": "2026-10-26T11:18:45.601534+00:00",
+  "version": "continuous_path_net_shadow_first_quality_strong_recycle",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 0,
+  "period": "2017-2025",
+  "path": "OHLC",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "parent_multiple": 178.05427629532156,
+  "parent_wins": 9,
+  "design": "CONTINUOUS_PATH_DESIGN.md",
+  "design_sha256": "92ef3e0134996518f063de9dd27a842f4ca6f4669293f3469af50265c95b5bee",
+  "module_sha256": "daf6cd27500199813547659aa6678c6cdb2bd8c1211095a9431d0ccff9c5c28c",
+  "net_model_sha256": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+  "runner_sha256": "80e07598898e522cc01e9d39a40fa301f1039735eee1d185874a10694e218a20",
+  "input_diagnosis_sha256": "73952a66a5af4bc31b01a30370213ed52bf6abf960040749ec235ce7554b0e1f",
+  "input_evidence": {
+    "known_filter_days": 647,
+    "filtered_effect_days": 647,
+    "new_native_changed_days": 922,
+    "new_conditional_core_changed_days": 945,
+    "prefix_rows": 400
+  },
+  "selection": "All9annualwins,>=70x andstrictwealth>parent178.05427629532156 plus saved-fillaccounting/clock/hardrules. Otherwise reject,noown2026,no IDwindow/threshold/zero/missing/rankvariants. MDD onlydisclosed.",
+  "estimated_simulator_seconds": 10,
+  "new_quotes": 0,
+  "new_financial_sources": 0,
+  "source_correction_replay": 0,
+  "limits": "One explicit rootadaptation from older primaryformula, not2014paper replication or newOOS. Originalfinancialproxy/quote/execution simplifications retained, no sourceupgrade."
+}
