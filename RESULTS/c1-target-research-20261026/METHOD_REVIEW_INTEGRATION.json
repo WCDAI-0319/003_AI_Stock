@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "history-method-design",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.spawn_agent",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "a1bf08d595db6323e3e3ce59db37d09f29e88fc300eb5a5235363d0e180b57dc",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "CONDITIONALLY_ADOPTED_FOR_HISTORICAL_RESOURCE_EVIDENCE_ONLY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "parent_adoption": "Conditional research proposal only; root must establish historical recurring structural BUY exclusion before spending a new account. Do not directly use eligible_unsubmitted, fill failures or holdings gap as resource cause. No financial/price threshold retune.",
+  "root_scope": "MainL3 unchanged, soledata/accountcalculator. Helper no2026 or calculation. Unknownhistoricalnoveltyoutsidefourreadscopes tobechecked byroot."
+}

@@ -1,0 +1,25 @@
+{
+  "batch": 2,
+  "version": "confirmed_regime_quality",
+  "declared_at": "2026-10-26T06:42:30.708626+00:00",
+  "rule": "Preserve original core membership/exposure. At each known close j, choose fullsame-membership naturaldrift allocation iff original market_allowed(f,j,0050) (two originalUP observations); otherwise nativeallocation, includingUNKNOWN. Recompute original core shadow for thisworkingversion; original Aqualitygate/probe/deadband.05/quota6 unchanged.",
+  "historical_basis": "Saved nativeA149.2843x/8wins andfull-driftA166.3066x/8wins; symmetric shrink50base144.5475x/9wins andqualityinteraction144.2413x/9wins show unconditionalweightretention/averagingandgateinteractionhave tradeoffs. Test pre-existing marketconfidence ascondition for letting relativepriceweights drift, instead of constantaveraging. No year/ticker conditions or newthreshold.",
+  "controls": [
+    "original_A166.306636/8",
+    "native_A149.284283/8",
+    "shrink50selected144.547548/9",
+    "same35bps0050"
+  ],
+  "selection": "Historyonly strictannualwins thenmultiple; ownAparentpositive if >8wins or8wins higherwealth; forwardonlyifnewcandidate9/9and>=70 AND wins/wealthpreferredtohistory-selectedbest. No testingworsehistoricalvariant toshop2026.",
+  "new_historical_accounts": 1,
+  "new_forward_accounts_at_most": 1,
+  "estimated_seconds": 90,
+  "observed_forward_diagnostics_so_far": [
+    "original_A",
+    "shrink50"
+  ],
+  "anti_overfit": "Declaredafterthoseoutcomes; neither2026date/stocks norreturn usedtosetmarketpredicate/threshold/rule. Continuationtrigger targetnotmet only; hypothesis independenthistoricalmechanism. Multipleobserveddiagnosticsselectionbiaspreserved.",
+  "scope": "Full2017-2025, noOLHC/additionalalpha/ticker/yeargrid",
+  "cost_bps": 35,
+  "path": "OHLC"
+}

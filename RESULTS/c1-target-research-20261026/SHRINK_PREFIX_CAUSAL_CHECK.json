@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "historical_prefix_rows": 2194,
+  "targets_exact_equal": true,
+  "new_source_downloads": 0,
+  "not_recomputing_strategy": true
+}

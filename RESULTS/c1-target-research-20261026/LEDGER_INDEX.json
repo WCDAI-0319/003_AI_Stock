@@ -1,0 +1,95 @@
+{
+  "task": "c1-target-research-20261026",
+  "accounts": [
+    {
+      "id": "1f062daf1d8a9b6c0bc3ca01",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "original_A",
+        "period": "2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/1f062daf1d8a9b6c0bc3ca01",
+      "receipt_sha256": "7834057360464a00b80ff46cef17906da9cf4a608b0ecd2f92dc9ea0c82a9d58"
+    },
+    {
+      "id": "a7979286d58b0ec673a9028a",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "shrink50",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/a7979286d58b0ec673a9028a",
+      "receipt_sha256": "e1fd7bec27063de42e8761dcdcfc32e2798af96dc7df557c86185cbdcbc10f38"
+    },
+    {
+      "id": "ad9e67c1ef8f8ac2956f34fb",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "shrink50_quality",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/ad9e67c1ef8f8ac2956f34fb",
+      "receipt_sha256": "6e20a3ed8f29669786995261f34dc7e5c7640c180805edf774216a53845c95c9"
+    },
+    {
+      "id": "dd3308a3d5ee852a63df30f1",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "shrink50",
+        "period": "2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/dd3308a3d5ee852a63df30f1",
+      "receipt_sha256": "620d0410da60c07b701353a6d00052522a66dc3bad8987224cf5cefc6edc99fc"
+    },
+    {
+      "id": "ff2d1986795f1180c0eb3374",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "confirmed_regime_quality",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/ff2d1986795f1180c0eb3374",
+      "receipt_sha256": "11c8e4234f0f9af0e23cea4928ac78ef253cddd90094fea8890dd3272644ab6b"
+    },
+    {
+      "id": "bb3ee92a8049868f393b243f",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "confirmed_regime_quality",
+        "period": "2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/bb3ee92a8049868f393b243f",
+      "receipt_sha256": "195070e9de3fe04e859d97761af69d322aa8838cdc76d35d3f63ee20adf7102d"
+    }
+  ]
+}

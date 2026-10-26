@@ -1,0 +1,10 @@
+{
+  "selected_version": "shrink50",
+  "selected_historical_id": "a7979286d58b0ec673a9028a",
+  "rejected_interaction_version": "shrink50_quality",
+  "reason": "Both9/9; fixed selection picks higher144.547547564 vs144.241322288, weakgateinteractionnotusefulonshrink; not selected from2026",
+  "selected_at": "2026-10-26T06:36:43.704611+00:00",
+  "own_2026_diagnostics_before_selection": 0,
+  "next_historical_route_if_needed": "Only independent historical evidence/mechanism; no2026 date/ticker/threshold feedback, exactcompletedcasesreuse",
+  "historical_freeze_file": "HISTORICAL_FREEZE_shrink50.json"
+}

@@ -37,9 +37,9 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 0
-historical_wallets_used: 0
-forward_wallets_used: 0
+research_rounds_used: 3
+historical_wallets_used: 3
+forward_wallets_used: 3
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
 activation: SLACK_DIRECT_PROJECT_AGENT_DO_JOB
@@ -54,3 +54,15 @@ accepted_publication_commit: bb3f2ea701013ac0a267ba297ccc836097e339f4
 admission_source: Current human Do in original C2 chat
 
 最新GitHub發布與INPUTblob已核，原b62eb50乾淨／同TASK不存在，僅兩控制檔fast-forward；read_thread實見此新turn inProgress。原C2唯一Writer／計算者，不用56或前次Do冒充；單次同步後實質研究。舊發布未受理敘事保留作歷史，現況見結構化欄位。主L3／SOL_HIGH不變、observed UNKNOWN。未達全部目標不以checkpoint／輪次結案；無背景常駐能力宣稱。
+
+## 實質checkpoint1（繼續研究，非COMPLETE）
+
+goal_met: false
+current_historical_wins: 9
+current_historical_multiple: 146.8033510653581
+current_selected_version: confirmed_regime_quality
+current_2026_return: 0.7190497129010027
+benchmark_2026_return: 0.7629156310850786
+local_evidence: SIX_NEW_SAVED_FILL_ACCOUNTING_PASS_TARGETED_TESTS_AND_PACKAGE_PASS
+
+3有限批次（含原A基線診斷）、3歷史／3曝光2026新帳戶；歷史門檻可過、同一身份2026尚未過，保持RUNNING／completion_sha=null，不以批次到點結案。下一步只依歷史核資源排擠與有限新機制，不追2026門檻／股票。主L3原C2唯一計算者；一個L5只讀方法helper已完成，不讀2026或計算。沒有source CI PASS、沒有假稱Slack已送／背景自動續作，詳細原TASK／REPORT／分享摘要可供原Agent回Root。

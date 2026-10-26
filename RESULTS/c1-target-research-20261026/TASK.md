@@ -17,9 +17,9 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 0
-historical_wallets_used: 0
-forward_wallets_used: 0
+research_rounds_used: 3
+historical_wallets_used: 3
+forward_wallets_used: 3
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
 
@@ -47,3 +47,53 @@ Brainstorming/writing-plans andprojectresearch/performance/validation apply; fix
 Before reading newA2026 result, the next historical proposal is fixed symmetric core-weight shrinkage: blend originalnative core targetweights and same-membership natural-drift core targetweights 50/50 at each prior-known row, preserving membership and totalexposure, and recompute the associated originalcore-shadow features for that workingversion. This is a new finite regularization hypothesis, not anchor/repricing/X/bridge or a year switch. Motivation solely already-saved2017-2025: nativeF0A149.284283x anddriftdeadbandA166.306636x both8/9 with differentfailedyears, and originalanchornegative/driftpositive suggests fullrigidretention vsfullprice-drift tradeoff, not universal lowturnoverbenefit. Fixed .5 is symmetric shrinkage, no alpha grid/failedyear/ticker scan. Counterfactual behavior must be tested on full2017-2025 continuousaccount with ownnative/drift parents andstrictannual0050beforeanycandidateforwardtest. First test basewithoutquality; only if basehaspositivehistoricalsupport may combineexistingpositiveAqualitygate as necessaryinteraction. Failure retainedandnewquestionneeds independenthistoricalmechanism.2026 not used tochoose thisblend, threshold, candidates orselection.
 
 First exactA2026 diagnostic is mandated separately on already frozen originalA (known_weak_buy_veto/drift_deadband_F0/OHLC/35bps; originalhistoricala6a751acb76aa81e048802d0, receiptf577e73ac938746edb01b10436f8eec4f7ff1ba275b28db25066d361cc7a84a4). OriginalA historical8/9/166.306636x doesnotmeetnew9/9 condition regardlessforwardoutcome; itsforwardvalueUNKNOWN untiloneactualdiagnostic. Parents+56.4101%notA.2026canbeobservedonlyonceperexactfrozenversion; testledgerpreservedacrosscheckpoints; no tryingtomakeitwin. Allmulti-diagnosticselectionbiasmustremain disclosed.
+
+Admissiona6a05c5f07a996b76a801bc264bd55a2d4d6f630pushed/readbackmatched. BATCH000fixedA2026 andBATCH001history-only symmetric50/50 shrinkage predeclared before anynew2026outcome. Shrinktests RED missingmodule then3GREEN(exit0); no engine run yet. No source/permissionfailure.
+
+STARTED 2026 original_A id1f062daf1d8a9b6c0bc3ca01; attempt counted even iffailure, no automaticreplay.
+
+DONE 2026 original_A id1f062daf1d8a9b6c0bc3ca01 multiple1.6746410763524442 winsNone return0.6746410763524442 target_metFalse; next historical research must remain independentof2026 feedback.
+
+STARTED historical shrink50 ida7979286d58b0ec673a9028a; attempt counted even iffailure, no automaticreplay.
+
+DONE historical shrink50 ida7979286d58b0ec673a9028a multiple144.54754756407408 wins9 return143.54754756407408 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED historical shrink50_quality idad9e67c1ef8f8ac2956f34fb; attempt counted even iffailure, no automaticreplay.
+
+DONE historical shrink50_quality idad9e67c1ef8f8ac2956f34fb multiple144.24132228779513 wins9 return143.24132228779513 target_metTrue; next historical research must remain independentof2026 feedback.
+
+BATCH001 historical shrink50a7979286d58b0ec673a9028a:144.547547564x/9wins/>=70 PASS localhistorytarget. Necessary existingpositivequalityinteractionad9e67c1ef8f8ac2956f34fb:144.241322288x/9wins, lowerwealth, rejectedrelativebase. Selectandfreeze shrink50beforeitsonce2026, nottestlowerhistoryvariant inforward. Thisdoesnotcompletetaskbeforeforwardandrequiredvalidation/robustness.
+
+STARTED 2026 shrink50 iddd3308a3d5ee852a63df30f1; attempt counted even iffailure, no automaticreplay.
+
+DONE 2026 shrink50 iddd3308a3d5ee852a63df30f1 multiple1.4683462260661826 winsNone return0.4683462260661826 target_metFalse; next historical research must remain independentof2026 feedback.
+
+Affected localchecks: shrinkmodule3tests RED/GREENPASS;4newwalletsaved-fill accountingPASS, exact2026workingtargethistoricalprefixmatch2194rows; no oldaccountstrategyrerun or CI. Overallgoalnotmet;continueindependenthistoricalroute sameTASK.
+
+STARTED historical confirmed_regime_quality idff2d1986795f1180c0eb3374; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_quality idff2d1986795f1180c0eb3374 multiple146.8033510653581 wins9 return145.8033510653581 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED 2026 confirmed_regime_quality idbb3ee92a8049868f393b243f; attempt counted even iffailure, no automaticreplay.
+
+DONE 2026 confirmed_regime_quality idbb3ee92a8049868f393b243f multiple1.7190497129010027 winsNone return0.7190497129010027 target_metFalse; next historical research must remain independentof2026 feedback.
+
+Independenthelperhistory-method-design requestedL5/ASTRA_MEDIUM/gpt-6-astra/medium bysameTASKruntime_snapshot, actualspawnreturned/root/history_method_design; mainstaysL3/SolHigh. Nativecall/packet savedignoredDATA/local, formalcompletionpending. Readonlyfourpaths, no2026/RAW/accountcalc/writes/Git/Slack; firstrelative-pathreadsresolvedwronginheritedcwd andfailedbeforecontent, correctedonlytoexact003repoROOT. No accessdenialbypass orconfigurationcertificationclaim.
+
+Helperhistory-method-design actualFINAL_ANSWER integratedwith matchingpacket/nativecall/spawnresponse; completion_verified=True, eventdigest=a1bf08d595db6323e3e3ce59db37d09f29e88fc300eb5a5235363d0e180b57dc. ThiscorrelationisnotmethodPASS or observedmodelcertification. Adopt onlyconditionalbuyexclusion-wait research, needprove recurring historicalcapital/ticket exclusion andcheck oldnoveltyfirst; no newaccountyet. Helpercompleted/stopped, no duplicateeventconsumption.
+
+## Substantive checkpoint1 — not COMPLETE
+
+checkpoint_at: 2026-10-26T07:06:20.480844+00:00
+goal_met: false
+current_history_selected_version: confirmed_regime_quality
+current_historical_wins: 9
+current_historical_multiple: 146.8033510653581
+current_same_identity_2026_return: 0.7190497129010027
+benchmark_2026_return: 0.7629156310850786
+research_round_count_definition: Executed bounded batches includingBATCH000 mandatedAforwarddiagnostic; BATCH001 history/interaction+selectedonceforward; BATCH002 historical+selectedonceforward
+research_rounds_used: 3
+historical_wallets_used: 3
+forward_wallets_used: 3
+
+SixcaseaccountingPASS, shrink/confirmed6targetedtestsREDGREEN plus shrinkregressionPASS, packagecommandexit0/sourceidentityPASS; nofullsuite/CI. BATCH002oneforwardfailedgoal, neverretuneconfirmation/dates/tickers orrerunidentity. Continueindependenthistoryresearch, noaggregatebudgetgate/COMPLETE/STOPPED. Methodhelperfinal CALL_BOUND completionverified eventa1bf08d595db6323e3e3ce59db37d09f29e88fc300eb5a5235363d0e180b57dc consumedonce, rootconditionallyadoptsbuyresource-waitproposal onlyafterhistoricalevidence/noveltycheck. Helperdone, mainstillACTIVE; no researchfork/secondcalculator. Nextresearchsource-onlytrace/targetdiagnostic ifneeded, notnumericalwalletreplaytopatchpaper.

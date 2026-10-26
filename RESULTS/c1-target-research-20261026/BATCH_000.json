@@ -1,0 +1,21 @@
+{
+  "batch": 0,
+  "kind": "Mandated fixedA one-time2026diagnostic",
+  "version": "original_A",
+  "historical_source_id": "a6a751acb76aa81e048802d0",
+  "historical_receipt_sha256": "f577e73ac938746edb01b10436f8eec4f7ff1ba275b28db25066d361cc7a84a4",
+  "historical_multiple": 166.30663553509743,
+  "historical_wins": 8,
+  "cutoff": "2026-10-12",
+  "new_forward_accounts": 1,
+  "new_historical_accounts": 0,
+  "estimated_simulation_seconds": 15,
+  "estimated_validation_seconds": 30,
+  "no_tuning_or_selection_from_forward": true,
+  "task": "c1-target-research-20261026",
+  "declared_at": "2026-10-26T06:32:54.596969+00:00",
+  "path": "OHLC",
+  "bps": 35,
+  "initial_capital": 1000000,
+  "new_source_downloads": 0
+}

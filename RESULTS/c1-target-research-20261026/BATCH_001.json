@@ -1,0 +1,28 @@
+{
+  "batch": 1,
+  "kind": "History-only symmetric core shrinkage",
+  "version": "shrink50",
+  "rule": "Exactly .5 original native core weights +.5 same-membership natural-drift core weights, preserve total exposure; original core-shadow recomputed for this workingversion",
+  "policy": "Original drift_deadband_F0 stable_gate.05, probe/cash andquota6 unchanged; initially no qualitygate",
+  "period": "2017-2025",
+  "controls": [
+    "savednativeF0",
+    "saveddriftdeadbandF0",
+    "same35bps0050"
+  ],
+  "selection": "Strictannualwinsvs0050 thenwealth; positive_vs_parent if wins>8 or wins==8 andmultiple>159.65453087060138; overallhistorytarget9/9 and>=70x; MDDdisclosedonly",
+  "new_historical_accounts": 1,
+  "conditional_extra_historical_accounts": 1,
+  "conditional_rule": "Only if shrink50historicallypositive, test existingpositiveAqualitygate interaction onshrink50 asoneadditional fixedcandidate",
+  "estimated_simulation_seconds": 30,
+  "estimated_validation_seconds": 60,
+  "declared_before_any_new_A_forward_result": true,
+  "no_alpha_grid": true,
+  "no_new_2026_candidate_selection": true,
+  "task": "c1-target-research-20261026",
+  "declared_at": "2026-10-26T06:32:54.596969+00:00",
+  "path": "OHLC",
+  "bps": 35,
+  "initial_capital": 1000000,
+  "new_source_downloads": 0
+}
