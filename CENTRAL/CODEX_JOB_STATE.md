@@ -1,20 +1,20 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 executor: C_AIStock_2 / Codey
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-accepted_input_blob_sha: null
-accepted_at: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
+accepted_at: 2026-10-26T06:29:37.186626+00:00
+native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: NOT_STARTED
-writer_stopped: null
+writer_status: ACTIVE
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/REPORT.md
 work_class: L3
@@ -47,3 +47,10 @@ report_channel_id: C0CBXJ635K7
 report_to: ROOT_VIA_SAME_SLACK_THREAD
 
 使用者已明示長期達標研究並授權派工。本單僅發布，尚無native受理；前案STATE／TASK一致COMPLETE／STOPPED且保留原成果與回執。未達標在同TASK自主續研，不以內部checkpoint、輪次或回合結束當COMPLETE；真正資源／權限／方法阻塞據實保存並交Root。主L3不變，不增常駐工具／治理／付費權限。完整範圍與防過擬合限制只見固定INPUT。
+
+## 本新長期單真受理
+
+accepted_publication_commit: bb3f2ea701013ac0a267ba297ccc836097e339f4
+admission_source: Current human Do in original C2 chat
+
+最新GitHub發布與INPUTblob已核，原b62eb50乾淨／同TASK不存在，僅兩控制檔fast-forward；read_thread實見此新turn inProgress。原C2唯一Writer／計算者，不用56或前次Do冒充；單次同步後實質研究。舊發布未受理敘事保留作歷史，現況見結構化欄位。主L3／SOL_HIGH不變、observed UNKNOWN。未達全部目標不以checkpoint／輪次結案；無背景常駐能力宣稱。
