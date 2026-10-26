@@ -1,0 +1,11 @@
+{
+  "batch": "B044",
+  "kind": "EXISTING_ENTITLEMENT_SOURCE_SCHEMA_AUDIT",
+  "declared_at_utc": "2026-10-26T22:43:00.439071+00:00",
+  "max_new_accounts": 0,
+  "old_account_replays": 0,
+  "new_market_prices": 0,
+  "scope": "Existing2017-2025 TWSE ex_right normalized/raw archives and original2026 TWT49U fields only; free official methodology discovery; no rebuilding target/history accounts",
+  "question": "Do reference archives identify actual cash/share entitlements, payment/deliverable dates and fraction handling?",
+  "missing_remains_UNKNOWN": true
+}

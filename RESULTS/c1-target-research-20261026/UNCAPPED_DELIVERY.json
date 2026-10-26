@@ -1,0 +1,21 @@
+{
+  "status": "EXECUTION_SENSITIVITIES_DELIVERED_REAL_RIGHTS_DATA_SCOPE_PENDING",
+  "human_choice": "B",
+  "capital_cap": null,
+  "withdrawals": false,
+  "outputs": {
+    "UNCAPPED_REPORT.md": "74fc2bd5de8ac6ed44c68307efb6dde6bd71b49b9524c3f6837ecb80dc5d3254",
+    "UNCAPPED_RESULT_COMPARISON.json": "50cf288704b845d12b446e34b36775876d60321e26004bb5bd8d24386a50278d",
+    "UNCAPPED_VERIFICATION.json": "e04738d4e397ad218bc8bea3b86ec9993f4c116d0e3d0e545c51a84d30451fb1",
+    "UNCAPPED_REAL_ENTITLEMENT_REQUEST.json": "1de99b11dd6d48809f23f4f5fd102ae5067a701544b9cbdbca29d28b09295278",
+    "UNCAPPED_REAL_ENTITLEMENT_VERIFIED_TERMS.json": "45af77f5b5c8124dabd40df3ecd10b59fb24cbef332267b355ed332b65f1a57d",
+    "UNCAPPED_MOPS_UI_READBACK.json": "8bed24eb009195430238bb82023b1d3b796a16cff0d5fdad13f9a000042824b3",
+    "UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md": "adfc6cc7303a65f2971a9ef3720775acce278f56f577123ed88c69f72ccf5e8d",
+    "LOCAL_CHECKPOINT_015.json": "28c6a34fbd8b101253c2584d8b951d28242aac15aef34c593eaf0e86e0b040aa"
+  },
+  "all_four_new_wallets_accounted": true,
+  "real_share_model_complete": false,
+  "overall_task_complete": false,
+  "goal_met": false,
+  "completion_sha": null
+}

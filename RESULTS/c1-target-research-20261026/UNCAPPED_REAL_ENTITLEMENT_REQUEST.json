@@ -1,0 +1,46 @@
+{
+  "status": "MINIMUM_COMPLETE_EVENT_COHORT_REQUIRED_BEFORE_REAL_SHARE_ACCOUNT",
+  "events": 334,
+  "codes": 59,
+  "date_start": "2017-02-08",
+  "date_end": "2026-09-16",
+  "account_sources": [
+    {
+      "id": "82f8851e5a58d02c69770c99",
+      "receipt_sha256": "5a0a91c8fbc2352bfb87ce96f5e6f1badf23d25e72d9ccee8355d31b391fca8e"
+    },
+    {
+      "id": "78615613125bf9f146aca2ef",
+      "receipt_sha256": "dd10249133c5f1e42f2f56fd35b9b28e98708a6e54b661fd605299b2705604f2"
+    },
+    {
+      "id": "126d9958a7e455c705c060ed",
+      "receipt_sha256": "fb93c56d3f39163ea564a2322f6eed03355f26fbc11abea80cc2510004475489"
+    },
+    {
+      "id": "2caaa464c735359fa8f780c5",
+      "receipt_sha256": "e81548390625fd2474eb3dcbff74823dc2816651424a698ed7b6a86734b7f09f"
+    },
+    {
+      "id": "d30e0aefa66c683087f21298",
+      "receipt_sha256": "b4c716fd49c1c73d5efde61a438f243da6620542bc0151d78ff348ed3bee84d8"
+    },
+    {
+      "id": "c95feef82c16d5fb89c0d4d4",
+      "receipt_sha256": "6f13ec2b1512a6c32fe7fe8a000c1e88da5a7bf078f70c76df151172ad6e2737"
+    }
+  ],
+  "bound_panel_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+  "request_csv_sha256": "fcf839f4c5ec8c008430ad9eaca57ea39f3557c04c05a25fd109a1b009edfdbc",
+  "events_are_model_effective_dates_not_certified_real_exdates": true,
+  "source_priority": [
+    "issuer/MOPS original announcements",
+    "issuer-appointed share registrar payment/stock delivery notices",
+    "TWSE/ETF issuer official split/distribution announcements"
+  ],
+  "normal_free_public_readonly_only": true,
+  "fee_credentials_services_authority": false,
+  "original_financial_signals_unchanged": true,
+  "new_price_files": 0,
+  "not_claiming_free_sources_exhausted": true
+}

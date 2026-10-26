@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: RUNNING
+status: BLOCKED
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,10 +13,10 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: ACTIVE
-writer_stopped: false
+writer_status: STOPPED
+writer_stopped: true
 task_path: RESULTS/c1-target-research-20261026/TASK.md
-report_path: RESULTS/c1-target-research-20261026/CAPACITY_REPORT.md
+report_path: RESULTS/c1-target-research-20261026/UNCAPPED_REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -37,7 +37,7 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 44
+research_rounds_used: 46
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -47,13 +47,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: UNCAPPED_COMPOUNDING_EXECUTION_RESEARCH
-phase_status: IN_PROGRESS
-readiness: CAPACITY_BOUND_ONLY_EXECUTION_UNCERTIFIED
+phase_status: EXECUTION_SENSITIVITIES_DELIVERED_REAL_RIGHTS_DATA_SCOPE_PENDING
+readiness: EXECUTION_SENSITIVITY_ONLY_REAL_SHARES_NOT_CERTIFIED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/CAPACITY_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/UNCAPPED_REPORT.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
@@ -203,3 +203,12 @@ capital_policy: UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS
 decision_status: B_CHOSEN_EXECUTING
 
 Originalwriter incorporates directhumanB afterplainlanguage explanation. C13/C14 andoriginalFREEZE/results unchanged; no1mcap. Investigate evidence-supported partialfills/unsupportedoddlot andactualrights gaps withnewworkversions/identities only. No oldidentity replays, arbitraryparticipation/impactfee tuning, futuredata/collector/LIVE/CI. Normalfreepublicread-only work retained; no newpaid/credential authority. No realexecutioncertification claimed.
+
+## Checkpoint15: B applied; execution sensitivities delivered; realrights data scope pending
+
+current_capital_policy: UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS
+capital_policy_decision_pending: false
+fullperiod_execution_stress_wallets_used: 4
+checkpoint_path: RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_015.json
+
+Four newfullaccounts PASS: fulltape332.928921x/2026+107.657645pct vs0050+78.537140pct; zeroodd253.308603x/+71.915769pct vsown0050+78.326519pct. Original289.987522x/fresh69.045717unchanged; no winnerpromotion.46units/45wallets/45accountingPASS/119tests(106reused13new)/packagePASS;0oldidentityreplays. Completeactualrights334events59issuers missing;1issuer corecash/paydate verifiedonly. MOPS2017/2026listingUI reachable/detailnotreadableinthisprobe. Concretefreeprimary334eventmajornewdatascope proposal prepared per8858bce; no capquestionagain.31actualhelperfinals26bound5historicalunbound/allcomplete/runtimeUNKNOWN. Originalwriterretained/scientificSTOPPED atdata-scopeboundary, originalgoalfalse/completionnull; no background/CI/LIVE/collector/Slacksend claim.

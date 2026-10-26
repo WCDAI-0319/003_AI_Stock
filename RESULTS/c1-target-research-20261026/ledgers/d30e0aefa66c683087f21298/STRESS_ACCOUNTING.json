@@ -1,0 +1,15 @@
+{
+  "name": "d30e0aefa66c683087f21298",
+  "days": 2380,
+  "orders": 2062,
+  "fills": 3,
+  "holdings": 2379,
+  "max_daily_orders": 2,
+  "asset_multiple": 8.28080183310026,
+  "max_drawdown": -0.3309524471032206,
+  "accounting_causal_fills_due_dates_caps_and_attribution_passed": true,
+  "mode": "UNSUPPORTED_ODDLOT_NO_FILL",
+  "requested_filled_remainder_and_single_fill_verified": true,
+  "partial_fills": 0,
+  "scenario_volume_or_oddlot_invariant_passed": true
+}

@@ -647,6 +647,82 @@
       },
       "folder": "RESULTS/c1-target-research-20261026/ledgers/78615613125bf9f146aca2ef",
       "receipt_sha256": "dd10249133c5f1e42f2f56fd35b9b28e98708a6e54b661fd605299b2705604f2"
+    },
+    {
+      "id": "2caaa464c735359fa8f780c5",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "confirmed_regime_first_quality_strong_recycle",
+        "execution_stress": "FULL_RECORDED_TAPE_ENVELOPE",
+        "asset": "strategy",
+        "period": "full_compounding_2017_2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "capital_cap": null,
+        "withdrawals": false
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/2caaa464c735359fa8f780c5",
+      "receipt_sha256": "e81548390625fd2474eb3dcbff74823dc2816651424a698ed7b6a86734b7f09f"
+    },
+    {
+      "id": "126d9958a7e455c705c060ed",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "same_engine_0050_buy_hold",
+        "execution_stress": "FULL_RECORDED_TAPE_ENVELOPE",
+        "asset": "benchmark",
+        "period": "full_compounding_2017_2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "capital_cap": null,
+        "withdrawals": false
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/126d9958a7e455c705c060ed",
+      "receipt_sha256": "fb93c56d3f39163ea564a2322f6eed03355f26fbc11abea80cc2510004475489"
+    },
+    {
+      "id": "c95feef82c16d5fb89c0d4d4",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "confirmed_regime_first_quality_strong_recycle",
+        "execution_stress": "UNSUPPORTED_ODDLOT_NO_FILL",
+        "asset": "strategy",
+        "period": "full_compounding_2017_2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "capital_cap": null,
+        "withdrawals": false
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/c95feef82c16d5fb89c0d4d4",
+      "receipt_sha256": "6f13ec2b1512a6c32fe7fe8a000c1e88da5a7bf078f70c76df151172ad6e2737"
+    },
+    {
+      "id": "d30e0aefa66c683087f21298",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "same_engine_0050_buy_hold",
+        "execution_stress": "UNSUPPORTED_ODDLOT_NO_FILL",
+        "asset": "benchmark",
+        "period": "full_compounding_2017_2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "capital_cap": null,
+        "withdrawals": false
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/d30e0aefa66c683087f21298",
+      "receipt_sha256": "b4c716fd49c1c73d5efde61a438f243da6620542bc0151d78ff348ed3bee84d8"
     }
   ]
 }

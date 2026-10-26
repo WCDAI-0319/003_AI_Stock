@@ -1,0 +1,30 @@
+{
+  "status": "PARTIAL_LIVE_UI_SOURCE_ACCESS_VERIFIED_NOT_COMPLETE_ENTITLEMENT_TERMS",
+  "recorded_at_utc": "2026-10-26T23:03:18.252246+00:00",
+  "tool": "mcp__cua_repl",
+  "browser": "iab hidden temporary tab",
+  "url": "https://mops.twse.com.tw/mops/#/web/t108sb19",
+  "read_only": true,
+  "company": "8261",
+  "queries": [
+    {
+      "roc_year": 115,
+      "announcement_date": "115/06/25",
+      "sequence": "1",
+      "title": "本公司決定分派現金股利之除息基準日公告",
+      "details": "Linkvisible; click didnotproduce readable detailbody inIAB; screenshotandtabinventorychecked"
+    },
+    {
+      "roc_year": 106,
+      "announcement_date": "106/05/17",
+      "sequence": "1",
+      "title": "本公司決定分派現金股利之除息基準日公告",
+      "details": "Listingonly, no terms certification"
+    }
+  ],
+  "source_scope": "Two query listings only; no all59issuers or334eventretrieval",
+  "credentials_used": false,
+  "bulk_collection_started": false,
+  "used_in_economic_accounts": false,
+  "full_coverage": "UNKNOWN"
+}

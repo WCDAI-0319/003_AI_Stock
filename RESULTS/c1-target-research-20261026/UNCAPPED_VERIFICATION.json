@@ -1,0 +1,36 @@
+{
+  "status": "PASS_FOUR_NEW_STRESS_WALLETS_AND_BOUND_SOURCES",
+  "recorded_at_utc": "2026-10-26T23:08:42.599468+00:00",
+  "new_fullperiod_wallets": 4,
+  "full_accounting_pass": 4,
+  "own_history_checkpoint_accounting_pass": 4,
+  "old_accounting_reused": 41,
+  "total_distinct_wallet_accounting_pass": 45,
+  "old_index_entries_unchanged": 41,
+  "old_identity_replays": 0,
+  "new_tests_pass": 13,
+  "prior_test_evidence_reused": 106,
+  "total_affected_test_evidence": 119,
+  "test_source_sha256": "03362c81de84c34eb8950aa6b6c76e10314b3134a0c9e3ebc8a414c2c0001310",
+  "test_evidence": "Current B actual13 unittestPASS after required-state RED/GREEN; producer unchanged since B045",
+  "actual_producer_sources_all_match": true,
+  "new_code_sha256": {
+    "CODE/uncapped_execution_20261027.py": "059ec28cad25233f7de76aca74b713f69535829fff11328919d970c120855e3b",
+    "CODE/uncapped_study_20261027.py": "e21825976c86b6b00b5b126fbc10d331172f131d7c041cbeb1e4d982ec6d1a6e"
+  },
+  "new_receipt_sha256": {
+    "126d9958a7e455c705c060ed": "fb93c56d3f39163ea564a2322f6eed03355f26fbc11abea80cc2510004475489",
+    "2caaa464c735359fa8f780c5": "e81548390625fd2474eb3dcbff74823dc2816651424a698ed7b6a86734b7f09f",
+    "d30e0aefa66c683087f21298": "b4c716fd49c1c73d5efde61a438f243da6620542bc0151d78ff348ed3bee84d8",
+    "c95feef82c16d5fb89c0d4d4": "6f13ec2b1512a6c32fe7fe8a000c1e88da5a7bf078f70c76df151172ad6e2737"
+  },
+  "original_input_freeze_c13_c14_unchanged": true,
+  "package_status": "PASS",
+  "package_scope": "726copied/17unchanged/4profiles/22archivedwallets/2benchmarks/6sensitivities; originals_checkedFalse/no simulation",
+  "CI": "NOT_RUN",
+  "new_price_files": 0,
+  "original_financial_signal_input_changes": 0,
+  "new_issuer_reference_HTML": 1,
+  "reference_terms_used_in_economics": false,
+  "actual_returns_certified": false
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "uncapped-execution-method",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "dd4f8cb1d525a57ed8f51c2a5a95855d4657fb4130cdb00d1c70119b7b4340d6",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "**方法判斷：兩個獨立敏感度可以成立，但應先固定下列成交語意。** 它們保留全額複利，衡量抽象帳戶對成交假設的依賴；不認證實股容量、實盤績效或報酬上下界。\n\n**必須明定的實作條件**\n\n1. **先判原資金資格，再裁成交量。**\n   BUY 的拍賣資格與 `book.can_buy` 應仍用完整 requested quantity × limit × 費率。不能先縮成部分量，再讓原本資金不合格的票成交。這是設計所稱「原資金快照不放寬」的確切含義。資金失敗可依原事件流程等待，但不耗量、不先終止。\n\n2. **requested 指實際送出票的數量。**\n   應取盤前資金處理及 `map_tickets` 完成後的數量，不是尚未取整、拆票的原始 intent。訂單保存 requested quantity、原 reserved cash、filled quantity、remainder；成交紀錄的 `quantity` 必須是 filled quantity。原 `simulate` 直接使用成交紀錄數量計算庫存現金流與歸因，若沿用 requested，帳務會錯。\n\n3. **首次合格機會即確定終態，包括零成交。**\n   價格、場地及原資金條件首次合格後：\n   - 依當時同股票共用剩餘量裁切；\n   - BOARD 向下取 1,000 倍數，ODD 向下取整數；\n   - 滿額、部分成交、量不足以構成一個交易單位，均應成為明確終態；\n   - 後續事件及同事件 `while changed` 不得再次嘗試該票。\n\n   零成交不建立 fill／費用／交割；部分成交只有一次 fill，餘量當日取消。資金未合格與「合格但容量零」不可混為同一狀態。\n\n4. **共用量按成交扣除，不按委託扣除。**\n   同股同日 BUY／SELL／BOARD／ODD 共用一次初始化的量；成功入帳後才扣 filled quantity。BOARD 取整剩下的量可供後續原有 ODD 票使用，但不能新增票。未知、負值、零量沿原無效資料規則處理，不能視為無限量。這套 BUY／SELL 共量是明示的保守分配慣例，不是交易所公布的參與率公式。\n\n5. **零股不成交情境不能順便改資金排序。**\n   不新增票、不補買整股、不重新跑 planner，原零股票仍計入票數和盤前預留。原拍賣資格迴圈即使遇到尚未價格合格的 BUY，也可能扣減快照預算；不能只因新情境禁止零股成交，就默默移除其原資格／預算效果。未使用預留日終回到可用現金是正常結果；「保留預留」不應被解讀為跨日永久凍結。\n\n6. **終態須在所有相關迴圈一致處理。**\n   原碼只跳過 `FILLED`。新增 `PARTIAL`、容量終止及零股禁止成交狀態後，拍賣資格迴圈、成交迴圈與末尾狀態整理均須一致識別；保留 `STALE_ACTION`、`STALE_MARK`、`INVALID_BAR`、`LOCKED_LIMIT` 的原因，不用新標籤覆蓋原失效證據。\n\n**因果與解讀邊界**\n\n- 在相同盤前狀態下，改變當日 volume 不得改變 controller、targets、planner、票數、限價或原預留；它只能在 `execute_batch` 影響結果。之後日期因不同成交而產生不同庫存、NAV 與決策，是合理的路徑依賴。\n- 全天量在早期模擬事件便可分配，使用了事後才完整知道的成交帶，因此只能稱 **ex-post 全天記錄量包絡敏感度**。它不是盤中因果成交模型；即使沒超量，也沒有證明當時價格、對手量或排隊順位可得。\n- 當研究數量仍是合成 return-unit，而 volume 的來源量綱尚未證實時，數值裁切仍可作**明示的代理敏感度**，但尚不是物理成交量上界。TWSE 不同盤後產品涵蓋一般、零股、盤後及鉅額的範圍不同，必須核對實際分母。[官方產品規格](https://eshop.twse.com.tw/zh/product/detail/cfec9a1470e448ec91bfde006db361e8)\n- 普通 OHLC 不認證零股市場價格；「全部零股不成交」有清楚的假設依據，但不是實際必然不成交或收益下界。[TWSE 零股說明](https://shl.twse.com.tw/page/library/trade/5.html)\n\n**狀態與權益的最小缺口**\n\n新執行帳戶的 2026 尾段須承接**該情境自身**的歷史庫存、gross 應收付、標記、最後觀察日、貢獻及控制器狀態，不能借用原基準端點。當日容量與已終止票不跨日承接。\n\n實際權益修正至少仍需事件類型、實股換發率、現金權益、資格日、付款／股份可交易日及零碎權益處理。現金除息不增加發行股數，不能由參考價比例推定配股或即時再投資。[TWSE 除權息說明](https://investoredu.twse.com.tw/Pages/TWSE_InvestmentQA.aspx?ID=1&Page=2)\n\n**原生證據**\n\n本次成功讀取指定設計、保存方法報告及原引擎成交函式；官方依據復用本對話前次已讀來源。未讀共享資料、cache、wallet 或新績效；未計算、測試、寫檔、Git、Slack 或派遣。此結論是設計審查，實作及核帳通過狀態 **UNKNOWN**。\n\nRequested：`ASTRA_MEDIUM`；observed model／effort／runtime certification：**UNKNOWN**。",
+  "integration_decision": "ADOPT_ALL_EXACT_FUNDING_TERMINAL_GROSS_BUDGET_OWN_STATE_AND_PROXY_LIMITS",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "parent_note": "Actual local unit/volume chain from C14; partial kernel preserves fullrequested funding first, forbidden oddlot still participates auction snapshots; code/tests reviewed independently before economic runs"
+}

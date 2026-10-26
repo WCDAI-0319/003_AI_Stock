@@ -591,3 +591,42 @@ Actual current B/inProgress verified. Humanchooseskeepallprofitsreinvested, no c
 | New workingexecution and affectedtests | rootsolewriter; existingcodereviewer ifneeded | Original frozenengine unchanged; samepreopen/T+2/35bps/15tickets/longonly; partialquantity/grossvolume/oddlot semantics causal/accountable |
 | Minimum newaccount pairs ifsupported | rootsolecalculator | Predeclarednewidentities/fingerprints/fullledgers, strategy/0050sameexecution; reuseoldabstract baseline, neverreplayoldidentity |
 | Fullcompounding impact andremainingactualrights/source decision | root | Plainlanguage before/after andlimits, no safe-capital/LIVE claims |
+
+B implementation plan under sameTASK/nativeinline: two fixedindependent sensitivities only, eachstrategy+sameengine0050, max4newfullperiod identities, own2194history->own186tail; no positive/negativeforwardselection orcap/feegrid. NewCODE/uncapped_execution anduncapped_study, affectedtests. ActualmethodFINAL supportsproxy sensitivitieswithfullrequestedfundingfirst, terminal/oddlotauctionbudget semantics andownstates; incorporateddesignbeforemath.13newsyntheticchecksPASS inclrealP3/probe/Strong/quality/Planner split-recovery andindependentpartialledgeraccounting/tamperrejection. No neweconomicrun yet. Snapshot decisions preservesP3/probe fields, ownNAVhistory, observerdaily, qualitystudydaily, actualplannerages/diagnostics; no baselineboundary borrowing. AlloldC13/C14metrics frozen.
+
+DONE B044 existingrights-schemaaudit:9annualraw+normalizedsourceheaders andoriginal2026fields read, no fullrights/paydates/deliverabledates/fractionterms inthese caches.313heldevents reused, no mappingimputation ornewwallet; freeofficialmethodsource discovery separately, no prices/financevintagechange.
+
+B045 predeclared max4newfullcompounding executionaccounts (2fixedscenarios xstrategy/0050), aftermethod/codeactualfinalsCALL_BOUND and13testsPASS. P2statekeyfixRED/GREEN beforemath. Eachown2194history+186tail; historycheckpoint/accounting/freeze beforetail; no borrowedbaselineendstate. No arbitrarycaps/impactfees/caplimit/withdrawals/newdata/CI. Actualproducerhashesfrozen; oldaccounts no replays.30actualhelperfinals25CALL_BOUND5formalunbound/2identities allcomplete.
+
+STARTED B045 FULL_RECORDED_TAPE_ENVELOPE strategy newfullaccount 2caaa464c735359fa8f780c5; ownhistory thenown186rowtail, no originalidentity replay.
+
+DONE B045 FULL_RECORDED_TAPE_ENVELOPE strategy 2caaa464c735359fa8f780c5 fullmultiple332.92892096101593 own2026return1.0765764549099077 history/fullaccountingPASS, originalreplays0.
+
+STARTED B045 FULL_RECORDED_TAPE_ENVELOPE benchmark newfullaccount 126d9958a7e455c705c060ed; ownhistory thenown186rowtail, no originalidentity replay.
+
+DONE B045 FULL_RECORDED_TAPE_ENVELOPE benchmark 126d9958a7e455c705c060ed fullmultiple8.67138130753363 own2026return0.7853714028976047 history/fullaccountingPASS, originalreplays0.
+
+STARTED B045 UNSUPPORTED_ODDLOT_NO_FILL strategy newfullaccount c95feef82c16d5fb89c0d4d4; ownhistory thenown186rowtail, no originalidentity replay.
+
+DONE B045 UNSUPPORTED_ODDLOT_NO_FILL strategy c95feef82c16d5fb89c0d4d4 fullmultiple253.30860322242802 own2026return0.7191576925348284 history/fullaccountingPASS, originalreplays0.
+
+STARTED B045 UNSUPPORTED_ODDLOT_NO_FILL benchmark newfullaccount d30e0aefa66c683087f21298; ownhistory thenown186rowtail, no originalidentity replay.
+
+DONE B045 UNSUPPORTED_ODDLOT_NO_FILL benchmark d30e0aefa66c683087f21298 fullmultiple8.28080183310026 own2026return0.7832651930910595 history/fullaccountingPASS, originalreplays0.
+
+B044 supplemental publicsource: issuer8261 officialJune24announcement retrievednormalfreeHTML once(200), cash5/share, exJuly9/payJuly29 verifiedfromsavedbody; firstvintage/fraction/banktimeUNKNOWN. Initialoptionalbs4parsermissing after successfuldurableGET, stdlibparsed samebytes/no reGET. Separatetermsnotusedinoldornewstressaccounts. Completeowncase+baseline+0050 eventcohort334/59issuers saved, notclaimedcovered by1example. No originalsignal/PIT/price modification. Sameoriginalmethodhelper primaryhistoricalcoverage discovery running, no sharedraw/calculations.
+
+B044 primarycoverageactualFINAL CALL_BOUND: officialdividendCSV lacksfullpay/delivery/timefields, MOPShistory+issuerfallbackplan found; complete334coverageUNKNOWN/notfreeexhausted. RootnormalIAB UI independentlyrecoversnewMOPS8261year115and106announcementlistings, sohelperweb-unreadable claim notglobal; detailclick no readablebody/newIABtab inthisprobe. No credentials/fee/bulkcollection.31actualhelperfinals26CALL_BOUND5historicalformalunbound/2identities/allcomplete. Concrete334-event majornewdatascope proposal only, no repeatedcapitalpolicyquestion.
+
+## Checkpoint15: B execution research delivered; complete rights data scope
+
+phase_status: EXECUTION_SENSITIVITIES_DELIVERED_REAL_RIGHTS_DATA_SCOPE_PENDING
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
+goal_met: false
+completion_sha: null
+
+HumanB resolved fullreinvestment/no cap/withdrawal. B044sourceaudit+boundedprimaryprobe andB045twofixedexecutionpairs delivered. Fulltape strategy2caaa464c735359fa8f780c5 history160.325867x9/full332.928921x/2026+107.657645pct; benchmark126d9958a7e455c705c060ed full8.671381x/+78.537140pct.32partialtickets10BUY22SELL. Zeroodd strategyc95feef82c16d5fb89c0d4d4 history147.344600x9/full253.308603x/+71.915769pct; benchmarkd30e0aefa66c683087f21298 full8.280802x/+78.326519pct. Proxy sensitivities/notactualfills orreturnbounds, no333promotion/2026tuning.4newfullidentities eachown2194history+186tail,4historycheckpoint+4fullaccountingPASS;41oldaccountingreused=>45distinct.46units31accountbatches15zeroaudits;45wallets=32oldhistory7fresh2oldcontinuations4newfullstress.119tests=106reused13newPASS/packagePASS;8.188secs newscientificsim notwalltime/modelcost. No oldcompletedidentity replay.
+
+Actualrightsinputgap334events59codes,1issuer corecash/ex/payterms verifiedfreeprimary andnotappliedtoanyaccount. NewMOPS UI2017/2026listsverified, detailnotreadableinthisprobe; no allfree-sources-exhausted claim. Complete rightscollection scope fixedinUNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md asminimalmajornewdatascope under8858bce, freeprimary-only/no newprices/financialsignals/fee/credentials/services. B capitaldecision notaskedagain; realshare/PIT/venue/bankcertification unfinished.31actualhelperfinals26bound5historicalformalunbound/2identities/allcomplete. ReportUNCAPPED_REPORT/C15/sourceproposal, originalwriter scientificSTOPPED atconcretedata-scopeboundary; no background/CI/LIVE/Slacksend. Publication-document firstglob selectedcomparisonJSON alongside4receiptJSONs and failed assertion beforeanywrites; filenamefilter corrected, zeroaccountreplays/sourcechanges.

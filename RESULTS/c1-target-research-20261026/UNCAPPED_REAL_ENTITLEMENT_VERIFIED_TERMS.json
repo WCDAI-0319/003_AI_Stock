@@ -1,0 +1,33 @@
+{
+  "event_core_terms": [
+    {
+      "status": "PRIMARY_CURRENT_PAGE_TERMS_VERIFIED_FIRST_VINTAGE_UNKNOWN",
+      "code": "8261",
+      "model_event_date": "2026-07-09",
+      "reported_announcement_date": "2026-06-24",
+      "real_ex_date": "2026-07-09",
+      "event_type": "CASH_DIVIDEND",
+      "cash_per_share": 5.0,
+      "share_conversion_ratio": 1.0,
+      "cash_payment_date": "2026-07-29",
+      "stock_dividend_new_shares": 0,
+      "source_url": "https://www.a-power.com.tw/cn/article/593-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%AE%A2%E5%AE%9A%E9%99%A4%E6%81%AF%E5%9F%BA%E5%87%86%E6%97%A5?path=latest-news",
+      "source_html_sha256": "9d0e11a6a3035c8e9e560790026949cd6dc6aa5c7c235aaaae854f4448d73358",
+      "source_html_bytes": 59478,
+      "first_vintage": "UNKNOWN_CURRENT_PAGE_NOT_PIT_ARCHIVE",
+      "actual_strategy_share_count": "UNKNOWN_SYNTHETIC_INVENTORY_NOT_CONVERTED",
+      "fraction_rule": "UNKNOWN",
+      "payment_bank_time": "UNKNOWN",
+      "applied_to_any_account": false,
+      "existing_signal_inputs_modified": false,
+      "read_transport_note": "web open Cache miss; one normalfree issuerHTML GET200 saved before optionalbs4parserfailed; parsed savedbytes withstdlibHTMLParser/no secondGET"
+    }
+  ],
+  "complete_event_cohort": 334,
+  "issuer_codes": 59,
+  "core_cash_terms_verified": 1,
+  "complete_real_ledger_ready": false,
+  "new_price_files": 0,
+  "paid_api_calls": 0,
+  "credentials_used": false
+}

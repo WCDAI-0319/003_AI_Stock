@@ -1,5 +1,7 @@
 # 研究、結論與歷史索引
 
+Current C15 humanB uncappedcompounding: twofixedexecution sensitivities delivered/fulltape332.928921x/zeroodd253.308603x,4newwallets45accountingPASS/119tests. Realrights334eventcohortnotready. [Breport](c1-target-research-20261026/UNCAPPED_REPORT.md) / [C15](c1-target-research-20261026/LOCAL_CHECKPOINT_015.json) / [data scope](c1-target-research-20261026/UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md). No capquestion/CI/LIVE.
+
 本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
 
 Current C14 real-share/capacity validation DELIVERED, awaiting concrete capitalpolicy: nominaldemandchain/14rawflagsPASS; realentitlements/capacityuncertified; current1m/5m/10m peakdemand6.5431/32.7156/65.4311pctrecordedtape.0newaccounts/replays/quotes,106test evidence/packagePASS. [Currentcapacityreport](c1-target-research-20261026/CAPACITY_REPORT.md) / [C14](c1-target-research-20261026/LOCAL_CHECKPOINT_014.json). C13 belowremainsdeliveredhistory.

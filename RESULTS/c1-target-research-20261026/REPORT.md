@@ -1,3 +1,7 @@
+# Current C15: B uncapped compounding execution sensitivities
+
+B applied/no capitalcap orwithdrawals. Fulltape332.928921x/2026+107.657645pct; zeroodd253.308603x/+71.915769pct vsmatched0050+78.326519pct.4newfullwallets accountingPASS/45wallets119test evidence/0oldidentityreplays; no winnerpromotion oractualreturncertification. Actualrights334eventdatasetnotcomplete; concretefreeprimary-onlymajornewdatascope prepared. [Breport](UNCAPPED_REPORT.md) / [C15](LOCAL_CHECKPOINT_015.json) / [data scope](UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md). Priorreportsbelow preservedhistory.
+
 # Current C14: real-share/capacity evidence delivered; capital policy reserved
 
 Nominal-demand/volume source chain verified; actualshareandexecutioncapacitynotcertified. Original160x/289.987522xresults preserved. Currentcapital1m/5m/10m fullperiodpeakdemand6.5431/32.7156/65.4311pctrecordedtape. Recommend separate1mtradingcapitalcap/excessidlecash research, notapplied; alternativeuncappedexecutionmodel. Concrete userdecision, notgenericGO orobservationdate. [Currentreport](CAPACITY_REPORT.md) / [C14](LOCAL_CHECKPOINT_014.json) / [verification](CAPACITY_VERIFICATION.json).44units/41wallets/106test evidence/packagePASS,0newaccounts/replay/quotes/CI/LIVE; originalwriterSTOPPED/overallgoalfalse. Priorstagebelowhistory.
