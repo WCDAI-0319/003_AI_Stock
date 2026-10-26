@@ -1,0 +1,85 @@
+{
+  "task": "c2-paired-robustness-20261026",
+  "status": "FIXED_TWO_SEGMENT_PAIRED_EVIDENCE_COMPLETE",
+  "decision": "CONDITIONAL_HISTORICAL_RETAIN_NO_AUTOMATIC_ADOPTION",
+  "reason": "Both frozen independent-initialization segments give higher cost-net wealth for A; first segment exactly reproduces saved causal NAV, remainder is a separate fresh-account question. MDD reported only; no fullSPEC/2026/OOS claim.",
+  "segments": [
+    {
+      "round": 1,
+      "name": "prefix70",
+      "dates": [
+        "2017-01-03",
+        "2023-04-20"
+      ],
+      "initial_date": "2017-01-03",
+      "A_multiple": 49.671293969152266,
+      "parent_multiple": 48.574640103999464,
+      "A_cagr": 0.8603015328182748,
+      "parent_cagr": 0.8537119753567357,
+      "A_mdd_signed": -0.5307794628365612,
+      "parent_mdd_signed": -0.5333345321905818,
+      "delta_A_minus_parent": {
+        "asset_multiple": 1.0966538651528026,
+        "total_return": 1.0966538651528026,
+        "cagr": 0.006589557461539108,
+        "max_drawdown": 0.0025550693540206115
+      }
+    },
+    {
+      "round": 2,
+      "name": "remainder30",
+      "dates": [
+        "2023-04-21",
+        "2025-12-31"
+      ],
+      "initial_date": "2023-04-20",
+      "A_multiple": 3.5052035408213182,
+      "parent_multiple": 3.4550839699381006,
+      "A_cagr": 0.5914076883135666,
+      "parent_cagr": 0.5829402026155912,
+      "A_mdd_signed": -0.3132666875326672,
+      "parent_mdd_signed": -0.31338552845433143,
+      "delta_A_minus_parent": {
+        "asset_multiple": 0.05011957088321761,
+        "total_return": 0.05011957088321761,
+        "cagr": 0.008467485697975397,
+        "max_drawdown": 0.00011884092166425386
+      }
+    }
+  ],
+  "research_rounds_used": 2,
+  "historical_wallets_used": 4,
+  "failed_strategy_attempts": 0,
+  "forward_wallets_used": 0,
+  "exact_independent_results_reused": 0,
+  "previous53_metrics_reused_for_comparison": true,
+  "original_full_wallet_replays": 0,
+  "freeze_sha256": "2bf7462cadf6c822e819858c214d2eaf30fdd0fc65b87338ff76dad710076e73",
+  "local_checks_sha256": "e01d483c39fe23e292cc126fef4a7ec65d0f419d42b94ae53b272ba6e2b5b96b",
+  "substantive_started_at": "2026-10-26T04:22:23+00:00",
+  "science_ended_at": "2026-10-26T04:38:22.847220+00:00",
+  "elapsed_seconds": 959.8472201824188,
+  "limit_seconds": 10800,
+  "wall_clock_origin": "Conservative observed native turn start, includes admission/source/warmup/validation/analysis; never reset",
+  "commands": [
+    {
+      "command": "python -B RESULTS/c2-paired-robustness-20261026/study.py freeze",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B RESULTS/c2-paired-robustness-20261026/study.py round1",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B RESULTS/c2-paired-robustness-20261026/study.py round2",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B RESULTS/c2-paired-robustness-20261026/verify_deliverables.py",
+      "exit_code": 0
+    }
+  ],
+  "cloud_ci": "NOT_REQUESTED_NO_CI_ALLOWED",
+  "upper_acceptance": "UNKNOWN",
+  "no_further_computation": true
+}

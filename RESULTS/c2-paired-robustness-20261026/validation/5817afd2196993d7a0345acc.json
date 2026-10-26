@@ -1,0 +1,37 @@
+{
+  "id": "5817afd2196993d7a0345acc",
+  "status": "PASS",
+  "result": {
+    "name": "5817afd2196993d7a0345acc",
+    "days": 1535,
+    "orders": 7640,
+    "fills": 5043,
+    "holdings": 39468,
+    "max_daily_orders": 15,
+    "asset_multiple": 49.671293969152266,
+    "max_drawdown": -0.5307794628365612,
+    "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+  },
+  "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+  "files": {
+    "annual_returns.json": "d8e2527ef5680a50945150e63fbab9cd56d6e5412107d193663e9ceea8a5d209",
+    "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+    "COMPLETE.json": "cd72bbd18e6b24040e76c360a297e764b30535b48cc3477dedb328922b764a64",
+    "daily_account.csv": "72e4b053c3e9e66fcfc09aa0fd9d55b6e13c662da7882eacf073821e17cb5df7",
+    "drawdown_episodes.json": "e21a9ae78ae7f9e8efe604a453f0f7d5008b86c3d5f247efeac53abcbaad7689",
+    "EXECUTION.json": "5692d3cb7c9d997c1dd2bf9e6c141321daa60d718430821ca9391240496fe2db",
+    "fills.csv.gz": "8d836579235ebf0625c7d83430ce7d5b842a2e1909c73b3e77d9895030e949f5",
+    "holdings.csv.gz": "57e9088fd355130234371ae881cf9eac783f98e837768626f92f28035c3711d7",
+    "metrics.json": "f0c7055e15eb53746bb894d190d983ba877205bdbad425ff172cf25ad0a706e0",
+    "orders.csv.gz": "939f8480114a8ea64ebbb0307088beff5623858191eaf15cfd81e74fe54b6b1d",
+    "pending_obligations.json": "6b41d35745be225295f522fdfe7fea9cd3f64fb580d7c1059a05c792d8e85bdb",
+    "risk_daily.csv": "b558aba205a2ea911d4d4809c6950fc2f547d86f392fea54ecae8a0900c3eafe",
+    "SCORED_METRICS.json": "bee6d43c8340517d4fcade4a9021d5403728c563b0b1be14ef82ff5709585049",
+    "settlements.csv": "7ee2b4b2ee6d46277e4ff775ced504654076d435cd7446bf449080860e72eb1c",
+    "state.npz": "23a9f3149eac4267f90cec08692b3fb078698bb62a798a4e167dfb7de8127142",
+    "stock_attribution.csv": "78ce4778b7276fb29e8e33d201b4b1ef7b3c1ac557c026ca4b91c352ea8ff777",
+    "stock_weight_distribution.csv": "a3816b34014fb26db927701c68d5614a38e55793d3c1823fa1f02467f98bb7ee"
+  },
+  "saved_fill_replay_only": true,
+  "strategy_simulations_in_validation": 0
+}

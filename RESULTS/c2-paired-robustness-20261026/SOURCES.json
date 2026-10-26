@@ -1,0 +1,127 @@
+{
+  "source_commit": "332ebe985b527800a156263fb1e5b274c1b7d183",
+  "accounts": [
+    {
+      "id": "a6a751acb76aa81e048802d0",
+      "folder": "RESULTS/c2-select-freshness-quality-20261022/ledgers/a6a751acb76aa81e048802d0",
+      "receipt_sha256": "f577e73ac938746edb01b10436f8eec4f7ff1ba275b28db25066d361cc7a84a4",
+      "daily_sha256": "0a7ef266a066785e25a30da6f70c4262dc0b57c9fd50b362f11b1485f187a74e"
+    },
+    {
+      "id": "5e605028fedda8858d743c5e",
+      "folder": "RESULTS/c1-autonomous-roadmap-20261021/ledgers/5e605028fedda8858d743c5e",
+      "receipt_sha256": "85f5b99d8f6dfd12b773ab7e2ae9efa808be3734c15f08e032113820817e13c3",
+      "daily_sha256": "3f39a60f1961b59bf9ddf68ed9890a63df796a9d97bb904594e45d0819a495c6"
+    }
+  ],
+  "input_manifest": {
+    "path": "RESULTS/c1-data-integrity-repair-20261021/INPUT_MANIFEST.json",
+    "sha256": "04055804a26412ddc22ffe9e5cb9422e1c5f9896c8635384343be5f4b5d1780e"
+  },
+  "historical_inputs": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "saved_historical_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327"
+  },
+  "original_archived_sources": [
+    {
+      "path": "RESULTS/c2-select-freshness-quality-20261022/PRODUCER_SOURCE/select_quality_study_20261023_8ae996ec9ab9.py",
+      "canonical": "CODE\\select_quality_study_20261023.py",
+      "sha256": "8ae996ec9ab9d5c5d2d9509a8d0ece1fbe8106894a1c0338c6a658ed79f1bdeb"
+    },
+    {
+      "path": "RESULTS/c2-select-freshness-quality-20261022/PRODUCER_SOURCE/select_quality_planner_20261023_8ab7c2cdf655.py",
+      "canonical": "CODE\\select_quality_planner_20261023.py",
+      "sha256": "8ab7c2cdf655efe793e92e68871dde4b839e2caa7036b0cf925c40212ed4544e"
+    }
+  ],
+  "engine_sha256": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+  "performance_sha256": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+  "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+  "shared_recipe": {
+    "kind": "dynamic",
+    "source": "core_market",
+    "threshold": -0.05,
+    "high": 0.75,
+    "low": 0.0,
+    "market_gate": true,
+    "long": {
+      "power": 1.25
+    }
+  },
+  "shared_settings": {
+    "cfg": {
+      "family": "mixture",
+      "mixture": "m10_20_60",
+      "lookback": 60,
+      "n": 6,
+      "period": 1,
+      "revenue": "i1_i2",
+      "trend": 60,
+      "market_trend": 60,
+      "floor": 0.95,
+      "exposure": 1.0,
+      "price_min": 5.0,
+      "liquidity_min": 20000000.0,
+      "universe": 500,
+      "weighting": "score",
+      "lifecycle": "buffer3_fixed",
+      "refill": "partial",
+      "etf_filter": "none",
+      "activity": "none",
+      "weight_power": 0.75,
+      "cash_target_buffer": 0.0,
+      "execution_buy_band": 0.99,
+      "execution_sell_band": 1.005,
+      "execution_min_error": 0.01,
+      "max_orders": 15,
+      "buy_min_error": 0.02,
+      "sell_min_error": 0.01,
+      "priority": "sell_first",
+      "allocation": "proportional",
+      "quantity_reference": "mark",
+      "cash_mode": "none",
+      "action_budget": 8,
+      "funding_mode": "contingent",
+      "intraday_assumption": "declared_sequence_touch",
+      "planned_funding": "whole_targets"
+    },
+    "funding": "preopen",
+    "policy": {
+      "exit_first": true,
+      "exit_band": 1.0,
+      "stable_gate": 0.03,
+      "parking_max": 0.2,
+      "parking_buffer": 0.02,
+      "parking_buy_band": 1.0
+    },
+    "risk": {},
+    "bps": 10,
+    "path": "OHLC"
+  },
+  "applied_policy": {
+    "exit_first": true,
+    "exit_band": 1.0,
+    "stable_gate": 0.05,
+    "parking_max": 0.2,
+    "parking_buffer": 0.02,
+    "parking_buy_band": 1.0
+  },
+  "parent_params": {
+    "risk": "probe",
+    "capital": "quota6"
+  },
+  "warmup_contract": {
+    "initial_cash": 1000000,
+    "initial_qty": 0,
+    "initial_receivables": 0,
+    "initial_payables": 0,
+    "initial_pending": {},
+    "marks": "Original unknown marks at initialization, filled at unscored price anchor for remainder",
+    "controller_state": "Fresh original TargetController(current=recipe.low,good=0); fresh probe current1,good0,nav[],blockedfalse,confirm0,restore1,bridge0; no prior segment controller/holdings/pending inherited",
+    "signal_cache": "Full original as-of historical raw/feature/long/core-shadow caches retained; slicing does not recompute rolling windows or reset absolute signal cadence",
+    "internal_warmup": "No synthetic controller/portfolio warmup simulation; original constructors define independent reset; only past exogenous signal histories are warm",
+    "cagr_clock": "Original initial_date=engine anchor, 365.25/calendar days; remainder score excludes anchor while original economic account includes it"
+  }
+}

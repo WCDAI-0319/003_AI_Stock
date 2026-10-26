@@ -1,0 +1,29 @@
+{
+  "case": {
+    "task": "c2-paired-robustness-20261026",
+    "segment": "remainder30",
+    "role": "parent",
+    "score_start": "2023-04-21",
+    "score_end": "2025-12-31",
+    "anchor": "2023-04-20",
+    "initial_capital": 1000000,
+    "init": "FRESH_ORIGINAL_CONSTRUCTORS",
+    "bps": 35,
+    "path": "OHLC"
+  },
+  "frozen_sha256": "2bf7462cadf6c822e819858c214d2eaf30fdd0fc65b87338ff76dad710076e73",
+  "sources_sha256": "10078b265e14d9dd47902c29b8885d85dcb95db8eae05be9251ee0a51fcaf993",
+  "initialization": {
+    "initial_cash": 1000000,
+    "initial_qty": 0,
+    "initial_receivables": 0,
+    "initial_payables": 0,
+    "initial_pending": {},
+    "marks": "Original unknown marks at initialization, filled at unscored price anchor for remainder",
+    "controller_state": "Fresh original TargetController(current=recipe.low,good=0); fresh probe current1,good0,nav[],blockedfalse,confirm0,restore1,bridge0; no prior segment controller/holdings/pending inherited",
+    "signal_cache": "Full original as-of historical raw/feature/long/core-shadow caches retained; slicing does not recompute rolling windows or reset absolute signal cadence",
+    "internal_warmup": "No synthetic controller/portfolio warmup simulation; original constructors define independent reset; only past exogenous signal histories are warm",
+    "cagr_clock": "Original initial_date=engine anchor, 365.25/calendar days; remainder score excludes anchor while original economic account includes it"
+  },
+  "source_account": "5e605028fedda8858d743c5e"
+}

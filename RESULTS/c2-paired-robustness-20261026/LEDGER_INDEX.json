@@ -1,0 +1,77 @@
+{
+  "task": "c2-paired-robustness-20261026",
+  "accounts": [
+    {
+      "id": "5817afd2196993d7a0345acc",
+      "case": {
+        "task": "c2-paired-robustness-20261026",
+        "segment": "prefix70",
+        "role": "A",
+        "score_start": "2017-01-03",
+        "score_end": "2023-04-20",
+        "anchor": "2017-01-03",
+        "initial_capital": 1000000,
+        "init": "FRESH_ORIGINAL_CONSTRUCTORS",
+        "bps": 35,
+        "path": "OHLC"
+      },
+      "folder": "RESULTS/c2-paired-robustness-20261026/ledgers/5817afd2196993d7a0345acc",
+      "new_account": true,
+      "receipt_sha256": "fdd8dc008f4f14bd875d4f69caf239a509e60fc73e18c3bd557a09c8f6f6946b"
+    },
+    {
+      "id": "1890f6dca357b19e60a8a58e",
+      "case": {
+        "task": "c2-paired-robustness-20261026",
+        "segment": "prefix70",
+        "role": "parent",
+        "score_start": "2017-01-03",
+        "score_end": "2023-04-20",
+        "anchor": "2017-01-03",
+        "initial_capital": 1000000,
+        "init": "FRESH_ORIGINAL_CONSTRUCTORS",
+        "bps": 35,
+        "path": "OHLC"
+      },
+      "folder": "RESULTS/c2-paired-robustness-20261026/ledgers/1890f6dca357b19e60a8a58e",
+      "new_account": true,
+      "receipt_sha256": "9280e6bbb16392b96448f7d1aa8c4568b4606f09adea7d23cdb9eef436265f3a"
+    },
+    {
+      "id": "c55f672c2b9bbc7c986b97f4",
+      "case": {
+        "task": "c2-paired-robustness-20261026",
+        "segment": "remainder30",
+        "role": "A",
+        "score_start": "2023-04-21",
+        "score_end": "2025-12-31",
+        "anchor": "2023-04-20",
+        "initial_capital": 1000000,
+        "init": "FRESH_ORIGINAL_CONSTRUCTORS",
+        "bps": 35,
+        "path": "OHLC"
+      },
+      "folder": "RESULTS/c2-paired-robustness-20261026/ledgers/c55f672c2b9bbc7c986b97f4",
+      "new_account": true,
+      "receipt_sha256": "806bc417c44801f81f81af2af00d15b95bc4646c7026a852106e1d36fc819532"
+    },
+    {
+      "id": "9692cc65b66e7e2a8b8b2e03",
+      "case": {
+        "task": "c2-paired-robustness-20261026",
+        "segment": "remainder30",
+        "role": "parent",
+        "score_start": "2023-04-21",
+        "score_end": "2025-12-31",
+        "anchor": "2023-04-20",
+        "initial_capital": 1000000,
+        "init": "FRESH_ORIGINAL_CONSTRUCTORS",
+        "bps": 35,
+        "path": "OHLC"
+      },
+      "folder": "RESULTS/c2-paired-robustness-20261026/ledgers/9692cc65b66e7e2a8b8b2e03",
+      "new_account": true,
+      "receipt_sha256": "ef42a6f045a75ddd3d56126ebca072922ddaa63cddd340c3c5ec508c5ae70be7"
+    }
+  ]
+}

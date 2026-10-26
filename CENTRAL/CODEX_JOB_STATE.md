@@ -35,13 +35,13 @@ candidate_a_saved_receipt_sha256: f577e73ac938746edb01b10436f8eec4f7ff1ba275b28d
 matched_parent_account_id: 5e605028fedda8858d743c5e
 matched_parent_receipt_sha256: 85f5b99d8f6dfd12b773ab7e2ae9efa808be3734c15f08e032113820817e13c3
 partition_rule: FIRST_FLOOR_70_PERCENT_AND_NONOVERLAPPING_REMAINDER_COMMON_HISTORICAL_TRADING_DAYS
-common_historical_trading_days: UNKNOWN_TO_VERIFY_AND_FREEZE_IN_SAME_TASK
-prefix_trading_days: UNKNOWN_TO_VERIFY_AND_FREEZE_IN_SAME_TASK
-prefix_start_date: UNKNOWN_TO_VERIFY_AND_FREEZE_IN_SAME_TASK
-prefix_end_date: UNKNOWN_TO_VERIFY_AND_FREEZE_IN_SAME_TASK
-remainder_start_date: UNKNOWN_TO_VERIFY_AND_FREEZE_IN_SAME_TASK
-remainder_end_date: UNKNOWN_TO_VERIFY_AND_FREEZE_IN_SAME_TASK
-initialization_and_warmup: UNKNOWN_TO_VERIFY_AND_FREEZE_IN_SAME_TASK
+common_historical_trading_days: 2194
+prefix_trading_days: 1535
+prefix_start_date: 2017-01-03
+prefix_end_date: 2023-04-20
+remainder_start_date: 2023-04-21
+remainder_end_date: 2025-12-31
+initialization_and_warmup: SAME_ORIGINAL_FRESH_CASH_1M_ZERO_HOLDINGS_PENDING_AND_CONTROLLERS_PAST_SIGNAL_CACHES_REMAINDER_PRIOR_UNSCORED_ANCHOR
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -56,14 +56,14 @@ historical_wallets_limit: 4
 historical_wallets_per_round_limit: 2
 forward_wallets_limit: 0
 total_wall_minutes_limit: 180
-research_rounds_used: 0
-historical_wallets_used: 0
+research_rounds_used: 2
+historical_wallets_used: 4
 forward_wallets_used: 0
 substantive_started_at: 2026-10-26T04:22:23+00:00
 substantive_deadline_at: 2026-10-26T07:22:23+00:00
-substantive_elapsed_seconds: 0
-local_tests: NOT_RUN
-local_package: NOT_RUN
+substantive_elapsed_seconds: 959.8472201824188
+local_tests: AFFECTED_BOUNDARY_SOURCE_REPRODUCTION_AND_FOUR_NEW_ACCOUNTING_PASS_FULL_SUITE_NOT_RUN
+local_package: NOT_RUN_UNCHANGED
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
 activation: SLACK_ORIGINAL_PROJECT_AGENT
@@ -102,3 +102,12 @@ accepted_state_sha256: 15d79480e102ba7af9224d2086facf7ac5cd3e87e4dc04f065f03fe2f
 admission_source: project-pairs:00000056 / source chat01a17400-155f-7333-82e6-4b00b0feefc0
 
 原1961668工作目錄乾淨，本單路徑不存在，固定GitHub INPUT／STATE吻合，僅兩控制文件fast-forward。read_thread實見本次新turn inProgress，不沿用47／50／53；原C2仍唯一Writer／計算者。保守180分鐘時鐘從宿主本turn開始，包含初讀來源與受理費時、不重置。上方未受理敘事是發布歷史，現況見結構化欄位。單次受理push後才開始新計算。
+
+## 同單兩輪完成計算／待發布停止
+
+research_status: SCIENCE_COMPLETE_FIXED_TWO_SEGMENT_PAIRED_ROBUSTNESS
+remainder_trading_days: 659
+failed_strategy_attempts: 0
+decision: CONDITIONAL_HISTORICAL_RETAIN_NO_AUTO_ADOPTION
+
+前段新獨立帳戶逐日／指標吻合53；餘段用原fresh相同初始化，與全期NAV尾段切片分開。A兩段均較父項扣成本收益高，MDD只呈取捨。2輪／4新歷史／0新2026，四帳戶保存成交核帳及局部核驗PASS，未整套tests/package或開CI；總時鐘未重設且低180分鐘。計算停止，來源／局部核驗／CI未驗／上層UNKNOWN分列REPORT與RESULT_SUMMARY。前案歷史、原CI欠項、INPUT及算法不變；發布後記真實source與Writer停止。

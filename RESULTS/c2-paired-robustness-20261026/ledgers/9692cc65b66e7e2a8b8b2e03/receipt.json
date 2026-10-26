@@ -1,0 +1,218 @@
+{
+  "id": "9692cc65b66e7e2a8b8b2e03",
+  "case": {
+    "task": "c2-paired-robustness-20261026",
+    "segment": "remainder30",
+    "role": "parent",
+    "score_start": "2023-04-21",
+    "score_end": "2025-12-31",
+    "anchor": "2023-04-20",
+    "initial_capital": 1000000,
+    "init": "FRESH_ORIGINAL_CONSTRUCTORS",
+    "bps": 35,
+    "path": "OHLC"
+  },
+  "segment": {
+    "round": 2,
+    "name": "remainder30",
+    "score_lo": 1535,
+    "engine_lo": 1534,
+    "hi": 2194,
+    "score_start": "2023-04-21",
+    "score_end": "2025-12-31",
+    "score_days": 659,
+    "anchor": "2023-04-20",
+    "initial_date": "2023-04-20",
+    "signal_warmup": "Original cached past-only exogenous signals built from2017-01-03 through prior-close anchor; no future read by t-1 decision; one prior-close price anchor unscored"
+  },
+  "folder": "DATA/local/c2-paired-robustness-20261026/wallets/9692cc65b66e7e2a8b8b2e03",
+  "metrics": {
+    "asset_multiple": 3.4550839699381006,
+    "total_return": 2.4550839699381006,
+    "cagr": 0.5829402026155912,
+    "max_drawdown": -0.31338552845433143,
+    "annualized_volatility": 0.3906398299382718,
+    "volatility": 0.3906398299382718,
+    "sharpe": 1.4103852901237437,
+    "calmar": 1.8601375931133368,
+    "annual_returns": {
+      "2023": 0.304323805452952,
+      "2024": 0.7860142133299322,
+      "2025": 0.4831609250562867
+    },
+    "recovery_days": 459,
+    "unrecovered": true,
+    "longest_underwater_days": 459,
+    "drawdown_episodes": [
+      {
+        "peak_date": "2023-04-20",
+        "recovery_date": "2023-04-24",
+        "duration_days": 4,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-04-25",
+        "recovery_date": "2023-04-27",
+        "duration_days": 2,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-05-02",
+        "recovery_date": "2023-05-08",
+        "duration_days": 6,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-05-08",
+        "recovery_date": "2023-05-29",
+        "duration_days": 21,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-05-29",
+        "recovery_date": "2023-05-31",
+        "duration_days": 2,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-06-09",
+        "recovery_date": "2023-06-19",
+        "duration_days": 10,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-06-21",
+        "recovery_date": "2023-07-07",
+        "duration_days": 16,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-07-07",
+        "recovery_date": "2023-07-18",
+        "duration_days": 11,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-07-24",
+        "recovery_date": "2023-07-26",
+        "duration_days": 2,
+        "recovered": true
+      },
+      {
+        "peak_date": "2023-07-26",
+        "recovery_date": "2024-02-21",
+        "duration_days": 210,
+        "recovered": true
+      },
+      {
+        "peak_date": "2024-02-23",
+        "recovery_date": "2024-03-01",
+        "duration_days": 7,
+        "recovered": true
+      },
+      {
+        "peak_date": "2024-03-06",
+        "recovery_date": "2024-03-25",
+        "duration_days": 19,
+        "recovered": true
+      },
+      {
+        "peak_date": "2024-03-25",
+        "recovery_date": "2024-04-02",
+        "duration_days": 8,
+        "recovered": true
+      },
+      {
+        "peak_date": "2024-04-03",
+        "recovery_date": "2024-04-09",
+        "duration_days": 6,
+        "recovered": true
+      },
+      {
+        "peak_date": "2024-04-12",
+        "recovery_date": "2024-05-31",
+        "duration_days": 49,
+        "recovered": true
+      },
+      {
+        "peak_date": "2024-06-03",
+        "recovery_date": "2024-07-02",
+        "duration_days": 29,
+        "recovered": true
+      },
+      {
+        "peak_date": "2024-07-05",
+        "recovery_date": "2025-10-07",
+        "duration_days": 459,
+        "recovered": true
+      },
+      {
+        "peak_date": "2025-10-07",
+        "recovery_date": "2025-10-09",
+        "duration_days": 2,
+        "recovered": true
+      },
+      {
+        "peak_date": "2025-10-13",
+        "recovery_date": "2025-10-16",
+        "duration_days": 3,
+        "recovered": true
+      },
+      {
+        "peak_date": "2025-10-20",
+        "recovery_date": "2025-10-27",
+        "duration_days": 7,
+        "recovered": true
+      },
+      {
+        "peak_date": "2025-11-03",
+        "recovery_date": "2025-11-06",
+        "duration_days": 3,
+        "recovered": true
+      },
+      {
+        "peak_date": "2025-11-06",
+        "recovery_date": "2025-11-10",
+        "duration_days": 4,
+        "recovered": true
+      },
+      {
+        "peak_date": "2025-11-10",
+        "recovery_date": "2025-12-24",
+        "duration_days": 44,
+        "recovered": true
+      },
+      {
+        "peak_date": "2025-12-26",
+        "recovery_date": null,
+        "duration_days": 5,
+        "recovered": false
+      }
+    ],
+    "elapsed_calendar_days": 986
+  },
+  "seconds": 0.6559999999954016,
+  "files": {
+    "annual_returns.json": "d76dedbdbf6d2cdd43f290b6bf3f04260e7f8760601e6a3970473c719a958356",
+    "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+    "COMPLETE.json": "0c7c162d09be894c9e31cecfcb7abb026684b0e4e31e4a97a6564b76d9598188",
+    "daily_account.csv": "68a8dcb4f66bf505de89722de7231f7a9db317c1402ba094fc2d84702b7fc11d",
+    "drawdown_episodes.json": "acf3c5b395dce174598c6f489e5451eefc579b0a50222b247296ca1e88220b84",
+    "EXECUTION.json": "4e522169854a664efb15c9245d13895a9a67159406ba4b39b31871f1dc7d82a7",
+    "fills.csv.gz": "d05ea1cf652f967bf702e83417272039e7e6771b613aac39546c19a8d51ea17c",
+    "holdings.csv.gz": "3efe51ada7f9fb7d88adbe3ba0a2152a54edacb21b18b02ec3b975538e1506b8",
+    "metrics.json": "c362f0bb88b181eb6eaa4db8070981e02b5ec7c9bc28e301dc49375a6178988c",
+    "orders.csv.gz": "c5c154fa195a71b68dfde84cf1ffd9d5051ba79c93bda6a9338340f007e4d814",
+    "pending_obligations.json": "8fff0f4e940ef48a9fa94419bb9ed8c982ab9e713f351df5e0eb61cf4094104c",
+    "risk_daily.csv": "b97b831d9548f20692fbde29f81a079b914fe38d47c26a16af6612cfd840c775",
+    "SCORED_METRICS.json": "7b878ee119dbd474bb163cc590969a3096470f772b4bd56187c0f49b04467c9e",
+    "settlements.csv": "1f498c88c0cedb92f4571f3022a9e009926d3a9b705362ecd808c4117a8ef7d2",
+    "state.npz": "5ff79f0fc26cc484a15f7fb9b1561329b02b22214cf418a689606e64f458c339",
+    "stock_attribution.csv": "5dee18992426587370d8cd1b37d0eff1ff726a1152e13c9e090c2479357ca641",
+    "stock_weight_distribution.csv": "41d36d5e3d5f49906de69650c127a3689d3a63f67c7393a7b53e3d6ea1af8568"
+  },
+  "new_account": true,
+  "raw_engine_days": 660,
+  "scored_days": 659,
+  "freeze_sha256": "2bf7462cadf6c822e819858c214d2eaf30fdd0fc65b87338ff76dad710076e73"
+}

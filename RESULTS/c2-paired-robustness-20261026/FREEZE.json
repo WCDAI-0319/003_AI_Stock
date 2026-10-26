@@ -1,0 +1,68 @@
+{
+  "task": "c2-paired-robustness-20261026",
+  "frozen_at": "2026-10-26T04:30:00.444786+00:00",
+  "N": 2194,
+  "n": 1535,
+  "rule": "n=(70*N)//100; prefix[0:n],remainder[n:N], no overlap or omissions",
+  "segments": [
+    {
+      "round": 1,
+      "name": "prefix70",
+      "score_lo": 0,
+      "engine_lo": 0,
+      "hi": 1535,
+      "score_start": "2017-01-03",
+      "score_end": "2023-04-20",
+      "score_days": 1535,
+      "anchor": "2017-01-03",
+      "initial_date": "2017-01-03",
+      "signal_warmup": "Original cold-start/no pre2017 backfill; first day original no-order anchor counts as original score day"
+    },
+    {
+      "round": 2,
+      "name": "remainder30",
+      "score_lo": 1535,
+      "engine_lo": 1534,
+      "hi": 2194,
+      "score_start": "2023-04-21",
+      "score_end": "2025-12-31",
+      "score_days": 659,
+      "anchor": "2023-04-20",
+      "initial_date": "2023-04-20",
+      "signal_warmup": "Original cached past-only exogenous signals built from2017-01-03 through prior-close anchor; no future read by t-1 decision; one prior-close price anchor unscored"
+    }
+  ],
+  "initialization": {
+    "initial_cash": 1000000,
+    "initial_qty": 0,
+    "initial_receivables": 0,
+    "initial_payables": 0,
+    "initial_pending": {},
+    "marks": "Original unknown marks at initialization, filled at unscored price anchor for remainder",
+    "controller_state": "Fresh original TargetController(current=recipe.low,good=0); fresh probe current1,good0,nav[],blockedfalse,confirm0,restore1,bridge0; no prior segment controller/holdings/pending inherited",
+    "signal_cache": "Full original as-of historical raw/feature/long/core-shadow caches retained; slicing does not recompute rolling windows or reset absolute signal cadence",
+    "internal_warmup": "No synthetic controller/portfolio warmup simulation; original constructors define independent reset; only past exogenous signal histories are warm",
+    "cagr_clock": "Original initial_date=engine anchor, 365.25/calendar days; remainder score excludes anchor while original economic account includes it"
+  },
+  "case_cost_bps": 35,
+  "inherited_catalog_bps": 10,
+  "cost_resolution": "Actual case/call fee.0035, inherited catalog10 is not applied",
+  "path": "OHLC",
+  "source_sha256": "10078b265e14d9dd47902c29b8885d85dcb95db8eae05be9251ee0a51fcaf993",
+  "date_axis_sha256": "6b698882e262c2c7bd50ae10ec6d6ce9749d799219b246f2a569200285e9ff96",
+  "historical_already_exposed": true,
+  "round1_match_tolerance": {
+    "nav_rtol": 1e-12,
+    "nav_atol": 1e-06,
+    "metric_atol": 1e-10
+  },
+  "decision": "Record paired cost-net directions/annual data and MDD tradeoffs. Two positive segments support conditional historical retention, mixed directions mean limited/inconsistent robustness, two negatives reject general paired gain. None proves fullSPEC/2026 or promotesChampion. MDD not hardgate.",
+  "round2_condition": "After verified exact independent prefix reproduction, remainder independent-reset effect is an unresolved decision-relevant gap. If sources/budget valid, run fixed remainder pair withoutGO; mismatch/sourcefailure/budget stops affected work, never tune to match.",
+  "limits": {
+    "started_epoch": 1792988543,
+    "started_at": "2026-10-26T04:22:23+00:00",
+    "deadline_at": "2026-10-26T07:22:23+00:00",
+    "limit_seconds": 10800,
+    "origin": "Conservative native turn start includes initial source inspection and admission overhead; never resets"
+  }
+}
