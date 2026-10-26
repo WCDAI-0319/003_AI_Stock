@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: BLOCKED
-writer_status: STOPPED
-writer_stopped: true
+status: RUNNING
+writer_status: ACTIVE
+writer_stopped: false
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -364,3 +364,10 @@ stopped_at: 2026-10-26T13:17:14.485160+00:00
 handoff_path: RESULTS/c1-target-research-20261026/METHOD_BLOCKER_AFTER_MAX.md
 
 HumanDO produced B029/B030/B031 actualnewwork, not a replay:MAX43.753816x7REJECTED/noown2026/noMAXvariants.35accountingPASS,67test evidence(55reused+12new),packagePASS;32units25accountbatches7diagnoses. Code-review recoveryguard and active-toUNKNOWN tests fixed/verified; inheritedparenthelperhash corrected via separate exactboundbranch audit, no originalreceipt/source/payload change or numericalreplay.15actualhelperfinals13CALL_BOUND2formalunbound,only2originalidentities; allcompleted. Rootobtained52weekmethodpages and2019TugOfWarEq1 afterhelperaccessgaps, so neither helpertimeouts nor missingformula alone are currentblocker. Need complete lawfulprehistory/holding/exposure protocol beforeanothercandidate; fixed2017panel lacksprior12monthseed, and monthlyfactorregression supplies no C1positionmapping. No grounded nextpolicy currentlyidentified, not allpossible strategies exhausted or round/account/CIlimit. Originalwriterretained/numericalSTOPPED,goalfalse/completionnull,sourceexception1/1,no background/Slack delivery claim.
+
+## New humanDO: same-writer method/input discovery
+
+resume_native_turn_id: 01a1786c-0e0d-7973-b3b2-379e46a51d8b
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a1786c.json
+
+Actual currentDO/inProgress verified, fixedINPUT andoriginalowner retained. Resume bounded prehistoryexisting-source andTugOfWarpolicy research; no oldscience replay, MAXvariants, sourceexceptionrenewal/newquotes/CI or newwriter.32units/35wallets/67tests/35accountingPASS exactreuse. Previousmethodgap notdeclaredsolved; no newaccount yet.

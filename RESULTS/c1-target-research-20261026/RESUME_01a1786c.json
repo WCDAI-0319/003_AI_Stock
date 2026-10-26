@@ -1,0 +1,18 @@
+{
+  "task": "c1-target-research-20261026",
+  "original_thread_id": "01a15f28-0a1d-7ef2-9f40-6cbc374a5746",
+  "native_turn_id": "01a1786c-0e0d-7973-b3b2-379e46a51d8b",
+  "native_status": "inProgress",
+  "native_evidence": "Actual read_thread currentuserDO and matchinginProgress turn this turn",
+  "input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "base_commit": "f321278c7d02d13633ba5d598236f695cc65110b",
+  "recorded_at": "2026-10-26T13:36:48.088070+00:00",
+  "scope": "SAME_TASK_IN_ENVELOPE_METHOD_INPUT_RESEARCH",
+  "previous_blocker_resolved": false,
+  "research_units_retained": 32,
+  "wallets_retained": 35,
+  "source_exception_used": 1,
+  "source_exception_limit": 1,
+  "new_wallets_authorized_by_resume": 0,
+  "limits": "No newquotes/sourceexception/MAXvariants/oldwalletreplay/CI/runtimeupgrade; rootsolewriter andtwoexistinghelpers only. Grounded nextcandidate needs prospective protocol before newscience."
+}
