@@ -1,0 +1,38 @@
+{
+  "status": "PASS_INPUT_EFFECT_NOT_PERFORMANCE",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "context_sha256": "86b0bdceb91540c402248d91e897cb5e0da6af149a87db15857152ae163decb5",
+  "declaration_sha256": "966f25e24f42440c378fac906761b39fa5cab4db810c782521685d5c28f983ba",
+  "producer_sources": {
+    "CODE/max_policy_20261026.py": "9fd87945c91b1ec1c352aafe8ca2f3efec9bc5cd47a97204a5b700dafcd583bc",
+    "CODE/max_context_20261026.py": "ad897e7a9a1bc4314b09c12261313a172a50870e4f1df4deca2f9b853a3dd299",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MAX_POLICY_DESIGN.md": "5686fcceae67cca5c129216077e4714d6b7380d464d852bfb3a895e27f7f90e4"
+  },
+  "measurement_proof_sha256": "e885baf64b884f60dfacc564f6537be7ccbf67043f17d3e6fe1863b3693a9e66",
+  "active_known_days": 1259,
+  "removed_stockdays": 25389,
+  "filter_effect_days": 1155,
+  "native_changed_days": 1428,
+  "raw_changed_days": 1453,
+  "signal_dependency_prefix_exact_rows": 400,
+  "stock_classifications_unchanged": true,
+  "new_accounts": 0,
+  "new_forward": 0,
+  "new_native_generation": 1,
+  "old_target_replay": 0,
+  "long_cache_rebuilt": false,
+  "new_quotes": 0,
+  "source_correction_replay": 0,
+  "limits": "Daily post-score original-pool MAX local adaptation, not2011replication or Taiwan alpha. Strictcomplete/wholepoolUNKNOWN/tieretention fixed. FinancialfirstvintageUNKNOWN originalproxy unchanged. No performance yet."
+}

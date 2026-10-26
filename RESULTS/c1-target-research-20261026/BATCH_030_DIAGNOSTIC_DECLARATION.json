@@ -1,0 +1,20 @@
+{
+  "task": "c1-target-research-20261026",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "max_new_native": 1,
+  "producer_sources": {
+    "CODE/max_policy_20261026.py": "9fd87945c91b1ec1c352aafe8ca2f3efec9bc5cd47a97204a5b700dafcd583bc",
+    "CODE/max_context_20261026.py": "ad897e7a9a1bc4314b09c12261313a172a50870e4f1df4deca2f9b853a3dd299",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MAX_POLICY_DESIGN.md": "5686fcceae67cca5c129216077e4714d6b7380d464d852bfb3a895e27f7f90e4"
+  },
+  "measurement_proof_sha256": "e885baf64b884f60dfacc564f6537be7ccbf67043f17d3e6fe1863b3693a9e66",
+  "review_integration_sha256": "77cf888a7269ed28ab5bf619f947760fbaf0738a18fdf96afd7064499f36f315",
+  "objective": "One same-source MAXnative and dependent drift/confirmed/net effect; no accounts or2026",
+  "resource_estimate": "Original2194rows; one newcandidate native plus400rowprefix; originallong/oldnative/account cachedreused; local seconds to minutes",
+  "tests": "3newpolicy/7monthlyPASS, prior55exactreuse"
+}

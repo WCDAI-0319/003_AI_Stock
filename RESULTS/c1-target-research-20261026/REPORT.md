@@ -1,6 +1,14 @@
-# C1長期達標研究 — checkpoint 6，方法阻塞／未完成
+# C1長期達標研究 — checkpoint 7，方法／輸入協定阻塞／未完成
 
-**尚未達標，BLOCKED（方法證據缺口）。** 最新按歷史選定的同一凍結策略net_shadow_first_quality_strong_recycle：OHLC178.054276倍／9勝、必要OLHC175.001828倍／9勝，兩路徑均勝匹配父項；自己的唯一原資料2026+63.034535%，低0050+76.291563%，差13.257028pp。舊160.326574倍策略的source更正+71.602002%保留舊身份，不能混配；source例外1/1已用。
+**尚未達標，BLOCKED（需新的完整方法／輸入協定）。** 最新按歷史選定的同一凍結策略net_shadow_first_quality_strong_recycle：OHLC178.054276倍／9勝、必要OLHC175.001828倍／9勝，兩路徑均勝匹配父項；自己的唯一原資料2026+63.034535%，低0050+76.291563%，差13.257028pp。舊160.326574倍策略的source更正+71.602002%保留舊身份，不能混配；source例外1/1已用。
+
+## Checkpoint7：DO後的MAX研究與淘汰
+
+原人類DO在同TASK續作，舊C6方法阻塞保存為歷史，不視為當前結案。B029僅統計2194歷史列：1259完整已知原池日、199邊界同分日、875未知非空日；588個MAX/FIP共同已知日標籤全不同，Jaccard0.095087。B030固定原財務score與top500後才剔除嚴格高於90百分位者；同分保留、UNKNOWN僅跳過MAX，沿候選自己的carry。原refill為partial、無額外exclude；不補入原top500之外股票。1428native／1453raw日改變，400列native/drift/net前綴一致、股票狀態不變。
+
+B031唯一歷史身份6ba4f66cc2bf3eadfb8af018：43.753816倍、7/9，MDD−52.253309%、平均現金22.886305%、單股最高68.941973%、top3最高91.022203%、費用19,275,957.484元、年化換手53.355134；完整年度／集中／貢獻與成交已存。未過固定9/>=70/>178.054276，淘汰，0自己的OLHC／2026，不續掃MAX變體。35保存帳戶核帳PASS；新增7月份／4策略／1恢復檢查局部測試PASS，原55復用、合計67；package PASS。32研究單元、35帳戶＝28歷史(22一般＋6合成)＋7已曝光2026，0完成帳戶重播／新行情。
+
+本輪另比較52週價格錨定與隔夜／日內報酬機制；尚未形成完整可算的新協定，最終方法／輸入阻塞見文末。兩位既有helper實際身份不增加；MAX方法與政策review已實際完成並綁call/event，後續文獻review結果另列。不把helper未讀到的全文說成其已認證。
 
 ## 身分與目標
 
@@ -8,7 +16,7 @@
 
 完成需同一策略2017–2025每年嚴格勝同期同引擎0050（9/9）、連續1m本金至少70倍並追求更高複利，同版2026同起訖／1m／35bps嚴格勝0050，及必要來源／PIT限制、因果性、核帳、局部測試與候選穩健性。2026已曝光截至10/12，不延長、不稱新OOS。MDD只揭露，不作額外否決；不自動替換Champion／LIVE。
 
-## 一般資料新增帳戶（28；人工來源故障另列）
+## 一般資料新增帳戶（29；人工來源故障另列）
 
 | 版本 | 期間 | 路徑 | 勝年 | 倍數 | 淨報酬 | CAGR | MDD signed | 平均現金 |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -40,6 +48,7 @@
 | net_shadow_first_quality_strong_recycle | 2026 | OHLC | N/A | 1.630345 | +63.034535% | 87.091078% | -38.948877% | 22.022538% |
 | net_shadow_original_A_quality_strong_recycle | historical | OHLC | 9 | 144.735436 | +14373.543584% | 73.900749% | -50.703854% | 21.079858% |
 | continuous_path_net_shadow_first_quality_strong_recycle | historical | OHLC | 8 | 136.987493 | +13598.749324% | 72.839874% | -52.376096% | 21.529861% |
+| monthly_max_net_shadow_first_quality_strong_recycle | historical | OHLC | 7 | 43.753816 | +4275.381606% | 52.235365% | -52.253309% | 22.886305% |
 
 ## 批次採否與真實用量
 
@@ -93,7 +102,7 @@ SOURCE_CORRECTION_AUTHORIZATION記錄實際人類async選答，與request工具a
 
 CI依INPUT禁止，本批全部[skip ci]，NOT_RUN非PASS；舊CI39946714777帳務0steps未PASS原位保留。本地PASS不是雲端／來源真PIT／實盤PASS。Slack未代發，原Agent／Root收件／上層核收UNKNOWN。
 
-## 同task下一步
+## C6停止與交接歷史（已由DO續作，非目前狀態）
 
 原C2／L3保持原唯一Writer身分，新的科學計算已停止；同TASK標BLOCKED／goalfalse／completion_sha=null。兩個只讀helper身份、11個實際完成方法回合：9CALL_BOUND一次整合、2實際formal-unbound final，均分列requested與observed UNKNOWN。沒有新Task／Writer／模型升級或背景常駐。
 
@@ -102,3 +111,11 @@ CI依INPUT禁止，本批全部[skip ci]，NOT_RUN非PASS；舊CI39946714777帳�
 目前缺的是有獨立機制與合法歷史證據的新候選；既有方法review未提供可立即合法開算的不同路線。這是方法證據阻塞，非輪次／配額／CI／工具故障，不是所有可能策略都無效的證明。完整原因、已試路線、可行取捨與推薦見[METHOD_BLOCKER_AND_HANDOFF](METHOD_BLOCKER_AND_HANDOFF.md)。推薦由既有Agent/ClawCommander裁定一個不重複的可反證機制，再原Writer依原TASK做有限事前宣告；不需要新Task／Writer／例行GO。若改走新資料或已測身份更正，須另有具體協定與明確授權，原source例外1/1不自動續用。
 
 所有原科學結果保留；同版178.054276x9／OLHC175.001828x9與自己的2026+63.034535%FAIL配對，舊160x／71.602002%另列不混配。34wallet核帳、55受影響測試與package PASS，CI_NOT_RUN，Champion／LIVE不改。本處未代發Slack，原Agent到Root的送達／讀取／核收UNKNOWN；Git發布與收件分開。
+
+## Checkpoint7最終狀態與修補
+
+同TASK目前BLOCKED／原Writer身分保留、數值STOPPED／goalfalse／completionnull。Root另取得52週原文methods及2019TugOfWarEq1，部分解除helper的timeout缺口；仍缺固定輸入的較早完整預熱／持有協定，以及C1長倉的部位對應，不能靠任改窗口／門檻續掃。詳[根端來源判斷](POST_MAX_ROOT_SOURCE_ASSESSMENT.md)及[最新接續取捨](METHOD_BLOCKER_AFTER_MAX.md)。非輪次／帳戶／CI限額停止，不宣稱所有方法耗盡。
+
+實作review未見時鐘／位置／owncarry錯誤；另發現payload恢復僅比case的潛在缺口。新恢復adapter比較完整fingerprint、禁止simulate，先有效剔除再UNKNOWN的carry測試與五種來源身分竄改測試PASS。更嚴格檢查發現MAX繼承父版target_research工具的舊hash；另存[來源更正](MAX_INHERITED_PRODUCER_CORRECTION.json)，原回執／payload／科學producer保留。新增audit確認imports與使用的函式AST相同、固定historical cache分支輸入輸出完全一致、目前工具文字與開算前Gitbase相同；不認證其他分支或程序級來源。保存payload完整身分[核對PASS](MAX_RECOVERY_BINDING_VERIFICATION.json)，沒有科學重跑。以後只允許守衛adapter恢復，不直接用舊producer的不完整payload檢查。
+
+15實際helperfinals／13CALL_BOUND一次整合／2formal-unbound保留，僅原兩個身份，非全新盲審；全部完成。35核帳／67局部測試證據／packagePASS，CI_NOT_RUN。Slack送達及Root收件UNKNOWN，無背景常駐。

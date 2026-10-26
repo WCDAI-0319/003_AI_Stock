@@ -1,0 +1,35 @@
+{
+  "status": "PASS_BOUND_BRANCH_EQUIVALENCE_METADATA_CORRECTION_ONLY",
+  "id": "6ba4f66cc2bf3eadfb8af018",
+  "recorded_parent_inherited_sha256": "019203b6127196649510906f125edbe8fc53c609dd7b3bf39c52d857a97d4a92",
+  "actual_working_source_sha256": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+  "source_path": "CODE/target_research_20261026.py",
+  "archived_recorded_source": "RESULTS/c1-target-research-20261026/PRODUCER_SOURCE/target_research_20261026_019203b61271.py",
+  "pre_run_git_base": "3a1c5d4abf653c90d9b53909f308c4a638ad3c32",
+  "pre_run_source_text_matches": true,
+  "identical_function_asts": [
+    "keyfor",
+    "completed",
+    "frozen_quality",
+    "benchmark",
+    "put",
+    "note"
+  ],
+  "import_asts_identical": true,
+  "fixed_case_equal": true,
+  "bound_cached_context_arrays_exact_equal": true,
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "all_other_recorded_producer_files_match": true,
+  "recorded_receipt_unchanged_sha256": "51939750930206f21ef110b07ab22a261fa3033702f1b179eb7dc33d46715525",
+  "audit_tool_sha256": "51ff2da2bd70236797e66535a1026415f8588c200ffdd03149e7a7fd21b1dc8b",
+  "new_accounts": 0,
+  "numerical_replays": 0,
+  "limitation": "B031 inherited old helper-module hash from parent. Actual working source matches pre-run Git base and unchanged file; no process-level source attestation. This audit verifies only functions/imports and fixed historical cached branch used by MAX, not other branches or old t.run. Original scientific producer/receipt/payload preserved."
+}

@@ -540,6 +540,21 @@
       },
       "folder": "RESULTS/c1-target-research-20261026/ledgers/4eb87cae5d792a90c39490e8",
       "receipt_sha256": "ed3c19664bfde7b408119960498b0bd2ade5756bb6321d8791f0617b6051f1aa"
+    },
+    {
+      "id": "6ba4f66cc2bf3eadfb8af018",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "monthly_max_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/6ba4f66cc2bf3eadfb8af018",
+      "receipt_sha256": "51939750930206f21ef110b07ab22a261fa3033702f1b179eb7dc33d46715525"
     }
   ]
 }

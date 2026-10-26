@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: RUNNING
-writer_status: ACTIVE
-writer_stopped: false
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -17,8 +17,8 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 29
-historical_wallets_used: 27
+research_rounds_used: 32
+historical_wallets_used: 28
 forward_wallets_used: 7
 current_selected_version: net_shadow_first_quality_strong_recycle
 current_historical_wins: 9
@@ -336,3 +336,31 @@ previous_method_gap_resolved: false
 resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17813.json
 
 Current humanDO observedinProgress viaactualread_thread, originalowner/input/task retained. RUNNING/ACTIVEmeansactualmethodresearch, notnewstrategyaccountorclaimoldgapresolved. Preserve29units/34wallets/34accountingPASS/55tests/sourceexception1of1; noparentaccountreplay,newquotes/permissions/CI/modelupgrade. Newindependenthypothesis mustbe grounded/predeclared beforeanynewnumericalstrategywork. ExistingnegativeboundaryandoldBLOCKEDhandoffremainhistoricalevidence.
+
+## MAX measurement plan executed inline by original root
+
+Ruling: existing INPUT and sole-writer/task scope override creation of another worktree, SDD scratch or approval cycle. Plan and ledger stay in this TASK/own RESULTS. Use executing-plans; dependency chain: causal statistic -> originaleligible comparison -> zero-wallet diagnosis. No policy before measurement. Seven independent toytests RED missingmodule then GREEN7; B029 source-bound zero-wallet declaration saved before historical computation. Existing34wallets/29units retained.
+
+DONE B029 zero-wallet MAX measurement:MEASURABLE_DISTINCT_LABELS_NOT_STRATEGY;known1259,tie_days199,differentFIP588;no strategy/forward or old target regeneration.
+
+B030 predeclared one MAXcandidate input-effect diagnosis after independent review accepts diagnosis only. Root checked partial-only/defaultemptyexclude/sourcepostscoretop500 seam/owncarryUNKNOWN and3policytests plus7clocktests. No wallet/2026; newone native/dependent drift/net allowed; originallong/targets retained.
+
+DONE B030 MAX input effects:native1428,raw1453,400rowprefix exact/stockclasses unchanged;one newnative zero wallets/forward;no old native/long replay.
+
+B031 predeclared one normalhistorical MAXwallet after1428native/1453rawchanged days,400rowprefix/unchangedstockclasses/sourceproofs. Fixed9wins/>=70/wealth>178.05427629532156; zero2026/noMAXvariants. Sources/design/runner frozen before actual account.
+
+STARTED B031 one normal historical MAX candidate id6ba4f66cc2bf3eadfb8af018; no own2026/newsource or parameter scan.
+
+DONE B031 MAX id6ba4f66cc2bf3eadfb8af018 multiple43.75381605746549 wins7; fixedhistoricalselectionrequired/noautomaticforward.
+
+B031 REJECTED:MAX43.753816x7 fails fixedscreen;35saved-fillaccountingPASS;noOLHC/forward or MAXvariants. NewinputunitsB029/B030 plusoneaccountB031 =>32units. Main continues independentmethoddiscovery, not ordinarycheckpointcompletion.
+
+Checkpoint7 saved:32units/35wallets/35accountingPASS/65tests(new10,old55reused)/packagePASS. MAX43.753816x7REJECT, no variants/OLHC/2026. Original net178x9 own2026+63.034535%FAIL same gap. Post-MAX primarymethod research actually dispatched on original methodhelper, no newaccount/authority/source. RUNNING/ACTIVE,notCOMPLETE.
+
+## MAX continuation: precise new method/input protocol blocker
+
+blocker_type: GROUNDED_NEXT_POLICY_AND_INPUT_PROTOCOL_REQUIRED
+stopped_at: 2026-10-26T13:17:14.485160+00:00
+handoff_path: RESULTS/c1-target-research-20261026/METHOD_BLOCKER_AFTER_MAX.md
+
+HumanDO produced B029/B030/B031 actualnewwork, not a replay:MAX43.753816x7REJECTED/noown2026/noMAXvariants.35accountingPASS,67test evidence(55reused+12new),packagePASS;32units25accountbatches7diagnoses. Code-review recoveryguard and active-toUNKNOWN tests fixed/verified; inheritedparenthelperhash corrected via separate exactboundbranch audit, no originalreceipt/source/payload change or numericalreplay.15actualhelperfinals13CALL_BOUND2formalunbound,only2originalidentities; allcompleted. Rootobtained52weekmethodpages and2019TugOfWarEq1 afterhelperaccessgaps, so neither helpertimeouts nor missingformula alone are currentblocker. Need complete lawfulprehistory/holding/exposure protocol beforeanothercandidate; fixed2017panel lacksprior12monthseed, and monthlyfactorregression supplies no C1positionmapping. No grounded nextpolicy currentlyidentified, not allpossible strategies exhausted or round/account/CIlimit. Originalwriterretained/numericalSTOPPED,goalfalse/completionnull,sourceexception1/1,no background/Slack delivery claim.

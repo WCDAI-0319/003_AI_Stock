@@ -2,6 +2,8 @@
 
 本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
 
+目前C1長期達標研究32單元／35帳戶，MAX43.753816x7淘汰，原178.054276x9同版2026仍未勝0050；35核帳／67局部測試證據／packagePASS。原Writer保留／方法與輸入協定BLOCKED，未完成。[最新摘要](c1-target-research-20261026/RESULT_SUMMARY.md)／[具體接續](c1-target-research-20261026/METHOD_BLOCKER_AFTER_MAX.md)。
+
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 | C2 SELECT freshness／價格品質 | 2輪／6新增歷史／0新2026；主規則166.306636倍、8/9；六保存核帳PASS雜湊吻合；PIT proxy版本UNKNOWN，tests／package欠驗；sourced10f119已push、CI39946714777帳務0steps未PASS，Writer停止／整體BLOCKED | [REPORT](c2-select-freshness-quality-20261022/REPORT.md)、[TASK](c2-select-freshness-quality-20261022/TASK.md)、[帳戶](c2-select-freshness-quality-20261022/LEDGER_INDEX.json) |
 | C1自主三輪：換檔成本／核心配置 | 11新增歷史＋4歷史先凍結的曝光2026，0重跑；新F0漂移＋deadband159.654531倍／8勝、2026+56.4101%仍輸0050；15保存成交核帳PASS，3輪／4診斷已用完的真正價值審查點，原X／Champion不改；source987eec0／CI39760838920帳務未啟動；C2已停止／整體BLOCKED，見TASK | [REPORT](c1-autonomous-roadmap-20261021/REPORT.md)、[TASK](c1-autonomous-roadmap-20261021/TASK.md)、[帳戶](c1-autonomous-roadmap-20261021/LEDGER_INDEX.json) |

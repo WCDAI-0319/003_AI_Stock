@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "max-lottery-primary-research",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "e774ad2963ba504ace0b1ff2bb8b3eab59c07e98000cfda20a70200ba63fd310",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "adopted": "Only MAX measurement diagnosis; primarydefinition/clock and absentpaperconventions. Root owns local missing/tie choices; not Taiwan policy approval",
+  "root_measurement": "B029 completed zero-wallet, exactprefix400; distinct588jointlyknownlabeldays;199boundarytiedays require explicit tie-safe adaptation"
+}

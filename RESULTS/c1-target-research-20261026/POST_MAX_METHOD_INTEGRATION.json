@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "post-max-independent-method",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "c1421dbeb624c1330aa5564e94daa3d6b6d1758227af9538501eb005b58c64b8",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_disposition": "No candidate fromhelper. Root independently obtained52weekmethods and2019Eq1 later; formulaaccess partlyresolved, fullperiodinput/C1policymapping still unresolved. Rootassessment is separate, no helpercertification inferred."
+}

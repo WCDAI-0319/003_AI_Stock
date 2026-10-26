@@ -1,0 +1,19 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "max-policy-independent-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "7b7cda3ade9c25d935ea679fa37c2d59158c8375cb4d11e7385897c9848006ef",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "adopted": "Only one zero-wallet diagnosis; source percentiles/pool seam, nosecondary, empty excludes and owncarry UNKNOWN conditions. Helper did not see new policy implementation or independently recalculate B029.",
+  "root_implementation": "max_policy exactsource seam afteroriginaltop500; partial-only failclosed; defaultemptyexclude; toy financial11originalpercentile support/no500refill/owncarryprefixPASS3; monthlyclockPASS7",
+  "root_exclude_evidence": "CODE/historical_integrity_study_20261021.py:123 calls signals_cash.targets(injected,sf,cfg) without exclude; fixed cfg has no additional list. New max_targets does not expose exclude; measurement excludes0050 only."
+}

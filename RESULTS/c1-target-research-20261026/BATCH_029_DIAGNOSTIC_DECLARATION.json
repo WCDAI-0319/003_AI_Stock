@@ -1,0 +1,20 @@
+{
+  "task": "c1-target-research-20261026",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "max_measurement_runs": 1,
+  "producer_sources": {
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "tools/monthly_max_diagnosis_20261026.py": "ea2c48ac9936445c90af8b0e82971fc5023a6380629bb2215a585e306c54bbff",
+    "RESULTS/c1-target-research-20261026/MAX_MEASUREMENT_DESIGN.md": "1b5c16ff9316de2dc6a3d09a65923d2491368e93999b4bb212f1dd3b5d0784e3",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/src/signals.py": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07"
+  },
+  "saved_fip_sha256": "5f3dcb00f3007f88058deb7111eb48b8afcbef12b3ca0578ff978f06eaecba0b",
+  "objective": "Only original2017-2025 monthlyMAX observation/ties/originaleligibility/oldFIP label correspondence; no wallet/target generation or2026 scoring",
+  "resource_estimate": "2194 rows x original stock axis, NumPy local only, no new account or externaldata",
+  "tests": "7PASS after missingmoduleRED",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

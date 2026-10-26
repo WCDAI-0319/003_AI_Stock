@@ -1,0 +1,46 @@
+{
+  "status": "MEASURABLE_DISTINCT_LABELS_NOT_STRATEGY",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "declaration_sha256": "f09fdcea5f02572fd6dc9f09b1b04fbea910210cb4b53a9a98892f7628b52add",
+  "producer_sources": {
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "tools/monthly_max_diagnosis_20261026.py": "ea2c48ac9936445c90af8b0e82971fc5023a6380629bb2215a585e306c54bbff",
+    "RESULTS/c1-target-research-20261026/MAX_MEASUREMENT_DESIGN.md": "1b5c16ff9316de2dc6a3d09a65923d2491368e93999b4bb212f1dd3b5d0784e3",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/src/signals.py": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07"
+  },
+  "files": {
+    "RESULTS/c1-target-research-20261026/MAX_INPUT_DAILY.csv": "3dcbff4a051d398a51a2620b6d796e027db5f985b7d833cb8ec879a792ed1b30",
+    "RESULTS/c1-target-research-20261026/MAX_FORMATION_MONTH_AUDIT.json": "7b6a38a5aae7bec86db62db2880982ab18d82ae6355c1710e8ffa37c983f71a0",
+    "DATA/local/c1-target-research-20261026/diagnosis/historical_monthly_max.npz": "a0992f84e48ed8b0594edacc6cfab30d82b899f24568364367460faf4fbaad53"
+  },
+  "historical_rows": 2194,
+  "nonempty_pool_days": 2134,
+  "fully_known_pool_days": 1259,
+  "unknown_nonempty_days": 875,
+  "variable_known_days": 1259,
+  "boundary_tie_days": 199,
+  "upper_probe_effect_days": 1155,
+  "jointly_fip_known_days": 588,
+  "different_fip_label_days": 588,
+  "jointly_equal_fip_label_days": 0,
+  "joint_label_jaccard": 0.0950868276154172,
+  "descriptive_near10pct_fraction": 0.16927991456494398,
+  "price_prefix_exact_rows": 400,
+  "new_accounts": 0,
+  "new_forward": 0,
+  "old_account_replay": 0,
+  "old_target_generation": 0,
+  "long_cache_rebuilt": false,
+  "new_quotes": 0,
+  "source_correction_replay": 0,
+  "limits": "Strict-complete calendar MAX and linear decile are local measurement conventions. Distinct labels do not prove alpha, independence, legal limit-up, true PIT or Taiwan validity. No trading rule selected, no performance scoring, no2026 prices."
+}

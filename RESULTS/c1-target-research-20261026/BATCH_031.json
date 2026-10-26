@@ -1,0 +1,31 @@
+{
+  "task": "c1-target-research-20261026",
+  "batch": 31,
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "version": "monthly_max_net_shadow_first_quality_strong_recycle",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 0,
+  "path": "OHLC",
+  "initial_capital": 1000000,
+  "cost_bps": 35,
+  "context_sources": {
+    "CODE/max_policy_20261026.py": "9fd87945c91b1ec1c352aafe8ca2f3efec9bc5cd47a97204a5b700dafcd583bc",
+    "CODE/max_context_20261026.py": "ad897e7a9a1bc4314b09c12261313a172a50870e4f1df4deca2f9b853a3dd299",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MAX_POLICY_DESIGN.md": "5686fcceae67cca5c129216077e4714d6b7380d464d852bfb3a895e27f7f90e4"
+  },
+  "input_diagnosis_sha256": "1fdeb4506679b532053cfd4d7b5776701fc5e9e472c2c8bb9dfb719ff9710388",
+  "design_sha256": "5686fcceae67cca5c129216077e4714d6b7380d464d852bfb3a895e27f7f90e4",
+  "runner_sha256": "fd1af206c0aaa8a45a11c57841b4b520d741cf5b7ac87a4cbb36415eeee6b7b2",
+  "historical_selection": {
+    "strict_wins": 9,
+    "min_asset_multiple": 70,
+    "strict_better_asset_multiple": 178.05427629532156
+  },
+  "stop": "Anyhistoricalfail =>REJECT; no MAXvariant/grid/sourcecorrection/2026; samefrozenversion needsOLHC/accounting/testsbeforefreeze andonceforward",
+  "resource_estimate": "One2194-row continuouswallet, original cachedlong/inputs; fewseconds simulate+save, no accountreplay/newdata",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

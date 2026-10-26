@@ -1,0 +1,11 @@
+{
+  "status": "REJECTED",
+  "id": "6ba4f66cc2bf3eadfb8af018",
+  "wins": 7,
+  "multiple": 43.75381605746549,
+  "parent_multiple": 178.05427629532156,
+  "reason": "43.753816x7 fails fixed9/>=70/wealth>178screen; no MAXwindow/decile/tie/missing/universe variants or own2026",
+  "new_forward_accounts": 0,
+  "accounting": "PASS",
+  "limits": "One local daily adaptation failure; not a general rejection of primaryUSliterature."
+}

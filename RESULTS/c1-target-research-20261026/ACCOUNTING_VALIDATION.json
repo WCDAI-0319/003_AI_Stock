@@ -1542,6 +1542,50 @@
         "max_drawdown": -0.5237609644917554,
         "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
       }
+    },
+    {
+      "id": "6ba4f66cc2bf3eadfb8af018",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "monthly_max_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "status": "PASS",
+      "files": {
+        "annual_returns.json": "173c8e4f98855f722ec675a7690d5adb42ea6138f4472f8f9bd5f6db0ea81bfe",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "b550a7e082724b6102af5e80ad323e75f2ed922a3b1d663ccb004c7e21284fd0",
+        "daily_account.csv": "220d612786cccc1a1608b91cfd854a6c21abed12df022e324f4bbbd1e992f4cc",
+        "drawdown_episodes.json": "c00cff0da57d8d05b4724ca159b8c7599628954ecc2e3533ac9805f1ed3fcab4",
+        "EXECUTION.json": "f772af0056e65006c15e2c2232271f0f8f21977d4dd8216eae0f95f9a374cbcb",
+        "fills.csv.gz": "e0f5bc5b40aeb992623939852dc8a329decf457c9596b7077c82aadecaecd801",
+        "holdings.csv.gz": "c0d7f09ec1a62835977bafd2da85e8c8bb92e40eb16954aca38d7e77297770c5",
+        "metrics.json": "1a7581e0c4e36943f259c2cde24c6ce4fd0fa130855a3ca02d49a822af60c532",
+        "orders.csv.gz": "dda61c262bf92f20641e6d42e8864040277288b296b9cd2cb44254122b254dad",
+        "pending_obligations.json": "49fa7647e5d7637e0c00dfe041b6a5616e7de89103b56672ed41066c98423e36",
+        "risk_daily.csv": "640df8262ebf713c051a4b9bb74fcde685effe72d04c041849097f235523ac46",
+        "settlements.csv": "0335437f99af49a2fa6b16809f4ff5ba1d9de2dcb1c2162ee4495b4adf90d13e",
+        "state.npz": "712ede75b9a6b4e33ddae54b48afeda2390d8493454f0c0662b8e12aa53ab9e0",
+        "stock_attribution.csv": "3208386b05132e63de325d0b962940e2c9469b0e5e2857eac7742f2c8e7d3990",
+        "stock_weight_distribution.csv": "dc333fc16054e526f2e59083183a8d4afa67b9b56912b4cca5c757509e6eaf9f"
+      },
+      "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "result": {
+        "name": "6ba4f66cc2bf3eadfb8af018",
+        "days": 2194,
+        "orders": 13385,
+        "fills": 9349,
+        "holdings": 79286,
+        "max_daily_orders": 15,
+        "asset_multiple": 43.75381605746549,
+        "max_drawdown": -0.5225330876489974,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
     }
   ],
   "status": "PASS"

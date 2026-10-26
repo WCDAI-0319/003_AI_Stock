@@ -1,0 +1,12 @@
+{
+  "status": "PASS_EXISTING_IDENTITY_NO_REPLAY",
+  "id": "6ba4f66cc2bf3eadfb8af018",
+  "payload_sha256": "bcf31cd5d0b5fadb56f5dc10755d8afd46b93dcdf0b9d0ae5e2f38e674a2df2b",
+  "original_producer_sha256": "fd1af206c0aaa8a45a11c57841b4b520d741cf5b7ac87a4cbb36415eeee6b7b2",
+  "guard_module_sha256": "c60915508d731f660aa659503ca6b7ae36f2a200964871a3a525d0e008aeedf1",
+  "guard_tool_sha256": "88ca07ba331eb44604a30e6d0c46cf8bed723d31a097c5fa3d503bb79be8721c",
+  "context_sha256": "86b0bdceb91540c402248d91e897cb5e0da6af149a87db15857152ae163decb5",
+  "new_accounts": 0,
+  "numerical_replays": 0,
+  "limitation": "Original B031 producer preserved. Future archival recovery uses this adapter; no direct oldrunner payload recovery. Fullfingerprint mismatch stops and preserves files, never recomputes."
+}
