@@ -1,0 +1,31 @@
+{
+  "wallet_id": "ff2d1986795f1180c0eb3374",
+  "period": "historical",
+  "new_strategy_accounts": 0,
+  "new_forward_diagnostics": 0,
+  "method": "NAV-independent original probe/cash external targets plus saved quantities/cash/orders; simulator and planner disabled",
+  "source_receipt_sha256": "11c8e4234f0f9af0e23cea4928ac78ef253cddd90094fea8890dd3272644ab6b",
+  "producer_sha256": "f491ef16c9cc70f6365d7ed4b46a5db01ff4009bfa709e3ad746e41502d27318",
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "target_exposure_max_absolute_error": 0.0,
+  "prior_nav_max_relative_error": 1.277869322897425e-16,
+  "historical_days": 2194,
+  "eligible_buy_stock_days": 4319,
+  "submitted_unfilled_still_counted": true,
+  "primary_cap_days": 16,
+  "cash_zero_days": 0,
+  "proven_excluded_stock_days": 17,
+  "repeated_excluded_stock_days": 0,
+  "names_with_repeated_exclusion": 0,
+  "max_consecutive_exclusion": 1,
+  "unknown_unsubmitted_stock_days": 1055,
+  "conclusion": "DECLINE_WAIT_HYPOTHESIS_NO_RECURRENT_PROOF",
+  "limits": "No forward returns or profitability attribution; cap/cash proof conservative, positive residual cash remains UNKNOWN. Does not establish benefit from wait priority."
+}

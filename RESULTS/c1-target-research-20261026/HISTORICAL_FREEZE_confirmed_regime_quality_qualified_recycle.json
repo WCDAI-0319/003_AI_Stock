@@ -1,0 +1,21 @@
+{
+  "version": "confirmed_regime_quality_qualified_recycle",
+  "historical_id": "2a01dce02b1e3de2da1cc424",
+  "historical_receipt_sha256": "643f29bbb2683a5a1779ea6dc5874b7125f6429c1239c7e8668b291b540d21f6",
+  "historical_wins": 9,
+  "historical_multiple": 157.20827770556932,
+  "rule": "Frozen before ownonce2026diagnostic",
+  "sources": {
+    "CODE/target_research_20261026.py": "0409aa914832f7cb337dfa3673f7fb81d271789cff191284ce9eced880a1a5e8",
+    "CODE/core_shrinkage_20261026.py": "1367b64aa7f13215bd277d3f403ee04183cad3c4592391c91e89c208bcf79f87",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/rotation_economics_20261022.py": "e700ffde4515c15d24e0690629e5c28bd34692cbcae70ee3efc8ea79103befa6",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+    "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+    "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/strong_recycle_20261026.py": "fca577e62f5178f68746594111dfdc232863dee2fd99b8f3606c0fd4ab293c55"
+  }
+}

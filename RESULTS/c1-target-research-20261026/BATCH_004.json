@@ -1,0 +1,17 @@
+{
+  "batch": 4,
+  "declared_at": "2026-10-26T07:25:29.721807+00:00",
+  "version": "confirmed_regime",
+  "mechanism": "Ablate only known_WEAK_BUY_veto from historically positive confirmedregime allocation; preserve coretargets/shadow/probe/deadband.05/quota6 andallaccounting",
+  "historical_basis": "Quality gate positive on native149.2843vs144.2103 andfull drift166.3066vs159.6545 but negative on50/50shrink144.2413vs144.5475. Allocation changes interactions; batch2confirmedregime withQ improved selected146.80335/9. One necessary quality ablation on thispositive branch, not year/stock/threshold tuning.",
+  "controls": [
+    "confirmed_regime_quality146.8033510653581x9wins",
+    "shrink50 144.54754756407408x9wins"
+  ],
+  "historical_selection": "9wins>=70andmultiple>146.8033510653581;otherwise reject andno2026",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "forward_condition": "historicalselection/freeze before ownonce2026",
+  "estimated_seconds": 10,
+  "no_grid": true
+}

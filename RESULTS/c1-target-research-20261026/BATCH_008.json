@@ -1,0 +1,11 @@
+{
+  "batch": 8,
+  "declared_at": "2026-10-26T07:33:21.031374+00:00",
+  "version": "confirmed_regime_quality_qualified_recycle",
+  "rule": "Same batch6 recycling marketgate/sourceexposure/probe/cost. Ablate onlyrecipient STRONGrequirement: distribute freedtargetexposure pro rata to positive surviving targets acceptedbyoriginalknownWEAKBUYgate (state!=WEAK, inclUNKNOWN), excluding0050. Neverrestorezero blockedweight. No newstate orwindow.",
+  "historical_basis": "Batch6 positive159.081958x9; originalfullA transfer193.090923x8 rejects9wins. Necessary single recipient-quality ablation isolates newSTRONGrestriction versus alreadypositiveknownweakveto; evaluateswhether benefitrequiresnarrowstrongconcentration, not aparametergrid.",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "Only9wins>=70andmultiple>159.08195767298426 thenfreezeonceforward; otherwise retainstrongrecycle",
+  "estimated_seconds": 15
+}

@@ -37,9 +37,16 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 3
-historical_wallets_used: 3
-forward_wallets_used: 3
+research_rounds_used: 9
+historical_wallets_used: 9
+forward_wallets_used: 4
+current_selected_version: confirmed_regime_quality_strong_recycle
+current_historical_wins: 9
+current_historical_multiple: 159.08195767298426
+current_2026_return: 0.6904571734353708
+benchmark_2026_return: 0.7629156310850786
+goal_met: false
+
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
 activation: SLACK_DIRECT_PROJECT_AGENT_DO_JOB
@@ -66,3 +73,7 @@ benchmark_2026_return: 0.7629156310850786
 local_evidence: SIX_NEW_SAVED_FILL_ACCOUNTING_PASS_TARGETED_TESTS_AND_PACKAGE_PASS
 
 3有限批次（含原A基線診斷）、3歷史／3曝光2026新帳戶；歷史門檻可過、同一身份2026尚未過，保持RUNNING／completion_sha=null，不以批次到點結案。下一步只依歷史核資源排擠與有限新機制，不追2026門檻／股票。主L3原C2唯一計算者；一個L5只讀方法helper已完成，不讀2026或計算。沒有source CI PASS、沒有假稱Slack已送／背景自動續作，詳細原TASK／REPORT／分享摘要可供原Agent回Root。
+
+## Checkpoint2 continued, not COMPLETE
+
+9batches/9historical/4forward,13accountingPASS,19affectedtestsPASS,packagePASS; latest historical159.081958x9,ownonce2026+69.045717%<0050+76.291563%. Completeallnegativecases/BATCHselections saved; no reruncompletedwallet or newquote. Original fullA+same recycle193.090923x8 rejected, no2026; recipientablation157.208278x9 rejected, no2026. Secondgenuine code-onlyL5helperactualspawnpending, mainL3solecalculator continues; no autonomousbackgroundclaim/CI/COMPLETE/GO.

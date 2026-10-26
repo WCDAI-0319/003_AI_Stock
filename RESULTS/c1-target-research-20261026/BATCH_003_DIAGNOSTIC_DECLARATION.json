@@ -1,0 +1,14 @@
+{
+  "batch": 3,
+  "declared_at": "2026-10-26T07:15:53.958931+00:00",
+  "question": "Do saved historical confirmed_regime_quality account records prove repeated eligible BUY entirely unsubmitted under primary cash/ticket exhaustion?",
+  "version": "confirmed_regime_quality",
+  "period": "historical",
+  "wallet_id": "ff2d1986795f1180c0eb3374",
+  "method": "Original probe/cash controller is external and NAV-independent; derive its target vectors once using fixed cached historical inputs (not account/Planner/engine replay), verify every saved target_exposure and priorNAV, then compare prior-known eligible positive demand with saved actual submitted BUY tickets. Allsubmitted unfilled orders stillcountplaced. Only primary-ticketcap orcashlessone-share evidence counts, not aggregate eligible_unsubmitted/holdingsgap.",
+  "new_strategy_accounts": 0,
+  "new_forward_diagnostics": 0,
+  "newdata": 0,
+  "stop_if": "No repeated provable resource exclusion -> decline wait hypothesis before spending account; target/source/carry mismatch -> stop affected diagnosis, do not patch/replay wallet",
+  "estimated_seconds": 30
+}

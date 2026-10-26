@@ -1,0 +1,14 @@
+{
+  "batch": 3,
+  "declared_at": "2026-10-26T07:23:05.865471+00:00",
+  "mechanism": "confirmed_regime_quality_buy_wait: prior preopen eligible tradable nonETF BUY wholly excluded by cash or actualticketcap gets consecutive-day waiting priority on future resource-binding days; reset on submitted>=1 or no longer eligible. Same-day unfilled/submitted never waiting. Only reorder BUY positions, wait desc then original demand desc then index; no thresholds/grid/year/ticker exceptions.",
+  "historical_basis": "Saved historical account:116 proven excluded stockdays,2 repeatedstockdays/2names,maximum2days. Evidence is sparse, benefit unproven; one finite falsifiable case only.",
+  "control": "confirmed_regime_quality ff2d1986795f1180c0eb3374 146.803351x9wins",
+  "sources": "BATCH003 resource diagnosis plus one-share extension; original frozen Q/planner/probe/marketconfirmed targets unchanged",
+  "historical_selection": "adopt only9wins>=70andasset_multiple>146.8033510653581; lowerhistoricalwealthorwins reject without forward",
+  "max_new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "forward_condition": "only historically selected exactfrozenidentity once, nofeedbackretuning",
+  "estimated_simulation_seconds": 10,
+  "tests": "nextdayage/reset/ETFSELL/nonbinding original orders/capfunding/Qcausality"
+}

@@ -1,0 +1,12 @@
+{
+  "batch": 7,
+  "declared_at": "2026-10-26T07:31:00.374125+00:00",
+  "version": "original_A_strong_recycle",
+  "rule": "Same exact strong_recycle rule tested batch6, applied to frozen originalA full-drift coreallocation, originalshadow/long/Q/probe/deadband/quota. No marketcondition removed fromrecycle andno newthreshold.",
+  "historical_basis": "Batch6positive onconfirmedallocation:159.081958x9vs146.803351x9. Necessary single transfer/interaction to historicalstrongest originalA166.306636x8, checkingwhether newmechanism canpreservefull-drift compounding while achieving9wins. Originalparentreusednotreplayed.",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "Require9wins>=70andmultiple>159.08195767298426;otherwiseno2026",
+  "estimated_seconds": 10,
+  "anti_overfit": "No2026selection/thresholdchanges. Exactsamecontrollermechanism; selectedbyhistoryonly. Existing2026fourdiagnosticsallretained asalreadyexposed."
+}

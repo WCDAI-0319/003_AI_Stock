@@ -1,6 +1,6 @@
 # 目前狀態
 
-**目前c1-target-research-20261026為RUNNING，尚未達全部目標。** 最新歷史選定版本146.803351倍／9勝，既有2026截至10/12為+71.904971%，仍低0050+76.291563%；3歷史＋3曝光2026新帳戶核帳PASS，局部測試／package PASS，CI未跑非PASS。原C2在同TASK繼續歷史選路，不以三批到點結案、不自動換Champion。[最新摘要](../RESULTS/c1-target-research-20261026/RESULT_SUMMARY.md)／[TASK](../RESULTS/c1-target-research-20261026/TASK.md)。以下均保留前案歷史，最新狀態以本段及STATE為準。
+**目前c1-target-research-20261026為RUNNING，尚未達全部目標。** 最新歷史選定版本159.081958倍／9勝，既有2026截至10/12為+69.045717%，仍低0050+76.291563%；9歷史＋4曝光2026新帳戶核帳PASS，19局部測試／package PASS，CI未跑非PASS。原C2在同TASK繼續歷史選路，不以三批到點結案、不自動換Champion。[最新摘要](../RESULTS/c1-target-research-20261026/RESULT_SUMMARY.md)／[TASK](../RESULTS/c1-target-research-20261026/TASK.md)。以下均保留前案歷史，最新狀態以本段及STATE為準。
 
 **c2-select-freshness-quality-20261022已到2輪／6歷史／0新2026的研究停止上限，限定收尾已發布、原Writer停止；整體BLOCKED。** 保存主規則漂移＋deadband166.306636倍、8/9勝；六份既有核帳PASS回執雜湊吻合。本單完整tests／package回執欠缺，成果source[d10f119](https://github.com/WCDAI-0319/003_AI_Stock/commit/d10f119e2531d7e3978c5a3861049db969010396)已push；[CI39946714777](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/39946714777)帳務未啟動、0steps，未PASS／未重試，completion_sha=null。[REPORT](../RESULTS/c2-select-freshness-quality-20261022/REPORT.md)。 本包承接上一單成果及Roadmap節點4的SELECT財務新鮮度／PIT可得性→目標品質→35bps單邊成本後淨價值；有單項歷史正證才做節點5必要交互。新task獨立上限為2個研究輪次、6個新增歷史帳戶、0新增2026診斷；主L3／Sol High及原研究硬邊界不變。現行範圍見[INPUT](CODEX_INPUT.md)，真實受理與後續狀態見[STATE](CODEX_JOB_STATE.md)及受理時建立的[TASK](../RESULTS/c2-select-freshness-quality-20261022/TASK.md)。本次native turn／接受blob與時間見STATE／同TASK；不沿用舊29或前兩次UNKNOWN回執。
 

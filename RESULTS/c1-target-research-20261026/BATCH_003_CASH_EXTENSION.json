@@ -1,0 +1,15 @@
+{
+  "wallet_id": "ff2d1986795f1180c0eb3374",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "prior_diagnosis_sha256": "5d67994ceae5dadde07fc1d5b02a10604f346e4160834d28ac02af7ea7f12a12",
+  "producer_sha256": "8c3a7e88894ae5c8fcf5de5b65d12d58686064f2c907c40baea074a5ac589fd5",
+  "prior_cap_excluded_stock_days": 17,
+  "additional_cash_excluded_stock_days": 99,
+  "total_excluded_stock_days": 116,
+  "repeated_excluded_stock_days": 2,
+  "names_with_repeated_exclusion": 2,
+  "max_consecutive_exclusion": 2,
+  "conclusion": "RECURRENT_RESOURCE_EXCLUSION_PROVEN",
+  "limits": "Actual resource exclusion only, no profitability claim. No same-day price/fills used; submitted unfilled orders excluded from waiting. Earlier conservative result preserved."
+}

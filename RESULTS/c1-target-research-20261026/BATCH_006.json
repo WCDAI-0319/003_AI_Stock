@@ -1,0 +1,12 @@
+{
+  "batch": 6,
+  "declared_at": "2026-10-26T07:29:05.547845+00:00",
+  "version": "confirmed_regime_quality_strong_recycle",
+  "rule": "Preserve confirmedregime core/long andoriginal stockprobe restoration. Capture original P3 target exposure beforeprobe, afterprobe recycle only the freed target exposure pro rata to positive surviving STRONG target weights, excluding0050, only if originalmarket_allowed atj. Unconfirmed/UNKNOWN/no STRONGrecipient leaves cash. Neverrestoreblockedzero weights, never exceedpreprobe exposure, no leverage/threshold/year/ticker rules. OriginalQ/deadband/quota/prices unchanged.",
+  "historical_basis": "Existing positive knownweakBUYquality gate, marketconfirmed allocation9wins146.80335x; oldcashbridge0050 failed but doesnot test reallocating current probe-removed exposure among qualified surviving stocks. Hypothesis concerns target opportunity quality underguardedrisk, not treating all actualaccountcashasfree.",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "9wins>=70andmultiple>146.8033510653581 then freeze andonce2026;otherwisereject",
+  "estimated_seconds": 15,
+  "anti_overfit": "No2026subperiod/stock/target-derivedparameter; newhypothesis independentofprior2026failures. Multiple alreadyexposeddiagnosticsbias disclosed."
+}

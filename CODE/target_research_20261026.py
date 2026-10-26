@@ -11,7 +11,7 @@ from alpha_p3 import Controller as TargetController
 from integration_planner import IntegrationPlanner
 from state_execution import classify,market_allowed
 from rotation_economics_20261022 import core_shadow
-from core_shrinkage_20261026 import symmetric_shrink,confirmed_allocation
+from core_shrinkage_20261026 import symmetric_shrink,confirmed_allocation,strong_allocation
 read=lambda p:json.loads(Path(p).read_text(encoding='utf8'))
 sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def put(p,x):
@@ -21,7 +21,7 @@ def note(x):
  with (D/'TASK.md').open('a',encoding='utf8',newline='\n') as f:f.write('\n'+x+'\n')
 def keyfor(c):return hashlib.sha256(json.dumps(c,sort_keys=True).encode()).hexdigest()[:24]
 def case(version,period):
- assert version in ['original_A','shrink50','shrink50_quality','confirmed_regime_quality'] and period in ['historical','2026']
+ assert version in ['original_A','shrink50','shrink50_quality','confirmed_regime','confirmed_regime_quality','confirmed_regime_quality_buy_wait','confirmed_strong_quality','confirmed_regime_quality_strong_recycle','original_A_strong_recycle','confirmed_regime_quality_qualified_recycle'] and period in ['historical','2026']
  assert not(version=='original_A' and period=='historical'),'Original full historicalA must be reused'
  return dict(task=D.name,version=version,period=period,path='OHLC',bps=35,initial_capital=1000000,funding='preopen',ticket_cap=15)
 def completed(c):
@@ -46,10 +46,10 @@ def context(exp,version,period):
  with np.load(path,allow_pickle=False) as z:drift=dict(z)
  assert np.array_equal(drift['dates'],full['dates']) and np.array_equal(drift['codes'],full['codes'])
  ff=dict(f,**{k:long[k] for k in ['slow_r20','slow_r60']})
- if version=='original_A':
+ if version.startswith('original_A'):
   raw=drift['targets'];ff.update({k:drift[k] for k in ['shadow','shadow_r20','shadow_r60','core_ma20']})
  else:
-  family='confirmed_regime' if version=='confirmed_regime_quality' else 'shrink50'
+  family='confirmed_strong' if version=='confirmed_strong_quality' else ('confirmed_regime' if version.startswith('confirmed_regime') else 'shrink50')
   p=L/'contexts'/(period+'_'+family+'.npz')
   if p.exists():
    with np.load(p,allow_pickle=False) as z:out=dict(z)
@@ -58,8 +58,11 @@ def context(exp,version,period):
    if period=='historical':whole=native
    else:
     with np.load(R/'DATA/local/c1-repaired-baseline-research-20261021/combined_targets.npz',allow_pickle=False) as z:whole=z['targets']
-   if version=='confirmed_regime_quality':
-    e=list(full['codes']).index('0050');confirmed=np.asarray([market_allowed(ff,j,e) for j in range(len(full['dates']))],bool);raw=confirmed_allocation(whole,drift['targets'],confirmed)
+   if version.startswith('confirmed_'):
+    e=list(full['codes']).index('0050');confirmed=np.asarray([market_allowed(ff,j,e) for j in range(len(full['dates']))],bool)
+    if version=='confirmed_strong_quality':
+     strong=np.asarray([classify(ff,j,e)[1]=='STRONG' for j in range(len(full['dates']))],bool);raw=strong_allocation(whole,drift['targets'],confirmed,strong)
+    else:raw=confirmed_allocation(whole,drift['targets'],confirmed)
    else:raw=symmetric_shrink(whole,drift['targets'])
    shadow=core_shadow(ff['index'],raw)
    p.parent.mkdir(parents=True,exist_ok=True);np.savez_compressed(p,dates=full['dates'],codes=full['codes'],targets=raw,**shadow);ff.update(shadow)
@@ -85,13 +88,15 @@ def run(version,period):
  exp=Experiment();panel,raw,cal,off,full,f,long,ids=context(exp,version,period)
  settings=exp.catalog['strategies']['preopen']['settings'];recipe=exp.baselines['preopen']['recipe']
  producer={n:sha(R/n) for n in ['CODE/target_research_20261026.py','CODE/core_shrinkage_20261026.py','CODE/repaired_inputs_20261021.py','CODE/rotation_economics_20261022.py','CODE/c1_execution_activation_20261014/engine_activation.py','CODE/c1_independent_cash/engine_cash.py','CODE/c1_integrate_20261016/integration_planner.py','CODE/c1_frcs_20261016/rules.py','CODE/c1_p3_annual_20261015/alpha_p3.py','CODE/state_entry_exit_20261017/state_execution.py']}
+ if version.endswith('_buy_wait'):producer['CODE/buy_wait_20261026.py']=sha(R/'CODE/buy_wait_20261026.py')
+ if version.endswith(('_strong_recycle','_qualified_recycle')):producer['CODE/strong_recycle_20261026.py']=sha(R/'CODE/strong_recycle_20261026.py')
  fp=dict(case=c,inputs=ids,settings=settings,recipe=recipe,applied_policy=dict(settings['policy'],stable_gate=.05),producer_sources=producer,cutoff=str(panel['dates'][-1]),score_start=str(panel['dates'][1] if period=='2026' else panel['dates'][0]),anchor=str(panel['dates'][0]),historical_identity='a6a751acb76aa81e048802d0' if version=='original_A' else None,financial_vintage='UNKNOWN_PIT_PROXY_UNCHANGED')
  if payload.exists():
   saved=pickle.loads(payload.read_bytes());assert saved['case']==c;r=saved['result'];seconds=saved['seconds'];fp=saved['fingerprint'];print('Reuse durable numerical payload, no simulation',key,flush=True)
  else:
   sourcecopy=D/'PRODUCER_SOURCE';sourcecopy.mkdir(exist_ok=True)
   for n,h in producer.items():
-   if n in ['CODE/target_research_20261026.py','CODE/core_shrinkage_20261026.py']:
+   if n in ['CODE/target_research_20261026.py','CODE/core_shrinkage_20261026.py','CODE/buy_wait_20261026.py','CODE/strong_recycle_20261026.py']:
     q=sourcecopy/(Path(n).stem+'_'+h[:12]+'.py')
     if not q.exists():q.write_bytes((R/n).read_bytes())
   controller=exp.rules.Controller(TargetController({k:v[off:] for k,v in f.items()},panel['codes'],recipe,long['targets'][off:],long['ready'][off:]),dict(kind='probe',destination='cash')) if hasattr(exp,'rules') else None
@@ -99,18 +104,27 @@ def run(version,period):
    sp=importlib.util.spec_from_file_location('target_original_probe',R/'CODE/c1_frcs_20261016/rules.py');rules=importlib.util.module_from_spec(sp);sp.loader.exec_module(rules)
    controller=rules.Controller(TargetController({k:v[off:] for k,v in f.items()},panel['codes'],recipe,long['targets'][off:],long['ready'][off:]),dict(kind='probe',destination='cash'))
   planner=IntegrationPlanner(panel['codes'],dict(settings['policy'],stable_gate=.05),'ranked_cash',dict(kind='ticket_quota',sell_tickets=6))
-  if version in ['original_A','shrink50_quality','confirmed_regime_quality']:
+  if version in ['original_A','shrink50_quality','confirmed_regime_quality','confirmed_regime_quality_buy_wait','confirmed_strong_quality','confirmed_regime_quality_strong_recycle','original_A_strong_recycle','confirmed_regime_quality_qualified_recycle']:
    stock=np.zeros(panel['close'].shape,dtype=np.uint8);e=list(panel['codes']).index('0050');mapping={'UNKNOWN':0,'STRONG':1,'WEAK':2,'MIXED':3}
    for t in range(len(panel['dates'])):
     _,labels=classify(f,off+t-1,e);stock[t]=np.asarray([mapping[x] for x in labels],np.uint8)
-   planner=frozen_quality()(planner,stock,panel['dates'])
+   if version.endswith('_buy_wait'):
+    from buy_wait_20261026 import BuyWaitPlanner
+    planner=BuyWaitPlanner(planner,stock,panel['dates'],frozen_quality().apply.__globals__['qualify_errors'])
+   else:planner=frozen_quality()(planner,stock,panel['dates'])
+   if version.endswith(('_strong_recycle','_qualified_recycle')):
+    from strong_recycle_20261026 import StrongRecycleController
+    confirmed=np.asarray([market_allowed(f,off+t-1,e) for t in range(len(panel['dates']))],bool)
+    controller=StrongRecycleController(controller,stock,confirmed,e,recipient_mode='qualified' if version.endswith('_qualified_recycle') else 'strong')
   rt.ledger_storage.OUT=L.resolve();rt.ledger_storage.write(L/'SERIALIZER_PROBE.json',dict(task=D.name,status='PASS'))
   put(started,dict(case=c,fingerprint=fp,started_at=time.time(),status='STARTED_NO_RETRY'))
   note('STARTED '+period+' '+version+' id'+key+'; attempt counted even iffailure, no automaticreplay.')
   tick=time.monotonic();r=rt.simulate(panel,raw,.0035,settings['cfg'],cal,path='OHLC',funding='preopen',integer=True,initial_capital=1e6,odd_lots=True,controller=controller,planner=planner,record_ledgers=True,allow_forward=period=='2026');seconds=time.monotonic()-tick
+  if version.endswith('_buy_wait'):r['buy_wait_daily']=planner.wait_daily
   payload.parent.mkdir(parents=True,exist_ok=True);payload.write_bytes(pickle.dumps(dict(case=c,result=r,seconds=seconds,fingerprint=fp),protocol=pickle.HIGHEST_PROTOCOL))
  rt.ledger_storage.OUT=L.resolve()
  if not (folder/'COMPLETE.json').exists():folder.mkdir(parents=True,exist_ok=True);rt.save_result(r,folder,fp,period)
+ if 'buy_wait_daily' in r and not (folder/'buy_wait_daily.csv').exists():pd.DataFrame(r['buy_wait_daily']).to_csv(folder/'buy_wait_daily.csv',index=False)
  metrics=rt.ledger_storage.metric(r if period=='historical' else rt.trim_year(r));annual=(r if period=='historical' else rt.trim_year(r))['metrics']['annual_returns']
  bp,bm=benchmark(period)
  bmetrics=read(bp/'metrics_2026.json') if period=='2026' else bm['metrics'];by=bm['annual'] if 'annual' in bm else read(bp/'annual_returns.json')

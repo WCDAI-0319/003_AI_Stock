@@ -17,9 +17,16 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 3
-historical_wallets_used: 3
-forward_wallets_used: 3
+research_rounds_used: 9
+historical_wallets_used: 9
+forward_wallets_used: 4
+current_selected_version: confirmed_regime_quality_strong_recycle
+current_historical_wins: 9
+current_historical_multiple: 159.08195767298426
+current_2026_return: 0.6904571734353708
+benchmark_2026_return: 0.7629156310850786
+goal_met: false
+
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
 
@@ -97,3 +104,43 @@ historical_wallets_used: 3
 forward_wallets_used: 3
 
 SixcaseaccountingPASS, shrink/confirmed6targetedtestsREDGREEN plus shrinkregressionPASS, packagecommandexit0/sourceidentityPASS; nofullsuite/CI. BATCH002oneforwardfailedgoal, neverretuneconfirmation/dates/tickers orrerunidentity. Continueindependenthistoryresearch, noaggregatebudgetgate/COMPLETE/STOPPED. Methodhelperfinal CALL_BOUND completionverified eventa1bf08d595db6323e3e3ce59db37d09f29e88fc300eb5a5235363d0e180b57dc consumedonce, rootconditionallyadoptsbuyresource-waitproposal onlyafterhistoricalevidence/noveltycheck. Helperdone, mainstillACTIVE; no researchfork/secondcalculator. Nextresearchsource-onlytrace/targetdiagnostic ifneeded, notnumericalwalletreplaytopatchpaper.
+
+BATCH003 historical resource diagnosis: DECLINE_WAIT_HYPOTHESIS_NO_RECURRENT_PROOF; 0 repeatedstockdays; zero newaccounts/forward. Benefit not established.
+
+BATCH003 one-share extension RECURRENT_RESOURCE_EXCLUSION_PROVEN; repeatedstockdays2;0newaccounts/forward.
+
+STARTED historical confirmed_regime_quality_buy_wait id8e863e39682bfc401addc340; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_quality_buy_wait id8e863e39682bfc401addc340 multiple122.73290034117443 wins9 return121.73290034117443 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_regime idb5711488afb1b72cd3f00b61; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime idb5711488afb1b72cd3f00b61 multiple137.2481270617053 wins9 return136.2481270617053 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_strong_quality idf049a12f484bd1bf2f665804; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_strong_quality idf049a12f484bd1bf2f665804 multiple145.3680133830015 wins9 return144.3680133830015 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_regime_quality_strong_recycle id0f745115381ba39894516a74; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_quality_strong_recycle id0f745115381ba39894516a74 multiple159.08195767298426 wins9 return158.08195767298426 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED 2026 confirmed_regime_quality_strong_recycle idefc1a182e432fa90c01c4720; attempt counted even iffailure, no automaticreplay.
+
+DONE 2026 confirmed_regime_quality_strong_recycle idefc1a182e432fa90c01c4720 multiple1.6904571734353708 winsNone return0.6904571734353708 target_metFalse; next historical research must remain independentof2026 feedback.
+
+STARTED historical original_A_strong_recycle idc7c57a57e07f1034009d8d13; attempt counted even iffailure, no automaticreplay.
+
+DONE historical original_A_strong_recycle idc7c57a57e07f1034009d8d13 multiple193.0909225697817 wins8 return192.0909225697817 target_metFalse; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_regime_quality_qualified_recycle id2a01dce02b1e3de2da1cc424; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_quality_qualified_recycle id2a01dce02b1e3de2da1cc424 multiple157.20827770556932 wins9 return156.20827770556932 target_metTrue; next historical research must remain independentof2026 feedback.
+
+Secondindependenthelper history-structural-review spawnedactual/root/history_structural_review; requestedL5/ASTRA_MEDIUM byfixedruntimeplan, observedUNKNOWN. Fourhistorybrief/signalcodepaths only, no2026/raw/calculation/writes. Exact003BASE suppliedimmediately, mainL3alonevalidatesandwrites.
+
+## Checkpoint2 continued, not COMPLETE
+
+9batches/9historical/4forward,13accountingPASS,19affectedtestsPASS,packagePASS; latest historical159.081958x9,ownonce2026+69.045717%<0050+76.291563%. Completeallnegativecases/BATCHselections saved; no reruncompletedwallet or newquote. Original fullA+same recycle193.090923x8 rejected, no2026; recipientablation157.208278x9 rejected, no2026. Secondgenuine code-onlyL5helperactualspawnpending, mainL3solecalculator continues; no autonomousbackgroundclaim/CI/COMPLETE/GO.
+
+Secondhelper actualFINAL integrated CALL_BOUND; completion_verified=true; eventdigest=734cf6dd0f91c9833b42db431cd5f50fb1359639513f736fe0cb26874285eba5. Mainconditionaladoption only sourcebinding/historicalbeta feasibilitydiagnosis; no newaccountyet. Bothhelpersnowdone; modelobservationsUNKNOWN. signals_cash actualbranch identifiedbymodel/fixedrepair producer, helperdidnotreadit.

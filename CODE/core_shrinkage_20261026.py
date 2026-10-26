@@ -14,3 +14,14 @@ def confirmed_allocation(native,drift,confirmed):
  state=np.asarray(confirmed)
  if state.dtype.kind!='b' or state.shape!=(len(a),):raise ValueError('one original confirmed boolean per signal row required')
  return np.where(state[:,None],b,a)
+
+
+def strong_allocation(native,drift,confirmed,strong):
+ a,b=np.asarray(native,float),np.asarray(drift,float)
+ confirmed_allocation(a,b,confirmed)
+ s=np.asarray(strong)
+ if s.dtype.kind!='b' or s.shape!=a.shape:raise ValueError('one known STRONG boolean per signal stock row required')
+ mixed=np.where(np.asarray(confirmed)[:,None]&s,b,a)
+ total=mixed.sum(1)
+ factor=np.divide(a.sum(1),total,out=np.zeros_like(total),where=total>0)
+ return mixed*factor[:,None]

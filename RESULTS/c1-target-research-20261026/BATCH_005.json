@@ -1,0 +1,17 @@
+{
+  "batch": 5,
+  "declared_at": "2026-10-26T07:27:10.758699+00:00",
+  "version": "confirmed_strong_quality",
+  "rule": "At signal closej preserve exactcoremembership andexposure. On existing2UPmarketconfirmation choose driftweight for existing STRONG stocks only, nativeweight for others; normalize that row to original exposure. On notconfirmed/UNKNOWN market use allnative. OriginalknownWEAKpositiveBUYveto,probe/long/shadowformulas/deadband.05/quota6 unchanged. No newstate/threshold/window.",
+  "historical_basis": "Full drift+A166.3066x8wins versus native+A149.2843x8; marketconfirmed allocation146.80335x9; qualityablation137.2481x9 demonstrates individual quality still matters onthispositive branch. Test state-aware withinbasket weightretention distinctfromwholebasketdrift andposthocprice changes; not ticker/year exceptions.",
+  "controls": [
+    "confirmed_regime_quality146.8033510653581x9",
+    "originalA166.3066x8"
+  ],
+  "historical_selection": "Only9wins>=70andmultiple>146.8033510653581selected; otherwise reject without2026",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "forward_condition": "ownhistoricalfreeze/selection only, onceperidentity",
+  "estimated_seconds": 15,
+  "limits": "Research-selected interaction with weakcausalexpectation, no newOOS or benefitclaimedbeforetest"
+}

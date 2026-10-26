@@ -1,0 +1,11 @@
+{
+  "selected_at": "2026-10-26T07:30:17.916331+00:00",
+  "selected_version": "confirmed_regime_quality_strong_recycle",
+  "historical_id": "0f745115381ba39894516a74",
+  "historical_receipt_sha256": "c4abb21c687db335f5e52569b85dba8930a43218e432a69a1ffe4bddd3dd1fcc",
+  "wins": 9,
+  "multiple": 159.08195767298426,
+  "reason": "Historical9wins and159.081958x>146.803351x; chosenbeforeownonce2026",
+  "rule_frozen": true,
+  "max_own_forward": 1
+}

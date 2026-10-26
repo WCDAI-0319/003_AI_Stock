@@ -1,0 +1,7 @@
+{
+  "declared_at": "2026-10-26T07:21:44.546126+00:00",
+  "purpose": "Resolve previously UNKNOWN positive residual cash by original rounded one-share BUY limit including35bps; reuse saved eligible/submitted masks, no Controller/Planner/account replay",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "criterion": "Primary confirmed cash residual below one rounded prior-mark BUY share cost; retain all prior cap-only results and conservative negative"
+}
