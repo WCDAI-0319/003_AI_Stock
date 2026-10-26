@@ -1,0 +1,15 @@
+{
+  "status": "FAIL_FORWARD_TARGET",
+  "id": "5f681fcc7410bf398165a7a8",
+  "same_frozen_strategy": "net_shadow_first_quality_strong_recycle",
+  "historical_id": "8f329b1f8fdc702d0919b7be",
+  "historical_multiple": 178.05427629532156,
+  "historical_wins": 9,
+  "return_2026": 0.6303453499154881,
+  "benchmark_return": 0.7629156310850786,
+  "gap_percentage_points": 13.257028116959058,
+  "target_met": false,
+  "accounting": "PASS",
+  "source_correction_replay": 0,
+  "no_more_same_identity_forward": true
+}

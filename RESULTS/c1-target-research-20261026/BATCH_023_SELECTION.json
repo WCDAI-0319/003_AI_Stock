@@ -1,0 +1,10 @@
+{
+  "status": "PASS_NECESSARY_MATCHED_PATH_ROBUSTNESS",
+  "id": "6427875a47a390d0868fd1d0",
+  "multiple": 175.0018276380405,
+  "wins": 9,
+  "parent_id": "03595e27b6d2873fbda0536f",
+  "parent_multiple": 159.0908574459134,
+  "original0050pathproof": "BENCHMARK_PATH_INVARIANCE.json",
+  "new_parent_or_benchmark_replays": 0
+}

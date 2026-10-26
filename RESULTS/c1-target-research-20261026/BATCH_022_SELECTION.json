@@ -1,0 +1,10 @@
+{
+  "status": "SELECTED_HISTORICAL_BEFORE_OWNFORWARD",
+  "id": "8f329b1f8fdc702d0919b7be",
+  "multiple": 178.05427629532156,
+  "wins": 9,
+  "parent_multiple": 160.32657409440688,
+  "fixed_historical_screen_pass": true,
+  "OLHC_check": "BATCH_023_SELECTION.json",
+  "source_correction_replay": 0
+}

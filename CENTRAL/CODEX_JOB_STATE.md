@@ -37,13 +37,13 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 19
-historical_wallets_used: 22
-forward_wallets_used: 6
-current_selected_version: confirmed_regime_first_quality_strong_recycle
+research_rounds_used: 25
+historical_wallets_used: 25
+forward_wallets_used: 7
+current_selected_version: net_shadow_first_quality_strong_recycle
 current_historical_wins: 9
-current_historical_multiple: 160.32657409440688
-current_2026_return: 0.7160200180353704
+current_historical_multiple: 178.05427629532156
+current_2026_return: 0.6303453499154881
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 
@@ -104,3 +104,7 @@ new_source_replay_permitted: false
 ## Checkpoint4 continuation, not COMPLETE
 
 28wallets(22historyincluding6synthetic/6forward),28accountingPASS/42affectedtestsPASS/packagePASS;19researchunits(18accountbatches+1zeroaccountdiagnostic),0replays/newquotes. BothsourcefaultpoliciesB016/B017rejected,noownforward;B018sourcebranch/targetchainPASS,noindependentcandidate. Same normal160.326574x9/sourcecorrected2026+71.602002%still<0050+76.291563%,sourceexception1/1. SixCALL_BOUNDmethodfinalsplusoneactualformalunboundfinal duebasepathaddendum, no retry. Root next researches distinct covariance-aware allocation basis before any performance declaration. RUNNING/ACTIVE,goalfalse,completion_sha=null.
+
+## Checkpoint5 continuation, not COMPLETE
+
+Samefrozen net-shadow178.054276x9/OLHC175.001828x9;ownonceoriginalsource2026+63.034535%<0050+76.291563%,goalfalse. Prior160x/sourcecorrected71.602002%separatepolicy,notmixed.32wallets/25history(19normal+6synthetic)/7forward,32accountingPASS/51tests/packagePASS;25researchunits22accountbatches+3diagnostics,0replays/newquotes. HRP19.808630x7rejected;netcachefindingfixedafterexistingidentitymatches. Nextunchangedpositivecostmechanism transfer to oldfullA193.090923x8/allQ context, predeclareinputdiagnosis beforeonehistory. SameL3WriterACTIVE,sourceexception1/1,completion_sha=null.

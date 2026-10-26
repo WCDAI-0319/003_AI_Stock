@@ -1,0 +1,35 @@
+{
+  "status": "PASS_MECHANISM_EXERCISED_NOT_PERFORMANCE",
+  "parent_id": "60ce875748ded23e26ec4d2b",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "parent_composition_matches_B018_exact": true,
+  "saved_parent_exposure_matches": true,
+  "simulator_and_planner_disabled": true,
+  "active_decisions": 1940,
+  "off_diagonal_weight_effect_decisions": 1940,
+  "reasons": {
+    "HRP": 1940,
+    "INCOMPLETE_COMMON_SAMPLE": 193,
+    "INSUFFICIENT_PREFIX_OR_NAMES": 61
+  },
+  "mean_known_pair_correlation": 0.18395487163479612,
+  "max_target_l1": 1.371384862184532,
+  "all_names_gross_etf_preserved": true,
+  "prior_close_common_sample": 60,
+  "new_native_long_generation": 0,
+  "source_correction_replay": 0,
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "design_sha256": "a8fd7ac7143f6139f34c75019c6977c82f4e1ae4e89b0b9e9880d67d6ea9394d",
+  "module_sha256": "e1c826749c7c109e076ef7b54f61c8b5fd1b69e221370681a535a4464fd3d3ef",
+  "producer_sha256": "b1c56904995bbe2badb9abc6896c8c56467fc7e15ea5b063ef62163afe08274d",
+  "daily_sha256": "523f60cf234fa699c3f3bd3e728d9d63597cbbe3c6aa1fb0e64ffcb78871379d",
+  "limits": "No return/wealth analysis. Common risk operation does not establish an allocation gain or source/PIT validity. Existing exposed history and limited horizon, not OOS."
+}

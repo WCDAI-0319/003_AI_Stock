@@ -450,6 +450,66 @@
       },
       "folder": "RESULTS/c1-target-research-20261026/ledgers/7d7de3eb1fd981cb17136273",
       "receipt_sha256": "b168d6bd3dfbe6ddbea6d60d98876fa05fa051e52eb925bc7c5d1c15f3ca8edf"
+    },
+    {
+      "id": "264366127cc975fe133b5707",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "covariance_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/264366127cc975fe133b5707",
+      "receipt_sha256": "569f1246e3f4001524210c6f8b33ad408b51e2116c897e372914c793faa35adb"
+    },
+    {
+      "id": "8f329b1f8fdc702d0919b7be",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/8f329b1f8fdc702d0919b7be",
+      "receipt_sha256": "6a6090098cae04cc2e587ab48712def80c9b4df06c734348363bbafa268259b4"
+    },
+    {
+      "id": "6427875a47a390d0868fd1d0",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OLHC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/6427875a47a390d0868fd1d0",
+      "receipt_sha256": "14f053e62fc3af54b35d7bdba5c39b386b3c7b3df32e3e8d176645a870a0778b"
+    },
+    {
+      "id": "5f681fcc7410bf398165a7a8",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "net_shadow_first_quality_strong_recycle",
+        "period": "2026",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/5f681fcc7410bf398165a7a8",
+      "receipt_sha256": "5b69a945383df97870e06ba1c17bb4f4d97d9f92a471627e023c1b02921468e7"
     }
   ]
 }

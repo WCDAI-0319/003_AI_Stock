@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "hrp-primary-method-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "ddab1cf8100d60375c3b9c52f375b96946f113c9d5f97fe7e1d690eb134983b3",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_ORIGINAL_2016_ALGORITHM_AND_PRIOR_CLOSE_SAMPLE_REQUIREMENTS_ONLY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_note": "Root already inspected exact concentration-cap source and B009beta code, confirms different covariance weighting layer. Primary article does not prove task goals. Single writer root writes note; helper did not touch data/2026/code."
+}

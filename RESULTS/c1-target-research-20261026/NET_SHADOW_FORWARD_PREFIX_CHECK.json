@@ -1,0 +1,24 @@
+{
+  "status": "PASS_ORIGINAL_FIXED_SOURCE_HISTORICAL_PREFIX_EXACT",
+  "context_sha256": "2bfc6f81a7f7f458e71ae4f973076202ba9025862c9083b5a976afd6eea86e4f",
+  "full_core_context_sha256": "d37e9cba208941d73a844f031afe6ab787a3c573994171d0d9b9d3520a56d885",
+  "historical_net_shadow_context_sha256": "035385f9a2b2ca2a5eb99fa9c9ff58a312e273f883092a3d99670d81a7020211",
+  "historical_prefix_rows": 2194,
+  "anchor_prefix_rows": 2194,
+  "historical_freeze_sha256": "d4c0affb332edd56417f473d27aa4516a647a7f8c7826896c1a2d5cdc4141573",
+  "module_sha256": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+  "original_forward_id": "78395e937faba7f17fea6726",
+  "original_quote_financial_ids": {
+    "combined_panel": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "combined_targets": "ce99b0127b18e104bd9c47ce6548265613c44f8f4f33bbb2aa551f24f4302e9b",
+    "calendar": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9",
+    "working_shrink_context": "d37e9cba208941d73a844f031afe6ab787a3c573994171d0d9b9d3520a56d885",
+    "original_drift_context": "fab36596538475d6a345f203d39646c9ebb44a3b9235222bd82085b917e8f803",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "new_quotes": 0,
+  "new_financial_sources": 0,
+  "source_correction_replay": 0,
+  "financial_vintage": "UNKNOWN_ORIGINAL_PROXY_UNCHANGED",
+  "model": "Virtual fractional net reference only; actualfees not double-debited"
+}

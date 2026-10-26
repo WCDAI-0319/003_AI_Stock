@@ -253,3 +253,39 @@ B018 predeclared historical source-branch/target-chain diagnostic, zero newwalle
 B018 diagnosis PASS: exact local core/direct1.25 long identity;2194prior-close stage compositions match savedrisk; zero accounts/forward, no new independent candidate.
 
 Checkpoint4 prepared:28accountingPASS/42testsPASS/packagePASS;19researchunits,22historyincluding6synthetic/6forward. Sourcefaultpolicies rejected;B018identity/targetchainPASS,noindependentcandidate. OriginalL3Writercontinues new covariance-method basis research, no performance yet/noCOMPLETE.
+
+B019 input-only covariance diagnosis predeclared: fixed HRP2016 distance profiles/singlelink/orderbyclusterID/recursivebisection and60common observedreturns. No wallet/forward, no sourcefallback or revised rejectedpolicy.
+
+B019 input covariance diagnosis: active1940 offdiagonal-effect1940; exactB018parenthash/risk match, zero newwallet/forward. Operation only, not profitability.
+
+B020 predeclared one normal historical HRP allocation account. B0191940active/1940offdiagonal effects, exactoldcompositioncontrol. Require9wins/>=70/strictwealth>160.326574parent. No forward allowed in this batch.
+
+STARTED B020 one normalhistorical covarianceallocation id264366127cc975fe133b5707; new continuous1m same35bps/no forward.
+
+DONE B020 covariance id264366127cc975fe133b5707 multiple19.808630086304415 wins7; historicalselectionstillrequired/noautomaticforward.
+
+B020REJECTED:normalhistory19.808630x7,below70 and160.326574parent,own2026zero. SavedfillaccountingPASS29total. No HRPparameter/window/linkagevariants.
+
+B021 cost-shadow input diagnosis declared, zero wallet/forward. Different modeled net-performance driver, no oldP3parameter/cadence/mix edits or actualfee doublecount.
+
+B021 net-shadow input diagnosis:targetchange230 routerfractionchange230; zero-fee/prefix/oldB018hash/stockclassesPASS,zero wallet/forward.
+
+B022 predeclared one normal historical net-shadow account after230causalrouter/targetchanges, zero-fee/original/prefix/sourcechecks. No2026 inthisbatch/no feescans.
+
+STARTED B022 one normalhistorical net-shadow id8f329b1f8fdc702d0919b7be; independent continuous1m same35bps/no forward.
+
+DONE B022 net-shadow id8f329b1f8fdc702d0919b7be multiple178.05427629532156 wins9; historicalselectionstillrequired/noautomaticforward.
+
+B023 one necessary OLHC historical candidate predeclared, parent03595exactreuse, no parentbenchmarkreplay; same netmodel/parameters, fail-closed cachebinding guard corrected after verifying oldB022identityalreadyconsistent/no numericalreplay.
+
+STARTED B023 OLHC one normalhistorical net-shadow id6427875a47a390d0868fd1d0; independent continuous1m same35bps/no forward.
+
+DONE B023 net-shadow OLHC id6427875a47a390d0868fd1d0 multiple175.0018276380405 wins9; historicalselectionstillrequired/noautomaticforward.
+
+Net-shadow frozen BEFORE ownforward:OHLC8f329b178.054276x9/OLHC642787175.001828x9,2accountingPASS/51tests/packagePASS,reviewidentityfindingfixedandoldbindingmatches,no replay. B024maxoneown2026 originalsourceonly,sourceexceptionnotrenewed.
+
+STARTED B024 ownnet-shadow2026 id5f681fcc7410bf398165a7a8; frozenhistory/OLHC,originalfixedsource only, not sourceexceptionreplay.
+
+DONE B024 ownnet-shadow2026 id5f681fcc7410bf398165a7a8 return0.6303453499154881 benchmark0.7629156310850786 passFalse; no additionaldiagnostic/reselection.
+
+Checkpoint5:net178.054276x9/OLHC175.001828x9,ownonce2026+63.034535%FAIL;32accountingPASS/51tests/packagePASS;25units(22accountbatches/3diag).No mixingoldsourcecorrected160/71.602policy. Nextunchangedpositivecostmechanism transfer to oldfullA193x8allQ historicalcontext,stillRUNNING.

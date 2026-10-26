@@ -1,6 +1,6 @@
-# C1長期達標研究 — checkpoint 4，續研中
+# C1長期達標研究 — checkpoint 5，續研中
 
-**尚未達標，RUNNING。** 同一凍結策略 `confirmed_regime_first_quality_strong_recycle` 歷史160.326574倍、9/9勝；原資料2026為+69.045717%。人類另行明確授權的一次新來源更正後為+71.602002%，仍低0050 +76.291563%，差4.689561百分點。來源更正配額1/1已用，不重試此版本或用改名繞過。
+**尚未達標，RUNNING。** 最新按歷史選定的同一凍結策略net_shadow_first_quality_strong_recycle：OHLC178.054276倍／9勝、必要OLHC175.001828倍／9勝，兩路徑均勝匹配父項；自己的唯一原資料2026+63.034535%，低0050+76.291563%，差13.257028pp。舊160.326574倍策略的source更正+71.602002%保留舊身份，不能混配；source例外1/1已用。
 
 ## 身分與目標
 
@@ -8,7 +8,7 @@
 
 完成需同一策略2017–2025每年嚴格勝同期同引擎0050（9/9）、連續1m本金至少70倍並追求更高複利，同版2026同起訖／1m／35bps嚴格勝0050，及必要來源／PIT限制、因果性、核帳、局部測試與候選穩健性。2026已曝光截至10/12，不延長、不稱新OOS。MDD只揭露，不作額外否決；不自動替換Champion／LIVE。
 
-## 一般資料新增帳戶（22；人工來源故障另列）
+## 一般資料新增帳戶（26；人工來源故障另列）
 
 | 版本 | 期間 | 路徑 | 勝年 | 倍數 | 淨報酬 | CAGR | MDD signed | 平均現金 |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -34,6 +34,10 @@
 | confirmed_regime_first_quality_market_probe | historical | OHLC | 9 | 142.773748 | +14177.374833% | 73.637011% | -53.902286% | 21.042515% |
 | persistent_drift_first_quality_strong_recycle | historical | OHLC | 9 | 133.241901 | +13224.190144% | 72.307757% | -52.321256% | 20.615659% |
 | observed_august_source_first_quality_strong_recycle | 2026 | OHLC | N/A | 1.716020 | +71.602002% | 99.783173% | -38.949539% | 21.555702% |
+| covariance_first_quality_strong_recycle | historical | OHLC | 7 | 19.808630 | +1880.863009% | 39.391901% | -45.306789% | 23.111164% |
+| net_shadow_first_quality_strong_recycle | historical | OHLC | 9 | 178.054276 | +17705.427630% | 77.954449% | -52.628032% | 21.030513% |
+| net_shadow_first_quality_strong_recycle | historical | OLHC | 9 | 175.001828 | +17400.182764% | 77.612530% | -52.628032% | 21.016301% |
+| net_shadow_first_quality_strong_recycle | 2026 | OHLC | N/A | 1.630345 | +63.034535% | 87.091078% | -38.948877% | 22.022538% |
 
 ## 批次採否與真實用量
 
@@ -50,6 +54,11 @@
 - B017不同依據是parent既有價格模型的輸入仍可得：精確cache240/n6/cadence5/power1.25，不重選參；P3後、原probe/recycle前替換無資格財務驅動目標，原P3仍shadow一次，price ready為假則現金。獨立方法審查限兩個新候選、精確復用B016父項及sourcecontexts。永久137.607369>95.516229，恢復146.617114<147.366291，雙格條件未過，淘汰、零其2026，不改資產／mix／gate／日期。正常歷史gate全不觸發的透明呼叫可只作160.326574x9復用證明，不能驗證故障分支。
 - B018是零帳戶的來源／目標鏈診斷。方法助手未提出新候選，只提出實際分支證據缺口；root確認核心是signals_cash本地mixture而非legacy，long是power1.25直接生成快取，並非DEFAULT .75的slow_240_6捷徑。2194盤前決策的P3比例、probe前後曝險與STRONG回收均符合保存risk逐列；785個native成分變動、233個long非週期安全剔除日、597個P3改target／678個probe／394個recycle決策。這是已知公式的組合一致性，不是獲利因果證明；native safety/rank尚未逐分數拆分，品質Q改訂單error而非target，未重播Planner或帳戶。此診斷沒有產生新獨立候選。
 
+- B019／B020查原2016HRP論文後，固定名單／gross／ETF只做協方差權重，60共同實際觀察報酬、缺值整組原版；1940個作用決策、193個共同樣本缺失留原版。單一歷史候選19.808630倍／7勝，未過固定條件，淘汰且零其2026，不改linkage／窗口／blend續追。原論文不證明本目標，與舊cap及B009beta評分的介面／機制差異已查碼。
+- B021新成本訊號：原P3用未扣換手摩擦的核心shadow判相對強弱，實際帳戶付35bps。只四個P3核心shadow欄位改同費率自籌資金虛擬參考；q+.0035Σ|q*w-p|=1，shadow[j]只收w[j-1]的估計重配費並計截至j的報酬。零費容差等價、1535列因果前綴、原B018組合hash／risk及stock狀態一致；230個router／target決策改變。不是可執行帳戶或新實際扣費。
+- B022正常歷史候選178.054276倍／9勝>父160.326574；B023必要OLHC175.001828倍／9勝>匹配父159.090857；舊父／0050未重播。兩帳戶核帳PASS後freeze。獨立程式審查認為方程／時點成立，但抓到diagnosis與宣告未全面交叉綁定；root先核現存module/design/input/context/receipt全一致，再加獨立guard＋2篡改測試修補，沒有重算B022。原數值producer保留。
+- B024在上述歷史選定／凍結後，只做新策略自己的唯一原source2026：5f681f，+63.034535%<0050+76.291563%，未達標且不再測同身份。完整2017–2025及anchor2194列net參考前綴逐元素同值；無9/14／10/13來源、新行情或財務vintage升級，不把舊source更正71.602002%挪給此178倍身份。
+
 ### 合成歷史來源故障（不算一般9勝／70倍目標）
 
 | 情境 | 父項倍數 | 0050替代倍數 | 價格專家倍數 |
@@ -59,7 +68,7 @@
 
 兩政策都需兩格同勝，故均淘汰。6個合成帳戶goal_result/target_met全false；共用已曝光歷史與一切點、恢復僅一失效決策，跨假說選擇偏誤及覆蓋不足保留。不稱一般故障政策認證、新OOS或所有策略無效。
 
-B000–017為18有限帳戶批次，加B018一零帳戶診斷，共19研究單元，無自行總上限。28成功模擬＝22歷史（16一般＋6合成）＋6已曝光2026；一般歷史14OHLC＋2OLHC，合成皆OHLC。5個策略身份各一次forward，另1次明確人類source例外。0失敗模擬、0完成身份重跑、0新行情／下載。模擬函式耗時合計80.956秒，非總工時。
+B000–024共25研究單元＝22有帳戶批次＋B018/019/021三項零帳戶診斷，無自行總上限。32成功模擬＝25歷史（19一般＋6合成）＋7已曝光2026；一般歷史16OHLC＋3OLHC，合成6OHLC。6策略身份各一次forward，另1次明確人類source例外。0失敗模擬、0完成身份重跑、0新行情／下載；函式模擬耗時合計101.002秒，非總工時。
 
 ## 新來源的精確邊界
 
@@ -71,9 +80,9 @@ SOURCE_CORRECTION_AUTHORIZATION記錄實際人類async選答，與request工具a
 
 ## 本地核證與限制
 
-28帳戶全部既有獨立保存成交validator核帳PASS，綁receipt檔案hash、validator與來源；42受影響測試PASS（含來源時計、不倒填、prior UNKNOWN、tail接續實際凍結signal/drift、beta、source配置／probe／等待序與因果prefix）。新函式先RED後GREEN；package再次PASS：726來源、17凍結計算檔、4profiles等，未重跑全部舊測試。
+32帳戶全部既有獨立保存成交validator核帳PASS，綁receipt檔案hash、validator與來源；51受影響測試PASS（含來源時計、不倒填、prior UNKNOWN、tail接續實際凍結signal/drift、beta、source配置／probe／等待序與因果prefix）。新函式先RED後GREEN；package再次PASS：726來源、17凍結計算檔、4profiles等，未重跑全部舊測試。
 
-完整逐年、費用／換手、集中／前三股／HHI、全股票貢獻、現金／應收付／委託／成交／持倉／交割在LEDGER_INDEX全28wallets。歷史0050精確復用f0456eb（4.856906倍）、2026 e26e1dc（+76.291563%）。歷史benchmark五筆2017買單皆BOARD開盤或ODD_AFTERHOURS收盤、全成交／限價≥當日high，來源價格已核，因此兩種假設路徑經濟一致，BENCHMARK_PATH_INVARIANCE為保存資料靜態證據，未回放基準。
+完整逐年、費用／換手、集中／前三股／HHI、全股票貢獻、現金／應收付／委託／成交／持倉／交割在LEDGER_INDEX全32wallets。歷史0050精確復用f0456eb（4.856906倍）、2026 e26e1dc（+76.291563%）。歷史benchmark五筆2017買單皆BOARD開盤或ODD_AFTERHOURS收盤、全成交／限價≥當日high，來源價格已核，因此兩種假設路徑經濟一致，BENCHMARK_PATH_INVARIANCE為保存資料靜態證據，未回放基準。
 
 所有策略仍研究假設：普通OHLC代零股、公司行動合成單位、自然缺價carry、券商／銀行交割與買力時序未實盤認證。多個已曝光forward與一個明確source correction仍有選擇偏誤，不能聲稱新OOS，不用特定年份／股票／日期追參。
 
@@ -81,6 +90,8 @@ CI依INPUT禁止，本批全部[skip ci]，NOT_RUN非PASS；舊CI39946714777帳�
 
 ## 同task下一步
 
-原C2／L3保持唯一Writer與計算者，兩個只讀helper身份。6個完成事件CALL_BOUND整合一次；第7個歷史選路實際final已收，但實際訊息比序列化call多了基底路徑補充，誠實列LEGACY_UNBOUND／completion_verified=false，不用文件修補重送工作。實際只讀四指定檔、未計算／寫入／讀2026；requested ASTRA_MEDIUM與observed UNKNOWN分列。
+原C2／L3保持唯一Writer／計算者，兩個只讀helper身份。9個真實方法完成事件：7CALL_BOUND一次整合、2實際final但formal unbound（基底補充、複製模型欄位筆誤並另訊更正）；不冒稱精確綁定／observed配置，不重送已讀工作。助手未讀2026／raw/cache、不計算／寫入；主L3與requested/observed UNKNOWN分列。
 
-B016/B017已淘汰，B018缺口已解、未產生新候選。root接著查不同的協方差感知配置是否有獨立方法與歷史輸入證據，尚未宣告績效帳戶；不續掃故障gate／mix／日期／資產。普通負結果不成為結案／新GO關卡，也不據此宣稱所有策略耗盡。source correction1/1用完，不改名重測。原C2同TASK續研，completion_sha仍null；未增Task／Writer／常駐工具，沒有背景常駐宣稱。
+成本訊號有正常歷史兩路徑正證，整體2026仍負。下一項僅把同一不變net成本訊號轉到舊original_A_strong_recycle193.090923倍／8勝固定父項作有限歷史交互；父項allQ／完整drift保持，只有四個shadow欄位改動，不修費率／窗口／mix或追2026股票日期。先宣告零帳戶來源／作用診斷，再判是否值得一個歷史候選；未有新historicalfreeze不做新身份forward。
+
+source correction1/1用完、不改名重測該來源版本。原C2同TASK續研，goalfalse、completion_sha=null；不以負結果／輪次結案，不稱所有策略耗盡，未新增Task／Writer／常駐工具，沒有背景常駐宣稱。

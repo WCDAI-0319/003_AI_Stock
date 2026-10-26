@@ -1,0 +1,18 @@
+{
+  "batch": 21,
+  "declared_at": "2026-10-26T10:39:38.731234+00:00",
+  "kind": "NET_COST_SHADOW_INPUT_DIAGNOSIS",
+  "design": "NET_SHADOW_DESIGN.md",
+  "design_sha256": "539f11cc6473a0507529289c0b156ac208bd26d5f44b6f2a24d5c22e847c0465",
+  "module_sha256": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "parent_historical_id": "60ce875748ded23e26ec4d2b",
+  "fixed_fee": 0.0035,
+  "fixed_bisection_steps": 64,
+  "rule": "Same raw conditional core/index. Self-financing virtual fractional previous-close target shadow after fixed35bps estimated rebalance costs, not actual executable wallet. Only4P3shadowfeatures replaced. Compare sourceidentity/zero-fee/prefix/oldparentcomposition and target-state effect; simulator/Planner disabled, no performance ranking.",
+  "diagnostic_screen": "Need complete finite positive reference and some actual target effect under exact unchanged router; else stop without wallet. Difference is operation evidence, not profit.",
+  "tests": "3 pure-function tests PASS after missing-module RED: exact zero-fee original reduction, self-financing entry/sell/hold/cash and no future-target cost/prefix",
+  "source_correction_replay": 0,
+  "actual_ledger_debits": 0
+}

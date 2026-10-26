@@ -1,0 +1,23 @@
+{
+  "batch": 24,
+  "declared_at": "2026-10-26T10:50:38.534260+00:00",
+  "version": "net_shadow_first_quality_strong_recycle",
+  "new_historical_accounts": 0,
+  "max_new_forward_accounts": 1,
+  "historical_freeze_sha256": "d4c0affb332edd56417f473d27aa4516a647a7f8c7826896c1a2d5cdc4141573",
+  "runner_sha256": "6fc528325cf9fd3d94973a3900a43d51bab8c4842b027a445edbebb293c80300",
+  "original_fixed_source_only": true,
+  "source_correction_replay": false,
+  "source_correction_exception_already_consumed": "1/1 by599d3d1541e71066f645f9d1, not renewed",
+  "new_quotes": 0,
+  "new_financial_sources": 0,
+  "cutoff": "2026-10-12",
+  "anchor": "2025-12-31",
+  "initial_capital": 1000000,
+  "bps": 35,
+  "path": "OHLC",
+  "benchmark_id": "e26e1dc8757125320ff74376",
+  "selection": "Historical selection already frozen at178.054276x9/OLHC175.001828x9. This is an own-policy diagnostic, not scoring multiple versions or sourcecorrection rerun. Strictreturn>samecost0050 only. Exactresult retained either way, no tuning/retry.",
+  "estimated_simulator_seconds": 2,
+  "limits": "Already exposed2026, not newOOS/full2026. Originalfinancialproxy stale/UNKNOWN vintage retained, no data updates. Prefix checks before one wallet; method/source constraints and selection bias disclosed."
+}

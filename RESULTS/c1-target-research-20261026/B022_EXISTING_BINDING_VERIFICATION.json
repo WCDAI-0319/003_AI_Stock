@@ -1,0 +1,22 @@
+{
+  "status": "PASS_NO_ACTUAL_BINDING_MISMATCH",
+  "existing_id": "8f329b1f8fdc702d0919b7be",
+  "existing_receipt_sha256": "6a6090098cae04cc2e587ab48712def80c9b4df06c734348363bbafa268259b4",
+  "design_sha256": "539f11cc6473a0507529289c0b156ac208bd26d5f44b6f2a24d5c22e847c0465",
+  "module_sha256": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+  "producer_runner_sha256": "886cec7cf33267bc88232007a2431251828a6bd23e0d23462008a60b494c2b1a",
+  "diagnosis_sha256": "8a03c49e6791394060669b168efc9ad0b874e189ebb7e20d0fca7c5cb89f227e",
+  "context_sha256": "035385f9a2b2ca2a5eb99fa9c9ff58a312e273f883092a3d99670d81a7020211",
+  "parent_id": "60ce875748ded23e26ec4d2b",
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "new_accounts": 0,
+  "old_wallet_replayed": false,
+  "review_fix": "Add fail-closed guard separately; existing artifact identities already consistent. Historical producer snapshot retained."
+}

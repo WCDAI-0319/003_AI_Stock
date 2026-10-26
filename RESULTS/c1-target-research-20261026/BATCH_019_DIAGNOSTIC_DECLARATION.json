@@ -1,0 +1,16 @@
+{
+  "batch": 19,
+  "declared_at": "2026-10-26T10:31:39.147981+00:00",
+  "kind": "COVARIANCE_INPUT_MECHANISM_DIAGNOSIS",
+  "design": "COVARIANCE_ALLOCATION_DESIGN.md",
+  "design_sha256": "a8fd7ac7143f6139f34c75019c6977c82f4e1ae4e89b0b9e9880d67d6ea9394d",
+  "module_sha256": "e1c826749c7c109e076ef7b54f61c8b5fd1b69e221370681a535a4464fd3d3ef",
+  "parent_historical_id": "60ce875748ded23e26ec4d2b",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "rule": "Reconstruct NAV-independent original target composition, verify exact B018 array hash and saved risk exposures, compute fixed60 common observed-return covariance only at j=t-1. Record valid sample/fallback counts and off-diagonal HRP weight effect. No return ranking/wealth score or new native/long generation.",
+  "diagnostic_screen": "Some active complete common samples AND some off-diagonal covariance weight effect>1e-12, all clocks/names/gross/ETF preserved. Else no wallet. Passing identifies operation only, not profitability.",
+  "tests": "4 new HRP tests PASS following missing-module RED; inversevariance diagonal, singular correlated hand-reference .25/.25/.5, priorclose prefix, exact names/gross/ETF and missing-sample fallback.",
+  "portfolio_and_planner_replay": false,
+  "source_correction_replay": 0
+}

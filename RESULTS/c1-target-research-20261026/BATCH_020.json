@@ -1,0 +1,28 @@
+{
+  "batch": 20,
+  "declared_at": "2026-10-26T10:32:35.292754+00:00",
+  "version": "covariance_first_quality_strong_recycle",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 0,
+  "period": "2017-2025",
+  "path": "OHLC",
+  "parent_id": "60ce875748ded23e26ec4d2b",
+  "parent_multiple": 160.32657409440688,
+  "parent_wins": 9,
+  "design": "COVARIANCE_ALLOCATION_DESIGN.md",
+  "design_sha256": "a8fd7ac7143f6139f34c75019c6977c82f4e1ae4e89b0b9e9880d67d6ea9394d",
+  "module_sha256": "e1c826749c7c109e076ef7b54f61c8b5fd1b69e221370681a535a4464fd3d3ef",
+  "runner_sha256": "b1c56904995bbe2badb9abc6896c8c56467fc7e15ea5b063ef62163afe08274d",
+  "input_diagnosis_sha256": "a3156357ea4432493759e02018c763235e52e2ea0a618509b91807aa41a4ee14",
+  "method_integration_sha256": "7a9d7b01990473b1e63c17eca653c39f70cf0ba2b593c92538370311c38dcd9b",
+  "input_evidence": {
+    "active_decisions": 1940,
+    "off_diagonal_effect_decisions": 1940,
+    "missing_common_sample_fallback": 193,
+    "anchor_prefix_or_one_name": 61
+  },
+  "selection": "All9annualwins and>=70x and strictwealth>parent, hard accounting/causal checks. MDD disclosure only. Otherwise reject with no own2026/no revisions or grid.",
+  "estimated_simulator_seconds": 10,
+  "source_correction_replay": 0,
+  "constraints": "Same names/stockgross/ETF, originalQ/probe/P3/recycle/Planner/cost/T+2/15tickets; no new sources/prices, no2026readinselection. No automaticChampion/LIVE; historical and prior-forward selection bias."
+}

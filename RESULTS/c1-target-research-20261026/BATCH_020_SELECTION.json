@@ -1,0 +1,14 @@
+{
+  "batch": 20,
+  "status": "REJECTED",
+  "id": "264366127cc975fe133b5707",
+  "historical_multiple": 19.808630086304415,
+  "historical_wins": 7,
+  "parent_multiple": 160.32657409440688,
+  "selected": false,
+  "new_forward_accounts": 0,
+  "reason": "7/9 and19.808630x fails all fixed historical requirements:9wins,>=70x,strictwealth>parent. No linkage/window/blend revisions or 2026 diagnostic.",
+  "normal_history_not_synthetic": true,
+  "accounting": "PASS",
+  "limits": "This one fixed allocation failure does not reject covariance methods generally or prove strategy impossibility."
+}

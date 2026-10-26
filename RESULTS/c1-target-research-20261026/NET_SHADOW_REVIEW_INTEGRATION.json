@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "net-shadow-causal-review",
+  "native_admitted": false,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": false,
+  "completion_event_sha256": null,
+  "evidence_mode": "LEGACY_UNBOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ACCEPT_MATH_CLOCK_WITH_ONE_IDENTITY_GUARD_FINDING_FIXED_BY_ROOT",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "actual_final_received": true,
+  "root_disposition": "Verified old B022 module/design/input/context/receipt identity all consistent before modifications, no old account replay. New separate proof guard and2tests reject every scope mismatch; new OLHC uses guard. Reviewer didnot re-review new guard or actual ledgers. Evidence formal unbound duecopied metadata typo; no observedmodel claim/no repeatedwork."
+}
