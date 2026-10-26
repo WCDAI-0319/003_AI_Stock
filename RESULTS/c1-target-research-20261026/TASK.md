@@ -577,3 +577,17 @@ goal_met: false
 completion_sha: null
 
 Concrete reportCAPACITY_REPORT.md/deliveryCAPACITY_DELIVERY.json/C14. Actualsharemappingandpositive safecapitalnotcertified;nominal-demand bounds delivered. Recommend a NEW separate research identity with1mtradingcapitalcap/excessidlecash, preservingfrozen160x; alternativekeepuncappedcompounding withrealentitlements/partialfills/impactmodel. Capitalcap/excesscash policy changes originalunlimitedcompoundobjective, reservedby8858bce tohuman. Neither silentlyimplemented; no repeated observation-source/startquestion prerequisite. Actualfreeprimarymethoddocsread; originalreferenceCAdata has no completepayment/deliverable/rights state. Didnotdeclarefreepublicsourcesexhausted; majorrightscollection/newconventionrequires concrete nextprotocol.28actualhelperfinals23bound5formalunbound/allcomplete,2identities/runtimeUNKNOWN. Slacksourcecurrentreadcall returns toolnotavailable; noSlacksend orRootdeliveryclaim, readyshareablesummaryinrepo. Originalwriterretained, noongoingbackgroundwork.
+
+## Current human B: uncapped full compounding chosen
+
+resume_native_turn_id: 01a17a53-6ff2-7ba1-a6ab-6cb2f707a775
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17a53.json
+
+Actual current B/inProgress verified. Humanchooseskeepallprofitsreinvested, no capitalcap/excesscashparking/withdrawals. C14decisionresolved; originalINPUT/writer/L3/C13/C14/everyoldwallet retained. Currentphase UNCAPPED_COMPOUNDING_EXECUTION_RESEARCH RUNNING,44units41wallets106testevidence exactreuse. First independent fixed-method review of generousfull-recorded-tapepartialfill sensitivity andzero-unsupported-oddlot sensitivity, no arbitrary1/5pctcaps orcost knobs; actualrights mapping separately identify knowable vs majornewdata/convention. New executionidentityfullaccount only if code/source/unit/clock/accounting support; notoldhistoryreplay. No futurequotes/finance, no paidAPI/newcredentials/services/LIVE/CI. No observedruntime claim.
+
+| Work/dependency | Owner | Acceptance |
+|---|---|---|
+| Execution/rights method and fixed scenarios | rootL3 + existingmethodhelper readonlycode/design | Evidence-supported definitions, explicit model-only bounds andrights gap, no2026fit ordata lookup byhelper |
+| New workingexecution and affectedtests | rootsolewriter; existingcodereviewer ifneeded | Original frozenengine unchanged; samepreopen/T+2/35bps/15tickets/longonly; partialquantity/grossvolume/oddlot semantics causal/accountable |
+| Minimum newaccount pairs ifsupported | rootsolecalculator | Predeclarednewidentities/fingerprints/fullledgers, strategy/0050sameexecution; reuseoldabstract baseline, neverreplayoldidentity |
+| Fullcompounding impact andremainingactualrights/source decision | root | Plainlanguage before/after andlimits, no safe-capital/LIVE claims |

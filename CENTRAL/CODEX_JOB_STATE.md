@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
+status: RUNNING
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
+writer_status: ACTIVE
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/CAPACITY_REPORT.md
 work_class: L3
@@ -46,8 +46,8 @@ current_historical_multiple: 160.32657409440688
 current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
-phase: BASELINE160_REAL_SHARE_AND_CAPACITY_VALIDATION
-phase_status: DELIVERED
+phase: UNCAPPED_COMPOUNDING_EXECUTION_RESEARCH
+phase_status: IN_PROGRESS
 readiness: CAPACITY_BOUND_ONLY_EXECUTION_UNCERTIFIED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
@@ -194,3 +194,12 @@ report_thread_ts: 1793050979.884279
 checkpoint_path: RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_014.json
 
 B043 saved-only:14rawquote flags exact, nominal demand chainPASS,52held2026events(46cash-only) show actualshare state notidentified. FixedCURRENTcapital1m/5m/10m fullperiodmaxvolume demand6.5431/32.7156/65.4311pct; no positive safeprincipal certified. Originalcompounded1historical+14forward flags, exits10/14.44units/41wallets unchanged,0newaccount/replay/newmarketdata;41oldaccountingPASS and97oldtestsreused+9newPASS=106/packagePASS.28actualhelperfinals23bound5unbound,originaltwo/allcomplete. Originalgoalfalse/completionnull. Writer scientificSTOPPED at concrete capital-usage decision: recommend separate1mtradingcapitalcap/excessidlecash research vsuncappedcompounding/execution-model path, notimplicitlyapproved/applied. Paper/collector/LIVE/CI notstarted. Slacksource tool actualUNAVAILABLE, no sent/delivery claim.
+
+## User chose B: uncapped compounding continuation
+
+resume_native_turn_id: 01a17a53-6ff2-7ba1-a6ab-6cb2f707a775
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17a53.json
+capital_policy: UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS
+decision_status: B_CHOSEN_EXECUTING
+
+Originalwriter incorporates directhumanB afterplainlanguage explanation. C13/C14 andoriginalFREEZE/results unchanged; no1mcap. Investigate evidence-supported partialfills/unsupportedoddlot andactualrights gaps withnewworkversions/identities only. No oldidentity replays, arbitraryparticipation/impactfee tuning, futuredata/collector/LIVE/CI. Normalfreepublicread-only work retained; no newpaid/credential authority. No realexecutioncertification claimed.

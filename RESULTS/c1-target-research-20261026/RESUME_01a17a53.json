@@ -1,0 +1,22 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "accepted_at_utc": "2026-10-26T22:29:12.267458+00:00",
+  "client_date": "2026-10-27",
+  "human_choice": "B",
+  "meaning": "Retain unlimited full compounding; research actual entitlements and execution sensitivity. No1mcapitalcap/excesscash/withdrawal policy.",
+  "native_turn_id": "01a17a53-6ff2-7ba1-a6ab-6cb2f707a775",
+  "native_turn_status": "inProgress",
+  "native_evidence": "Actual read_thread current B turn",
+  "thread_id": "01a15f28-0a1d-7ef2-9f40-6cbc374a5746",
+  "original_writer": "C_AIStock_2 / Codey",
+  "accepted_input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "publication_base": "d4fce07e8d0258033f9d91a186dff4f99666f112",
+  "main_requested_profile": "SOL_HIGH",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "original_c13_c14_delivered": true,
+  "old_science_replays": 0,
+  "new_numerical_work_started": false,
+  "CI": "NOT_REQUESTED_NO_CI_ALLOWED",
+  "LIVE": false
+}

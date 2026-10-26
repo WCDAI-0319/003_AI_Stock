@@ -1,5 +1,7 @@
 # 目前狀態
 
+**使用者已選B，原C2接續全額複利執行研究，RUNNING。** 不加100萬元上限、不提款或另停資金。C14保存容量證據復用，研究部分成交、零股證據及真實股利／股份處理對績效的影響；只用有依據的新工作身份，原帳戶不重播。尚未開始新經濟計算，無LIVE／CI／未來取數；受理見RESUME_01a17a53及同TASK。下段C14待決為已解決歷史。
+
 **C14實股／容量階段已交付，停在使用者資金政策取捨。** 14項原始股數／價格吻合，未發現股／張1000倍換算問題；固定當期100／500／1000萬元的全期最高需求為記錄全天量6.5431%／32.7156%／65.4311%，均非可執行認證。原複利2026有14個超量股票日、10個為退出；52個持倉公司行動含46個現金除息，真實股份／股利帳尚未識別。推薦另立100萬元交易資金上限、超額留現金研究身份，或維持無上限複利另建實股與執行模型；這是需使用者決定的目標取捨，尚未套用。44單位／41帳戶，0新增帳戶／重播／新行情；9新增測試PASS、106累計證據／packagePASS。原Writer保存停止，原fresh目標未達；未啟觀察／LIVE／CI。[容量報告](../RESULTS/c1-target-research-20261026/CAPACITY_REPORT.md)／[C14](../RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_014.json)。
 
 **C1 userselected160x nextstage DELIVERED, paperpreparationonly/notstarted.** Truecontinuous289.987522x;2026+80.873024% vsmatchedcarried0050+78.537140%,+2.335883pp. Fresh69.045717% unchanged/originalgoalnotCOMPLETE.41saved-fillPASS/97affectedtest evidence/packagePASS;0historicaldates replayed, no newdata/LIVE/CI. Capacityproxy14stockdays>recordeddailyvolume/max16.931276; notcertifiedactualshares/capacity. Originalwriter retained/scientificSTOPPED; futuredata/startoutsidecompletedpreparation unassigned. [Currentstage report](../RESULTS/c1-target-research-20261026/BASELINE160_NEXT_STAGE_REPORT.md) / [C13](../RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_013.json). Earlierstop descriptionsbelow arehistory.
