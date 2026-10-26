@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "source-guard-design-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "7e3d45401d2bea975d718cc6fe6eec14e3ad76b8ec6a8f38bfd50d7ae82f8a08",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_LIMITED_FOUR_HISTORICAL_FAULT_CASES_ONLY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_adoption": "No policyadoption/forward/live implied. Honorselectedcoreonly/emptycase, unknownavailabilityfailsqualification, j=t-1alignment, independentonceparentstates, fixedcut/restore, actualfailureandrecovery, normalgateinactiveproof, stressnotOOS. Forwarddecisionstillneedspredeclaredhistoricalscreenandrootreview."
+}

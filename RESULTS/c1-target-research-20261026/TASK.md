@@ -213,3 +213,43 @@ source_correction_human_authority: SOURCE_CORRECTION_AUTHORIZATION.json
 new_source_replay_permitted: false
 
 22wallets/16historical(14OHLC2OLHC)/6forward;17boundedresearchunits(B000..015accountbatches+B016sourcediagnosis),0numericalreplays/newquotes.22accountingPASS/34affectedtestsPASS/packagePASS/CI_NOT_RUN. Latestsourceexception+71.602002%still<0050+76.291563%; original160.326574x9historyreusednotrerun, prior69.045717%retained. Current source-guardETFfallback proposalREJECTEDbeforeaccounts, mainmustsupplyindependent risk/exposurebasisandscope beforeanynewperformance. Noallstrategiesexhaustedclaim, no arbitrarybudget/COMPLETE/STOP. Bothhelperidentitiesdone, actualfourCALL_BOUNDfinalsconsumedonce; mainL3solecalculator. OrdinaryauthorisedresearchcontinueswithoutnewGO; sourceexceptiondoesnotrenewitself.
+
+Revisedriskdesignwrittenbeforeperformance; independentL5samehelperre-reviewpending, no accounts. Source-onlyclock preview fixedinheritedcutoff2023-04-20/1535, expiry2023-08-09, deterministicrestore2023-08-11 fromoriginalfinancialcache only, no return/dategrid. Source correction1/1 remainsconsumed.
+
+Revised independentriskdesign acceptedbyactualL5samehelper onlyfor4pairedhistoricalfaultaccounts, notforward/adoption. ExactFINAL CALL_BOUND completionverifieddigest7e3d45401d2bea975d718cc6fe6eec14e3ad76b8ec6a8f38bfd50d7ae82f8a08 consumedonce. Rootadoptsconditionsbeforeanyperformance; earlierrejectionretained. Normal9winbranchunseen acknowledged; sourceexception1/1stillconsumed/no newsource.
+
+STARTED B016 synthetic sourcefault permanent/parent ide2392d9227958be388ec8c71; freshcontinuous1m independentcontroller, no normalaccountreplay.
+
+DONE B016 synthetic permanent/parent ide2392d9227958be388ec8c71 multiple95.51622872249072 stressannualwins8; notnormalhistoricalcandidate/goal.
+
+STARTED B016 synthetic sourcefault permanent/abstention id5970630a33217c1aaba50230; freshcontinuous1m independentcontroller, no normalaccountreplay.
+
+DONE B016 synthetic permanent/abstention id5970630a33217c1aaba50230 multiple64.33020639989093 stressannualwins7; notnormalhistoricalcandidate/goal.
+
+STARTED B016 synthetic sourcefault recovery/parent ideec74f48a1ed5f9345f3d8d2; freshcontinuous1m independentcontroller, no normalaccountreplay.
+
+DONE B016 synthetic recovery/parent ideec74f48a1ed5f9345f3d8d2 multiple147.3662909741653 stressannualwins9; notnormalhistoricalcandidate/goal.
+
+STARTED B016 synthetic sourcefault recovery/abstention idd2f3b7f1dcbc1b3ee66b63d5; freshcontinuous1m independentcontroller, no normalaccountreplay.
+
+DONE B016 synthetic recovery/abstention idd2f3b7f1dcbc1b3ee66b63d5 multiple148.77438531854253 stressannualwins9; notnormalhistoricalcandidate/goal.
+
+SourcepriceexpertactualFINAL integrated CALL_BOUND digest393d37a19ea004e7fcb23366de1c47a6e6f01b73754e636d1de3fda0e91da205 once; limited2historicalnewcases only, notforward. Actualexistingcache/dependencyrecipe240/n6/cadence5/power1.25 verifiedhash3ccec6a, arrayssamebothsyntheticcontexts, reusedB016parentreceipts/config/source/contextidentityverified. No default.75/rebuild/controlreplay/newsource. Newcomponentroutinghypothesis, oldETFnegativekept, normal9fallbackunseen disclosed.
+
+B017 predeclared two price-expert routing historical source-fault accounts only, verified cached power1.25 identity and old controls. No forward/normal parent replay/source exception renewal.
+
+STARTED B017 synthetic sourcefault permanent/price_expert id2495880715d4c26109cc6733; freshcontinuous1m independentcontroller, no normalaccountreplay.
+
+DONE B017 synthetic permanent/price_expert id2495880715d4c26109cc6733 multiple137.60736853783177 stressannualwins8; notnormalhistoricalcandidate/goal.
+
+STARTED B017 synthetic sourcefault recovery/price_expert id7d7de3eb1fd981cb17136273; freshcontinuous1m independentcontroller, no normalaccountreplay.
+
+DONE B017 synthetic recovery/price_expert id7d7de3eb1fd981cb17136273 multiple146.6171144476267 stressannualwins9; notnormalhistoricalcandidate/goal.
+
+B017 REJECTED after two saved-fill accounting PASS: permanent137.607368538>95.516228722, recovery146.617114448<147.366290974. Fixed both-scenario screen fails; zero own2026, no revisions, not normal-goal or impossibility evidence.
+
+B018 predeclared historical source-branch/target-chain diagnostic, zero newwallet/forward. Actual method review produced no newcandidate; root independently adopts limited identity then NAV-independent composition check, no simulator/Planner.
+
+B018 diagnosis PASS: exact local core/direct1.25 long identity;2194prior-close stage compositions match savedrisk; zero accounts/forward, no new independent candidate.
+
+Checkpoint4 prepared:28accountingPASS/42testsPASS/packagePASS;19researchunits,22historyincluding6synthetic/6forward. Sourcefaultpolicies rejected;B018identity/targetchainPASS,noindependentcandidate. OriginalL3Writercontinues new covariance-method basis research, no performance yet/noCOMPLETE.

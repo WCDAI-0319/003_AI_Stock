@@ -1,0 +1,19 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "historical-route-after-b017",
+  "native_admitted": false,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": false,
+  "completion_event_sha256": null,
+  "evidence_mode": "LEGACY_UNBOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_INPUT_IDENTITY_CHECK_THEN_TARGET_CHAIN_DIAGNOSTIC_ONLY_NO_NEW_POLICY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "actual_final_event_received": true,
+  "actual_read_scope_confirmed_by_report": true,
+  "binding_limit": "Formal prepared message and actual message differ by explicit basepath-only addendum. No CALL_BOUND/verified completion claimed; no resend to repair paperwork. Root independently owns diagnostic under original task authority."
+}

@@ -1,0 +1,50 @@
+{
+  "batch": 16,
+  "declared_at": "2026-10-26T09:23:34.478062+00:00",
+  "kind": "NEW_POLICY_SYNTHETIC_HISTORICAL_SOURCE_STRESS",
+  "new_policy": "selected_core_source_abstention",
+  "parent": "confirmed_regime_first_quality_strong_recycle",
+  "risk_design": "SOURCE_QUALIFICATION_RISK_DESIGN.md",
+  "scenarios": [
+    "permanent",
+    "recovery"
+  ],
+  "arms": [
+    "parent",
+    "abstention"
+  ],
+  "rule": "Alwaysonecausalparentcontrollercall/session. Ifpositivecoreselectedinput incomplete/stale/invalidavailability atj=t-1, replacewholedecision with0050atnativecoregrossbudgetiffexisting2UPelsecash. Emptycore keepsparent. MissinginputnotfinancialWEAK. No newthreshold/window. OriginalQ/probe/shadowparentcontinueswithoutstate reset; no actualholdingsfeedbacktogate.",
+  "source_clock": {
+    "status": "SOURCE_CLOCK_ONLY_NO_POLICY_PERFORMANCE",
+    "normal_historical_sessions": 2194,
+    "inherited_prefix_sessions": 1535,
+    "cutoff": "2023-04-20",
+    "last_known_max_availability": "2023-04-11",
+    "original_age_limit_days": 120,
+    "latest_record_expiry": "2023-08-09",
+    "first_original_availability_strictly_after_expiry": "2023-08-11",
+    "primary": "Holdlastknownsourceaftercutoffthrough2025-12-31",
+    "secondary": "Holdlastknownsourceaftercutoffuntilrestoredate;resumeonlyoriginalasofvalueson/afterrestore,neverbackfillfreezeinterval",
+    "new_accounts": 0,
+    "new_forward": 0,
+    "source_correction_replay": 0,
+    "financial_cache_sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a",
+    "actual_new_source_data": false,
+    "limits": "Syntheticsourceaccessscenarios, notactualoutages/newOOS; originalmodeledPITvintageUNKNOWN. No stockreturnread tochoosecutoff/restoration."
+  },
+  "new_historical_stress_accounts": 4,
+  "new_normal_historical_accounts": 0,
+  "max_new_forward_accounts": 0,
+  "post_stress_screen": "Bothsyntheticscenarioscandidatewealthstrictly>paireddegradedparent andallhardrules/clockchecks. Otherwisedecline/noown2026. Stressnotnormalhistory/actualoutage/OOS. No changesafterresults. Any ownforwardwouldneedseparatepredeclaredrootdecisionunderoriginalgeneralresearchscope, notrenewsourceexception.",
+  "estimated_seconds": 40,
+  "normal_history": "Reuse160.326574x9ONLYif completegateinactive/onceparent/outputinvarianceproof; no claimnormal9validatesfallback",
+  "constraints": "No data/price downloads, no source9/14/10/13snapshots, no sourcecorrectionreplay,4freshindependentcontinuous1mstates,35bps/preopen/T+2/15tickets",
+  "frozen_before_accounts_at": "2026-10-26T09:36:28.125445+00:00",
+  "risk_design_sha256": "684199b2aec8f7aad290807471509387ba2b7a5a54e784c8a971606b95898e3d",
+  "qualification_sha256": "d6d7e0e046931f491a24032a880424ea9bb56cc309033f2f8d1914f9ab9de9af",
+  "stress_runner_sha256": "7062bcc24301b9809425a46a7026a717699097725a9def56113d34aeac2b56f8",
+  "input_proofs": {
+    "permanent": "e1628728a7225aec62c418c7f9ae8a92f1e9c6105f6549857bebdf7ede3b36ba",
+    "recovery": "8c28815a25d2c2b03ac13f56ce814c26b4bf0ec39535093813102c0030cecc07"
+  }
+}

@@ -330,6 +330,126 @@
       },
       "folder": "RESULTS/c1-target-research-20261026/ledgers/599d3d1541e71066f645f9d1",
       "receipt_sha256": "4afbb965da6266d30a3782cf5cdf4b713d24c93c9b1d2ddbbf7b64ad4b30ab6f"
+    },
+    {
+      "id": "e2392d9227958be388ec8c71",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "source_guard_parent",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "kind": "SYNTHETIC_HISTORICAL_SOURCE_FAULT",
+        "scenario": "permanent",
+        "arm": "parent",
+        "source_cutoff": "2023-04-20",
+        "restore_date": null
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/e2392d9227958be388ec8c71",
+      "receipt_sha256": "94ace7535d8e3e00c0e3c206a0a91f05af70070ff1198790396a9f8c77e01c49"
+    },
+    {
+      "id": "5970630a33217c1aaba50230",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "selected_core_source_abstention",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "kind": "SYNTHETIC_HISTORICAL_SOURCE_FAULT",
+        "scenario": "permanent",
+        "arm": "abstention",
+        "source_cutoff": "2023-04-20",
+        "restore_date": null
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/5970630a33217c1aaba50230",
+      "receipt_sha256": "b85da1ca95f1854e739548832448bec98269f69b73a43b7b42793228caf0cd97"
+    },
+    {
+      "id": "eec74f48a1ed5f9345f3d8d2",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "source_guard_parent",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "kind": "SYNTHETIC_HISTORICAL_SOURCE_FAULT",
+        "scenario": "recovery",
+        "arm": "parent",
+        "source_cutoff": "2023-04-20",
+        "restore_date": "2023-08-11"
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/eec74f48a1ed5f9345f3d8d2",
+      "receipt_sha256": "81ae37daaf0a7f424c42f5030ddf4734d588fd78420c0c3d04a3e11e27f00f51"
+    },
+    {
+      "id": "d2f3b7f1dcbc1b3ee66b63d5",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "selected_core_source_abstention",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "kind": "SYNTHETIC_HISTORICAL_SOURCE_FAULT",
+        "scenario": "recovery",
+        "arm": "abstention",
+        "source_cutoff": "2023-04-20",
+        "restore_date": "2023-08-11"
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/d2f3b7f1dcbc1b3ee66b63d5",
+      "receipt_sha256": "0f2e8869c50844edc367dbfd0b8c2c38c71732490e52801d4ba0eb271566ff94"
+    },
+    {
+      "id": "2495880715d4c26109cc6733",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "selected_core_source_price_expert",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "kind": "SYNTHETIC_HISTORICAL_SOURCE_FAULT",
+        "scenario": "permanent",
+        "arm": "price_expert",
+        "source_cutoff": "2023-04-20",
+        "restore_date": null
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/2495880715d4c26109cc6733",
+      "receipt_sha256": "cb5e80f17704262a895bd531dd7aff64926131f6a4fe4a3dda8b3ac1fec1200c"
+    },
+    {
+      "id": "7d7de3eb1fd981cb17136273",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "selected_core_source_price_expert",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15,
+        "kind": "SYNTHETIC_HISTORICAL_SOURCE_FAULT",
+        "scenario": "recovery",
+        "arm": "price_expert",
+        "source_cutoff": "2023-04-20",
+        "restore_date": "2023-08-11"
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/7d7de3eb1fd981cb17136273",
+      "receipt_sha256": "b168d6bd3dfbe6ddbea6d60d98876fa05fa051e52eb925bc7c5d1c15f3ca8edf"
     }
   ]
 }

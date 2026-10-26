@@ -1,0 +1,14 @@
+{
+  "batch": 18,
+  "declared_at": "2026-10-26T10:20:04.490111+00:00",
+  "kind": "HISTORICAL_INPUT_TARGET_CHAIN_DIAGNOSIS_ONLY",
+  "selected_historical_id": "60ce875748ded23e26ec4d2b",
+  "period": "2017-2025",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "new_targets_generated": 0,
+  "rule": "First verify saved cfg, actual core branch, cached long params/generator/input matrix identity. Then reconstruct only NAV-independent prior-close P3/probe/STRONG target layers from existing saved arrays; simulator and Planner entrypoints forbidden. Compare saved daily risk exposures/fractions; disclose quality modifies error/Planner, not target. Classify native budget/membership, confirmed branch, long cadence/guard removal, P3/probe/recycle stage changes without returns or profitability selection.",
+  "stop": "Missing/mismatched source identity or unexplained chain difference -> preserve precise gap, no strategy wallet. If all explained by existing researched rules, no new candidate from this diagnostic, no parameter/variant search.",
+  "helper_integration": "HISTORICAL_ROUTE_METHOD_INTEGRATION.json; actual final received, formal call binding not claimed due basepath addendum",
+  "constraints": "Original source only, historical input matrices only, no2026raw/results/prices, no returnscore, no sourceexception renewal, no normalwallet replay."
+}

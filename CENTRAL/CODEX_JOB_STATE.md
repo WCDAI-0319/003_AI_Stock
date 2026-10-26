@@ -37,8 +37,8 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 17
-historical_wallets_used: 16
+research_rounds_used: 19
+historical_wallets_used: 22
 forward_wallets_used: 6
 current_selected_version: confirmed_regime_first_quality_strong_recycle
 current_historical_wins: 9
@@ -100,3 +100,7 @@ source_correction_human_authority: SOURCE_CORRECTION_AUTHORIZATION.json
 new_source_replay_permitted: false
 
 22wallets/16historical(14OHLC2OLHC)/6forward;17boundedresearchunits(B000..015accountbatches+B016sourcediagnosis),0numericalreplays/newquotes.22accountingPASS/34affectedtestsPASS/packagePASS/CI_NOT_RUN. Latestsourceexception+71.602002%still<0050+76.291563%; original160.326574x9historyreusednotrerun, prior69.045717%retained. Current source-guardETFfallback proposalREJECTEDbeforeaccounts, mainmustsupplyindependent risk/exposurebasisandscope beforeanynewperformance. Noallstrategiesexhaustedclaim, no arbitrarybudget/COMPLETE/STOP. Bothhelperidentitiesdone, actualfourCALL_BOUNDfinalsconsumedonce; mainL3solecalculator. OrdinaryauthorisedresearchcontinueswithoutnewGO; sourceexceptiondoesnotrenewitself.
+
+## Checkpoint4 continuation, not COMPLETE
+
+28wallets(22historyincluding6synthetic/6forward),28accountingPASS/42affectedtestsPASS/packagePASS;19researchunits(18accountbatches+1zeroaccountdiagnostic),0replays/newquotes. BothsourcefaultpoliciesB016/B017rejected,noownforward;B018sourcebranch/targetchainPASS,noindependentcandidate. Same normal160.326574x9/sourcecorrected2026+71.602002%still<0050+76.291563%,sourceexception1/1. SixCALL_BOUNDmethodfinalsplusoneactualformalunboundfinal duebasepathaddendum, no retry. Root next researches distinct covariance-aware allocation basis before any performance declaration. RUNNING/ACTIVE,goalfalse,completion_sha=null.

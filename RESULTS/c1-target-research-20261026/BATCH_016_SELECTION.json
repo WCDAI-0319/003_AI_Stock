@@ -1,0 +1,27 @@
+{
+  "status": "REJECTED_PREDECLARED_BOTH_SCENARIOS_NOT_MET",
+  "comparisons": {
+    "permanent": {
+      "parent_id": "e2392d9227958be388ec8c71",
+      "candidate_id": "5970630a33217c1aaba50230",
+      "parent_multiple": 95.51622872249072,
+      "candidate_multiple": 64.33020639989093,
+      "wealth_gain": false
+    },
+    "recovery": {
+      "parent_id": "eec74f48a1ed5f9345f3d8d2",
+      "candidate_id": "d2f3b7f1dcbc1b3ee66b63d5",
+      "parent_multiple": 147.3662909741653,
+      "candidate_multiple": 148.77438531854253,
+      "wealth_gain": true
+    }
+  },
+  "normal_history_reuse_id": "60ce875748ded23e26ec4d2b",
+  "normal9wins_not_failure_branch_validation": true,
+  "new_stress_accounts": 4,
+  "new_forward": 0,
+  "own_forward_permitted": false,
+  "no_grid_or_scenario_revisions": true,
+  "source_correction_replay": 0,
+  "limits": "Exposedsyntheticscenariosnotindependent/actualoutage/OOS. Rejectiondoesnotproveallstrategiesimpossible."
+}

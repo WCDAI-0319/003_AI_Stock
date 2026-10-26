@@ -1,0 +1,39 @@
+{
+  "batch": 17,
+  "declared_at": "2026-10-26T10:10:39.786140+00:00",
+  "kind": "NEW_POLICY_SYNTHETIC_HISTORICAL_SOURCE_STRESS",
+  "new_policy": "selected_core_source_price_expert",
+  "design": "SOURCE_PRICE_EXPERT_DESIGN.md",
+  "design_sha256": "cf7bae89a9b9b4382e9c9d6a3b12f50ad773e90d5a49fbc15baa930b98e3df40",
+  "method_integration_sha256": "8004aad2133b0ba3bab922133e811657faf4cc24c264075e480b1e2cc51667ad",
+  "input_identity_sha256": "97073530d30bcadfdaca80eb9a9930c50b9cbe58938f5fc40748bc946417c56d",
+  "new_historical_stress_accounts": 2,
+  "new_normal_historical_accounts": 0,
+  "max_new_forward_accounts": 0,
+  "source_correction_replay": 0,
+  "scenarios": [
+    "permanent",
+    "recovery"
+  ],
+  "arms": [
+    "price_expert"
+  ],
+  "reused_controls": {
+    "permanent": "e2392d9227958be388ec8c71",
+    "recovery": "eec74f48a1ed5f9345f3d8d2"
+  },
+  "rule": "Same selected-source qualification j=t-1. Always call original P3 once in shadow; before original probe/recycle replace invalid financial-driven target by native gross budget times unchanged cached 240-session price expert if ready, otherwise cash. Empty core/anchor retains parent. No new extra macro gate/mix/window/date.",
+  "post_stress_screen": "Both scenarios candidate wealth strictly greater than paired reused parent, with causal clock/accounting checks. Otherwise reject with no own2026 and no revisions. This batch authorizes zero forward accounts.",
+  "source_contexts": {
+    "permanent": "e1628728a7225aec62c418c7f9ae8a92f1e9c6105f6549857bebdf7ede3b36ba",
+    "recovery": "8c28815a25d2c2b03ac13f56ce814c26b4bf0ec39535093813102c0030cecc07"
+  },
+  "producer_sources": {
+    "source_guard_stress_20261026.py": "3dd41d244093326823f869f803d8de768d2126e848f1f5bbb01dc362c5892f2a",
+    "source_price_expert_20261026.py": "03c0dec08e8cbe36c801ab924842ce37bebb2669bcbcac19b627f5f1ec08a3f6",
+    "source_outage_context_20261026.py": "6138a8d029dc0335e476a918158579f5dfb29f99c0365ebb156576e22183ca91",
+    "source_qualification_20261026.py": "d6d7e0e046931f491a24032a880424ea9bb56cc309033f2f8d1914f9ab9de9af"
+  },
+  "tests": "3 SourcePriceController tests PASS after missing-module RED; prior-close/anchor/shadow/inactive actual P3 proof",
+  "limits": "Artificial exposed historical source faults; same one inherited cutoff. No normal9win validation, new OOS, true PIT claim or automatic adoption. Cross-hypothesis selection bias retained. B016 rejection retained. Source exception consumed1/1."
+}

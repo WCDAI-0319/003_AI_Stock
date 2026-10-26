@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "source-price-expert-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "393d37a19ea004e7fcb23366de1c47a6e6f01b73754e636d1de3fda0e91da205",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_LIMITED_TWO_STRESS_CASES_AFTER_CACHE_AND_CONTROL_IDENTITY_VERIFICATION",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_adoption": "Honorpower1.25cachedparentidentity, priceinputinvariance, j=t-1ready/gate/budget, onceP3shadow/preprobe, selectedscope/emptycore, reusedcontrolidentity, two-scenariostrictscreen, noautomaticforward/adoption/sourceexception."
+}

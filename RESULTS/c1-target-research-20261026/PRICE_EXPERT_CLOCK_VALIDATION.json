@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scenarios": {
+    "permanent": {
+      "id": "2495880715d4c26109cc6733",
+      "source_active_decisions": 583,
+      "routes": {
+        "PARENT": 1611,
+        "PRICE_EXPERT": 583
+      },
+      "clock_and_once_parent_calls": true,
+      "trace_sha256": "53d599f981e93751b579d56ee91da4a4f44e9eed807853f82c3e5be4552fd551"
+    },
+    "recovery": {
+      "id": "7d7de3eb1fd981cb17136273",
+      "source_active_decisions": 1,
+      "routes": {
+        "PARENT": 2193,
+        "PRICE_EXPERT": 1
+      },
+      "clock_and_once_parent_calls": true,
+      "trace_sha256": "bc9de1147f6e51d68dea065b787922d3a1f115690463a07c03682793e9de566e"
+    }
+  },
+  "new_accounts": 0,
+  "permanent_signal_failure_rows": 584,
+  "permanent_preopen_active_decisions": 583,
+  "clock_note": "Last historical signal2025-12-31 has no following decision inside same historical account; no extra2026row appended",
+  "normal_historical_invariance": "Zero-failure gate audit + inactive actual P3 wrapper test + once-parent induction only; not failure branch proof",
+  "source_price_controller_sha256": "03c0dec08e8cbe36c801ab924842ce37bebb2669bcbcac19b627f5f1ec08a3f6"
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PASS_EXISTING_PARENT_CACHE_AND_REUSED_CONTROLS",
+  "params": {
+    "lookback": 240,
+    "n": 6,
+    "cadence": 5,
+    "power": 1.25,
+    "score": "momentum",
+    "weighting": "score"
+  },
+  "long_cache_path": "DATA/local/c1-data-integrity-repair-20261021/long_targets.npz",
+  "long_cache_sha256": "3ccec6a36841a798dd8b5b575acae398e479d1f3298cb7be6728903413820b51",
+  "arrays": {
+    "targets": "2cad4583c1caf2cd92ffe2dc103c46e0d3ba4c341d39bd96e0ddaae93aaf59e8",
+    "ready": "ab6aaee716419ed8b23da332728af1b32c6e5f2ffa6af829549aadcf6542330d"
+  },
+  "dependency_proof_sha256": "7ee421d3d4838f8770967306d3b1d242f2fc5234d9e176c2729d17664fd823f2",
+  "original_build_source_commit": "6f97f2355d32f54d7a3084517e73d09d6025bb17",
+  "controls": {
+    "permanent": {
+      "id": "e2392d9227958be388ec8c71",
+      "receipt_sha256": "94ace7535d8e3e00c0e3c206a0a91f05af70070ff1198790396a9f8c77e01c49",
+      "context_sha256": "ccdff6138c3163ff66b06e967aaf0b4f00e6317d3474e1132b556ba3bb5c975c",
+      "normal_parent_config_matches": true,
+      "source_price_array_hashes": {
+        "targets": "2cad4583c1caf2cd92ffe2dc103c46e0d3ba4c341d39bd96e0ddaae93aaf59e8",
+        "ready": "ab6aaee716419ed8b23da332728af1b32c6e5f2ffa6af829549aadcf6542330d"
+      }
+    },
+    "recovery": {
+      "id": "eec74f48a1ed5f9345f3d8d2",
+      "receipt_sha256": "81ae37daaf0a7f424c42f5030ddf4734d588fd78420c0c3d04a3e11e27f00f51",
+      "context_sha256": "9baaeadc2496ab7d47fd287a28ffee1b0995da1433198787057fe8836f719c72",
+      "normal_parent_config_matches": true,
+      "source_price_array_hashes": {
+        "targets": "2cad4583c1caf2cd92ffe2dc103c46e0d3ba4c341d39bd96e0ddaae93aaf59e8",
+        "ready": "ab6aaee716419ed8b23da332728af1b32c6e5f2ffa6af829549aadcf6542330d"
+      }
+    }
+  },
+  "same_price_model_both_scenarios": true,
+  "long_model_rebuilt": false,
+  "default_power_point75_used": false,
+  "financial_snapshot9_14_used": false,
+  "new_normal_accounts": 0,
+  "new_source_correction_replay": 0,
+  "limits": "Oldcomponentpositive isnotstandalone35bps proof; cachedproducer usespricefields only, quote/PITassumptions retained."
+}

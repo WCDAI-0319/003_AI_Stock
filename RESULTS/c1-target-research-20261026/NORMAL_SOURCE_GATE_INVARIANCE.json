@@ -1,0 +1,10 @@
+{
+  "status": "PASS_GATE_INACTIVE_ALL_NORMAL_HISTORICAL_DECISIONS",
+  "historical_id": "60ce875748ded23e26ec4d2b",
+  "positive_selected_stock_days": 12804,
+  "gate_failure_days": 0,
+  "availability_parse_and_age_checked": true,
+  "normal_account_replayed": false,
+  "proof": "Wrapper calls unchangedparent exactlyonce andreturns sameweights/cfg wheninactive; allnormalgatesinactive -> sameeconomicpath byinduction. Unitactualparentstate/outputcheckPASS. Thisdoesnotvalidatefailurebranch.",
+  "source_qualification_sha256": "d6d7e0e046931f491a24032a880424ea9bb56cc309033f2f8d1914f9ab9de9af"
+}
