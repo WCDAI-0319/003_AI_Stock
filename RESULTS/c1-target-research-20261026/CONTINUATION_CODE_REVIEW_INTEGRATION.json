@@ -1,0 +1,19 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "baseline160-continuation-code",
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_response": null,
+  "status": "completed",
+  "completion_evidence_ref": "Actual baseline160-continuation-code FINAL_ANSWER currentturn",
+  "prepared_native_call_sha256": "7e79065108c17c2bb71bd5eb30f4d84920ef8969103baf853db60843e7d3dbbd",
+  "evidence_mode": "ACTUAL_FINAL_FORMAL_UNBOUND",
+  "completion_verified": false,
+  "native_work_started": true,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "cause": "Actualsentmessage omittedmainprofile/duplicatedeffort; preserve actual/no retry orbackfill",
+  "root_disposition": "Adopt both guardfindings before anyeconomicrun: actual compiledcode/globalmethodbindings checked against source (canonicalcode content, notnoncanonicalmarshal internflags); exact selected policy/P3/probe injectedcertificate guarded, aged_exit forbidden; genericfixtures no inertstateclaim.8meaningfultestsPASSafterRED, originalstatemath/patchedsimulationbody unchanged, oldcertificate/source preserved and V2bindingrepair.",
+  "tests": "8PASS, newruntimeglobaltamperRED/GREEN plus selectedagedexit andstateinjectionreject cases",
+  "no_actual_simulation_yet": true
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "which": "strategy",
+      "id": "82f8851e5a58d02c69770c99",
+      "accounting": "PASS",
+      "files_sources_payload": "PASS",
+      "prefix_reused_rows": 2194,
+      "historical_dates_simulated": 0,
+      "new_year_rows": 186
+    },
+    {
+      "which": "benchmark",
+      "id": "78615613125bf9f146aca2ef",
+      "accounting": "PASS",
+      "files_sources_payload": "PASS",
+      "prefix_reused_rows": 2194,
+      "historical_dates_simulated": 0,
+      "new_year_rows": 186
+    }
+  ],
+  "total_saved_wallets": 41,
+  "completed_wallet_replays": 0,
+  "verification": "Saved-fill accounting reconstruction only; originalhistorical/forwardcalendarunion validated everydue, no engine/Planner/controller strategyreplay",
+  "new_local_tests": 8,
+  "prior_test_evidence_reused": 89,
+  "affected_test_evidence": 97
+}

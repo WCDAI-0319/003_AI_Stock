@@ -1,3 +1,9 @@
+# C1 current: user-selected160x nextstage delivered, overallfresh goal separate
+
+Current fixedbaseline stage is **DELIVERED**: truecontinuous289.987522x, continuous2026+80.873024% vsmatchedcarried0050+78.537140%, excess2.335883pp. Bothfullsaved-fillchecksPASS,0historicaldates simulated. Fresh69.045717% remainsseparate andbelowitsbenchmark; originaloverallgoal notCOMPLETE. Recommendation paperpreparation only/notstarted; capacityproxy14stockdays above recordedvolume/max16.931276 is material, not actualshare/capacity certification. Full [currentstage report](BASELINE160_NEXT_STAGE_REPORT.md), [freeze](BASELINE160_NEXT_STAGE_FREEZE.json), [paperprotocol](PAPER_OBSERVATION_PROTOCOL_160X.md), [C13](LOCAL_CHECKPOINT_013.json). Originalwriter scientificSTOPPED, no newdata/LIVE/CI/background/Slackdelivery claim. PreviousC12stop andsource-alpha search below are preservedhistory, no longerphaseprerequisite.
+
+## Previous checkpoint12 report history
+
 # C1長期達標研究 — checkpoint 12，續研中／未完成
 
 Current sameTASK/rootwriter is BLOCKED/scientificSTOPPED, goal_met=false/completion_sha=null. LatestDO completed four newindependent historical candidates and five zero-wallet diagnoses; allfourcandidatesREJECTED/no new2026. Independentnext-method review is complete: no currently grounded fullprotocol; originalauthorPDF is accessible, but initialization/sixcohortcapital/exit/controllertranslation/nonvariant basis remains unresolved. This is a methodgap, not round/quota/CI stop or proof everypossiblemethod failed. Concrete [handoff](METHOD_BLOCKER_AFTER_NEW_SIGNALS.md) / [C12](LOCAL_CHECKPOINT_012.json). EarlierC7stop andC11ACTIVE are historical.

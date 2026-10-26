@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: RUNNING
+status: BLOCKED
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: ACTIVE
-writer_stopped: false
+writer_status: STOPPED
+writer_stopped: true
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/REPORT.md
 work_class: L3
@@ -37,7 +37,7 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 41
+research_rounds_used: 43
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -46,6 +46,14 @@ current_historical_multiple: 160.32657409440688
 current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
+phase: USER_SELECTED_160X_BASELINE_NEXT_STAGE
+phase_status: DELIVERED
+readiness: PAPER_PREPARATION_ONLY_NOT_STARTED
+continuation_wallets_used: 2
+current_true_cumulative_multiple: 289.9875222217285
+current_continuous_2026_return: 0.8087302361427118
+matched_continuous_0050_return: 0.7853714028976047
+current_stage_report: RESULTS/c1-target-research-20261026/BASELINE160_NEXT_STAGE_REPORT.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
@@ -162,3 +170,12 @@ resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a178ff.json
 phase: USER_SELECTED_160X_BASELINE_NEXT_STAGE
 
 Actual currentDO/inProgress verified. Latest ef569c4 adds userselected160x baseline/nextstage; incorporated as newsteering, not rewrittenoriginalINPUT. Originalwriter/L3 only, sourceexception1/1 unchanged. No52week/newstrategy search prerequisite. First exactsavedbaseline/OLHC/source/state/interface reuse; continuous2026 onlyif complete lawfulhandoff, never arithmeticsplice/history/fresh replay. Independentrisk/livegap evidence and prospective paperobservation protocol follow. Oldoverall2026goal remainsunmet; currentphase can deliver nextstage judgment withoutclaiming originalgoalCOMPLETE. Slacksource tool unavailable; no send/delivery claim. Prior41units39wallets89tests exactreuse; newnumericalwork notstarted.
+
+
+## Checkpoint13: userselected160x nextstage delivered, originaloverallgoal separate
+
+Currentstage DELIVERED: truecontinuous289.9875222217285x, continuous2026+80.87302361427118% vsmatchedcarried0050+78.53714028976047%, excess2.3358833245107125pp. Originalfresh69.04571734353708% stillbelowfresh0050; arithmetic271.025207x notcontinuation. Originalgoalfalse/completionnull; originalwriter retained/scientificSTOPPED, no52week prerequisite orongoingbackgroundclaim. Stage deliveredallfouritems: frozenidentity/history-OLHC-fresh/source; exactstate186rowpair/0historicalsim; savedresource/concentration/exit/capacity/livegap;60session paperpreparation protocol/recommendation.
+
+41walletaccountingPASS/97affectedtest evidence(89reused+8new)/packagePASS,43units30accountbatches13zero-walletdiagnoses.26actualhelperfinals21bound5formalunbound/only2identities, allcomplete. Runtimecodebinding/policy-endpointguards fixedbeforetails, originalboundary retained/V2rebind. Fullsaved-fill checkfirstusedforwardonlycalendarforoldprefix; unionoftwooriginalcalendars preservesallold/newdues, bothPASS/noeconomicsrerun.
+
+Capacity proxy flags14stockdaysabovefullrecordedvolume/max16.931276 withsyntheticresearchunits, truecapacityUNKNOWN. Recommendation PAPER_PREPARATION_ONLY_NOT_STARTED; no newdata/finance/LIVE/broker/schedule/CI. Post-freezeactualsources/start/initializationstillneed specificfuture scope, notgenericGO; it is outsidecompletedpreparation, no fabricatedall-projectCOMPLETE. Sourceexception1/1unchanged. Detailed reportBASELINE160_NEXT_STAGE_REPORT.md/protocol/KPI/C13. Slacksource readtool unavailable/no message sent orRootdeliveryclaim.

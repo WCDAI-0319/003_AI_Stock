@@ -1,9 +1,11 @@
-# C1 long-term research: checkpoint12 BLOCKED, target not met
+# 160 倍暫定基準：跨年續接與下一階段交付
 
-Same frozen strategy: historical OHLC178.054276x/9wins; OLHC175.001828x/9wins. Own original-source2026 through10/12 +63.034535%, below same-cost0050 +76.291563% by13.257028percentagepoints. Old160x/source-corrected+71.602002% is a different identity; exception1/1used.
+使用者追加的本階段已交付。固定同一策略／35bps／15票／盤前／T+2，原歷史160.326574倍／9勝、OLHC159.090857倍／9勝直接復用。完整承接年末持倉、現金、應收付與控制器後，真連續累計 **289.987522倍**；2026續段 **+80.873024%**，匹配0050 **+78.537140%**，高 **2.335883個百分點**。fresh+69.045717%及算術271.025207倍分列；原fresh目標仍未達，不把整張研究單標COMPLETE。
 
-DO produced four independent new historical candidates afterC7: monthlyridge5.788403x5, fixedCART5.340708x5, prior-month intradayreversal5.957943x4, dailyasofYoYlevel4.076008x5. AllREJECTED; no ownOLHC/2026 or stoppedvariants. Designs, zero-wallet source/clock/wholepopulation/prefix proofs and complete economicledgers are saved in REPORT and B032-B040. Newcomponent/revenue9/70 thresholds fixedbeforemath; earlierwealth178gated rejections remainclosed.
+新2個帳戶只各計186個2026日期，2194歷史列複用、0歷史日期重跑；沒有新增行情／財務／來源更正重測。累計41核帳PASS、97項局部測試證據（89復用＋8新增）、packagePASS。26個實際helperfinals＝21CALL_BOUND＋5formal-unbound原樣保留，僅原兩個身份。CI_NOT_RUN，observed runtime／tokens／cost UNKNOWN。
 
-41researchunits,39wallets(32history=26normal+6synthetic;7forward),39saved-fillaccountingPASS,89affectedtest evidence(67reused+22newPASS),freshpackagePASS17unchanged/22archivewallet scope separately. Zero completedaccountreplays/newmarket-financialdownloads/new2026. Total simulator118.832sec is not walltime or modelusage. Two originalhelpers only;24actualfinals20bound4formal-unbound preserved, allcompleted. Observedmodel/effort/tokens/costUNKNOWN.
+容量限制須優先處理：14個股票日的模型數量超過記錄全天量，最高16.931276倍；研究單位不等於認證實股，但原完整成交／無深度衝擊模型不能作大本金可執行績效證明。2026 MDD38.974224%、日終平均現金20.065017%、單股最高54.479715%、前三最高79.369520%均已揭露。
 
-BLOCKED/scientificSTOPPED, originalwriter retained, goalfalse/completionnull. Independentnext-method review completed: no currently complete groundedprotocol. Root/helper read George/HwangauthorPDF; initialization, sixcohortcapital/exit/controllertranslation andnonvariant rationale remainmissing. This is not a quote-access/round/quota/CIlimit or everymethod-exhausted claim; no genericGO required. Recommend existingAgent settle that concrete protocol beforeonezero-wallet diagnosis; no newdata acquired. [Concretehandoff](METHOD_BLOCKER_AFTER_NEW_SIGNALS.md) / [REPORT](REPORT.md) / [C12](LOCAL_CHECKPOINT_012.json). No CI/Champion/LIVE/newOOS/background or Slackdelivery claim.
+推薦進入凍結後紙上觀察準備，以資料時鐘與成交容量驗證為重點；60個排定交易日的協定已寫好，未來另登記100萬元新現金紙上帳戶與匹配0050，來源／起點／初始化仍待具體指定。當前只是準備，未蒐集新資料、啟動觀察、LIVE、券商或排程，Champion不改。原Writer保存並停止科學計算；整體原fresh目標未完成，後續資料與觀察啟動超出本次準備範圍。Slack未代發，Root送達UNKNOWN。
+
+[完整交付](BASELINE160_NEXT_STAGE_REPORT.md)／[KPI](BASELINE160_NEXT_STAGE_KPI.json)／[觀察協定](PAPER_OBSERVATION_PROTOCOL_160X.md)／[C13](LOCAL_CHECKPOINT_013.json)。

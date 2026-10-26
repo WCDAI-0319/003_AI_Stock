@@ -1,0 +1,14 @@
+{
+  "task": "c1-target-research-20261026",
+  "batch": 41,
+  "phase": "USER_SELECTED_160X_BASELINE_NEXT_STAGE",
+  "kind": "SAVED_IDENTITY_RESOURCE_AND_BOUNDARY_AUDIT",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "old_target_generation": 0,
+  "controller_decide_calls": 0,
+  "producer_sha256": "ae25aa9be2cf4a48907437302a66410ea21043881e35fc09eac6bb4c0e231eb2",
+  "selection": "No strategy selection; userfixed160x. Exact receipts/state/inputprefix/actualcost only, descriptivecrossgroups not alpha",
+  "source": "Originalhistory/OLHC/fresh ledgers + existing historical/combined contextscaches; no snapshotcorrection ornewmarketdata",
+  "estimate": "One saved-data reduction, seconds/minutes; zero economic simulations"
+}

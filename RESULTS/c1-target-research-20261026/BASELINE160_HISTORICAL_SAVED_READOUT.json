@@ -1,0 +1,182 @@
+{
+  "id": "60ce875748ded23e26ec4d2b",
+  "metrics": {
+    "asset_multiple": 160.32657409440688,
+    "total_return": 159.32657409440688,
+    "cagr": 0.7589078070925039,
+    "max_drawdown": -0.5310083409972415,
+    "annualized_volatility": 0.393468228480811,
+    "volatility": 0.393468228480811,
+    "sharpe": 1.680320575444168,
+    "calmar": 1.4291824600481113,
+    "recovery_days": 680,
+    "unrecovered": true,
+    "longest_underwater_days": 680,
+    "elapsed_calendar_days": 3284,
+    "order_count": 12902,
+    "trade_count": 9126,
+    "max_daily_orders": 15,
+    "turnover_gross": 452.97775901557293,
+    "turnover_annual": 50.38067188807491,
+    "mean_exposure": 0.79035009815001,
+    "max_single_weight": 0.6862591297631189,
+    "max_top3_weight": 0.8587858448717627,
+    "mean_hhi": 0.1741553406019848,
+    "max_holdings": 63,
+    "fees_paid": 54128934.181559995,
+    "top1_positive_profit_share": 0.10208912298420658,
+    "top3_positive_profit_share": 0.2604004188838193,
+    "top1_net_profit_share": 0.20250806607240449,
+    "top3_net_profit_share": 0.516540682211211,
+    "positive_contributors": 243,
+    "attribution_residual": 5.960464477539063e-08,
+    "idle_cash_fraction_mean": 0.20964990184998997,
+    "idle_cash_fraction_median": 0.15156796026766042,
+    "idle_cash_fraction_end": 0.056094378796769595,
+    "bank_cash_end": 37087631.581915006,
+    "receivables_end": 9294595.4572,
+    "payables_end": 37388807.460675,
+    "minimum_projected_balance": 56.190194993978366,
+    "all_cash_days": 61,
+    "stale_mark_value_max": 7252236.2,
+    "stale_mark_fraction_max": 0.10790920682623843,
+    "fractional_residue_value_end": 5560.865966849615,
+    "action_affected_holdings_count": 261,
+    "odd_ticket_count": 6965,
+    "board_ticket_count": 5937
+  },
+  "buy_order_status_counts": {
+    "FILLED": 3798,
+    "UNFILLED": 2198,
+    "LOCKED_LIMIT": 71,
+    "STALE_ACTION": 23,
+    "INVALID_BAR": 4
+  },
+  "top_net_contributors": [
+    {
+      "code": "1519",
+      "net_pnl": 32264916.393799994,
+      "share_positive_profit": 0.10208912298420657,
+      "share_net_profit": 0.20250806607240449
+    },
+    {
+      "code": "2408",
+      "net_pnl": 27743915.6642,
+      "share_positive_profit": 0.08778426646877138,
+      "share_net_profit": 0.17413238075250842
+    },
+    {
+      "code": "2344",
+      "net_pnl": 22289825.219099984,
+      "share_positive_profit": 0.07052702943084134,
+      "share_net_profit": 0.1399002353862981
+    },
+    {
+      "code": "2543",
+      "net_pnl": 16806674.56690404,
+      "share_positive_profit": 0.05317784326092058,
+      "share_net_profit": 0.10548569604556653
+    },
+    {
+      "code": "6117",
+      "net_pnl": 10004743.285025004,
+      "share_positive_profit": 0.03165591552087826,
+      "share_net_profit": 0.06279393969204927
+    },
+    {
+      "code": "2485",
+      "net_pnl": 7789500.012774987,
+      "share_positive_profit": 0.024646684810330822,
+      "share_net_profit": 0.048890149411983344
+    },
+    {
+      "code": "6949",
+      "net_pnl": 7646191.552250003,
+      "share_positive_profit": 0.024193243838327445,
+      "share_net_profit": 0.047990685770468854
+    },
+    {
+      "code": "8996",
+      "net_pnl": 7084280.154349998,
+      "share_positive_profit": 0.022415305191089408,
+      "share_net_profit": 0.04446389558437565
+    },
+    {
+      "code": "6446",
+      "net_pnl": 6497642.152249999,
+      "share_positive_profit": 0.02055912932462709,
+      "share_net_profit": 0.04078191092215355
+    },
+    {
+      "code": "1504",
+      "net_pnl": 6456777.252999998,
+      "share_positive_profit": 0.02042982907557787,
+      "share_net_profit": 0.040525425778465046
+    }
+  ],
+  "bottom_net_contributors": [
+    {
+      "code": "1725",
+      "net_pnl": -2836861.1401000004,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.017805323162343626
+    },
+    {
+      "code": "6197",
+      "net_pnl": -2962465.9447499975,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.01859367127918427
+    },
+    {
+      "code": "1802",
+      "net_pnl": -2966186.040524999,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.018617020151123216
+    },
+    {
+      "code": "3528",
+      "net_pnl": -3266145.7252999987,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.020499692181699
+    },
+    {
+      "code": "2438",
+      "net_pnl": -3835940.219450005,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.02407595996620795
+    },
+    {
+      "code": "1616",
+      "net_pnl": -4115764.355325003,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.025832252897663267
+    },
+    {
+      "code": "2451",
+      "net_pnl": -4553420.044749998,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.028579162456929052
+    },
+    {
+      "code": "2739",
+      "net_pnl": -5173774.79555,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.032472767490025534
+    },
+    {
+      "code": "1316",
+      "net_pnl": -5176039.019050001,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.03248697870063413
+    },
+    {
+      "code": "2208",
+      "net_pnl": -7120381.709575004,
+      "share_positive_profit": 0.0,
+      "share_net_profit": -0.04469048399519289
+    }
+  ],
+  "resources": "Enddayidle is economiccash/NAV; preopen reservations andunreserved are priorNAV denominated, not additively interchangeable or automatically recoverableprofit",
+  "unfilled_definition": "Actualsubmitted BUY tickets that ended nonFILLED; price/funding/quote/action/stale statuses preserved; not hypothetical unsubmittedorders",
+  "no_performance_counterfactual": true
+}

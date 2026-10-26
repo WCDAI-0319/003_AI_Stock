@@ -1,0 +1,23 @@
+{
+  "frozen_engine_sha256": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+  "original_function_sha256": "390f2d11c193aa641186a5bf9682a367e1031a2c9ff656d67f9ece411a0f5257",
+  "patched_function_sha256": "2c389c7a8c2fe0d4a593adee78c0c4ba45d13fa6df7a6219a493d5f1400d067b",
+  "changed_seams": [
+    "initial_account_state",
+    "immutable_result_prefix",
+    "global_loop_start"
+  ],
+  "all_other_source_statements_exact": true,
+  "actual_runtime_code_matches_bound_source": true,
+  "critical_engine_globals_and_book_methods_checked": true,
+  "performance_and_orderplanner_code_checked": true,
+  "historical_rows_reused": 2194,
+  "historical_dates_simulated": 0,
+  "new_dates_simulated": 186,
+  "first_new_date": "2026-01-02",
+  "first_new_signal_date": "2025-12-31",
+  "original_initial_nav": 1000000.0,
+  "year_start_nav": 4856906.128024812,
+  "selected_policy_state_guarded": false,
+  "diagnostic_limit": "No selected-policy inert-state exemption claimed; generic caller owns controller/Planner state completeness"
+}

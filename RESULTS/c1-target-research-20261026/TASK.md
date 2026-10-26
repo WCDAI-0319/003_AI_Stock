@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: RUNNING
-writer_status: ACTIVE
-writer_stopped: false
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -17,7 +17,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 41
+research_rounds_used: 43
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -26,6 +26,14 @@ current_historical_multiple: 160.32657409440688
 current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
+phase: USER_SELECTED_160X_BASELINE_NEXT_STAGE
+phase_status: DELIVERED
+readiness: PAPER_PREPARATION_ONLY_NOT_STARTED
+continuation_wallets_used: 2
+current_true_cumulative_multiple: 289.9875222217285
+current_continuous_2026_return: 0.8087302361427118
+matched_continuous_0050_return: 0.7853714028976047
+current_stage_report: RESULTS/c1-target-research-20261026/BASELINE160_NEXT_STAGE_REPORT.md
 
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
@@ -470,3 +478,42 @@ Actual currentDO/inProgress verified. Latest ef569c4 adds userselected160x basel
 | Continuous2026 | rootsolecalculator, after complete interface proof | Atmostone originaldata continuation, samecost0050; never splice/replay |
 | Saved risk/idle/unfilled/concentration/exit evidence | rootL3 | Affected adoption facts only, no alpha search |
 | Paper observation readiness | rootL3 | Concrete frozenprotocol/recommendation; no newdata/LIVE/broker/schedule |
+
+Current160x stage: independent exactstate/continuation methodreview preparedsameoriginalhelper. Purecached endpoint reductions proposed, zero historicalengine/Planner/controllercalls or accountreplay; no realcontinuation untilproof/tests/separatedeclaration. Root alone shareddata/writer.
+
+B041predeclared saved-only baseline/source/state/prefix/resource readout undernewuserstage; no engine/Planner/controllerdecide or targetgeneration. Existing metadata inspection identified candidatefiles only beforedeclaration.
+
+B041readonlyaudit attempt1 failed KeyErrordates beforeoutput/anyaccount: historical longcache hasmetadata, combinedlong no metadata. Actual schemasinspected; archivedv1, newrepairdeclaration binds v2 exactaxismetadata vsfullpanel plus unchangednumericprefix. No science replay/retry ofaccountidentity.
+
+B041 saved160x audit: exacthistory/OLHC/fresh receipts/payload/state/source bindings/35bpsfills PASS; historicalprice/target/features/long2194rowprefix exact in originalforwardcombinedcache. No targetgeneration/controllerdecide/portfolio replay/newquotes. Savedmarket-resource/concentration/contributor evidence reduced, not causalprofit/cashrecovery estimate.
+
+Exactcontinuation methodfinalCALL_BOUND integrated,25actualfinals21bound4formalunbound/2originalhelpers.7new meaningfulsynthetic split/state/realcontroller/fee-axis testsPASS(RED/GREEN); originalengine unchanged, no actual2026simulation yet. B041savedidentity/resource/inputprefixauditPASS afterdocumentedreadonlyschemafix,0economicreplay.
+
+Continuationcode review actualdispatch formalUNBOUND: copiedroute omittedmainprofile/duplicatedeffort; actualargumentspreserved and oneclarificationMESSAGE, no retry/modelswitch. Existingreadscope/helperAstra request unchanged; awaitactualfinal/rootadoption separately, notCALL_BOUND.
+
+B041 actualboundary certificate PASS: selected160x consumedj2192=2025-12-30, preservedlastday12/31; P3/probe state exactsource reduction,0historicalengine/Planner/controllerdecide calls. Book grosspending/now/contribution carried; no2026account run yet.
+
+Continuationcode actualfinal/formalUNBOUND preserved:26actualfinals21CALL_BOUND5formalunbound/2originalhelpers. Two usefulguardfindings fixedbeforeANYrealcontinuation. Newglobal-substitutiontestRED; guardfalsepositive diagnosed as marshal intern/ref representation despiteallcodecontent equal, changedcanonical recursivecodefieldcomparison.8testsPASS inclselectedagepolicy/stateinjectionguards and realcontroller split. Originalboundary/state/source retained,V2rebind only; no accountretry/replay.
+
+B042predeclared authorizedpair: atmost1strategy+1sameengine0050 originalsource2026continuation; eachreuses2194savedhistoryrows andprocesses186newyearrows only. B041boundaryV2/source/actualruntime/selectedstate guardsPASS,8synthetictestsPASS; actualcodefinalformalUNBOUND disclosed/no retry. Same160x policy/35bps/15tickets/preopen/T+2, zero fresh/history/sourcecorrection replays/newquotes. Raw271.025207multiplication notresult; reportcumwealth/continuousgrowth separately. No adjustmentafterseeingforward.
+
+STARTED B042 strategy continuation id82f8851e5a58d02c69770c99; saved2194historicalrows reused, only186newyearrows, nofresh/sourcecorrection replay.
+
+DONE B042 strategy id82f8851e5a58d02c69770c99 truecumulative289.9875222217285 continuous2026return0.8087302361427118 historicalreplay0; fresh/sourcecorrectedmetrics separate.
+
+STARTED B042 benchmark continuation id78615613125bf9f146aca2ef; saved2194historicalrows reused, only186newyearrows, nofresh/sourcecorrection replay.
+
+DONE B042 benchmark id78615613125bf9f146aca2ef truecumulative8.67138130753363 continuous2026return0.7853714028976047 historicalreplay0; fresh/sourcecorrectedmetrics separate.
+
+Fullsaved-fill verifier initiallygiven forwardonly191datedcalendar for2380rowfullledger, failed old2017duecheck. Rootinspected schemas/firstmismatches; actualnew2026duesallmatch, zeroeconomicsource changes/reruns. Existinghistorical2214date +forward191date union preserves EVERYold/neworderdue fromits originalcalendar; reconciliation bound beforefullaccountingcheck.
+
+B042bothcompleted: strategy82f8851e5a58d02c69770c99 cumulative289.987522x/2026+80.873024%; sameenginecarried005078615613125bf9f146aca2ef cumulative8.671381x/2026+78.537140%. Fullsaved-fillaccounting/source/fullpayloadidentityPASSboth;41totalwalletaccountingPASS,97affectedtest evidence(89reused+8new).2194historyrows eachreused/0historysim,186newyearrows each. Fresh69.045717%/arithmetic271.025207x remainseparate. Originalfreshforwardgoal notdeclaredcomplete.
+
+
+## Checkpoint13: userselected160x nextstage delivered, originaloverallgoal separate
+
+Currentstage DELIVERED: truecontinuous289.9875222217285x, continuous2026+80.87302361427118% vsmatchedcarried0050+78.53714028976047%, excess2.3358833245107125pp. Originalfresh69.04571734353708% stillbelowfresh0050; arithmetic271.025207x notcontinuation. Originalgoalfalse/completionnull; originalwriter retained/scientificSTOPPED, no52week prerequisite orongoingbackgroundclaim. Stage deliveredallfouritems: frozenidentity/history-OLHC-fresh/source; exactstate186rowpair/0historicalsim; savedresource/concentration/exit/capacity/livegap;60session paperpreparation protocol/recommendation.
+
+41walletaccountingPASS/97affectedtest evidence(89reused+8new)/packagePASS,43units30accountbatches13zero-walletdiagnoses.26actualhelperfinals21bound5formalunbound/only2identities, allcomplete. Runtimecodebinding/policy-endpointguards fixedbeforetails, originalboundary retained/V2rebind. Fullsaved-fill checkfirstusedforwardonlycalendarforoldprefix; unionoftwooriginalcalendars preservesallold/newdues, bothPASS/noeconomicsrerun.
+
+Capacity proxy flags14stockdaysabovefullrecordedvolume/max16.931276 withsyntheticresearchunits, truecapacityUNKNOWN. Recommendation PAPER_PREPARATION_ONLY_NOT_STARTED; no newdata/finance/LIVE/broker/schedule/CI. Post-freezeactualsources/start/initializationstillneed specificfuture scope, notgenericGO; it is outsidecompletedpreparation, no fabricatedall-projectCOMPLETE. Sourceexception1/1unchanged. Detailed reportBASELINE160_NEXT_STAGE_REPORT.md/protocol/KPI/C13. Slacksource readtool unavailable/no message sent orRootdeliveryclaim.

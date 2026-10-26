@@ -1,0 +1,79 @@
+{
+  "status": "PASS_EXACT_BOUNDARY_CERTIFICATE_NO_HISTORICAL_ACCOUNT_REPLAY",
+  "parent_id": "60ce875748ded23e26ec4d2b",
+  "parent_receipt_sha256": "da6ac56b7229126be4b36210ad640659b1b0840be55681bab2dba13bab126807",
+  "parent_payload_sha256": "b0a3856ddc1d7a5da333658442ac6a3f47faa281e3094d9214be64b1ff98da1b",
+  "fixed_identity_sha256": "443f041895277bc8ac47cc7b9867873a9321a21537317a51db0298e5b9d16cfb",
+  "producer_sources": {
+    "CODE/baseline160_continuation_20261027.py": "2cc3f6f9b06dd69839cde5041852eb5acf9950b809ebcd5ff3f14096fc101c26",
+    "CODE/continuation_state_20261027.py": "f357fc52366ffe57f9aba32d4b129ee1e54998c423df223ffeb8a72b07b2fce0",
+    "CODE/continuation_engine_20261027.py": "b501bd4c307ae763919d9189ec7b630b1bbd0695df5b7fea6a7a07f1b89c224c",
+    "tools/baseline160_saved_audit_20261027.py": "174d767097d5643bb1a3eefa66009e3502ff0343101e25c55c6241f77d97f128",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+    "CODE/c1_independent_cash/contingent_cash.py": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6",
+    "CODE/c1_corrected_20261013/run_c1.py": "30d5d96b46edd6245f78aa2f8cb852ff4e435a8947fc00eb319393cdff9bbdde",
+    "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+    "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+    "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/strong_recycle_20261026.py": "fca577e62f5178f68746594111dfdc232863dee2fd99b8f3606c0fd4ab293c55",
+    "RESULTS/c2-select-freshness-quality-20261022/PRODUCER_SOURCE/select_quality_planner_20261023_a02c7858f97c.py": "a02c7858f97cc1f6af0d685d9a106c2827eb57b3c6322113cd4b447091a7acc9"
+  },
+  "state_sha256": "fe5ac48dc50a30a5fc94bc51553e7cb0f28e72faa2323a6737fff725d7a80c92",
+  "state_path": "DATA/local/c1-target-research-20261026/continuation/state160.npz",
+  "prefix_rows": 2194,
+  "p3": {
+    "current": 0.25,
+    "good": 2,
+    "active_fraction_transitions_checked": 1953,
+    "last_consumed_signal_index": 2192
+  },
+  "probe_restore_counts": {
+    "0.0": 383,
+    "0.25": 274,
+    "0.5": 336,
+    "0.75": 233,
+    "1.0": 814
+  },
+  "probe_confirm_counts": {
+    "0": 1916,
+    "1": 73,
+    "2": 51
+  },
+  "last_consumed_signal_date": "2025-12-30",
+  "last_completed_day": "2025-12-31",
+  "first_new_day": "2026-01-02",
+  "first_new_signal_day": "2025-12-31",
+  "bank_cash": 37087631.581915006,
+  "economic_cash": 8993419.578440007,
+  "gross_pending": {
+    "2026-01-02": {
+      "receivable": 9294595.4572,
+      "payable": 14241762.866925
+    },
+    "2026-01-05": {
+      "receivable": 0.0,
+      "payable": 23147044.59375
+    }
+  },
+  "historical_engine_calls": 0,
+  "historical_planner_calls": 0,
+  "historical_controller_decide_calls": 0,
+  "prefix_feature_reductions": "Probe lastbad/good-run closedform; P3 validates observed fraction transitions/counter including ready pauses; no portfolio/target replay",
+  "patch": {
+    "frozen_engine_sha256": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "original_function_sha256": "390f2d11c193aa641186a5bf9682a367e1031a2c9ff656d67f9ece411a0f5257",
+    "patched_function_sha256": "2c389c7a8c2fe0d4a593adee78c0c4ba45d13fa6df7a6219a493d5f1400d067b",
+    "changed_seams": [
+      "initial_account_state",
+      "immutable_result_prefix",
+      "global_loop_start"
+    ],
+    "all_other_source_statements_exact": true
+  },
+  "unsaved_inert_diagnostics": "Planner ages/dailybuffers not claimedoriginal; aged_exit modes and changes forbidden; probe NAV reconstructed from savedpriorNAVs. Quality has no decision latch.",
+  "true_pit": "UNKNOWN_UNCHANGED"
+}

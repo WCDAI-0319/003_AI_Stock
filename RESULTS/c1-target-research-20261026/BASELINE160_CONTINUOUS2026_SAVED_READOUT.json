@@ -1,0 +1,273 @@
+{
+  "status": "DESCRIPTIVE_SAVED_CONTINUATION_ONLY",
+  "id": "82f8851e5a58d02c69770c99",
+  "newyear_metrics": {
+    "asset_multiple": 1.8087302361427118,
+    "total_return": 0.8087302361427118,
+    "cagr": 1.1371984077523987,
+    "max_drawdown": -0.3897422410119076,
+    "annualized_volatility": 0.5136255162008228,
+    "volatility": 0.5136255162008228,
+    "sharpe": 1.8229791136118896,
+    "calmar": 2.9178218014034933,
+    "recovery_days": 25,
+    "unrecovered": true,
+    "longest_underwater_days": 112,
+    "elapsed_calendar_days": 285,
+    "order_count": 1145,
+    "trade_count": 829,
+    "max_daily_orders": 15,
+    "turnover_gross": 38.19792801618432,
+    "turnover_annual": 48.95366037863622,
+    "mean_exposure": 0.7993498349190118,
+    "max_single_weight": 0.5447971527273441,
+    "max_top3_weight": 0.7936951974955988,
+    "mean_hhi": 0.16372297431871713,
+    "max_holdings": 71,
+    "fees_paid": 39901150.987775,
+    "top1_positive_profit_share": 0.24307788723512294,
+    "top3_positive_profit_share": 0.4719754892568211,
+    "top1_net_profit_share": 0.6997801709059922,
+    "top3_net_profit_share": 1.3587376963504179,
+    "positive_contributors": 67,
+    "attribution_residual": -1.043081283569336e-07,
+    "idle_cash_fraction_mean": 0.2006501650809883,
+    "idle_cash_fraction_median": 0.1789218225959698,
+    "idle_cash_fraction_end": 0.3052062549539359,
+    "bank_cash_end": 63137.7088650018,
+    "receivables_end": 88442867.93180001,
+    "payables_end": 0.0,
+    "minimum_projected_balance": 11966.701990045607,
+    "all_cash_days": 0,
+    "stale_mark_value_max": 2148.0,
+    "stale_mark_fraction_max": 1.2111440470674942e-05,
+    "fractional_residue_value_end": 16321.371063512122,
+    "action_affected_holdings_count": 52,
+    "odd_ticket_count": 576,
+    "board_ticket_count": 569
+  },
+  "market_resource_groups": [
+    {
+      "state": "MIXED",
+      "days": 42,
+      "mean_idle_end": 0.23380125159926984,
+      "mean_unreserved_preopen": 0.021094659406477537,
+      "mean_unfilled_buy_reservation_preopen": 0.07792850060997718,
+      "mean_top1": 0.2634345274527571,
+      "mean_top3": 0.5931882060849109,
+      "ticket_cap_days": 1
+    },
+    {
+      "state": "STRONG",
+      "days": 144,
+      "mean_idle_end": 0.19098109817982287,
+      "mean_unreserved_preopen": 0.04124237253033741,
+      "mean_unfilled_buy_reservation_preopen": 0.05565485219155365,
+      "mean_top1": 0.2946815498120847,
+      "mean_top3": 0.6185599141550502,
+      "ticket_cap_days": 1
+    }
+  ],
+  "submitted_order_status_counts": [
+    {
+      "side": "SELL",
+      "status": "FILLED",
+      "count": 471
+    },
+    {
+      "side": "BUY",
+      "status": "UNFILLED",
+      "count": 150
+    },
+    {
+      "side": "BUY",
+      "status": "FILLED",
+      "count": 358
+    },
+    {
+      "side": "SELL",
+      "status": "UNFILLED",
+      "count": 132
+    },
+    {
+      "side": "BUY",
+      "status": "STALE_ACTION",
+      "count": 10
+    },
+    {
+      "side": "BUY",
+      "status": "LOCKED_LIMIT",
+      "count": 16
+    },
+    {
+      "side": "SELL",
+      "status": "STALE_ACTION",
+      "count": 2
+    },
+    {
+      "side": "SELL",
+      "status": "LOCKED_LIMIT",
+      "count": 4
+    },
+    {
+      "side": "BUY",
+      "status": "INVALID_BAR",
+      "count": 2
+    }
+  ],
+  "largest_newyear_ticket_notional": 136234600.0,
+  "max_single_ticket_quantity_to_volume_proxy": 16.929613175936534,
+  "max_single_ticket_notional_to_prior_liquidity_proxy": 4.1683979849703645,
+  "highest_day_stock_volume_proxies": [
+    {
+      "date": "2026-06-11",
+      "code": "3021",
+      "model_day_quantity_to_recorded_volume": 16.931275969933235
+    },
+    {
+      "date": "2026-06-09",
+      "code": "3021",
+      "model_day_quantity_to_recorded_volume": 5.262558464028576
+    },
+    {
+      "date": "2026-03-30",
+      "code": "3054",
+      "model_day_quantity_to_recorded_volume": 4.519648083531821
+    },
+    {
+      "date": "2026-07-30",
+      "code": "2434",
+      "model_day_quantity_to_recorded_volume": 3.790467822117908
+    },
+    {
+      "date": "2026-07-17",
+      "code": "2434",
+      "model_day_quantity_to_recorded_volume": 3.430602795791362
+    },
+    {
+      "date": "2026-04-27",
+      "code": "3229",
+      "model_day_quantity_to_recorded_volume": 2.7971279464181746
+    },
+    {
+      "date": "2026-03-19",
+      "code": "3054",
+      "model_day_quantity_to_recorded_volume": 2.6586786049458335
+    },
+    {
+      "date": "2026-05-06",
+      "code": "3229",
+      "model_day_quantity_to_recorded_volume": 2.4723976397459575
+    },
+    {
+      "date": "2026-08-03",
+      "code": "1526",
+      "model_day_quantity_to_recorded_volume": 2.1980918790490387
+    },
+    {
+      "date": "2026-04-01",
+      "code": "6141",
+      "model_day_quantity_to_recorded_volume": 2.1639568577922494
+    }
+  ],
+  "model_days_above_recorded_daily_volume": 14,
+  "capacity_certification": "UNKNOWN: quantities are syntheticresearch returnunits, not certifiedactualshares; dailyvolume/20dayliquidity ratios are diagnostics, not depth/queue/impact/borrow or actualparticipation certificates. No volume-based fee or fill rule changed.",
+  "top10_incremental_net_contributors": [
+    {
+      "code": "7610",
+      "pnl": 90734160.44037013,
+      "share_of_positive_profit": 0.24307788723512294
+    },
+    {
+      "code": "6861",
+      "pnl": 45477906.723749995,
+      "share_of_positive_profit": 0.12183584912928354
+    },
+    {
+      "code": "6658",
+      "pnl": 39963150.80100789,
+      "share_of_positive_profit": 0.10706175289241462
+    },
+    {
+      "code": "6830",
+      "pnl": 31222553.658933982,
+      "share_of_positive_profit": 0.08364558993728394
+    },
+    {
+      "code": "2337",
+      "pnl": 27989262.85758113,
+      "share_of_positive_profit": 0.07498356570082093
+    },
+    {
+      "code": "2492",
+      "pnl": 15537639.657499988,
+      "share_of_positive_profit": 0.04162552011541321
+    },
+    {
+      "code": "3026",
+      "pnl": 12401417.840998806,
+      "share_of_positive_profit": 0.03322354483558665
+    },
+    {
+      "code": "2059",
+      "pnl": 10893775.918134036,
+      "share_of_positive_profit": 0.029184554321557362
+    },
+    {
+      "code": "3037",
+      "pnl": 10671154.270999996,
+      "share_of_positive_profit": 0.028588148300104074
+    },
+    {
+      "code": "1303",
+      "pnl": 8854242.001525939,
+      "share_of_positive_profit": 0.02372061887555425
+    }
+  ],
+  "bottom10_incremental_net_contributors": [
+    {
+      "code": "6152",
+      "pnl": -8012235.31425
+    },
+    {
+      "code": "6226",
+      "pnl": -9758051.330124995
+    },
+    {
+      "code": "3021",
+      "pnl": -9879864.385949984
+    },
+    {
+      "code": "8039",
+      "pnl": -10816816.298249995
+    },
+    {
+      "code": "2483",
+      "pnl": -11455929.298199994
+    },
+    {
+      "code": "8261",
+      "pnl": -15082688.11323179
+    },
+    {
+      "code": "2466",
+      "pnl": -16718981.892850002
+    },
+    {
+      "code": "3054",
+      "pnl": -24530258.61365
+    },
+    {
+      "code": "8454",
+      "pnl": -26301085.3870529
+    },
+    {
+      "code": "2434",
+      "pnl": -34978038.363749996
+    }
+  ],
+  "incremental_attribution_residual": -1.043081283569336e-07,
+  "exit_scope": "Exact oldprobe/P3/firstQ policy preserved; unfilledsell/age andentry-exit differences descriptive, no counterfactualrelease/profit claim",
+  "new_account_simulations": 0,
+  "filled_ledger_replay_only": false
+}

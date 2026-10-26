@@ -1,0 +1,27 @@
+{
+  "status": "PASS_FROZEN_CALENDAR_ERA_UNION",
+  "historical_calendar_sha256": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+  "forward_calendar_sha256": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9",
+  "historical_calendar_rows": 2214,
+  "forward_calendar_rows": 191,
+  "effective_rows": 2402,
+  "method": "Union of already-bound historical andforwardsettlement-date metadata; usefullcalendar forfulllifetimesaved-fillvalidation. Actual tail engine usedunchangedforwardcalendar only, appropriateforits186dates.",
+  "original_numerical_inputs_unchanged": true,
+  "account_reruns": 0,
+  "first_verifier_failure": "Original verifier received forwardonly191datecalendar forfull2380rowledger, so2017 duechecks incorrectlymappedto2026. Both actualtails/newyearduesscanpassed; no strategy/ledger/state error found.",
+  "effective_calendar_sha256": "6bc7db58232da60b3fa6ff84ef44e1071f7272642975ce3a52f0c4928bd94b4e",
+  "checks": [
+    {
+      "id": "82f8851e5a58d02c69770c99",
+      "old_order_due_checks": 12902,
+      "new_order_due_checks": 1145,
+      "all_dates_equal_both_bound_calendars": true
+    },
+    {
+      "id": "78615613125bf9f146aca2ef",
+      "old_order_due_checks": 5,
+      "new_order_due_checks": 0,
+      "all_dates_equal_both_bound_calendars": true
+    }
+  ]
+}

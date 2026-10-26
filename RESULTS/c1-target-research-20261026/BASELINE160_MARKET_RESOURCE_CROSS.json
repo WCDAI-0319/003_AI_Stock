@@ -1,0 +1,65 @@
+{
+  "status": "DESCRIPTIVE_SAVED_EVIDENCE_ONLY",
+  "groups": [
+    {
+      "period": "historical",
+      "market_state": "MIXED",
+      "days": 814,
+      "mean_idle_end": 0.22104659189464212,
+      "mean_unreserved_preopen": 0.04998550932027511,
+      "mean_unfilled_buy_reservation_preopen": 0.052646893296762386,
+      "mean_top1": 0.2918105908994486,
+      "mean_top3": 0.5961680998255866,
+      "ticket_cap_days": 7
+    },
+    {
+      "period": "historical",
+      "market_state": "STRONG",
+      "days": 1336,
+      "mean_idle_end": 0.1908995454470366,
+      "mean_unreserved_preopen": 0.04355007071466208,
+      "mean_unfilled_buy_reservation_preopen": 0.05136968219877932,
+      "mean_top1": 0.3140604842821928,
+      "mean_top3": 0.6251874625269866,
+      "ticket_cap_days": 5
+    },
+    {
+      "period": "historical",
+      "market_state": "UNKNOWN",
+      "days": 44,
+      "mean_idle_end": 0.5681401395317804,
+      "mean_unreserved_preopen": 0.5067235903713081,
+      "mean_unfilled_buy_reservation_preopen": 0.02008552454613334,
+      "mean_top1": 0.20651181482008998,
+      "mean_top3": 0.33752745099052556,
+      "ticket_cap_days": 1
+    },
+    {
+      "period": "fresh2026",
+      "market_state": "MIXED",
+      "days": 42,
+      "mean_idle_end": 0.23715455964376972,
+      "mean_unreserved_preopen": 0.02576631728153496,
+      "mean_unfilled_buy_reservation_preopen": 0.07685523010349557,
+      "mean_top1": 0.2635122498570067,
+      "mean_top3": 0.5907036537172828,
+      "ticket_cap_days": 0
+    },
+    {
+      "period": "fresh2026",
+      "market_state": "STRONG",
+      "days": 144,
+      "mean_idle_end": 0.19617505395648405,
+      "mean_unreserved_preopen": 0.040702642220478674,
+      "mean_unfilled_buy_reservation_preopen": 0.06309287875968021,
+      "mean_top1": 0.2964158969769378,
+      "mean_top3": 0.6178448540490414,
+      "ticket_cap_days": 0
+    }
+  ],
+  "account_replays": 0,
+  "threshold_selection": false,
+  "performance_attribution_causality": "NOT_IDENTIFIED",
+  "exit_counterfactual": "NOT_RUN",
+  "source_panel_clock": "Unchanged original research proxy, not live certification"
+}

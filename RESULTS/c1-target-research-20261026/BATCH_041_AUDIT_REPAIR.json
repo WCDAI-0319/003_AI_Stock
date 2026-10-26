@@ -1,0 +1,11 @@
+{
+  "original_declaration_sha256": "b76ff9e2b4d84bace17fd3bc2df84b98c325523c8e70913df763462ac6f24b04",
+  "original_producer_sha256": "ae25aa9be2cf4a48907437302a66410ea21043881e35fc09eac6bb4c0e231eb2",
+  "repaired_producer_sha256": "174d767097d5643bb1a3eefa66009e3502ff0343101e25c55c6241f77d97f128",
+  "cause": "Historical longcache includesdates/codes whilecombined_long stores only4numericalarrays; oldauditor assumed identical metadata keys",
+  "evidence": "Actual schemas read: historical dates/codes/targets/ready/slowr20/slowr60, forward targets/ready/slowr20/slowr60. New checker comparesmetadata toboundfullpanel axis, numericalarrays directly unchanged.",
+  "numerical_results_written_before_failure": false,
+  "account_simulations": 0,
+  "new_data": 0,
+  "repair": "Read-onlyauditor only, preserve originalfailedsource/declaration; no sourcecache/oldwallet change"
+}

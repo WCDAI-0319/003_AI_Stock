@@ -1,0 +1,46 @@
+{
+  "phase": "USER_SELECTED_160X_BASELINE_NEXT_STAGE",
+  "phase_status": "DELIVERED",
+  "items": [
+    {
+      "item": "Fixed selectedhistory/fresh/OLHC/source/cost",
+      "status": "DELIVERED",
+      "evidence": "BASELINE160_FIXED_IDENTITY.json"
+    },
+    {
+      "item": "Truecontinuation andsame-enginebenchmark",
+      "status": "DELIVERED_SAVED_FILL_PASS",
+      "evidence": "CONTINUATION_ACCOUNTING_VERIFICATION.json"
+    },
+    {
+      "item": "Market/resource/concentration/exit/capacity andliveUNKNOWN matrix",
+      "status": "DELIVERED_DESCRIPTIVE_NOT_CAUSAL",
+      "evidence": "BASELINE160_NEXT_STAGE_REPORT.md"
+    },
+    {
+      "item": "One paperpreparation recommendation andfrozenprospectiveprotocol",
+      "status": "DELIVERED_NOT_STARTED",
+      "evidence": "PAPER_OBSERVATION_PROTOCOL_160X.md"
+    }
+  ],
+  "source_reports": {
+    "BASELINE160_NEXT_STAGE_REPORT.md": "907c6678967c39ec35e6a6121eca2602f7affc3c6142f76157ef51c348cd404f",
+    "PAPER_OBSERVATION_PROTOCOL_160X.md": "215aacf7c878bebf22a956a44b8166c6dae9eeaf2d994c5f0f9c3e20ad332d50",
+    "RESULT_SUMMARY.md": "c83ff1136f3a4ed633784e956ba33a6008eae5b3d5f782edd0e3116287c291bb"
+  },
+  "all41_saved_wallet_checks_pass": true,
+  "new_continuation2_source_receipt_payload_match": true,
+  "local_links_checked": 11,
+  "original_input_blob_unchanged": true,
+  "overall_fresh_goal_met": false,
+  "completion_sha": null,
+  "paper_preparation_only": true,
+  "LIVE": false,
+  "Champion_changed": false,
+  "new_quotes": 0,
+  "source_correction_replay": 0,
+  "historical_account_replays": 0,
+  "cloud_ci": "NOT_RUN",
+  "Slack_sent": false,
+  "observation_start_unassigned": true
+}

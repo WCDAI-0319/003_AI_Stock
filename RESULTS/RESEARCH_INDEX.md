@@ -2,7 +2,7 @@
 
 本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
 
-Current C1 checkpoint12 BLOCKED/notcomplete:41units/39wallets,39accountingPASS/89affectedtests/packagePASS; four newhistory families rejected/no new2026. Same178.054276x9 policy2026stillbelow0050; allmethodreviewscomplete; exactprotocolgap saved. [Current summary](c1-target-research-20261026/RESULT_SUMMARY.md) / [report](c1-target-research-20261026/REPORT.md).
+Current160x nextstage DELIVERED: truecontinuous289.987522x/2026+80.873024% vscarried0050+78.537140%; freshunchanged/overallgoalnotcomplete.41accountingPASS/97test evidence/packagePASS. Paperpreparationonly, materialcapacityproxy14stockdays/max16.931276. [Currentreport](c1-target-research-20261026/BASELINE160_NEXT_STAGE_REPORT.md) / [summary](c1-target-research-20261026/RESULT_SUMMARY.md).
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |
 | C2 SELECT freshness／價格品質 | 2輪／6新增歷史／0新2026；主規則166.306636倍、8/9；六保存核帳PASS雜湊吻合；PIT proxy版本UNKNOWN，tests／package欠驗；sourced10f119已push、CI39946714777帳務0steps未PASS，Writer停止／整體BLOCKED | [REPORT](c2-select-freshness-quality-20261022/REPORT.md)、[TASK](c2-select-freshness-quality-20261022/TASK.md)、[帳戶](c2-select-freshness-quality-20261022/LEDGER_INDEX.json) |
