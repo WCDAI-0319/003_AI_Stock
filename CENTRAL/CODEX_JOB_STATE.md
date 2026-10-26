@@ -1,9 +1,9 @@
 # Codex Job State
 
 task_id: c2-paired-robustness-20261026
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RUNNING
+publication_status: ADMITTED
+native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 input_path: CENTRAL/CODEX_INPUT.md
@@ -11,16 +11,16 @@ input_blob_sha: 517487d3f8b24dbc81df581d77d2065bdf93bd92
 executor: C_AIStock_2 / Codey
 codex_session: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-accepted_input_blob_sha: null
-accepted_at: null
-accepted_publication_commit: null
-native_receipt_turn_id: null
+accepted_input_blob_sha: 517487d3f8b24dbc81df581d77d2065bdf93bd92
+accepted_at: 2026-10-26T04:25:36.126862+00:00
+accepted_publication_commit: ba2b524ade974725e93174cae765389c39387896
+native_receipt_turn_id: 01a17671-fbd7-72e1-b65a-68241b95a67c
 task_path: RESULTS/c2-paired-robustness-20261026/TASK.md
 report_path: RESULTS/c2-paired-robustness-20261026/REPORT.md
 completion_sha: null
 result_source_sha: null
-writer_status: NOT_ADMITTED
-writer_stopped: null
+writer_status: ACTIVE
+writer_stopped: false
 publication_base_commit: 196166888379ec081cea729e434a784d60df4efe
 previous_input_blob_sha: 14ff253783291ba6ffd2d69f56445fcff5b09382
 predecessor_task_id: c2-prefix70-paired-20261026
@@ -59,8 +59,8 @@ total_wall_minutes_limit: 180
 research_rounds_used: 0
 historical_wallets_used: 0
 forward_wallets_used: 0
-substantive_started_at: null
-substantive_deadline_at: null
+substantive_started_at: 2026-10-26T04:22:23+00:00
+substantive_deadline_at: 2026-10-26T07:22:23+00:00
 substantive_elapsed_seconds: 0
 local_tests: NOT_RUN
 local_package: NOT_RUN
@@ -95,3 +95,10 @@ decision_owner: ORIGINAL_AGENT_AISTOCK_AND_CLAWCOMMANDER
 
 完成後分列本單科學結果、實際本地核驗、CI 未驗與總管驗收；必要證據不足如實 BLOCKED，不用本包 COMPLETE 宣稱全專案或 2026 目標完成。下一包／擴額／真正超界交既有總管裁定，不自行第三輪或換題。
 
+
+## 本次新單真受理
+
+accepted_state_sha256: 15d79480e102ba7af9224d2086facf7ac5cd3e87e4dc04f065f03fe2fc9cfdc6
+admission_source: project-pairs:00000056 / source chat01a17400-155f-7333-82e6-4b00b0feefc0
+
+原1961668工作目錄乾淨，本單路徑不存在，固定GitHub INPUT／STATE吻合，僅兩控制文件fast-forward。read_thread實見本次新turn inProgress，不沿用47／50／53；原C2仍唯一Writer／計算者。保守180分鐘時鐘從宿主本turn開始，包含初讀來源與受理費時、不重置。上方未受理敘事是發布歷史，現況見結構化欄位。單次受理push後才開始新計算。
