@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: RUNNING
-writer_status: ACTIVE
-writer_stopped: false
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -17,8 +17,8 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 32
-historical_wallets_used: 28
+research_rounds_used: 41
+historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: net_shadow_first_quality_strong_recycle
 current_historical_wins: 9
@@ -371,3 +371,71 @@ resume_native_turn_id: 01a1786c-0e0d-7973-b3b2-379e46a51d8b
 resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a1786c.json
 
 Actual currentDO/inProgress verified, fixedINPUT andoriginalowner retained. Resume bounded prehistoryexisting-source andTugOfWarpolicy research; no oldscience replay, MAXvariants, sourceexceptionrenewal/newquotes/CI or newwriter.32units/35wallets/67tests/35accountingPASS exactreuse. Previousmethodgap notdeclaredsolved; no newaccount yet.
+
+Forecastmethod review actualfinal:distinct conditionalmean mechanism, diagnosis only afterseamclockfix. Rootprospectively corrects predictors/predictions to entireoriginalok beforefinance, top500 onlytraining/finalpool; bothstock/0050observed endpoints; ranksbeforelabelcensor; whole-dayfeatureUNKNOWNbypass; six-row gate localnotidentifiability; originalindex name no totalreturncert. Traininglabels fixed2017-2025only andlast2025fit frozen forany2026. No newaccount or data calculation yet.
+
+B032predeclared one monthlyshrunkmean zero-wallet inputdiagnosis, afterindependent methodreview/rulings/8testsPASS. Producer map includes ACTUALcurrent target_research helper hash, not staleparentinheritance. Fixed2017-2025labels, no2026fit; source/maturedclock/censor/prefix/effect checks required. No accountyet.
+
+DONE B032 monthlyforecast causalinput:native2100,raw2100,fit98,active2100;400rowprefix exact,zero wallets/forward.
+
+B033predeclared ONE normalhistorical monthlyforecastwallet after2100native/rawdayschange,22299maturedtrainingrows/16UNKNOWNlabels,98fits and400rowprefixPASS. Methodandcode reviews actualcomplete,8newtestsPASS; fixed9/>=70/>178.054276,zero2026. Fullpayloadfingerprint/actualproducer hashes captured beforecall; sourceoldparentinheritedhash notcopiedasactual.
+
+STARTED B033 one normal historical monthlyforecast candidate idd687021365e4035cfa1af1ce; no own2026/newsource or parameter scan.
+
+DONE B033 MAX idd687021365e4035cfa1af1ce multiple5.788403134123008 wins5; fixedhistoricalselectionrequired/noautomaticforward.
+
+B033REJECTED:linearforecast5.788403x5;36saved-fillaccountingPASS/orderclockPASS/sourcehashesallmatch,zeroOLHC/own2026/no ridge variants. Rootcontinuesindependent primarynonlinear conditionalmean mechanism review,notCOMPLETE.
+
+Checkpoint8 local:monthlymean forecast5.788403x5REJECT,noOLHC/own2026/ridgevariants.36accountingPASS/orderclock/sourceproducers actualmatch;75tests(new8+old67)/packagePASS.34units=26accountbatches8diagnoses,0failedsim/replay/newquotes. Nextonefixednonlinearconditionalmean proposal primaryreview actuallydispatched on originalmethodhelper, no newwallet. Originalparent178x9/2026+63.034535%stillFAIL,sourceexception1/1, sameL3writerACTIVE/completionnull.
+
+B034predeclared one fixedCART2x6 zero-wallet diagnosis afterprimarynoveltyreview and3testsPASS. Trueglobalmax gain/tie/constantmonths/actualmultifeaturepaths fixedbeforedata, samefrozen sampleclock/cohortSHA/financialpool; no ridgefit replay or policyblend, no newquotes/2026. Need actualmultifeature path plusnative/raw effects before anyaccount.
+
+DONE B034 treeconditionalmean causalinput:native2100,raw2100,fit98,active2100;400rowprefix exact,zero wallets/forward.
+
+B035predeclared ONE normalhistorical fixedCART2x6 account after98actualmultifeaturemodels/2100native-raweffectdays and exactsamecohortCSV; distinctfromsavedlinearinputs/noeconomicsreplay.3newtestsPASS; actualcodereview done, formalUNBOUND due root copiedroute_modeltypo honestlypreserved/nohostswitch/retry; rootindependently checked source/clock andfixed DONE labeltext beforecalculation.19actualhelperfinals16bound3unbound. Fixed9/>=70/>178.054276,zero2026.
+
+STARTED B035 one normal historical treeconditionalmean candidate id1816424ea0c505677407afce; no own2026/newsource or parameter scan.
+
+DONE B035 fixedCART id1816424ea0c505677407afce multiple5.340707958392366 wins5; fixedhistoricalselectionrequired/noautomaticforward.
+
+B035REJECTED:fixedCART5.340708x5,zeroOLHC/own2026/no treevariants;37saved-fillaccountingPASS/orderclock/actualsourcehashPASS. Rootnextindependentreturn-component mechanism needs primarywhole-daybasis before anynew numericalwork.
+
+B036predeclared saved-only prequentialhistorical forecastscore audit afterbothrejections; fixedR2zero>0 andmeanmonthlyIC>0 atmostinputsupport.2metric testsPASS. No estimator/native/account replay, no2026; allsourceprediction/censor/index hashes fixedbefore scoring. Old identities/parameters remainrejected regardlessdiagnostic.
+
+DONE B036 saved-only forecastscoring,zero estimator/native/accountrefit or2026; diagnostics do not revive rejectedidentities.
+
+Source-driven reversal design accepted forzero-wallet diagnosis byactualmethodreview. PositiveIDproposal REJECTED beforeanylocalcomponentmath/account (not a negativewallet signflip). Newprior-calendar-month negativeID direction comes fromprimaryTable4 crossperiodreversal beforedata. Rootprospectively followsINPUT9/9/>=70 forNEWfamily, reportswealthvs178withoutmakingoptionalbest-wealthgatehard; no oldrejectedidentity revived. Physicalpositivevolume/coherentOHLC observation andwholeokUNKNOWN/FLAT bypass fixednow. C9 local37units/37accountingPASS/85tests(18new+67reused),noglobalgoalmet, stillACTIVE.
+
+B037predeclared ONE zero-wallet componentreversal diagnosis afterprimaryTable4 negativewhole-day mechanism verifiedroot+methodhelper,5testsPASS. PositiveIDquery rejectedbeforeANYlocalmath; no sign reversal ofa failedwallet. Wholeoriginalfinancepool/owncarry/strictquotes/monthclock fixed; no futurelabel/modeltraining/2026. Newfamilyhardhistorical9/70 fixedprospectively, report178comparisonnotextraGO barrier; alloldnegativeboundariespreserved. Positivequery actualfinal formalUNBOUND dueJSONroutekeyorder only (semanticpacket unchanged), no retry/modelswitch; newreversal finalCALL_BOUND.21actualfinals17bound4unbound.
+
+DONE B037 monthlycomponentreversal input:active1314,native1624,raw1656;400rowprefix/source/wholefinancepoolPASS,zero wallets/forward.
+
+B038predeclared ONE normalhistorical monthlycomponentreversal account after1314knownnonflatdays/1624native/1656rawchanged and400rowprefixPASS;5newtests, actualcode review bound/labeltextfixedbeforemath. Storedquotevalidityproxy notupstreamunfilled/PITcertification, limitationssaved. NEWfamilyfixedhard9/70, compare178notextraautomaticgate; no oldcase reclassification. No2026 beforeOLHC/localfreeze.22actualhelperfinals18bound4unbound.
+
+STARTED B038 one normal historical monthlycomponentreversal candidate ida4393f71a6f5603af5093eb1; no own2026/newsource or parameter scan.
+
+DONE B038 componentreversal ida4393f71a6f5603af5093eb1 multiple5.957943289542473 wins4; fixedhistoricalselectionrequired/noautomaticforward.
+
+B038REJECTED:componentreversal5.957943x4;38saved-fillaccountingPASS/orderclock/actualsourcehashPASS. ZeroOLHC/own2026/no componentvariants. Rootcontinues independent historical research, notCOMPLETE.
+
+After B038 rejection, independentprimary Taiwan monthlyYoY level-ranking question routed to originalmethodhelper; no new numericalauthority or2026. Timing/localadaptation must be fixedbeforedata.
+
+Checkpoint10 ACTIVE/notCOMPLETE:39researchunits=28accountbatches+11zero-walletdiagnoses;38wallets31history(25normal+6synthetic)+7forward;38saved-fillPASS/85affectedtests. Three newhistory candidates allrejected; zero new2026. One independentTaiwan revenuelevel primaryquestion dispatchedsamehelper; no numericprotocolauthority yet. 116.129secs total simulation only, notwalltime/tokens.
+
+B039predeclared ONE zero-wallet dailyasofrevenuelevel diagnosis afterprimaryTaiwanmethodreview CALL_BOUND and4testsPASS(RED/GREEN). SignedcurrentYoY, wholeok, unchangedage120/available_at<=signalclose/flat1e-12, originalfinance weighting andowncarry. No papermonthlyreplication/truePITclaim. 23actualhelperfinals19bound4unbound. Prior contexttextassemblyfailed beforefile/declaration/data; fixedliteralDONEsearch, no numericalretry.
+
+DONE B039 dailyrevenue input:active1591,native1708,raw1728;400rowprefix/ageclock/wholefinancepoolPASS,zero wallets/forward.
+
+B040predeclared ONE normalhistorical dailyrevenuelevel account after1591activedays/native1708/raw1728/ageclockexact/prefix400/sourcePASS. FournewtestsPASS and generic2financepool/owncarrytestsREUSED; root reviewedrunner/sourceguard beforemath, no fixedsecondapproval. Fixed9/70,178comparisononly,zero2026untilnecessaryOLHC/freeze. B039copiedforbiddenerrorlabelB037 is wordingonly/bytesfrozen, not calculationerror.
+
+STARTED B040 one normal historical dailyrevenuelevel candidate id967e38cf1e47cf1173ce7541; no own2026/newsource or parameter scan.
+
+DONE B040 dailyrevenuelevel id967e38cf1e47cf1173ce7541 multiple4.076007567567633 wins5; fixedhistoricalselectionrequired/noautomaticforward.
+
+B040REJECTED:dailyrevenuelevel4.076008x5,zeroOLHC/own2026/no revenuevariants.39saved-fillaccountingPASS/sourcehash/orderclockPASS. Need independent nonduplicate mechanism, notCOMPLETE.
+
+AfterB040rejection root asks originalmethodhelper one independentprimarygrounded nextprotocol or specificdata/methodgap; no genericGO/thirdhelper/numericalauthority. Fournewfamilies stopped, oldnegativeboundaries unchanged.
+
+C11 ACTIVE/notCOMPLETE:41units29accountbatches12diagnoses;39wallets32history(26normal+6synthetic)+7forward;all39accountingPASS,89affectedtests(22new+67reused),freshpackagePASS17unchanged/archived22scope. Fournewfamilies rejected, zero new2026; nextmethodhelper running. C8/C9 inherited descriptivecounters and copiedlabels clarified separately without originalevidence edits/replay.
+
+C12 exactmethodblocker after independentnext-method review completed:24actualfinals20CALL_BOUND4formalunbound,only2originalhelpers. No complete groundednewprotocol; GHauthorPDF obtained/rootreadback, but initialization/sixcohortcapital-exit/P3translation/nonvariant rationale unresolved. Fournewfamilies allREJECTED;41units39wallets39accountingPASS89tests/packagePASS. ScientificSTOPPED/originalwriterretained, BLOCKED/goalfalse/completionnull, not quota/ordinarynegative/CIstop; no allmethods exhausted or background/Slackclaim. Concretehandoff METHOD_BLOCKER_AFTER_NEW_SIGNALS.md; no genericGOrequired.

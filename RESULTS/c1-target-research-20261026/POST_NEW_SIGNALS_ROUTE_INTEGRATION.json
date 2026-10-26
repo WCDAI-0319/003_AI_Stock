@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "post-new-signals-route",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "c604d93a8d6bf1cbc16e015eabd31639439100b6a5afd2a81cf01a0d12f8860a",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_disposition": "Adopt precise no-current-protocol verdict after four separate newnegativefamilies; newauthorPDF obtainedroot/helper, so no access-only blocker. GHinitialization/sixcohortcapital/exit/controllertranslation andnonvariant basis stillmissing; no allstrategiesexhausted claim/newnumeric/GO barrier. Samewriter scientificSTOPPED/goalfalse."
+}

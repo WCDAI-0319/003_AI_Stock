@@ -1,0 +1,27 @@
+{
+  "task": "c1-target-research-20261026",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "max_new_native": 1,
+  "producer_sources": {
+    "CODE/monthly_component_20261026.py": "b1802e2afb743074c602e9a22ffab067d6f048f4ac1669f777679997648b6132",
+    "CODE/component_context_20261026.py": "78970579cde3dcd86e18cb88e6b5bdb8ec4ce551672667a55f92d209dbdcf1d3",
+    "CODE/forecast_targets_20261026.py": "e95c8d35e86bed55682d498e8de1bc1481065be35aaa4074ac47b855c0b52a24",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/monthly_forecast_20261026.py": "20440f9521edc33e0f6325cd6d1cc95ca1d6f0ab36af2663dfbb54d1575f9d12",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/repaired_baseline_20261021.py": "2a8219ea5b3b7ea3d488d39df94542f6613ede992be84c0308ad60b8847395b1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MONTHLY_COMPONENT_REVERSAL_DESIGN.md": "5f65677b66ab638cdb9ccce22d31420bd8ff5a81b90dfa7a534e5803701954a8"
+  },
+  "method_integration_sha256": "a0de2474af0595b44790a4c5696076753538d6ca991248c0fae7c7658f38515a",
+  "objective": "One fixednegative-prior-complete-calendar-month rawintraday component ranking: observation/missing-flat/currentpool/source/prefix/effect only, no account/performance/2026",
+  "resource_estimate": "2194x2040 monthlystat plusoriginalcaches, one newcandidate native/dependent and400rowprefix, CPUseconds-minutes; no newdata/modeltraining",
+  "tests": "5newcomponent testsPASS afterRED, prior80reused",
+  "historical_family_selection": "Prospective9strictwins/>=70 perINPUT, reportcomparison178withoutmandatoryextrawealthwin; olddeclarations/rejectionsunchanged",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

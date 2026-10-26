@@ -1,0 +1,9 @@
+{
+  "status": "PASS_SAVED_ORDER_LABEL_CLOCK",
+  "id": "d687021365e4035cfa1af1ce",
+  "orders": 14962,
+  "all_signal_dates_strictly_before_order_dates": true,
+  "last_matured_fit_not_after_signal": true,
+  "new_accounts": 0,
+  "numerical_replays": 0
+}

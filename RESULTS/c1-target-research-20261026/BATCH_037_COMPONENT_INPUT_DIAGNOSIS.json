@@ -1,0 +1,56 @@
+{
+  "status": "PASS_COMPONENT_INPUT_EFFECT_NOT_PERFORMANCE",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "producer_sources": {
+    "CODE/monthly_component_20261026.py": "b1802e2afb743074c602e9a22ffab067d6f048f4ac1669f777679997648b6132",
+    "CODE/component_context_20261026.py": "78970579cde3dcd86e18cb88e6b5bdb8ec4ce551672667a55f92d209dbdcf1d3",
+    "CODE/forecast_targets_20261026.py": "e95c8d35e86bed55682d498e8de1bc1481065be35aaa4074ac47b855c0b52a24",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/monthly_forecast_20261026.py": "20440f9521edc33e0f6325cd6d1cc95ca1d6f0ab36af2663dfbb54d1575f9d12",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/repaired_baseline_20261021.py": "2a8219ea5b3b7ea3d488d39df94542f6613ede992be84c0308ad60b8847395b1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MONTHLY_COMPONENT_REVERSAL_DESIGN.md": "5f65677b66ab638cdb9ccce22d31420bd8ff5a81b90dfa7a534e5803701954a8"
+  },
+  "declaration_sha256": "ce4a3ce6f728471bd23b2e115b3c294df892d3dc9507d4d6a563550013c6a69d",
+  "context_sha256": "27e7332bb73fbb7b3a31d93f071893db6793a0981943f59076e07538c212ba37",
+  "files": {
+    "DATA/local/c1-target-research-20261026/contexts/historical_monthly_component.npz": "27e7332bb73fbb7b3a31d93f071893db6793a0981943f59076e07538c212ba37",
+    "DATA/local/c1-target-research-20261026/diagnosis/historical_monthly_component.npz": "71170fc45d78e722c3cadf49f3f04d82069ffc40304420abfb03ffa729d378ef",
+    "RESULTS/c1-target-research-20261026/COMPONENT_FORMATION_AUDIT.json": "c1e7b8450935c356c2ffbf02745ea8f50df886949ea0b964ea13e6e4910513b4",
+    "RESULTS/c1-target-research-20261026/COMPONENT_INPUT_DAILY.csv": "c1200d0d8ad93bc41526f820387aeb476fce1747f25219a0c5ff13d886ac8507"
+  },
+  "active_score_days": 1314,
+  "reason_days": {
+    "USED": 1314,
+    "UNKNOWN": 820,
+    "FLAT": 0,
+    "EMPTY": 60
+  },
+  "same_formation_activation_switches": 84,
+  "positive_open_close_volume_quotes": 3770512,
+  "coherent_observed_quotes": 3770512,
+  "positive_but_incoherent_quotes": 0,
+  "native_changed_days": 1624,
+  "raw_changed_days": 1656,
+  "signal_dependency_prefix_exact_rows": 400,
+  "stock_classifications_unchanged": true,
+  "new_accounts": 0,
+  "new_forward": 0,
+  "new_native_generation": 1,
+  "old_target_generation": 0,
+  "long_cache_rebuilt": false,
+  "new_quotes": 0,
+  "source_correction_replay": 0,
+  "limits": "Source-driven crossperiod reversal, notconditionalUSregression replication. DailyTWopenproxy/strictwholemonth/wholepoolUNKNOWN-flatbypass/localC1constraints are adaptations; originalfinancialPITproxy/index/sourcevintage limits retained. Direction fixedbeforeanylocalcomponentcalculation. No return/profitability result yet."
+}

@@ -1586,6 +1586,182 @@
         "max_drawdown": -0.5225330876489974,
         "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
       }
+    },
+    {
+      "id": "d687021365e4035cfa1af1ce",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "monthly_forecast_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "status": "PASS",
+      "files": {
+        "annual_returns.json": "1860ced213016dfcd6659e19a4ab2529d5b77fcaef2229a654e79d8146a9457a",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "8bbfbc6265485d90f5b53d5ba6c9ac346142cd4386660c2dda4ae69bd3bab516",
+        "daily_account.csv": "118480097df8155e5f400248a0c7b58e410908a69a355ac9938509a5218333b2",
+        "drawdown_episodes.json": "d406b33d934b42ab0644a0f538065e49e54b5ccfd7c09839878160437335c9bf",
+        "EXECUTION.json": "03254d4b55215cdb4315d98c2d235692fc243e72ce01d23e55e65ffc09ef950c",
+        "fills.csv.gz": "9875f088d30c0a06d36ce08c899c173e6b83ffdaa0709ed1ab81f8a35dff1f47",
+        "holdings.csv.gz": "7f23c230abe27bd66ce8f8f6d08aaedf34924e9e75356724f64129d36344f094",
+        "metrics.json": "e91ec0e694046d408c2871938da76792140b5e65e2765e6e7fb723b950e2c0ed",
+        "orders.csv.gz": "5ee18204be197aebf4ea3fd9a1b052b7449d8261a0325efb76dc2bf75643ae2a",
+        "pending_obligations.json": "682277cae4f4c17ebe7e4e704c00cc757ff1798a154873d520644fb3cbeb415b",
+        "risk_daily.csv": "b06a5e7e9834efaa6b3e6468683074ff600a0e69e11ea94713510f85eb185aa1",
+        "settlements.csv": "b1f396503aa620e71fddb5ee0939732bdb4f0e132c077882dee01c14a300f6a2",
+        "state.npz": "52fde4fa014d95226caa778f610301d789c2d6bfd833ef16e34a55a0945c514b",
+        "stock_attribution.csv": "f8cd30abb40e1302a9340a9e7f46bac72ca3f07208c047f4d5ccbc4d668d80d4",
+        "stock_weight_distribution.csv": "02cadf51f338c312237c4a18309c05be001c6a388f8d8a23824f9f2333cddfbc"
+      },
+      "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "result": {
+        "name": "d687021365e4035cfa1af1ce",
+        "days": 2194,
+        "orders": 14962,
+        "fills": 7480,
+        "holdings": 89409,
+        "max_daily_orders": 15,
+        "asset_multiple": 5.788403134123008,
+        "max_drawdown": -0.6785051945448455,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "1816424ea0c505677407afce",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "tree_forecast_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "status": "PASS",
+      "files": {
+        "annual_returns.json": "4f33c5ae2a4391a2b5a294ce4da95e4b145fe93164e5a62a23c099f89faa0b89",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "291951956c65be1fba12a6b872149770ea5a22c27663d5b33567f470206442e5",
+        "daily_account.csv": "ed67601e68c6e11e7d449d99bbda053bcf34d0c9f9352b8c750f7a54ae528415",
+        "drawdown_episodes.json": "9617aa068c7da34e4b16c888ad3df10bf9d2f0d4020a0fd802aa71fa448699da",
+        "EXECUTION.json": "65ebff33be7aee4f6f9842aadec340d96519db24b5bf83aa99f2494b02488519",
+        "fills.csv.gz": "44c6135be18f5234dbef038e86c6f9e50a10d73a1043791011c87c2393bae184",
+        "holdings.csv.gz": "df7d7d7fec0d5540101f8919c1df39afa1293355b85b119608472c3df9d3ce49",
+        "metrics.json": "ff82b28e7930b66e7ba64c376fa864b55cf9bbc2e261cec1bcbb99c0fbbec7e8",
+        "orders.csv.gz": "a368722f3f56cb27d365f0a4c767c1b2e8fae616dba4afeeb27c402ccd200050",
+        "pending_obligations.json": "f744f9fb9ad7d7c162ea64d4a695dfe54b8b789dc230245d886c8b443186fc27",
+        "risk_daily.csv": "7fcd4410dd602b740ced586346128926ff43393927c89e136c172d73126e3ed4",
+        "settlements.csv": "0925c0d0a19a01766dc7585fbc5685c0474a4e32f6804eb2a6cddaaf701c2dcc",
+        "state.npz": "f7e5dbcc7f5f5240df8309e40b94bf56fe622777a731fa103dc21fad1a77e6c1",
+        "stock_attribution.csv": "355df849cdeb8488d2661a6b1f90083c9bf42b018a47d42cba23d44906d85633",
+        "stock_weight_distribution.csv": "39936e60e63823d27e06233413ef34536bac6342c4e7203c706206d252277530"
+      },
+      "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "result": {
+        "name": "1816424ea0c505677407afce",
+        "days": 2194,
+        "orders": 10225,
+        "fills": 6164,
+        "holdings": 78971,
+        "max_daily_orders": 15,
+        "asset_multiple": 5.340707958392366,
+        "max_drawdown": -0.5926184675490189,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "a4393f71a6f5603af5093eb1",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "monthly_component_reversal_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "status": "PASS",
+      "files": {
+        "annual_returns.json": "f8249390b612d33052699ffca33a05505e990e944c09c13b9651e9367704a8d2",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "14368cb66ea37003040696fa8c6406083b46deb695193b68eba7f5b4b0048284",
+        "daily_account.csv": "8aa8e5547d6084c8278d12b2bd1c395e8879b1a273ccbe9facafd4ee026fc3f5",
+        "drawdown_episodes.json": "598220769efb2730f8db81e4cb077cf38cc3da1aa120636db20568734cc622c4",
+        "EXECUTION.json": "daf55bb66c3c6da6d4368ade6de3c48c54679609c64fd78bda97197fd0112874",
+        "fills.csv.gz": "bb49ffb2181f68d44d4f0b948ee199da28fc860ed265c3586caf4c0487d39dc3",
+        "holdings.csv.gz": "56a5da94dedaa8b8b3609c261cdcbb89ab5c3338604e54d388306cc136216bc5",
+        "metrics.json": "9168f63bb6cdad3946aa4b4576ba57194964b72902e03a22a6c7e100428df707",
+        "orders.csv.gz": "2a77921d90b29085f1c00f35915ce062c6420d7ac2af288644538035d4ae1a10",
+        "pending_obligations.json": "e65448754e79cd35db5f1fd7b209ab42200b2ce83f4d82c52638801740dafd22",
+        "risk_daily.csv": "c1c647c4db60253d534660b18920652b161f86304d541560908a35d11f44cfce",
+        "settlements.csv": "fc7682c8ee7ce6de781c4b39edf585be6d861eeb11532af44a82fc8f5ac3d76e",
+        "state.npz": "5548c78b089b099575d694378f2da4ae02463dc759e910857d9c226209d62eb1",
+        "stock_attribution.csv": "63c723ad9c6b21da0ad722452b4b3627ff20551b7e1980a735ef842a7205ecbf",
+        "stock_weight_distribution.csv": "e47ce7778037ac70f7703599afdb5dc8ce11cba15f436c12aa93d0e6bdfc72ea"
+      },
+      "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "result": {
+        "name": "a4393f71a6f5603af5093eb1",
+        "days": 2194,
+        "orders": 11645,
+        "fills": 7639,
+        "holdings": 88894,
+        "max_daily_orders": 15,
+        "asset_multiple": 5.957943289542473,
+        "max_drawdown": -0.5538864951148001,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
+    },
+    {
+      "id": "967e38cf1e47cf1173ce7541",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "daily_revenue_level_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "status": "PASS",
+      "files": {
+        "annual_returns.json": "7ee25287b6620cfb890ac54b9a4b4ed48ef60d23ebbaebcd35eb43125e613198",
+        "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+        "COMPLETE.json": "1d26ca5f1ffc51f3e56c741e8c506b1d28f00e353a199d1787132ddb35e0d0be",
+        "daily_account.csv": "c9a39a38c92103893d769f28f042372349c81157eefa1133d764e8b1c8f8ace2",
+        "drawdown_episodes.json": "e16b640d8f37bb9b497824dd342bf24387ccd8e7c458dc732433a94435bb7521",
+        "EXECUTION.json": "4111736ff177ac4c1966d1b4da19bb55d3b7c3515d2f06b271fd60040f8ae1b2",
+        "fills.csv.gz": "c2282c7ce680fbedf9bf2e6f0834578c4aea9025753d596c1fcb14101982161d",
+        "holdings.csv.gz": "7de42f8d4c8e33f70851735ff85bcd41ca771eefecb0610b74bb2d1b09b16018",
+        "metrics.json": "9fe82dbe1f167bc5598f3274b2235090cc4c487c3ba17bcec080ae16ce7d1adf",
+        "orders.csv.gz": "9426debdfb9331e1e96a2bdafaad991ef7843badc95a94dbfb87ee1954c4a802",
+        "pending_obligations.json": "068eb3ae82c3da3c9fe0719cd0c408b352d77388ae1fe1f7c96cfbfdd824e2fa",
+        "risk_daily.csv": "26a4310283c30d8ed340f62e2193f6991c2a6fcc28e23cfa32089168b213ee7f",
+        "settlements.csv": "2cc39412ec28617c9bee54d03798f4189adabfa5e5976cd165a8114999aa180a",
+        "state.npz": "806d14ff4c264c310479ad9e280ad5f78f1c53c76fd0a357cd185cf48cb3c520",
+        "stock_attribution.csv": "e850511660b3a7b63ec1a3aecf35e32cfec61c8c26ad726d45995d5fb638a8f9",
+        "stock_weight_distribution.csv": "6b899c950e5c1ddeefc29930f7fc51ea5365ad479146e856be61607eae442f19"
+      },
+      "validator_sha256": "28b189ab2e29935e77c300afe4fea4f66feb389cf732022771096e3e41f2b08d",
+      "result": {
+        "name": "967e38cf1e47cf1173ce7541",
+        "days": 2194,
+        "orders": 9464,
+        "fills": 5677,
+        "holdings": 65652,
+        "max_daily_orders": 15,
+        "asset_multiple": 4.076007567567633,
+        "max_drawdown": -0.6798325299806036,
+        "accounting_causal_fills_due_dates_caps_and_attribution_passed": true
+      }
     }
   ],
   "status": "PASS"

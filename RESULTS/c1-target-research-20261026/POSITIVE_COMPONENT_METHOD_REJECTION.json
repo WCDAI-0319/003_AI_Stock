@@ -1,0 +1,22 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "whole-day-return-component-method",
+  "native_admitted": false,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": false,
+  "completion_event_sha256": null,
+  "evidence_mode": "LEGACY_UNBOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "current_reason": "UNBOUND_MESSAGE_ROUTE_KEY_ORDER_DIFFERENCE",
+  "actual_semantic_packet_equal": true,
+  "actual_final_received": true,
+  "actual_native_work_started": true,
+  "no_retry_or_model_switch": true,
+  "root_disposition": "Reject positiveintraday-winner whole-day proposal before ANYlocalcomponentmath/identity/wallet. PrimarynegativeTable4 contraryevidence confirmedbyroot. No same-window sign/numericsearch."
+}

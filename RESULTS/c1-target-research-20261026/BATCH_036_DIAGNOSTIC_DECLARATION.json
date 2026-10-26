@@ -1,0 +1,29 @@
+{
+  "task": "c1-target-research-20261026",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "old_model_refits": 0,
+  "old_native_generation": 0,
+  "producer_sources": {
+    "CODE/saved_forecast_score_20261026.py": "ada1a657bb4f1c2df245f7165b7fe0638d54e912b6dbec14c1c0465dc12fb454",
+    "tools/saved_forecast_score_20261026.py": "52976aeb8409dd061b8d4e82754cf7f464d304f763f1208b8a14eb3b10672ca3",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981"
+  },
+  "saved_input_files": {
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+    "DATA/local/c1-target-research-20261026/diagnosis/historical_monthly_forecast.npz": "022728b07dc17a4896d60b479d2d9a2e8ae26522af57fa0ff6d90d7ce56ef6f6",
+    "DATA/local/c1-target-research-20261026/diagnosis/historical_tree_forecast.npz": "5bd16f4fc4e1b913811c9f614cbb64c3bf5eb68bc0f336abd63027311b4dd396",
+    "DATA/local/c1-target-research-20261026/diagnosis/forecast_censored_labels.json": "e0f7c21e702ac992f7b85df5ac8d8e360d8576b851963f7fefe8a1d3f3109584",
+    "DATA/local/c1-target-research-20261026/diagnosis/tree_censored_labels.json": "e0f7c21e702ac992f7b85df5ac8d8e360d8576b851963f7fefe8a1d3f3109584",
+    "RESULTS/c1-target-research-20261026/MONTHLY_FORECAST_FITS.json": "e510d72e7bbaae97b7c1dac8019d018465f6002c08015460274482347b20503a",
+    "RESULTS/c1-target-research-20261026/TREE_FORECAST_FITS.json": "f39e6c805f641c8694286563456a50ec1b36844c4198dbeb60efc49a77cbe883"
+  },
+  "objective": "Only score existingformation-date savedpredictions against already-matured nextmonth originalindex-relative labels; no training/strategy/2026score",
+  "fixed_diagnostic_rule": "Inputsupport only if pooledR2vszero>0 AND equalmonth meanSpearmanIC>0; constantforecastICUNKNOWN, zero-labelR2UNKNOWN, minimum3namespermonthlyIC. This isnot significance/independence/calibration certificate or permissionto revive rejectedwallets.",
+  "resource_estimate": "Two savedpredictionarrays andaround22kstockmonthlabels; CPUseconds, noportfolio/model refits/newdata",
+  "tests": "2metricclosedform/constant/zerobaseline testsPASS afterRED; prior78reused",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

@@ -1,0 +1,27 @@
+{
+  "task": "c1-target-research-20261026",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "max_new_native": 1,
+  "producer_sources": {
+    "CODE/monthly_forecast_20261026.py": "20440f9521edc33e0f6325cd6d1cc95ca1d6f0ab36af2663dfbb54d1575f9d12",
+    "CODE/forecast_targets_20261026.py": "e95c8d35e86bed55682d498e8de1bc1481065be35aaa4074ac47b855c0b52a24",
+    "CODE/forecast_context_20261026.py": "5e97c211c6a29357662e07ab9e9a9e00c7aeb810a64ae35ae2183d4055c16299",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/repaired_baseline_20261021.py": "2a8219ea5b3b7ea3d488d39df94542f6613ede992be84c0308ad60b8847395b1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MONTHLY_SHRINK_FORECAST_DESIGN.md": "a944737dd4decf3fb641483869981558337a06a6bcbcecee35dd06bd99ecb48c"
+  },
+  "method_integration_sha256": "4517d43dba56e9a9a49bb54d17adaa1d37ead94a7deb042bb7a57307c38a4dc8",
+  "training_source_cutoff": "2025-12-31",
+  "forward_refit": false,
+  "objective": "One new conditionalmean native anddependentdrift/confirmed/net, causal labels and wholefinancepopulation; no account/performance/2026scoring",
+  "resource_estimate": "2194x2040x5 ranktensor around180MB plusoriginal caches; pooled5parameterfits107months; localseconds-minutes, no externalAPI/CPUparallel/newprices",
+  "tests": "8newPASS afterRED; previous67reused unchanged",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

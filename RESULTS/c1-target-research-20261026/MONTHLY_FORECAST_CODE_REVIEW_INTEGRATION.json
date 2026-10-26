@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "monthly-forecast-causal-code-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "f634cfacd928cfa8277aef6e7e9412e89a48a5067dcd7401ac8c14298017a75c",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_disposition": "No codefindings; original t-1 runner reused withnewtargets.8testsPASS andB032 actualbindings/prefix match. Any future2026 driver must LOAD last2025fit, never call trainer on2026; not yetimplemented/approved. No performanceinference."
+}

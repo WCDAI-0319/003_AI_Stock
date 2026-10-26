@@ -1,0 +1,27 @@
+{
+  "status": "FIXED_INPUTS_HAVE_NO_PRE2017_ROWS",
+  "checks": [
+    {
+      "role": "fixed_repaired_panel",
+      "sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "date_first": "2017-01-03",
+      "date_last": "2025-12-31",
+      "rows": 2194,
+      "codes": 2040,
+      "pre2017_rows": 0
+    },
+    {
+      "role": "original_panel",
+      "sha256": "fd13ecfe169ed981d644279511af6ceeaeb6e7c88f2046b505579553f9d903a1",
+      "date_first": "2017-01-03",
+      "date_last": "2025-12-31",
+      "rows": 2194,
+      "codes": 2040,
+      "pre2017_rows": 0
+    }
+  ],
+  "inventory": "Ignored DATA/local/prehistory_source_inventory_01a1786c.json, 13671matchingfilepaths inresearch_output/101inTWdata, filenamefilters only",
+  "limits": "Boundedmetadata audit oftwo manifest-selected panels, not proof no other older source exists. No newdata/pricearrayanalysis/2026data read or accountreplay. Do not repeat full-directory inventory without a specific newsourcepointer.",
+  "new_accounts": 0,
+  "new_forward": 0
+}

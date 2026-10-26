@@ -1,0 +1,38 @@
+{
+  "task": "c1-target-research-20261026",
+  "batch": 35,
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "version": "tree_forecast_net_shadow_first_quality_strong_recycle",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 0,
+  "path": "OHLC",
+  "initial_capital": 1000000,
+  "cost_bps": 35,
+  "context_sources": {
+    "CODE/tree_forecast_20261026.py": "34d3d971fd8a74e14e68fbfa704ff959b32bb3eae9199609a50efdd5e675bbdd",
+    "CODE/tree_context_20261026.py": "d7ca65056c6fe6b0c644e8c5148a519396940f52d30442e07bd00b21c35e95f0",
+    "CODE/monthly_forecast_20261026.py": "20440f9521edc33e0f6325cd6d1cc95ca1d6f0ab36af2663dfbb54d1575f9d12",
+    "CODE/forecast_targets_20261026.py": "e95c8d35e86bed55682d498e8de1bc1481065be35aaa4074ac47b855c0b52a24",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/repaired_baseline_20261021.py": "2a8219ea5b3b7ea3d488d39df94542f6613ede992be84c0308ad60b8847395b1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/NONLINEAR_CONDITIONAL_MEAN_PROPOSAL.md": "a4a53085a60da71c8a44b054a374bb80d9c87c54c18815b5dc534f201ed5a86e",
+    "RESULTS/c1-target-research-20261026/MONTHLY_SHRINK_FORECAST_DESIGN.md": "a944737dd4decf3fb641483869981558337a06a6bcbcecee35dd06bd99ecb48c"
+  },
+  "input_diagnosis_sha256": "acf2e1f83aa1778a065489ca5c323cfc4b43834a945d7c7fd9ebad25f1b1c231",
+  "design_sha256": "a4a53085a60da71c8a44b054a374bb80d9c87c54c18815b5dc534f201ed5a86e",
+  "runner_sha256": "b85155a452ea263d144a27dd4391479ae49693b871d182f95ba69e462f3b150d",
+  "review_integration_sha256": "d4c4af81bd6b1fbb8a4e2b544730601ba9cdde92b8eeb11ebcb02e7c217d88b6",
+  "historical_selection": {
+    "strict_wins": 9,
+    "min_asset_multiple": 70,
+    "strict_better_asset_multiple": 178.05427629532156
+  },
+  "stop": "Ifrejected no CARTdepth/minleaf/feature/label/window/tie/threshold variants or own2026. Ifselected needOLHC/accounting/source freeze first; any2026 last2025model inference only.",
+  "resource_estimate": "One2194row continuouswallet, seconds-minutes CPUlocal, no accountreplay/newdata",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

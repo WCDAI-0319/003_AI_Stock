@@ -1,4 +1,35 @@
-# C1長期達標研究 — checkpoint 7，方法／輸入協定阻塞／未完成
+# C1長期達標研究 — checkpoint 12，續研中／未完成
+
+Current sameTASK/rootwriter is BLOCKED/scientificSTOPPED, goal_met=false/completion_sha=null. LatestDO completed four newindependent historical candidates and five zero-wallet diagnoses; allfourcandidatesREJECTED/no new2026. Independentnext-method review is complete: no currently grounded fullprotocol; originalauthorPDF is accessible, but initialization/sixcohortcapital/exit/controllertranslation/nonvariant basis remains unresolved. This is a methodgap, not round/quota/CI stop or proof everypossiblemethod failed. Concrete [handoff](METHOD_BLOCKER_AFTER_NEW_SIGNALS.md) / [C12](LOCAL_CHECKPOINT_012.json). EarlierC7stop andC11ACTIVE are historical.
+
+同一已選策略仍為 OHLC **178.054276 倍、9/9**；必要 OLHC **175.001828 倍、9/9**。它自己的原來源 2026 至 10/12 **+63.034535%**，低於同成本 0050 **+76.291563%**，差 **13.257028 個百分點**。舊 160 倍策略的來源更正版 +71.602002% 屬另一身份，不能混配，來源例外已用 1/1。
+
+## 本次新增研究 B032–B040
+
+| 固定候選 | 歷史倍數 | 嚴格年度勝數 | 採否與完整帳戶 |
+|---|---:|---:|---|
+| 月度 pooled ridge，固定五特徵與 λ=1 | 5.788403 | 5/9 | [B033 淘汰](BATCH_033_SELECTION.json)／[帳戶](ledgers/d687021365e4035cfa1af1ce/receipt.json) |
+| 固定深度 2、minleaf 6 的非線性 CART | 5.340708 | 5/9 | [B035 淘汰](BATCH_035_SELECTION.json)／[帳戶](ledgers/1816424ea0c505677407afce/receipt.json) |
+| 前一完整曆月日內報酬反轉 | 5.957943 | 4/9 | [B038 淘汰](BATCH_038_SELECTION.json)／[帳戶](ledgers/a4393f71a6f5603af5093eb1/receipt.json) |
+| 每日既有 as-of YoY 水準排序＋原財務加權 | 4.076008 | 5/9 | [B040 淘汰](BATCH_040_SELECTION.json)／[帳戶](ledgers/967e38cf1e47cf1173ce7541/receipt.json) |
+
+每個候選先固定設計、來源、財務母體、回退、時鐘、前綴及帳戶數，再處理輸入／計算帳戶；四者均不做 OLHC 或 2026，也不按失敗結果改符號、窗口、特徵、門檻或缺值規則。線性／樹模型使用共同已成熟標籤與相同訓練群體；22299 訓練列、16 缺值標籤不填零。固定樹曾有 98 個實際多特徵路徑模型，非線性機制確有作用，仍不獲利。
+
+B036 僅用已保存預測與標籤核對，沒有重新訓練或重跑帳戶：線性相對零預測的 R²=0.000011263、月均 rank IC=0.008149，按事前點估條件為正；97 次逐月排除中有 51 次 R² 改號，不能把微弱正號稱為顯著或可支付交易成本。樹的兩項數值均負。此診斷不復活已淘汰身份，詳[保存預測診斷](BATCH_036_SAVED_FORECAST_SCORE.json)及[逐月敏感度](SAVED_FORECAST_SCORE_MONTH_SENSITIVITY.json)。
+
+日內反轉的正向初始構想先被原文否決，當時尚無任何台灣數值；後來負向一月方向是依 LPS 2019 Table 4 先宣告的另一假說，非虧損帳戶翻號。輸入 1314 天作用、820 UNKNOWN、60 EMPTY，前 400 列一致。每日營收水準是保留布林分類壓縮掉的數值資訊；1591 天作用、543 UNKNOWN、60 EMPTY，發布代理日期與 age 逐列一致，前 400 列一致。兩者都是有明確限制的本地假說，並非原論文複製、台灣因果認證或真 PIT 證明。
+
+新日內／營收家族在計算前，按原 INPUT 固定歷史硬門檻 **9/9、至少 70 倍**，178 倍只作比較。更早家族事前額外要求勝 178 倍的淘汰仍有效，不因此復活舊 144 倍案例或追加其 2026。
+
+## 本次證據、成本與接續
+
+累計 **41 研究單元＝29 帳戶批次＋12 零帳戶診斷**；**39 保存帳戶**＝32 歷史（26 一般＋6 合成故障）＋7 已曝光 2026。39 份保存成交核帳 PASS；局部測試證據 89 項＝原 67 項復用＋本次 22 項 PASS。最新 package PASS 的範圍是 726 來源、17 未變原計算、4 profiles、22 封存帳戶、2 基準、6 敏感度，originals_checked=False；與本 TASK 39 份核帳分列。零完成帳戶策略重播、零新市場／財務下載、零本次新增 2026。模擬函式累計約 118.832 秒，只是數值執行時間，不是總牆鐘或模型用量；tokens／費用／observed model 與 effort 仍 UNKNOWN。
+
+只用原兩個 helper 身份，24 個實際完成方法／程式回合中 20 CALL_BOUND、4 formal-unbound 原樣保留；下一方法回合已完成並整合，沒有待回覆工作。原四個 unbound 事件沒有重送或補造認證。新候選 producer 記實際來源雜湊，恢復必須比對完整 fingerprint；MAX 舊來源註記的獨立更正仍只適用原 MAX。C8/C9 繼承的舊成本／計數欄位與兩項純標籤錯字另存[文書更正](CHECKPOINT_WORDING_CORRECTIONS.json)，不改原科學來源或數值。
+
+來源 first-vintage／實際公告 PIT、公司行動及估值／成交／交割仍是研究代理。CI 依固定 INPUT 禁止，NOT_RUN 非 PASS；Champion／LIVE 不變，已見 2026 不稱新 OOS。本處未代發 Slack，送達／Root 收件 UNKNOWN。最新可續位置見[checkpoint 12](LOCAL_CHECKPOINT_012.json)及[具體方法交接](METHOD_BLOCKER_AFTER_NEW_SIGNALS.md)。
+
+## Checkpoint 7 保存歷史，非目前狀態
 
 **尚未達標，BLOCKED（需新的完整方法／輸入協定）。** 最新按歷史選定的同一凍結策略net_shadow_first_quality_strong_recycle：OHLC178.054276倍／9勝、必要OLHC175.001828倍／9勝，兩路徑均勝匹配父項；自己的唯一原資料2026+63.034535%，低0050+76.291563%，差13.257028pp。舊160.326574倍策略的source更正+71.602002%保留舊身份，不能混配；source例外1/1已用。
 

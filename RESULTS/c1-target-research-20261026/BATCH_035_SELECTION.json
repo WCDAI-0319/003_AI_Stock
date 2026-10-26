@@ -1,0 +1,12 @@
+{
+  "status": "REJECTED",
+  "id": "1816424ea0c505677407afce",
+  "wins": 5,
+  "multiple": 5.340707958392366,
+  "parent_multiple": 178.05427629532156,
+  "reason": "5.340708x5 failsfixed9/>=70/>178screen; no tree depth/minleaf/feature/label/window/tie/threshold variants or own2026",
+  "new_forward_accounts": 0,
+  "accounting": "PASS",
+  "actual_sources_match": true,
+  "limits": "One local fixedsingleCART failure, notgeneral rejection ofnonlinearassetforecasting/paperensemble."
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "d687021365e4035cfa1af1ce",
+      "receipt_files_sources_payload": "PASS",
+      "accounting": "PASS",
+      "wins": 5,
+      "multiple": 5.788403134123008
+    },
+    {
+      "id": "1816424ea0c505677407afce",
+      "receipt_files_sources_payload": "PASS",
+      "accounting": "PASS",
+      "wins": 5,
+      "multiple": 5.340707958392366
+    },
+    {
+      "id": "a4393f71a6f5603af5093eb1",
+      "receipt_files_sources_payload": "PASS",
+      "accounting": "PASS",
+      "wins": 4,
+      "multiple": 5.957943289542473
+    },
+    {
+      "id": "967e38cf1e47cf1173ce7541",
+      "receipt_files_sources_payload": "PASS",
+      "accounting": "PASS",
+      "wins": 5,
+      "multiple": 4.076007567567633
+    }
+  ],
+  "scientific_replay": 0,
+  "simulator_called": false,
+  "new_2026": 0,
+  "all_accounts": 39,
+  "accounting_passes": 39,
+  "affected_test_evidence": 89,
+  "package": "PASS726copied/17unchanged/4profiles/22archivewallets/2benchmarks/6sensitivities; originals_checkedFalse",
+  "input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "latest": "LOCAL_CHECKPOINT_012.json"
+}

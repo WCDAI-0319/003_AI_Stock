@@ -1,0 +1,17 @@
+{
+  "status": "DISTINCT_SAVED_INPUTS",
+  "linear_context_sha256": "e8752db653a51f8eb87b2e5bf4baafeed0f25c93f68a83d2037c908d93bafcc7",
+  "tree_context_sha256": "8b2140785633ac88745fb5f65540dc562434b8defc223bd89af9c76a0d8a8610",
+  "changed_days": {
+    "native": 2100,
+    "targets": 2100,
+    "shadow": 2099,
+    "shadow_r20": 2119,
+    "shadow_r60": 2159,
+    "core_ma20": 2118
+  },
+  "old_candidate_replay": 0,
+  "new_accounts": 0,
+  "new_forward": 0,
+  "training_cohort_csv_exact": true
+}

@@ -1,0 +1,71 @@
+{
+  "status": "PASS_CAUSAL_INPUT_EFFECT_NOT_PERFORMANCE",
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "input_identities": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "producer_sources": {
+    "CODE/monthly_forecast_20261026.py": "20440f9521edc33e0f6325cd6d1cc95ca1d6f0ab36af2663dfbb54d1575f9d12",
+    "CODE/forecast_targets_20261026.py": "e95c8d35e86bed55682d498e8de1bc1481065be35aaa4074ac47b855c0b52a24",
+    "CODE/forecast_context_20261026.py": "5e97c211c6a29357662e07ab9e9a9e00c7aeb810a64ae35ae2183d4055c16299",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/repaired_baseline_20261021.py": "2a8219ea5b3b7ea3d488d39df94542f6613ede992be84c0308ad60b8847395b1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MONTHLY_SHRINK_FORECAST_DESIGN.md": "a944737dd4decf3fb641483869981558337a06a6bcbcecee35dd06bd99ecb48c"
+  },
+  "declaration_sha256": "c68ac7f5445cd55b97709e0ae38f47893d20d3c3c0cb55400c5908b08d1a4180",
+  "context_sha256": "e8752db653a51f8eb87b2e5bf4baafeed0f25c93f68a83d2037c908d93bafcc7",
+  "files": {
+    "DATA/local/c1-target-research-20261026/contexts/historical_monthly_forecast.npz": "e8752db653a51f8eb87b2e5bf4baafeed0f25c93f68a83d2037c908d93bafcc7",
+    "DATA/local/c1-target-research-20261026/diagnosis/historical_monthly_forecast.npz": "022728b07dc17a4896d60b479d2d9a2e8ae26522af57fa0ff6d90d7ce56ef6f6",
+    "RESULTS/c1-target-research-20261026/MONTHLY_FORECAST_SAMPLE_AUDIT.csv": "22f481adfb5f56f68dfb2ac3d9d15134186875f0202679236989d98e8a51b3e9",
+    "RESULTS/c1-target-research-20261026/MONTHLY_FORECAST_FITS.json": "e510d72e7bbaae97b7c1dac8019d018465f6002c08015460274482347b20503a",
+    "DATA/local/c1-target-research-20261026/diagnosis/forecast_censored_labels.json": "e0f7c21e702ac992f7b85df5ac8d8e360d8576b851963f7fefe8a1d3f3109584"
+  },
+  "active_prediction_days": 2100,
+  "nondegenerate_prediction_days": 2100,
+  "native_changed_days": 2100,
+  "raw_changed_days": 2100,
+  "model_fit_events": 98,
+  "first_model_date": "2017-05-31",
+  "last_label_date": "2025-12-31",
+  "training_rows": 22299,
+  "censored_label_rows": 16,
+  "formed_pool_rows": 22315,
+  "matured_formation_months": 100,
+  "usable_formation_months": 98,
+  "last_frozen_fit": {
+    "asof_signal_date": "2025-12-31",
+    "last_label_date": "2025-12-31",
+    "n_rows": 22299,
+    "matured_months": 100,
+    "usable_months": 98,
+    "available": true,
+    "beta": [
+      0.00010795727437711907,
+      0.00030003139149452796,
+      0.00036785472852571743,
+      -0.0007717285813892798,
+      -0.0002464868976302376
+    ],
+    "intercept": -0.009625268599099217
+  },
+  "signal_dependency_prefix_exact_rows": 400,
+  "stock_classifications_unchanged": true,
+  "new_accounts": 0,
+  "new_forward": 0,
+  "new_native_generation": 1,
+  "old_target_generation": 0,
+  "long_cache_rebuilt": false,
+  "new_quotes": 0,
+  "source_correction_replay": 0,
+  "limits": "Five-feature/fixedlambda1/sixrow gate/monthlytraining-dailyscore are local adaptations, notpaperreplication. Censoredlabels and originalindex/financialPITproxy limits retained. Trainingdata fixed2017-2025 only; any2026 uses lastfrozenfit, no2026label learning. Newranking is not alpha or goal evidence."
+}

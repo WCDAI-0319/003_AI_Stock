@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "id": "a4393f71a6f5603af5093eb1",
+  "orders": 11645,
+  "signal_strictly_before_order": true,
+  "formation_month_not_future": true,
+  "prefix_rows": 400,
+  "stored_producer_hashes_match": true,
+  "source_certification": "RESEARCH_PROXY_LIMITS_RETAINED"
+}

@@ -1,0 +1,1397 @@
+{
+  "status": "SAVED_PREQUENTIAL_HISTORY_SCORE_NOT_STRATEGY",
+  "declaration_sha256": "5f08b77fb6e26ca5dcc9ac80647d5a891eb5c56a6614763d5c001cdd1ac64560",
+  "models": {
+    "linear": {
+      "rows": 22108,
+      "months": 97,
+      "months_with_ic": 97,
+      "r2_zero": 1.1263117448367943e-05,
+      "mean_monthly_ic": 0.008148588574760675,
+      "diagnostic_support": true,
+      "monthly": [
+        {
+          "formation_month": "2017-05",
+          "rows": 168,
+          "ic": -0.13233642541826784,
+          "squared_error": 0.9437886149619805,
+          "zero_squared_error": 1.0629518718040374
+        },
+        {
+          "formation_month": "2017-06",
+          "rows": 211,
+          "ic": -0.039895504322785956,
+          "squared_error": 2.2330729824624407,
+          "zero_squared_error": 2.091581006751137
+        },
+        {
+          "formation_month": "2017-07",
+          "rows": 235,
+          "ic": -0.0828920154542727,
+          "squared_error": 4.173366400896022,
+          "zero_squared_error": 3.8907949856383848
+        },
+        {
+          "formation_month": "2017-08",
+          "rows": 254,
+          "ic": -0.22936769762005094,
+          "squared_error": 2.2808715484240225,
+          "zero_squared_error": 2.2501542445040883
+        },
+        {
+          "formation_month": "2017-09",
+          "rows": 216,
+          "ic": -0.005993173878556453,
+          "squared_error": 2.379320673267676,
+          "zero_squared_error": 2.3882159186376866
+        },
+        {
+          "formation_month": "2017-10",
+          "rows": 209,
+          "ic": -0.05417281868553407,
+          "squared_error": 2.5091363668406057,
+          "zero_squared_error": 2.4819037916876243
+        },
+        {
+          "formation_month": "2017-11",
+          "rows": 186,
+          "ic": -0.2655767528179869,
+          "squared_error": 1.8512885467476354,
+          "zero_squared_error": 1.8413549736739192
+        },
+        {
+          "formation_month": "2017-12",
+          "rows": 204,
+          "ic": 0.04752954164206559,
+          "squared_error": 2.354413722769827,
+          "zero_squared_error": 2.3079955599679582
+        },
+        {
+          "formation_month": "2018-01",
+          "rows": 233,
+          "ic": -0.08490455506885489,
+          "squared_error": 1.672356334362795,
+          "zero_squared_error": 1.6678172934942328
+        },
+        {
+          "formation_month": "2018-02",
+          "rows": 169,
+          "ic": -0.018840552686410664,
+          "squared_error": 2.160964620081691,
+          "zero_squared_error": 2.166342775202712
+        },
+        {
+          "formation_month": "2018-03",
+          "rows": 192,
+          "ic": 0.12343089761029175,
+          "squared_error": 2.85233930436592,
+          "zero_squared_error": 2.869657131023015
+        },
+        {
+          "formation_month": "2018-04",
+          "rows": 144,
+          "ic": -0.02172663663162242,
+          "squared_error": 4.220038801935111,
+          "zero_squared_error": 4.231402363298308
+        },
+        {
+          "formation_month": "2018-05",
+          "rows": 193,
+          "ic": -0.07476604313054072,
+          "squared_error": 1.9483099156241686,
+          "zero_squared_error": 1.9445366498249093
+        },
+        {
+          "formation_month": "2018-06",
+          "rows": 173,
+          "ic": -0.09873407159842583,
+          "squared_error": 2.28201958488969,
+          "zero_squared_error": 2.201477238112309
+        },
+        {
+          "formation_month": "2018-07",
+          "rows": 204,
+          "ic": 0.10094670666998266,
+          "squared_error": 2.776515861083143,
+          "zero_squared_error": 2.7914408138247935
+        },
+        {
+          "formation_month": "2018-08",
+          "rows": 154,
+          "ic": 0.047211611917494276,
+          "squared_error": 1.679999085029798,
+          "zero_squared_error": 1.7010658109682333
+        },
+        {
+          "formation_month": "2018-09",
+          "rows": 146,
+          "ic": 0.31560478883763216,
+          "squared_error": 1.6262130509570545,
+          "zero_squared_error": 1.6542032845518744
+        },
+        {
+          "formation_month": "2018-10",
+          "rows": 27,
+          "ic": 0.020757020757020756,
+          "squared_error": 0.09825179268981574,
+          "zero_squared_error": 0.0943816141632595
+        },
+        {
+          "formation_month": "2018-11",
+          "rows": 53,
+          "ic": 0.17380611610764268,
+          "squared_error": 0.5162382096401924,
+          "zero_squared_error": 0.5336127418156297
+        },
+        {
+          "formation_month": "2019-02",
+          "rows": 267,
+          "ic": 0.04175691364630768,
+          "squared_error": 1.8540871541110893,
+          "zero_squared_error": 1.8184598897247124
+        },
+        {
+          "formation_month": "2019-03",
+          "rows": 295,
+          "ic": 0.13300701633099968,
+          "squared_error": 2.8877131778296894,
+          "zero_squared_error": 2.963738812162127
+        },
+        {
+          "formation_month": "2019-04",
+          "rows": 252,
+          "ic": 0.5426763757461077,
+          "squared_error": 2.6954933102847396,
+          "zero_squared_error": 2.7363031962217867
+        },
+        {
+          "formation_month": "2019-05",
+          "rows": 148,
+          "ic": -0.05621247835639145,
+          "squared_error": 0.5395914182422822,
+          "zero_squared_error": 0.5476299948630313
+        },
+        {
+          "formation_month": "2019-06",
+          "rows": 160,
+          "ic": -0.1571252783311848,
+          "squared_error": 1.6211190972072902,
+          "zero_squared_error": 1.5909771119278109
+        },
+        {
+          "formation_month": "2019-07",
+          "rows": 225,
+          "ic": -0.034132963056512734,
+          "squared_error": 1.8139597086640171,
+          "zero_squared_error": 1.7557339930672302
+        },
+        {
+          "formation_month": "2019-08",
+          "rows": 205,
+          "ic": 0.11374897750031247,
+          "squared_error": 0.9424318535009388,
+          "zero_squared_error": 0.993637757209479
+        },
+        {
+          "formation_month": "2019-09",
+          "rows": 175,
+          "ic": -0.04226500857889534,
+          "squared_error": 1.3370427499561244,
+          "zero_squared_error": 1.3728905974514904
+        },
+        {
+          "formation_month": "2019-10",
+          "rows": 205,
+          "ic": 0.23984092603363402,
+          "squared_error": 0.9006833500838285,
+          "zero_squared_error": 0.9505709119789051
+        },
+        {
+          "formation_month": "2019-11",
+          "rows": 195,
+          "ic": 0.027196175318196573,
+          "squared_error": 0.9477685241685708,
+          "zero_squared_error": 1.017268362911965
+        },
+        {
+          "formation_month": "2019-12",
+          "rows": 237,
+          "ic": 0.14376043293276794,
+          "squared_error": 1.770369218201106,
+          "zero_squared_error": 1.811614490224854
+        },
+        {
+          "formation_month": "2020-01",
+          "rows": 114,
+          "ic": 0.1958687728226667,
+          "squared_error": 1.644132918428121,
+          "zero_squared_error": 1.65480477884583
+        },
+        {
+          "formation_month": "2020-02",
+          "rows": 92,
+          "ic": 0.10196815806913984,
+          "squared_error": 1.741969122155647,
+          "zero_squared_error": 1.74123421429043
+        },
+        {
+          "formation_month": "2020-03",
+          "rows": 26,
+          "ic": -0.3264957264957265,
+          "squared_error": 1.017606601923514,
+          "zero_squared_error": 0.9867051114745422
+        },
+        {
+          "formation_month": "2020-04",
+          "rows": 178,
+          "ic": -0.03896168145665787,
+          "squared_error": 3.951116568654132,
+          "zero_squared_error": 3.7779117024052624
+        },
+        {
+          "formation_month": "2020-05",
+          "rows": 216,
+          "ic": -0.015953993246524613,
+          "squared_error": 3.1895509750103006,
+          "zero_squared_error": 3.208457889881434
+        },
+        {
+          "formation_month": "2020-06",
+          "rows": 417,
+          "ic": 0.10981434298792613,
+          "squared_error": 10.485964877296146,
+          "zero_squared_error": 11.011547121746776
+        },
+        {
+          "formation_month": "2020-07",
+          "rows": 316,
+          "ic": -0.11005357547433468,
+          "squared_error": 13.13491484560858,
+          "zero_squared_error": 12.590016281761068
+        },
+        {
+          "formation_month": "2020-08",
+          "rows": 297,
+          "ic": 0.0069894642723999385,
+          "squared_error": 2.9903555106540995,
+          "zero_squared_error": 3.186215423646961
+        },
+        {
+          "formation_month": "2020-09",
+          "rows": 175,
+          "ic": -0.06110169116754829,
+          "squared_error": 2.457122430032651,
+          "zero_squared_error": 2.272561963880962
+        },
+        {
+          "formation_month": "2020-10",
+          "rows": 170,
+          "ic": -0.017441292421642603,
+          "squared_error": 2.439916217509119,
+          "zero_squared_error": 2.478033783403812
+        },
+        {
+          "formation_month": "2020-11",
+          "rows": 341,
+          "ic": 0.030385219203846132,
+          "squared_error": 6.29310697469449,
+          "zero_squared_error": 6.376320869687429
+        },
+        {
+          "formation_month": "2020-12",
+          "rows": 413,
+          "ic": -0.25040109188810444,
+          "squared_error": 12.31404376730373,
+          "zero_squared_error": 13.255723643981991
+        },
+        {
+          "formation_month": "2021-01",
+          "rows": 192,
+          "ic": -0.12054187171242405,
+          "squared_error": 2.901400689080857,
+          "zero_squared_error": 2.547069054284595
+        },
+        {
+          "formation_month": "2021-02",
+          "rows": 337,
+          "ic": -0.02067672532325855,
+          "squared_error": 7.197581545567878,
+          "zero_squared_error": 6.498923818773533
+        },
+        {
+          "formation_month": "2021-03",
+          "rows": 431,
+          "ic": 0.07763419297237789,
+          "squared_error": 13.789659404823697,
+          "zero_squared_error": 13.250299996850483
+        },
+        {
+          "formation_month": "2021-04",
+          "rows": 500,
+          "ic": -0.0017632394338174943,
+          "squared_error": 7.463761477008404,
+          "zero_squared_error": 7.946556856339613
+        },
+        {
+          "formation_month": "2021-05",
+          "rows": 286,
+          "ic": -0.15805036818184323,
+          "squared_error": 12.795671697238056,
+          "zero_squared_error": 12.223126667700932
+        },
+        {
+          "formation_month": "2021-06",
+          "rows": 304,
+          "ic": -0.2289885200979379,
+          "squared_error": 7.159264087916265,
+          "zero_squared_error": 7.101582895060602
+        },
+        {
+          "formation_month": "2021-07",
+          "rows": 299,
+          "ic": 0.03133936739235586,
+          "squared_error": 3.67502216846671,
+          "zero_squared_error": 3.9018418457169135
+        },
+        {
+          "formation_month": "2021-08",
+          "rows": 206,
+          "ic": -0.02302573553384331,
+          "squared_error": 2.2395560171941202,
+          "zero_squared_error": 2.26452162559916
+        },
+        {
+          "formation_month": "2021-09",
+          "rows": 135,
+          "ic": -0.026673040036406567,
+          "squared_error": 2.1062537882105294,
+          "zero_squared_error": 2.04128035853435
+        },
+        {
+          "formation_month": "2021-10",
+          "rows": 172,
+          "ic": -0.014138384002754564,
+          "squared_error": 3.6184316325645955,
+          "zero_squared_error": 3.4899015256552524
+        },
+        {
+          "formation_month": "2021-11",
+          "rows": 251,
+          "ic": -0.14097983397827818,
+          "squared_error": 3.1576251444202503,
+          "zero_squared_error": 3.137954754785376
+        },
+        {
+          "formation_month": "2022-02",
+          "rows": 160,
+          "ic": 0.002838978085081448,
+          "squared_error": 1.63439866353862,
+          "zero_squared_error": 1.5302805873383907
+        },
+        {
+          "formation_month": "2022-03",
+          "rows": 201,
+          "ic": 0.16785583266435045,
+          "squared_error": 2.190240911907544,
+          "zero_squared_error": 2.1269210045681275
+        },
+        {
+          "formation_month": "2022-04",
+          "rows": 147,
+          "ic": 0.10493875550317013,
+          "squared_error": 1.865152262044005,
+          "zero_squared_error": 1.9441788462498855
+        },
+        {
+          "formation_month": "2022-05",
+          "rows": 125,
+          "ic": 0.20325038402457754,
+          "squared_error": 2.288252750455373,
+          "zero_squared_error": 2.2077685842626997
+        },
+        {
+          "formation_month": "2022-06",
+          "rows": 75,
+          "ic": -0.4483072546230441,
+          "squared_error": 1.850026770547148,
+          "zero_squared_error": 1.806457289908762
+        },
+        {
+          "formation_month": "2022-07",
+          "rows": 140,
+          "ic": -0.031729058766565475,
+          "squared_error": 3.2141012545284204,
+          "zero_squared_error": 3.096293329652259
+        },
+        {
+          "formation_month": "2022-08",
+          "rows": 223,
+          "ic": 0.2803877021333875,
+          "squared_error": 2.3881869839905274,
+          "zero_squared_error": 2.333318424794655
+        },
+        {
+          "formation_month": "2022-09",
+          "rows": 106,
+          "ic": 0.21882258105146485,
+          "squared_error": 1.0788425127597971,
+          "zero_squared_error": 1.0985275625071396
+        },
+        {
+          "formation_month": "2022-10",
+          "rows": 51,
+          "ic": -0.15031674208144796,
+          "squared_error": 1.0851203212289984,
+          "zero_squared_error": 1.10400548653767
+        },
+        {
+          "formation_month": "2022-11",
+          "rows": 204,
+          "ic": 0.2448887136127198,
+          "squared_error": 1.4608820487306782,
+          "zero_squared_error": 1.439570799227802
+        },
+        {
+          "formation_month": "2022-12",
+          "rows": 213,
+          "ic": -0.02951140097506215,
+          "squared_error": 1.5634284413904385,
+          "zero_squared_error": 1.6743456823479645
+        },
+        {
+          "formation_month": "2023-01",
+          "rows": 316,
+          "ic": -0.07509497967315469,
+          "squared_error": 2.7679864358972073,
+          "zero_squared_error": 2.584721999475215
+        },
+        {
+          "formation_month": "2023-02",
+          "rows": 391,
+          "ic": -0.04218234983901674,
+          "squared_error": 3.234076538991732,
+          "zero_squared_error": 3.225723115456015
+        },
+        {
+          "formation_month": "2023-03",
+          "rows": 385,
+          "ic": 0.025748714283341675,
+          "squared_error": 4.4810100830816255,
+          "zero_squared_error": 4.294598915299113
+        },
+        {
+          "formation_month": "2023-04",
+          "rows": 314,
+          "ic": -0.009538959650911847,
+          "squared_error": 4.286111957846323,
+          "zero_squared_error": 4.338313944449299
+        },
+        {
+          "formation_month": "2023-05",
+          "rows": 318,
+          "ic": -0.137155867913836,
+          "squared_error": 3.376720610253281,
+          "zero_squared_error": 3.3038920594341366
+        },
+        {
+          "formation_month": "2023-06",
+          "rows": 360,
+          "ic": -0.07472588523059591,
+          "squared_error": 7.472897050632743,
+          "zero_squared_error": 7.416831549294345
+        },
+        {
+          "formation_month": "2023-07",
+          "rows": 323,
+          "ic": 0.13208321529940706,
+          "squared_error": 4.328787515216863,
+          "zero_squared_error": 4.343799203947083
+        },
+        {
+          "formation_month": "2023-08",
+          "rows": 202,
+          "ic": 0.19424532703987257,
+          "squared_error": 2.4480125843460696,
+          "zero_squared_error": 2.425546192093469
+        },
+        {
+          "formation_month": "2023-09",
+          "rows": 167,
+          "ic": 0.03269459195541982,
+          "squared_error": 2.133143700005811,
+          "zero_squared_error": 2.141961331121
+        },
+        {
+          "formation_month": "2023-10",
+          "rows": 140,
+          "ic": -0.16708141085915465,
+          "squared_error": 1.8132081533731403,
+          "zero_squared_error": 1.802031598571126
+        },
+        {
+          "formation_month": "2023-11",
+          "rows": 338,
+          "ic": 0.0948786767988213,
+          "squared_error": 1.8993394138689337,
+          "zero_squared_error": 1.9335648815990236
+        },
+        {
+          "formation_month": "2023-12",
+          "rows": 389,
+          "ic": 0.05257071016312538,
+          "squared_error": 2.733983542176359,
+          "zero_squared_error": 2.814258333597393
+        },
+        {
+          "formation_month": "2024-01",
+          "rows": 238,
+          "ic": -0.04738618052540356,
+          "squared_error": 3.2226454217643914,
+          "zero_squared_error": 3.212693780139338
+        },
+        {
+          "formation_month": "2024-02",
+          "rows": 317,
+          "ic": 0.10402861794694256,
+          "squared_error": 6.435014555199231,
+          "zero_squared_error": 6.594015950069927
+        },
+        {
+          "formation_month": "2024-03",
+          "rows": 381,
+          "ic": 0.09010814787315734,
+          "squared_error": 6.8421106340299485,
+          "zero_squared_error": 6.686300609248474
+        },
+        {
+          "formation_month": "2024-04",
+          "rows": 403,
+          "ic": 0.010215429374113053,
+          "squared_error": 5.889613367730094,
+          "zero_squared_error": 5.941034731890712
+        },
+        {
+          "formation_month": "2024-05",
+          "rows": 382,
+          "ic": -0.04321726533555152,
+          "squared_error": 6.624572920952933,
+          "zero_squared_error": 6.888268757679381
+        },
+        {
+          "formation_month": "2024-06",
+          "rows": 395,
+          "ic": 0.3203287128173076,
+          "squared_error": 7.4463169959368045,
+          "zero_squared_error": 7.365959475409548
+        },
+        {
+          "formation_month": "2024-07",
+          "rows": 270,
+          "ic": -0.2523287165957161,
+          "squared_error": 2.804232517416346,
+          "zero_squared_error": 2.7779512319617674
+        },
+        {
+          "formation_month": "2024-08",
+          "rows": 265,
+          "ic": 0.2816524587626872,
+          "squared_error": 3.8570462102872427,
+          "zero_squared_error": 3.9541389993621285
+        },
+        {
+          "formation_month": "2024-09",
+          "rows": 180,
+          "ic": -0.15884963468506,
+          "squared_error": 2.3305531920020655,
+          "zero_squared_error": 2.457665951079914
+        },
+        {
+          "formation_month": "2024-10",
+          "rows": 172,
+          "ic": 0.019062656425867255,
+          "squared_error": 2.223279013097831,
+          "zero_squared_error": 2.244995303570058
+        },
+        {
+          "formation_month": "2024-11",
+          "rows": 149,
+          "ic": -0.1039906620630412,
+          "squared_error": 2.428373125400225,
+          "zero_squared_error": 2.527527611992517
+        },
+        {
+          "formation_month": "2025-02",
+          "rows": 252,
+          "ic": 0.39668024620514436,
+          "squared_error": 3.1039445045117326,
+          "zero_squared_error": 3.1204272253868135
+        },
+        {
+          "formation_month": "2025-03",
+          "rows": 103,
+          "ic": 0.29647893511400075,
+          "squared_error": 1.7830549757100955,
+          "zero_squared_error": 1.7924931952900904
+        },
+        {
+          "formation_month": "2025-04",
+          "rows": 78,
+          "ic": 0.2907092907092907,
+          "squared_error": 0.899868772652453,
+          "zero_squared_error": 0.956012494069448
+        },
+        {
+          "formation_month": "2025-05",
+          "rows": 120,
+          "ic": -0.09007569970136813,
+          "squared_error": 2.2263688638360666,
+          "zero_squared_error": 2.3578730030451247
+        },
+        {
+          "formation_month": "2025-06",
+          "rows": 187,
+          "ic": -0.029923768346797136,
+          "squared_error": 9.283490428380498,
+          "zero_squared_error": 9.427473241412887
+        },
+        {
+          "formation_month": "2025-07",
+          "rows": 247,
+          "ic": -0.19905311397134096,
+          "squared_error": 9.905192205344637,
+          "zero_squared_error": 9.613437017630536
+        },
+        {
+          "formation_month": "2025-08",
+          "rows": 339,
+          "ic": 0.10901190313939946,
+          "squared_error": 8.605624145419398,
+          "zero_squared_error": 9.109141248339643
+        },
+        {
+          "formation_month": "2025-09",
+          "rows": 326,
+          "ic": -0.05179612190207886,
+          "squared_error": 8.540378631906382,
+          "zero_squared_error": 9.062928288997364
+        },
+        {
+          "formation_month": "2025-10",
+          "rows": 217,
+          "ic": -0.07703170792014127,
+          "squared_error": 8.402729223143648,
+          "zero_squared_error": 8.28535121462924
+        },
+        {
+          "formation_month": "2025-11",
+          "rows": 196,
+          "ic": -0.3348549812553483,
+          "squared_error": 3.1171051069434617,
+          "zero_squared_error": 3.167289493412838
+        }
+      ],
+      "limits": "Saved causal historical forecasts, not newOOS. PooledR2 vszeroETFrelative-log forecast and equalmonth meanrankIC; neither is significance, calibration certificate or executable profit.",
+      "premodel_or_unavailable_months": 3,
+      "premodel_or_unavailable_known_rows": 191
+    },
+    "tree": {
+      "rows": 22108,
+      "months": 97,
+      "months_with_ic": 97,
+      "r2_zero": -0.008597046201179515,
+      "mean_monthly_ic": -0.002845770776483064,
+      "diagnostic_support": false,
+      "monthly": [
+        {
+          "formation_month": "2017-05",
+          "rows": 168,
+          "ic": 0.014822449064790884,
+          "squared_error": 1.1427302112735158,
+          "zero_squared_error": 1.0629518718040374
+        },
+        {
+          "formation_month": "2017-06",
+          "rows": 211,
+          "ic": -0.029447215878580967,
+          "squared_error": 2.4946290445086623,
+          "zero_squared_error": 2.091581006751137
+        },
+        {
+          "formation_month": "2017-07",
+          "rows": 235,
+          "ic": -0.003893589229256918,
+          "squared_error": 4.506144289340781,
+          "zero_squared_error": 3.8907949856383848
+        },
+        {
+          "formation_month": "2017-08",
+          "rows": 254,
+          "ic": -0.1556240984924614,
+          "squared_error": 2.490023842086848,
+          "zero_squared_error": 2.2501542445040883
+        },
+        {
+          "formation_month": "2017-09",
+          "rows": 216,
+          "ic": 0.01674218943206795,
+          "squared_error": 2.425349121252124,
+          "zero_squared_error": 2.3882159186376866
+        },
+        {
+          "formation_month": "2017-10",
+          "rows": 209,
+          "ic": -0.09728025706386545,
+          "squared_error": 2.560498006947914,
+          "zero_squared_error": 2.4819037916876243
+        },
+        {
+          "formation_month": "2017-11",
+          "rows": 186,
+          "ic": -0.12711433187318372,
+          "squared_error": 1.9185740648044038,
+          "zero_squared_error": 1.8413549736739192
+        },
+        {
+          "formation_month": "2017-12",
+          "rows": 204,
+          "ic": -0.13598048358737203,
+          "squared_error": 2.4033728152053353,
+          "zero_squared_error": 2.3079955599679582
+        },
+        {
+          "formation_month": "2018-01",
+          "rows": 233,
+          "ic": -0.022969333198179016,
+          "squared_error": 1.7709254758843316,
+          "zero_squared_error": 1.6678172934942328
+        },
+        {
+          "formation_month": "2018-02",
+          "rows": 169,
+          "ic": -0.042853853964312856,
+          "squared_error": 2.2561294557940332,
+          "zero_squared_error": 2.166342775202712
+        },
+        {
+          "formation_month": "2018-03",
+          "rows": 192,
+          "ic": 0.1626380677820736,
+          "squared_error": 2.901823524067722,
+          "zero_squared_error": 2.869657131023015
+        },
+        {
+          "formation_month": "2018-04",
+          "rows": 144,
+          "ic": -0.09661498790603877,
+          "squared_error": 4.237414271244264,
+          "zero_squared_error": 4.231402363298308
+        },
+        {
+          "formation_month": "2018-05",
+          "rows": 193,
+          "ic": -0.15659403160849347,
+          "squared_error": 1.9860017223272308,
+          "zero_squared_error": 1.9445366498249093
+        },
+        {
+          "formation_month": "2018-06",
+          "rows": 173,
+          "ic": -0.08994488798215272,
+          "squared_error": 2.428721014836351,
+          "zero_squared_error": 2.201477238112309
+        },
+        {
+          "formation_month": "2018-07",
+          "rows": 204,
+          "ic": -0.054793612541262575,
+          "squared_error": 2.876731338342873,
+          "zero_squared_error": 2.7914408138247935
+        },
+        {
+          "formation_month": "2018-08",
+          "rows": 154,
+          "ic": 0.05742255942642904,
+          "squared_error": 1.6732792831185046,
+          "zero_squared_error": 1.7010658109682333
+        },
+        {
+          "formation_month": "2018-09",
+          "rows": 146,
+          "ic": -0.004204306947386002,
+          "squared_error": 1.6810364698796825,
+          "zero_squared_error": 1.6542032845518744
+        },
+        {
+          "formation_month": "2018-10",
+          "rows": 27,
+          "ic": -0.22661088601429977,
+          "squared_error": 0.09794682495748233,
+          "zero_squared_error": 0.0943816141632595
+        },
+        {
+          "formation_month": "2018-11",
+          "rows": 53,
+          "ic": 0.3030851605100732,
+          "squared_error": 0.5027104814426303,
+          "zero_squared_error": 0.5336127418156297
+        },
+        {
+          "formation_month": "2019-02",
+          "rows": 267,
+          "ic": -0.013568617757459602,
+          "squared_error": 1.8827251674169867,
+          "zero_squared_error": 1.8184598897247124
+        },
+        {
+          "formation_month": "2019-03",
+          "rows": 295,
+          "ic": 0.16279338131518958,
+          "squared_error": 2.8437459033736108,
+          "zero_squared_error": 2.963738812162127
+        },
+        {
+          "formation_month": "2019-04",
+          "rows": 252,
+          "ic": 0.28093118406825185,
+          "squared_error": 2.665800776677199,
+          "zero_squared_error": 2.7363031962217867
+        },
+        {
+          "formation_month": "2019-05",
+          "rows": 148,
+          "ic": -0.034653001113766776,
+          "squared_error": 0.566434729393362,
+          "zero_squared_error": 0.5476299948630313
+        },
+        {
+          "formation_month": "2019-06",
+          "rows": 160,
+          "ic": -0.057997129484859467,
+          "squared_error": 1.6637310413261335,
+          "zero_squared_error": 1.5909771119278109
+        },
+        {
+          "formation_month": "2019-07",
+          "rows": 225,
+          "ic": 0.04136448815134027,
+          "squared_error": 1.843334070284242,
+          "zero_squared_error": 1.7557339930672302
+        },
+        {
+          "formation_month": "2019-08",
+          "rows": 205,
+          "ic": 0.09258372391691946,
+          "squared_error": 0.9686611092560697,
+          "zero_squared_error": 0.993637757209479
+        },
+        {
+          "formation_month": "2019-09",
+          "rows": 175,
+          "ic": 0.1338190605996712,
+          "squared_error": 1.3096831070833308,
+          "zero_squared_error": 1.3728905974514904
+        },
+        {
+          "formation_month": "2019-10",
+          "rows": 205,
+          "ic": 0.10618502041128947,
+          "squared_error": 0.8922393123824643,
+          "zero_squared_error": 0.9505709119789051
+        },
+        {
+          "formation_month": "2019-11",
+          "rows": 195,
+          "ic": 0.06239687723815632,
+          "squared_error": 0.976777109747851,
+          "zero_squared_error": 1.017268362911965
+        },
+        {
+          "formation_month": "2019-12",
+          "rows": 237,
+          "ic": 0.02072481949327498,
+          "squared_error": 1.7653780771275358,
+          "zero_squared_error": 1.811614490224854
+        },
+        {
+          "formation_month": "2020-01",
+          "rows": 114,
+          "ic": 0.01348848217579451,
+          "squared_error": 1.632030866771167,
+          "zero_squared_error": 1.65480477884583
+        },
+        {
+          "formation_month": "2020-02",
+          "rows": 92,
+          "ic": 0.01420025706862494,
+          "squared_error": 1.7765411230377828,
+          "zero_squared_error": 1.74123421429043
+        },
+        {
+          "formation_month": "2020-03",
+          "rows": 26,
+          "ic": -0.11137050996716776,
+          "squared_error": 1.048481570763644,
+          "zero_squared_error": 0.9867051114745422
+        },
+        {
+          "formation_month": "2020-04",
+          "rows": 178,
+          "ic": -0.0964639772148318,
+          "squared_error": 4.078510679921308,
+          "zero_squared_error": 3.7779117024052624
+        },
+        {
+          "formation_month": "2020-05",
+          "rows": 216,
+          "ic": -0.003659541711587103,
+          "squared_error": 3.2112288442398524,
+          "zero_squared_error": 3.208457889881434
+        },
+        {
+          "formation_month": "2020-06",
+          "rows": 417,
+          "ic": 0.08680713182244068,
+          "squared_error": 10.492791312537957,
+          "zero_squared_error": 11.011547121746776
+        },
+        {
+          "formation_month": "2020-07",
+          "rows": 316,
+          "ic": -0.15236057471714473,
+          "squared_error": 13.32998046081652,
+          "zero_squared_error": 12.590016281761068
+        },
+        {
+          "formation_month": "2020-08",
+          "rows": 297,
+          "ic": 0.04341986557386513,
+          "squared_error": 3.12009963523857,
+          "zero_squared_error": 3.186215423646961
+        },
+        {
+          "formation_month": "2020-09",
+          "rows": 175,
+          "ic": -0.08413195731630844,
+          "squared_error": 2.5082425373500623,
+          "zero_squared_error": 2.272561963880962
+        },
+        {
+          "formation_month": "2020-10",
+          "rows": 170,
+          "ic": 0.06900751117750711,
+          "squared_error": 2.4270242828762445,
+          "zero_squared_error": 2.478033783403812
+        },
+        {
+          "formation_month": "2020-11",
+          "rows": 341,
+          "ic": 0.10489082205590713,
+          "squared_error": 6.256097544779169,
+          "zero_squared_error": 6.376320869687429
+        },
+        {
+          "formation_month": "2020-12",
+          "rows": 413,
+          "ic": 0.16767679420710183,
+          "squared_error": 12.26310701075813,
+          "zero_squared_error": 13.255723643981991
+        },
+        {
+          "formation_month": "2021-01",
+          "rows": 192,
+          "ic": -0.05263525360289778,
+          "squared_error": 2.920650769436138,
+          "zero_squared_error": 2.547069054284595
+        },
+        {
+          "formation_month": "2021-02",
+          "rows": 337,
+          "ic": 0.09058110304750781,
+          "squared_error": 7.1373771559144235,
+          "zero_squared_error": 6.498923818773533
+        },
+        {
+          "formation_month": "2021-03",
+          "rows": 431,
+          "ic": 0.0348873794834998,
+          "squared_error": 13.823646986599591,
+          "zero_squared_error": 13.250299996850483
+        },
+        {
+          "formation_month": "2021-04",
+          "rows": 500,
+          "ic": -0.018721729205766938,
+          "squared_error": 7.5090607112178756,
+          "zero_squared_error": 7.946556856339613
+        },
+        {
+          "formation_month": "2021-05",
+          "rows": 286,
+          "ic": 0.12115200655076044,
+          "squared_error": 12.810146682470286,
+          "zero_squared_error": 12.223126667700932
+        },
+        {
+          "formation_month": "2021-06",
+          "rows": 304,
+          "ic": -0.1677154789504103,
+          "squared_error": 7.337405387814323,
+          "zero_squared_error": 7.101582895060602
+        },
+        {
+          "formation_month": "2021-07",
+          "rows": 299,
+          "ic": -0.030940541827163447,
+          "squared_error": 3.700421697880335,
+          "zero_squared_error": 3.9018418457169135
+        },
+        {
+          "formation_month": "2021-08",
+          "rows": 206,
+          "ic": -0.11042760563044607,
+          "squared_error": 2.3121228920940875,
+          "zero_squared_error": 2.26452162559916
+        },
+        {
+          "formation_month": "2021-09",
+          "rows": 135,
+          "ic": -0.09413357798595356,
+          "squared_error": 2.1250521176161365,
+          "zero_squared_error": 2.04128035853435
+        },
+        {
+          "formation_month": "2021-10",
+          "rows": 172,
+          "ic": -0.22871427988474674,
+          "squared_error": 3.686064951457639,
+          "zero_squared_error": 3.4899015256552524
+        },
+        {
+          "formation_month": "2021-11",
+          "rows": 251,
+          "ic": -0.01290896772648315,
+          "squared_error": 3.1519404081051134,
+          "zero_squared_error": 3.137954754785376
+        },
+        {
+          "formation_month": "2022-02",
+          "rows": 160,
+          "ic": -0.26890584351311114,
+          "squared_error": 1.6846877850123803,
+          "zero_squared_error": 1.5302805873383907
+        },
+        {
+          "formation_month": "2022-03",
+          "rows": 201,
+          "ic": 0.15882838648660896,
+          "squared_error": 2.1596923836504267,
+          "zero_squared_error": 2.1269210045681275
+        },
+        {
+          "formation_month": "2022-04",
+          "rows": 147,
+          "ic": 0.13454710276667012,
+          "squared_error": 1.8456810933334638,
+          "zero_squared_error": 1.9441788462498855
+        },
+        {
+          "formation_month": "2022-05",
+          "rows": 125,
+          "ic": -0.029595696416785316,
+          "squared_error": 2.3330849764148867,
+          "zero_squared_error": 2.2077685842626997
+        },
+        {
+          "formation_month": "2022-06",
+          "rows": 75,
+          "ic": -0.16799622239768727,
+          "squared_error": 1.8995469117932702,
+          "zero_squared_error": 1.806457289908762
+        },
+        {
+          "formation_month": "2022-07",
+          "rows": 140,
+          "ic": -0.1500310378745095,
+          "squared_error": 3.257136892700246,
+          "zero_squared_error": 3.096293329652259
+        },
+        {
+          "formation_month": "2022-08",
+          "rows": 223,
+          "ic": 0.24119583793975138,
+          "squared_error": 2.3373927036386837,
+          "zero_squared_error": 2.333318424794655
+        },
+        {
+          "formation_month": "2022-09",
+          "rows": 106,
+          "ic": 0.3014481785050103,
+          "squared_error": 1.035870301438835,
+          "zero_squared_error": 1.0985275625071396
+        },
+        {
+          "formation_month": "2022-10",
+          "rows": 51,
+          "ic": 0.08920940689777,
+          "squared_error": 1.0743276875676189,
+          "zero_squared_error": 1.10400548653767
+        },
+        {
+          "formation_month": "2022-11",
+          "rows": 204,
+          "ic": 0.1369936826287738,
+          "squared_error": 1.4519347825540463,
+          "zero_squared_error": 1.439570799227802
+        },
+        {
+          "formation_month": "2022-12",
+          "rows": 213,
+          "ic": 0.028475650084904946,
+          "squared_error": 1.5782884921126294,
+          "zero_squared_error": 1.6743456823479645
+        },
+        {
+          "formation_month": "2023-01",
+          "rows": 316,
+          "ic": -0.025039936455781887,
+          "squared_error": 2.7992612206945497,
+          "zero_squared_error": 2.584721999475215
+        },
+        {
+          "formation_month": "2023-02",
+          "rows": 391,
+          "ic": -0.03303301242286274,
+          "squared_error": 3.2754083969717422,
+          "zero_squared_error": 3.225723115456015
+        },
+        {
+          "formation_month": "2023-03",
+          "rows": 385,
+          "ic": -0.1656251449806238,
+          "squared_error": 4.515128525947851,
+          "zero_squared_error": 4.294598915299113
+        },
+        {
+          "formation_month": "2023-04",
+          "rows": 314,
+          "ic": 0.016501919516643485,
+          "squared_error": 4.287017856833723,
+          "zero_squared_error": 4.338313944449299
+        },
+        {
+          "formation_month": "2023-05",
+          "rows": 318,
+          "ic": -0.04573806393850114,
+          "squared_error": 3.407686369522922,
+          "zero_squared_error": 3.3038920594341366
+        },
+        {
+          "formation_month": "2023-06",
+          "rows": 360,
+          "ic": 0.0820208154597727,
+          "squared_error": 7.468588236343804,
+          "zero_squared_error": 7.416831549294345
+        },
+        {
+          "formation_month": "2023-07",
+          "rows": 323,
+          "ic": 0.12733381911425437,
+          "squared_error": 4.299339440857721,
+          "zero_squared_error": 4.343799203947083
+        },
+        {
+          "formation_month": "2023-08",
+          "rows": 202,
+          "ic": -0.05353238250840915,
+          "squared_error": 2.441520140990325,
+          "zero_squared_error": 2.425546192093469
+        },
+        {
+          "formation_month": "2023-09",
+          "rows": 167,
+          "ic": -0.08080835499270866,
+          "squared_error": 2.1681926942672773,
+          "zero_squared_error": 2.141961331121
+        },
+        {
+          "formation_month": "2023-10",
+          "rows": 140,
+          "ic": 0.06712709638762039,
+          "squared_error": 1.8007011037824439,
+          "zero_squared_error": 1.802031598571126
+        },
+        {
+          "formation_month": "2023-11",
+          "rows": 338,
+          "ic": 0.05358534917678277,
+          "squared_error": 1.8849064284849564,
+          "zero_squared_error": 1.9335648815990236
+        },
+        {
+          "formation_month": "2023-12",
+          "rows": 389,
+          "ic": 0.09317108035213226,
+          "squared_error": 2.7276659877550125,
+          "zero_squared_error": 2.814258333597393
+        },
+        {
+          "formation_month": "2024-01",
+          "rows": 238,
+          "ic": -0.04039133211826574,
+          "squared_error": 3.236270806070478,
+          "zero_squared_error": 3.212693780139338
+        },
+        {
+          "formation_month": "2024-02",
+          "rows": 317,
+          "ic": 0.04152295729595809,
+          "squared_error": 6.455601635430949,
+          "zero_squared_error": 6.594015950069927
+        },
+        {
+          "formation_month": "2024-03",
+          "rows": 381,
+          "ic": -0.038013610132820966,
+          "squared_error": 6.874612058281813,
+          "zero_squared_error": 6.686300609248474
+        },
+        {
+          "formation_month": "2024-04",
+          "rows": 403,
+          "ic": -0.022910666574510984,
+          "squared_error": 5.905804239005411,
+          "zero_squared_error": 5.941034731890712
+        },
+        {
+          "formation_month": "2024-05",
+          "rows": 382,
+          "ic": -0.11774742056905328,
+          "squared_error": 6.663439471888388,
+          "zero_squared_error": 6.888268757679381
+        },
+        {
+          "formation_month": "2024-06",
+          "rows": 395,
+          "ic": 0.08696900008231119,
+          "squared_error": 7.436986271993002,
+          "zero_squared_error": 7.365959475409548
+        },
+        {
+          "formation_month": "2024-07",
+          "rows": 270,
+          "ic": -0.06890307244033893,
+          "squared_error": 2.8040182389767,
+          "zero_squared_error": 2.7779512319617674
+        },
+        {
+          "formation_month": "2024-08",
+          "rows": 265,
+          "ic": 0.0666069299805908,
+          "squared_error": 3.854417203291549,
+          "zero_squared_error": 3.9541389993621285
+        },
+        {
+          "formation_month": "2024-09",
+          "rows": 180,
+          "ic": 0.0992756619601196,
+          "squared_error": 2.3164610831500854,
+          "zero_squared_error": 2.457665951079914
+        },
+        {
+          "formation_month": "2024-10",
+          "rows": 172,
+          "ic": -0.0024425905065609643,
+          "squared_error": 2.2359826224762527,
+          "zero_squared_error": 2.244995303570058
+        },
+        {
+          "formation_month": "2024-11",
+          "rows": 149,
+          "ic": -0.008664595273501394,
+          "squared_error": 2.4291934423400114,
+          "zero_squared_error": 2.527527611992517
+        },
+        {
+          "formation_month": "2025-02",
+          "rows": 252,
+          "ic": 0.04432112416785629,
+          "squared_error": 3.0055461221941626,
+          "zero_squared_error": 3.1204272253868135
+        },
+        {
+          "formation_month": "2025-03",
+          "rows": 103,
+          "ic": 0.07691867859579386,
+          "squared_error": 1.7971457838457368,
+          "zero_squared_error": 1.7924931952900904
+        },
+        {
+          "formation_month": "2025-04",
+          "rows": 78,
+          "ic": -0.06455586324249253,
+          "squared_error": 0.9132843319159084,
+          "zero_squared_error": 0.956012494069448
+        },
+        {
+          "formation_month": "2025-05",
+          "rows": 120,
+          "ic": -0.048229284124487855,
+          "squared_error": 2.240170615141002,
+          "zero_squared_error": 2.3578730030451247
+        },
+        {
+          "formation_month": "2025-06",
+          "rows": 187,
+          "ic": -0.08530987164252715,
+          "squared_error": 9.306874760405426,
+          "zero_squared_error": 9.427473241412887
+        },
+        {
+          "formation_month": "2025-07",
+          "rows": 247,
+          "ic": -0.0520163949338759,
+          "squared_error": 9.892963549964875,
+          "zero_squared_error": 9.613437017630536
+        },
+        {
+          "formation_month": "2025-08",
+          "rows": 339,
+          "ic": 0.007090833576034188,
+          "squared_error": 8.540266471275894,
+          "zero_squared_error": 9.109141248339643
+        },
+        {
+          "formation_month": "2025-09",
+          "rows": 326,
+          "ic": 0.04781445453914744,
+          "squared_error": 8.533261961482978,
+          "zero_squared_error": 9.062928288997364
+        },
+        {
+          "formation_month": "2025-10",
+          "rows": 217,
+          "ic": -0.17161735159699087,
+          "squared_error": 8.496372092421076,
+          "zero_squared_error": 8.28535121462924
+        },
+        {
+          "formation_month": "2025-11",
+          "rows": 196,
+          "ic": -0.2231816963656548,
+          "squared_error": 3.1763820573013053,
+          "zero_squared_error": 3.167289493412838
+        }
+      ],
+      "limits": "Saved causal historical forecasts, not newOOS. PooledR2 vszeroETFrelative-log forecast and equalmonth meanrankIC; neither is significance, calibration certificate or executable profit.",
+      "premodel_or_unavailable_months": 3,
+      "premodel_or_unavailable_known_rows": 191
+    }
+  },
+  "new_accounts": 0,
+  "new_forward": 0,
+  "old_model_refits": 0,
+  "old_native_generation": 0,
+  "old_account_replay": 0,
+  "new_quotes": 0,
+  "interpretation": "Both existingstrategyidentities remainREJECTED regardless diagnostics. PositiveR2zero AND meanmonthlyrankIC is atmost input support for a separatelygrounded new economicpolicy; not automatic revival/alpha certification. No2026inputs/scoring."
+}

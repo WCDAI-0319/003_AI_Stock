@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "id": "967e38cf1e47cf1173ce7541",
+  "orders": 9464,
+  "signal_strictly_before_order": true,
+  "available_at_no_later_than_signalclose": true,
+  "age_clock_exact": true,
+  "prefix_rows": 400,
+  "source_hashes_match": true,
+  "PIT_firstvintage": "UNKNOWN"
+}

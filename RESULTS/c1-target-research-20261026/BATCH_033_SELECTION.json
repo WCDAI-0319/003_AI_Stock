@@ -1,0 +1,12 @@
+{
+  "status": "REJECTED",
+  "id": "d687021365e4035cfa1af1ce",
+  "wins": 5,
+  "multiple": 5.788403134123008,
+  "parent_multiple": 178.05427629532156,
+  "reason": "5.788403x5 fails fixed9/>=70/>178screen; no ridge feature/lambda/window/minsample/tie/rank variants or own2026",
+  "new_forward_accounts": 0,
+  "accounting": "PASS",
+  "source_producers_actual_current_match": true,
+  "limits": "One local5feature linearshrunkmean hypothesis, notgeneral rejection ofpaper or allforecasting."
+}

@@ -555,6 +555,66 @@
       },
       "folder": "RESULTS/c1-target-research-20261026/ledgers/6ba4f66cc2bf3eadfb8af018",
       "receipt_sha256": "51939750930206f21ef110b07ab22a261fa3033702f1b179eb7dc33d46715525"
+    },
+    {
+      "id": "d687021365e4035cfa1af1ce",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "monthly_forecast_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/d687021365e4035cfa1af1ce",
+      "receipt_sha256": "dd366c626c7580d6b60b4acb70e75fc4e622f5f3f9e68bee1742aa18ee320db7"
+    },
+    {
+      "id": "1816424ea0c505677407afce",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "tree_forecast_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/1816424ea0c505677407afce",
+      "receipt_sha256": "45eebc23cf969442017d2c7797c508fb944473b7fd02394bdb71bda6de71981e"
+    },
+    {
+      "id": "a4393f71a6f5603af5093eb1",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "monthly_component_reversal_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/a4393f71a6f5603af5093eb1",
+      "receipt_sha256": "305e5de76b5cfda2e4f620c9a3c32f132518be3180f0d394e408903a2171dbbe"
+    },
+    {
+      "id": "967e38cf1e47cf1173ce7541",
+      "case": {
+        "task": "c1-target-research-20261026",
+        "version": "daily_revenue_level_net_shadow_first_quality_strong_recycle",
+        "period": "historical",
+        "path": "OHLC",
+        "bps": 35,
+        "initial_capital": 1000000,
+        "funding": "preopen",
+        "ticket_cap": 15
+      },
+      "folder": "RESULTS/c1-target-research-20261026/ledgers/967e38cf1e47cf1173ce7541",
+      "receipt_sha256": "d8e72aee1232a28a6a9ca5eeaf1371ee6dfa61fa0de6a5a1776917a7311e85ae"
     }
   ]
 }

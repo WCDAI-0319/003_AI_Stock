@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "nonlinear-conditional-mean-method",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "c35b52725e57315a86646df320cc51d9886e994b6310683ee9a408510d23cf0b",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_disposition": "Onezero-wallet diagnosis only; trueglobalmax tie-set/totalSSE, constant6-11rows faithfully modeled, actualmulti-feature path requirement fixedbeforedata.3newtestsPASS, frozen sample-clock reused without oldridgefit; no paperensemble-performanceclaim."
+}

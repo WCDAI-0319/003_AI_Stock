@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "revenue-rank-method",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "a2273191e01d4ce177e3662eac7bd6ec835df7e870750c5865389bcc66d38c32",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_disposition": "Adopt ONE zero-wallet daily-asof level-YoY protocol, signed values/wholeoriginalok/age0..120/available_at<=signalclose/nonflat1e-12; originalfinance factors remain. Timing is localadaptation, not monthly paper replication or truePIT. Finaldesignfixedbeforemath."
+}

@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "monthly-component-causal-code-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "510b2a826e65554a94db7c328cd45642143f0233f9903af1c92c1cf74124819a",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "PENDING_PARENT_REVIEW",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_disposition": "No causal/seam defect; DONE label corrected beforeaccount.5testsPASS and B037actualsource/prefix proofs independentlycheckedroot. Storedpositivevolume/coherentOHLC mask is researchquote validityproxy, notindependent upstreamunfilled/PIT/VWAP certification; limitationexplicit."
+}

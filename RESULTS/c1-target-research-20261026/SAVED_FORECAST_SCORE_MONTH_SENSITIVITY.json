@@ -1,0 +1,26 @@
+{
+  "status": "SAVED_AGGREGATE_ROBUSTNESS_ONLY",
+  "models": {
+    "linear": {
+      "omitted_months": 97,
+      "r2_zero_min": -0.0027583804880286777,
+      "r2_zero_max": 0.002026620280626612,
+      "r2_sign_changes": 51,
+      "mean_ic_min": 0.002580590791725806,
+      "mean_ic_max": 0.01290333694140447,
+      "meaning": "Exact leave-one-formation-month sensitivity ofsaved prediction errors/IC, no modelrefits/accountreplays; notnewOOS orformalconfidenceinterval"
+    },
+    "tree": {
+      "omitted_months": 97,
+      "r2_zero_min": -0.011852196022755557,
+      "r2_zero_max": -0.006742364356775887,
+      "r2_sign_changes": 0,
+      "mean_ic_min": -0.006032551310718025,
+      "mean_ic_max": -7.431168547652096e-05,
+      "meaning": "Exact leave-one-formation-month sensitivity ofsaved prediction errors/IC, no modelrefits/accountreplays; notnewOOS orformalconfidenceinterval"
+    }
+  },
+  "new_accounts": 0,
+  "old_model_refits": 0,
+  "new_forward": 0
+}

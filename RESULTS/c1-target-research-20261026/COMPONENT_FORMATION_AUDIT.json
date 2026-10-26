@@ -1,0 +1,793 @@
+{
+  "2016-12": {
+    "axis_complete": false,
+    "scheduled_sessions": 0,
+    "missing_axis_dates": [],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2017-01-03"
+  },
+  "2017-01": {
+    "axis_complete": false,
+    "scheduled_sessions": 18,
+    "missing_axis_dates": [
+      "2017-01-25",
+      "2017-01-26"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2017-02-02"
+  },
+  "2017-02": {
+    "axis_complete": true,
+    "scheduled_sessions": 18,
+    "missing_axis_dates": [],
+    "known_stock_count": 1525,
+    "first_signal_asof_date": "2017-02-24"
+  },
+  "2017-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1501,
+    "first_signal_asof_date": "2017-03-31"
+  },
+  "2017-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 18,
+    "missing_axis_dates": [],
+    "known_stock_count": 1503,
+    "first_signal_asof_date": "2017-04-28"
+  },
+  "2017-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1513,
+    "first_signal_asof_date": "2017-05-31"
+  },
+  "2017-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1500,
+    "first_signal_asof_date": "2017-06-30"
+  },
+  "2017-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1508,
+    "first_signal_asof_date": "2017-07-31"
+  },
+  "2017-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1507,
+    "first_signal_asof_date": "2017-08-31"
+  },
+  "2017-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1484,
+    "first_signal_asof_date": "2017-09-30"
+  },
+  "2017-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1489,
+    "first_signal_asof_date": "2017-10-31"
+  },
+  "2017-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1501,
+    "first_signal_asof_date": "2017-11-30"
+  },
+  "2017-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1480,
+    "first_signal_asof_date": "2017-12-29"
+  },
+  "2018-01": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1507,
+    "first_signal_asof_date": "2018-01-31"
+  },
+  "2018-02": {
+    "axis_complete": false,
+    "scheduled_sessions": 15,
+    "missing_axis_dates": [
+      "2018-02-13",
+      "2018-02-14"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2018-02-27"
+  },
+  "2018-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1533,
+    "first_signal_asof_date": "2018-03-31"
+  },
+  "2018-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 18,
+    "missing_axis_dates": [],
+    "known_stock_count": 1550,
+    "first_signal_asof_date": "2018-04-30"
+  },
+  "2018-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1525,
+    "first_signal_asof_date": "2018-05-31"
+  },
+  "2018-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1532,
+    "first_signal_asof_date": "2018-06-29"
+  },
+  "2018-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1488,
+    "first_signal_asof_date": "2018-07-31"
+  },
+  "2018-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1485,
+    "first_signal_asof_date": "2018-08-31"
+  },
+  "2018-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1473,
+    "first_signal_asof_date": "2018-09-28"
+  },
+  "2018-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1452,
+    "first_signal_asof_date": "2018-10-31"
+  },
+  "2018-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1433,
+    "first_signal_asof_date": "2018-11-30"
+  },
+  "2018-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1431,
+    "first_signal_asof_date": "2018-12-28"
+  },
+  "2019-01": {
+    "axis_complete": false,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [
+      "2019-01-31"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2019-02-11"
+  },
+  "2019-02": {
+    "axis_complete": false,
+    "scheduled_sessions": 14,
+    "missing_axis_dates": [
+      "2019-02-01"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2019-02-27"
+  },
+  "2019-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1561,
+    "first_signal_asof_date": "2019-03-29"
+  },
+  "2019-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1563,
+    "first_signal_asof_date": "2019-04-30"
+  },
+  "2019-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1521,
+    "first_signal_asof_date": "2019-05-31"
+  },
+  "2019-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1513,
+    "first_signal_asof_date": "2019-06-28"
+  },
+  "2019-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1526,
+    "first_signal_asof_date": "2019-07-31"
+  },
+  "2019-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1523,
+    "first_signal_asof_date": "2019-08-30"
+  },
+  "2019-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1519,
+    "first_signal_asof_date": "2019-09-27"
+  },
+  "2019-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1510,
+    "first_signal_asof_date": "2019-10-31"
+  },
+  "2019-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1539,
+    "first_signal_asof_date": "2019-11-29"
+  },
+  "2019-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1551,
+    "first_signal_asof_date": "2019-12-31"
+  },
+  "2020-01": {
+    "axis_complete": false,
+    "scheduled_sessions": 17,
+    "missing_axis_dates": [
+      "2020-01-21",
+      "2020-01-22"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2020-01-31"
+  },
+  "2020-02": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1557,
+    "first_signal_asof_date": "2020-02-27"
+  },
+  "2020-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1564,
+    "first_signal_asof_date": "2020-03-31"
+  },
+  "2020-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1561,
+    "first_signal_asof_date": "2020-04-30"
+  },
+  "2020-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1568,
+    "first_signal_asof_date": "2020-05-29"
+  },
+  "2020-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1599,
+    "first_signal_asof_date": "2020-06-30"
+  },
+  "2020-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1618,
+    "first_signal_asof_date": "2020-07-31"
+  },
+  "2020-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1600,
+    "first_signal_asof_date": "2020-08-31"
+  },
+  "2020-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1592,
+    "first_signal_asof_date": "2020-09-30"
+  },
+  "2020-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1559,
+    "first_signal_asof_date": "2020-10-30"
+  },
+  "2020-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1584,
+    "first_signal_asof_date": "2020-11-30"
+  },
+  "2020-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1606,
+    "first_signal_asof_date": "2020-12-31"
+  },
+  "2021-01": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1620,
+    "first_signal_asof_date": "2021-01-29"
+  },
+  "2021-02": {
+    "axis_complete": false,
+    "scheduled_sessions": 15,
+    "missing_axis_dates": [
+      "2021-02-08",
+      "2021-02-09"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2021-02-26"
+  },
+  "2021-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1650,
+    "first_signal_asof_date": "2021-03-31"
+  },
+  "2021-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1681,
+    "first_signal_asof_date": "2021-04-29"
+  },
+  "2021-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1642,
+    "first_signal_asof_date": "2021-05-31"
+  },
+  "2021-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1616,
+    "first_signal_asof_date": "2021-06-30"
+  },
+  "2021-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1632,
+    "first_signal_asof_date": "2021-07-30"
+  },
+  "2021-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1594,
+    "first_signal_asof_date": "2021-08-31"
+  },
+  "2021-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1587,
+    "first_signal_asof_date": "2021-09-30"
+  },
+  "2021-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1588,
+    "first_signal_asof_date": "2021-10-29"
+  },
+  "2021-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1617,
+    "first_signal_asof_date": "2021-11-30"
+  },
+  "2021-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1597,
+    "first_signal_asof_date": "2021-12-30"
+  },
+  "2022-01": {
+    "axis_complete": false,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [
+      "2022-01-27",
+      "2022-01-28"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2022-02-07"
+  },
+  "2022-02": {
+    "axis_complete": true,
+    "scheduled_sessions": 15,
+    "missing_axis_dates": [],
+    "known_stock_count": 1633,
+    "first_signal_asof_date": "2022-02-25"
+  },
+  "2022-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1616,
+    "first_signal_asof_date": "2022-03-31"
+  },
+  "2022-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1631,
+    "first_signal_asof_date": "2022-04-29"
+  },
+  "2022-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1593,
+    "first_signal_asof_date": "2022-05-31"
+  },
+  "2022-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1619,
+    "first_signal_asof_date": "2022-06-30"
+  },
+  "2022-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1619,
+    "first_signal_asof_date": "2022-07-29"
+  },
+  "2022-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1610,
+    "first_signal_asof_date": "2022-08-31"
+  },
+  "2022-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1603,
+    "first_signal_asof_date": "2022-09-30"
+  },
+  "2022-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1582,
+    "first_signal_asof_date": "2022-10-31"
+  },
+  "2022-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1600,
+    "first_signal_asof_date": "2022-11-30"
+  },
+  "2022-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1611,
+    "first_signal_asof_date": "2022-12-30"
+  },
+  "2023-01": {
+    "axis_complete": false,
+    "scheduled_sessions": 15,
+    "missing_axis_dates": [
+      "2023-01-18",
+      "2023-01-19"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2023-01-31"
+  },
+  "2023-02": {
+    "axis_complete": true,
+    "scheduled_sessions": 18,
+    "missing_axis_dates": [],
+    "known_stock_count": 1661,
+    "first_signal_asof_date": "2023-02-24"
+  },
+  "2023-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1683,
+    "first_signal_asof_date": "2023-03-31"
+  },
+  "2023-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 17,
+    "missing_axis_dates": [],
+    "known_stock_count": 1678,
+    "first_signal_asof_date": "2023-04-28"
+  },
+  "2023-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1672,
+    "first_signal_asof_date": "2023-05-31"
+  },
+  "2023-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1696,
+    "first_signal_asof_date": "2023-06-30"
+  },
+  "2023-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1695,
+    "first_signal_asof_date": "2023-07-31"
+  },
+  "2023-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1642,
+    "first_signal_asof_date": "2023-08-31"
+  },
+  "2023-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1632,
+    "first_signal_asof_date": "2023-09-28"
+  },
+  "2023-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1620,
+    "first_signal_asof_date": "2023-10-31"
+  },
+  "2023-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1658,
+    "first_signal_asof_date": "2023-11-30"
+  },
+  "2023-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1710,
+    "first_signal_asof_date": "2023-12-29"
+  },
+  "2024-01": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1693,
+    "first_signal_asof_date": "2024-01-31"
+  },
+  "2024-02": {
+    "axis_complete": false,
+    "scheduled_sessions": 15,
+    "missing_axis_dates": [
+      "2024-02-06",
+      "2024-02-07"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2024-02-29"
+  },
+  "2024-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1748,
+    "first_signal_asof_date": "2024-03-29"
+  },
+  "2024-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1753,
+    "first_signal_asof_date": "2024-04-30"
+  },
+  "2024-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1753,
+    "first_signal_asof_date": "2024-05-31"
+  },
+  "2024-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1764,
+    "first_signal_asof_date": "2024-06-28"
+  },
+  "2024-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1772,
+    "first_signal_asof_date": "2024-07-31"
+  },
+  "2024-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1740,
+    "first_signal_asof_date": "2024-08-30"
+  },
+  "2024-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1742,
+    "first_signal_asof_date": "2024-09-30"
+  },
+  "2024-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1739,
+    "first_signal_asof_date": "2024-10-30"
+  },
+  "2024-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1723,
+    "first_signal_asof_date": "2024-11-29"
+  },
+  "2024-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1701,
+    "first_signal_asof_date": "2024-12-31"
+  },
+  "2025-01": {
+    "axis_complete": false,
+    "scheduled_sessions": 17,
+    "missing_axis_dates": [
+      "2025-01-23",
+      "2025-01-24"
+    ],
+    "known_stock_count": 0,
+    "first_signal_asof_date": "2025-02-03"
+  },
+  "2025-02": {
+    "axis_complete": true,
+    "scheduled_sessions": 19,
+    "missing_axis_dates": [],
+    "known_stock_count": 1762,
+    "first_signal_asof_date": "2025-02-27"
+  },
+  "2025-03": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1748,
+    "first_signal_asof_date": "2025-03-31"
+  },
+  "2025-04": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1753,
+    "first_signal_asof_date": "2025-04-30"
+  },
+  "2025-05": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1745,
+    "first_signal_asof_date": "2025-05-29"
+  },
+  "2025-06": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1726,
+    "first_signal_asof_date": "2025-06-30"
+  },
+  "2025-07": {
+    "axis_complete": true,
+    "scheduled_sessions": 23,
+    "missing_axis_dates": [],
+    "known_stock_count": 1698,
+    "first_signal_asof_date": "2025-07-31"
+  },
+  "2025-08": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1757,
+    "first_signal_asof_date": "2025-08-29"
+  },
+  "2025-09": {
+    "axis_complete": true,
+    "scheduled_sessions": 21,
+    "missing_axis_dates": [],
+    "known_stock_count": 1751,
+    "first_signal_asof_date": "2025-09-30"
+  },
+  "2025-10": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1753,
+    "first_signal_asof_date": "2025-10-31"
+  },
+  "2025-11": {
+    "axis_complete": true,
+    "scheduled_sessions": 20,
+    "missing_axis_dates": [],
+    "known_stock_count": 1745,
+    "first_signal_asof_date": "2025-11-28"
+  },
+  "2025-12": {
+    "axis_complete": true,
+    "scheduled_sessions": 22,
+    "missing_axis_dates": [],
+    "known_stock_count": 1748,
+    "first_signal_asof_date": "2025-12-31"
+  }
+}

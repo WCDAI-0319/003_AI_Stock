@@ -1,0 +1,47 @@
+{
+  "scope": "Descriptive counters/labels only; original checkpoint/producer/receipt/payload immutable",
+  "corrections": [
+    {
+      "file": "LOCAL_CHECKPOINT_008.json",
+      "point": "AfterB033",
+      "authoritative": {
+        "research_rounds_used": 34,
+        "wallets": 36,
+        "historical_wallets": 29,
+        "normal_history": 23,
+        "synthetic_history": 6,
+        "forward_wallets": 7,
+        "accounting_passes": 36,
+        "affected_tests": 75
+      },
+      "note": "Any inherited older helper/cost/counter fields superseded by batchreceipts, not a second computation"
+    },
+    {
+      "file": "LOCAL_CHECKPOINT_009.json",
+      "point": "AfterB036/beforeB037",
+      "authoritative": {
+        "research_rounds_used": 37,
+        "wallets": 37,
+        "historical_wallets": 30,
+        "normal_history": 24,
+        "synthetic_history": 6,
+        "forward_wallets": 7,
+        "accounting_passes": 37,
+        "affected_tests": 85
+      },
+      "note": "Inheritednormal_history21/checkpoint6/oldaggregatecounter fields stale; pointin-time topaccounting andnewcandidate correct"
+    },
+    {
+      "file": "CODE/forecast_study_20261026.py",
+      "text": "DONE B033 MAX",
+      "meaning": "B033 monthly ridge candidate, not MAX; ID d687021365e4035cfa1af1ce and scientific source/receipt unchanged"
+    },
+    {
+      "file": "CODE/revenue_context_20261026.py",
+      "text": "B037 forbids portfolio/Planner replay",
+      "meaning": "B039 revenue zero-wallet diagnostic forbidden-function error label only; same simulate/Planner prohibition, source/proof unchanged"
+    }
+  ],
+  "latest": "LOCAL_CHECKPOINT_011.json derives exact39 ledger and accounting receipts; simulator118.832seconds is simulationonly, not elapsedwalltime or tokenusage",
+  "scientific_replay": 0
+}

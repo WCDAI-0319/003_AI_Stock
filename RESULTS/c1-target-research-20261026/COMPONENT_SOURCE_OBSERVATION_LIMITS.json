@@ -1,0 +1,8 @@
+{
+  "status": "RESEARCH_STORED_QUOTE_VALIDITY_PROXY_NOT_UPSTREAM_CERTIFICATION",
+  "fixed_panel_sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+  "new_price_imputation": false,
+  "mask": "finitepositive rawO/C/V plusfinitepositive low andcoherenthigh/low, allscheduledsessions offormationmonth",
+  "limits": "Maskestablishes storedfield validity only. Itdoesnot prove upstreamvendor neverfilledquotes, firstpublicationvintage, 30minVWAP ortruePIT. Existingpanel researchassumptions andcompanyaction/index caveats retained; no source repaired/replaced or upgradedcertification.",
+  "new_source_permission": false
+}

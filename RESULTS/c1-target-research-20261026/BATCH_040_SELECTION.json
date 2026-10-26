@@ -1,0 +1,13 @@
+{
+  "status": "REJECTED",
+  "id": "967e38cf1e47cf1173ce7541",
+  "wins": 5,
+  "asset_multiple": 4.076007567567633,
+  "required_wins": 9,
+  "min_asset_multiple": 70,
+  "extra_best_wealth_gate": false,
+  "accounting": "PASS",
+  "new_olhc": 0,
+  "new_forward": 0,
+  "stop": "No revenue sign/acceleration/threshold/lag/age/missing/window variants or own2026. Independent method only."
+}

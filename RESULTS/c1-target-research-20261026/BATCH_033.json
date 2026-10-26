@@ -1,0 +1,36 @@
+{
+  "task": "c1-target-research-20261026",
+  "batch": 33,
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "version": "monthly_forecast_net_shadow_first_quality_strong_recycle",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 0,
+  "path": "OHLC",
+  "initial_capital": 1000000,
+  "cost_bps": 35,
+  "context_sources": {
+    "CODE/monthly_forecast_20261026.py": "20440f9521edc33e0f6325cd6d1cc95ca1d6f0ab36af2663dfbb54d1575f9d12",
+    "CODE/forecast_targets_20261026.py": "e95c8d35e86bed55682d498e8de1bc1481065be35aaa4074ac47b855c0b52a24",
+    "CODE/forecast_context_20261026.py": "5e97c211c6a29357662e07ab9e9a9e00c7aeb810a64ae35ae2183d4055c16299",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/repaired_baseline_20261021.py": "2a8219ea5b3b7ea3d488d39df94542f6613ede992be84c0308ad60b8847395b1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/MONTHLY_SHRINK_FORECAST_DESIGN.md": "a944737dd4decf3fb641483869981558337a06a6bcbcecee35dd06bd99ecb48c"
+  },
+  "input_diagnosis_sha256": "c099d23f4cc921330339667c85636fe7be853d1b0f6c82e6b0be5f8bfaa2712e",
+  "design_sha256": "a944737dd4decf3fb641483869981558337a06a6bcbcecee35dd06bd99ecb48c",
+  "runner_sha256": "bd7f416d4f20cf42f59515d20640581238ba9fa783cdd781901355cd5312ae43",
+  "review_integration_sha256": "4cf5397e57194ef6ed900cae34fa18b209e657adf2f0a7d6dafb3553e973bad6",
+  "historical_selection": {
+    "strict_wins": 9,
+    "min_asset_multiple": 70,
+    "strict_better_asset_multiple": 178.05427629532156
+  },
+  "stop": "Ifrejected no feature/lambda/window/minsample/tie/rank variants or own2026. Ifselected needOLHC/accounting/source/causalchecks beforefreeze; futureeval uses frozenlast2025fit not2026training.",
+  "resource_estimate": "One2194row continuouswallet, originalcachedlong/source, seconds-minutes localCPU; no accountreplays/newdata",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

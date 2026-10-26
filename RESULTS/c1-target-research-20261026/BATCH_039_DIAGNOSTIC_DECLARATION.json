@@ -1,0 +1,24 @@
+{
+  "task": "c1-target-research-20261026",
+  "batch": 39,
+  "parent_id": "8f329b1f8fdc702d0919b7be",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "max_new_native_generation": 1,
+  "producer_sources": {
+    "CODE/daily_revenue_20261026.py": "c9e5e96987545441a53c5d5aa795c37c65785f8d6a5394c44a4dca82dc1669b4",
+    "CODE/revenue_context_20261026.py": "3471eeb9ad5c6c3649694ff0932992e4c639f30259ee031ddae375d6831b107b",
+    "CODE/forecast_targets_20261026.py": "e95c8d35e86bed55682d498e8de1bc1481065be35aaa4074ac47b855c0b52a24",
+    "CODE/monthly_max_20261026.py": "dfe468cb2fd4c35a895070981746c88721a22fcc85224cfa0a6524347b177eb1",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+    "CODE/repaired_baseline_20261021.py": "2a8219ea5b3b7ea3d488d39df94542f6613ede992be84c0308ad60b8847395b1",
+    "CODE/net_shadow_20261026.py": "eb65b7b618949689fcf2f8dda1a07fb595a46e3674fdfeb102a71046f3f6236e",
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "RESULTS/c1-target-research-20261026/REVENUE_RANK_DESIGN.md": "0d434298de0cabf1287f06f51d2cd4d63080c9067a10dcd157b4407c477f0db7"
+  },
+  "financial_source_sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a",
+  "tests": "4PASS after missingmoduleRED",
+  "acceptance": "ALLsource/ageclock/prefix400/wholefinancialpool/owncarry/stockclass unchanged AND active/native/raw effects; no account untilseparateB040",
+  "resource": "Existing local2194x2040 cache; one input diagnosis, seconds-minutes, zero portfolio/model/2026"
+}
