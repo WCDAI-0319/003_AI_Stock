@@ -1,11 +1,11 @@
 # Independent paired historical 70/30 robustness
 
 task_id: c2-paired-robustness-20261026
-status: RUNNING
-writer_status: ACTIVE
-writer_stopped: false
-completion_sha: null
-result_source_sha: null
+status: COMPLETE
+writer_status: STOPPED
+writer_stopped: true
+completion_sha: 23c76b8cc537e6bd888606afa3dedee8ed1b3d98
+result_source_sha: 23c76b8cc537e6bd888606afa3dedee8ed1b3d98
 executor: C_AIStock_2 / Codey; original sole Writer/calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_receipt_turn_id: 01a17671-fbd7-72e1-b65a-68241b95a67c
@@ -152,3 +152,12 @@ decision: CONDITIONAL_HISTORICAL_RETAIN_NO_AUTO_ADOPTION
 ROUND1 two new independent engine accounts match53 dailyNAV andmetrics; 53 remainsNAV-derived/0newaccounts. ROUND2 decision-relevant remainder gap addressed in same frozen scope withoutGO; sameoriginal freshcash1m/qty0/receivables0/payables0/controllers, warmedpast exogenoussignals andunscoredprioranchor. No prior segment accountstate inherited. PrefixA49.671293969 vsparent48.574640104; remainderA3.505203541 vsparent3.455083970. Bothcost-net positive; MDD reportednotgate. No trueOOS/SPEC/2026/Championclaim.
 
 Four original-validator saved-fill accountingPASS, partition/anchor/past-index/zero-state/source/byte checksPASS, nofulltests/package/CI. Allfouruniqueattempts successful, eachcountedonstart; no attemptrefund/retry. OnlynewRESULTStask/currentSTATE written; originalCODE/MODEL/tests/raw/oldTASK/REPORT/INPUT unchanged. Current56turn not47/50/53 replay; helper/API/publish-inspect/permission/CI/finalize notcalled. Actualcommand exits0 and elapsed/nonresettingbudgetinRESULT_SUMMARY. Calculation stopped; publication andWriterstop only remain.
+
+## 本單正式交付並停止
+
+stopped_at: 2026-10-26T04:40:36.630026+00:00
+stopped_at_taipei: 2026-10-26T12:40:36.630026+08:00
+stop_reason: FIXED_TWO_SEGMENT_PAIRED_EVIDENCE_AND_REQUIRED_CHECKS_COMPLETE
+upper_acceptance: UNKNOWN
+
+本單scoped COMPLETE，原Writer已停止；兩輪4個新獨立歷史帳戶，0失敗／重試／新增2026。科學工作及必要核驗959.847秒，未超180分鐘，之後只保存發布停止。成果source 23c76b8cc537e6bd888606afa3dedee8ed1b3d98 正常non-force push至003 main、遠端head相同，本單全部交付物／STATE完整Git讀回與本機bytes一致。前段重現53、餘段獨立fresh初始化配對、四帳戶保存成交核帳與局部檢查PASS；不是舊NAV導出、全期尾段切片、全測/package或sourceCI PASS。MDD只報、條件式保留不等於自動採納／達SPEC／2026／LIVE。本單所有提交skip CI，未開／重試CI或finalize，原CI39946714777帳務0steps未PASS及PIT UNKNOWN、前案history保持。原生turn宿主實際結束不由目前inProgress推定completed；上層核收／送達UNKNOWN。沒有第三輪、下一題、額度重置或新Writer，原Agent交必要摘要／來源由總管裁定；此處未代發Slack或轉交受拒原文／完整私有回執／raw。

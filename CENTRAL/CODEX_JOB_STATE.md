@@ -1,7 +1,7 @@
 # Codex Job State
 
 task_id: c2-paired-robustness-20261026
-status: RUNNING
+status: COMPLETE
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -17,10 +17,10 @@ accepted_publication_commit: ba2b524ade974725e93174cae765389c39387896
 native_receipt_turn_id: 01a17671-fbd7-72e1-b65a-68241b95a67c
 task_path: RESULTS/c2-paired-robustness-20261026/TASK.md
 report_path: RESULTS/c2-paired-robustness-20261026/REPORT.md
-completion_sha: null
-result_source_sha: null
-writer_status: ACTIVE
-writer_stopped: false
+completion_sha: 23c76b8cc537e6bd888606afa3dedee8ed1b3d98
+result_source_sha: 23c76b8cc537e6bd888606afa3dedee8ed1b3d98
+writer_status: STOPPED
+writer_stopped: true
 publication_base_commit: 196166888379ec081cea729e434a784d60df4efe
 previous_input_blob_sha: 14ff253783291ba6ffd2d69f56445fcff5b09382
 predecessor_task_id: c2-prefix70-paired-20261026
@@ -111,3 +111,12 @@ failed_strategy_attempts: 0
 decision: CONDITIONAL_HISTORICAL_RETAIN_NO_AUTO_ADOPTION
 
 前段新獨立帳戶逐日／指標吻合53；餘段用原fresh相同初始化，與全期NAV尾段切片分開。A兩段均較父項扣成本收益高，MDD只呈取捨。2輪／4新歷史／0新2026，四帳戶保存成交核帳及局部核驗PASS，未整套tests/package或開CI；總時鐘未重設且低180分鐘。計算停止，來源／局部核驗／CI未驗／上層UNKNOWN分列REPORT與RESULT_SUMMARY。前案歷史、原CI欠項、INPUT及算法不變；發布後記真實source與Writer停止。
+
+## 本單正式交付並停止
+
+stopped_at: 2026-10-26T04:40:36.630026+00:00
+stopped_at_taipei: 2026-10-26T12:40:36.630026+08:00
+stop_reason: FIXED_TWO_SEGMENT_PAIRED_EVIDENCE_AND_REQUIRED_CHECKS_COMPLETE
+upper_acceptance: UNKNOWN
+
+本單scoped COMPLETE，原Writer已停止；兩輪4個新獨立歷史帳戶，0失敗／重試／新增2026。科學工作及必要核驗959.847秒，未超180分鐘，之後只保存發布停止。成果source 23c76b8cc537e6bd888606afa3dedee8ed1b3d98 正常non-force push至003 main、遠端head相同，本單全部交付物／STATE完整Git讀回與本機bytes一致。前段重現53、餘段獨立fresh初始化配對、四帳戶保存成交核帳與局部檢查PASS；不是舊NAV導出、全期尾段切片、全測/package或sourceCI PASS。MDD只報、條件式保留不等於自動採納／達SPEC／2026／LIVE。本單所有提交skip CI，未開／重試CI或finalize，原CI39946714777帳務0steps未PASS及PIT UNKNOWN、前案history保持。原生turn宿主實際結束不由目前inProgress推定completed；上層核收／送達UNKNOWN。沒有第三輪、下一題、額度重置或新Writer，原Agent交必要摘要／來源由總管裁定；此處未代發Slack或轉交受拒原文／完整私有回執／raw。
