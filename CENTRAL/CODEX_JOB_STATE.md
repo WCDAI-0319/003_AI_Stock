@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
+status: RUNNING
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
+writer_status: ACTIVE
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/REPORT.md
 work_class: L3
@@ -120,3 +120,12 @@ stopped_at: 2026-10-26T11:37:50.162599+00:00
 handoff_path: RESULTS/c1-target-research-20261026/METHOD_BLOCKER_AND_HANDOFF.md
 
 Expert-netting review actually completed/rejected:existingPlanneralreadyonefinalerror/asset and unifiedreservations, no identifiedduplicate-demand defect; remainingdynamicmix lacks independentbasis underdeclared stoprules. Root verifiedsource. No netting numericaldiagnosis/wallet/forward.11actualmethodfinals9CALL_BOUND2formalunbound; allhelpersdone. Current supported hypotheses evaluated, no grounded lawfulnextcandidate identified; this is a method-evidence gap,notround/quota/CIstopor universalimpossibility. Preserve34accountingPASS/55tests/packagePASS,normal178x9and own2026+63.034535%FAIL,sourceexception1/1,originalowner/task/input unchanged. ExistingAgent/ClawCommander needs adjudicate a different mechanism plus legalhistoricalevidence beforeoriginalwritercontinues; no newroutineGO/task/writer or blindvariants. NumericalwriterSTOPPED,goalfalse,completion_sha=null; no backgroundprocess/Slackdelivery claim.
+
+## Human DO resumes same-task method discovery
+
+resume_native_turn_id: 01a17813-85b1-7f63-ae3f-b88343b176b6
+resume_scope: IN_ENVELOPE_METHOD_DISCOVERY
+previous_method_gap_resolved: false
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17813.json
+
+Current humanDO observedinProgress viaactualread_thread, originalowner/input/task retained. RUNNING/ACTIVEmeansactualmethodresearch, notnewstrategyaccountorclaimoldgapresolved. Preserve29units/34wallets/34accountingPASS/55tests/sourceexception1of1; noparentaccountreplay,newquotes/permissions/CI/modelupgrade. Newindependenthypothesis mustbe grounded/predeclared beforeanynewnumericalstrategywork. ExistingnegativeboundaryandoldBLOCKEDhandoffremainhistoricalevidence.
