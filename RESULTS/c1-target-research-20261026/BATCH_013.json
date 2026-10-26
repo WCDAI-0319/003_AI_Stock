@@ -1,0 +1,13 @@
+{
+  "batch": 13,
+  "declared_at": "2026-10-26T08:01:36.599355+00:00",
+  "version": "confirmed_regime_first_quality_market_probe",
+  "rule": "Originalprobe/cash internalbad/confirm/restore state updates everypreopen usingt-1. Duringexisting2UPmarket_allowed only, use originalpreprobe targetvector instead ofpostprobe/recycledvector; when notconfirmed/UNKNOWN useoriginalpostprobe cashweights. First-onlyweakBUYgate remains. No STOCKstate reset, no price/window/newthreshold/yearrule. Samecore/long/deadband/quota/accounting, sourceexposure<=1.",
+  "historical_basis": "Marketconfirmed allocation achieves9wins wherefullDriftA8; guardedsourcetargetcashrecycling159.08x9>146.80x9; first-onlyqualitypositive160.32657x9bothpaths. Test whether separating stockriskstate fromtemporaryapplicationduringconfirmed broadregime preservesvalidtargetinformation; differsfromexistingwholemarketcap andfromreallocatingonlySTRONGsurvivors. No2026particulars used.",
+  "control": "confirmed_regime_first_quality_strong_recycle160.32657409440688x9",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "Require9wins>=70andmultiple>160.32657409440688 before ownonce2026;otherwise reject",
+  "estimated_seconds": 15,
+  "risks": "Bypass canretainweak/bad targets andincreaseexposure; historymust justify. Notclaimingriskimproves; MDD disclosedonly."
+}

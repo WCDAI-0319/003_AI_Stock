@@ -1,0 +1,23 @@
+{
+  "period": "historical",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "source_inputs": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+  },
+  "producer_sha256": "ef9c2ef26aaaaac51b596801c0b9b2a9b2eed1b24c710cd8ee61ec8e4b94adb9",
+  "module_sha256": "b27bd62f63af6b2b17bbe1eba1065d3c58d9da8ebff8d7b1174f08ef34acfb1b",
+  "context_sha256": "7a7d6e7e98b0737bdd936697819f479b597e25f2e89db44f2b12eec54d59f7d5",
+  "partial_change_events_with_nonzero_common_weight_difference": 750,
+  "events_with_difference_reaching_original_confirmed_branch": 381,
+  "old_common_target_reset_L1_sum": 195.73743977502565,
+  "candidate_common_target_difference_L1_sum": 252.6998506105831,
+  "same_native_membership": true,
+  "same_native_exposure": true,
+  "entrant_native_weights_exact": true,
+  "signal_clock": "rowj uses nativej andadjustedprices<=j; enginepreopen t consumes targett-1, noactualholdings orqualityfeedback",
+  "conclusion": "IDENTIFIABLE_RESET_MECHANISM",
+  "limits": "L1 sums are target-weight changes only, not saved trade/fee/return/annualalpha. Whole downstreamshadow/probe path can change; no finalportfolio membershipidentity claim."
+}

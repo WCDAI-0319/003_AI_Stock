@@ -1,0 +1,13 @@
+{
+  "batch": 10,
+  "declared_at": "2026-10-26T07:52:04.905479+00:00",
+  "version": "price_only_quality_strong_recycle",
+  "rule": "Only core signal financialfactor ablation: same frozenC1config but revenue=none, use originalmixture score, remove i1_i2rankfinancialboost entirely. Keep absoluteprice/liquidity/coverage/MA/shock/membershiplifecycle/scoreweighting; recompute newcore/drift/shadow andsame2UPallocation. Originallong/probe/Q/STRONGrecycle/deadband.05/quota6/35bps unchanged. No age threshold edits/newdata.",
+  "historical_basis": "PriorC2sourceaudit194254rows allPIT_PROXY,firstvintageUNKNOWN; historical native targetconfirmed84.8574%/other7.2039%,stale0. Thisdoesnot support tighteragegate. Test a source-confidence ablation ofuncertifiedfinancialboost ratherthan inventPIT, independently of2026pricesorreturns. Exactsamefullpolicy ablation not identified inpriorC2/roadmap reports.",
+  "control": "historicalselected159.08195767298426x9",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "Only9wins>=70andmultiple>159.08195767298426 thenfreezeonce2026;otherwise no2026",
+  "estimated_seconds": 20,
+  "limits": "Doesnotprovefinancialdatawrong orprice-onlybetter; sourceconfidence ablation maylose validinformation, allnegativeevidenceretained"
+}

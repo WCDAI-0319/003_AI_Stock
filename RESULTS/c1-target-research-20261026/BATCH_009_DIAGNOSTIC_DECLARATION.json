@@ -1,0 +1,12 @@
+{
+  "batch": 9,
+  "declared_at": "2026-10-26T07:43:13.710182+00:00",
+  "question": "Can fixedactual C1signals_cash mixture score support causal60paired-log-return beta residualization, anddoes it materiallyalter existingeligible candidate ranks?",
+  "source_binding": "MODEL/c1_execution_activation_20261014/strategies.json preopen mixture m10_20_60 weights .5/.35/.15,lookback60,period1,revenuei1_i2,buffer3_fixed; fixedrepair producer uses signals_cash.features/targets with exactfinancialPITcache. Existing correctedcontroller index equalsguard index, causal close*cumprod(actions) forwardcarry only.",
+  "rule": "Strict60completepaired returns, requiring each rawclose pair observedstockand0050; covariance/variance ofadjustedlogreturns. No futureprices; if any originalokcandidate beta missing ormarketvariancezero, entireday original score unchanged. Only originalscore changedbeforefinancialpercentile, all originaleligibility intact.",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "new_data": 0,
+  "selection": "Inspect finitecoverage/betadispersion/rankchanges only; no futureprofit or2026. No account untilactualsourceandfeasibility established.",
+  "estimated_seconds": 10
+}

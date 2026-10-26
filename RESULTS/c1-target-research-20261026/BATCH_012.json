@@ -1,0 +1,14 @@
+{
+  "batch": 12,
+  "declared_at": "2026-10-26T07:58:54.655074+00:00",
+  "question": "Necessarypaired historicalOLHC proof for adoptedfirst-onlyquality interaction; olderfirst-only lacked ownpathproof.",
+  "versions": [
+    "confirmed_regime_quality_strong_recycle",
+    "confirmed_regime_first_quality_strong_recycle"
+  ],
+  "rule": "No parameter/strategy changes; onlyfixedintradaypathOLHC. ReuseownOHLCresults; oneOLHChistoricalaccountperversion. No2026pathretests.",
+  "new_historical_accounts": 2,
+  "new_forward_accounts": 0,
+  "selection": "Compare samepath firstonly againstallBUYparent, strict9wins andwealthdifference. Report effect sign andlimitations; doesnotrepair2026targetfailure.",
+  "estimated_seconds": 15
+}

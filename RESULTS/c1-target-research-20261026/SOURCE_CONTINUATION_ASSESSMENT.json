@@ -1,0 +1,68 @@
+{
+  "status": "SOURCE_FOUND_BUT_NEW_SOURCE_PROTOCOL_AND_REPLAY_AUTHORITY_NOT_ASSUMED",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "new_downloads": 0,
+  "active_input_changed": false,
+  "existing_historical_financial_maximum_availability": "2025-12-11",
+  "historical_first_vintage": "UNKNOWN_PIT_PROXY_RESEARCH_ONLY",
+  "captures": [
+    {
+      "metadata_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\forward_pit\\SRC_TWSE_MONTHLY_REVENUE\\20260914T101947_0000\\metadata.json",
+      "metadata_sha256": "e8b9fe6f1c1749d9537c35f8534e2f7d0a4c8325516c25ea4257359a320d7a8d",
+      "payload_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\forward_pit\\SRC_TWSE_MONTHLY_REVENUE\\20260914T101947_0000\\payload.raw",
+      "payload_sha256": "fe926068274f9081c9609e9805bc10f38e16fd6e4990abe0f406b2ffe7a27c4f",
+      "retrieved_at": "2026-09-14T10:19:47+00:00",
+      "capture_result": "CAPTURED_FIRST_OBSERVATION_PENDING_REPEAT",
+      "available_at_rule": "Conservative next Taiwan tradable session after prospective first-seen capture; source release time remains pending evidence.",
+      "published_at": "Sun, 13 Sep 2026 21:24:35 GMT"
+    },
+    {
+      "metadata_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\forward_pit\\SRC_TWSE_MONTHLY_REVENUE\\20260914T102033_0000\\metadata.json",
+      "metadata_sha256": "05b166671a312cc944837f5596aeb28eee2f39a3a08e058562e6449b37e8ea2b",
+      "payload_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\forward_pit\\SRC_TWSE_MONTHLY_REVENUE\\20260914T102033_0000\\payload.raw",
+      "payload_sha256": "fe926068274f9081c9609e9805bc10f38e16fd6e4990abe0f406b2ffe7a27c4f",
+      "retrieved_at": "2026-09-14T10:20:33+00:00",
+      "capture_result": "CAPTURED_FIRST_OBSERVATION_PENDING_REPEAT",
+      "available_at_rule": "Conservative next Taiwan tradable session after prospective first-seen capture; source release time remains pending evidence.",
+      "published_at": "Sun, 13 Sep 2026 21:24:35 GMT"
+    },
+    {
+      "metadata_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\forward_pit\\SRC_TWSE_MONTHLY_REVENUE\\20260914T135457_0000\\metadata.json",
+      "metadata_sha256": "7095d6659ed1fa9773e2499c4cff4766560e4a5885c3467735e40286028a2015",
+      "payload_path": "C:\\Users\\User\\Desktop\\OPEN_AI\\TW_Stock\\DATA\\raw\\forward_pit\\SRC_TWSE_MONTHLY_REVENUE\\20260914T135457_0000\\payload.raw",
+      "payload_sha256": "fe926068274f9081c9609e9805bc10f38e16fd6e4990abe0f406b2ffe7a27c4f",
+      "retrieved_at": "2026-09-14T13:54:57+00:00",
+      "capture_result": "CAPTURED_FIRST_OBSERVATION_PENDING_REPEAT",
+      "available_at_rule": "Conservative next Taiwan tradable session after prospective first-seen capture; source release time remains pending evidence.",
+      "published_at": "Sun, 13 Sep 2026 21:24:35 GMT"
+    }
+  ],
+  "distinct_payloads": 1,
+  "observed_at_taipei": "2026-09-14T18:19:47+08:00",
+  "proposed_conservative_available_date": "2026-09-15",
+  "table_date": "2026-09-13_NOT_ISSUER_FIRST_PUBLICATION",
+  "month": "2026-08",
+  "rows": 1074,
+  "matched_fixed_universe": 1043,
+  "finite_current_yoy": 1072,
+  "prior_month_yoy_available_rows": 0,
+  "prior_month_yoy_limitation": "Capture provides prior-month revenue LEVEL and current-month YOY, not prior-monthYOY. Never relabel MoM asYoY orcarryNov2025asJuly2026. PriorYoY staysUNKNOWN; cannotmarkconfirmedacceleration.",
+  "formal_capture_status": "CAPTURED_FIRST_OBSERVATION_PENDING_REPEAT retained, no upgrade to formalREADY/true first-vintage; three observed equalhashcaptures do not rewriteTWgovernance",
+  "later_complete_snapshot": {
+    "manifest_sha256": "fd6006434f030bf641a0532a96dff95f3f1301e6d15d0fe534be3339acaf6ece",
+    "csv_sha256": "c01381f61c37e3b672263c059356181577cadae39d41676af5ccd5157af95e9b",
+    "rows": 1071,
+    "available_at": "2026-10-13",
+    "within_fixed_cutoff": false,
+    "backfill_allowed": false
+  },
+  "preview_path": "DATA/local/c1-target-research-20261026/source_preview/august_2026_observed_preview.csv",
+  "preview_sha256": "88f1a35fdea089255f1a2ece71bfde216054977620c66482608593014dc097d2",
+  "guard": "INPUTline41 sameidentity once2026/exactreuse: do not rename samefrozenstrategy to silentlyrerun withnewfinancialinputs. Any source-correction replay needs explicitprotocol/authority first; no assumption ofpermission fromdataexistence.",
+  "frozen_candidate": "confirmed_regime_first_quality_strong_recycle",
+  "historical_id": "60ce875748ded23e26ec4d2b",
+  "existing_forward_id": "78395e937faba7f17fea6726",
+  "next_required": "Choose explicit new-source correction protocol or distinct source-grounded method route. No allstrategiesexhausted/impossibility claim; no round/accountbudget gate.",
+  "producer_sha256": "055d75c51a04519fffe107ba7dc0e8a237f51a48121cea445406d655629f3aa2"
+}

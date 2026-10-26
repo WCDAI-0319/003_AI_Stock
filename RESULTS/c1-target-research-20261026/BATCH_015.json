@@ -1,0 +1,18 @@
+{
+  "batch": 15,
+  "declared_at": "2026-10-26T08:39:27.364107+00:00",
+  "kind": "EXPLICITLY_AUTHORIZED_NEW_SOURCE_CORRECTION_NOT_PARAMETER_RESEARCH",
+  "version": "observed_august_source_first_quality_strong_recycle",
+  "frozen_strategy": "confirmed_regime_first_quality_strong_recycle",
+  "historical_id": "60ce875748ded23e26ec4d2b",
+  "existing_forward_id": "78395e937faba7f17fea6726",
+  "authority": "SOURCE_CORRECTION_AUTHORIZATION.json",
+  "rule": "One9/14localobservedAugustsource only,available9/15 signaldaterow/earliest9/16orders. MissingpriorJulyYoY UNKNOWN, originalfinancialweightformula/strategyunchanged. No10/13snapshot/no newprices/noextension/no parameterselection. Exacthistoricalwalletreused; onlysourceaffectedtail targets resumedfromsavednative/driftstate, no historical accountreplay.",
+  "new_historical_accounts": 0,
+  "max_new_forward_accounts": 1,
+  "selection": "Notnewstrategyselection: fixedhistorical160.326574x9frozen, newsourceone diagnosticregardlessresult; neverrepeat orretune towin",
+  "estimated_seconds": 20,
+  "required_checks": "Sourceclock/unknown/prefix/tailcausality/frozenpolicy/affectedtests/savedaccounting",
+  "stop_if_no_target_change": "Proveinputeconomicmatrixidenticalandreuseoldforward, do notspendaccount",
+  "source_first_vintage": "UNKNOWN_CAPTURE_OBSERVATION_NOT_INITIAL_PUB"
+}

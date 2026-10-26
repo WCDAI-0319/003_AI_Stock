@@ -1,0 +1,31 @@
+{
+  "new_accounts": 0,
+  "new_forward": 0,
+  "period": "historical",
+  "source_inputs": {
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+  },
+  "producer_sha256": "f5163cd49bf0b7fe4a582d513e5cec6d5e716c78df2c13b260cd206caa000282",
+  "beta_module_sha256": "4485b445b22e484249537e2c5e5df598ffe8f96e01f7398b1a58ab39532f5aa9",
+  "beta_cache_sha256": "c9f8c22d2e7255770f31dbb4f5fa88c281ef2ae158df826874b870f3cf85f936",
+  "actual_signal_source": "CODE/c1_independent_cash/signals_cash.py mixture before i1_i2 percentile/factor, fixed model binds exact cfg",
+  "source_signal_sha256": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+  "source_index_formula": "CODE/src/signals.py price_return_index; currentf and originalguard index verifiedequal; close*cumprod(actions), forwardcarry only, beta requires actual adjacentrawquotes",
+  "window": 60,
+  "historical_days": 2194,
+  "days_with_candidates": 2134,
+  "active_residual_days": 646,
+  "fallback_days_with_candidates": 748,
+  "changed_raw_top6_order_days": 455,
+  "candidate_stock_days": 481464,
+  "finite_beta_candidate_stock_days": 462171,
+  "mean_crosssection_beta_std_on_active_days": 0.41528127735029596,
+  "financial_transform_not_yet_simulated": true,
+  "conclusion": "SOURCE_BOUND_RANK_MECHANISM_ACTIVE",
+  "limits": "Raw prefinancial rank diagnosis only. No forwardreturn profitability, no strategy targets/account replay. Whole-day originalscore fallback when anyoriginalok betaUNKNOWN; no relaxedmissingness."
+}

@@ -1,0 +1,10 @@
+{
+  "selected_at": "2026-10-26T07:55:57.955575+00:00",
+  "version": "confirmed_regime_first_quality_strong_recycle",
+  "historical_id": "60ce875748ded23e26ec4d2b",
+  "historical_receipt_sha256": "da6ac56b7229126be4b36210ad640659b1b0840be55681bab2dba13bab126807",
+  "wins": 9,
+  "multiple": 160.32657409440688,
+  "reason": "160.326574x9>159.081958x9; selectedbeforeonceown2026",
+  "exact_archived_qualification_check": "PASS_FIRST_ENTRY_ONLY_ETF_SELL_EXISTING_ADD"
+}

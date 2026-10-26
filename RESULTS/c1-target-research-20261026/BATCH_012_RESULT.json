@@ -1,0 +1,13 @@
+{
+  "status": "PASS_PAIRED_PATH_EFFECT",
+  "all_buy_parent_olhc_id": "103da8b1cbded03b8636da16",
+  "first_only_olhc_id": "03595e27b6d2873fbda0536f",
+  "all_buy_olhc_multiple": 157.82799844618208,
+  "first_only_olhc_multiple": 159.0908574459134,
+  "wins_both": 9,
+  "first_only_higher_both_paths": true,
+  "new_historical_accounts": 2,
+  "new_forward": 0,
+  "benchmark_path_proof": "BENCHMARK_PATH_INVARIANCE.json",
+  "limits": "Twoassumedintradaypaths remain researchproxies; no statistical independence or2026success."
+}

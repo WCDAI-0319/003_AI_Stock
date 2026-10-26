@@ -1,0 +1,13 @@
+{
+  "status": "HISTORICAL_SOURCE_DRIVER_COVERAGE_ONLY",
+  "positive_core_days": 2134,
+  "positive_core_stock_days": 12804,
+  "invalid_financial_core_stock_days": 0,
+  "source_failure_days": 0,
+  "source_failure_exposure_sum": 0.0,
+  "source_clock": "Original120day modeledPITproxy, firstvintageUNKNOWN; no truePITupgrade",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "implication": "Ifnohistoricalfailure, abstentionbranch needs independentlypredeclared synthetic historicalsourceoutage stress; cannot claimactualoutage validation from9wins.",
+  "financial_cache_sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a"
+}

@@ -1,0 +1,12 @@
+{
+  "batch": 16,
+  "declared_at": "2026-10-26T08:49:05.226429+00:00",
+  "question": "Do all positive historical coretargets have complete freshfinancialdriver inputs, anddoes signals_cash silentlyuseprice-onlyranking when source unavailable? Assess source-quality abstention as distinctpolicy onlyafterindependent review/stress, notanother source correction.",
+  "original_data_only": true,
+  "new_actual_source_records": 0,
+  "new_accounts": 0,
+  "new_forward": 0,
+  "new_source_correction_replay": 0,
+  "rule": "Existing120day freshness plusfinite current/priorYoY; missing isSOURCE_UNKNOWN notfinancialWEAK. No newthreshold, no dates/tickerexceptions.",
+  "anti_overfit": "Mechanistic basis from originalsourceaudit+priceonly4wins ablation; no2026return/subperiod/stock tuning. New sourcecorrectionallowance alreadyconsumed andnotreused."
+}

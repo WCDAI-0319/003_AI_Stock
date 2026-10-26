@@ -1,0 +1,12 @@
+{
+  "batch": 11,
+  "declared_at": "2026-10-26T07:55:06.903213+00:00",
+  "version": "confirmed_regime_first_quality_strong_recycle",
+  "rule": "Only replace existingallknownWEAKpositiveBUYveto with exactarchived knownWEAKfirstBUYveto: maskonly actualpriorqty<1, existingposition additions unchanged. Use originala02c7858archive function, no newthreshold. Allconfirmedallocation/probe/STRONGrecycle/financialcore/long/deadband/quota/prices unchanged.",
+  "historical_basis": "Pre-existingC2ROUND2 independentofcurrent2026: firstonly native150.042578vsallBUY149.284283; drift166.658125vs166.306636, positiveboth. ItwasexplanatoryandnotadoptedbecauseownOLHCmissing; newtaskallowsfinite necessaryinteractionandrobustness. Test onnewhistoricalpositiveguardedrecycle159.081958x9, notredo oldcase.",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "Only9wins>=70andmultiple>159.08195767298426 selected; otherwise reject without2026",
+  "robustness": "Ifselected/targetmet, necessarylocalOLHC andpairedcausal/sourcechecks mustcompletebeforeCOMPLETE; no pretendingoldfirstonlyhadpathproof.",
+  "estimated_seconds": 10
+}

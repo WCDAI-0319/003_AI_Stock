@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "source-guard-method-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "f1e2888ad5cb132c4c69b26474a24a358c2bd9cb393d340804328ea67e21ee93",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "REJECT_THIS_PROPOSAL_NO_NEW_ACCOUNTS_UNTIL_INDEPENDENT_DESIGN_BASIS",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_adoption": "Acceptspecificgaps: ETF/macro/exposurechoice needsindependentriskbasis; sourcestress isnotnormalhistory orOOS; selectedcoregate only/emptycore explicit; no fullchainNAVindependenceclaim fromunreadparts. Mainwillseekexistingpolicyorwriteindependentexposuredesign beforeanynewperformance. No thirdhelperidentity."
+}

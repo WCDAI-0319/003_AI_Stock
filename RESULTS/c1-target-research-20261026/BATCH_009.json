@@ -1,0 +1,13 @@
+{
+  "batch": 9,
+  "declared_at": "2026-10-26T07:46:15.492048+00:00",
+  "version": "beta_residual_quality_strong_recycle",
+  "rule": "Change only core mixture score before originalfinancialpercentile/factor to originalscore-beta60*0050same-mixturescore. Betastrict60pairedadjustedlogreturns,actualadjacentquotesrequired. IfanyoriginalokcandidatebetaUNKNOWN useoriginalscorewhole-day. Frozenmixtureweights/absmomentum/MA/liquidity/vol/shock/financialPIT/period1/buffer3/scoreweighting/n6 unchanged. Recompute newcore driftandshadow; sameexisting2UP choosesdriftelsenative. Originallong/probe/Q/deadband.05/quota6/STRONGrecycle/35bps unchanged.",
+  "historical_basis": "Independenthelper signalcode design; rootactualsignals_cash/modelbinding verified; strict history646active days/455rawtop6rankchanged/meanbetadispersion.41528. No2026metric/stock/yearparameter. Thischangescorecandidate selection, not execution/weightgrid.",
+  "control": "confirmed_regime_quality_strong_recycle159.08195767298426x9wins",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "Only9wins>=70andmultiple>159.08195767298426 selectedbeforeownonce2026;otherwise reject",
+  "estimated_seconds": 30,
+  "required_checks": "beta sensitivity/unknown/fallback/prefix tests; actualnewtargetprefix; savedaccounting and source provenance"
+}

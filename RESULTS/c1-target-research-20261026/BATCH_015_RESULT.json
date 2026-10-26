@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETED_ONCE_TARGET_NOT_MET",
+  "id": "599d3d1541e71066f645f9d1",
+  "historical_id": "60ce875748ded23e26ec4d2b",
+  "history_reused": true,
+  "return_": 0.7160200180353704,
+  "prior_return": 0.6904571734353708,
+  "change_percentage_points": 2.556284459999958,
+  "benchmark_return": 0.7629156310850786,
+  "gap_percentage_points": 4.689561304970824,
+  "new_source_accounts_used": 1,
+  "max_new_source_accounts": 1,
+  "authority_consumed": true,
+  "no_more_source_replay": true,
+  "new_historical_accounts": 0,
+  "source_only_no_parameter_changes": true,
+  "saved_accounting": "PASS",
+  "all_goal_met": false
+}

@@ -1,0 +1,128 @@
+{
+  "completed_at_utc": "2026-10-26T07:55:37.191200+00:00",
+  "fingerprint": {
+    "case": {
+      "task": "c1-target-research-20261026",
+      "version": "confirmed_regime_first_quality_strong_recycle",
+      "period": "historical",
+      "path": "OHLC",
+      "bps": 35,
+      "initial_capital": 1000000,
+      "funding": "preopen",
+      "ticket_cap": 15
+    },
+    "inputs": {
+      "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+      "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7",
+      "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+      "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+    },
+    "settings": {
+      "cfg": {
+        "family": "mixture",
+        "mixture": "m10_20_60",
+        "lookback": 60,
+        "n": 6,
+        "period": 1,
+        "revenue": "i1_i2",
+        "trend": 60,
+        "market_trend": 60,
+        "floor": 0.95,
+        "exposure": 1.0,
+        "price_min": 5.0,
+        "liquidity_min": 20000000.0,
+        "universe": 500,
+        "weighting": "score",
+        "lifecycle": "buffer3_fixed",
+        "refill": "partial",
+        "etf_filter": "none",
+        "activity": "none",
+        "weight_power": 0.75,
+        "cash_target_buffer": 0.0,
+        "execution_buy_band": 0.99,
+        "execution_sell_band": 1.005,
+        "execution_min_error": 0.01,
+        "max_orders": 15,
+        "buy_min_error": 0.02,
+        "sell_min_error": 0.01,
+        "priority": "sell_first",
+        "allocation": "proportional",
+        "quantity_reference": "mark",
+        "cash_mode": "none",
+        "action_budget": 8,
+        "funding_mode": "contingent",
+        "intraday_assumption": "declared_sequence_touch",
+        "planned_funding": "whole_targets"
+      },
+      "funding": "preopen",
+      "policy": {
+        "exit_first": true,
+        "exit_band": 1.0,
+        "stable_gate": 0.03,
+        "parking_max": 0.2,
+        "parking_buffer": 0.02,
+        "parking_buy_band": 1.0
+      },
+      "risk": {},
+      "bps": 10,
+      "path": "OHLC"
+    },
+    "recipe": {
+      "kind": "dynamic",
+      "source": "core_market",
+      "threshold": -0.05,
+      "high": 0.75,
+      "low": 0.0,
+      "market_gate": true,
+      "long": {
+        "power": 1.25
+      }
+    },
+    "applied_policy": {
+      "exit_first": true,
+      "exit_band": 1.0,
+      "stable_gate": 0.05,
+      "parking_max": 0.2,
+      "parking_buffer": 0.02,
+      "parking_buy_band": 1.0
+    },
+    "producer_sources": {
+      "CODE/target_research_20261026.py": "019203b6127196649510906f125edbe8fc53c609dd7b3bf39c52d857a97d4a92",
+      "CODE/core_shrinkage_20261026.py": "1367b64aa7f13215bd277d3f403ee04183cad3c4592391c91e89c208bcf79f87",
+      "CODE/repaired_inputs_20261021.py": "226e0f06efd3e968bab182b0e26fcb2b9ad743fe1c5423866ff26d0e2096d981",
+      "CODE/rotation_economics_20261022.py": "e700ffde4515c15d24e0690629e5c28bd34692cbcae70ee3efc8ea79103befa6",
+      "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+      "CODE/c1_independent_cash/engine_cash.py": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71",
+      "CODE/c1_integrate_20261016/integration_planner.py": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf",
+      "CODE/c1_frcs_20261016/rules.py": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984",
+      "CODE/c1_p3_annual_20261015/alpha_p3.py": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea",
+      "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+      "CODE/strong_recycle_20261026.py": "fca577e62f5178f68746594111dfdc232863dee2fd99b8f3606c0fd4ab293c55",
+      "RESULTS/c2-select-freshness-quality-20261022/PRODUCER_SOURCE/select_quality_planner_20261023_a02c7858f97c.py": "a02c7858f97cc1f6af0d685d9a106c2827eb57b3c6322113cd4b447091a7acc9"
+    },
+    "cutoff": "2025-12-31",
+    "score_start": "2017-01-03",
+    "anchor": "2017-01-03",
+    "historical_identity": null,
+    "financial_vintage": "UNKNOWN_PIT_PROXY_UNCHANGED"
+  },
+  "files": {
+    "annual_returns.json": "0b2777e85bacc228b0612a98203c6755335bdb9fd66b8aa3e5b8c1f8f7b32c17",
+    "assumptions.json": "f3106a357b5ce18b5c0d6872d763105d2c92aa0475a93946c7d4c87262edb86a",
+    "daily_account.csv": "3d09c3dbccea6929010b904610cffa7e5c5880da08beac3462d8a128aa40e159",
+    "drawdown_episodes.json": "37d9396990b8d71a7b25b00b2671396b43822da22c443dbc120b2927ed7f96eb",
+    "EXECUTION.json": "c07691229cab260f14050f1aea0d0402641686297385f98a1a0900b7e1d358e1",
+    "fills.csv.gz": "60268c8cc76724f00deba80879cd7dce84991f5b2010cd64e5f71387d5955991",
+    "holdings.csv.gz": "c0225f31cf902cbf80f679467ef2df11b9ba4cefd0e60123f8323acea721ef8c",
+    "metrics.json": "81c50784bb17c60b4f9063012a631b5487dc0ec48a8d158bd66edcd8dd94a2d2",
+    "orders.csv.gz": "960fa679251fc1b147a577b30ad34027901b15a14c8796dcb0fd48b925675342",
+    "pending_obligations.json": "674bf8fa2a62d8c85be6e837644b35ff6783ef2c10e7e9d3b257ea47bbd32cb4",
+    "risk_daily.csv": "3de9e10d28ff72b19e443a1ad893a0fcc41a2b6adce903ba86701ec02d5cf7b3",
+    "settlements.csv": "a1f6764610149b69500d1e61097c0422330dde949e2a53cb6b18190903e98451",
+    "state.npz": "085eaac603d76ed3e8737f2abd666206c30cc214b0f149a22783eb28681200d0",
+    "stock_attribution.csv": "ff22062c8f70e6020c4ca9dd92efe032bb9d78f41ff2fe9aac1f60fe56f07597",
+    "stock_weight_distribution.csv": "df9c9336e2121e9ea5b2555e0434774e60e8c8883461ef9d1f1ca62dbe79f90b"
+  }
+}

@@ -37,13 +37,13 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 9
-historical_wallets_used: 9
-forward_wallets_used: 4
-current_selected_version: confirmed_regime_quality_strong_recycle
+research_rounds_used: 17
+historical_wallets_used: 16
+forward_wallets_used: 6
+current_selected_version: confirmed_regime_first_quality_strong_recycle
 current_historical_wins: 9
-current_historical_multiple: 159.08195767298426
-current_2026_return: 0.6904571734353708
+current_historical_multiple: 160.32657409440688
+current_2026_return: 0.7160200180353704
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 
@@ -77,3 +77,26 @@ local_evidence: SIX_NEW_SAVED_FILL_ACCOUNTING_PASS_TARGETED_TESTS_AND_PACKAGE_PA
 ## Checkpoint2 continued, not COMPLETE
 
 9batches/9historical/4forward,13accountingPASS,19affectedtestsPASS,packagePASS; latest historical159.081958x9,ownonce2026+69.045717%<0050+76.291563%. Completeallnegativecases/BATCHselections saved; no reruncompletedwallet or newquote. Original fullA+same recycle193.090923x8 rejected, no2026; recipientablation157.208278x9 rejected, no2026. Secondgenuine code-onlyL5helperactualspawnpending, mainL3solecalculator continues; no autonomousbackgroundclaim/CI/COMPLETE/GO.
+
+## Checkpoint3 — human source exception consumed, not COMPLETE
+
+checkpoint_at: 2026-10-26T09:04:32.478177+00:00
+status: RUNNING
+writer_status: ACTIVE
+writer_stopped: false
+completion_sha: null
+goal_met: false
+current_selected_strategy: confirmed_regime_first_quality_strong_recycle
+current_historical_id: 60ce875748ded23e26ec4d2b
+current_historical_wins: 9
+current_historical_multiple: 160.32657409440688
+current_original_source_2026_return: 0.6904571734353708
+current_authorized_source_2026_id: 599d3d1541e71066f645f9d1
+current_authorized_source_2026_return: 0.7160200180353704
+benchmark_2026_return: 0.7629156310850786
+source_correction_used: 1
+source_correction_limit: 1
+source_correction_human_authority: SOURCE_CORRECTION_AUTHORIZATION.json
+new_source_replay_permitted: false
+
+22wallets/16historical(14OHLC2OLHC)/6forward;17boundedresearchunits(B000..015accountbatches+B016sourcediagnosis),0numericalreplays/newquotes.22accountingPASS/34affectedtestsPASS/packagePASS/CI_NOT_RUN. Latestsourceexception+71.602002%still<0050+76.291563%; original160.326574x9historyreusednotrerun, prior69.045717%retained. Current source-guardETFfallback proposalREJECTEDbeforeaccounts, mainmustsupplyindependent risk/exposurebasisandscope beforeanynewperformance. Noallstrategiesexhaustedclaim, no arbitrarybudget/COMPLETE/STOP. Bothhelperidentitiesdone, actualfourCALL_BOUNDfinalsconsumedonce; mainL3solecalculator. OrdinaryauthorisedresearchcontinueswithoutnewGO; sourceexceptiondoesnotrenewitself.

@@ -17,13 +17,13 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 9
-historical_wallets_used: 9
-forward_wallets_used: 4
-current_selected_version: confirmed_regime_quality_strong_recycle
+research_rounds_used: 17
+historical_wallets_used: 16
+forward_wallets_used: 6
+current_selected_version: confirmed_regime_first_quality_strong_recycle
 current_historical_wins: 9
-current_historical_multiple: 159.08195767298426
-current_2026_return: 0.6904571734353708
+current_historical_multiple: 160.32657409440688
+current_2026_return: 0.7160200180353704
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 
@@ -144,3 +144,72 @@ Secondindependenthelper history-structural-review spawnedactual/root/history_str
 9batches/9historical/4forward,13accountingPASS,19affectedtestsPASS,packagePASS; latest historical159.081958x9,ownonce2026+69.045717%<0050+76.291563%. Completeallnegativecases/BATCHselections saved; no reruncompletedwallet or newquote. Original fullA+same recycle193.090923x8 rejected, no2026; recipientablation157.208278x9 rejected, no2026. Secondgenuine code-onlyL5helperactualspawnpending, mainL3solecalculator continues; no autonomousbackgroundclaim/CI/COMPLETE/GO.
 
 Secondhelper actualFINAL integrated CALL_BOUND; completion_verified=true; eventdigest=734cf6dd0f91c9833b42db431cd5f50fb1359639513f736fe0cb26874285eba5. Mainconditionaladoption only sourcebinding/historicalbeta feasibilitydiagnosis; no newaccountyet. Bothhelpersnowdone; modelobservationsUNKNOWN. signals_cash actualbranch identifiedbymodel/fixedrepair producer, helperdidnotreadit.
+
+BATCH009 historicalbeta sourcefeasibility SOURCE_BOUND_RANK_MECHANISM_ACTIVE; active646days, rankchanges455;0newaccounts/2026.
+
+STARTED historical beta_residual_quality_strong_recycle id058c49966a16a41cd7427aaf; attempt counted even iffailure, no automaticreplay.
+
+DONE historical beta_residual_quality_strong_recycle id058c49966a16a41cd7427aaf multiple159.73905163499413 wins8 return158.73905163499413 target_metFalse; next historical research must remain independentof2026 feedback.
+
+STARTED historical price_only_quality_strong_recycle id385d59dfac154d167eec25a2; attempt counted even iffailure, no automaticreplay.
+
+DONE historical price_only_quality_strong_recycle id385d59dfac154d167eec25a2 multiple12.640701651400605 wins4 return11.640701651400605 target_metFalse; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_regime_first_quality_strong_recycle id60ce875748ded23e26ec4d2b; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_first_quality_strong_recycle id60ce875748ded23e26ec4d2b multiple160.32657409440688 wins9 return159.32657409440688 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED 2026 confirmed_regime_first_quality_strong_recycle id78395e937faba7f17fea6726; attempt counted even iffailure, no automaticreplay.
+
+DONE 2026 confirmed_regime_first_quality_strong_recycle id78395e937faba7f17fea6726 multiple1.6904571734353708 winsNone return0.6904571734353708 target_metFalse; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_regime_quality_strong_recycle id103da8b1cbded03b8636da16; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_quality_strong_recycle id103da8b1cbded03b8636da16 multiple157.82799844618208 wins9 return156.82799844618208 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_regime_first_quality_strong_recycle id03595e27b6d2873fbda0536f; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_first_quality_strong_recycle id03595e27b6d2873fbda0536f multiple159.0908574459134 wins9 return158.0908574459134 target_metTrue; next historical research must remain independentof2026 feedback.
+
+STARTED historical confirmed_regime_first_quality_market_probe idd16c32dd40fe892ba9c99593; attempt counted even iffailure, no automaticreplay.
+
+DONE historical confirmed_regime_first_quality_market_probe idd16c32dd40fe892ba9c99593 multiple142.7737483304734 wins9 return141.7737483304734 target_metTrue; next historical research must remain independentof2026 feedback.
+
+Reusedsecondhelper actualfollowup emptyresponse retained, laterexactFINAL event CALL_BOUND completion_verified; digest7a32ed9ac9e5a2b7f21d09b3ec46b8b655ebe2f1579aa9edc62058c93b179f2a consumedonce. Conditionalpartial-membershipincumbentdrift diagnosis only, no newaccount. Notnewselectionsignal, notallstrategiesexhausted; no thirdhelper orshareddataread.
+
+BATCH014 input-onlyreset diagnosis IDENTIFIABLE_RESET_MECHANISM;381eventsthroughmarketbranch; noaccounts/forward.
+
+STARTED historical persistent_drift_first_quality_strong_recycle idcc854261553bd4abcb1c117f; attempt counted even iffailure, no automaticreplay.
+
+DONE historical persistent_drift_first_quality_strong_recycle idcc854261553bd4abcb1c117f multiple133.2419014373881 wins9 return132.2419014373881 target_metTrue; next historical research must remain independentof2026 feedback.
+
+Humanexplicitlyapproved exactlyONE frozenstrategy new-source2026correction diagnostic throughasyncreply. Thisisthenarrowexception toalreadyonceforward rule, notnewGOforordinaryresearch. OriginalINPUT/source/oldwallets preserved;9/15asofrow=>earliest9/16orders, priorJulyYoY UNKNOWN, no10/13snapshot/newprice/threshold. Historical60ce reused0newhistory. Implementation/validationbeforeonecase.
+
+STARTED 2026 observed_august_source_first_quality_strong_recycle id599d3d1541e71066f645f9d1; attempt counted even iffailure, no automaticreplay.
+
+DONE 2026 observed_august_source_first_quality_strong_recycle id599d3d1541e71066f645f9d1 multiple1.7160200180353704 winsNone return0.7160200180353704 target_metFalse; next historical research must remain independentof2026 feedback.
+
+Sourceguardmethodreview actualFINAL CALL_BOUND completed; eventf1e2888ad5cb132c4c69b26474a24a358c2bd9cb393d340804328ea67e21ee93 consumedonce. REJECTcurrentETFfallbackproposal;0newaccounts/2026. Needindependentrisk/exposurebasis, selectedcorevsunselectedscope/emptycore, syntheticstresslimitednot9winvalidation. Noallstrategiesexhaustedclaim. Samehelperidentityreused, no shareddata. Mainpreparesmethoddesign withoutnewperformance.
+
+## Checkpoint3 — human source exception consumed, not COMPLETE
+
+checkpoint_at: 2026-10-26T09:04:32.478177+00:00
+status: RUNNING
+writer_status: ACTIVE
+writer_stopped: false
+completion_sha: null
+goal_met: false
+current_selected_strategy: confirmed_regime_first_quality_strong_recycle
+current_historical_id: 60ce875748ded23e26ec4d2b
+current_historical_wins: 9
+current_historical_multiple: 160.32657409440688
+current_original_source_2026_return: 0.6904571734353708
+current_authorized_source_2026_id: 599d3d1541e71066f645f9d1
+current_authorized_source_2026_return: 0.7160200180353704
+benchmark_2026_return: 0.7629156310850786
+source_correction_used: 1
+source_correction_limit: 1
+source_correction_human_authority: SOURCE_CORRECTION_AUTHORIZATION.json
+new_source_replay_permitted: false
+
+22wallets/16historical(14OHLC2OLHC)/6forward;17boundedresearchunits(B000..015accountbatches+B016sourcediagnosis),0numericalreplays/newquotes.22accountingPASS/34affectedtestsPASS/packagePASS/CI_NOT_RUN. Latestsourceexception+71.602002%still<0050+76.291563%; original160.326574x9historyreusednotrerun, prior69.045717%retained. Current source-guardETFfallback proposalREJECTEDbeforeaccounts, mainmustsupplyindependent risk/exposurebasisandscope beforeanynewperformance. Noallstrategiesexhaustedclaim, no arbitrarybudget/COMPLETE/STOP. Bothhelperidentitiesdone, actualfourCALL_BOUNDfinalsconsumedonce; mainL3solecalculator. OrdinaryauthorisedresearchcontinueswithoutnewGO; sourceexceptiondoesnotrenewitself.

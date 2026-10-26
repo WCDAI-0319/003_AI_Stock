@@ -1,0 +1,12 @@
+{
+  "batch": 14,
+  "declared_at": "2026-10-26T08:08:52.480060+00:00",
+  "question": "Do partialmembershipevents with>=2commonincumbents reset materiallydifferent relativeweights, and can keeping those relativeweights reachdownstream original2UPallocation?",
+  "rule": "Fixednative membership/exposure; entrant exactnativeweights; commonincumbents price-grow previouscandidate output thennormalize tosumcurrentnativecommonweights; exitszero; invalid/no commonfallbacknative, same-setoriginaldrift. No feedback fromactualportfolio/quality/market-selectedoutput. Recomputeoriginalcore_shadow iflateraccount.",
+  "new_accounts": 0,
+  "new_forward": 0,
+  "newdata": 0,
+  "selection": "Require actualnonzero historicaltargetdifference onvalidpartialevents throughoriginalconfirmedmarket; otherwise declinewithoutaccount",
+  "estimated_seconds": 10,
+  "limits": "Only target-level resetamplitude, not actualfee/turnover savings orprofit"
+}

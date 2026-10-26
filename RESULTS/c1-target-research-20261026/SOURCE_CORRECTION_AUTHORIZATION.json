@@ -1,0 +1,23 @@
+{
+  "status": "APPROVED_BY_CURRENT_HUMAN",
+  "recorded_at": "2026-10-26T08:33:19.191683+00:00",
+  "evidence_ref": "Actualhuman send_user_message_question_reply to request_user_input_async call_48458dd4cb7448579896a03fe4d97be0",
+  "question": "是否允許按已準備的規格，對同一凍結策略額外做一次、明確標記的新來源2026更正診斷；本機9/14快照、9/15起可得、上月YoY UNKNOWN，不用10/13快照、不延長10/12截止、不調參",
+  "answer": "允許一次來源更正診斷（建議）",
+  "scope": {
+    "frozen_strategy": "confirmed_regime_first_quality_strong_recycle",
+    "historical_id": "60ce875748ded23e26ec4d2b",
+    "existing_forward_id": "78395e937faba7f17fea6726",
+    "max_new_source_forward_accounts": 1,
+    "new_historical_accounts": 0,
+    "source_payload_sha256": "fe926068274f9081c9609e9805bc10f38e16fd6e4990abe0f406b2ffe7a27c4f",
+    "source_available_date": "2026-09-15",
+    "earliest_order_date_under_original_t_minus_one": "2026-09-16",
+    "prior_month_yoy": "UNKNOWN",
+    "new_prices": false,
+    "new_downloads": false,
+    "source_first_vintage": "UNKNOWN_NO_TRUE_PIT_UPGRADE",
+    "no_parameter_tuning": true,
+    "original_input_blob_sha": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS_STATIC_SAVED_ORDER_SOURCE_PROOF",
+  "benchmark_id": "f0456eb562b3aedcd364d7d2",
+  "receipt_sha256": "f8e0e3f7a4b8d4265f9cd3af01204a88f8ab3687ac4bd52b0b8bbb07d3e8061e",
+  "orders": 5,
+  "fills": 5,
+  "all_orders_filled": true,
+  "board_prices_equal_open": true,
+  "odd_afterhours_prices_equal_close": true,
+  "all_buy_limits_above_high": true,
+  "preopen_funding": true,
+  "period": "historical",
+  "engine_sha256": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+  "reason": "All5first2017 benchmarkorders fill at path-independent first active BOARDopen or ODD_AFTERHOURSclose, withlimit>=high. No furtherorders, identicalquantities/cash/marks alongbothpaths byinduction. No benchmark replay."
+}

@@ -1,0 +1,13 @@
+{
+  "batch": 14,
+  "declared_at": "2026-10-26T08:11:28.901885+00:00",
+  "version": "persistent_drift_first_quality_strong_recycle",
+  "rule": "Exactpersistent_drift from source-onlydiagnosis: fixed native membership/exposure, nativeentrantweights, commonincumbent relativeprice drift carriedacrosspartialmembershipchanges. Atoriginal2UP use persistentdrift else native, originalcore_shadow recomputed. Samefirst-onlyQ/probe/strongrecycle/long/deadband/quota/35bps. No feedbackfromactualholdings/marketselectedweights.",
+  "historical_basis": "Originaldriftpositivevsnative, sourcecode resetseverycommonincumbent onanymembershipchange. Independentreadonlyreview findsnon-equivalence toexisting anchor/legacydrift. Rootdiagnosis750nonzero partialevents/381throughmarketbranch; notclaimingfees/profit saved.",
+  "control": "confirmed_regime_first_quality_strong_recycle160.32657409440688x9",
+  "new_historical_accounts": 1,
+  "max_new_forward_accounts": 1,
+  "historical_selection": "Only9wins>=70andmultiple>160.32657409440688 selectedbeforeownonce2026;otherwise reject",
+  "estimated_seconds": 15,
+  "causality": "targetrowj only information<=j,preopen engineusesrowt-1; owntransformerstate independentofexecutedaccount"
+}
