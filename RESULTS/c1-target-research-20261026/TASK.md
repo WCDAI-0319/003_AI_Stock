@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: BLOCKED
-writer_status: STOPPED
-writer_stopped: true
+status: RUNNING
+writer_status: ACTIVE
+writer_stopped: false
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -20,10 +20,10 @@ observed_main_effort: UNKNOWN
 research_rounds_used: 41
 historical_wallets_used: 32
 forward_wallets_used: 7
-current_selected_version: net_shadow_first_quality_strong_recycle
+current_selected_version: confirmed_regime_first_quality_strong_recycle
 current_historical_wins: 9
-current_historical_multiple: 178.05427629532156
-current_2026_return: 0.6303453499154881
+current_historical_multiple: 160.32657409440688
+current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 
@@ -453,3 +453,20 @@ C12 exactmethodblocker after independentnext-method review completed:24actualfin
 4. 提供是否可進入前瞻／紙上觀察準備的判斷與一個推薦；可寫凍結後觀察協定，不新增行情／財務資料，不啟LIVE、券商、新排程或治理。
 
 原C2／主L3單線、不升模型、不付費、不啟動或重試CI。純本段文件發布[skip ci]，不重跑研究／測試，不冒稱CI PASS。固定INPUT不改，不另開Task／Writer。普通checkpoint自主續作；實質結果及精確阻塞直接回原Slack串Root。橋接只沿原Agent／原host作可用唯讀診斷；服務重啟、憑證／權限變更仍須具體決策，不能換actor／入口繞過。
+
+
+## Current DO: published160x decision incorporated by original C2
+
+resume_native_turn_id: 01a178ff-fe0a-7ac3-b3c2-022db29994f3
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a178ff.json
+phase: USER_SELECTED_160X_BASELINE_NEXT_STAGE
+
+Actual currentDO/inProgress verified. Latest ef569c4 adds userselected160x baseline/nextstage; incorporated as newsteering, not rewrittenoriginalINPUT. Originalwriter/L3 only, sourceexception1/1 unchanged. No52week/newstrategy search prerequisite. First exactsavedbaseline/OLHC/source/state/interface reuse; continuous2026 onlyif complete lawfulhandoff, never arithmeticsplice/history/fresh replay. Independentrisk/livegap evidence and prospective paperobservation protocol follow. Oldoverall2026goal remainsunmet; currentphase can deliver nextstage judgment withoutclaiming originalgoalCOMPLETE. Slacksource tool unavailable; no send/delivery claim. Prior41units39wallets89tests exactreuse; newnumericalwork notstarted.
+
+| Current stage / dependency | Owner | Acceptance |
+|---|---|---|
+| Fixed160x identity/source/OLHC | rootL3 | Exact existing receipts/files/hash, no account replay |
+| Saved-state and existing engine continuation interface | rootL3; code-only independent helper ifneeded | Allposition/bank/obligations/orders/controller state and clocks certified or precise minimalgap |
+| Continuous2026 | rootsolecalculator, after complete interface proof | Atmostone originaldata continuation, samecost0050; never splice/replay |
+| Saved risk/idle/unfilled/concentration/exit evidence | rootL3 | Affected adoption facts only, no alpha search |
+| Paper observation readiness | rootL3 | Concrete frozenprotocol/recommendation; no newdata/LIVE/broker/schedule |
