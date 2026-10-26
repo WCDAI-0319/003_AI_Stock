@@ -1,0 +1,28 @@
+{
+  "status": "PASS_SAVED_SOURCES_AND_OUTPUT_IDENTITIES_NO_REPLAY",
+  "recorded_at_utc": "2026-10-26T22:17:38.215655+00:00",
+  "producer_sha256": "fcbf54557ba7b0a64df613e8e1cd0279b9eed840ee765dbb85da2a9d547a159b",
+  "test_source_sha256": "1ee5c16a86c3654753214d27ed25f6a8077a2ffbce4191d678da8dee964aa81c",
+  "new_synthetic_tests": 9,
+  "new_synthetic_tests_status": "PASS_AFTER_RED_GREEN",
+  "test_execution_evidence": "Current DO real unittest output:9 tests,0failures; source unchanged since that run",
+  "previous_tests_reused": 97,
+  "total_affected_test_evidence": 106,
+  "package_status": "PASS",
+  "package_execution_evidence": "Current DO python tools/verify_package.py actual exit0/PACKAGE PASS",
+  "package_scope": "726copied/17unchanged/4profiles/22archivedwallets/2benchmarks/6sensitivities; originals_checkedFalse",
+  "saved_source_files_verified": 40,
+  "outputs_verified": [
+    "CAPACITY_SCALE_STOCKDAY.csv",
+    "CAPACITY_FLAGGED_14_TRACE.csv",
+    "CAPACITY_HELD_ACTION_TRACE.csv"
+  ],
+  "original_input_unchanged": true,
+  "original_code_model_data_and_completed_ledgers_unmodified": true,
+  "c13_report_freeze_protocol_and_continuation_results_unchanged": true,
+  "actual_economic_simulations": 0,
+  "completed_account_replays": 0,
+  "cloud_ci": "NOT_RUN",
+  "source_first_vintage": "UNKNOWN",
+  "actual_capacity_certified": false
+}

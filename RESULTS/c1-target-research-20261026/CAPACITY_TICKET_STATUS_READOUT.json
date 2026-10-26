@@ -1,0 +1,232 @@
+{
+  "status": "SAVED_STATUS_AND_ACTION_READOUT_NO_REPLAY",
+  "source_receipt_sha256": "5a0a91c8fbc2352bfb87ce96f5e6f1badf23d25e72d9ccee8355d31b391fca8e",
+  "source_capacity_provenance_sha256": "9ebf7c3eebfaebadd67b0f3ad0f1c75185dc201b0ec7cb476515c910a31b66ad",
+  "order_status": [
+    {
+      "period": "2017-2025",
+      "side": "BUY",
+      "status": "FILLED",
+      "tickets": 3798,
+      "quantity": 143795371.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "BUY",
+      "status": "INVALID_BAR",
+      "tickets": 4,
+      "quantity": 34093.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "BUY",
+      "status": "LOCKED_LIMIT",
+      "tickets": 71,
+      "quantity": 2575421.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "BUY",
+      "status": "STALE_ACTION",
+      "tickets": 23,
+      "quantity": 347420.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "BUY",
+      "status": "UNFILLED",
+      "tickets": 2198,
+      "quantity": 52319438.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "SELL",
+      "status": "FILLED",
+      "tickets": 5328,
+      "quantity": 141502463.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "SELL",
+      "status": "INVALID_BAR",
+      "tickets": 2,
+      "quantity": 96101.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "SELL",
+      "status": "LOCKED_LIMIT",
+      "tickets": 23,
+      "quantity": 1089372.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "SELL",
+      "status": "STALE_ACTION",
+      "tickets": 18,
+      "quantity": 183051.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "SELL",
+      "status": "STALE_MARK",
+      "tickets": 20,
+      "quantity": 1064878.0
+    },
+    {
+      "period": "2017-2025",
+      "side": "SELL",
+      "status": "UNFILLED",
+      "tickets": 1417,
+      "quantity": 21609869.0
+    },
+    {
+      "period": "2026",
+      "side": "BUY",
+      "status": "FILLED",
+      "tickets": 358,
+      "quantity": 63178824.0
+    },
+    {
+      "period": "2026",
+      "side": "BUY",
+      "status": "INVALID_BAR",
+      "tickets": 2,
+      "quantity": 13962.0
+    },
+    {
+      "period": "2026",
+      "side": "BUY",
+      "status": "LOCKED_LIMIT",
+      "tickets": 16,
+      "quantity": 14029035.0
+    },
+    {
+      "period": "2026",
+      "side": "BUY",
+      "status": "STALE_ACTION",
+      "tickets": 10,
+      "quantity": 293721.0
+    },
+    {
+      "period": "2026",
+      "side": "BUY",
+      "status": "UNFILLED",
+      "tickets": 150,
+      "quantity": 15926537.0
+    },
+    {
+      "period": "2026",
+      "side": "SELL",
+      "status": "FILLED",
+      "tickets": 471,
+      "quantity": 61721754.0
+    },
+    {
+      "period": "2026",
+      "side": "SELL",
+      "status": "LOCKED_LIMIT",
+      "tickets": 4,
+      "quantity": 378433.0
+    },
+    {
+      "period": "2026",
+      "side": "SELL",
+      "status": "STALE_ACTION",
+      "tickets": 2,
+      "quantity": 113231.0
+    },
+    {
+      "period": "2026",
+      "side": "SELL",
+      "status": "UNFILLED",
+      "tickets": 132,
+      "quantity": 29198189.0
+    }
+  ],
+  "filled_venues": [
+    {
+      "period": "2017-2025",
+      "venue": "BOARD",
+      "tickets": 4660,
+      "notional": 15183747340.0,
+      "fees": 53143115.69
+    },
+    {
+      "period": "2017-2025",
+      "venue": "ODD_AFTERHOURS",
+      "tickets": 1278,
+      "notional": 55105451.379999995,
+      "fees": 192869.07983
+    },
+    {
+      "period": "2017-2025",
+      "venue": "ODD_INTRADAY",
+      "tickets": 3188,
+      "notional": 226556974.78000003,
+      "fees": 792949.41173
+    },
+    {
+      "period": "2026",
+      "venue": "BOARD",
+      "tickets": 412,
+      "notional": 11231398600.0,
+      "fees": 39309895.1
+    },
+    {
+      "period": "2026",
+      "venue": "ODD_INTRADAY",
+      "tickets": 417,
+      "notional": 168930253.65,
+      "fees": 591255.8877750001
+    }
+  ],
+  "flagged_market_side": [
+    {
+      "state": "MIXED",
+      "side": "BUY",
+      "stockdays": 1,
+      "max_ratio": 3.430602795791362
+    },
+    {
+      "state": "MIXED",
+      "side": "SELL",
+      "stockdays": 7,
+      "max_ratio": 16.931275969933235
+    },
+    {
+      "state": "STRONG",
+      "side": "BUY",
+      "stockdays": 3,
+      "max_ratio": 5.262558464028576
+    },
+    {
+      "state": "STRONG",
+      "side": "SELL",
+      "stockdays": 3,
+      "max_ratio": 2.4723976397459575
+    }
+  ],
+  "held2026_source_kind_counts": {
+    "息": 46,
+    "權": 3,
+    "權息": 3
+  },
+  "held2026_deferred_clock_count": 2,
+  "held2026_deferred_clock_events": [
+    {
+      "date": "2026-07-13",
+      "code": "3055",
+      "source_event_date": "2026-07-10",
+      "source_kind": "息"
+    },
+    {
+      "date": "2026-07-13",
+      "code": "6477",
+      "source_event_date": "2026-07-10",
+      "source_kind": "息"
+    }
+  ],
+  "action_note": "Original observed-date deferral is preserved, not real rights timing certification; cash-only source flags establish synthetic unit increments are not actual shares.",
+  "all_past_accounts_replayed": 0
+}

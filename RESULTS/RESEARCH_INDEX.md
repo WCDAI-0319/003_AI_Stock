@@ -2,6 +2,8 @@
 
 本索引只導航；完整結論、適用條件、失敗原因與限制留在連結的原報告，不另維護 knowledge registry，也不為歸檔再複製報告。
 
+Current C14 real-share/capacity validation DELIVERED, awaiting concrete capitalpolicy: nominaldemandchain/14rawflagsPASS; realentitlements/capacityuncertified; current1m/5m/10m peakdemand6.5431/32.7156/65.4311pctrecordedtape.0newaccounts/replays/quotes,106test evidence/packagePASS. [Currentcapacityreport](c1-target-research-20261026/CAPACITY_REPORT.md) / [C14](c1-target-research-20261026/LOCAL_CHECKPOINT_014.json). C13 belowremainsdeliveredhistory.
+
 Current160x nextstage DELIVERED: truecontinuous289.987522x/2026+80.873024% vscarried0050+78.537140%; freshunchanged/overallgoalnotcomplete.41accountingPASS/97test evidence/packagePASS. Paperpreparationonly, materialcapacityproxy14stockdays/max16.931276. [Currentreport](c1-target-research-20261026/BASELINE160_NEXT_STAGE_REPORT.md) / [summary](c1-target-research-20261026/RESULT_SUMMARY.md).
 
 | 研究／事件 | 狀態／口徑 | 唯一證據入口 |

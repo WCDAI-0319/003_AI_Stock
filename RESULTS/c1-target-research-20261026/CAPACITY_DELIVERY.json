@@ -1,0 +1,26 @@
+{
+  "status": "CAPACITY_VALIDATION_STAGE_DELIVERED_AWAITING_USER_CAPITAL_POLICY",
+  "items": {
+    "unit_volume_price_action_date_trace": "DELIVERED_WITH_PRECISE_ENTITLEMENT_GAP",
+    "scales_market_entry_exit_cash": "DELIVERED_CONDITIONAL_DEMAND_BOUNDS",
+    "necessary_stress": "FULL_TAPE_ENVELOPE_DELIVERED_NO_NEW_ACCOUNT; ARBITRARY_PARTICIPATION_OR_ODDLOT_PNL_REPLAY_NOT_NEEDED",
+    "free_primary_source_readonly_research": "DELIVERED_METHOD_SOURCES_NO_NEW_MARKET_DATA",
+    "conditional_capital_recommendation_and_roadmap": "DELIVERED_WITH_ONE_USER_DECISION"
+  },
+  "source_hashes": {
+    "BATCH_043.json": "00b44cc08c4c3b48bf8b556b9e0b9c344125fa0a90dd5af217eb4263e57b8d82",
+    "CAPACITY_REPORT.md": "8cac2c957a016c80d0af9dba726d956a6ec57e43c3d312b07e72c8882e7ea52e",
+    "CAPACITY_VERIFICATION.json": "3ed4bd447e5634d957e9b67ca7577b099114325c1f9d364873a2e615feafeb80",
+    "CAPACITY_UNIT_PROVENANCE.json": "9ebf7c3eebfaebadd67b0f3ad0f1c75185dc201b0ec7cb476515c910a31b66ad",
+    "CAPACITY_SCALE_SUMMARY.json": "efa7c28f9c0ed2848562f01382ab5426613f3092fe459e1930c5fc13fcc09313",
+    "CAPACITY_TICKET_STATUS_READOUT.json": "f75ff1568e755d4f98a0e9727bc8700cd4e6d7604e77ef3702fad2efb2f93590",
+    "CAPACITY_METHOD_INTEGRATION.json": "8fb2f644b5e8d71b0137fa131e048a21d8efee9b8338a8012ab3a1053fde3cfc",
+    "CAPACITY_CODE_INTEGRATION.json": "18f9ef3ccc61b45b4e24d7222a2c2d3f6699068db9f4dc377b8c50a4e91d831a",
+    "LOCAL_CHECKPOINT_014.json": "1ccd3e41240db152e38f158fd0961ae9de0cd19955f5a5be6c671fc25bb13b86"
+  },
+  "original_task_complete": false,
+  "actual_capacity_certified": false,
+  "source_exception_renewed": false,
+  "observation_started": false,
+  "LIVE": false
+}

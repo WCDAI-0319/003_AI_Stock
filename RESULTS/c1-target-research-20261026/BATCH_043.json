@@ -1,0 +1,39 @@
+{
+  "batch": "B043",
+  "kind": "SAVED_ONLY_UNIT_AND_CAPACITY_AUDIT",
+  "declared_at_utc": "2026-10-26T22:01:52.133320+00:00",
+  "phase": "BASELINE160_REAL_SHARE_AND_CAPACITY_VALIDATION",
+  "fixed_version": "confirmed_regime_first_quality_strong_recycle",
+  "source_ids": [
+    "60ce875748ded23e26ec4d2b",
+    "78395e937faba7f17fea6726",
+    "82f8851e5a58d02c69770c99"
+  ],
+  "max_new_accounts": 0,
+  "account_replays": 0,
+  "new_market_data": 0,
+  "input_scope": [
+    "RESULTS/c1-target-research-20261026/ledgers/82f8851e5a58d02c69770c99 saved files and bound numerical payload",
+    "RESULTS/c1-repaired-baseline-research-20261021/INPUT_MANIFEST.json and exact-bound combined panel",
+    "Existing original raw_2026 manifest/MI_INDEX/TWT49U/event files; selected dates/codes only",
+    "Existing historical source adapters and saved coordinate/action provenance"
+  ],
+  "analysis_design": [
+    "Trace all14 flagged2026 stockdays, code/date keys, actual fill identity, full gross same-stock/day order/fill sums, no buy-sell netting",
+    "Verify nominal quote per-share coordinate and daily-volume shares from original source schemas; never divide quantities by cumulative reference-neutralizer as if pure split",
+    "Fixed current-NAV scales1m/5m/10m and original compounded account; order demand q*C/priorNAV is proportional exposure diagnostic only, no exact newwallet/lot/ticket feasibility claim",
+    "Full recorded daily volume is solely generous outer feasibility bound, not available intraday allocation; missing/zero volume remains unknown or zero, not unlimited",
+    "Distinguish price-equivalent model order share demand from actual entitlement/inventory certification; identify held synthetic-event exposure and minimum missing state",
+    "Predeclare supported stress only after provenance proof; no arbitrary1pct/5pct impact/participation threshold or2026-tuned mechanism"
+  ],
+  "outputs": [
+    "CAPACITY_UNIT_PROVENANCE.json",
+    "CAPACITY_FLAGGED_14_TRACE.csv",
+    "CAPACITY_SCALE_STOCKDAY.csv",
+    "CAPACITY_SCALE_SUMMARY.json",
+    "CAPACITY_REPORT.md"
+  ],
+  "no_strategy_selection": true,
+  "future_observation_started": false,
+  "source_exception_renewed": false
+}
