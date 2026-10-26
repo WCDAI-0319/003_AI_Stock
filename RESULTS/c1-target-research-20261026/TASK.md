@@ -517,3 +517,19 @@ Currentstage DELIVERED: truecontinuous289.9875222217285x, continuous2026+80.8730
 41walletaccountingPASS/97affectedtest evidence(89reused+8new)/packagePASS,43units30accountbatches13zero-walletdiagnoses.26actualhelperfinals21bound5formalunbound/only2identities, allcomplete. Runtimecodebinding/policy-endpointguards fixedbeforetails, originalboundary retained/V2rebind. Fullsaved-fill checkfirstusedforwardonlycalendarforoldprefix; unionoftwooriginalcalendars preservesallold/newdues, bothPASS/noeconomicsrerun.
 
 Capacity proxy flags14stockdaysabovefullrecordedvolume/max16.931276 withsyntheticresearchunits, truecapacityUNKNOWN. Recommendation PAPER_PREPARATION_ONLY_NOT_STARTED; no newdata/finance/LIVE/broker/schedule/CI. Post-freezeactualsources/start/initializationstillneed specificfuture scope, notgenericGO; it is outsidecompletedpreparation, no fabricatedall-projectCOMPLETE. Sourceexception1/1unchanged. Detailed reportBASELINE160_NEXT_STAGE_REPORT.md/protocol/KPI/C13. Slacksource readtool unavailable/no message sent orRootdeliveryclaim.
+
+## 使用者新派工：實股換算與容量驗證，直到真正需人決斷（2026-10-27；Root發布，待原C2納入）
+
+來源：https://wcdai.slack.com/archives/C0C866E6LJF/p1793050979884279 。
+使用者明示「派工，接續到下個checkpoint，指需要我決斷的」。本段是C13完成後的新增量授權，不重跑C13；不是原C2已受理或開工證據。原INPUT、Writer、既有成果與科學身份不改，先核在途／去重後同原C2接續。本次回報改為C0C866E6LJF／本來源Slack串，直接給Root。
+
+目前應做的是原Roadmap C1-LIVE.1／.4的研究可執行性及容量驗證，不是啟動60日紙上觀察。行情／財務來源及觀察起日尚未指定，不阻斷下列工作；不得只重述C13已交付後要求使用者指定觀察日。
+
+固定160.326574倍基準及同成本35bps原規則，其他有價值candidate保留：
+1. 追溯14股票日／最高16.93倍容量代理的合成return-unit、價格／股數／成交量單位、公司行動及日期對齊。完整可證才換算實股與參與率；否則列最小缺環、可證界限，不把代理當真參與率。
+2. 先用既存訂單／行情比較100萬、500萬、1000萬元參考本金及原複利成長規模，交叉資金規模×流動性×買入／退出×市場狀態／現金。全日量不認證實際委託時段可成交。
+3. 單位與資料支持後，事前固定少量有依據的容量／部分成交／成本壓力情境，僅做必要新身份計算與受影響測試。保存原抽象績效，不改FREEZE／原引擎或舊帳戶，不重播完成身份、不盲掃或用已曝光2026調參；需模擬變更另工作版本。無支持先完成可做診斷，不任填閾值。
+4. 原證據或正常免費公開唯讀範圍可解的來源／公司行動／零股／買力缺口自主處理；新來源另存，不倒改原資料／PIT、不延長2026績效截止。需要付費、權限／憑證、重大新資料或初始化政策取捨則提出最小方案。
+5. 同步原Roadmap／CURRENT_STATUS與本TASK進度；交條件性的可執行本金範圍、主要代價、缺口及一個推薦。準備紙上協定可以，但不啟動未來持續取數、排程、券商／LIVE或Champion替換。
+
+原C2唯一共享計算／Writer，主L3不升級、不加常駐角色；不付費、不開或重試CI，必要本地驗證及正常non-force提交[skip ci]。一般分析、局部修復、負結果、方法選擇與驗證自主完成，不逐小步問GO。真正需使用者取捨（本金／提款上限、改策略換容量、接受績效風險代價、具體紙上觀察啟動或新增成本／權限）才交已完成結論、最多2–3個選項／代價、推薦及一件待決事項。宿主故障則回原生證據與最小解法，不冒稱研究在跑。
