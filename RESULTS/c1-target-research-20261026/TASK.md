@@ -439,3 +439,17 @@ AfterB040rejection root asks originalmethodhelper one independentprimarygrounded
 C11 ACTIVE/notCOMPLETE:41units29accountbatches12diagnoses;39wallets32history(26normal+6synthetic)+7forward;all39accountingPASS,89affectedtests(22new+67reused),freshpackagePASS17unchanged/archived22scope. Fournewfamilies rejected, zero new2026; nextmethodhelper running. C8/C9 inherited descriptivecounters and copiedlabels clarified separately without originalevidence edits/replay.
 
 C12 exactmethodblocker after independentnext-method review completed:24actualfinals20CALL_BOUND4formalunbound,only2originalhelpers. No complete groundednewprotocol; GHauthorPDF obtained/rootreadback, but initialization/sixcohortcapital-exit/P3translation/nonvariant rationale unresolved. Fournewfamilies allREJECTED;41units39wallets39accountingPASS89tests/packagePASS. ScientificSTOPPED/originalwriterretained, BLOCKED/goalfalse/completionnull, not quota/ordinarynegative/CIstop; no allmethods exhausted or background/Slackclaim. Concretehandoff METHOD_BLOCKER_AFTER_NEW_SIGNALS.md; no genericGOrequired.
+
+## 使用者決策追加：160倍暫定基準與下一階段（2026-10-27；Root發布，待原C2確認納入）
+
+本段只保存使用者較新指示，不是原C2受理／RUNNING或完成證據。原INPUT blob 774d4e8da14d5b77e9cdf26c4c21a41039dc893c、全部原研究紀錄及唯一Writer保持。對應Slack指示：https://wcdai.slack.com/archives/C0CBXJ635K7/p1793021640755309 。Agent最新回報DESKTOP_UNAVAILABLE，橋接恢復／原生續作及本段納入尚未確認。
+
+使用者已決定暫以 confirmed_regime_first_quality_strong_recycle 為研究基準：歷史帳戶60ce875748ded23e26ec4d2b，2017–2025為160.326574倍／9勝；原來源fresh2026帳戶78395e937faba7f17fea6726，截至2026-10-12為+69.045717%。271.025207倍僅算術拼接參考，尚非跨年連續帳戶成果。來源更正+71.602002%屬另身份，不混用。146.803351版、178.054276版及其他有價值候選、全部正負證據保留，不自動升Champion／LIVE。
+
+最新優先序為固定上述基準往下一階段；原2026勝0050目標仍未達，但不再以找出新策略／52週方法完整協定作本階段前置。原C2先核在途及本追加段，於同TASK記錄實際納入後，自主完成：
+1. 精確復用基準歷史／fresh2026／必要OLHC與來源身份，固定程式、參數、成本及資料截止。
+2. 先查是否已有exact跨年結果；否則核保存狀態與既有引擎接口，完整承接2025年末持倉、現金、應收付、待單／控制器，僅補必要2026延續及同口徑0050。原資料、35bps、15實際票、T+2與策略不變，不重跑已完成歷史或fresh2026。交真累計倍數與連續帳戶2026增幅，和fresh+69.05%分列；不得用乘法冒充。若不可完整續接，列最小狀態／接口缺口，先做其他獨立項，不猜補。
+3. 復用保存證據交叉核市場狀態×資金閒置／未成×集中／持有退出，只補影響採否的必要穩健性；列公司行動、零股、交割買力、容量等實盤差異的已驗／UNKNOWN。
+4. 提供是否可進入前瞻／紙上觀察準備的判斷與一個推薦；可寫凍結後觀察協定，不新增行情／財務資料，不啟LIVE、券商、新排程或治理。
+
+原C2／主L3單線、不升模型、不付費、不啟動或重試CI。純本段文件發布[skip ci]，不重跑研究／測試，不冒稱CI PASS。固定INPUT不改，不另開Task／Writer。普通checkpoint自主續作；實質結果及精確阻塞直接回原Slack串Root。橋接只沿原Agent／原host作可用唯讀診斷；服務重啟、憑證／權限變更仍須具體決策，不能換actor／入口繞過。
