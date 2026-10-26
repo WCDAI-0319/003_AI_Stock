@@ -533,3 +533,17 @@ Capacity proxy flags14stockdaysabovefullrecordedvolume/max16.931276 withsyntheti
 5. 同步原Roadmap／CURRENT_STATUS與本TASK進度；交條件性的可執行本金範圍、主要代價、缺口及一個推薦。準備紙上協定可以，但不啟動未來持續取數、排程、券商／LIVE或Champion替換。
 
 原C2唯一共享計算／Writer，主L3不升級、不加常駐角色；不付費、不開或重試CI，必要本地驗證及正常non-force提交[skip ci]。一般分析、局部修復、負結果、方法選擇與驗證自主完成，不逐小步問GO。真正需使用者取捨（本金／提款上限、改策略換容量、接受績效風險代價、具體紙上觀察啟動或新增成本／權限）才交已完成結論、最多2–3個選項／代價、推薦及一件待決事項。宿主故障則回原生證據與最小解法，不冒稱研究在跑。
+
+## Current DO: capacity continuation admitted by original C2
+
+resume_native_turn_id: 01a17a38-20d7-7340-9b52-8c3d7ff3faed
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17a38.json
+
+Actual current DO/inProgress verified; 8858bce new steering incorporated. C13/frozen160x and all old identities retained. Main L3 sole writer/shared calculator, accepted runtime mapping unchanged. Phase BASELINE160_REAL_SHARE_AND_CAPACITY_VALIDATION RUNNING. Reuse 43units/41wallets/41accountingPASS/97test evidence; no replay. First inspect saved-unit/action/volume provenance and14 flagged stockdays. Scale diagnostic at1m/5m/10m and actual compounded account is attribution-only unless full share mapping certified; no invented participation limits. Only supported separately declared pressure scenarios may simulate under new identities. Free public read-only research allowed; no paid API/credentials/major data/change of PIT or original cutoff. Continue ordinary analysis to a concrete user decision.
+
+| Work / dependency | Owner | Scope and acceptance |
+|---|---|---|
+| Unit and corporate-action provenance | rootL3; existing method helper for independent public primary-source method | Saved files/code provenance; exact reversible mapping or minimum missing links; no raw mutation |
+| Scale and liquidity diagnosis | root sole calculator after unit audit | Saved orders/quotes,1m/5m/10m/compounded; entry-exit x market x cash; bounds distinguished from actual participation |
+| Supported stress, if justified | root after fixed design; existing code helper if needed | New work module/identity only, affected tests; no old wallet replay or tuning on2026 |
+| Decision/report/roadmap | rootL3 | Conditional capital range, costs/unknowns, one recommendation and concrete remaining user choice |

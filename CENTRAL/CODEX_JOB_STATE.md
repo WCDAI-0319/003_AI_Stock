@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
+status: RUNNING
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
+writer_status: ACTIVE
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/REPORT.md
 work_class: L3
@@ -46,8 +46,8 @@ current_historical_multiple: 160.32657409440688
 current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
-phase: USER_SELECTED_160X_BASELINE_NEXT_STAGE
-phase_status: DELIVERED
+phase: BASELINE160_REAL_SHARE_AND_CAPACITY_VALIDATION
+phase_status: IN_PROGRESS
 readiness: PAPER_PREPARATION_ONLY_NOT_STARTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
@@ -179,3 +179,10 @@ Currentstage DELIVERED: truecontinuous289.9875222217285x, continuous2026+80.8730
 41walletaccountingPASS/97affectedtest evidence(89reused+8new)/packagePASS,43units30accountbatches13zero-walletdiagnoses.26actualhelperfinals21bound5formalunbound/only2identities, allcomplete. Runtimecodebinding/policy-endpointguards fixedbeforetails, originalboundary retained/V2rebind. Fullsaved-fill checkfirstusedforwardonlycalendarforoldprefix; unionoftwooriginalcalendars preservesallold/newdues, bothPASS/noeconomicsrerun.
 
 Capacity proxy flags14stockdaysabovefullrecordedvolume/max16.931276 withsyntheticresearchunits, truecapacityUNKNOWN. Recommendation PAPER_PREPARATION_ONLY_NOT_STARTED; no newdata/finance/LIVE/broker/schedule/CI. Post-freezeactualsources/start/initializationstillneed specificfuture scope, notgenericGO; it is outsidecompletedpreparation, no fabricatedall-projectCOMPLETE. Sourceexception1/1unchanged. Detailed reportBASELINE160_NEXT_STAGE_REPORT.md/protocol/KPI/C13. Slacksource readtool unavailable/no message sent orRootdeliveryclaim.
+
+## Current capacity-validation continuation admitted
+
+resume_native_turn_id: 01a17a38-20d7-7340-9b52-8c3d7ff3faed
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17a38.json
+
+Original C2 incorporated published8858bce and current humanDO. C13 stays DELIVERED; new increment validates return-unit/share/volume/actions/date identity, existing-source scale/liquidity/entry-exit/market/cash, only supported predeclared capacity stress. No observation/source-date question prerequisite. No historical/fresh/continuation replay, new future collector/LIVE/broker/CI/Champion changes. Same INPUT/writer/main L3; economic work not yet started.
