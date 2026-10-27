@@ -1,0 +1,43 @@
+{
+  "batch": 46,
+  "kind": "FREE_PRIMARY_RIGHTS_SEED_COLLECTION_ZERO_ACCOUNT",
+  "declared_utc": "2026-10-27T03:19:52.173697+00:00",
+  "seed_events": 334,
+  "codes": 59,
+  "seed_sha256": "fcf839f4c5ec8c008430ad9eaca57ea39f3557c04c05a25fd109a1b009edfdbc",
+  "exchange_non_etf_requests": 313,
+  "existing_same_url_responses_reused": true,
+  "interface_evidence_ids": [
+    "twse-rights-detail-page",
+    "twse-report-client"
+  ],
+  "query_parameters_from_public_UI": [
+    "STK_NO",
+    "T1"
+  ],
+  "historical_probes": [
+    "2421/20170626 cash2 versus20260610 cash5.24042",
+    "2748/20170622 cash2.5 matchesissuerPDF",
+    "3026/20230720 50free shares per1000 andcash5"
+  ],
+  "ETF_cash_source": "0050-twse-history20exactseedcashrecords",
+  "ETF_split_source": "0050-split20250617officialannouncement",
+  "request_plan_sha256": "558c3d19444298f41abd7719aa7c853cdef647ec9e6b3cc1e4d98ea18dc163b7",
+  "collector_sha256": "b2e87dd71b6eae3fb54797a769f21f0204dae667e889edafd1dc44aa885b5347",
+  "new_accounts": 0,
+  "old_account_replays": 0,
+  "new_price_input_files": 0,
+  "financial_signal_changes": 0,
+  "cutoff_unchanged": "2026-10-12",
+  "missing_fields": "Payment/delivery/qualification/fraction/amendments notinexchange12fieldsschema; issuer sources still required",
+  "rights_values_from_reference_ratios": false,
+  "automated_retries": 0,
+  "CI": "NOT_RUN",
+  "status": "SOURCE_COVERAGE_DELIVERED_WITH_GAPS",
+  "current_summary": "RIGHTS_COLLECTION_SUMMARY.json",
+  "current_report": "RIGHTS_COLLECTION_REPORT.md",
+  "new_tests_PASS": 17,
+  "source_identity_and_derivation_verification": "PASS",
+  "old_accounts_replayed": 0,
+  "helper_actual_completions_this_batch": 3
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "rights-etf-primary",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "948c64101224bdb44b424d1bce7cdbe4915a8bd7f975e8028f61e9dd90b205e6",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_SPLIT_AND_ETF_METHOD; ROOT_RETRIEVED_WIDER_TWSE_2017_2026_TABLE_WITH20CASH_PAYDATES; HELPER_UNKNOWN_NOTGLOBAL_SOURCE_ABSENCE",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

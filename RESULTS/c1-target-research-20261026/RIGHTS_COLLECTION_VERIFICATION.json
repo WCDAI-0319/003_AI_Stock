@@ -1,0 +1,32 @@
+{
+  "status": "PASS_FOR_SOURCE_IDENTITY_TYPED_COVERAGE_AND_LOCAL_CHECKS_NOT_COMPLETE_RIGHTS_OR_PERFORMANCE",
+  "verified_utc": "2026-10-27T03:52:19.438333+00:00",
+  "seed_keys_exact": 334,
+  "new_tests_pass": 17,
+  "test_evidence_sha256": "5253f2d3a4c71691def8ed7f3fd2452f3fbbd0602382a20b74c15e12acae4c26",
+  "producer_hashes": {
+    "tools/rights_primary_sources_20261027.py": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "tools/rights_terms_20261027.py": "1dd41fb40ac3d5981b151b1c0cb1c02a65cac8dd48bfda513f4fb6ffcd99e784",
+    "tools/rights_cohort_20261027.py": "1aeba2539e10048088f71eba9baf007e5e83e202aae24937b0ac50aebabdf13a",
+    "tools/rights_pdf_extract_20261027.py": "4305609e83e2d70309c6d04852236c81f8b11e8180b9f54bf85638a1f5c64f30",
+    "tests/test_rights_primary_sources_20261027.py": "f681eadbac53a62714b690751385ef46dcdce6e4afed4c5d879d5317742b2efe",
+    "tests/test_rights_terms_20261027.py": "2f34f2d693c0360ecd3f963ba240943c8ef5635d71abd57c3a26fa2e98b79407"
+  },
+  "all_registered_source_bytes_sha_verified": true,
+  "source_records": 389,
+  "html_derivatives_rebuilt_from_verified_bodies": true,
+  "pdf_derivatives_bound_to_parent_and_parser": true,
+  "header_unit_checks": "PASS",
+  "URL_code_date_metadata_receipt_binding": "PASS",
+  "no_crosshost_final_urls_in_stored_successes": true,
+  "PDF_visual_checks": [
+    "2421page1 exdate/paymentcolumns",
+    "2383-2026 recorddatenotexdate"
+  ],
+  "old_input_ledgers_C15_seed_terms_and_model_bytes_unchanged": true,
+  "new_wallets": 0,
+  "old_wallet_replays": 0,
+  "CI": "NOT_RUN",
+  "all_fields_complete": false,
+  "data_source_exhausted": false
+}

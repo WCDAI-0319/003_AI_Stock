@@ -1,0 +1,65 @@
+[
+  {
+    "code": "2387",
+    "source_event_date": "2019-06-14",
+    "field": "real_ex_date",
+    "value": "2019-06-14",
+    "source_id": "2387",
+    "reason": "SAME_CODE_YEAR_BUT_NO_EXACT_SEED_DATE_MATCH"
+  },
+  {
+    "code": "2387",
+    "source_event_date": "2019-06-14",
+    "field": "cash_per_old_share",
+    "value": "1",
+    "source_id": "2387",
+    "reason": "SAME_CODE_YEAR_BUT_NO_EXACT_SEED_DATE_MATCH"
+  },
+  {
+    "code": "2387",
+    "source_event_date": "2019-06-14",
+    "field": "stock_dividend_currency_per_share",
+    "value": "0",
+    "source_id": "2387",
+    "reason": "SAME_CODE_YEAR_BUT_NO_EXACT_SEED_DATE_MATCH"
+  },
+  {
+    "code": "4426",
+    "model_effective_date": "2020-08-25",
+    "source_event_date": "2020-08-31",
+    "source_id": "4426",
+    "reason": "ISSUER_2020_ROW_HAS_DIFFERENT_EXDATE; NO_NEAREST_DATE_JOIN"
+  },
+  {
+    "code": "6873",
+    "source_event_date": "2024-04-03",
+    "field": "real_ex_date",
+    "value": "2024-04-03",
+    "source_id": "6873",
+    "reason": "SAME_CODE_YEAR_BUT_NO_EXACT_SEED_DATE_MATCH"
+  },
+  {
+    "code": "6873",
+    "source_event_date": "2024-04-03",
+    "field": "cash_per_old_share",
+    "value": "4.02575365",
+    "source_id": "6873",
+    "reason": "SAME_CODE_YEAR_BUT_NO_EXACT_SEED_DATE_MATCH"
+  },
+  {
+    "code": "6873",
+    "source_event_date": "2024-04-03",
+    "field": "record_date",
+    "value": "2024-04-13",
+    "source_id": "6873",
+    "reason": "SAME_CODE_YEAR_BUT_NO_EXACT_SEED_DATE_MATCH"
+  },
+  {
+    "code": "6873",
+    "source_event_date": "2024-04-03",
+    "field": "cash_payment_date",
+    "value": "2024-05-09",
+    "source_id": "6873",
+    "reason": "SAME_CODE_YEAR_BUT_NO_EXACT_SEED_DATE_MATCH"
+  }
+]

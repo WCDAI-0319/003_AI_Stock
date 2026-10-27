@@ -1,0 +1,168 @@
+{
+  "8261-C15-cached": {
+    "parent_body_sha256": "9d0e11a6a3035c8e9e560790026949cd6dc6aa5c7c235aaaae854f4448d73358",
+    "derived_sha256": "45af77f5b5c8124dabd40df3ecd10b59fb24cbef332267b355ed332b65f1a57d",
+    "method": "REUSED_FROZEN_C15_VERIFIED_TERMS; PINNED_ARTIFACT_HASH"
+  },
+  "0050-twse-history": {
+    "parent_body_sha256": "8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "efb83a40555b3afd1786d9f677b0ff1bf713fbcacdc5a1c810a0a87a340ed899",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "0050-split": {
+    "parent_body_sha256": "2e611c010c5cbfa68e3663cc1a1f44bb299cdc3d40bef6f540d45a5d37a7664c",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "c1114cfdc84628b2885d181120bbc1cb106b40dabf01680cde6dd1ffb606ab15",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "2387": {
+    "parent_body_sha256": "375bfe519c3878b8e4cc3b36374350dbb188969f055d195013938311e2a36413",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "fa277abd1f8b4c70e8fa7788e2e41edf7d6b1439c99208a488368fb13f9ed758",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "2439-dividend": {
+    "parent_body_sha256": "33369229069549773a72ab523e121ed55d279adae47f2ce7f76f38a233aa51c3",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "e0b9957b1b93a080ba1c7de3ee941b1f365deabba2343d86a2222aeeb3815cb9",
+    "decoded_replacement_chars": 2,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "3035": {
+    "parent_body_sha256": "6ee2938b55c39aeb333eedcad8d91c8d882bc140c4eab4284babd3c6d5af8545",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "72d51aa09c291d5643c73d297b8b88bf319e0d2c956b8ec2bb97db546065dda6",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "1303": {
+    "parent_body_sha256": "100fa756d25eca97a77b279c4b6aa1e9a4fc83f9114915c8c1d795c69fc0388c",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "e426ee81f02a3145cbdca3cc0cee0c1ab60ba00c2e8ec09e97a2017fda4d0411",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "2722": {
+    "parent_body_sha256": "bad00c51bb8fb01cddaf5847b2da9e7224e23e16d50ad8231dfa12ce45adcad7",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "9fab2bc07e178d86d863322649d4f2ef77c3e948ec4bdf626a0f877f784286d8",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "8028": {
+    "parent_body_sha256": "73bb1f963bd0faad7446c530021df76a44cbab3ac8a026f6300bf110e4bed95e",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "915256179af7cb3d754f24592d8b40bc3970d28e8e45c3614623e13f64264485",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "6873": {
+    "parent_body_sha256": "ebab5d59199d8034c0f2b368ad3a9ad431aee5c845bdcb4aa49d012327900160",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "584d966011749d63f83463623c811378c4aab6293e6fc817ca7c464a03004f39",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "3588-dividend": {
+    "parent_body_sha256": "b8855e669c817a72e781d5bfe61cd87057ec712a77eaa512707356c476915402",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "2699884db17686531d7060840dcdd283bf4ef72cae127fd28e55db6e8a553314",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "8454": {
+    "parent_body_sha256": "716f512e9403b50a6867e78d21f9efc21c90a20a28bfb537d35279b12f5d7779",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "00dc7aacda45bbf4a086ce4660ffa7d2d27e30931b1e93a881e06f98e60e79ba",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "2461": {
+    "parent_body_sha256": "e1458a2bb1a8376ff6e407914b46eb7598c08ab598244eb844dfd975f99fbdee",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "4912587221e3b991dc9568f3172d4316f2da9571ac17fe6875c4606782887f40",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "2421": {
+    "parent_body_sha256": "e1e2589a5cadd604d6dadc5d4ea0f30e7016be5010318fbfebd1fe0ae74056fc",
+    "extractor_sha256": "4305609e83e2d70309c6d04852236c81f8b11e8180b9f54bf85638a1f5c64f30",
+    "pdfplumber_version": "0.11.9",
+    "derived_sha256": "7a9162f5288e78d7c7ea48facbff3adadb8ef7a00f78c75b1ce7025e09b5287a",
+    "method": "BOUND_PDF_DERIVATIVE_FROM_VERIFIED_SAVED_BODY"
+  },
+  "2748-dividend-pdf": {
+    "parent_body_sha256": "6525637074d31ecc87f986231d6a70b2e598e3d23f7a234d889afa988f914fd4",
+    "extractor_sha256": "4305609e83e2d70309c6d04852236c81f8b11e8180b9f54bf85638a1f5c64f30",
+    "pdfplumber_version": "0.11.9",
+    "derived_sha256": "82eb2a6b842a4c334e4710704ee06f835ae5070b7c80a03d22174193dcdcac02",
+    "method": "BOUND_PDF_DERIVATIVE_FROM_VERIFIED_SAVED_BODY"
+  },
+  "6830": {
+    "parent_body_sha256": "e60a9102f4bcb3e0d378134f062c56372c8dc941ae68b9e8acf4788bde36498c",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "a35e8ed349d2674c843463c2fe564e84065fbf0e577d5a0b0f3a0970389f14dd",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "2027-stock": {
+    "parent_body_sha256": "2129b21c2e0ba335a667b13f667be0e6ac96a2daa8f2da8c25ebc035f040c9f7",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "acc7028c425f0e9c550826bc45ae8fba2ba2c89d4a07211409982dc006a845b9",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "6155-primary": {
+    "parent_body_sha256": "2e37d5154f51088c74b73091775d2665ebe979bd0a57c3d7ef22909cda8f45f3",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "4a6e90b4badd7dbe0b8422da9fa3425143eeb4c27bfaf2f7ff96a06c355bd80f",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "3533-history": {
+    "parent_body_sha256": "1d1aa8779878f6b377da1330fecc0c9147b44da02c0997b10cc94571d6e1876c",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "c6bfd9deddc4a1e25c0e4867e0de50572285cb30900bfc3115d66e5cc6b5c832",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "6658": {
+    "parent_body_sha256": "592645a6066d45e2157dea4f0d8af429bca1fae501eb4bd5c43a3935f9276dca",
+    "extractor_sha256": "31466e74a78098ea3890921ae06b5b1e7b3e12ca0d7108cc4b21eb20bebe5be5",
+    "derived_sha256": "ea8a5f202aa47b79fdd703e0f0777cc95de9b3fc7b388ac2fd5be828a5900d49",
+    "decoded_replacement_chars": 0,
+    "method": "REBUILT_FROM_VERIFIED_BODY_THIS_RUN"
+  },
+  "2383-2023": {
+    "parent_body_sha256": "1c8044210e008f77ff5699061304d741d789f92514c95d649437714fbb3a1a55",
+    "extractor_sha256": "4305609e83e2d70309c6d04852236c81f8b11e8180b9f54bf85638a1f5c64f30",
+    "pdfplumber_version": "0.11.9",
+    "derived_sha256": "051302eea1e8a66993e5f3d58ca394d9343a45031df7a7eb6da227cdbc8855c7",
+    "method": "BOUND_PDF_DERIVATIVE_FROM_VERIFIED_SAVED_BODY"
+  },
+  "2383-2024": {
+    "parent_body_sha256": "9cba0c2e0e7314368589c9f13b069ca7fba50ca8393445b7723a0245ce18b565",
+    "extractor_sha256": "4305609e83e2d70309c6d04852236c81f8b11e8180b9f54bf85638a1f5c64f30",
+    "pdfplumber_version": "0.11.9",
+    "derived_sha256": "5c2982c89effc9990467c940a4c6fa1ee0cec6d4c626bc878dce140f33b546a4",
+    "method": "BOUND_PDF_DERIVATIVE_FROM_VERIFIED_SAVED_BODY"
+  },
+  "2383-2025": {
+    "parent_body_sha256": "f70d5a5e3655f54eb352a051095ca7fef2e2434f62b266d1566899d4e56d5b13",
+    "extractor_sha256": "4305609e83e2d70309c6d04852236c81f8b11e8180b9f54bf85638a1f5c64f30",
+    "pdfplumber_version": "0.11.9",
+    "derived_sha256": "f2936e603f365f231a09d25ad73fa776d571954f44fabc6a5009074a9284560d",
+    "method": "BOUND_PDF_DERIVATIVE_FROM_VERIFIED_SAVED_BODY"
+  },
+  "2383-2026": {
+    "parent_body_sha256": "5c85f9bfb634a242c1a5839a013214381daeed3d4aaff874ef8f1f69a30c8185",
+    "extractor_sha256": "4305609e83e2d70309c6d04852236c81f8b11e8180b9f54bf85638a1f5c64f30",
+    "pdfplumber_version": "0.11.9",
+    "derived_sha256": "2ad9e70f40c71bf7fae8d8478b578ef18ae1a9f625265809d1345306771eabf5",
+    "method": "BOUND_PDF_DERIVATIVE_FROM_VERIFIED_SAVED_BODY"
+  }
+}

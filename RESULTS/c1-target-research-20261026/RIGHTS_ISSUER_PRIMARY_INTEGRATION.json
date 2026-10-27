@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "rights-issuer-archives",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "a9d9572fc5a9ce6b7bf74a3a2fe439f94d4752e1d030225c3a8b263096ca92bd",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_PRIMARY_LOCATIONS_AND_FIELD_LIMITS; ROOT_ACQUIRES_BYTES_INDEPENDENTLY; 8374/2059_CONFLICTS_QUARANTINED; NOT_FULL_EVENT_CERTIFICATION",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

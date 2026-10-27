@@ -1,0 +1,55 @@
+{
+  "scope": "fixed334seed_freeprimary",
+  "exchange_nonETF_queries": 313,
+  "parsed": 148,
+  "unavailable_HTTP307": 164,
+  "NO_DATA": 1,
+  "further_twse_mops_requests_after_security_diagnosis": 0,
+  "old_HTTPError_bodies_not_stored": true,
+  "no_batch_resend": true,
+  "no_bypass_or_credentials": true,
+  "all_free_sources_exhausted": false,
+  "diagnostic_references": [
+    {
+      "path": "DATA/local/c1-target-research-20261026/rights_collection/redirect_head_diagnostic.json",
+      "sha256": "b3fbb6d67217715005ac88f736522dd75b9634ff3daa3f75341d3f8d98752ad9",
+      "record": {
+        "url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=2421&T1=20230705&response=json",
+        "method": "HEAD",
+        "purpose": "single redirect diagnosis, noGETretry/noautofollow",
+        "retrieved_utc": "2026-10-27T03:24:49.445523+00:00",
+        "status": 405,
+        "location": null,
+        "error": "HTTP Error 405: Not Allowed"
+      }
+    },
+    {
+      "path": "DATA/local/c1-target-research-20261026/rights_collection/redirect_get_diagnostic.json",
+      "sha256": "84fb8720c69b22db5dc287f5bda3d38037160d39f3289229bbb6905a48c93a08",
+      "record": {
+        "url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=2421&T1=20230705&response=json",
+        "method": "GET_NO_REDIRECT",
+        "purpose": "last bounded diagnostic forsame2421/20230705 source; no redirect following",
+        "retrieved_utc": "2026-10-27T03:25:32.238747+00:00",
+        "status": 307,
+        "location": null,
+        "error": "HTTP Error 307: Temporary Redirect",
+        "bytes": 800,
+        "sha256": "937746e1af850327a6e0e9ee8c0071a17a508f84416164222d40cc5c960e76e0"
+      }
+    },
+    {
+      "path": "DATA/local/c1-target-research-20261026/rights_collection/SOURCE_REQUESTS_HALTED.json",
+      "sha256": "0113938fdf6b7b09ed09309f8e886ddd141d3150264b21f5f1dd9329e1b5e069",
+      "record": {
+        "recorded_utc": "2026-10-27T03:26:45.264229+00:00",
+        "exchange_cohort_completed": 313,
+        "further_twse_or_mops_requests": false,
+        "reason": "307 body diagnosis is securityaccessrefusal, no Location; HEAD405. Initialcollector omitted HTTPError body so307notknownasdenial duringbulk; do not recast failed140+ as successful acquisition. No retryofcohort or identity/host/headerchange.",
+        "new_regression_test": "HTTP307securitybody nowclassifiedACCESS_RESTRICTED_DO_NOT_RETRY; 4source+7terms checksPASS",
+        "normal_primary_issuer_sources": "previouslyacquiredbytes remainusable; independentlypublished alternativeissuer sources mayfillgaps; explicit403notretried",
+        "data_input_economic_use": false
+      }
+    }
+  ]
+}

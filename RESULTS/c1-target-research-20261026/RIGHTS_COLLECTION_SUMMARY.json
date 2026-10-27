@@ -1,0 +1,92 @@
+{
+  "seed_events": 334,
+  "codes": 59,
+  "original_seed_sha256": "fcf839f4c5ec8c008430ad9eaca57ea39f3557c04c05a25fd109a1b009edfdbc",
+  "non_etf_requests": 313,
+  "request_results": {
+    "QUERY_BOUND_TERMS_PARSED": 148,
+    "UNAVAILABLE_DO_NOT_RETRY": 164,
+    "NO_DATA_RESPONSE": 1
+  },
+  "events_with_any_primary_terms": 197,
+  "fields": {
+    "real_ex_date": {
+      "KNOWN": 90,
+      "UNKNOWN": 244
+    },
+    "cash_per_old_share": {
+      "KNOWN": 183,
+      "CONFLICT": 12,
+      "UNKNOWN": 139
+    },
+    "stock_bonus_per_old_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "stock_dividend_currency_per_share": {
+      "UNKNOWN": 309,
+      "KNOWN": 25
+    },
+    "split_new_units_per_old_unit": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "cash_payment_date": {
+      "KNOWN": 52,
+      "UNKNOWN": 282
+    },
+    "record_date": {
+      "UNKNOWN": 309,
+      "KNOWN": 25
+    },
+    "generic_distribution_date": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "share_delivery_date": {
+      "UNKNOWN": 323,
+      "KNOWN": 11
+    },
+    "share_tradable_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "subscription_shares_per_old_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_price_per_new_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_payment_window": {
+      "UNKNOWN": 334
+    },
+    "announcement_asof": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "fraction_rule": {
+      "UNKNOWN": 334
+    },
+    "first_vintage": {
+      "UNKNOWN": 334
+    }
+  },
+  "source_terms_sufficient": 0,
+  "new_accounts": 0,
+  "old_accounts_replayed": 0,
+  "original_financial_signal_changes": 0,
+  "original_price_input_changes": 0,
+  "original_cutoff": "2026-10-12",
+  "all_free_sources_exhausted": false,
+  "bank_receipts_verified": 0,
+  "first_vintage_certified": 0,
+  "source_count": 389,
+  "source_status": {
+    "UNAVAILABLE_DO_NOT_RETRY": 179,
+    "RETRIEVED": 208,
+    "ACCESS_RESTRICTED_DO_NOT_RETRY": 1,
+    "REUSED_C15_SOURCE_NO_NEW_GET": 1
+  }
+}

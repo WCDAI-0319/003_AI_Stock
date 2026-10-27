@@ -1,5 +1,7 @@
 # Current C15: B uncapped compounding execution sensitivities
 
+最新C16：[334筆權益補查](RIGHTS_COLLECTION_REPORT.md)已交付；197筆部分一手條款、52付款日、12現金差異。來源仍未齊，沒有新的實股績效／帳戶。原B與C15數值保留；精確缺口及停止位置見[C16](LOCAL_CHECKPOINT_016.json)。
+
 B applied/no capitalcap orwithdrawals. Fulltape332.928921x/2026+107.657645pct; zeroodd253.308603x/+71.915769pct vsmatched0050+78.326519pct.4newfullwallets accountingPASS/45wallets119test evidence/0oldidentityreplays; no winnerpromotion oractualreturncertification. Actualrights334eventdatasetnotcomplete; concretefreeprimary-onlymajornewdatascope prepared. [Breport](UNCAPPED_REPORT.md) / [C15](LOCAL_CHECKPOINT_015.json) / [data scope](UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md). Priorreportsbelow preservedhistory.
 
 # Current C14: real-share/capacity evidence delivered; capital policy reserved

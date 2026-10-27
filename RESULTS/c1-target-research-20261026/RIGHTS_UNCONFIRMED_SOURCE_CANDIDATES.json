@@ -1,0 +1,304 @@
+[
+  {
+    "source_id": "6830",
+    "source_sha256": "e60a9102f4bcb3e0d378134f062c56372c8dc941ae68b9e8acf4788bde36498c",
+    "source_url": "https://www.msscorps.com/ec99/rwd1520/category.asp?category_id=67",
+    "reason": "NO_EXPLICIT_EXDATE_OR_ANNUAL_POLICY_ONLY; NOT_JOINED_TO_SEED",
+    "inspected_row_count": 7,
+    "raw_source_available_in_local_cache": true
+  },
+  {
+    "source_id": "2027-stock",
+    "source_sha256": "2129b21c2e0ba335a667b13f667be0e6ac96a2daa8f2da8c25ebc035f040c9f7",
+    "source_url": "https://www.tachen.com.tw/stock.asp",
+    "reason": "NO_EXPLICIT_EXDATE_OR_ANNUAL_POLICY_ONLY; NOT_JOINED_TO_SEED",
+    "inspected_row_count": 35,
+    "raw_source_available_in_local_cache": true
+  },
+  {
+    "source_id": "6155-primary",
+    "source_sha256": "2e37d5154f51088c74b73091775d2665ebe979bd0a57c3d7ef22909cda8f45f3",
+    "source_url": "https://www.kingcore.com/tw/investorarea-67-71-page79",
+    "reason": "NO_EXPLICIT_EXDATE_OR_ANNUAL_POLICY_ONLY; NOT_JOINED_TO_SEED",
+    "inspected_row_count": 3,
+    "raw_source_available_in_local_cache": true
+  },
+  {
+    "source_id": "3533-history",
+    "source_sha256": "1d1aa8779878f6b377da1330fecc0c9147b44da02c0997b10cc94571d6e1876c",
+    "source_url": "https://www.lotes.cc/zh-tw/investor.php?act=stockhistory",
+    "reason": "NO_EXPLICIT_EXDATE_OR_ANNUAL_POLICY_ONLY; NOT_JOINED_TO_SEED",
+    "inspected_row_count": 0,
+    "raw_source_available_in_local_cache": true
+  },
+  {
+    "source_id": "6658",
+    "source_sha256": "592645a6066d45e2157dea4f0d8af429bca1fae501eb4bd5c43a3935f9276dca",
+    "source_url": "https://www.synpower.com.tw/en/Shareholder/1/Dividend-History",
+    "reason": "NO_EXPLICIT_EXDATE_OR_ANNUAL_POLICY_ONLY; NOT_JOINED_TO_SEED",
+    "inspected_row_count": 7,
+    "raw_source_available_in_local_cache": true
+  },
+  {
+    "source_id": "2383-2023",
+    "source_url": "https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2023_Dividend_TW.pdf",
+    "source_sha256": "1c8044210e008f77ff5699061304d741d789f92514c95d649437714fbb3a1a55",
+    "reason": "PDF_HEADER_IS_RECORD_DATE_NOT_EX_DATE; NO_YEAR_ONLY_JOIN",
+    "inspected_tables": [
+      [
+        [
+          "年度",
+          "現金股利",
+          null,
+          "股票股利",
+          null,
+          null,
+          "董事會\n決議日期",
+          "股利發放日"
+        ],
+        [
+          null,
+          "股利",
+          "除息基準日",
+          "盈餘配股",
+          "公積配股",
+          "除權基準日",
+          null,
+          null
+        ],
+        [
+          null,
+          "(元/股)",
+          null,
+          "(股)",
+          "(股)",
+          null,
+          null,
+          null
+        ],
+        [
+          "111",
+          "8.40683084",
+          "112.09.01",
+          "-",
+          "-",
+          "-",
+          "112.02.23",
+          "112.09.22"
+        ]
+      ],
+      [
+        [
+          "董事會"
+        ],
+        [
+          "決議日期"
+        ]
+      ]
+    ]
+  },
+  {
+    "source_id": "2383-2024",
+    "source_url": "https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2024_Dividend_TW.pdf",
+    "source_sha256": "9cba0c2e0e7314368589c9f13b069ca7fba50ca8393445b7723a0245ce18b565",
+    "reason": "PDF_HEADER_IS_RECORD_DATE_NOT_EX_DATE; NO_YEAR_ONLY_JOIN",
+    "inspected_tables": [
+      [
+        [
+          "年度",
+          "現金股利",
+          null,
+          "股票股利",
+          null,
+          null,
+          "董事會\n決議日期",
+          "股利發放日"
+        ],
+        [
+          null,
+          "股利",
+          "除息基準日",
+          "盈餘配股",
+          "公積配股",
+          "除權基準日",
+          null,
+          null
+        ],
+        [
+          null,
+          "(元/股)",
+          null,
+          "(股)",
+          "(股)",
+          null,
+          null,
+          null
+        ],
+        [
+          "112",
+          "9.97920605",
+          "113.9.6",
+          "-",
+          "-",
+          "-",
+          "113.02.29",
+          "113.09.27"
+        ]
+      ],
+      [
+        [
+          "董事會"
+        ],
+        [
+          "決議日期"
+        ]
+      ]
+    ]
+  },
+  {
+    "source_id": "2383-2025",
+    "source_url": "https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2025_Dividend_TW.pdf",
+    "source_sha256": "f70d5a5e3655f54eb352a051095ca7fef2e2434f62b266d1566899d4e56d5b13",
+    "reason": "PDF_HEADER_IS_RECORD_DATE_NOT_EX_DATE; NO_YEAR_ONLY_JOIN",
+    "inspected_tables": [
+      [
+        [
+          "年度",
+          "現金股利",
+          null,
+          "股票股利",
+          null,
+          null,
+          "董事會\n決議日期",
+          "股利發放日"
+        ],
+        [
+          null,
+          "股利",
+          "除息基準日",
+          "盈餘配股",
+          "公積配股",
+          "除權基準日",
+          null,
+          null
+        ],
+        [
+          null,
+          "(元/股)",
+          null,
+          "(股)",
+          "(股)",
+          null,
+          null,
+          null
+        ],
+        [
+          "113",
+          "16.57544010",
+          "114.9.5",
+          "-",
+          "-",
+          "-",
+          "114.02.25",
+          "114.09.26"
+        ]
+      ],
+      [
+        [
+          "董事會"
+        ],
+        [
+          "決議日期"
+        ]
+      ]
+    ]
+  },
+  {
+    "source_id": "2383-2026",
+    "source_url": "https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2025%E8%82%A1%E5%88%A9%E5%88%86%E6%B4%BE%20-%20TW.pdf",
+    "source_sha256": "5c85f9bfb634a242c1a5839a013214381daeed3d4aaff874ef8f1f69a30c8185",
+    "reason": "PDF_HEADER_IS_RECORD_DATE_NOT_EX_DATE; NO_YEAR_ONLY_JOIN",
+    "inspected_tables": [
+      [
+        [
+          "年度",
+          "現金股利",
+          null,
+          "股票股利",
+          null,
+          null,
+          "董事會\n決議日期",
+          "股利發放日"
+        ],
+        [
+          null,
+          "股利",
+          "除息基準日",
+          "盈餘配股",
+          "公積配股",
+          "除權基準日",
+          null,
+          null
+        ],
+        [
+          null,
+          "(元/股)",
+          null,
+          "(股)",
+          "(股)",
+          null,
+          null,
+          null
+        ],
+        [
+          "114",
+          "25",
+          "115.9.5",
+          "-",
+          "-",
+          "-",
+          "115.03.11",
+          "115.09.24"
+        ]
+      ],
+      [
+        [
+          "董事會"
+        ],
+        [
+          "決議日期"
+        ]
+      ]
+    ]
+  },
+  {
+    "source_id": "2059",
+    "source_url": "https://www.kingslide.com/investor_stockholderservice_dividents?___from_store=default&___store=taiwan",
+    "source_sha256": "cfb70f49a824646a85376c09242aa2b7376e5443f7e6eb1b0f07591063bc6de6",
+    "reason": "HELPER_FOUND_LANGUAGE_DATE_OR_UNIT_CONFLICT; QUARANTINED_UNTIL_RECONCILED"
+  },
+  {
+    "source_id": "8374",
+    "source_url": "https://www.acepillar.com/en/About/investor/Shareholder-Service-Zone/Shareholder-Service-Zone2",
+    "source_sha256": null,
+    "reason": "HELPER_FOUND_LANGUAGE_DATE_OR_UNIT_CONFLICT; QUARANTINED_UNTIL_RECONCILED"
+  },
+  {
+    "source_id": "2059",
+    "source_url": "https://www.kingslide.com/investor_stockholderservice_dividents?___from_store=default&___store=taiwan",
+    "source_sha256": "cfb70f49a824646a85376c09242aa2b7376e5443f7e6eb1b0f07591063bc6de6",
+    "reason": "EXACT_DATE_CANDIDATE_BUT_LANGUAGE_DATE_CONFLICT_NOT_RESOLVED",
+    "model_effective_date": "2026-08-27",
+    "embedded_key": "2025-1",
+    "raw_primary_fields": {
+      "year": "2025",
+      "CashDividend": "51.00",
+      "DividendDate": "2026/08/27",
+      "CashDate": "2026/10/01",
+      "Surplus": "0",
+      "ExTradingDate": "-",
+      "StockDate": "-",
+      "TaxRate": "-"
+    }
+  }
+]
