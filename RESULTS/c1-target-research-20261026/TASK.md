@@ -889,3 +889,18 @@ C33/C34actualfinalintegration:12issuerdiscoveryandprecisionreview bothCALL_BOUND
 Actualexternalinputblocker reached, notordinarymodulecheckpoint: fullnewstrategy cannotadmitwithoutverifiedhistoricalE/cashP/bonus/subscription/fractionterms. OriginalfailedMAPI403/Merry2025canonical404 receipts preserved/noretry; indexednotices, conditionalMomoP and threeprecisionresearchchoices do notresolveformalinputs. Source_input_requirements334CSV saved; localInitial_FilesfilenameinventoryhasnoPDF/dividend/CAfiles, inputpathquestion pending. Notclaimallfreeprimarypaths exhausted; sourceavailability/originalfiles nowneeded forfullaccount. OriginalWriterretained/statusBLOCKED/writer_stoppedtrue/no backgroundaccountcomputation, allhelperscompleted. Currentnew0050COMPLETE preserved; newstrategyunstarted/unadmitted, goalfalse/completionnull. SameTASK/INPUT/Bscope andallpriorPASS retained; resumeonlysource/inputdelta onprovidedverifiablefiles, no newWriter/replay/GOreset.
 
 Actualsourcecab4490754512a13308cfd8440bbf4f7796acf6d normalpush/readbackmatched/clean. Finalsourceblockerpostedonce inoriginalSlackthread message1793103947.413689, actualpostvisible/composerempty/fullproofPNGsaved; cropcapturetimeoutdidnottriggerresend. SourceGithash/localreport+334requirementshashesbounddelivery, Slackread/acceptanceUNKNOWN/noAgentAPIreceipt. TaskBLOCKED/originalWriterretained/stopped/no backgroundcomputation/allhelperscompleted/goalfalse/completionnull; userexisting-source-pathquestionpending, no permissionorB/GOreset.
+
+## 使用者GO：缺口重大性排序、誤差分析與精準分工（2026-10-27）
+
+使用者提供缺口分析並批准Root建議：先算影響、再縮小必補清單，不把所有缺口同等阻塞，也不任意全部忽略。沿同TASK／原C2、固定INPUT／原模型與新0050帳戶保持。本段是發布指示，實際接續待原生證據；回原Slack C0C866E6LJF／thread1793050979.884279。
+
+原C2先復用保存資料核對使用者轉述的313策略事件／237未釐清、中位曝險0.000195%／最大40.29%及六筆精度差異；若尚無可重現輸出，標轉述待核，不把缺口筆數當損益比例。原本機原件缺失不妨礙已存訂單／持倉的重大性分析，不需等待使用者提供整包資料才做。
+
+交付「事件×缺失欄位×權益類型×當時曝險×可能現金／股數影響×訂單與Controller敏感性」排序表，未知分類、零現金、付款未知、配股／認購及精度爭議分開，事件重疊不重複加總。舊帳曝險只作優先序參考，不當新帳持倉／損益保證。
+優先核大額與股份／認購條款未知；已知金額缺付款日，僅在可證日期範圍內分析到帳／再投入影響。小殘倉／精度差異先估直接金額與累積影響，並檢查買力、取整／票位、排序／Controller離散閾值；不能因金額小就保證後續路徑不變。無法界定權益率或日期者明記不可求有限界限，不用假上限或零股利補洞。
+先做保存資料與有界小案例／影響分析，不全面重跑帳戶。若做假設情境，事前固定依據，另身份標敏感度；只有可證涵蓋完整後續路徑才能稱全期誤差界限，局部金額不可冒稱複利誤差。原被拒來源不繞過，正常免費原件只補高價值必要差異。不得把優先序調整當正式剔股、忽略事件或覆寫原來源／績效。
+
+完成後列必補、可暫緩但需揭露、仍無法界定三類，提出是否需要任何具體誤差容忍／權益執行假設的取捨與推薦。不得先塞任意忽略門檻或按2026輸贏挑情境。若已足以支持原授權的新實股基準＋0050，接續原計畫；否則用量化影響與最小缺口交真正決策，不再只要求「237筆全齊」或泛泛GO。
+
+分工按工作內容：指定股票日期的網址查找／欄位抄錄按既有L1映射；固定方法整理／統計按L2；共同帳務／整合判斷主L3。只有具體模糊方向或重大衝突且一般分析不足的獨立子工作才列L5及理由，不因一項判讀把整包來源蒐集要求Astra；來源差異本身不是自動L5。先依依賴合批、復用已存原文；原helper配置不符所需分級且宿主不能更配時明列限制，不把重用Astra稱降級省費。請求配置與觀測模型／tokens／費用分列，無證UNKNOWN；不更動全域映射或原接受INPUT，不升主模型。
+原C2唯一共享計算／Writer；Agent自行驗收研究成果、判斷續作，不能再轉成Jarvis／日報驗收。無獨立工作不新增helper／治理角色，普通分析自行完成；真正成本／權限／本金政策／誤差與假設取捨才交使用者。正常non-force提交[skip ci]、受影響本地驗證，無新付費／CI／LIVE／排程。結果及下一步直接本投資研究原串Root。
