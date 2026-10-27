@@ -1,0 +1,23 @@
+{
+  "status": "DELIVERED_SOURCE_AND_FRAME_SEAM_TASK_CONTINUES",
+  "files": {
+    "RESULTS/c1-target-research-20261026/RUNTIME_REPORT.md": "d3a566fa3964f9163da1e4214b179b62ea19dde92193bd4107fc0a8c3a9aaf8d",
+    "RESULTS/c1-target-research-20261026/RUNTIME_SOURCE_INCREMENT.json": "f9d89fbd4d8bcac48e885fa1bfdde7fe5eb961461726ff8fefc0dc09ed6172b7",
+    "RESULTS/c1-target-research-20261026/RUNTIME_COVERAGE_334.csv": "1072a4c965dd82cd40c464984c03b90f3012a8fc1301ed45df55e155625b7b52",
+    "RESULTS/c1-target-research-20261026/RUNTIME_VERIFICATION.json": "c68bff7d8d62ad60d3934bcc35b12a99642dbaf274d70cbf115c922beb609055",
+    "RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_019.json": "dc81394507bfb6311f3b1328a7a615be43e96a06ba61280dba623f543894d66c",
+    "RESULTS/c1-target-research-20261026/BATCH_049.json": "448c70b006c785cb0d76a696e51b2d74daf7fbb045d7b7800b26fa0534fe0592",
+    "RESULTS/c1-target-research-20261026/RUNTIME_CODE_REVIEW.md": "47d152efcb53e766f5e597328d5547c7a05231205102e8a927b9962221b71043",
+    "RESULTS/c1-target-research-20261026/RUNTIME_CODE_REVIEW_INTEGRATION.json": "42af3e970ad128dda759f160663acdb3500ce8a69d0a6d42d5d2d23ea018ed89",
+    "RESULTS/c1-target-research-20261026/RUNTIME_SOURCE_REVIEW.md": "d75ce10660b8b60a4cb5ab7ae6b6f3de89f175f5f01d59432eda1d3a67de93df",
+    "RESULTS/c1-target-research-20261026/RUNTIME_SOURCE_REVIEW_INTEGRATION.json": "6427c522b2b88dd19a6e1f035dbb0752d4af3da46dc0c64ac4aadf0db2cae893",
+    "CODE/real_share_runtime_20261027.py": "0358552fc372e55772dc7a424eb26682365821fb9b4b1bc9774ee29d0f8c5c68",
+    "tools/rights_gfortune_20261027.py": "9e6659322cb9ef17f702d0714cbebdbbf428be5825d00d94eb90c8acce921fc5",
+    "tests/test_real_share_runtime_20261027.py": "735e21d227b681f93e5e1a464e72bda30626086404de5db68727a25c63a32a33",
+    "tests/test_rights_gfortune_20261027.py": "42e5f4439e09edf39eed943589a86ae518818857d2709bfa0a76bbeb1f6f40b9"
+  },
+  "old_wallet_replays": 0,
+  "new_accounts": 0,
+  "CI": "NOT_RUN",
+  "Slack_delivery": "PENDING_ACTUAL_PROGRESS_REPORT"
+}

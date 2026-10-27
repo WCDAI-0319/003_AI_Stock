@@ -1,0 +1,433 @@
+{
+  "parent_C18_overlay_sha256": "3e1d665cb7907a5c7552ccaec11eb1ea9a1ffc9cfa8800a43eeb45ba7e546364",
+  "parent_C18_increment_sha256": "efbe82e0066f371abeb13cbde38fa7f8d8cdf05ee2d7a68f4991506579e319de",
+  "rendered_snapshot_sha256": "d4389104607d5e65d389ac6d720e196ba400cd9042de51f661595d2716abb457",
+  "record": {
+    "code": "2421",
+    "model_effective_date": "2026-02-24",
+    "fields": {
+      "real_ex_date": "2026-02-24",
+      "subscription_shares_per_old_share": "0.03715055513",
+      "stock_bonus_per_old_share": "0",
+      "subscription_quoted_price_per_new_share": "125",
+      "last_eligible_trade_date": "2026-02-23",
+      "last_transfer_date": "2026-02-25",
+      "book_closure_start": "2026-02-26",
+      "book_closure_end": "2026-03-02",
+      "capital_increase_record_date": "2026-03-17",
+      "subscription_certificate_listing_date": "2026-03-20",
+      "subscription_payment_window": "2026-03-04/2026-03-12"
+    },
+    "source_id": "c19-gfortune-2421-rendered",
+    "source_url": "https://www.gfortune.com.tw/DSR/Index",
+    "source_sha256": "d4389104607d5e65d389ac6d720e196ba400cd9042de51f661595d2716abb457",
+    "source_form": "RENDERED_UI_TABLE_NOT_HTTP_BODY",
+    "locator": "Public company1S rights modal, named rows and explicit labels",
+    "captured_at_utc": "2026-10-27T08:39:06.833Z",
+    "raw_rows": [
+      [
+        "公司名稱",
+        "建準電機工業股份有限公司　　　　　　　　",
+        "證券代號",
+        "2421"
+      ],
+      [
+        "年度",
+        "2025",
+        "期別",
+        "5"
+      ],
+      [
+        "盈餘不緩課每仟股配發",
+        "0",
+        "",
+        ""
+      ],
+      [
+        "資本公積每仟股配發",
+        "0",
+        "",
+        ""
+      ],
+      [
+        "現金增資每仟股可認",
+        "37.15055513",
+        "",
+        ""
+      ],
+      [
+        "每股溢價",
+        "125",
+        "",
+        ""
+      ],
+      [
+        "最後買進日",
+        "2026/02/23",
+        "",
+        ""
+      ],
+      [
+        "除權交易日期",
+        "2026/02/24",
+        "最後過戶日期",
+        "2026/02/25"
+      ],
+      [
+        "停止過戶日期起日",
+        "2026/02/26",
+        "停止過戶日期迄日",
+        "2026/03/02"
+      ],
+      [
+        "繳款日期起日",
+        "2026/03/04",
+        "繳款日期迄日",
+        "2026/03/12"
+      ],
+      [
+        "發放日",
+        "",
+        "價款繳納憑證上市日",
+        "2026/03/20"
+      ],
+      [
+        "畸零股款合併日期起日",
+        "",
+        "畸零股款合併日期迄日",
+        ""
+      ],
+      [
+        "公司市場別",
+        "上市公司",
+        "增資基準日",
+        "2026/03/17"
+      ]
+    ]
+  },
+  "delta": [
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-02-24",
+        "status": "KNOWN",
+        "values": [
+          "2026-02-24"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "subscription_quoted_price_per_new_share",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "125",
+        "status": "KNOWN",
+        "values": [
+          "125"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "last_eligible_trade_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-02-23",
+        "status": "KNOWN",
+        "values": [
+          "2026-02-23"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "last_transfer_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-02-25",
+        "status": "KNOWN",
+        "values": [
+          "2026-02-25"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "book_closure_start",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-02-26",
+        "status": "KNOWN",
+        "values": [
+          "2026-02-26"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "book_closure_end",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-03-02",
+        "status": "KNOWN",
+        "values": [
+          "2026-03-02"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "capital_increase_record_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-03-17",
+        "status": "KNOWN",
+        "values": [
+          "2026-03-17"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "subscription_certificate_listing_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-03-20",
+        "status": "KNOWN",
+        "values": [
+          "2026-03-20"
+        ]
+      }
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "field": "subscription_payment_window",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-03-04/2026-03-12",
+        "status": "KNOWN",
+        "values": [
+          "2026-03-04/2026-03-12"
+        ]
+      }
+    }
+  ],
+  "new_HTTP_GET_receipts": [
+    {
+      "id": "c19-gfortune-rights-index",
+      "url": "https://www.gfortune.com.tw/DSR/Index",
+      "primary_authority": "appointed_registrar",
+      "scope": "Exact missing2421 source fields only; anonymous published page",
+      "requested_at_utc": "2026-10-27T08:37:35.678448+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/120e2a69aa0b2d16b359c5f2",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.gfortune.com.tw/DSR/Index",
+      "sha256": "1d7322d7d8f1540520605fdc1c9c447177521d490a345e1b791fb775d263b676",
+      "bytes": 12504,
+      "retrieved_at_utc": "2026-10-27T08:37:36.158269+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0,
+      "terms_use": "NO_EVENT_TERMS_SSR_DISCOVERY_OR_IGNORED_FILTERS"
+    },
+    {
+      "id": "c19-yuanta-cash-form",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo?MainId=00419&C1=2018031208635655&C2=&Level=1",
+      "primary_authority": "appointed_registrar",
+      "scope": "Anonymous public cash dividend form only; original8261 seed events",
+      "requested_at_utc": "2026-10-27T08:25:23.879553+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/ec462389137e1cdb11bc2d7b",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo?MainId=00419&C1=2018031208635655&C2=&Level=1",
+      "sha256": "7cb4a195a74a75a5ad922680a4037b212a15105eba42fb480a9155da95d6624b",
+      "bytes": 249252,
+      "retrieved_at_utc": "2026-10-27T08:25:24.233720+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0,
+      "terms_use": "NO_EVENT_TERMS_SSR_DISCOVERY_OR_IGNORED_FILTERS"
+    },
+    {
+      "id": "c19-yuanta-8261-history",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo?StockNumber=8261&StartDate=2017%2F01%2F01&EndDate=2026%2F10%2F12&SelectMode=1&SortMode=1&MarketMode=",
+      "primary_authority": "appointed_registrar",
+      "scope": "One public-form-derived exact code/time read; no credentials/cookies/token; only existing seed rows admitted",
+      "public_filter_fields": {
+        "StockNumber": "8261",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": ""
+      },
+      "requested_at_utc": "2026-10-27T08:26:04.825339+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/f7e6f44bbd13e7beda1dff99",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo?StockNumber=8261&StartDate=2017%2F01%2F01&EndDate=2026%2F10%2F12&SelectMode=1&SortMode=1&MarketMode=",
+      "sha256": "78b2f04c39e5b8ece0ccbc19abc613571eee329d3c47c5412036100a3851f8ea",
+      "bytes": 249248,
+      "retrieved_at_utc": "2026-10-27T08:26:05.211877+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0,
+      "terms_use": "NO_EVENT_TERMS_SSR_DISCOVERY_OR_IGNORED_FILTERS"
+    }
+  ],
+  "normalization_module_sha256": "9e6659322cb9ef17f702d0714cbebdbbf428be5825d00d94eb90c8acce921fc5",
+  "updated_coverage": {
+    "real_ex_date": {
+      "KNOWN": 111,
+      "UNKNOWN": 223
+    },
+    "cash_per_old_share": {
+      "KNOWN": 194,
+      "CONFLICT": 13,
+      "UNKNOWN": 127
+    },
+    "stock_bonus_per_old_share": {
+      "UNKNOWN": 183,
+      "KNOWN": 151
+    },
+    "stock_dividend_currency_per_share": {
+      "UNKNOWN": 309,
+      "KNOWN": 25
+    },
+    "split_new_units_per_old_unit": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "cash_payment_date": {
+      "KNOWN": 73,
+      "UNKNOWN": 261
+    },
+    "record_date": {
+      "UNKNOWN": 307,
+      "KNOWN": 27
+    },
+    "generic_distribution_date": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "share_delivery_date": {
+      "UNKNOWN": 321,
+      "KNOWN": 13
+    },
+    "share_tradable_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "subscription_shares_per_old_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_price_per_new_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_payment_window": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "announcement_asof": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "fraction_rule": {
+      "UNKNOWN": 334
+    },
+    "first_vintage": {
+      "UNKNOWN": 334
+    },
+    "last_transfer_date": {
+      "UNKNOWN": 312,
+      "KNOWN": 22
+    },
+    "rights_certificate_listing_date": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "subscription_quoted_price_per_new_share": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "last_eligible_trade_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "book_closure_start": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "book_closure_end": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "capital_increase_record_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "subscription_certificate_listing_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    }
+  },
+  "source_complete": false,
+  "all_free_sources_exhausted": false
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PASS_BOUNDED_RUNTIME_AND_RENDERED_SOURCE_TESTS_NOT_FULL_ENGINE",
+  "verified_at_utc": "2026-10-27T08:49:57.584445+00:00",
+  "new_runtime_tests_PASS": 17,
+  "new_registrar_tests_PASS": 6,
+  "new_tests_total": 23,
+  "prior_evidence_reused": 172,
+  "total_test_evidence": 195,
+  "full_suite_rerun": false,
+  "new_source_GET_requests": 3,
+  "new_rendered_snapshot": 1,
+  "new_source_event_records": 1,
+  "new_coverage_fields": 9,
+  "no_new_accounts": true,
+  "no_old_wallet_replays": true,
+  "CI": "NOT_RUN",
+  "files": {
+    "CODE/real_share_runtime_20261027.py": "0358552fc372e55772dc7a424eb26682365821fb9b4b1bc9774ee29d0f8c5c68",
+    "tools/rights_gfortune_20261027.py": "9e6659322cb9ef17f702d0714cbebdbbf428be5825d00d94eb90c8acce921fc5",
+    "tests/test_real_share_runtime_20261027.py": "735e21d227b681f93e5e1a464e72bda30626086404de5db68727a25c63a32a33",
+    "tests/test_rights_gfortune_20261027.py": "42e5f4439e09edf39eed943589a86ae518818857d2709bfa0a76bbeb1f6f40b9"
+  },
+  "receipts": {
+    "runtime_red.txt": "cc8a23cd3b61b9ea5d70eacd74672d56c5af7ea240fcd266221bcdc2d572ceea",
+    "runtime_boundary_red.txt": "a59cc5b1f316ed8dcca03e4cc69af9320e9b0adb12ed0733fa00f251e9d4260e",
+    "runtime_review_red.txt": "74731b227aa2b7a71185aedd3db8e0499c776f59aa382332139f59fd100637cd",
+    "runtime_final_tests.txt": "2e1adf35b1a5da79346b215c5bd78d8014f9f9937d5569bfd0a4c90a323ca034",
+    "gfortune_red.txt": "aca224e7d07ff2c4a983f5b657ca2eb0a4f9cee7a940c9052a070881b74d1e9e",
+    "gfortune_final_tests.txt": "180403f66fcc803cc7fabb2982d6aadba53fc315d6a7a66fbd7f9782aee75ee4"
+  },
+  "source_snapshot_sha256": "d4389104607d5e65d389ac6d720e196ba400cd9042de51f661595d2716abb457",
+  "base_C17_module_sha256": "c7e0286e1e66cb90c0c973ecf65f99b0b6ef3386b6e17ba5d54f2e1e5d6f3a7a",
+  "remaining_limits": [
+    "Full strategy/controller/planner integration pending",
+    "Eligibility supplied explicitly, not inferred by frame",
+    "Gross exact cash, no entitlement rounding or tax certification",
+    "Subscriptions/fraction disposal unsupported and fail closed",
+    "Restore limited to self-produced unmodified capsules, not arbitrary state invariant certification"
+  ],
+  "package_result": "PACKAGE PASS: 726 copied source identities,17 unchanged calculation files,4 frozen profiles,22 full research wallets,2 benchmarks,6 compact sensitivities; originals_checked=False; no simulation",
+  "package_stdout_sha256": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f"
+}

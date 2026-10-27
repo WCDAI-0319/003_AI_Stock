@@ -1,6 +1,6 @@
 # AI Stock 台股策略研究
 
-目前C18補查同334事件原股務資料：現金發放日73、股票發放日13；完整新版實股回測仍缺條款，原B資金政策及45帳戶保留。見[本次增量](RESULTS/c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md)。
+目前C19已補建準現增繳款窗，帳務frame／快照17項與來源6項新案例PASS；原C2續做自有NAV／庫存／買力接線。原B及45帳戶保留，尚無新版實股績效。[本次進度](RESULTS/c1-target-research-20261026/RUNTIME_REPORT.md)。
 
 延續既有研究，主線為 **C1最大複利**。沿用[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)主要資料夾與文件權責，研究歷史／結論合併管理、模型架構／版本合併說明，採精簡派工。
 

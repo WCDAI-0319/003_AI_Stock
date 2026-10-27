@@ -1,5 +1,7 @@
 # 研究、結論與歷史索引
 
+C19 [帳務frame／快照與2421來源](c1-target-research-20261026/RUNTIME_REPORT.md)：17＋6新案例PASS，認購繳款窗首次取得，普通股交付仍缺；同回合續接controller／Planner，45帳戶不變。
+
 C18 [原股務資料增量](c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md)：23來源記錄／21事件，現金發放日73、股票發放日13；11新增測試PASS，完整新實股帳仍缺精確事件條款，原45帳戶不變。
 
 C17 [共同實股帳務稽核／另版模組](c1-target-research-20261026/SHARE_ACCOUNTING_REPORT.md)：25新小案例PASS／2原件，原45帳戶保留，完整實股對照未開算。

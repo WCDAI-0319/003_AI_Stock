@@ -1,5 +1,7 @@
 # C1 完整專案 Roadmap
 
+**目前原TASK c1-target-research-20261026／C19持續執行C1-LIVE.1/.4研究。** B全額複利保持；來源補至111筆明確除權息日、73現金發放日、13股票發放日及1認購繳款窗。另版frame／快照17項與來源6項新案例PASS；尚無新版實股報酬。原C2同回合續接自有NAV／可賣庫存／確認買力，不在進度checkpoint等一般GO。現行權限見固定INPUT及同TASK追加指示，以下舊階段按歷史身份保存。[目前報告](../RESULTS/c1-target-research-20261026/RUNTIME_REPORT.md)。
+
 C17共同帳務：另版基礎模組25小案例PASS，2份原件補證；必要事件條款與完整adapter尚缺，不開算160/0050新對照。[報告](../RESULTS/c1-target-research-20261026/SHARE_ACCOUNTING_REPORT.md)。
 
 **2026-10-27 C16：原B的334事件免費權益資料補查已交付。** 197筆部分一手條款／52付款日／12現金差異；完整來源與時序未齊，實股／容量模型尚不能計算。原帳戶及績效身份保留，0新帳戶／重播／行情輸入／CI／LIVE。[報告](../RESULTS/c1-target-research-20261026/RIGHTS_COLLECTION_REPORT.md)。
@@ -127,7 +129,7 @@ X_local由個股安全作用域放寬額外退出確認，歷史有支持；消�
 | C1-FORWARD.3 | PLANNED | .2後延長同一帳戶，承接NAV／持倉／未交割；舊收益非前瞻，fresh1m診斷另列 |
 | C1-FORWARD.4 | PLANNED | .3後比較同期0050／成本／觀察數；凍結前已發生但未看稱留樣，凍結後才是即時前瞻 |
 | C1-FORWARD.5 | PLANNED | .4後持續累積，不按短期輸贏改規則；改版後已看段歸研究，無新資料不阻斷歷史工作 |
-| C1-LIVE.1 | DEFERRED | 公司行動真實權利／股數與缺價carry／殘留估值，分代理與已驗 |
+| C1-LIVE.1 | IN_PROGRESS_RESEARCH_ONLY | 公司行動真實權利／股數與缺價carry／殘留估值，分代理與已驗 |
 | C1-LIVE.2 | DEFERRED | 零股時段／價格、停牌／鎖價／事件，沿研究簡化且未知明列 |
 | C1-LIVE.3 | DEFERRED | 富邦／玉山盤前預約、買力／T+2／銀行10點時序須具體驗證，不先宣稱支援 |
 | C1-LIVE.4 | DEFERRED | 容量／流動性／滑價與成本，起始1m及成長後規模分開 |

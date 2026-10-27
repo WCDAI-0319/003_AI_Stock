@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "share-runtime-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "aa45e2cd15eea15405ebb914396f15a7f407d309411fffd45817bdd2034110cb",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_TWO_FINDINGS_REPRODUCED_RED_THEN_FIXED_17_PASS",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

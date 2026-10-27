@@ -16,7 +16,7 @@ completion_sha: null
 writer_status: ACTIVE
 writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
-report_path: RESULTS/c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md
+report_path: RESULTS/c1-target-research-20261026/RUNTIME_REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -37,7 +37,7 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 49
+research_rounds_used: 50
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -47,13 +47,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: UNCAPPED_REAL_RIGHTS_COLLECTION
-phase_status: SOURCE_AND_FULL_ACCOUNTING_INTEGRATION_CONTINUES
+phase_status: OWN_STATE_PLANNING_EXECUTION_BRIDGE_RUNNING
 readiness: PARTIAL_RIGHTS_SOURCE_TERMS_REAL_SHARE_LEDGER_NOT_COMPUTABLE
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/RUNTIME_REPORT.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
@@ -242,3 +242,6 @@ C18source delta:23records/21events/12codes,12firstpartialevents;209partialprimar
 
 ## Same-turn continuation after C18 progress
 C18isdeliveredsourceincrement, nottaskstop. Source35de722remoteMATCH; originalSlackprogressmessage1793089208.861459visible/RootreadUNKNOWN. Currentoriginal66turncontinuesunderexistingc4fb530authority. EarlierC18STOPPEDpointercorrectedtoRUNNING/ACTIVE;fullpairremainsnotadmitted/no newGO.
+
+## C19 frame/snapshot and2421source progress
+17runtime+6sourcecasesPASS/195evidence,2421explicitE/subscriptionwindow obtainedfromrenderedappointedregistrarmodal,ordinarydeliveryunknown.50units45wallets0newaccount,40helperfinals35CALL_BOUND5unbound. Sameoriginal66turnACTIVEcontinuesB050ownstateplanning/executionbridge; no newGO/fullpairadmission/CI/LIVE.
