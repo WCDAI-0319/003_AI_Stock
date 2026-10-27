@@ -630,3 +630,19 @@ completion_sha: null
 HumanB resolved fullreinvestment/no cap/withdrawal. B044sourceaudit+boundedprimaryprobe andB045twofixedexecutionpairs delivered. Fulltape strategy2caaa464c735359fa8f780c5 history160.325867x9/full332.928921x/2026+107.657645pct; benchmark126d9958a7e455c705c060ed full8.671381x/+78.537140pct.32partialtickets10BUY22SELL. Zeroodd strategyc95feef82c16d5fb89c0d4d4 history147.344600x9/full253.308603x/+71.915769pct; benchmarkd30e0aefa66c683087f21298 full8.280802x/+78.326519pct. Proxy sensitivities/notactualfills orreturnbounds, no333promotion/2026tuning.4newfullidentities eachown2194history+186tail,4historycheckpoint+4fullaccountingPASS;41oldaccountingreused=>45distinct.46units31accountbatches15zeroaudits;45wallets=32oldhistory7fresh2oldcontinuations4newfullstress.119tests=106reused13newPASS/packagePASS;8.188secs newscientificsim notwalltime/modelcost. No oldcompletedidentity replay.
 
 Actualrightsinputgap334events59codes,1issuer corecash/ex/payterms verifiedfreeprimary andnotappliedtoanyaccount. NewMOPS UI2017/2026listsverified, detailnotreadableinthisprobe; no allfree-sources-exhausted claim. Complete rightscollection scope fixedinUNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md asminimalmajornewdatascope under8858bce, freeprimary-only/no newprices/financialsignals/fee/credentials/services. B capitaldecision notaskedagain; realshare/PIT/venue/bankcertification unfinished.31actualhelperfinals26bound5historicalformalunbound/2identities/allcomplete. ReportUNCAPPED_REPORT/C15/sourceproposal, originalwriter scientificSTOPPED atconcretedata-scopeboundary; no background/CI/LIVE/Slacksend. Publication-document firstglob selectedcomparisonJSON alongside4receiptJSONs and failed assertion beforeanywrites; filenamefilter corrected, zeroaccountreplays/sourcechanges.
+
+## 使用者批准：334事件權益資料補查；改原C2直接do job，不走Slack（2026-10-27）
+
+最新使用者明示「派工吧，不走slack」，承接Root已解釋的334事件／59代碼資料方案。批准按UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md補查該固定種子清單，限正常免費官方、發行人／股務代理來源。原資料方案中的「待使用者指定重大新資料範圍」就此限定範圍已解決；不再重問是否補334筆、資金上限或紙上觀察開始日。
+
+本段是Root發布的新指示，不是原C2已受理／開跑證據。原INPUT blob774d4e8da14d5b77e9cdf26c4c21a41039dc893c、原C2唯一Writer／同TASK保持；由使用者在原C2輸入do job後，先同步main核在途／去重並記實際接續。此次不用Slack派工、診斷或回報；直接原C2回覆，Root讀原TASK／成果。
+
+B保持：100萬元起始、獲利全數再投入、不設上限、不提款。160.326574倍原策略及289.987522倍原連續成果、332.928921／253.308603兩個成交敏感度均保留各自身份，不挑333倍升基準。只為釐清真實股份、權益和入帳、容量可執行性，不調選股／2026參數。
+
+原C2接續至下一個真正需使用者取捨點：
+1. 復用固定334事件清單及已核8261來源，只補缺少的現金股利、配股／換股、資格、實際除權息日、付款／股份可交付日、認購／零碎、公告與修正鏈；保存原文URL／hash／取得時間、覆蓋及缺口。模型生效日和真實權益日分列，first-vintage未知不補造。已保存原文只解析不重抓。
+2. 按來源批次去重、合理節流，正常免費官方來源間可交叉核證；遇登入／付費／驗證碼或存取拒絕不繞過。原市場價格、財務訊號、10/12績效截止與舊帳戶不改，不建常駐收集／排程。
+3. 齊備到足以支持時，接續原已授權的另版實股／股利應收／股份待交付／可交易庫存及容量研究，先固定執行假設與必要局部核帳／測試，再做最少必要新身份對照；不重跑已完成身份。缺支付／交付／資格不能猜日期、立即再投資或把合成單位當實股，不能把資料收齊稱為券商或實盤認證。新帳本若出現種子外必要權益，先列最小新增差異及原因，不能悄悄擴至全市場；會造成重大範圍／政策取捨才交使用者。
+4. 一般來源查找、解析／局部修復、缺口盤點及有依據方法選擇自主完成，不每查一家公司就停。交付權益覆蓋表、資料／模型限制、實股與原抽象結果可比較部分、對複利／現金／容量的意義，以及一個推薦；尚不可計算則列精確關鍵缺口及可行方案。
+
+真正停點是需付費／新憑證／權限、重大資料／初始化／權益假設取捨、是否採用另版績效或啟動具體紙上觀察；回最多2–3選項、代價、推薦及一件待決事項。原主L3／共享計算單線、不升模型、不付費、不開／重試CI；原兩個helper只按真獨立需要復用。正常non-force發布[skip ci]、必要本地驗證、未受影響證據復用；不啟LIVE／券商／Champion替換。更新原TASK／ROADMAP／CURRENT_STATUS，不另造治理文件。只在實質決策或真阻塞停下，不假稱背景持續執行。
