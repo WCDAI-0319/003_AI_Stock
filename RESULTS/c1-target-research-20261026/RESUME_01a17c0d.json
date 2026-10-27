@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "accepted_at_utc": "2026-10-27T06:34:20.504664+00:00",
+  "native_turn_id": "01a17c0d-3565-7b53-b36c-07b75020cf88",
+  "native_turn_status": "inProgress",
+  "native_evidence": "actual read_thread observed this inProgress turn; current codex_delegation project-pairs:00000065",
+  "original_writer": "C_AIStock_2 / Codey",
+  "thread_id": "01a15f28-0a1d-7ef2-9f40-6cbc374a5746",
+  "accepted_input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "steering_commit": "c4fb5304261402fa1e0e1da9977c896fab569927",
+  "scope": "Audit common unit/rights clock; new separate real-share module and synthetic checks; continue only missing primary documents in334seed; fixed160strategy/0050 new pair only if sufficient inputs frozen",
+  "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "new_wallets": 0,
+  "cloud_ci": "NOT_RUN"
+}

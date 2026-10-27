@@ -702,3 +702,17 @@ Publication-docgenerator sought old RESULT_SUMMARY.json but actualfileis RESULT_
 
 普通查找／解析／修正／方法選擇與負結果自行處理；只有重大資料／權益執行假設取捨、新成本／權限、是否採用修正版或啟紙上觀察等需要人選擇才停，附結論、最多2–3個選項／代價、推薦及一個待決事項。真外部拒絕記證據及最小替代方案，其他獨立可做項繼續，不為每批求GO。
 主L3原C2共享計算單線；既有helper僅真正獨立需要時復用、不自升主模型。不付費、不開／重試CI、不啟券商／LIVE／排程／未來取數，正常non-force提交[skip ci]。更新原TASK／狀態／Roadmap對實股有效性的限制與進度，不新增治理鏈。接續及實質成果直接原Slack串回Root。
+
+## Original C2 accepts published share-accounting continuation
+resume_native_turn_id: 01a17c0d-3565-7b53-b36c-07b75020cf88
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17c0d.json
+Currentoriginalthread inProgress observed; currentauthenticatedAgentrelay00000065 correlates only, acceptance is this record. Remote c4fb530 fastforwarded afterreading actualnewhumanGO addendum; latestSlack directive supersedes oldnoSlack. OriginalINPUT774d4e8/writer/mainL3 acceptedmapping unchanged. C16 and45wallets preserved, no newaccount yet.
+
+| Work / dependency | Owner / scope | Acceptance / routing |
+|---|---|---|
+| Common-engine units/adjustment/rights source audit | root solewriter plus original structural helper readonly code only | Fileline-backed distinction model assumption vs defect; no raw/account/math/network byhelper; L5 acceptedASTRA_MEDIUM |
+| Missing original notice discovery | original methodhelper publicprimary research only, root solecollector | Narrow unresolved6873 andcash conflicts/date-role sources; no denied TWSE/MOPS queries, no sharedraw; L5 source conflict review |
+| Separate share/receivable/pending/tradable/cash module and synthetic cases | root L3, CODE newworking version andaffectedtests only | Cashdividend creates no shares; qualification/pay/delivery clocks, fractionalunits/splits/T+2; unknown failsclosed; signal/execution interfaces explicit |
+| Minimum account admission / delivery | root | No new fullperiod account until source/initialization/signal-price protocol complete; exactremaininggap, oldresults unchanged; localchecks only/no CI |
+
+Brainstorming questions optedout byexplicit ordinary-method autonomy inlatesthumanGO; useexistingPython, separate typedmodule, testsfirst. No newplan/worktree/writer/lock/ACK. Researchskillrequiresindependent research; reuseonlytwo completedhelpers underacceptedmapping. Mainsolecollector/calculator. AnyfinalSlackdelivery musthaveactualtoolsuccess; otherwise distinguish channelunavailable from delivered.
