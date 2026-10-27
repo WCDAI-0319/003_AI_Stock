@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
+status: RUNNING
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
+writer_status: RUNNING
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/UNCAPPED_REPORT.md
 work_class: L3
@@ -46,8 +46,8 @@ current_historical_multiple: 160.32657409440688
 current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
-phase: UNCAPPED_COMPOUNDING_EXECUTION_RESEARCH
-phase_status: EXECUTION_SENSITIVITIES_DELIVERED_REAL_RIGHTS_DATA_SCOPE_PENDING
+phase: UNCAPPED_REAL_RIGHTS_COLLECTION
+phase_status: APPROVED_334_EVENT_FREE_PRIMARY_COLLECTION_RUNNING
 readiness: EXECUTION_SENSITIVITY_ONLY_REAL_SHARES_NOT_CERTIFIED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
@@ -212,3 +212,8 @@ fullperiod_execution_stress_wallets_used: 4
 checkpoint_path: RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_015.json
 
 Four newfullaccounts PASS: fulltape332.928921x/2026+107.657645pct vs0050+78.537140pct; zeroodd253.308603x/+71.915769pct vsown0050+78.326519pct. Original289.987522x/fresh69.045717unchanged; no winnerpromotion.46units/45wallets/45accountingPASS/119tests(106reused13new)/packagePASS;0oldidentityreplays. Completeactualrights334events59issuers missing;1issuer corecash/paydate verifiedonly. MOPS2017/2026listingUI reachable/detailnotreadableinthisprobe. Concretefreeprimary334eventmajornewdatascope proposal prepared per8858bce; no capquestionagain.31actualhelperfinals26bound5historicalunbound/allcomplete/runtimeUNKNOWN. Originalwriterretained/scientificSTOPPED atdata-scopeboundary, originalgoalfalse/completionnull; no background/CI/LIVE/collector/Slacksend claim.
+
+## Current Do: rights collection scope approved
+resume_native_turn_id: 01a17b51-f6a2-7eb1-8912-ffdee90914e2
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17b51.json
+Original writer currentDo inProgress verified; user approves concrete334seed/59codes freeprimary scope. B remains fixed; no newquotes/signals/accounts, old45wallets reused, CI/LIVE notstarted.

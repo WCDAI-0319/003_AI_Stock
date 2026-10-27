@@ -1,0 +1,19 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "accepted_at_utc": "2026-10-27T03:06:53.565563+00:00",
+  "native_turn_id": "01a17b51-f6a2-7eb1-8912-ffdee90914e2",
+  "native_turn_status": "inProgress",
+  "native_evidence": "actual read_thread current Do turn",
+  "thread_id": "01a15f28-0a1d-7ef2-9f40-6cbc374a5746",
+  "original_writer": "C_AIStock_2 / Codey",
+  "accepted_input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "publication_base": "7687b4d29d0207bb03b8180b8f19acd7e4a0c320",
+  "human_instruction": "Do",
+  "authorized_scope": "UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md,334 seed events59codes,freeprimary-only",
+  "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING",
+  "new_price_files": 0,
+  "new_wallets": 0,
+  "CI": "NOT_RUN",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN"
+}

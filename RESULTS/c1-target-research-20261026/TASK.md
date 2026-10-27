@@ -646,3 +646,23 @@ B保持：100萬元起始、獲利全數再投入、不設上限、不提款。1
 4. 一般來源查找、解析／局部修復、缺口盤點及有依據方法選擇自主完成，不每查一家公司就停。交付權益覆蓋表、資料／模型限制、實股與原抽象結果可比較部分、對複利／現金／容量的意義，以及一個推薦；尚不可計算則列精確關鍵缺口及可行方案。
 
 真正停點是需付費／新憑證／權限、重大資料／初始化／權益假設取捨、是否採用另版績效或啟動具體紙上觀察；回最多2–3選項、代價、推薦及一件待決事項。原主L3／共享計算單線、不升模型、不付費、不開／重試CI；原兩個helper只按真獨立需要復用。正常non-force發布[skip ci]、必要本地驗證、未受影響證據復用；不啟LIVE／券商／Champion替換。更新原TASK／ROADMAP／CURRENT_STATUS，不另造治理文件。只在實質決策或真阻塞停下，不假稱背景持續執行。
+
+## Current Do: complete rights-source seed scope approved
+
+resume_native_turn_id: 01a17b51-f6a2-7eb1-8912-ffdee90914e2
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17b51.json
+
+Human Do authorizes the concrete UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md. Original INPUT/writer/task/runtime mapping retained. B fullcompounding fixed. Collect only334seed events59codes2017-2026 freeofficial/issuer/appointedregistrar originalterms; no newprices/signals/cutoffextension/paidAPI/credentials/services/LIVE/CI or oldwallet replay. Original45wallets/119tests/C15 preserved; no numerical accounts in this data stage. Missing/revised/publication-time fields remain UNKNOWN, no claim public scheduled payment certifies actualbankreceipt.
+
+Plan in sameTASK, mainL3 solewriter/collector. Research skill delegates an independent ETF historical/source-identifiability subproblem to the completed original methodhelper, requestedASTRA_MEDIUM acceptedmapping, no sharedraw/wallet reads/writes. Existing codehelper may review new normalization only if material. No newagents or duplicatecollector.
+
+| Work/dependency | Owner/read-write | Acceptance |
+|---|---|---|
+| Source discovery and durable acquisition | root primarysources; ignored rights_collection cache only | Real response/status/hash/date, resumable no blind retries; no marketprices |
+| 0050 source crosscheck | existing methodhelper read seed only, public primary citations; no writes | Distribution/split distinction, exact source and coverage, unknowns explicit |
+| Event normalization | root new tool/new results | Exact334seed keys, typed units/dates, raw references/field evidence, amendments preserved; no ratio imputation |
+| Verification and delivery | root sameTASK/state/nav | All334 coverage/gaps; no unsupported completion; sourcehashes/old freeze checks, normal nonforce publication skipci |
+
+No separatePlan/worktree/lock/ACK. Preliminary publicMOPS/Yuanta page read only beforeadmission; no eventdataset or accounts yet. Source-policy runtime ordinary source-method design adopted from existingC15; models/tokens/cost observed UNKNOWN.
+
+Admissionpush first rejected remoteadvance. Read78d248d: samehuman334scopeapproved/noSlack/directoriginalC2, additional realshare continuation if sources sufficient. Resolved append-onlyTASK conflict preserving bothauthorities; no originalINPUTchange. Data-stage noaccounts now is sequencing, not cancellation of authorized subsequent realshare work. No Slack operations thisturn.
