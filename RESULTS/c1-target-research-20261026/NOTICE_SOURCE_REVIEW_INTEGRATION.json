@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "rights-notices-3533-2027-9935",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "bc7206198e5fd3096ac6eb41323ac06bd2d9e9c70059c598cade0fc3a14df752",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_SOURCE_IDENTITIES_AND_DATE_ROLE_GAPS_ROOT_RETRIEVED_PSC_DETAIL_SEPARATELY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

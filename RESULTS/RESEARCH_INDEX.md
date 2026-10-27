@@ -1,5 +1,7 @@
 # 研究、結論與歷史索引
 
+C18 [原股務資料增量](c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md)：23來源記錄／21事件，現金發放日73、股票發放日13；11新增測試PASS，完整新實股帳仍缺精確事件條款，原45帳戶不變。
+
 C17 [共同實股帳務稽核／另版模組](c1-target-research-20261026/SHARE_ACCOUNTING_REPORT.md)：25新小案例PASS／2原件，原45帳戶保留，完整實股對照未開算。
 
 Current C16 originalB approved334-event rights scope:197partialprimary/52cashpay/12cashconflicts; sourcegaps/accessrefusal, no realshare performance oroldwallet replay. Report/sourcecoverage/C16 arelatest; C15 retained. [報告](c1-target-research-20261026/RIGHTS_COLLECTION_REPORT.md)。

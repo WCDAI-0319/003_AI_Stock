@@ -1,0 +1,15 @@
+{
+  "batch": 48,
+  "kind": "ZERO_WALLET_INCREMENTAL_ORIGINAL_NOTICE_COLLECTION",
+  "declared_in": "TASK.md original00000066 admission before acquisition",
+  "status": "SOURCE_DELTA_DELIVERED_FULL_PAIR_INPUTS_MISSING",
+  "new_accounts": 0,
+  "old_accounts_replayed": 0,
+  "new_tests_PASS": 11,
+  "new_source_URL_GETs": 18,
+  "normalized_records": 23,
+  "unique_seed_events": 21,
+  "full_account_pair_admitted": false,
+  "helper_finals": 1,
+  "helper_id": "/root/history_method_design"
+}

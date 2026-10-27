@@ -1,5 +1,7 @@
 # AI Stock 台股策略研究
 
+目前C18補查同334事件原股務資料：現金發放日73、股票發放日13；完整新版實股回測仍缺條款，原B資金政策及45帳戶保留。見[本次增量](RESULTS/c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md)。
+
 延續既有研究，主線為 **C1最大複利**。沿用[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)主要資料夾與文件權責，研究歷史／結論合併管理、模型架構／版本合併說明，採精簡派工。
 
 先讀本檔 → [目前狀態](CENTRAL/CURRENT_STATUS.md) → 有派工時讀固定 [CODEX_INPUT](CENTRAL/CODEX_INPUT.md)／[CODEX_JOB_STATE](CENTRAL/CODEX_JOB_STATE.md) → 同一 task_id 的 TASK；策略工作再讀[模型架構與目前版本](MODEL/LATEST_MODEL.md)。過去研究從[單一索引](RESULTS/RESEARCH_INDEX.md)找指定報告，不整樹重讀。下表為原Champion的10bps歷史口徑，見[原報告](RESULTS/c1_execution_activation_20261014/REPORT.md)及[比較表](RESULTS/c1_execution_activation_20261014/final_kpi_comparison.csv)；後續研究候選／35bps結果見目前狀態，完整研究順序見[Roadmap](CENTRAL/ROADMAP.md)。

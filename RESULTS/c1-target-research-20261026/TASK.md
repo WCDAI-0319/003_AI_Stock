@@ -741,3 +741,22 @@ resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17c55.json
 ActualcurrentoriginalthreadinProgress read; samefixedINPUT/runtime/scope and45wallets/161test evidence/C17 preserved. Remote6bfb9damatchescleantree. Agentrelayisnotacceptanceproof; thisiscurrentwriteracceptance. No newhumanpolicyorbudgetinferred.
 
 B048 predeclarezero-account incrementalprimarynotices. Rootsolecollector/calculator/writer. Existingmethodhelpermayindependentlylocate3533/2027/9935originalnotices inpublicissuer/appointedregistrarsources; no sharedraw/cache/wallets/writes or deniedTWSE/MOPS endpoints. Rootcovers2748/8261/6155/3026/3583and savedsourceindex links, exactseedsonly. Acquirednewdocset mustcarrybytes/hash/time anddate/unitroles; sameURLonlycacheverify/no reGET; noyear/near-date joins. ExistingC17module/checks reused, no newcodeunlessnecessarynormalizationrequiresaffectedtests. Publishactualcoverageincrement/minimumgap andsameoriginalSlackthread report; do notpretendallfreeexhausted orwaitgenericGO. MainL3/requestedSOL_HIGH, oldacceptedASTRA_MEDIUMhelperonlyifindependent; observedUNKNOWN. No newprices/signals/2026cutoff/oldaccounts/CI/fees/credentials/services.
+
+
+B048 actual work:18 reviewedpublicURLs GETonce/13HTTP200/5redirect-or404 receipts;3HTTPtermsources+1renderedUI snapshot normalize23sourceeventrecords/21exactseed events/12codes. CTBCcash19, CTBCstock2, PS2027detail1, Taishin6155rendered1. No oldcohort overwrite/year/nearestdate joins. CashP52->73, stockdelivery11->13, primarypartial197->209, realE90->110, cashKNOWN183->194/CONFLICT12->13; new6235precisiondifference retained1.2196vs1.219664. Rights-certificate listing keptseparatefromcommonsharetradability. PSexplicit0stocknotblankzero; per1000moneyconvertedto.8/1.5 onlywithsourceunits. C17annotations remainseparate; nocashconflict auto-resolution.
+
+Currentmethodhelperfinal consumedonce CALL_BOUND, actualnativefollowupreturnnull preserved; report/integration saved. Rootfollowed actualPS2027detail beyondhelperlist, without rewritinghelperfinding.38actualfinals33bound5historicalunbound/onlyoriginaltwo/allcomplete; requestedruntime unchanged/observedUNKNOWN. Earlysearchmistook2027for久陽5011: correctedpubliccommentandverifiedactual大成鋼issuerbeforeaccepteddata/noincorrectissuerreceipt. Earlywrongimport(datefunction) andliteralwhitespaceassert failedbeforedatawrites, correctedactualmodule/date_value andsourcecompact extraction, no newnetwork/account replay.
+
+Newpureparser11affectedcasesactualPASS,8initialcasesand3stockcasesactualRED->GREEN. Former25C17cases/136earlier evidence reusedexact, total172notfullsuite. Saved-onlyderivation bindsC16cohort/sourcebody/UI/producerhashes; appendclaimswithsamefield_result,84fieldstatusdifferences; rawbytes/overlay/buildworksheet/logsignored. PackagePASS726copyidentities/17calculationfiles/4profiles,no simulation. Newcodeonlytools/rights_registrar_increment_20261027.py andaffectedtest; oldCODE/MODEL/INPUT/ledgers/C16/C17unchanged.
+
+Yuantaactualpublicnavigation reachedcashdividendquery, selected2017startdate. Search9935attemptthenbrowsercontrolthreeconsecutiveCDPtimeouts; queryresultUNKNOWN/notNO_DATA/no resubmit/no bypass/no inventedhistoricalterms. Thisisnotallfree-sourceexhaustion. Existingdenieda-power/TWSE/MOPShostsnotqueriedagain. Genericpolicies/AGMdates/proposals without exacteventbindings notapplied.
+
+## Checkpoint18: source increment delivered; full new pair remains input-blocked
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
+goal_met: false
+completion_sha: null
+phase_status: SOURCE_INCREMENT_DELIVERED_FULL_PAIR_EVENT_INPUTS_MISSING
+
+49units31accountbatches18zeroaudits,45wallets/45oldaccountingPASSreused,161prior+11new=172test evidence/packagePASS.0newwallet/oldidentityreplay/newprices/signals/cutoffextension/CI/LIVE/background. C18delta/currentcoverage/report/sourcebinding saved; C16/C17immutable. OriginalB/INPUT/soleC2/mainL3 retained. Full160/0050newpair stillauthorizedbutnotadmitted: exact2421subscriptionpayment/delivery,6873finalcash/stockterms,3533eventidentity andotheractuallyencounteredrights plusfulladapter. Do notrequirepersonalbankrecords orall334firstvintage asa blanketprerequisite. No newgenericGOrequired; nextsourceworkremainsoriginalscope. PublicationandactualsameSlackthreadsend/read recordedseparately.

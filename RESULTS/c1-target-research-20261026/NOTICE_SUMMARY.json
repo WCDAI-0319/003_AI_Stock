@@ -1,0 +1,185 @@
+{
+  "before_events_with_any_primary_terms": 197,
+  "after_events_with_any_primary_terms": 209,
+  "before": {
+    "real_ex_date": {
+      "KNOWN": 90,
+      "UNKNOWN": 244
+    },
+    "cash_per_old_share": {
+      "KNOWN": 183,
+      "CONFLICT": 12,
+      "UNKNOWN": 139
+    },
+    "stock_bonus_per_old_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "stock_dividend_currency_per_share": {
+      "UNKNOWN": 309,
+      "KNOWN": 25
+    },
+    "split_new_units_per_old_unit": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "cash_payment_date": {
+      "KNOWN": 52,
+      "UNKNOWN": 282
+    },
+    "record_date": {
+      "UNKNOWN": 309,
+      "KNOWN": 25
+    },
+    "generic_distribution_date": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "share_delivery_date": {
+      "UNKNOWN": 323,
+      "KNOWN": 11
+    },
+    "share_tradable_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "subscription_shares_per_old_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_price_per_new_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_payment_window": {
+      "UNKNOWN": 334
+    },
+    "announcement_asof": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "fraction_rule": {
+      "UNKNOWN": 334
+    },
+    "first_vintage": {
+      "UNKNOWN": 334
+    },
+    "last_transfer_date": {
+      "UNKNOWN": 334
+    },
+    "rights_certificate_listing_date": {
+      "UNKNOWN": 334
+    }
+  },
+  "after": {
+    "real_ex_date": {
+      "KNOWN": 110,
+      "UNKNOWN": 224
+    },
+    "cash_per_old_share": {
+      "KNOWN": 194,
+      "CONFLICT": 13,
+      "UNKNOWN": 127
+    },
+    "stock_bonus_per_old_share": {
+      "UNKNOWN": 183,
+      "KNOWN": 151
+    },
+    "stock_dividend_currency_per_share": {
+      "UNKNOWN": 309,
+      "KNOWN": 25
+    },
+    "split_new_units_per_old_unit": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "cash_payment_date": {
+      "KNOWN": 73,
+      "UNKNOWN": 261
+    },
+    "record_date": {
+      "UNKNOWN": 307,
+      "KNOWN": 27
+    },
+    "generic_distribution_date": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "share_delivery_date": {
+      "UNKNOWN": 321,
+      "KNOWN": 13
+    },
+    "share_tradable_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "subscription_shares_per_old_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_price_per_new_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_payment_window": {
+      "UNKNOWN": 334
+    },
+    "announcement_asof": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    },
+    "fraction_rule": {
+      "UNKNOWN": 334
+    },
+    "first_vintage": {
+      "UNKNOWN": 334
+    },
+    "last_transfer_date": {
+      "UNKNOWN": 313,
+      "KNOWN": 21
+    },
+    "rights_certificate_listing_date": {
+      "UNKNOWN": 332,
+      "KNOWN": 2
+    }
+  },
+  "normalized_source_event_records": 23,
+  "unique_events": 21,
+  "changed_fields": 84,
+  "codes": [
+    "2013",
+    "2027",
+    "2059",
+    "2538",
+    "2748",
+    "3026",
+    "3443",
+    "3583",
+    "3706",
+    "6139",
+    "6155",
+    "6235"
+  ],
+  "new_conflicts": [
+    {
+      "code": "6235",
+      "model_effective_date": "2025-03-21",
+      "field": "cash_per_old_share",
+      "before": {
+        "value": "1.219664",
+        "status": "KNOWN",
+        "values": [
+          "1.219664"
+        ]
+      },
+      "after": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "1.2196",
+          "1.219664"
+        ]
+      }
+    }
+  ]
+}

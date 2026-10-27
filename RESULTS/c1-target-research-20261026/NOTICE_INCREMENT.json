@@ -1,0 +1,552 @@
+{
+  "parent": "RIGHTS_COHORT_334.json",
+  "parent_sha256": "8a2b51cb1b2453c2904d52ab36db734f01fff664c1d45273401326db13f3346d",
+  "semantics": "APPEND_ONLY_SOURCE_CLAIMS_NOT_A_FULLY_QUALIFIED_ACCOUNT_INPUT",
+  "records": [
+    {
+      "code": "2013",
+      "model_effective_date": "2026-07-03",
+      "issuer_name": "中鋼構",
+      "fields": {
+        "real_ex_date": "2026-07-03",
+        "cash_per_old_share": "2.4",
+        "last_transfer_date": "2026-07-06",
+        "cash_payment_date": "2026-07-30"
+      },
+      "raw_cells": [
+        "2013",
+        "中鋼構",
+        "2.4",
+        "115/07/03",
+        "115/07/06",
+        "115/07/30"
+      ],
+      "locator": "HTML row 79",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "2013",
+      "model_effective_date": "2025-07-14",
+      "issuer_name": "中鋼構",
+      "fields": {
+        "real_ex_date": "2025-07-14",
+        "cash_per_old_share": "2",
+        "last_transfer_date": "2025-07-15",
+        "cash_payment_date": "2025-08-07"
+      },
+      "raw_cells": [
+        "2013",
+        "中鋼構",
+        "2",
+        "114/07/14",
+        "114/07/15",
+        "114/08/07"
+      ],
+      "locator": "HTML row 80",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "2059",
+      "model_effective_date": "2026-08-27",
+      "issuer_name": "川湖",
+      "fields": {
+        "real_ex_date": "2026-08-27",
+        "cash_per_old_share": "51",
+        "last_transfer_date": "2026-08-28",
+        "cash_payment_date": "2026-10-01"
+      },
+      "raw_cells": [
+        "2059",
+        "川湖",
+        "51",
+        "115/08/27",
+        "115/08/28",
+        "115/10/01"
+      ],
+      "locator": "HTML row 83",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "2538",
+      "model_effective_date": "2026-07-30",
+      "issuer_name": "基泰建設",
+      "fields": {
+        "real_ex_date": "2026-07-30",
+        "cash_per_old_share": "0.5",
+        "last_transfer_date": "2026-07-31",
+        "cash_payment_date": "2026-08-31"
+      },
+      "raw_cells": [
+        "2538",
+        "基泰建設",
+        "0.5",
+        "115/07/30",
+        "115/07/31",
+        "115/08/31"
+      ],
+      "locator": "HTML row 152",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "2538",
+      "model_effective_date": "2025-07-31",
+      "issuer_name": "基泰建設",
+      "fields": {
+        "real_ex_date": "2025-07-31",
+        "cash_per_old_share": "0.7",
+        "last_transfer_date": "2025-08-01",
+        "cash_payment_date": "2025-09-01"
+      },
+      "raw_cells": [
+        "2538",
+        "基泰建設",
+        "0.7",
+        "114/07/31",
+        "114/08/01",
+        "114/09/01"
+      ],
+      "locator": "HTML row 153",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "2748",
+      "model_effective_date": "2026-07-30",
+      "issuer_name": "雲品",
+      "fields": {
+        "real_ex_date": "2026-07-30",
+        "cash_per_old_share": "1.75",
+        "last_transfer_date": "2026-07-31",
+        "cash_payment_date": "2026-08-27"
+      },
+      "raw_cells": [
+        "2748",
+        "雲品",
+        "1.75",
+        "115/07/30",
+        "115/07/31",
+        "115/08/27"
+      ],
+      "locator": "HTML row 170",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "2748",
+      "model_effective_date": "2025-08-13",
+      "issuer_name": "雲品",
+      "fields": {
+        "real_ex_date": "2025-08-13",
+        "cash_per_old_share": "2",
+        "last_transfer_date": "2025-08-14",
+        "cash_payment_date": "2025-09-09"
+      },
+      "raw_cells": [
+        "2748",
+        "雲品",
+        "2",
+        "114/08/13",
+        "114/08/14",
+        "114/09/09"
+      ],
+      "locator": "HTML row 171",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3026",
+      "model_effective_date": "2026-06-22",
+      "issuer_name": "禾伸堂",
+      "fields": {
+        "real_ex_date": "2026-06-22",
+        "cash_per_old_share": "5.8",
+        "last_transfer_date": "2026-06-23",
+        "cash_payment_date": "2026-07-17"
+      },
+      "raw_cells": [
+        "3026",
+        "禾伸堂",
+        "5.8",
+        "115/06/22",
+        "115/06/23",
+        "115/07/17"
+      ],
+      "locator": "HTML row 200",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3026",
+      "model_effective_date": "2025-06-23",
+      "issuer_name": "禾伸堂",
+      "fields": {
+        "real_ex_date": "2025-06-23",
+        "cash_per_old_share": "5.5",
+        "last_transfer_date": "2025-06-24",
+        "cash_payment_date": "2025-07-18"
+      },
+      "raw_cells": [
+        "3026",
+        "禾伸堂",
+        "5.5",
+        "114/06/23",
+        "114/06/24",
+        "114/07/18"
+      ],
+      "locator": "HTML row 201",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3443",
+      "model_effective_date": "2026-06-08",
+      "issuer_name": "創意電子",
+      "fields": {
+        "real_ex_date": "2026-06-08",
+        "cash_per_old_share": "20",
+        "last_transfer_date": "2026-06-09",
+        "cash_payment_date": "2026-06-30"
+      },
+      "raw_cells": [
+        "3443",
+        "創意電子",
+        "20",
+        "115/06/08",
+        "115/06/09",
+        "115/06/30"
+      ],
+      "locator": "HTML row 222",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3443",
+      "model_effective_date": "2025-06-03",
+      "issuer_name": "創意電子",
+      "fields": {
+        "real_ex_date": "2025-06-03",
+        "cash_per_old_share": "16",
+        "last_transfer_date": "2025-06-04",
+        "cash_payment_date": "2025-06-26"
+      },
+      "raw_cells": [
+        "3443",
+        "創意電子",
+        "16",
+        "114/06/03",
+        "114/06/04",
+        "114/06/26"
+      ],
+      "locator": "HTML row 223",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3583",
+      "model_effective_date": "2026-07-30",
+      "issuer_name": "辛耘",
+      "fields": {
+        "real_ex_date": "2026-07-30",
+        "cash_per_old_share": "5.7476",
+        "last_transfer_date": "2026-07-31",
+        "cash_payment_date": "2026-08-28"
+      },
+      "raw_cells": [
+        "3583",
+        "辛耘",
+        "5.7476",
+        "115/07/30",
+        "115/07/31",
+        "115/08/28"
+      ],
+      "locator": "HTML row 240",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3583",
+      "model_effective_date": "2025-06-30",
+      "issuer_name": "辛耘",
+      "fields": {
+        "real_ex_date": "2025-06-30",
+        "cash_per_old_share": "4.5",
+        "last_transfer_date": "2025-07-01",
+        "cash_payment_date": "2025-07-25"
+      },
+      "raw_cells": [
+        "3583",
+        "辛耘",
+        "4.5",
+        "114/06/30",
+        "114/07/01",
+        "114/07/25"
+      ],
+      "locator": "HTML row 241",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3706",
+      "model_effective_date": "2026-09-09",
+      "issuer_name": "神達",
+      "fields": {
+        "real_ex_date": "2026-09-09",
+        "cash_per_old_share": "3",
+        "last_transfer_date": "2026-09-10",
+        "cash_payment_date": "2026-10-08"
+      },
+      "raw_cells": [
+        "3706",
+        "神達",
+        "3",
+        "115/09/09",
+        "115/09/10",
+        "115/10/08"
+      ],
+      "locator": "HTML row 257",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3706",
+      "model_effective_date": "2025-08-28",
+      "issuer_name": "神達",
+      "fields": {
+        "real_ex_date": "2025-08-28",
+        "cash_per_old_share": "1",
+        "last_transfer_date": "2025-08-29",
+        "cash_payment_date": "2025-09-24"
+      },
+      "raw_cells": [
+        "3706",
+        "神達",
+        "1",
+        "114/08/28",
+        "114/08/29",
+        "114/09/24"
+      ],
+      "locator": "HTML row 258",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "6139",
+      "model_effective_date": "2026-09-02",
+      "issuer_name": "亞翔工程",
+      "fields": {
+        "real_ex_date": "2026-09-02",
+        "cash_per_old_share": "22.9961",
+        "last_transfer_date": "2026-09-03",
+        "cash_payment_date": "2026-09-30"
+      },
+      "raw_cells": [
+        "6139",
+        "亞翔工程",
+        "22.9961",
+        "115/09/02",
+        "115/09/03",
+        "115/09/30"
+      ],
+      "locator": "HTML row 345",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "6139",
+      "model_effective_date": "2025-09-04",
+      "issuer_name": "亞翔工程",
+      "fields": {
+        "real_ex_date": "2025-09-04",
+        "cash_per_old_share": "13.8851",
+        "last_transfer_date": "2025-09-05",
+        "cash_payment_date": "2025-09-30"
+      },
+      "raw_cells": [
+        "6139",
+        "亞翔工程",
+        "13.8851",
+        "114/09/04",
+        "114/09/05",
+        "114/09/30"
+      ],
+      "locator": "HTML row 346",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "6235",
+      "model_effective_date": "2026-03-20",
+      "issuer_name": "華孚科技",
+      "fields": {
+        "real_ex_date": "2026-03-20",
+        "cash_per_old_share": "1.2",
+        "last_transfer_date": "2026-03-23",
+        "cash_payment_date": "2026-04-22"
+      },
+      "raw_cells": [
+        "6235",
+        "華孚科技",
+        "1.2",
+        "115/03/20",
+        "115/03/23",
+        "115/04/22"
+      ],
+      "locator": "HTML row 360",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "6235",
+      "model_effective_date": "2025-03-21",
+      "issuer_name": "華孚科技",
+      "fields": {
+        "real_ex_date": "2025-03-21",
+        "cash_per_old_share": "1.2196",
+        "last_transfer_date": "2025-03-24",
+        "cash_payment_date": "2025-04-23"
+      },
+      "raw_cells": [
+        "6235",
+        "華孚科技",
+        "1.2196",
+        "114/03/21",
+        "114/03/24",
+        "114/04/23"
+      ],
+      "locator": "HTML row 361",
+      "source_id": "c18-ctbc-cash-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+      "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3706",
+      "model_effective_date": "2026-09-09",
+      "issuer_name": "神達",
+      "fields": {
+        "real_ex_date": "2026-09-09",
+        "stock_bonus_per_old_share": "0.1",
+        "last_transfer_date": "2026-09-10",
+        "rights_certificate_listing_date": "2026-10-08",
+        "share_delivery_date": "2026-10-23"
+      },
+      "raw_cells": [
+        "3706",
+        "神達",
+        "100",
+        "0",
+        "115/09/09",
+        "115/09/10",
+        "115/10/08",
+        "115/10/23"
+      ],
+      "locator": "HTML row 28",
+      "source_id": "c18-ctbc-stock-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_stockdiv.jsp",
+      "source_sha256": "758677be7013e707862c8bc00108420b5e28e1110be6b83cbd35b9558b35481e",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "3706",
+      "model_effective_date": "2025-08-28",
+      "issuer_name": "神達",
+      "fields": {
+        "real_ex_date": "2025-08-28",
+        "stock_bonus_per_old_share": "0.1",
+        "last_transfer_date": "2025-08-29",
+        "rights_certificate_listing_date": "2025-09-24",
+        "share_delivery_date": "2025-11-07"
+      },
+      "raw_cells": [
+        "3706",
+        "神達",
+        "100",
+        "0",
+        "114/08/28",
+        "114/08/29",
+        "114/09/24",
+        "114/11/07"
+      ],
+      "locator": "HTML row 29",
+      "source_id": "c18-ctbc-stock-dividend",
+      "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_stockdiv.jsp",
+      "source_sha256": "758677be7013e707862c8bc00108420b5e28e1110be6b83cbd35b9558b35481e",
+      "source_form": "SAVED_HTTP_BODY"
+    },
+    {
+      "code": "6155",
+      "model_effective_date": "2026-07-06",
+      "fields": {
+        "cash_per_old_share": "0.8",
+        "stock_bonus_per_old_share": "0",
+        "real_ex_date": "2026-07-06",
+        "last_transfer_date": "2026-07-07",
+        "record_date": "2026-07-12",
+        "cash_payment_date": "2026-07-31"
+      },
+      "source_id": "c18-taishin-6155-rendered",
+      "source_url": "https://www.tssco.com.tw/stockholder/LISTED/223?keyword=6155&type=2&type_id=&page=1&order=STOCK_NO",
+      "source_sha256": "9883d663c20098e54dd2cf8696f6bb4ffed9cd8f74d345ed36029a51ad25f323",
+      "source_form": "RENDERED_UI_TEXT_NOT_HTTP_BODY",
+      "locator": "Rendered stock/cash sections with explicit per-thousand labels",
+      "captured_at_utc": "2026-10-27T08:00:43.810Z"
+    },
+    {
+      "code": "2027",
+      "model_effective_date": "2026-07-14",
+      "fields": {
+        "cash_per_old_share": "1.5",
+        "stock_bonus_per_old_share": "0",
+        "real_ex_date": "2026-07-14",
+        "last_transfer_date": "2026-07-15",
+        "record_date": "2026-07-20",
+        "cash_payment_date": "2026-08-13"
+      },
+      "source_id": "c18-psc-2027-2026-detail",
+      "source_url": "https://www.pscnet.com.tw/pscnetStockTransfer/exDividendListed/in.do?id=61e66682240000004df51e98c02cff34",
+      "source_sha256": "c661518fb0d309cf8ba5bb60be9fc72b608b9bf6a7769c11eb043802161dfac5",
+      "source_form": "ROOT_MANUAL_ANNOTATION_VERIFIED_HTTP_BODY",
+      "locator": "Cash and stock sections, explicit per-thousand amounts and named dates"
+    }
+  ]
+}

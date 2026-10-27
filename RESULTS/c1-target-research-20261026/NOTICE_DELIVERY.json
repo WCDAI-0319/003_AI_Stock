@@ -1,0 +1,23 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "status": "SOURCE_INCREMENT_FULL_PAIR_INPUT_BLOCKED",
+  "files": {
+    "RESULTS/c1-target-research-20261026/NOTICE_COVERAGE_334.csv": "fa470a0aa34ca3463e0735e12c9ca59ac78caf0307ee9d8ab9033de44c69779d",
+    "RESULTS/c1-target-research-20261026/NOTICE_COVERAGE_DELTA.json": "c66a5421dacfe7ea32b4dbf12323a90088e7b8684092d2431f3887ea0dc70fe4",
+    "RESULTS/c1-target-research-20261026/NOTICE_INCREMENT.json": "efbe82e0066f371abeb13cbde38fa7f8d8cdf05ee2d7a68f4991506579e319de",
+    "RESULTS/c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md": "4e6d7b50971700d5521bf3a092e140859f38d9be93ac4528f72ceac82f177da5",
+    "RESULTS/c1-target-research-20261026/NOTICE_SOURCE_MANIFEST.json": "3879fe7060d260f85103fd704b3a79aa5a8ace0b702023bdabb8d4e92d962a28",
+    "RESULTS/c1-target-research-20261026/NOTICE_SOURCE_REVIEW.md": "9b23bac4b01905ccb9e1fc3db2dda0763f8d40c234ab4cd11735710eca8940b1",
+    "RESULTS/c1-target-research-20261026/NOTICE_SOURCE_REVIEW_INTEGRATION.json": "445b83003bf5bc1d6c6b9555faae149bb7dddf2421d32895dbb90c467479cd91",
+    "RESULTS/c1-target-research-20261026/NOTICE_SUMMARY.json": "3fea42723b2f5ed990f78131558cf1ca2592a38fe6d1eae4c7ece29e618292c7",
+    "RESULTS/c1-target-research-20261026/NOTICE_VERIFICATION.json": "a41634209bb14b7faabd2ad49bdd8b6d07d0089beab06d420391ccfc7ca510cd",
+    "RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_018.json": "b36938d608869008d14e16129f6e90fbea5bf2bfff2911a08ca8a5c54a360b95",
+    "RESULTS/c1-target-research-20261026/BATCH_048.json": "6d76069f5bbdd19763ca87404698f063ac67dbf9bcb7a75fcfdedf3c200ff732",
+    "tools/rights_registrar_increment_20261027.py": "dc95f1dd6b4864026f14921c5c00efa93dd60caddedb64a42af31e045ba7390a",
+    "tests/test_rights_registrar_increment_20261027.py": "edf6f66eeb048b75ff041e9eece715ed79d8a018a50e5cafff03ece9da54dfa9"
+  },
+  "new_accounts": 0,
+  "old_wallet_replays": 0,
+  "CI": "NOT_RUN",
+  "Slack_delivery": "PENDING_ACTUAL_SEND"
+}
