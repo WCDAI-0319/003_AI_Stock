@@ -1,7 +1,7 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
-publication_status: PREPARED_LOCAL
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
 branch: main
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
+writer_status: ACTIVE
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md
 work_class: L3
@@ -47,7 +47,7 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: UNCAPPED_REAL_RIGHTS_COLLECTION
-phase_status: SOURCE_INCREMENT_DELIVERED_FULL_PAIR_EVENT_INPUTS_MISSING
+phase_status: SOURCE_AND_FULL_ACCOUNTING_INTEGRATION_CONTINUES
 readiness: PARTIAL_RIGHTS_SOURCE_TERMS_REAL_SHARE_LEDGER_NOT_COMPUTABLE
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
@@ -239,3 +239,6 @@ OriginalINPUT/c4fb530authority/C17kept. Continueindependentmissingprimary docume
 
 ## Checkpoint18 original notice increment
 C18source delta:23records/21events/12codes,12firstpartialevents;209partialprimary,73cashpaymentdates,13stockdeliverydates,13cashconflicts.11newparsercasesPASS/172totalevidence(161reused),packagePASS/nosimulation.49units45wallets/0newaccount/oldreplays.38helperfinals33CALL_BOUND5historicalunbound,onlyoriginaltwo/allcomplete. C16/C17/sourceINPUT/frozenengineunchanged. Fullnew160/0050pairstillBLOCKEDbyexacteventinputs/adapter;goalfalse/completionnull,no newGO/background/CI/LIVE. Sourceworknotclaimedexhausted. Slackdeliverypendingactualoriginalthreadreport.
+
+## Same-turn continuation after C18 progress
+C18isdeliveredsourceincrement, nottaskstop. Source35de722remoteMATCH; originalSlackprogressmessage1793089208.861459visible/RootreadUNKNOWN. Currentoriginal66turncontinuesunderexistingc4fb530authority. EarlierC18STOPPEDpointercorrectedtoRUNNING/ACTIVE;fullpairremainsnotadmitted/no newGO.

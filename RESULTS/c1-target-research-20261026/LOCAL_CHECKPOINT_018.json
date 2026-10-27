@@ -1,10 +1,10 @@
 {
   "checkpoint": 18,
-  "status": "BLOCKED",
+  "status": "SOURCE_INCREMENT_DELIVERED_TASK_CONTINUES",
   "phase": "INCREMENTAL_ORIGINAL_RIGHTS_NOTICES",
   "phase_status": "SOURCE_INCREMENT_DELIVERED_FULL_PAIR_EVENT_INPUTS_MISSING",
-  "writer_status": "STOPPED",
-  "writer_stopped": true,
+  "writer_status": "ACTIVE",
+  "writer_stopped": false,
   "goal_met": false,
   "completion_sha": null,
   "new_accounts": 0,
@@ -42,7 +42,8 @@
   "LIVE": false,
   "background_running": false,
   "report": "NOTICE_INCREMENT_REPORT.md",
-  "Slack_sent": false,
+  "Slack_sent": true,
   "Slack_read_by_Root": "UNKNOWN",
-  "no_new_generic_GO_required": true
+  "no_new_generic_GO_required": true,
+  "Slack_delivery_receipt": "NOTICE_SLACK_DELIVERY.json"
 }
