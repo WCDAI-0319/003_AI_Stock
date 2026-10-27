@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
+status: RUNNING
 publication_status: ADMITTED
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: STOPPED
-writer_stopped: true
+writer_status: ACTIVE
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/SHARE_ACCOUNTING_REPORT.md
 work_class: L3
@@ -47,7 +47,7 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: UNCAPPED_REAL_RIGHTS_COLLECTION
-phase_status: TESTED_PRIMITIVE_DELIVERED_FULL_PAIR_BLOCKED_BY_EVENT_INPUTS
+phase_status: MISSING_PRIMARY_EVENT_NOTICE_COLLECTION_RUNNING
 readiness: PARTIAL_RIGHTS_SOURCE_TERMS_REAL_SHARE_LEDGER_NOT_COMPUTABLE
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
@@ -231,3 +231,8 @@ Latestc4fb530 humanGO/Slacksteering read; originalINPUT/runtime/writer retained.
 C17testedprimitive25newPASS,2newprimaryPDFs/0newaccounts. Sourcequalification/pay/delivery/fraction/subscription/revision andfulladapterstillrequiredfor160/0050newpair; no newrealsharereturn.48units45wallets161test evidence,37actualhelperfinals32CALL_BOUND5historicalunbound/allcomplete. OriginalINPUT/frozenengine/C16retained. STOPPED/goalfalse/completionnull/no background/CI/LIVE. ReportSHARE_ACCOUNTING_REPORT.md. SlackdeliverypendingactualUIverification.
 
 C17 actualSlackdelivery: SENT_AND_VISIBLE_IN_ORIGINAL_THREAD, message1793084106.271159, receiptRESULTS/c1-target-research-20261026/SHARE_SLACK_DELIVERY.json. Rootread/acceptanceUNKNOWN; no AgentAPIdelivery or backgroundexecutionclaim.
+
+## Current originalWriter source continuation00000066
+resume_native_turn_id: 01a17c55-39ec-7fb1-a457-f4b2138feee1
+resume_evidence: RESULTS/c1-target-research-20261026/RESUME_01a17c55.json
+OriginalINPUT/c4fb530authority/C17kept. Continueindependentmissingprimary documents, no rerun25tests/45wallets. Fullpairnotadmitted/sourcegapunchanged; no newGOquestion/CI/paid/LIVE.
