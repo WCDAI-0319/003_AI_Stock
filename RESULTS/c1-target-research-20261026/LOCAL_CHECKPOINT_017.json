@@ -34,8 +34,10 @@
   "CI": "NOT_RUN",
   "LIVE": false,
   "background_running": false,
-  "Slack_sent": false,
+  "Slack_sent": true,
   "report": "SHARE_ACCOUNTING_REPORT.md",
   "next_required_evidence": "SHARE_ACCOUNTING_ADMISSION.json",
-  "no_new_generic_GO_required": true
+  "no_new_generic_GO_required": true,
+  "Slack_delivery_receipt": "SHARE_SLACK_DELIVERY.json",
+  "Slack_read_by_Root": "UNKNOWN"
 }

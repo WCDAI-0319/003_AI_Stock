@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "status": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
+  "channel_id": "C0C866E6LJF",
+  "thread_ts": "1793050979.884279",
+  "message_ts": "1793084106.271159",
+  "message_url": "https://wcdai.slack.com/archives/C0C866E6LJF/p1793084106271159?thread_ts=1793050979.884279&cid=C0C866E6LJF",
+  "transport": "ExistingloggedinSlackEdgeUI; pluginreadtoolunavailable",
+  "actor": "ExistingWCDAIusersession; text explicitlylabelledCodeyoriginalC2",
+  "report_source_sha": "cd0f5a22dce4cc98d90b00ccac8b3bb18b84be6c",
+  "verified_evidence": "ActualcurrentCUAAX shows5repliesand sentmessage link/text; preexisting@draft restored",
+  "send_attempts": 1,
+  "preexisting_draft_preserved": true,
+  "read_by_Root": "UNKNOWN",
+  "Agent_mailbox_receipt_claimed": false,
+  "screenshot_sha256": "74891ec6e872bfa4e3f22fe16e8493a90e57bb31ed284c5582b8ac051bd8d306",
+  "checked_at_utc": "2026-10-27T06:56:21.496866+00:00"
+}

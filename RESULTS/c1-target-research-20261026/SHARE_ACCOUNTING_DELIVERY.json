@@ -2,11 +2,11 @@
   "task_id": "c1-target-research-20261026",
   "status": "MODULE_DELIVERY_FULL_PAIR_SOURCE_BLOCKED",
   "files": {
-    "RESULTS\\c1-target-research-20261026\\SHARE_ACCOUNTING_REPORT.md": "0dd61d86555a421cedb43a06e534d14c16846bd0babad9f08691b42e882fbaa1",
+    "RESULTS\\c1-target-research-20261026\\SHARE_ACCOUNTING_REPORT.md": "929f6fce337a42dfd2dd1f7cd51172a03fcf893b4fb42c83fb22435d2d083fdf",
     "RESULTS\\c1-target-research-20261026\\SHARE_ACCOUNTING_ADMISSION.json": "1118dea644eeeb496aa717d6269b34473eec100dee545becf8027891e4203589",
     "RESULTS\\c1-target-research-20261026\\SHARE_SOURCE_SUPPLEMENT.json": "488cafb6268ef33a9fa8a49d69aea26516a36fcafd1f87f8990e51ee37111267",
     "RESULTS\\c1-target-research-20261026\\SHARE_ACCOUNTING_VERIFICATION.json": "85893aa3682579eb1d0544077bf6fc0a3cbe75bc9aa7271aa56bd9a075cd944a",
-    "RESULTS\\c1-target-research-20261026\\LOCAL_CHECKPOINT_017.json": "a93ff495afa274fca4a2653b7523857c718e041d88e172d13df8adc142551252",
+    "RESULTS\\c1-target-research-20261026\\LOCAL_CHECKPOINT_017.json": "063f58661ea5d18f444d0c48b3dff0180bff4a168c69ee8fd7c35747b7cd1b20",
     "RESULTS\\c1-target-research-20261026\\BATCH_047.json": "4829cb99e1def92ade31d01444f356f3998a0152554dcc239fb90530478ea63f",
     "RESULTS\\c1-target-research-20261026\\SHARE_ENGINE_AUDIT.md": "19428c27a1d8d747b7ab249754a1b0fa98afecae5d18abc834f04bb983d6f056",
     "RESULTS\\c1-target-research-20261026\\SHARE_ENGINE_AUDIT_INTEGRATION.json": "874bb80ac49be936e38033c4ab8f7f5350371ad4efb09007d7c9145d03c088ea",
@@ -15,11 +15,13 @@
     "RESULTS\\c1-target-research-20261026\\SHARE_BOOK_REVIEW.md": "f5d610ed10196e6897bef3789f110b3a3507cd4671071cf408beab68a0890af0",
     "RESULTS\\c1-target-research-20261026\\SHARE_BOOK_REVIEW_INTEGRATION.json": "0335496da28a7623858403823252b7311f58a07fcff340daf63ed5f47e7aec04",
     "CODE/real_share_book_20261027.py": "c7e0286e1e66cb90c0c973ecf65f99b0b6ef3386b6e17ba5d54f2e1e5d6f3a7a",
-    "tests/test_real_share_book_20261027.py": "12066618c656b32c0ee6d95982cb46172f795a4b7fa5fde432778054e48147d0"
+    "tests/test_real_share_book_20261027.py": "12066618c656b32c0ee6d95982cb46172f795a4b7fa5fde432778054e48147d0",
+    "RESULTS\\c1-target-research-20261026\\SHARE_SLACK_DELIVERY.json": "08bcacf140fa254de81276f0a05f9fb417c5cb5a309619a985b1839716cf0622"
   },
   "new_accounts": 0,
   "old_wallet_replays": 0,
   "CI": "NOT_RUN",
-  "Slack_delivery": "PENDING_ACTUAL_UI_SEND",
-  "requires_new_generic_GO": false
+  "Slack_delivery": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
+  "requires_new_generic_GO": false,
+  "Slack_receipt": "SHARE_SLACK_DELIVERY.json"
 }
