@@ -686,3 +686,19 @@ completion_sha: null
 47units=31accountbatches16zeroaudits,45wallets45accountingPASSunchanged.17newtests+119reused=136evidence/notallrerun. Frozen/INPUT/C15/LEDGER_INDEX unchangedverified; newpriceinputs/signals/accounts/oldreplays0. Complete realshare model notsupported byremainingunknowncash/rights/payment/delivery/qualification/fractions/amendments andactualhistoricalsourceaccesslimits. ReportRIGHTS_COLLECTION_REPORT/C16/334coverage/sourcefingerprints/precisemissingoriginalnoticequeue prepared; normalfreealternativesnotdeclaredexhausted. Data-scopepermissionresolved, Bfixed, no repeatedcapital/GO/paperstartquestion. No futuredata/service/scheduler/CI/LIVE/Slack/background. SameoriginalWriter retained; sourceevidencegap is external, no fabricatedperformance.
 
 Publication-docgenerator sought old RESULT_SUMMARY.json but actualfileis RESULT_SUMMARY.md; stoppedafterearlierownreport/navwrites, finishedonlyremainingfiles/no duplicateprefixes. Roadmap originalCRLFbytes preservedtoavoidwholefilewhitespacediff. No source/accounts repeatedfor documentrepair.
+
+## 使用者GO：修正共同實股帳務，再驗160倍基準／0050；恢復Slack派工（2026-10-27）
+
+使用者已理解：共同合成單位／權益時序假設可能影響多版報酬與排名，明示GO，再指定「Go, slack派工」。本段優先於上一段不走Slack指示。本次原Agent從C0C866E6LJF／thread1793050979.884279交原C2接續並回Root，無需使用者另貼工單；先核實際在途／去重，已在跑只交指示，UNKNOWN先查。此為發布指示，不冒稱原C2已受理。
+
+同TASK／原C2唯一Writer、主L3及固定INPUT保持。B仍100萬元起始、全額複利、無資金上限／提款；不重問資金政策。原160.326574、289.987522及332.928921／253.308603均保留為各自抽象假設結果，不銷毀或改原數值，但不能在實股驗證前稱可實現績效或已確認候選排名。
+
+本次授權先處理共同帳務根因，不全面重跑舊模型：
+1. 復用C16原文／覆蓋／缺口清單，沿已授權334事件種子及免費官方／發行人／股務代理來源續補付款、股份可交付／可交易、資格、零碎、日期與12現金差異。被拒端點不重試繞過；可正常核證的不同發行人原公告不因一處拒絕一併停掉。不是等待新的GO。重算產生種子外必要事件先列最小差異，重大擴張／新權限才交人。
+2. 先稽核原engine的合成單位與真股數、股利應收、股份待交付、可交易庫存、到帳現金／買力及公司行動時序；明列哪些是假設改變、哪些是可證錯誤。另工作版本修正共同帳務，不覆寫原引擎、FREEZE／帳戶或歷史證據。不能由「資料尚缺」推定全部舊報酬錯誤，也不能用舊核帳PASS當實股證明。
+3. 以合成小案例及受影響測試驗現金除息不憑空生股、應收轉到帳不重複計NAV、未付股利不可再投入、股份未可交易不可賣、分割／配股／零碎量綱、資格時點與T+2、0050一致口徑。策略訊號若用調整價格，須明確處理與實股帳本分工，避免重複計股息或因執行修正暗改選股。無法核證的關鍵時序不得猜補，也不新增個人銀行資料前置。
+4. 資料／帳務足以支持且必要測試通過後，凍結新來源／版本／假設，先只計160倍固定策略與匹配0050的一組新實股身份（2017–2025及承接至2026-10-12）；這次明確授權受影響基準在新帳務模型下的必要全期重新計算，不是重播舊已完成身份。價格訊號／35bps／盤前／15票／成本／截止／策略規則保持，成交假設明列；不順便重跑全部淘汰模型或挑333倍替代。
+5. 報新舊差額及來源：權益與現金時序×持倉／成交×資金／退出×容量，能歸因才歸因；交每年、fresh與連續2026、0050、MDD及集中／現金，口徑不混。新基準穩定後依影響證據決定是否擴至146／178等保留候選，只做必要差異，不盲目全量重跑。資料仍不支持完整帳本時，先交可驗證模組／影響範圍及精確最小缺口，不產生假實股報酬。
+
+普通查找／解析／修正／方法選擇與負結果自行處理；只有重大資料／權益執行假設取捨、新成本／權限、是否採用修正版或啟紙上觀察等需要人選擇才停，附結論、最多2–3個選項／代價、推薦及一個待決事項。真外部拒絕記證據及最小替代方案，其他獨立可做項繼續，不為每批求GO。
+主L3原C2共享計算單線；既有helper僅真正獨立需要時復用、不自升主模型。不付費、不開／重試CI、不啟券商／LIVE／排程／未來取數，正常non-force提交[skip ci]。更新原TASK／狀態／Roadmap對實股有效性的限制與進度，不新增治理鏈。接續及實質成果直接原Slack串回Root。
