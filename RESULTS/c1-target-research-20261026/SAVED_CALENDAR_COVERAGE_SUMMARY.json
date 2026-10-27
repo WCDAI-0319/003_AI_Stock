@@ -1,0 +1,46 @@
+{
+  "rows": 334,
+  "codes": 59,
+  "partial_primary_events": 328,
+  "coverage": {
+    "real_ex_date": {
+      "KNOWN": 328,
+      "UNKNOWN": 6
+    },
+    "cash_per_old_share": {
+      "KNOWN": 194,
+      "CONFLICT": 13,
+      "UNKNOWN": 127
+    },
+    "cash_payment_date": {
+      "KNOWN": 86,
+      "UNKNOWN": 248
+    },
+    "stock_bonus_per_old_share": {
+      "UNKNOWN": 183,
+      "KNOWN": 151
+    },
+    "share_delivery_date": {
+      "UNKNOWN": 321,
+      "KNOWN": 13
+    },
+    "share_tradable_date": {
+      "UNKNOWN": 333,
+      "KNOWN": 1
+    },
+    "subscription_shares_per_old_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "subscription_price_per_new_share": {
+      "UNKNOWN": 186,
+      "KNOWN": 148
+    },
+    "fraction_rule": {
+      "UNKNOWN": 334
+    }
+  },
+  "old_generic_cash_conflicts": 13,
+  "all_events_complete": false,
+  "full_pair_admitted": false
+}

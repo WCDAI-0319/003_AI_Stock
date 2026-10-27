@@ -1,0 +1,19 @@
+{
+  "checkpoint": 25,
+  "batch": 55,
+  "status": "SOURCE_INCREMENT_TASK_CONTINUES",
+  "research_units_total": 57,
+  "account_batches_total": 32,
+  "zero_account_audits_total": 25,
+  "wallets_total": 46,
+  "new_accounts": 0,
+  "old_account_replays": 0,
+  "new_network_requests": 0,
+  "new_test_cases": 16,
+  "total_test_evidence": 263,
+  "ex_dates_known": 328,
+  "cash_payment_dates_known": 86,
+  "compiled_cash_components": 80,
+  "goal_met": false,
+  "completion_sha": null
+}

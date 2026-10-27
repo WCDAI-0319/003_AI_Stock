@@ -1,0 +1,11 @@
+{
+  "status": "PASS_AFTER_P2_REAL_DATE_RANGE_VALIDATION_FIX",
+  "original_source_manifest_sha256": "8a3b001cbbe09d039d9aa0715041cb33c7084b1e29c0b0798b1049678e119f14",
+  "pre_review_parser_sha256": "d0c5ad7b88069eeed8decf444510975d831f0945bc43d8d73681aa5b951b1dfa",
+  "current_parser_sha256": "258479489285b0e550d80225f9c56f47ff542d42610e244fb77ab052cd1715a8",
+  "admitted_records_unchanged": true,
+  "original_date_range_valid": true,
+  "final_tests": 16,
+  "red_regression_sha256": "90ca6f716c8b5de12710c005d968dfc193c24d5d4ac536d3aa054af138cc6c13",
+  "green_final_sha256": "43549104f8d09d4e8ea2edefb3b1bce750716adb4d3fae23d472fd8c5a2fcd23"
+}

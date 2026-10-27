@@ -1,0 +1,24 @@
+{
+  "source_alias": "existing_original/raw_2026/twt49u_20260101_20261012.json",
+  "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+  "original_manifest_sha256": "b797313c5487ccd2f196148851d180e33ee35f47c6552965aa1f4ac3d7c5e748",
+  "original_receipt": {
+    "kind": "TWT49U",
+    "url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+    "sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+    "status": "FETCHED",
+    "http_status": 200,
+    "request_started_at": "2026-10-12T19:55:16.032303+00:00",
+    "retrieved_at": "2026-10-12T19:55:16.207026+00:00",
+    "freeze_sha256": "daff83349fd3f65e2b399ffd8a5d4914f7e2996f8680d3041414ac69257c5c08",
+    "attempts": 1,
+    "bytes": 261987,
+    "previous_errors": [],
+    "source_stat": "OK",
+    "cache_reused": true
+  },
+  "parser_path": "tools/rights_saved_calendar_20261027.py",
+  "parser_sha256": "d0c5ad7b88069eeed8decf444510975d831f0945bc43d8d73681aa5b951b1dfa",
+  "builder_sha256": "e3e5a20d6efe4404909e7afcbcef4b8fe1a80239ff26419d506ad65ec65a45fe",
+  "source_data_unchanged": true
+}

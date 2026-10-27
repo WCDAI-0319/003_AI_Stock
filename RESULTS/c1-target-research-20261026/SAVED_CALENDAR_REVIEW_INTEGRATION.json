@@ -1,0 +1,21 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "saved-calendar-parser-review",
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "actual_final_observed": true,
+  "actual_event_id": "amsg_01a17d17-48bd-7792-be8a-cb017a0b026c",
+  "actual_event_timestamp": "2026-10-27T11:20:40.381Z",
+  "event_payload_sha256": "cc364b0593af533e6bf95d796300cd1d9919f60e45196453fe6553a9f2ce7b50",
+  "evidence_mode": "ACTUAL_FINAL_UNBOUND",
+  "completion_verified": false,
+  "dispatch_packet_prepared_before_call": false,
+  "requested_profile": "ASTRA_MEDIUM",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "發現 **1 項 P2 範圍驗證缺口**：\n\n- [rights_saved_calendar_20261027.py:30](C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/tools/rights_saved_calendar_20261027.py:30) 對 `strDate/endDate` 只檢查八位數及字串順序，沒有驗證是否為真實日期。若 URL 與本文都填入不存在的日期，例如 `20260100`，仍可通過範圍綁定並輸出其間的有效事件。建議像英文 parser 第 29 行一樣，先解析兩個邊界為日期，再比較。這是輸入驗證缺口，未證明實際來源有此情況。\n\n其餘已讀邏輯未見阻擋性問題：兩者都以來源日期與代碼精確匹配 seed、保留原始 SHA 與逐列定位，不推導現金／付款日期；英文版保留 PIT 標籤並明示非獨立佐證。\n\n僅讀指定四檔，未執行測試、讀取來源資料或驗證來源完整性。未觀察 runtime metadata。",
+  "integration_decision": "ACCEPT_P2_FIXED_AND_SOURCE_REVALIDATED",
+  "parent_resolution": "Added invalid agreed body/query boundary regression; actual RED then 16 GREEN. All52 admitted source records byte-structure equal after fix. No source or account rerun.",
+  "native_call_return": null,
+  "no_additional_agent": true
+}

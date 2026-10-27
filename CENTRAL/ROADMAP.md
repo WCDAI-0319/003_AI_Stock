@@ -1,5 +1,8 @@
 # C1 完整專案 Roadmap
 
+C25/C26：原件日期328／334，付款86／現金組件80；策略新實股配對未完成。同Writer續作，[目前來源報告](../RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REPORT.md)。57單位／46帳戶／263測試證據，0新帳戶／網路請求／CI／LIVE。
+
+
 **目前原TASK c1-target-research-20261026／C23-C24持續C1-LIVE.1/.4研究。** B全額複利保持；0050新實股對照已完成8.622864倍／自身2026續段+78.178741%，策略的新實股結果仍待來源，未宣稱配對達標。現金支付日86、80個現金組件可接線；原45帳戶復用加1新對照，55單位／247份測試證據。原Writer續核既存一手公司行動日期，不在checkpoint等一般GO，未啟CI／LIVE。[目前來源](../RESULTS/c1-target-research-20261026/PAYMENT_SOURCE_REPORT.md)／[新對照](../RESULTS/c1-target-research-20261026/BENCHMARK_SHARE_REPORT.md)。
 
 C17共同帳務：另版基礎模組25小案例PASS，2份原件補證；必要事件條款與完整adapter尚缺，不開算160/0050新對照。[報告](../RESULTS/c1-target-research-20261026/SHARE_ACCOUNTING_REPORT.md)。

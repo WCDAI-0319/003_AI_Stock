@@ -17,7 +17,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 55
+research_rounds_used: 57
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -27,13 +27,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: EXISTING_PRIMARY_CA_DATE_AUDIT_RUNNING
+phase_status: PAYMENT_AND_EVENT_DATE_MAPPING_SOURCE_RESEARCH_RUNNING
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/PAYMENT_SOURCE_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REPORT.md
 
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
@@ -849,3 +849,11 @@ B054renderedMerryarchive actuallyshows2026only/no visibleyear/historycontrol;202
 C23/C24final: new0050sameaccount COMPLETE/independent2380day21eventPASS,13testsPASS/247cumulative.46wallets45oldreused+1new/55units32accountbatches23zeroaudits. SourceMerry2026original+explicit8/10revision2records1event9fields, P86/totalrate4.08423671/currentcashcomponents80/16explicitzero. 2025oldnotice301->404indexedwitnessnotadmitted, rawgenericcashconflicts13retained. OnlyoneoldC22calendarcapturechanged usingprice sessions; originalC22fileandallsciencebeforeC23 retained.46actualhelperfinals41CALL_BOUND5historicalunbound/originaltwo/allcomplete. No CI/LIVE/newprices/oldaccountreplay/newGO.
 
 B055predeclare zero-account saved-primaryevent-date audit. Read existing frozen source manifest/path and saved TWSE2026corporate-action calculation table only, within003orreadonlyoriginalroots. Check literalprimarydate/code/table-role match to existing334seed; doNOTderivecash/share/payment fromreferencefactor ormodeldate. No deniedhostquery/newmarketprices/financialsignals/newpopulation, no rewriteoriginaldata/cohorts/prefix/accounts. If sourcecontains explicitactualexdate, appendonlythedate-evidence increment; otherwise recordboundedgap and continueotherlegalwork. Root solecollector/calculator/writer.
+
+B055actual saved2026source hash/manifest match; 1340source rows examined,52exactseedrows admitted for literalcalendarE only,26previouslyunknownE nowKNOWN=>149/334. Payment86unchanged,0newaccounts/networkrequests;8sourceboundarytestsREDmissingmodule thenPASS. Sameoriginalsource asmodel, notindependentcorroboration; nofinancial/rate/referencefactor inference. C23/C24Slack actualvisible1793099410.483939/emptycomposer,readacceptanceUNKNOWN/noresend.
+
+B056predeclare zero-account historicalsaved-calendarprovenance audit. Existingcache/source_manifest.json explicitlypoints9readonly TW_Stock/DATA/raw/monster50_pit/TWSE/ex_right/2017..2025 annualCSV files. Verifyeach exactsavedhash, inspectliteraldate/code/schema and actualprovenance companion paths frommetadata only; admitcalendarE evidenceonlyifofficialtable-role/sourceURL trace ispresent. No fetchingdeniedhosts, no price/financialsignal extraction, no inferredcash/share/pay, nonearest/yearjoin, no rewriting originalseed/source/accounts. If onlyderivedCSVwithouttrace, keepboundedcandidate andrecordgap; otherwise appendincrement. Root soledatareader/calculator/writer.
+
+B056actual historicalsavedraw/9source_manifest hashes matchedoriginalCSV pointers; rawdate/codekeys equalderivedCSV, 275exactseedrows/179newKNOWNexdates; totalE328/334. HistoricalPIT_PROXY/late retrieval remains, noindependentcorroboration/firstvintageclaim.7newparserRED/GREENPASS; no network/account/oldreplay. Sourcepayment86unchanged; cashcomponentpreflight now{'COMPILED_CASH_COMPONENT_ONLY': 80, 'CASH_COMPONENT_NOT_COMPILED': 238, 'EXPLICIT_ZERO_CASH_COMPONENT_NOT_REQUIRED': 16}, gaps{'known unambiguous cash_payment_date required': 226, 'known unambiguous cash_per_old_share required': 6, 'known unambiguous real_ex_date required': 6}. Fullstrategy/pairnotadmitted; sameWritercontinues to source-pay/stock/subscription gap prioritization fromsaved334only.
+
+C25/C26review actualFINAL observed originalhelper; oneP2 acceptedinvalidrange regressionRED then16GREEN. No pre-dispatchformalpacket for thiscall, so actualFINAL keptUNBOUND/completion_verifiedfalse ratherthanclaimCALL_BOUND;47actualfinals41bound5historicalunbound1currentunbound. Originalsaved52claims identicalafterdateboundaryfix, revalidationseparatelybinds initial/finalparserhashes.57units32accountbatches25zeroaudits/46wallets/263testevidence;0newnetwork/accounts.328E/86P/80cashcomponents;6exactdategaps preserved. NextsameTASKlegalwork cash/source-pay and source/modeldate-lineageaudit fromsavedonly, no genericGO.

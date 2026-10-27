@@ -1,5 +1,5 @@
 {
-  "status": "SOURCE_PREPARED_TASK_CONTINUES",
+  "status": "PUBLISHED_REMOTE_MATCH_SLACK_SENT_TASK_CONTINUES",
   "source_parent": "efcc8a02f0a9089c23d8d3fe7f2a390550759d66",
   "files": {
     "CODE/real_share_benchmark_20261027.py": "0267d21128558f0a77b4e513555acbe8bcd8737ad1de93b4365caff77459809f",
@@ -24,8 +24,11 @@
   "new_benchmark_complete": true,
   "new_strategy_complete": false,
   "new_strategy_pair_result": null,
-  "Slack_delivery": "PENDING_ACTUAL_NEW_POST",
+  "Slack_delivery": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
   "CI": "NOT_RUN",
   "goal_met": false,
-  "completion_sha": null
+  "completion_sha": null,
+  "source_commit": "18f5e29ef5f7b47b27042d6238ea14ac3b8a4e8b",
+  "Slack_message_url": "https://wcdai.slack.com/archives/C0C866E6LJF/p1793099410483939?thread_ts=1793050979.884279&cid=C0C866E6LJF",
+  "read_or_acceptance": "UNKNOWN"
 }

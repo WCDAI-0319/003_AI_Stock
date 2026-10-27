@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "code": "3533",
+      "model_effective_date": "2023-08-04",
+      "source_rows_for_same_code_in_saved_period": [
+        {
+          "source_row_index": 38,
+          "literal_date": "2023/03/10"
+        },
+        {
+          "source_row_index": 768,
+          "literal_date": "2023/08/03"
+        }
+      ],
+      "admitted": false,
+      "reason": "NO_EXACT_SOURCE_DATE_SEED_MATCH; all same-code source rows shown, no nearest-date assignment"
+    },
+    {
+      "code": "2365",
+      "model_effective_date": "2024-07-26",
+      "source_rows_for_same_code_in_saved_period": [
+        {
+          "source_row_index": 734,
+          "literal_date": "2024/07/25"
+        }
+      ],
+      "admitted": false,
+      "reason": "NO_EXACT_SOURCE_DATE_SEED_MATCH; all same-code source rows shown, no nearest-date assignment"
+    },
+    {
+      "code": "6442",
+      "model_effective_date": "2024-07-26",
+      "source_rows_for_same_code_in_saved_period": [
+        {
+          "source_row_index": 1,
+          "literal_date": "2024/01/10"
+        },
+        {
+          "source_row_index": 749,
+          "literal_date": "2024/07/25"
+        }
+      ],
+      "admitted": false,
+      "reason": "NO_EXACT_SOURCE_DATE_SEED_MATCH; all same-code source rows shown, no nearest-date assignment"
+    },
+    {
+      "code": "2722",
+      "model_effective_date": "2024-10-04",
+      "source_rows_for_same_code_in_saved_period": [
+        {
+          "source_row_index": 596,
+          "literal_date": "2024/07/16"
+        },
+        {
+          "source_row_index": 1064,
+          "literal_date": "2024/10/02"
+        }
+      ],
+      "admitted": false,
+      "reason": "NO_EXACT_SOURCE_DATE_SEED_MATCH; all same-code source rows shown, no nearest-date assignment"
+    },
+    {
+      "code": "3055",
+      "model_effective_date": "2026-07-13",
+      "source_rows_for_same_code_in_saved_period": [
+        {
+          "source_row_index": 760,
+          "literal_date": "115年07月10日"
+        }
+      ],
+      "admitted": false,
+      "reason": "NO_EXACT_SOURCE_DATE_SEED_MATCH; all same-code source rows shown, no nearest-date assignment"
+    },
+    {
+      "code": "6477",
+      "model_effective_date": "2026-07-13",
+      "source_rows_for_same_code_in_saved_period": [
+        {
+          "source_row_index": 763,
+          "literal_date": "115年07月10日"
+        }
+      ],
+      "admitted": false,
+      "reason": "NO_EXACT_SOURCE_DATE_SEED_MATCH; all same-code source rows shown, no nearest-date assignment"
+    }
+  ],
+  "exact_missing_dates": 6,
+  "not_absence_of_corporate_action": true,
+  "no_date_shift_inferred": true
+}

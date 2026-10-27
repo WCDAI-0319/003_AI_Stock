@@ -1,0 +1,1399 @@
+{
+  "summary": {
+    "source_rows": 1340,
+    "matched_source_rows": 52,
+    "exact_seed_events": 52,
+    "new_known_ex_dates": 26,
+    "ex_dates_known": 149,
+    "cash_payment_dates_known": 86,
+    "new_accounts": 0,
+    "new_network_requests": 0,
+    "new_tests": 8
+  },
+  "parent_overlay_sha256": "74233873e3703aca0f231669f24d8ad58388253002eb61c38cca6d48409ee339",
+  "records": [
+    {
+      "code": "0050",
+      "model_effective_date": "2026-01-22",
+      "fields": {
+        "real_ex_date": "2026-01-22"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 50,
+      "source_date_literal": "115年01月22日",
+      "source_event_kind": "息",
+      "locator": "data[50] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-02-24",
+      "fields": {
+        "real_ex_date": "2026-02-24"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 64,
+      "source_date_literal": "115年02月24日",
+      "source_event_kind": "權",
+      "locator": "data[64] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6235",
+      "model_effective_date": "2026-03-20",
+      "fields": {
+        "real_ex_date": "2026-03-20"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 156,
+      "source_date_literal": "115年03月20日",
+      "source_event_kind": "息",
+      "locator": "data[156] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2387",
+      "model_effective_date": "2026-03-27",
+      "fields": {
+        "real_ex_date": "2026-03-27"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 181,
+      "source_date_literal": "115年03月27日",
+      "source_event_kind": "息",
+      "locator": "data[181] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6830",
+      "model_effective_date": "2026-04-09",
+      "fields": {
+        "real_ex_date": "2026-04-09"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 213,
+      "source_date_literal": "115年04月09日",
+      "source_event_kind": "息",
+      "locator": "data[213] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2481",
+      "model_effective_date": "2026-04-16",
+      "fields": {
+        "real_ex_date": "2026-04-16"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 222,
+      "source_date_literal": "115年04月16日",
+      "source_event_kind": "息",
+      "locator": "data[222] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "8033",
+      "model_effective_date": "2026-05-14",
+      "fields": {
+        "real_ex_date": "2026-05-14"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 284,
+      "source_date_literal": "115年05月14日",
+      "source_event_kind": "權",
+      "locator": "data[284] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3406",
+      "model_effective_date": "2026-06-08",
+      "fields": {
+        "real_ex_date": "2026-06-08"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 346,
+      "source_date_literal": "115年06月08日",
+      "source_event_kind": "息",
+      "locator": "data[346] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3443",
+      "model_effective_date": "2026-06-08",
+      "fields": {
+        "real_ex_date": "2026-06-08"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 347,
+      "source_date_literal": "115年06月08日",
+      "source_event_kind": "息",
+      "locator": "data[347] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6658",
+      "model_effective_date": "2026-06-08",
+      "fields": {
+        "real_ex_date": "2026-06-08"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 349,
+      "source_date_literal": "115年06月08日",
+      "source_event_kind": "息",
+      "locator": "data[349] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-06-10",
+      "fields": {
+        "real_ex_date": "2026-06-10"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 363,
+      "source_date_literal": "115年06月10日",
+      "source_event_kind": "息",
+      "locator": "data[363] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "fields": {
+        "real_ex_date": "2026-06-11"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 378,
+      "source_date_literal": "115年06月11日",
+      "source_event_kind": "息",
+      "locator": "data[378] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "8028",
+      "model_effective_date": "2026-06-12",
+      "fields": {
+        "real_ex_date": "2026-06-12"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 385,
+      "source_date_literal": "115年06月12日",
+      "source_event_kind": "息",
+      "locator": "data[385] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3035",
+      "model_effective_date": "2026-06-16",
+      "fields": {
+        "real_ex_date": "2026-06-16"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 432,
+      "source_date_literal": "115年06月16日",
+      "source_event_kind": "息",
+      "locator": "data[432] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3026",
+      "model_effective_date": "2026-06-22",
+      "fields": {
+        "real_ex_date": "2026-06-22"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 485,
+      "source_date_literal": "115年06月22日",
+      "source_event_kind": "息",
+      "locator": "data[485] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6120",
+      "model_effective_date": "2026-06-22",
+      "fields": {
+        "real_ex_date": "2026-06-22"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 490,
+      "source_date_literal": "115年06月22日",
+      "source_event_kind": "息",
+      "locator": "data[490] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3607",
+      "model_effective_date": "2026-07-01",
+      "fields": {
+        "real_ex_date": "2026-07-01"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 617,
+      "source_date_literal": "115年07月01日",
+      "source_event_kind": "息",
+      "locator": "data[617] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "1455",
+      "model_effective_date": "2026-07-03",
+      "fields": {
+        "real_ex_date": "2026-07-03"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 655,
+      "source_date_literal": "115年07月03日",
+      "source_event_kind": "息",
+      "locator": "data[655] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2013",
+      "model_effective_date": "2026-07-03",
+      "fields": {
+        "real_ex_date": "2026-07-03"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 657,
+      "source_date_literal": "115年07月03日",
+      "source_event_kind": "息",
+      "locator": "data[657] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2615",
+      "model_effective_date": "2026-07-06",
+      "fields": {
+        "real_ex_date": "2026-07-06"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 670,
+      "source_date_literal": "115年07月06日",
+      "source_event_kind": "息",
+      "locator": "data[670] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3704",
+      "model_effective_date": "2026-07-06",
+      "fields": {
+        "real_ex_date": "2026-07-06"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 674,
+      "source_date_literal": "115年07月06日",
+      "source_event_kind": "息",
+      "locator": "data[674] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6155",
+      "model_effective_date": "2026-07-06",
+      "fields": {
+        "real_ex_date": "2026-07-06"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 676,
+      "source_date_literal": "115年07月06日",
+      "source_event_kind": "息",
+      "locator": "data[676] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "9935",
+      "model_effective_date": "2026-07-06",
+      "fields": {
+        "real_ex_date": "2026-07-06"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 683,
+      "source_date_literal": "115年07月06日",
+      "source_event_kind": "息",
+      "locator": "data[683] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2417",
+      "model_effective_date": "2026-07-07",
+      "fields": {
+        "real_ex_date": "2026-07-07"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 686,
+      "source_date_literal": "115年07月07日",
+      "source_event_kind": "息",
+      "locator": "data[686] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "1303",
+      "model_effective_date": "2026-07-08",
+      "fields": {
+        "real_ex_date": "2026-07-08"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 696,
+      "source_date_literal": "115年07月08日",
+      "source_event_kind": "息",
+      "locator": "data[696] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3588",
+      "model_effective_date": "2026-07-09",
+      "fields": {
+        "real_ex_date": "2026-07-09"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 734,
+      "source_date_literal": "115年07月09日",
+      "source_event_kind": "息",
+      "locator": "data[734] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6166",
+      "model_effective_date": "2026-07-09",
+      "fields": {
+        "real_ex_date": "2026-07-09"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 743,
+      "source_date_literal": "115年07月09日",
+      "source_event_kind": "息",
+      "locator": "data[743] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "8261",
+      "model_effective_date": "2026-07-09",
+      "fields": {
+        "real_ex_date": "2026-07-09"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 750,
+      "source_date_literal": "115年07月09日",
+      "source_event_kind": "息",
+      "locator": "data[750] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "8374",
+      "model_effective_date": "2026-07-09",
+      "fields": {
+        "real_ex_date": "2026-07-09"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 751,
+      "source_date_literal": "115年07月09日",
+      "source_event_kind": "息",
+      "locator": "data[751] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "7610",
+      "model_effective_date": "2026-07-13",
+      "fields": {
+        "real_ex_date": "2026-07-13"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 775,
+      "source_date_literal": "115年07月13日",
+      "source_event_kind": "權息",
+      "locator": "data[775] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2027",
+      "model_effective_date": "2026-07-14",
+      "fields": {
+        "real_ex_date": "2026-07-14"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 779,
+      "source_date_literal": "115年07月14日",
+      "source_event_kind": "息",
+      "locator": "data[779] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6442",
+      "model_effective_date": "2026-07-15",
+      "fields": {
+        "real_ex_date": "2026-07-15"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 811,
+      "source_date_literal": "115年07月15日",
+      "source_event_kind": "息",
+      "locator": "data[811] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2365",
+      "model_effective_date": "2026-07-16",
+      "fields": {
+        "real_ex_date": "2026-07-16"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 862,
+      "source_date_literal": "115年07月16日",
+      "source_event_kind": "息",
+      "locator": "data[862] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2404",
+      "model_effective_date": "2026-07-16",
+      "fields": {
+        "real_ex_date": "2026-07-16"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 864,
+      "source_date_literal": "115年07月16日",
+      "source_event_kind": "息",
+      "locator": "data[864] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "0050",
+      "model_effective_date": "2026-07-21",
+      "fields": {
+        "real_ex_date": "2026-07-21"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 896,
+      "source_date_literal": "115年07月21日",
+      "source_event_kind": "息",
+      "locator": "data[896] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "4545",
+      "model_effective_date": "2026-07-23",
+      "fields": {
+        "real_ex_date": "2026-07-23"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 950,
+      "source_date_literal": "115年07月23日",
+      "source_event_kind": "息",
+      "locator": "data[950] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2538",
+      "model_effective_date": "2026-07-30",
+      "fields": {
+        "real_ex_date": "2026-07-30"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1001,
+      "source_date_literal": "115年07月30日",
+      "source_event_kind": "息",
+      "locator": "data[1001] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2748",
+      "model_effective_date": "2026-07-30",
+      "fields": {
+        "real_ex_date": "2026-07-30"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1002,
+      "source_date_literal": "115年07月30日",
+      "source_event_kind": "息",
+      "locator": "data[1002] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3583",
+      "model_effective_date": "2026-07-30",
+      "fields": {
+        "real_ex_date": "2026-07-30"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1004,
+      "source_date_literal": "115年07月30日",
+      "source_event_kind": "息",
+      "locator": "data[1004] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2543",
+      "model_effective_date": "2026-08-04",
+      "fields": {
+        "real_ex_date": "2026-08-04"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1039,
+      "source_date_literal": "115年08月04日",
+      "source_event_kind": "息",
+      "locator": "data[1039] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3533",
+      "model_effective_date": "2026-08-04",
+      "fields": {
+        "real_ex_date": "2026-08-04"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1042,
+      "source_date_literal": "115年08月04日",
+      "source_event_kind": "息",
+      "locator": "data[1042] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6491",
+      "model_effective_date": "2026-08-07",
+      "fields": {
+        "real_ex_date": "2026-08-07"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1067,
+      "source_date_literal": "115年08月07日",
+      "source_event_kind": "息",
+      "locator": "data[1067] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6873",
+      "model_effective_date": "2026-08-25",
+      "fields": {
+        "real_ex_date": "2026-08-25"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1169,
+      "source_date_literal": "115年08月25日",
+      "source_event_kind": "息",
+      "locator": "data[1169] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2059",
+      "model_effective_date": "2026-08-27",
+      "fields": {
+        "real_ex_date": "2026-08-27"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1185,
+      "source_date_literal": "115年08月27日",
+      "source_event_kind": "息",
+      "locator": "data[1185] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "fields": {
+        "real_ex_date": "2026-08-27"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1188,
+      "source_date_literal": "115年08月27日",
+      "source_event_kind": "息",
+      "locator": "data[1188] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2364",
+      "model_effective_date": "2026-08-28",
+      "fields": {
+        "real_ex_date": "2026-08-28"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1203,
+      "source_date_literal": "115年08月28日",
+      "source_event_kind": "權息",
+      "locator": "data[1203] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2383",
+      "model_effective_date": "2026-08-28",
+      "fields": {
+        "real_ex_date": "2026-08-28"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1204,
+      "source_date_literal": "115年08月28日",
+      "source_event_kind": "息",
+      "locator": "data[1204] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "1783",
+      "model_effective_date": "2026-09-01",
+      "fields": {
+        "real_ex_date": "2026-09-01"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1218,
+      "source_date_literal": "115年09月01日",
+      "source_event_kind": "息",
+      "locator": "data[1218] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6139",
+      "model_effective_date": "2026-09-02",
+      "fields": {
+        "real_ex_date": "2026-09-02"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1238,
+      "source_date_literal": "115年09月02日",
+      "source_event_kind": "息",
+      "locator": "data[1238] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6753",
+      "model_effective_date": "2026-09-02",
+      "fields": {
+        "real_ex_date": "2026-09-02"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1241,
+      "source_date_literal": "115年09月02日",
+      "source_event_kind": "息",
+      "locator": "data[1241] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3706",
+      "model_effective_date": "2026-09-09",
+      "fields": {
+        "real_ex_date": "2026-09-09"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1260,
+      "source_date_literal": "115年09月09日",
+      "source_event_kind": "權息",
+      "locator": "data[1260] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6830",
+      "model_effective_date": "2026-09-16",
+      "fields": {
+        "real_ex_date": "2026-09-16"
+      },
+      "source_id": "existing-frozen-twt49u-20260101-20261012",
+      "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?response=json&startDate=20260101&endDate=20261012",
+      "source_sha256": "e99eec981fc2bce11f96066fe353db754f833605d9e11f98d86e408521bae5ed",
+      "source_form": "SAVED_OFFICIAL_EX_RIGHT_EX_DIV_CALCULATION_CALENDAR",
+      "source_row_index": 1305,
+      "source_date_literal": "115年09月16日",
+      "source_event_kind": "權",
+      "locator": "data[1305] 資料日期 + 股票代號; 詳細資料 independently agrees",
+      "date_basis": "EXPLICIT_SOURCE_CALENDAR_DATE_NOT_QUERY_DATE",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    }
+  ],
+  "changed_fields": [
+    {
+      "code": "2387",
+      "model_effective_date": "2026-03-27",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-03-27",
+        "status": "KNOWN",
+        "values": [
+          "2026-03-27"
+        ]
+      }
+    },
+    {
+      "code": "6830",
+      "model_effective_date": "2026-04-09",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-04-09",
+        "status": "KNOWN",
+        "values": [
+          "2026-04-09"
+        ]
+      }
+    },
+    {
+      "code": "8033",
+      "model_effective_date": "2026-05-14",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-05-14",
+        "status": "KNOWN",
+        "values": [
+          "2026-05-14"
+        ]
+      }
+    },
+    {
+      "code": "3406",
+      "model_effective_date": "2026-06-08",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-06-08",
+        "status": "KNOWN",
+        "values": [
+          "2026-06-08"
+        ]
+      }
+    },
+    {
+      "code": "6658",
+      "model_effective_date": "2026-06-08",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-06-08",
+        "status": "KNOWN",
+        "values": [
+          "2026-06-08"
+        ]
+      }
+    },
+    {
+      "code": "6120",
+      "model_effective_date": "2026-06-22",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-06-22",
+        "status": "KNOWN",
+        "values": [
+          "2026-06-22"
+        ]
+      }
+    },
+    {
+      "code": "3607",
+      "model_effective_date": "2026-07-01",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-01",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-01"
+        ]
+      }
+    },
+    {
+      "code": "1455",
+      "model_effective_date": "2026-07-03",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-03",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-03"
+        ]
+      }
+    },
+    {
+      "code": "2615",
+      "model_effective_date": "2026-07-06",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-06",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-06"
+        ]
+      }
+    },
+    {
+      "code": "3704",
+      "model_effective_date": "2026-07-06",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-06",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-06"
+        ]
+      }
+    },
+    {
+      "code": "2417",
+      "model_effective_date": "2026-07-07",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-07",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-07"
+        ]
+      }
+    },
+    {
+      "code": "3588",
+      "model_effective_date": "2026-07-09",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-09",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-09"
+        ]
+      }
+    },
+    {
+      "code": "6166",
+      "model_effective_date": "2026-07-09",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-09",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-09"
+        ]
+      }
+    },
+    {
+      "code": "8374",
+      "model_effective_date": "2026-07-09",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-09",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-09"
+        ]
+      }
+    },
+    {
+      "code": "7610",
+      "model_effective_date": "2026-07-13",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-13",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-13"
+        ]
+      }
+    },
+    {
+      "code": "6442",
+      "model_effective_date": "2026-07-15",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-15",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-15"
+        ]
+      }
+    },
+    {
+      "code": "2365",
+      "model_effective_date": "2026-07-16",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-16",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-16"
+        ]
+      }
+    },
+    {
+      "code": "2404",
+      "model_effective_date": "2026-07-16",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-16",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-16"
+        ]
+      }
+    },
+    {
+      "code": "4545",
+      "model_effective_date": "2026-07-23",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-23",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-23"
+        ]
+      }
+    },
+    {
+      "code": "2543",
+      "model_effective_date": "2026-08-04",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-04",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-04"
+        ]
+      }
+    },
+    {
+      "code": "3533",
+      "model_effective_date": "2026-08-04",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-04",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-04"
+        ]
+      }
+    },
+    {
+      "code": "6491",
+      "model_effective_date": "2026-08-07",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-07",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-07"
+        ]
+      }
+    },
+    {
+      "code": "2364",
+      "model_effective_date": "2026-08-28",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-28",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-28"
+        ]
+      }
+    },
+    {
+      "code": "2383",
+      "model_effective_date": "2026-08-28",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-28",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-28"
+        ]
+      }
+    },
+    {
+      "code": "6753",
+      "model_effective_date": "2026-09-02",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-09-02",
+        "status": "KNOWN",
+        "values": [
+          "2026-09-02"
+        ]
+      }
+    },
+    {
+      "code": "6830",
+      "model_effective_date": "2026-09-16",
+      "field": "real_ex_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-09-16",
+        "status": "KNOWN",
+        "values": [
+          "2026-09-16"
+        ]
+      }
+    }
+  ],
+  "not_independent_corroboration": true,
+  "no_cash_ratio_payment_inference": true,
+  "full_pair_admitted": false
+}

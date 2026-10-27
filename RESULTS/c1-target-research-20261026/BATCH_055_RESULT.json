@@ -1,0 +1,13 @@
+{
+  "batch": 55,
+  "status": "SOURCE_DATE_INCREMENT_SAVED_TASK_CONTINUES",
+  "source_rows": 1340,
+  "matched_source_rows": 52,
+  "exact_seed_events": 52,
+  "new_known_ex_dates": 26,
+  "ex_dates_known": 149,
+  "cash_payment_dates_known": 86,
+  "new_accounts": 0,
+  "new_network_requests": 0,
+  "new_tests": 8
+}

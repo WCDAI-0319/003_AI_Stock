@@ -1,0 +1,43 @@
+{
+  "status": "PASS_SOURCE_AND_PACKAGE_TASK_CONTINUES",
+  "files": {
+    "tools/rights_saved_calendar_20261027.py": "258479489285b0e550d80225f9c56f47ff542d42610e244fb77ab052cd1715a8",
+    "tools/rights_saved_history_calendar_20261027.py": "66f2e34184dd31e740e13cba372663f840c916c3e84956c63042bdb741a6c517",
+    "tests/test_rights_saved_calendar_20261027.py": "83f4166dbda8e4585eb288c336d44985672b01d43253aeaf4e9194ffa02382e6",
+    "tests/test_rights_saved_history_calendar_20261027.py": "2b734b769e5d49af7b58a4e63d682a2c66741ed963a30ca33e1a5b0630f42753",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_COVERAGE_334.csv": "ca87df9a7bb02c8ca540f8ce54fb4ad87be9b5ae5bceb39bf15fb4582e36a74c",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_COVERAGE_SUMMARY.json": "c5d77cbc949669bb41b92fea97da67da89863a2087fe86b018d96e762c875c7c",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REPORT.md": "f67457e55ae01aa4f553691ca4fb6f42f112e866ea0524bce482e9c671997e6a",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REVALIDATION.json": "fcee357e50dcefcad03c7ae0c8680497b6c5062bb07f264cab05c705b57a344a",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REVIEW_INTEGRATION.json": "f2a9bb68d076700780037b97a689647c8aef25d52f1b7b1d16cf6c4a01703813",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_SOURCE_INCREMENT.json": "6f2c68816a16032091aef7beaeab9ec7a63d8fd48b35b78501f5c7e876450f4f",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_SOURCE_MANIFEST.json": "8a3b001cbbe09d039d9aa0715041cb33c7084b1e29c0b0798b1049678e119f14",
+    "RESULTS/c1-target-research-20261026/SAVED_CALENDAR_UNMATCHED.json": "28d3c5186f152c729ac8787513fbb6e782956c92f4dc0d4206a2affd65eeef83",
+    "RESULTS/c1-target-research-20261026/SAVED_FORECAST_SCORE_MONTH_SENSITIVITY.json": "3fd91b17d04e7044bb8e3d9bf4417f2e4855e60a9eef4ba1c7e22055cf5724dd",
+    "RESULTS/c1-target-research-20261026/SAVED_HISTORY_CALENDAR_INCREMENT.json": "3445d34738e6959b8f589c52a797e1083d3489ab40eaa4c41c50938f1922cf08",
+    "RESULTS/c1-target-research-20261026/SAVED_HISTORY_CALENDAR_MANIFEST.json": "10b20fa1de081b38781abb6ace686dc40c597a01ad68d54439a72ef7376db5f0",
+    "RESULTS/c1-target-research-20261026/EVENT_CASH_PREFLIGHT_C26_INCREMENT.json": "5eeb93827b72183eb047bab86d24a13db7b90bbe45197a153b565503338629b4"
+  },
+  "test_cases_run": 16,
+  "total_test_evidence": 263,
+  "prior_test_evidence_reused": 247,
+  "package_stdout_sha256": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f",
+  "test_logs": {
+    "saved_calendar_final.txt": "43549104f8d09d4e8ea2edefb3b1bce750716adb4d3fae23d472fd8c5a2fcd23",
+    "saved_calendar_green.txt": "0d876ee050a15f59f3d76c001a796e34104d826503c2d5ef6018f4c91342eea1",
+    "saved_calendar_red.txt": "68de924e6a39f48ee5535adc9288a70d526283f5d33498635401b909ec50dc70",
+    "saved_calendar_review_red.txt": "90ca6f716c8b5de12710c005d968dfc193c24d5d4ac536d3aa054af138cc6c13",
+    "saved_history_green.txt": "db89fabcc057a386e0b98f438b13a1a161c4708bd29cacd13584e86b068eaa7e",
+    "saved_history_red.txt": "2cb557513a6d73e5b6576a9538e88d2a910da4d3ca98689bd2bfe6fa095792f8"
+  },
+  "new_accounts": 0,
+  "old_wallets_replayed": 0,
+  "network_requests": 0,
+  "source_cutoff": "2026-10-12",
+  "old_benchmark_delivery_inputs_all_hash_match": true,
+  "original_input_blob_unchanged": true,
+  "new_strategy_complete": false,
+  "goal_met": false,
+  "CI": "NOT_RUN",
+  "completion_sha": null
+}

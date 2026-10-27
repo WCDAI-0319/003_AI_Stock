@@ -1,5 +1,8 @@
 # 研究、結論與歷史索引
 
+C25/C26：原件日期328／334，付款86／現金組件80；策略新實股配對未完成。同Writer續作，[目前來源報告](c1-target-research-20261026/SAVED_CALENDAR_REPORT.md)。57單位／46帳戶／263測試證據，0新帳戶／網路請求／CI／LIVE。
+
+
 C24 [美律日期與配息率修正增量](c1-target-research-20261026/PAYMENT_SOURCE_REPORT.md)：P86、80個現金組件；2025舊網址失效不升級為條款。
 
 C23 [0050新實股對照](c1-target-research-20261026/BENCHMARK_SHARE_REPORT.md)：累計8.622864倍／自身2026+78.178741%，2380日獨立核帳PASS；原1481日前綴保留，策略新配對仍待來源。
