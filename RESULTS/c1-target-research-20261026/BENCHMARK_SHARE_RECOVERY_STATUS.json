@@ -1,0 +1,10 @@
+{
+  "status": "CONSUMED_ONCE_COMPLETED_SAME_ACCOUNT",
+  "certificate_sha256": "17b9779a410a172141cd07f0c5b4118693b9742c5040fb3113a4a09242ca09bd",
+  "receipt_sha256": "a1fde504c8c3ddc3537c5aef16ef6854580d9e2309bd2d115c5d5f341f1b2dc9",
+  "preserved_prefix_rows": 1481,
+  "resumed_rows": 899,
+  "prefix_engine_calls": 0,
+  "original_source_preserved": true,
+  "original_started_sha256": "70f08def779672e922bd5e5a4ee3888b24ca525a675323502d49bf605813e2a0"
+}

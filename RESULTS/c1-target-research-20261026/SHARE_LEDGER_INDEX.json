@@ -1,0 +1,17 @@
+{
+  "original_ledger_index": "LEDGER_INDEX.json",
+  "original_accounts_reused": 45,
+  "additional_real_share_accounts": [
+    {
+      "id": "56e8cdfc2ce23cd7b720fd38",
+      "folder": "share_ledgers/56e8cdfc2ce23cd7b720fd38",
+      "receipt_sha256": "a1fde504c8c3ddc3537c5aef16ef6854580d9e2309bd2d115c5d5f341f1b2dc9",
+      "complete_sha256": "bd51d27bf0abe37ede1b3420dc2d1b256d2f8aa54c8705ac9aec32558710eb3c",
+      "asset": "0050",
+      "kind": "NEW_CONTINUOUS_GROSS_REAL_SHARE_BENCHMARK",
+      "accounting": "PASS_INDEPENDENT_DECIMAL_SAVED_LEDGER"
+    }
+  ],
+  "total_distinct_accounts": 46,
+  "old_identity_replays": 0
+}

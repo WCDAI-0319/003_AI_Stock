@@ -1,0 +1,534 @@
+[
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2017-02-08",
+    "date": "2017-02-08",
+    "capture_date": "2017-02-07",
+    "rate": "1.7",
+    "pay_date": "2017-03-14",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2017-02-08",
+      "code": "0050",
+      "ex_at": [
+        "2017-02-08",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2017-03-14",
+        "CLOSE"
+      ],
+      "per_share": "1.7",
+      "evidence": [
+        "[\"cash_payment_date\",\"2017-03-14\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 20\"]",
+        "[\"cash_per_old_share\",\"1.7\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 20\"]",
+        "[\"real_ex_date\",\"2017-02-08\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 20\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2017-07-31",
+    "date": "2017-07-31",
+    "capture_date": "2017-07-28",
+    "rate": "0.7",
+    "pay_date": "2017-08-31",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2017-07-31",
+      "code": "0050",
+      "ex_at": [
+        "2017-07-31",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2017-08-31",
+        "CLOSE"
+      ],
+      "per_share": "0.7",
+      "evidence": [
+        "[\"cash_payment_date\",\"2017-08-31\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 19\"]",
+        "[\"cash_per_old_share\",\"0.7\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 19\"]",
+        "[\"real_ex_date\",\"2017-07-31\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 19\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2018-01-29",
+    "date": "2018-01-29",
+    "capture_date": "2018-01-26",
+    "rate": "2.2",
+    "pay_date": "2018-03-13",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2018-01-29",
+      "code": "0050",
+      "ex_at": [
+        "2018-01-29",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2018-03-13",
+        "CLOSE"
+      ],
+      "per_share": "2.2",
+      "evidence": [
+        "[\"cash_payment_date\",\"2018-03-13\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 18\"]",
+        "[\"cash_per_old_share\",\"2.2\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 18\"]",
+        "[\"real_ex_date\",\"2018-01-29\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 18\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2018-07-23",
+    "date": "2018-07-23",
+    "capture_date": "2018-07-20",
+    "rate": "0.7",
+    "pay_date": "2018-08-27",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2018-07-23",
+      "code": "0050",
+      "ex_at": [
+        "2018-07-23",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2018-08-27",
+        "CLOSE"
+      ],
+      "per_share": "0.7",
+      "evidence": [
+        "[\"cash_payment_date\",\"2018-08-27\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 17\"]",
+        "[\"cash_per_old_share\",\"0.7\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 17\"]",
+        "[\"real_ex_date\",\"2018-07-23\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 17\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2019-01-22",
+    "date": "2019-01-22",
+    "capture_date": "2019-01-21",
+    "rate": "2.3",
+    "pay_date": "2019-03-08",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2019-01-22",
+      "code": "0050",
+      "ex_at": [
+        "2019-01-22",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2019-03-08",
+        "CLOSE"
+      ],
+      "per_share": "2.3",
+      "evidence": [
+        "[\"cash_payment_date\",\"2019-03-08\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 16\"]",
+        "[\"cash_per_old_share\",\"2.3\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 16\"]",
+        "[\"real_ex_date\",\"2019-01-22\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 16\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2019-07-19",
+    "date": "2019-07-19",
+    "capture_date": "2019-07-18",
+    "rate": "0.7",
+    "pay_date": "2019-08-22",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2019-07-19",
+      "code": "0050",
+      "ex_at": [
+        "2019-07-19",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2019-08-22",
+        "CLOSE"
+      ],
+      "per_share": "0.7",
+      "evidence": [
+        "[\"cash_payment_date\",\"2019-08-22\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 15\"]",
+        "[\"cash_per_old_share\",\"0.7\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 15\"]",
+        "[\"real_ex_date\",\"2019-07-19\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 15\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2020-01-31",
+    "date": "2020-01-31",
+    "capture_date": "2020-01-30",
+    "rate": "2.9",
+    "pay_date": "2020-03-06",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2020-01-31",
+      "code": "0050",
+      "ex_at": [
+        "2020-01-31",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2020-03-06",
+        "CLOSE"
+      ],
+      "per_share": "2.9",
+      "evidence": [
+        "[\"cash_payment_date\",\"2020-03-06\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 14\"]",
+        "[\"cash_per_old_share\",\"2.9\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 14\"]",
+        "[\"real_ex_date\",\"2020-01-31\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 14\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2020-07-21",
+    "date": "2020-07-21",
+    "capture_date": "2020-07-20",
+    "rate": "0.7",
+    "pay_date": "2020-08-24",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2020-07-21",
+      "code": "0050",
+      "ex_at": [
+        "2020-07-21",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2020-08-24",
+        "CLOSE"
+      ],
+      "per_share": "0.7",
+      "evidence": [
+        "[\"cash_payment_date\",\"2020-08-24\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 13\"]",
+        "[\"cash_per_old_share\",\"0.7\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 13\"]",
+        "[\"real_ex_date\",\"2020-07-21\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 13\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2021-01-22",
+    "date": "2021-01-22",
+    "capture_date": "2021-01-21",
+    "rate": "3.05",
+    "pay_date": "2021-03-09",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2021-01-22",
+      "code": "0050",
+      "ex_at": [
+        "2021-01-22",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2021-03-09",
+        "CLOSE"
+      ],
+      "per_share": "3.05",
+      "evidence": [
+        "[\"cash_payment_date\",\"2021-03-09\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 12\"]",
+        "[\"cash_per_old_share\",\"3.05\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 12\"]",
+        "[\"real_ex_date\",\"2021-01-22\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 12\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2021-07-21",
+    "date": "2021-07-21",
+    "capture_date": "2021-07-20",
+    "rate": "0.35",
+    "pay_date": "2021-08-24",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2021-07-21",
+      "code": "0050",
+      "ex_at": [
+        "2021-07-21",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2021-08-24",
+        "CLOSE"
+      ],
+      "per_share": "0.35",
+      "evidence": [
+        "[\"cash_payment_date\",\"2021-08-24\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 11\"]",
+        "[\"cash_per_old_share\",\"0.35\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 11\"]",
+        "[\"real_ex_date\",\"2021-07-21\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 11\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2022-01-21",
+    "date": "2022-01-21",
+    "capture_date": "2022-01-20",
+    "rate": "3.2",
+    "pay_date": "2022-03-04",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2022-01-21",
+      "code": "0050",
+      "ex_at": [
+        "2022-01-21",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2022-03-04",
+        "CLOSE"
+      ],
+      "per_share": "3.2",
+      "evidence": [
+        "[\"cash_payment_date\",\"2022-03-04\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 10\"]",
+        "[\"cash_per_old_share\",\"3.2\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 10\"]",
+        "[\"real_ex_date\",\"2022-01-21\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 10\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2022-07-18",
+    "date": "2022-07-18",
+    "capture_date": "2022-07-15",
+    "rate": "1.8",
+    "pay_date": "2022-08-19",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2022-07-18",
+      "code": "0050",
+      "ex_at": [
+        "2022-07-18",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2022-08-19",
+        "CLOSE"
+      ],
+      "per_share": "1.8",
+      "evidence": [
+        "[\"cash_payment_date\",\"2022-08-19\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 9\"]",
+        "[\"cash_per_old_share\",\"1.8\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 9\"]",
+        "[\"real_ex_date\",\"2022-07-18\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 9\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2023-01-30",
+    "date": "2023-01-30",
+    "capture_date": "2023-01-17",
+    "rate": "2.6",
+    "pay_date": "2023-03-07",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2023-01-30",
+      "code": "0050",
+      "ex_at": [
+        "2023-01-30",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2023-03-07",
+        "CLOSE"
+      ],
+      "per_share": "2.6",
+      "evidence": [
+        "[\"cash_payment_date\",\"2023-03-07\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]",
+        "[\"cash_per_old_share\",\"2.6\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]",
+        "[\"real_ex_date\",\"2023-01-30\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2023-07-18",
+    "date": "2023-07-18",
+    "capture_date": "2023-07-17",
+    "rate": "1.9",
+    "pay_date": "2023-08-11",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2023-07-18",
+      "code": "0050",
+      "ex_at": [
+        "2023-07-18",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2023-08-11",
+        "CLOSE"
+      ],
+      "per_share": "1.9",
+      "evidence": [
+        "[\"cash_payment_date\",\"2023-08-11\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 7\"]",
+        "[\"cash_per_old_share\",\"1.9\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 7\"]",
+        "[\"real_ex_date\",\"2023-07-18\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 7\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2024-01-17",
+    "date": "2024-01-17",
+    "capture_date": "2024-01-16",
+    "rate": "3",
+    "pay_date": "2024-02-21",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2024-01-17",
+      "code": "0050",
+      "ex_at": [
+        "2024-01-17",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2024-02-21",
+        "CLOSE"
+      ],
+      "per_share": "3",
+      "evidence": [
+        "[\"cash_payment_date\",\"2024-02-21\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 6\"]",
+        "[\"cash_per_old_share\",\"3\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 6\"]",
+        "[\"real_ex_date\",\"2024-01-17\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 6\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2024-07-16",
+    "date": "2024-07-16",
+    "capture_date": "2024-07-15",
+    "rate": "1",
+    "pay_date": "2024-08-09",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2024-07-16",
+      "code": "0050",
+      "ex_at": [
+        "2024-07-16",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2024-08-09",
+        "CLOSE"
+      ],
+      "per_share": "1",
+      "evidence": [
+        "[\"cash_payment_date\",\"2024-08-09\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 5\"]",
+        "[\"cash_per_old_share\",\"1\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 5\"]",
+        "[\"real_ex_date\",\"2024-07-16\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 5\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2025-01-17",
+    "date": "2025-01-17",
+    "capture_date": "2025-01-16",
+    "rate": "2.7",
+    "pay_date": "2025-02-20",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2025-01-17",
+      "code": "0050",
+      "ex_at": [
+        "2025-01-17",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2025-02-20",
+        "CLOSE"
+      ],
+      "per_share": "2.7",
+      "evidence": [
+        "[\"cash_payment_date\",\"2025-02-20\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 4\"]",
+        "[\"cash_per_old_share\",\"2.7\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 4\"]",
+        "[\"real_ex_date\",\"2025-01-17\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 4\"]"
+      ]
+    }
+  },
+  {
+    "kind": "split",
+    "event_id": "SOURCE_EVENT:0050:2025-06-18",
+    "date": "2025-06-18",
+    "ratio": "4",
+    "evidence": [
+      "[\"real_ex_date\",\"2025-06-18\",\"0050-split\",\"https://wwwc.twse.com.tw/zh/ETFortune/announcement?company=A00005&date=20250617&fund=0050&seq=1&type=all\",\"2e611c010c5cbfa68e3663cc1a1f44bb299cdc3d40bef6f540d45a5d37a7664c\",\"split announcement items 3/4; exact text assertions\"]",
+      "[\"share_delivery_date\",\"2025-06-18\",\"0050-split\",\"https://wwwc.twse.com.tw/zh/ETFortune/announcement?company=A00005&date=20250617&fund=0050&seq=1&type=all\",\"2e611c010c5cbfa68e3663cc1a1f44bb299cdc3d40bef6f540d45a5d37a7664c\",\"split announcement items 3/4; exact text assertions\"]",
+      "[\"share_tradable_date\",\"2025-06-18\",\"0050-split\",\"https://wwwc.twse.com.tw/zh/ETFortune/announcement?company=A00005&date=20250617&fund=0050&seq=1&type=all\",\"2e611c010c5cbfa68e3663cc1a1f44bb299cdc3d40bef6f540d45a5d37a7664c\",\"split announcement items 3/4; exact text assertions\"]",
+      "[\"split_new_units_per_old_unit\",\"4\",\"0050-split\",\"https://wwwc.twse.com.tw/zh/ETFortune/announcement?company=A00005&date=20250617&fund=0050&seq=1&type=all\",\"2e611c010c5cbfa68e3663cc1a1f44bb299cdc3d40bef6f540d45a5d37a7664c\",\"split announcement items 3/4; exact text assertions\"]"
+    ]
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2025-07-21",
+    "date": "2025-07-21",
+    "capture_date": "2025-07-18",
+    "rate": "0.36",
+    "pay_date": "2025-08-08",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2025-07-21",
+      "code": "0050",
+      "ex_at": [
+        "2025-07-21",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2025-08-08",
+        "CLOSE"
+      ],
+      "per_share": "0.36",
+      "evidence": [
+        "[\"cash_payment_date\",\"2025-08-08\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 3\"]",
+        "[\"cash_per_old_share\",\"0.36\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 3\"]",
+        "[\"real_ex_date\",\"2025-07-21\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 3\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2026-01-22",
+    "date": "2026-01-22",
+    "capture_date": "2026-01-21",
+    "rate": "1",
+    "pay_date": "2026-02-11",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2026-01-22",
+      "code": "0050",
+      "ex_at": [
+        "2026-01-22",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2026-02-11",
+        "CLOSE"
+      ],
+      "per_share": "1",
+      "evidence": [
+        "[\"cash_payment_date\",\"2026-02-11\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 2\"]",
+        "[\"cash_per_old_share\",\"1\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 2\"]",
+        "[\"real_ex_date\",\"2026-01-22\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 2\"]"
+      ]
+    }
+  },
+  {
+    "kind": "cash",
+    "event_id": "SOURCE_EVENT:0050:2026-07-21",
+    "date": "2026-07-21",
+    "capture_date": "2026-07-20",
+    "rate": "0.6",
+    "pay_date": "2026-08-10",
+    "terms": {
+      "event_id": "SOURCE_EVENT:0050:2026-07-21",
+      "code": "0050",
+      "ex_at": [
+        "2026-07-21",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2026-08-10",
+        "CLOSE"
+      ],
+      "per_share": "0.6",
+      "evidence": [
+        "[\"cash_payment_date\",\"2026-08-10\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 1\"]",
+        "[\"cash_per_old_share\",\"0.6\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 1\"]",
+        "[\"real_ex_date\",\"2026-07-21\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 1\"]"
+      ]
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "status": "SOURCE_PREPARED_TASK_CONTINUES",
+  "source_parent": "efcc8a02f0a9089c23d8d3fe7f2a390550759d66",
+  "files": {
+    "CODE/real_share_benchmark_20261027.py": "0267d21128558f0a77b4e513555acbe8bcd8737ad1de93b4365caff77459809f",
+    "tests/test_real_share_benchmark_20261027.py": "6016d32db598dc584e3d175ca6f2fd7a34dd5a8780a0de866d6417f565bb1b42",
+    "RESULTS/c1-target-research-20261026/BENCHMARK_SHARE_REPORT.md": "b4ead29fcd3302ce24995f146679259f818e2056ccbeb5ab2a64cd4145da0fab",
+    "RESULTS/c1-target-research-20261026/BENCHMARK_SHARE_EXECUTION_SUMMARY.json": "add6baee0c688f0ae6990ab8b85bc331b7b2976ac1c874282c5f48d4bf922177",
+    "RESULTS/c1-target-research-20261026/BENCHMARK_SHARE_ADMISSION.json": "5265f3b17201ff89f411774422a4b155df22e3fa21b1dcae86d4d75b83bcf433",
+    "RESULTS/c1-target-research-20261026/BATCH_053.json": "79eec0499ff708db62848617cbc31466537819c2d660305de3a4b4c094045476",
+    "RESULTS/c1-target-research-20261026/BATCH_053_RESULT.json": "dc8aa83463bc2b88732681c013ef76d90a8b4fbc7d3678293b5f644fa068c053",
+    "RESULTS/c1-target-research-20261026/BENCHMARK_SHARE_RECOVERY.json": "17b9779a410a172141cd07f0c5b4118693b9742c5040fb3113a4a09242ca09bd",
+    "RESULTS/c1-target-research-20261026/BENCHMARK_SHARE_RECOVERY_STATUS.json": "c4ce616b5d59d65de4baeb86f36cd0ab697000d8087f9792527efb03d01958e0",
+    "RESULTS/c1-target-research-20261026/BENCHMARK_PREFIX_ACCOUNTING.json": "f29f5338ac23433fff5879f4b8e6a3256b4e9052ad89738bc69ab3160a42e42c",
+    "RESULTS/c1-target-research-20261026/SHARE_LEDGER_INDEX.json": "ce41bd160572795b34a8e71f9b4f31f8e1e4b96a2d5aeae2a468ce2e4b11f954",
+    "RESULTS/c1-target-research-20261026/PAYMENT_SOURCE_REPORT.md": "2c96dd36d794c6e93d75d93110cffd6913c105e1ec9c443a2d61fd22b5a78ac1",
+    "RESULTS/c1-target-research-20261026/PAYMENT_SOURCE_INCREMENT.json": "38cea7c87a122a8786b96885c8f199890f6a8fdf16d2350aa8ed04ebb18e1bb5",
+    "RESULTS/c1-target-research-20261026/PAYMENT_SOURCE_MANIFEST.json": "ba71d8baf32400fbea8b95e7b895565dcf522e1766aeaa06a749ee930ab17e19",
+    "RESULTS/c1-target-research-20261026/EVENT_CASH_PREFLIGHT_C24_INCREMENT.json": "ca635e14bf3b5fdccf584db8ead5363caa6ea518be8afc1d0234db5b15a166a2",
+    "RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_023.json": "c1bbbf8c8cb50a125703eaeb6025bf7a912bc61107d1d6c2272025c166128500",
+    "RESULTS/c1-target-research-20261026/LOCAL_CHECKPOINT_024.json": "78ceff2dbcd66fa13f01ad537db0478473e7e27f0fd5b86d2e83776b9545c05c",
+    "RESULTS/c1-target-research-20261026/BENCHMARK_PAYMENT_VERIFICATION.json": "1c712145aca0bfd4a736656ae50c2e36f77a45252acf3b5c72288506827dfcf1"
+  },
+  "new_benchmark_complete": true,
+  "new_strategy_complete": false,
+  "new_strategy_pair_result": null,
+  "Slack_delivery": "PENDING_ACTUAL_NEW_POST",
+  "CI": "NOT_RUN",
+  "goal_met": false,
+  "completion_sha": null
+}

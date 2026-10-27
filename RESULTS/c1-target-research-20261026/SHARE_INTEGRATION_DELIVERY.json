@@ -1,5 +1,5 @@
 {
-  "status": "SOURCE_PREPARED_TASK_CONTINUES",
+  "status": "DELIVERED_SOURCE_AND_VISIBLE_SLACK_PROGRESS_TASK_CONTINUES",
   "files": {
     "CODE/real_share_bridge_20261027.py": "e1abe5a8feff37d239e0991ed0a9ba019c65d38f56010c4c3857b1afe59d7cc7",
     "CODE/real_share_event_adapter_20261027.py": "dfde9f20ae95ca4da0a5233e1b543d139e67054c76491e3ab4ef6e2caeb9bf4a",
@@ -21,8 +21,11 @@
   "source_parent": "403fc72466aa170e8a9bea764e1ebabe529d3a5d",
   "new_accounts": 0,
   "old_identity_replays": 0,
-  "Slack_delivery": "PENDING_ACTUAL_POST_NOT_INFERRED_FROM_GIT",
+  "Slack_delivery": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
   "CI": "NOT_RUN",
   "LIVE": false,
-  "full_pair_admitted": false
+  "full_pair_admitted": false,
+  "source_commit": "efcc8a02f0a9089c23d8d3fe7f2a390550759d66",
+  "remote_match": true,
+  "Slack_receipt": "SHARE_INTEGRATION_SLACK_DELIVERY.json"
 }

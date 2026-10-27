@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "rows": 334,
+    "status_counts": {
+      "COMPILED_CASH_COMPONENT_ONLY": 80,
+      "CASH_COMPONENT_NOT_COMPILED": 238,
+      "EXPLICIT_ZERO_CASH_COMPONENT_NOT_REQUIRED": 16
+    },
+    "gap_reasons": {
+      "known unambiguous cash_payment_date required": 35,
+      "known unambiguous real_ex_date required": 197,
+      "known unambiguous cash_per_old_share required": 6
+    },
+    "parent_preflight": "EVENT_CASH_PREFLIGHT.json",
+    "parent_preflight_sha256": "952758f6c84fe5856f880437518ed88c029c9159b2474059cd5d20f95d5aedcd",
+    "row_changes": 2,
+    "eligibility_calendar_role": "PRICED_SESSIONS_NOT_SETTLEMENT_ONLY_DAYS",
+    "eligibility_sessions_sha256": "b2559ab8a7527894ea0e0882cf4e66ad30898594719be357b155314b212a9590",
+    "source_cash_payment_dates_known": 86,
+    "compiled_components_not_full_event_or_pair_admission": true,
+    "original_C22_preflight_retained": true,
+    "new_accounts": 0
+  },
+  "row_changes": [
+    {
+      "before": {
+        "code": "0050",
+        "model_effective_date": "2023-01-30",
+        "status": "COMPILED_CASH_COMPONENT_ONLY",
+        "capture_at": [
+          "2023-01-19",
+          "CLOSE"
+        ],
+        "amount_field": "cash_per_old_share",
+        "terms": {
+          "event_id": "SOURCE_EVENT:0050:2023-01-30",
+          "code": "0050",
+          "ex_at": [
+            "2023-01-30",
+            "PREOPEN"
+          ],
+          "pay_at": [
+            "2023-03-07",
+            "CLOSE"
+          ],
+          "per_share": "2.6",
+          "evidence": [
+            "[\"cash_payment_date\",\"2023-03-07\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]",
+            "[\"cash_per_old_share\",\"2.6\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]",
+            "[\"real_ex_date\",\"2023-01-30\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]"
+          ]
+        },
+        "full_event_admitted": false
+      },
+      "after": {
+        "code": "0050",
+        "model_effective_date": "2023-01-30",
+        "status": "COMPILED_CASH_COMPONENT_ONLY",
+        "capture_at": [
+          "2023-01-17",
+          "CLOSE"
+        ],
+        "amount_field": "cash_per_old_share",
+        "terms": {
+          "event_id": "SOURCE_EVENT:0050:2023-01-30",
+          "code": "0050",
+          "ex_at": [
+            "2023-01-30",
+            "PREOPEN"
+          ],
+          "pay_at": [
+            "2023-03-07",
+            "CLOSE"
+          ],
+          "per_share": "2.6",
+          "evidence": [
+            "[\"cash_payment_date\",\"2023-03-07\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]",
+            "[\"cash_per_old_share\",\"2.6\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]",
+            "[\"real_ex_date\",\"2023-01-30\",\"0050-twse-history\",\"https://www.twse.com.tw/en/ETFortune-institute/dividendList?stkNo=0050&startDate=2017&endDate=2026\",\"8650633110c32d474c501e8db61af09e5408ab46d22285880089ab6acdc6302c\",\"ETF table row 8\"]"
+          ]
+        },
+        "full_event_admitted": false
+      }
+    },
+    {
+      "before": {
+        "code": "2439",
+        "model_effective_date": "2026-08-27",
+        "status": "CASH_COMPONENT_NOT_COMPILED",
+        "reason": "known unambiguous cash_payment_date required"
+      },
+      "after": {
+        "code": "2439",
+        "model_effective_date": "2026-08-27",
+        "status": "COMPILED_CASH_COMPONENT_ONLY",
+        "capture_at": [
+          "2026-08-26",
+          "CLOSE"
+        ],
+        "amount_field": "cash_total_per_old_share",
+        "terms": {
+          "event_id": "SOURCE_EVENT:2439:2026-08-27",
+          "code": "2439",
+          "ex_at": [
+            "2026-08-27",
+            "PREOPEN"
+          ],
+          "pay_at": [
+            "2026-09-23",
+            "CLOSE"
+          ],
+          "per_share": "4.08423671",
+          "evidence": [
+            "[\"cash_payment_date\",\"2026-09-23\",\"c24-merry-2026-cash-notice\",\"https://www.merry.com.tw/news-detail/288/\",\"f3e2f040f028d3dcf15a52308a056bbe72a33fd21a526c71f7ef53bcc8b8a0d2\",\"Numbered issuer notice fields, original1-12 or revision2-5\"]",
+            "[\"cash_total_per_old_share\",\"4.08423671\",\"c24-merry-2026-cash-rate-revision\",\"https://www.merry.com.tw/news-detail/309/\",\"37acaf9acb93799c024035382dc4e7b89ceb9494890eb45420bec8e8c761736b\",\"Numbered issuer notice fields, original1-12 or revision2-5\"]",
+            "[\"real_ex_date\",\"2026-08-27\",\"2439-dividend\",\"https://www.merry.com.tw/investor-detail/165/\",\"33369229069549773a72ab523e121ed55d279adae47f2ce7f76f38a233aa51c3\",\"row 2, explicit ex-date\"]",
+            "[\"real_ex_date\",\"2026-08-27\",\"c24-merry-2026-cash-notice\",\"https://www.merry.com.tw/news-detail/288/\",\"f3e2f040f028d3dcf15a52308a056bbe72a33fd21a526c71f7ef53bcc8b8a0d2\",\"Numbered issuer notice fields, original1-12 or revision2-5\"]"
+          ]
+        },
+        "full_event_admitted": false
+      }
+    }
+  ],
+  "source_allowlist_additions": [
+    {
+      "url": "https://www.merry.com.tw/news-detail/288/",
+      "source_sha256": "f3e2f040f028d3dcf15a52308a056bbe72a33fd21a526c71f7ef53bcc8b8a0d2"
+    },
+    {
+      "url": "https://www.merry.com.tw/news-detail/309/",
+      "source_sha256": "37acaf9acb93799c024035382dc4e7b89ceb9494890eb45420bec8e8c761736b"
+    }
+  ]
+}

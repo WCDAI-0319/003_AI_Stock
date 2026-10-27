@@ -1,0 +1,11 @@
+{
+  "status": "PASS_INDEPENDENT_DECIMAL_SAVED_LEDGER",
+  "rows": 2380,
+  "events": 21,
+  "cash_created": "652977.92",
+  "cash_paid": "652977.92",
+  "fees": "5750.807475",
+  "final_bank": "4139.262525",
+  "final_shares": "75076",
+  "final_nav": "8622864.062525"
+}

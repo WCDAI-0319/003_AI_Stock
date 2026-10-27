@@ -1,5 +1,9 @@
 # 研究、結論與歷史索引
 
+C24 [美律日期與配息率修正增量](c1-target-research-20261026/PAYMENT_SOURCE_REPORT.md)：P86、80個現金組件；2025舊網址失效不升級為條款。
+
+C23 [0050新實股對照](c1-target-research-20261026/BENCHMARK_SHARE_REPORT.md)：累計8.622864倍／自身2026+78.178741%，2380日獨立核帳PASS；原1481日前綴保留，策略新配對仍待來源。
+
 C22 [現金事件接線](c1-target-research-20261026/EVENT_ADAPTER_REPORT.md)：11項案例PASS，79現金組件／16明示零，整事件／完整新績效未准入。
 
 C21 [公開股務表單增量](c1-target-research-20261026/FORM_SOURCE_REPORT.md)：30日期頁＋4代碼表單，16精確事件／69欄位增量，現金支付日85；10項解析案例PASS。

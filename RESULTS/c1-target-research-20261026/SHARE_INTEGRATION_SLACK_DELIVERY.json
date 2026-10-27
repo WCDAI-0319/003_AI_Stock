@@ -1,0 +1,13 @@
+{
+  "status": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
+  "source_commit": "efcc8a02f0a9089c23d8d3fe7f2a390550759d66",
+  "channel_id": "C0C866E6LJF",
+  "thread_ts": "1793050979.884279",
+  "message_ts": "1793096741.035209",
+  "message_url": "https://wcdai.slack.com/archives/C0C866E6LJF/p1793096741035209?thread_ts=1793050979.884279&cid=C0C866E6LJF",
+  "surface": "Existing Edge Slack WCDAI session; text identifies original Codey C2, not Agent API",
+  "read_or_acceptance": "UNKNOWN",
+  "composer_empty_after_send": true,
+  "screenshot_sha256": "6470d981f59df92e394b6ffe43aba97995886ae7b9e5695b2a8875bda0a7c787",
+  "no_redispatch": true
+}

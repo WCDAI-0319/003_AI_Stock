@@ -1,0 +1,12 @@
+{
+  "batch": 54,
+  "status": "DELIVERED_SOURCE_TASK_CONTINUES",
+  "new_accounts": 0,
+  "new_source_records": 2,
+  "exact_events": 1,
+  "source_field_changes": 9,
+  "new_tests": 0,
+  "cash_payment_dates_known": 86,
+  "compiled_cash_components": 80,
+  "helper_finals": 1
+}

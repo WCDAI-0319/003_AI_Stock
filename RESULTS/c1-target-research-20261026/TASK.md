@@ -17,7 +17,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 53
+research_rounds_used: 55
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -27,13 +27,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: BENCHMARK_SOURCE_ADMISSION_PREFLIGHT_RUNNING
+phase_status: EXISTING_PRIMARY_CA_DATE_AUDIT_RUNNING
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/EVENT_ADAPTER_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/PAYMENT_SOURCE_REPORT.md
 
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
@@ -819,3 +819,33 @@ B052 source/cash reviewer packet prepared for originalhistory_structural_review,
 B052 finalized11adapterPASS afterP2review RED/GREEN pluslegacyprovenanceboundary regression. Current334offlinepreflight79cashcomponentscompiled/16explicitzero/239notcompiled (197noE/36noP/6cashunknownconflict). Original2461receiptACCESSflag retained; savedHTTP200bodySHA/publictable re-read only, no sourcequery/securityinteraction; explicitcurrentallowlist proof added for8rows. 53units31accountbatches22zeroaudits/45wallets/234test evidence=195prior+18+10+11.43actualhelperfinals38CALL_BOUND5historicalunbound/onlyoriginaltwo/allcomplete. Nonewaccount/performance/CI/LIVE; source/executionbranch staysACTIVE.
 
 B053 predeclare source admission for0050alone: inspect existing20cash+1integer4for1split, unchangedcombinedpanel/sourcecalendar/benchmarksettings only. If necessaryclocks/units/source bindings fullysupport thisasset, prepare1newbenchmark fullhistory+own2026 continuous identity, exactsource/codecase STARTED once before anyaccountcall, independentlysaved-fill/action accounting; no new160strategy untilits encounteredrightsqualify, no oldidentity replay, no newprices/enddate/fullpairclaim. 0050 standalonecalculation isindependent usefulbenchmark progress withinoriginalminimum-pair authority, not winnerselection ornewrisk/capitalpolicy. CurrentlyADMISSION_ONLY/0accountsstarted; materialblocker staysspecific.
+
+C20-C22 sourceefcc8a02pushed/remoteMATCH/cleantree. OriginalSlackprogress1793096741.035209 actuallyvisible, composerempty, screenshot+receipt saved; Rootread/acceptanceUNKNOWN, no Agentmailboxclaim/redispatch.
+
+B053 admission review: existingETFexchange table has exactly20cashrows2017..2026through10/12, all20compile withPdates; original0050source4for1split hasE/delivery/tradability6/18 andintegerfactor4, integerinventory cannotcreatefraction. Originalcombinedpanel2380rows/0050index0, rawclose71.9at2017start/188.65before2025split/47.57resumption/114.8cutoff, volumeexplicitshares; frozencombinedhashcfc8ee5a andeffectivecalendar6bc7db58 preserved. Prepareseparatebenchmarkrunnerusingexactoriginalbenchmarkcfg/defaultfrozenplan_orders plusoriginalpreopenfundscale, wholeactualshares/newcashbook; splitPREOPENsameofficiallistingday andcashpayCLOSE/grossunroundeddeclared. Rootonly; affectedplanner+independentaccounting fixtures firstRED/GREEN, boundedindependentreview beforeSTARTED. One minimalnewbenchmark only, own2017..25thenown2026 continuity, no strategy/oldidentity replay/fullpairadmission. Saveallfills/actions/owncapture/closebank+claims+T2+inventory/rawmark andimmutablecode/input/eventfingerprint; independentDecimal savedledger equation check. Freezeinputs beforeSTARTED, preservepartial/no blindretry, no addedfees/participationcaps/newdata.
+
+B053sourceadmissionPASS0050only/raw2380rows20cash+1integer4split, id56e8cdfc2ce23cd7b720fd38.7syntheticchecksPASS; originalstructuralhelperboundedreviewpacket prepared beforeSTARTED, newaccountcounterstill0. Nativefollowupactualreturncompletionnotyetclaimed.
+
+B054 predeclare zero-account freeprimarydiscovery3035/2439/2748knownEbutmissingP, exactexisting334keys only. Originalmethodhelper independentwebdiscovery, rootsolecollector/normalizer/calculator/writer, no repeated2421/6873 oldqueries/deniedhosts/raw. SameacceptedASTRA_MEDIUM/observedUNKNOWN; codehelperB053independent concurrently. No newwriter/GO/capitalpolicy/datapopulation.
+
+B053 revieweractualFINAL2P2 adoptedbeforeSTARTED; addedactualpayload/case/id/cfg/calendar/dates/arraybytes/events fingerprint + deepcopied read-only arrays, completeowned plannerdependencygraph sourcebinding andpre/postchecks.9syntheticPASS, reviewRED preserved. B054actualsourcehelperFINAL finds2439twooriginalnotices/E/Pdates; rootcollectionpending, otherthreeissuerhistorygaps remainunknown.45actualhelperfinals40CALL_BOUND5historicalunbound/onlyoriginaltwo/allcomplete, no newaccountstarted yet.
+
+B053finalsource/code/payloadadmissionPASS,9checksPASS/2reviewfixesbeforeSTARTED, firstnew0050run callnext. Frozenid56e8cdfc2ce23cd7b720fd38; producer/input/calendar/events/payload bindings saved BATCH053/ADMISSION, oldaccountreplay0. ActualSTARTEDfile/progress readback required before claimingstart.
+
+B053actualSTARTED0050id56e8cdfc2ce23cd7b720fd38 fileexists andNEW0050firstrow2017-01-03 observed; exactly1newaccountattempt/0oldreplays. B054rootnowfetchesonlyhelperpublishedtwoMerryoriginalURLs onceeach; anyredirectLocation reviewedbeforeonecanonicalrequest, no URLgrid/deniedhost/API/login. Newsourcefilesseparate fromall frozenB053inputs.
+
+B053firstattempt interrupted at source2023-01-30 beforeaction, original1481days through2023-01-17 durable; no completion/performanceclaim. DiagnosedONEdifference: settlementcalendarprev1/19 isnotprice/tradingsession, correctowneligibilityclose1/17. All earlierprocessedcashcaptures unchanged. OriginalSTARTED/BATCH/admission/fingerprint/currentstate/daily/rawinputs preserved, originalproducerfilebytecopiedwithmatchingSTARTEDhash beforefix. Authorizedin-scope repair will derivecapturefrompriced-session dates (T2calendarunchanged), allowonlyfuturecapturechange, bindnewpayload/code viaexplicitrecoverycertificate, rebindmetadataONLYwithunchangedbook/decisionstate andunchangedplan-code signature, capture atcurrentpreserved1/17close, resumeindex1481 with0prefixenginecalls. No identityreset/newaccount/retryfromzero/oldwallet replay. AffectedregressionfirstRED/GREEN beforecontrolledresume. C22preflight retained ashistoricalsettlementcalendarcall; newcorrectedschedulecertificate separate, no silentoverwrite.
+
+B053repair12testsPASS; actualsavedprefixdryrestorePASS, same1481rows/book+decisionstate/lastdate+t exact, correctedfuturecaptureonly1/19->1/17 for2023-01-30, oldrates/ex/pay/raw/calendar/cfg preserved. OriginalBATCH053/STARTED/sourcecopy retained; currentrecoverycertificate prepared andnotyetconsumed. Newcurrentbundle/producers/payload bound, repeat recoverycertificate rejectedbyexclusive marker; boundedrecoveryreview beforeone resume, no newaccountidentity.
+
+B053recoveryreviewactualFINAL1P2 adoptedbeforeanyresume: exclusive recoverymarker nowfixedoriginalSTARTED+prefix+state identity, advisorycertificatefields cannotcreateanothermarker. ActualregressionRED then13casesPASS. Originalprefix1481days/source/state/STARTED/BATCH hashes rechecked, effectivecertificate regeneratedbeforeconsumption; ONLY1same-accounttailresume callnext, no oldprefixenginecalls/no newaccount.
+
+B053sameaccountcontrolledresumeCOMPLETE: original1481rows bytepreserved,899laterrows simulatedonce,total2380/2194history+186own2026. IndependentDecimalreductionPASS21events, grosscashcreated=paid652977.92, fees5750.807475, finalbank4139.262525/shares75076/NAV8622864.062525. Full8.622864062525x, own2026+78.17874116880328pct; thisisbenchmarkonly/fullstrategy pairnotadmitted/originalgoalfalse. Exactly1newaccount/0oldidentityreplays/0prefixenginecalls; original45PASSreused=>46wallets with1newbookPASS. C24Merry2025originalURL301literalcanonical404preserved/no variants or denialbypass;2026body200saved has2replacementchars outsideverifiedneededfieldregion. Nextonepublished/news/ publicarchive GET fromactual2026nav tolocate2025newsiteoriginalpath, no guessedIDs/privateAPI/login.
+
+B054MerrypublicarchiveSSRhascurrent2026listbutno savedselect/yearlinks. One normal renderedarchive inspection frompublished/news/ URL nowallowed to discovervisiblehistoricalcontrols; differentrenderedsource-purpose afterSSR parse, no privateAPI/guessedIDs/login or directoldURLretry. If no publichistorycontrol, preserve2025helperwitnessonly/not acceptedrawterms;2026savednotice remainsusable.
+
+B054renderedMerryarchive actuallyshows2026only/no visibleyear/historycontrol;2025oldURL301->literalcanonical404 staysunavailable andhelperindexedtextnotpromotedtosavedprimarybody. Actualcurrentarchivepublishedlink/news-detail/309/ title2026-08-10調整114年度現金股利配息率 identified, rootfetch once to preserve knownrevisionchain beforeacceptinginitial4amount; no guessedURL/other2026financialsignals/newprices.
+
+C23/C24final: new0050sameaccount COMPLETE/independent2380day21eventPASS,13testsPASS/247cumulative.46wallets45oldreused+1new/55units32accountbatches23zeroaudits. SourceMerry2026original+explicit8/10revision2records1event9fields, P86/totalrate4.08423671/currentcashcomponents80/16explicitzero. 2025oldnotice301->404indexedwitnessnotadmitted, rawgenericcashconflicts13retained. OnlyoneoldC22calendarcapturechanged usingprice sessions; originalC22fileandallsciencebeforeC23 retained.46actualhelperfinals41CALL_BOUND5historicalunbound/originaltwo/allcomplete. No CI/LIVE/newprices/oldaccountreplay/newGO.
+
+B055predeclare zero-account saved-primaryevent-date audit. Read existing frozen source manifest/path and saved TWSE2026corporate-action calculation table only, within003orreadonlyoriginalroots. Check literalprimarydate/code/table-role match to existing334seed; doNOTderivecash/share/payment fromreferencefactor ormodeldate. No deniedhostquery/newmarketprices/financialsignals/newpopulation, no rewriteoriginaldata/cohorts/prefix/accounts. If sourcecontains explicitactualexdate, appendonlythedate-evidence increment; otherwise recordboundedgap and continueotherlegalwork. Root solecollector/calculator/writer.

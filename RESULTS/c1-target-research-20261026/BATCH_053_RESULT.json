@@ -1,0 +1,13 @@
+{
+  "batch": 53,
+  "status": "COMPLETE_ONE_NEW_BENCHMARK_TASK_CONTINUES",
+  "id": "56e8cdfc2ce23cd7b720fd38",
+  "new_account_attempts": 1,
+  "new_accounts_complete": 1,
+  "full_strategy_pair_admitted": false,
+  "new_tests_PASS": 13,
+  "initial_declaration_sha256": "79eec0499ff708db62848617cbc31466537819c2d660305de3a4b4c094045476",
+  "recovery_certificate_sha256": "17b9779a410a172141cd07f0c5b4118693b9742c5040fb3113a4a09242ca09bd",
+  "receipt_sha256": "a1fde504c8c3ddc3537c5aef16ef6854580d9e2309bd2d115c5d5f341f1b2dc9",
+  "old_accounts_replayed": 0
+}

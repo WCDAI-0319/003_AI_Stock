@@ -1,6 +1,6 @@
 # C1 完整專案 Roadmap
 
-**目前原TASK c1-target-research-20261026／C22持續C1-LIVE.1/.4研究。** B全額複利保持；已核123筆明確除權息日、85筆現金支付日、13筆股票發放日。自有NAV／可賣庫存／確認買力接線18項、公開表單解析10項及現金事件adapter11項PASS，79個現金組件可接入但不是完整事件准入。原45帳戶不變；先核來源足夠的0050新對照，固定160策略實際遇到的配股／認購等缺口另補。原C2同回合繼續，不在checkpoint等一般GO，沒有新實股績效／CI／LIVE。[目前報告](../RESULTS/c1-target-research-20261026/EVENT_ADAPTER_REPORT.md)。
+**目前原TASK c1-target-research-20261026／C23-C24持續C1-LIVE.1/.4研究。** B全額複利保持；0050新實股對照已完成8.622864倍／自身2026續段+78.178741%，策略的新實股結果仍待來源，未宣稱配對達標。現金支付日86、80個現金組件可接線；原45帳戶復用加1新對照，55單位／247份測試證據。原Writer續核既存一手公司行動日期，不在checkpoint等一般GO，未啟CI／LIVE。[目前來源](../RESULTS/c1-target-research-20261026/PAYMENT_SOURCE_REPORT.md)／[新對照](../RESULTS/c1-target-research-20261026/BENCHMARK_SHARE_REPORT.md)。
 
 C17共同帳務：另版基礎模組25小案例PASS，2份原件補證；必要事件條款與完整adapter尚缺，不開算160/0050新對照。[報告](../RESULTS/c1-target-research-20261026/SHARE_ACCOUNTING_REPORT.md)。
 

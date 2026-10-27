@@ -1,0 +1,22 @@
+{
+  "checkpoint": 23,
+  "status": "DELIVERED_TASK_CONTINUES",
+  "writer_status": "ACTIVE",
+  "writer_stopped": false,
+  "research_units_total": 54,
+  "account_batches": 32,
+  "zero_account_audits": 22,
+  "wallets_total": 46,
+  "original_wallets_reused": 45,
+  "new_accounts_complete": 1,
+  "old_accounts_replayed": 0,
+  "new_tests_PASS": 13,
+  "total_test_evidence": 247,
+  "goal_met": false,
+  "completion_sha": null,
+  "full_strategy_pair_admitted": false,
+  "CI": "NOT_RUN",
+  "LIVE": false,
+  "background_running": false,
+  "report": "BENCHMARK_SHARE_REPORT.md"
+}

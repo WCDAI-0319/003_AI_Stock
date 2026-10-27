@@ -1,0 +1,205 @@
+{
+  "parent": "FORM_SOURCE_INCREMENT.json plus C19/C18/originalseed",
+  "parent_overlay_sha256": "16a192ef3ab16640617217d07aba6d653d76e56562bd94c5a31f9cb2f0b19502",
+  "records": [
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "fields": {
+        "real_ex_date": "2026-08-27",
+        "cash_payment_date": "2026-09-23",
+        "record_date": "2026-09-03",
+        "last_transfer_date": "2026-08-29",
+        "book_closure_start": "2026-08-30",
+        "book_closure_end": "2026-09-03",
+        "cash_announced_initial_per_old_share": "4",
+        "cash_notice_date": "2026-07-30"
+      },
+      "source_id": "c24-merry-2026-cash-notice",
+      "source_url": "https://www.merry.com.tw/news-detail/288/",
+      "source_sha256": "f3e2f040f028d3dcf15a52308a056bbe72a33fd21a526c71f7ef53bcc8b8a0d2",
+      "source_form": "ROOT_ANNOTATION_VERIFIED_SAVED_HTTP_BODY",
+      "locator": "Numbered issuer notice fields, original1-12 or revision2-5",
+      "date_basis": "EXPLICIT_ISSUER_EX_PAY_AND_DATE_ROLE_LABELS",
+      "parent_source_sha256": null,
+      "issuer_binding": "Original fixed2439seed/company-name 美律實業股份有限公司 and its issuer domain",
+      "first_vintage": "UNKNOWN",
+      "revision_chain_complete": false
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "fields": {
+        "cash_total_per_old_share": "4.08423671",
+        "cash_rate_revision_date": "2026-08-10"
+      },
+      "source_id": "c24-merry-2026-cash-rate-revision",
+      "source_url": "https://www.merry.com.tw/news-detail/309/",
+      "source_sha256": "37acaf9acb93799c024035382dc4e7b89ceb9494890eb45420bec8e8c761736b",
+      "source_form": "ROOT_ANNOTATION_VERIFIED_SAVED_HTTP_BODY",
+      "locator": "Numbered issuer notice fields, original1-12 or revision2-5",
+      "date_basis": "EXPLICIT_REFERENCE_TO_2026_07_30_BOARD_NOTICE_SAME_ORIGINAL4_AND_TOTAL1015358456",
+      "parent_source_sha256": "f3e2f040f028d3dcf15a52308a056bbe72a33fd21a526c71f7ef53bcc8b8a0d2",
+      "issuer_binding": "Original fixed2439seed/company-name 美律實業股份有限公司 and its issuer domain",
+      "first_vintage": "UNKNOWN",
+      "revision_chain_complete": false
+    }
+  ],
+  "changed_fields": [
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "cash_payment_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-09-23",
+        "status": "KNOWN",
+        "values": [
+          "2026-09-23"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "record_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-09-03",
+        "status": "KNOWN",
+        "values": [
+          "2026-09-03"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "cash_total_per_old_share",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "4.08423671",
+        "status": "KNOWN",
+        "values": [
+          "4.08423671"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "last_transfer_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-29",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-29"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "book_closure_start",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-30",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-30"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "book_closure_end",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-09-03",
+        "status": "KNOWN",
+        "values": [
+          "2026-09-03"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "cash_announced_initial_per_old_share",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "4",
+        "status": "KNOWN",
+        "values": [
+          "4"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "cash_notice_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-30",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-30"
+        ]
+      }
+    },
+    {
+      "code": "2439",
+      "model_effective_date": "2026-08-27",
+      "field": "cash_rate_revision_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-08-10",
+        "status": "KNOWN",
+        "values": [
+          "2026-08-10"
+        ]
+      }
+    }
+  ],
+  "initial_rate_not_selected_as_final": true,
+  "raw_generic_cash_conflicts_unchanged": 13
+}
