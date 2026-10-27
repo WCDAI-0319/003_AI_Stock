@@ -1,0 +1,1175 @@
+[
+  {
+    "code": "8261",
+    "model_effective_date": "2024-07-17",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-07-17",
+      "status": "KNOWN",
+      "values": [
+        "2024-07-17"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2024-07-17",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-06",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-06"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2024-07-17",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-07-23",
+      "status": "KNOWN",
+      "values": [
+        "2024-07-23"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2024-07-17",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-07-18",
+      "status": "KNOWN",
+      "values": [
+        "2024-07-18"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2024-07-17",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2.48833407",
+      "status": "KNOWN",
+      "values": [
+        "2.48833407"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2024-07-23",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-07-23",
+      "status": "KNOWN",
+      "values": [
+        "2024-07-23"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2024-07-23",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-16",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-16"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2024-07-23",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-07-29",
+      "status": "KNOWN",
+      "values": [
+        "2024-07-29"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2024-07-23",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-07-24",
+      "status": "KNOWN",
+      "values": [
+        "2024-07-24"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2024-07-23",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "0.99873133",
+      "status": "KNOWN",
+      "values": [
+        "0.99873133"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2024-08-02",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-02",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-02"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2024-08-02",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-30",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-30"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2024-08-02",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-10",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-10"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2024-08-02",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-05",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-05"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2024-08-02",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "1.2",
+      "status": "KNOWN",
+      "values": [
+        "1.2"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2024-08-22",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-22",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-22"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2024-08-22",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-09-13",
+      "status": "KNOWN",
+      "values": [
+        "2024-09-13"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2024-08-22",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-30",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-30"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2024-08-22",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2024-08-25",
+      "status": "KNOWN",
+      "values": [
+        "2024-08-25"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2024-08-22",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "1.053",
+      "status": "KNOWN",
+      "values": [
+        "1.053"
+      ]
+    }
+  },
+  {
+    "code": "6873",
+    "model_effective_date": "2025-04-01",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-04-04",
+      "status": "KNOWN",
+      "values": [
+        "2025-04-04"
+      ]
+    }
+  },
+  {
+    "code": "6873",
+    "model_effective_date": "2025-04-01",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "5.25940226",
+      "status": "KNOWN",
+      "values": [
+        "5.25940226"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2025-07-02",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-02",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-02"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2025-07-02",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-24",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-24"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2025-07-02",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-08",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-08"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2025-07-02",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-03",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-03"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2025-07-02",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "1.8",
+      "status": "KNOWN",
+      "values": [
+        "1.8"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2025-07-08",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-08",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-08"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2025-07-08",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-28",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-28"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2025-07-08",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-14",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-14"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2025-07-08",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-09",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-09"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2025-07-08",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "3.19059065",
+      "status": "KNOWN",
+      "values": [
+        "3.19059065"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2025-07-10",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-10",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-10"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2025-07-10",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-08-08",
+      "status": "KNOWN",
+      "values": [
+        "2025-08-08"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2025-07-10",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-16",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-16"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2025-07-10",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-11",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-11"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2025-07-10",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "1.4",
+      "status": "KNOWN",
+      "values": [
+        "1.4"
+      ]
+    }
+  },
+  {
+    "code": "6873",
+    "model_effective_date": "2025-07-28",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-07-29",
+      "status": "KNOWN",
+      "values": [
+        "2025-07-29"
+      ]
+    }
+  },
+  {
+    "code": "6873",
+    "model_effective_date": "2025-07-28",
+    "field": "stock_bonus_declared_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "0.1420847258",
+      "status": "KNOWN",
+      "values": [
+        "0.1420847258"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2025-08-22",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-08-22",
+      "status": "KNOWN",
+      "values": [
+        "2025-08-22"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2025-08-22",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-09-15",
+      "status": "KNOWN",
+      "values": [
+        "2025-09-15"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2025-08-22",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-08-30",
+      "status": "KNOWN",
+      "values": [
+        "2025-08-30"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2025-08-22",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-08-25",
+      "status": "KNOWN",
+      "values": [
+        "2025-08-25"
+      ]
+    }
+  },
+  {
+    "code": "6230",
+    "model_effective_date": "2025-08-22",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "0.222",
+      "status": "KNOWN",
+      "values": [
+        "0.222"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2025-09-05",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-09-05",
+      "status": "KNOWN",
+      "values": [
+        "2025-09-05"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2025-09-05",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-09-30",
+      "status": "KNOWN",
+      "values": [
+        "2025-09-30"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2025-09-05",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-09-13",
+      "status": "KNOWN",
+      "values": [
+        "2025-09-13"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2025-09-05",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2025-09-08",
+      "status": "KNOWN",
+      "values": [
+        "2025-09-08"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2025-09-05",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "0.82996297",
+      "status": "KNOWN",
+      "values": [
+        "0.82996297"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2026-04-16",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-04-16",
+      "status": "KNOWN",
+      "values": [
+        "2026-04-16"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2026-04-16",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-05-20",
+      "status": "KNOWN",
+      "values": [
+        "2026-05-20"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2026-04-16",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-04-24",
+      "status": "KNOWN",
+      "values": [
+        "2026-04-24"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2026-04-16",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-04-19",
+      "status": "KNOWN",
+      "values": [
+        "2026-04-19"
+      ]
+    }
+  },
+  {
+    "code": "2481",
+    "model_effective_date": "2026-04-16",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "1.8",
+      "status": "KNOWN",
+      "values": [
+        "1.8"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2026-07-06",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-07-06",
+      "status": "KNOWN",
+      "values": [
+        "2026-07-06"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2026-07-06",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-07-24",
+      "status": "KNOWN",
+      "values": [
+        "2026-07-24"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2026-07-06",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-07-12",
+      "status": "KNOWN",
+      "values": [
+        "2026-07-12"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2026-07-06",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-07-07",
+      "status": "KNOWN",
+      "values": [
+        "2026-07-07"
+      ]
+    }
+  },
+  {
+    "code": "9935",
+    "model_effective_date": "2026-07-06",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "1.2",
+      "status": "KNOWN",
+      "values": [
+        "1.2"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2026-07-09",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-07-15",
+      "status": "KNOWN",
+      "values": [
+        "2026-07-15"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2026-07-09",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-07-10",
+      "status": "KNOWN",
+      "values": [
+        "2026-07-10"
+      ]
+    }
+  },
+  {
+    "code": "8261",
+    "model_effective_date": "2026-07-09",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "5",
+      "status": "KNOWN",
+      "values": [
+        "5"
+      ]
+    }
+  },
+  {
+    "code": "6873",
+    "model_effective_date": "2026-08-25",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-08-26",
+      "status": "KNOWN",
+      "values": [
+        "2026-08-26"
+      ]
+    }
+  },
+  {
+    "code": "6873",
+    "model_effective_date": "2026-08-25",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2.53772939",
+      "status": "KNOWN",
+      "values": [
+        "2.53772939"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2026-09-01",
+    "field": "real_ex_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-09-01",
+      "status": "KNOWN",
+      "values": [
+        "2026-09-01"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2026-09-01",
+    "field": "cash_payment_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-09-30",
+      "status": "KNOWN",
+      "values": [
+        "2026-09-30"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2026-09-01",
+    "field": "record_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-09-07",
+      "status": "KNOWN",
+      "values": [
+        "2026-09-07"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2026-09-01",
+    "field": "last_transfer_date",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "2026-09-02",
+      "status": "KNOWN",
+      "values": [
+        "2026-09-02"
+      ]
+    }
+  },
+  {
+    "code": "1783",
+    "model_effective_date": "2026-09-01",
+    "field": "cash_total_per_old_share",
+    "before": {
+      "value": null,
+      "status": "UNKNOWN",
+      "values": []
+    },
+    "after": {
+      "value": "1.99959865",
+      "status": "KNOWN",
+      "values": [
+        "1.99959865"
+      ]
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "status": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
+  "source_commit": "403fc72466aa170e8a9bea764e1ebabe529d3a5d",
+  "channel_id": "C0C866E6LJF",
+  "thread_ts": "1793050979.884279",
+  "message_ts": "1793091212.907219",
+  "message_url": "https://wcdai.slack.com/archives/C0C866E6LJF/p1793091212907219?thread_ts=1793050979.884279&cid=C0C866E6LJF",
+  "transport": "EXISTING_EDGE_SLACK_UI",
+  "actor": "WCDAI existing user session; text identifies original C2 Codey",
+  "reply_count_visible": 22,
+  "source_report_link_visible": true,
+  "Root_read": "UNKNOWN",
+  "Root_acceptance": "UNKNOWN",
+  "draft_before_and_after": "EMPTY",
+  "channel_broadcast": false,
+  "screenshot_local": "DATA/local/c1-target-research-20261026/RUNTIME_SLACK_DELIVERY.png",
+  "screenshot_sha256": "467c18b316e1a4c9b99299bef7bf25cdae2d555f4f03ac321a140902b4576312",
+  "verified_at_utc": "2026-10-27T09:01:49.632271+00:00"
+}

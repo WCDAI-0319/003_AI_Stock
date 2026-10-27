@@ -1,0 +1,1306 @@
+{
+  "public_form_queries": [
+    {
+      "source_id": "c21-yuanta-6873-cash-public-form",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "6873",
+        "SelectType": "1",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": ""
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T09:38:53.646132+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "22d904ccb686f00267b8eba8b2ee6c19692ddafcf812a30effe645a1cd629244"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 204877,
+        "sha256": "a8a21130ca8ba4715a3c6092fa157a5ff2e7a32d0d281bff72655ad63974ee1c"
+      },
+      "finished_at_utc": "2026-10-27T09:38:54.393792+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-6873-stock-public-form",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/ExRights2Info",
+      "logical_fields": {
+        "StockNumber": "6873",
+        "SelectType": "1",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": ""
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T09:42:42.829403+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 245106,
+        "sha256": "0caba5ffb9d4078e8951941ce5f8af39b641047d8a9e257687aa78c9ce784c3d"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 202551,
+        "sha256": "bdfba3fbbd5b8afbceaad15e6380e1e0d0678c59879575dfae66400d1192edab"
+      },
+      "finished_at_utc": "2026-10-27T09:42:43.707269+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-8261-cash-public-form",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "8261",
+        "SelectType": "1",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": ""
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T09:47:39.221683+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "f2ac4a5e7806f14d2a1414d4cea3676c14f704c661f2ec0e907716a10efbf643"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 207226,
+        "sha256": "ee036f9f169d285c556341920d6118627f743dbadf100b5d761dc73a3838d3cd"
+      },
+      "finished_at_utc": "2026-10-27T09:47:39.877555+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-9935-cash-public-form",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "9935",
+        "SelectType": "1",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": ""
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T09:47:46.516507+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "2845c1c95c3989ff5657c43547c30d9ba4e9582f03e770c4c43fb28496caacaf"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 204868,
+        "sha256": "f6f4deb80bf56835ed6d7d15b459a77291b2cdbc44ac77c090f92acbf5094676"
+      },
+      "finished_at_utc": "2026-10-27T09:47:47.137969+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-public-form",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": ""
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T09:57:27.706539+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "9525522981319ea7acb55ea8af4d6f4429e245c5ab64aa64d836de76a0b4b402"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249321,
+        "sha256": "08123ee44f171e36684c7ffa0023fb7a2d8072810517ece1cd4407b5857615d9"
+      },
+      "finished_at_utc": "2026-10-27T09:57:28.477374+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-02",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "2"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:25.122150+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "c921050c936366e90068d9fbe1c4ca230c79b162b6ff464244f6fc2f581f3e3e"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249287,
+        "sha256": "863e1265fc882a999717d305bc6528cf25827c922cfb7889c4627ad8910a936d"
+      },
+      "finished_at_utc": "2026-10-27T10:08:25.878155+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-03",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "3"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:28.095117+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "518993ef846d439786e1e81698016a1c5cfa79f06a84dd60d23588b796f11233"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249313,
+        "sha256": "47d3c2fe922bb6f24186de88b496af7722ffbde7384f1fdedaa1b9e22b8e67db"
+      },
+      "finished_at_utc": "2026-10-27T10:08:28.847338+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-04",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "4"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:31.078755+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "2b2f0cbc64d162f1e97ed64589a99e093b3944f99cb6f382f57c2a29fc16775d"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249277,
+        "sha256": "d9041295cb433a3824990ea6f3f25f58dafc876fd03078362c2c1c236f24313c"
+      },
+      "finished_at_utc": "2026-10-27T10:08:31.796105+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-05",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "5"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:34.028691+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "b2014ea80240d840ee8302b817db530281cc5af860e4e82ab240e28a638bad19"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249253,
+        "sha256": "868ecf7829d4c248bbd1299a101cb14b2fa933caee975aeb5421e39e4dd3e9f6"
+      },
+      "finished_at_utc": "2026-10-27T10:08:34.747837+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-06",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "6"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:36.967384+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "c9b34aa12fb3791389497f048ec715eaeb2d93ec67bff9fb2888cabb7cfab554"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249259,
+        "sha256": "c91e3300515c72978d9caf9e327eebf28dcee021fd3fe27d042773e2b67a73d4"
+      },
+      "finished_at_utc": "2026-10-27T10:08:37.659402+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-07",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "7"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:39.877619+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "f8d5fa11906bb352bd5c4ea28bbbb5a29bbf90c990b08eba1788fcb75df61e76"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249326,
+        "sha256": "b0b852e6ebfb15810e868eb4ed27a9b73895b195938aca4a5b205c4fde04c759"
+      },
+      "finished_at_utc": "2026-10-27T10:08:40.557240+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-08",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "8"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:42.782640+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "17747d18e115df7dd69231bcd631ef88dc9048bd7ca4e162b986147bbfe8a748"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249296,
+        "sha256": "f7beb35b8b01beaf497c73e32894580529d121e85cb2d24d8ea4085c6cad7b18"
+      },
+      "finished_at_utc": "2026-10-27T10:08:44.203742+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-09",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "9"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:46.433341+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "f4e7e223cc9a7b3cc110af85b56f4332393ef0085ddb279a2e8ff082e98727c0"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249342,
+        "sha256": "42c5e0a95e61bf198ddc058a1c3ebd6aee0a7294a6b30e47f1b986c654280b73"
+      },
+      "finished_at_utc": "2026-10-27T10:08:47.172516+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-10",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "10"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:49.411287+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "606d749b93aca8e6b24eb098e2298386080f28aea354ce85ff46ea9cb410780c"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249367,
+        "sha256": "2776759589bdce455f4ec961c96415bd0ab1104d18c92192335e185b65315c9b"
+      },
+      "finished_at_utc": "2026-10-27T10:08:50.137181+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-11",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "11"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:52.363507+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "1b56aa42e583cea249f04737beaf03d75a44d326dc56f55be354c428cead351b"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249425,
+        "sha256": "e8d03fa0fb6ab6fcc9bc138c05d0d8dc983fc99938c5660465ef1e301e0cfc4b"
+      },
+      "finished_at_utc": "2026-10-27T10:08:53.371796+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-12",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "12"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:55.587256+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "09d8126856c8bf0045e33054f98d2ca434f3a6f25357071b2251210a477675de"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249353,
+        "sha256": "e8c259e386ad720ae3c25f0422963d87a05076533dba0ba1df6d10fe33d3f20f"
+      },
+      "finished_at_utc": "2026-10-27T10:08:56.337121+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-13",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "13"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:08:58.553060+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "bec152d030a71cbe232e4493d5b56561dd8fb541f34793d7a9f10caa31d3dc1f"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249391,
+        "sha256": "beb66b13d314dc137de2aa8baf35293f80bd73fee03d6ae9e1239daf6fd13080"
+      },
+      "finished_at_utc": "2026-10-27T10:09:00.416254+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-14",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "14"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:02.756607+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "487c96d5d36e6f1529a77b776f781f437c6f4359ff6cf7b1d8abf95ec75f0e69"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249339,
+        "sha256": "557a64fbb458271e2a9b55f8271918476d2c92439603ff417ddcb5d9d0cb451d"
+      },
+      "finished_at_utc": "2026-10-27T10:09:04.715363+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-15",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "15"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:06.936538+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "09697ae289c864d2b4f69d10478888860e6cc1f620d94a593100110a18116247"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249377,
+        "sha256": "315ae94b0fa93d7af1fab5385b08e388c51f3b4f7367829bad2056486b4d3a30"
+      },
+      "finished_at_utc": "2026-10-27T10:09:07.579453+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-16",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "16"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:09.792031+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "dfb51b633200fdccba02e3545154c02f7be07f71796e996d375f9e82596a4f73"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249317,
+        "sha256": "0e2bad14c9f4eebf85f958a0e62c6a2462efa2836a5c6c93d712e5a54e45a8e4"
+      },
+      "finished_at_utc": "2026-10-27T10:09:11.054764+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-17",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "17"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:13.289820+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "d60b5f6826388e8a9b7966742731c0daa1ec9f8dcd55ea8b9e0e7df3d1104f03"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249401,
+        "sha256": "7e32998b95d68ab90b1a53ccddbdbcb73604099c9f883783a60385bd8d520bf2"
+      },
+      "finished_at_utc": "2026-10-27T10:09:14.037255+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-18",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "18"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:16.269916+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "d88681f0c6ef84a1c79ab85a86eaf5583441967d625e8a2107a6e7dd25c1e81a"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249353,
+        "sha256": "6b9e1cbd2318f911e78ec1539913c924c214f76a24bec93dd8991455cd412931"
+      },
+      "finished_at_utc": "2026-10-27T10:09:17.024396+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-19",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "19"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:19.243474+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "1fddab1516f5c5f5ce1b08730c352c383c347cff57a1b2a44c7f881613ad1918"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249327,
+        "sha256": "cd2607cb05d6d2124ff66efb8d58f4dbf5de8d5a00e15c54dd79dad851ae03cd"
+      },
+      "finished_at_utc": "2026-10-27T10:09:20.498566+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-20",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "20"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:22.720244+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "2643f8392672ef2912ef1b28ea01ddc77c52509341b619d172ab4fe31d1c8de2"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249369,
+        "sha256": "6401879bdef90466e775c700012793d60c28d0c20422302b90ed374abe6aaf81"
+      },
+      "finished_at_utc": "2026-10-27T10:09:23.442915+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-21",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "21"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:25.658238+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "034a6173cf6681ab6659a1de5a38408c7ae955ebf78ff3911e0a0c5934fb7640"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249409,
+        "sha256": "d4912b35cfe5b6aa7a7637bb279b705bd96eda4589032c3e4131b089b6c69237"
+      },
+      "finished_at_utc": "2026-10-27T10:09:26.419668+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-22",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "22"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:28.639689+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "2301693dcf76fcf9c8f09ee9e3d2de34e9d3fdb90055e5f3bc2ea7c18d4ee102"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249305,
+        "sha256": "be30096ef455ff164f772effeeafbf74df39a90492c83de661ac719f2ee981b8"
+      },
+      "finished_at_utc": "2026-10-27T10:09:29.840658+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-23",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "23"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:32.063690+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "b856e2bcf945c1ef4fdcfa87ef9fc1ce8a826d37a3e3f8eadd98205502f9548b"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249398,
+        "sha256": "e78d1bb5af9b216af5a9ac8825cd3ade3483b71891b2c0e94c645dee39064f6d"
+      },
+      "finished_at_utc": "2026-10-27T10:09:32.798582+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-24",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "24"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:35.025894+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "3cd8f0749f3efb7b93d06e083e11d0655626b1df8d03b1c1adbb72936f46e40b"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249371,
+        "sha256": "23a2aacf9fc621f0a6b97acb40537927600aff0d4b73383e46ecf6146e187912"
+      },
+      "finished_at_utc": "2026-10-27T10:09:35.717085+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-25",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "25"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:37.935127+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "5ce7eb05eb8c546ff961cd6f4d379f45802e37bceba23c9ffeb3d60766e92755"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249280,
+        "sha256": "9cd632f24e1217f1f1e47b75ae3a79d9d7273f3047b30e3e8e99a6ad0a68b9cb"
+      },
+      "finished_at_utc": "2026-10-27T10:09:39.259863+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-26",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "26"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:41.476089+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249245,
+        "sha256": "ef1e59184c305124336ec812f4c73f9a7e1d70fd7cdf4f85f59f74f608e9a984"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249199,
+        "sha256": "8279a257fdedbfb3a8f95725e76217e6c4ef600a0604d33fa3415342bfd96d3a"
+      },
+      "finished_at_utc": "2026-10-27T10:09:42.183122+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-27",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "27"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:44.413938+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "623bf124d0ee0403cb7ba638418466b48ed4c55fe47cdd8d5fdf1780dd64c5fc"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 249110,
+        "sha256": "772b67fe30d94f89dfac3532a5425eb472775e26afc257aa50e4652816772ae1"
+      },
+      "finished_at_utc": "2026-10-27T10:09:45.122149+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-28",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "28"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:47.341489+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "a101cb73789c1eabe4f799c44558dd6d051f581b70e0a7c9a2a25c900c459385"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 248955,
+        "sha256": "6e9e746f727efdd9d352743147d387b8625a1d6e34d103cbbd77b89c880373fd"
+      },
+      "finished_at_utc": "2026-10-27T10:09:50.320970+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-page-29",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "29"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:09:52.636666+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "b72fe5830445f91592fe438272d841008226d5c21c542b5cdaba7787ff9c94c7"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 248844,
+        "sha256": "777ee53a553212cade87c367c8798bd01dab16ab4a8dccf8315fcdd23fb16c2b"
+      },
+      "finished_at_utc": "2026-10-27T10:09:53.845083+00:00"
+    },
+    {
+      "source_id": "c21-yuanta-date-cash-last-page30",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "logical_fields": {
+        "StockNumber": "",
+        "SelectType": "2",
+        "StartDate": "2017/01/01",
+        "EndDate": "2026/10/12",
+        "SelectMode": "1",
+        "SortMode": "1",
+        "MarketMode": "",
+        "PageIndex": "30"
+      },
+      "status": "RETRIEVED_REQUIRES_CODE_DATE_ROLE_REVIEW",
+      "started_at_utc": "2026-10-27T10:06:08.009667+00:00",
+      "methods": [
+        "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+        "POST_PUBLIC_READ_ONLY_QUERY"
+      ],
+      "credential_source": "NONE; anonymous site-issued form security state only, private memory",
+      "user_browser_cookies_accessed": false,
+      "source_denial_bypass": false,
+      "attempts": 1,
+      "setup": {
+        "http_status": 200,
+        "bytes": 249248,
+        "sha256": "ce7af5a1eed53f2e9ab032953d3e25569c9e67db73043fbef57f6c47227252b3"
+      },
+      "query": {
+        "http_status": 200,
+        "bytes": 223029,
+        "sha256": "df9c3e18a870d79b83dfe42ea954f82904c5fe48fdfa834d3009d75232d742b0"
+      },
+      "finished_at_utc": "2026-10-27T10:06:08.780456+00:00"
+    }
+  ],
+  "other_primary_GETs": [
+    {
+      "id": "c21-yuanta-stock-node",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/Node/Index?MainId=00419&C1=2018031201109647&ID=2018031201109647&Level=1",
+      "primary_authority": "appointed_registrar",
+      "scope": "Published 無償配股 navigation link only,6873 exactseedterms",
+      "requested_at_utc": "2026-10-27T09:41:50.208449+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/af8b7e5221ac30b6e5df1087",
+      "http_status": 302,
+      "location": "/eYuanta/agent/AgentAPI/ExRights2Info?MainId=00419&C1=2018031201109647&C2=&Level=1",
+      "error": "HTTPError: HTTP Error 302: Found",
+      "sha256": "726b7d8969c9055f2fd42851ab73fb182a3e66a3fca982ad4f74fd7623fab08f",
+      "bytes": 211
+    },
+    {
+      "id": "c21-yuanta-stock-canonical",
+      "url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/ExRights2Info?MainId=00419&C1=2018031201109647&C2=&Level=1",
+      "primary_authority": "appointed_registrar",
+      "scope": "Manually reviewed samehost302 location;6873 stockterms only",
+      "requested_at_utc": "2026-10-27T09:42:12.782489+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/d6eaab82dfaf82a41ab3ad4b",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/ExRights2Info?MainId=00419&C1=2018031201109647&C2=&Level=1",
+      "sha256": "5fe2069f0ab310e9d70664211edc3c950eeef949b85a9ea92213ac83001327c9",
+      "bytes": 245113,
+      "retrieved_at_utc": "2026-10-27T09:42:13.543396+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "c21-lotes-investor-contact",
+      "url": "https://www.lotes.cc/zh-tw/investor.php?act=contact",
+      "primary_authority": "issuer",
+      "purpose": "Existing3533 source-gap appointed registrar discovery from published cached navigation",
+      "requested_at_utc": "2026-10-27T09:57:37.029411+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/177bab406d0b7999e7348cb2",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.lotes.cc/zh-tw/investor.php?act=contact",
+      "sha256": "91f0b594d0546caa6782260432dbb43b75ebe4c5a97cfdd23b9d104a87cd1ecb",
+      "bytes": 42493,
+      "retrieved_at_utc": "2026-10-27T09:57:37.501534+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "c21-sinopac-public-dividends",
+      "url": "https://agencyaffairs.sinotrade.com.tw/page/dividends",
+      "primary_authority": "appointed_registrar",
+      "purpose": "LOTES3533 appointed registrar historicalevent source discovery, exactseed only",
+      "requested_at_utc": "2026-10-27T10:00:22.086023+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/884e278b93c33090b70ea25e",
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://agencyaffairs.sinotrade.com.tw/page/dividends",
+      "sha256": "5a54a0a332a45b7c076632510d677e9e2aa12aa168a37900d4bc58ce3b9e1113",
+      "bytes": 7605,
+      "retrieved_at_utc": "2026-10-27T10:00:22.426144+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "c21-lotes-2024-annual",
+      "url": "https://www.lotes.cc/data/shareholder/file/1718697352763626775.pdf",
+      "primary_authority": "issuer",
+      "purpose": "3533 original2023 cash/subscription event terms and explicit date identity from cachedpublishedPDFlink",
+      "requested_at_utc": "2026-10-27T10:01:25.249412+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/dedc6c8ae768d37276adbceb",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.lotes.cc/data/shareholder/file/1718697352763626775.pdf",
+      "sha256": "43b64b48509fcf2744b52e3e98b283e0785327a5c05782f49688374d8b7466b4",
+      "bytes": 3540914,
+      "retrieved_at_utc": "2026-10-27T10:01:27.338943+00:00"
+    }
+  ],
+  "total_GETs": 39,
+  "total_POSTs": 34,
+  "source_body_publication": false,
+  "security_state_values_published": false,
+  "source_derivation_builder_sha256": "79120a799b59ef6c0b3f0bb98a643f8523ccaf2373669c939b97edd4d74c5348",
+  "source_parser_sha256": "f12f3b38e457b8a9e0b42d546ef7692c860220bd0d2c1a0f04970c0920209698",
+  "boundaries": [
+    {
+      "id": "sinopac-3533",
+      "status": "PUBLIC_LINK_REQUIRES_LOGIN_NO_CREDENTIAL_ATTEMPT",
+      "snapshot_sha256": "ba9df9aee9467219b9bc1a84d8f56c72257a52235d97303e9848c5928ae42d22"
+    },
+    {
+      "id": "lotes-2024-annual",
+      "status": "SUPPORTING_CONTEXT_NOT_EXACT_EVENT_TERMS",
+      "source_sha256": "43b64b48509fcf2744b52e3e98b283e0785327a5c05782f49688374d8b7466b4",
+      "printed_pages": [
+        "120",
+        "121"
+      ],
+      "accepted_seed_field_changes": 0
+    }
+  ],
+  "no_denied_host_requests": true,
+  "no_personal_bank_record_requirement": true
+}

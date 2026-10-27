@@ -1,0 +1,303 @@
+{
+  "status": "PASS_BOUNDED_BRIDGE_SOURCE_CASH_ADAPTER_NOT_FULL_ACCOUNT",
+  "new_tests": {
+    "bridge": 18,
+    "source_parser": 10,
+    "cash_adapter": 11
+  },
+  "prior_test_evidence_reused": 195,
+  "total_test_evidence": 234,
+  "source_counts": {
+    "records": 23,
+    "events": 16,
+    "codes": [
+      "1783",
+      "2481",
+      "6230",
+      "6873",
+      "8261",
+      "9935"
+    ],
+    "changed_fields": 69,
+    "before": {
+      "real_ex_date": {
+        "KNOWN": 111,
+        "UNKNOWN": 223
+      },
+      "cash_per_old_share": {
+        "KNOWN": 194,
+        "CONFLICT": 13,
+        "UNKNOWN": 127
+      },
+      "stock_bonus_per_old_share": {
+        "UNKNOWN": 183,
+        "KNOWN": 151
+      },
+      "stock_dividend_currency_per_share": {
+        "UNKNOWN": 309,
+        "KNOWN": 25
+      },
+      "split_new_units_per_old_unit": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "cash_payment_date": {
+        "KNOWN": 73,
+        "UNKNOWN": 261
+      },
+      "record_date": {
+        "UNKNOWN": 307,
+        "KNOWN": 27
+      },
+      "generic_distribution_date": {
+        "UNKNOWN": 332,
+        "KNOWN": 2
+      },
+      "share_delivery_date": {
+        "UNKNOWN": 321,
+        "KNOWN": 13
+      },
+      "share_tradable_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "subscription_shares_per_old_share": {
+        "UNKNOWN": 186,
+        "KNOWN": 148
+      },
+      "subscription_price_per_new_share": {
+        "UNKNOWN": 186,
+        "KNOWN": 148
+      },
+      "subscription_payment_window": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "announcement_asof": {
+        "UNKNOWN": 332,
+        "KNOWN": 2
+      },
+      "fraction_rule": {
+        "UNKNOWN": 334
+      },
+      "first_vintage": {
+        "UNKNOWN": 334
+      },
+      "last_transfer_date": {
+        "UNKNOWN": 312,
+        "KNOWN": 22
+      },
+      "rights_certificate_listing_date": {
+        "UNKNOWN": 332,
+        "KNOWN": 2
+      },
+      "subscription_quoted_price_per_new_share": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "last_eligible_trade_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "book_closure_start": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "book_closure_end": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "capital_increase_record_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "subscription_certificate_listing_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "cash_total_per_old_share": {
+        "UNKNOWN": 334
+      },
+      "stock_bonus_declared_per_old_share": {
+        "UNKNOWN": 334
+      }
+    },
+    "after": {
+      "real_ex_date": {
+        "KNOWN": 123,
+        "UNKNOWN": 211
+      },
+      "cash_per_old_share": {
+        "KNOWN": 194,
+        "CONFLICT": 13,
+        "UNKNOWN": 127
+      },
+      "stock_bonus_per_old_share": {
+        "UNKNOWN": 183,
+        "KNOWN": 151
+      },
+      "stock_dividend_currency_per_share": {
+        "UNKNOWN": 309,
+        "KNOWN": 25
+      },
+      "split_new_units_per_old_unit": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "cash_payment_date": {
+        "KNOWN": 85,
+        "UNKNOWN": 249
+      },
+      "record_date": {
+        "UNKNOWN": 294,
+        "KNOWN": 40
+      },
+      "generic_distribution_date": {
+        "UNKNOWN": 332,
+        "KNOWN": 2
+      },
+      "share_delivery_date": {
+        "UNKNOWN": 321,
+        "KNOWN": 13
+      },
+      "share_tradable_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "subscription_shares_per_old_share": {
+        "UNKNOWN": 186,
+        "KNOWN": 148
+      },
+      "subscription_price_per_new_share": {
+        "UNKNOWN": 186,
+        "KNOWN": 148
+      },
+      "subscription_payment_window": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "announcement_asof": {
+        "UNKNOWN": 332,
+        "KNOWN": 2
+      },
+      "fraction_rule": {
+        "UNKNOWN": 334
+      },
+      "first_vintage": {
+        "UNKNOWN": 334
+      },
+      "last_transfer_date": {
+        "UNKNOWN": 296,
+        "KNOWN": 38
+      },
+      "rights_certificate_listing_date": {
+        "UNKNOWN": 332,
+        "KNOWN": 2
+      },
+      "subscription_quoted_price_per_new_share": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "last_eligible_trade_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "book_closure_start": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "book_closure_end": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "capital_increase_record_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "subscription_certificate_listing_date": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      },
+      "cash_total_per_old_share": {
+        "UNKNOWN": 319,
+        "KNOWN": 15
+      },
+      "stock_bonus_declared_per_old_share": {
+        "UNKNOWN": 333,
+        "KNOWN": 1
+      }
+    },
+    "before_partial": 209,
+    "after_partial": 218,
+    "original_cash_conflicts_retained": true,
+    "source_complete": false,
+    "full_pair_admitted": false,
+    "form_query_POSTs": 34,
+    "anonymous_setup_GETs": 34,
+    "date_archive_pages_observed": 30,
+    "date_archive_earliest_observed": "2023-12-25",
+    "earlier_history_absence_not_proven": true
+  },
+  "cash_component_preflight": {
+    "rows": 334,
+    "status_counts": {
+      "COMPILED_CASH_COMPONENT_ONLY": 79,
+      "CASH_COMPONENT_NOT_COMPILED": 239,
+      "EXPLICIT_ZERO_CASH_COMPONENT_NOT_REQUIRED": 16
+    },
+    "gap_reasons": {
+      "known unambiguous cash_payment_date required": 36,
+      "known unambiguous real_ex_date required": 197,
+      "known unambiguous cash_per_old_share required": 6
+    },
+    "calendar_sha256": "6bc7db58232da60b3fa6ff84ef44e1071f7272642975ce3a52f0c4928bd94b4e",
+    "source_allowlist_sha256": "210e38aaf0c31ce6697a04820b55c70e5249132fbfcde8106de489235f2e98fa",
+    "overlay_sha256": "16a192ef3ab16640617217d07aba6d653d76e56562bd94c5a31f9cb2f0b19502",
+    "adapter_sha256": "dfde9f20ae95ca4da0a5233e1b543d139e67054c76491e3ab4ef6e2caeb9bf4a",
+    "builder_sha256": "b00609d9be79c92805c6844a660b04e09495f952a8a22c614b44a44d9fcaf9ea",
+    "accounts_started": 0,
+    "old_accounts_replayed": 0,
+    "full_event_or_pair_admitted": false,
+    "first_vintage_or_bank_record_not_prerequisite": true
+  },
+  "code": {
+    "CODE/real_share_bridge_20261027.py": "e1abe5a8feff37d239e0991ed0a9ba019c65d38f56010c4c3857b1afe59d7cc7",
+    "tests/test_real_share_bridge_20261027.py": "23ba8bea5894d1d84276c737f74901f891dd33b52053cb3f37f57c69ad083e96",
+    "tools/rights_yuanta_20261027.py": "f12f3b38e457b8a9e0b42d546ef7692c860220bd0d2c1a0f04970c0920209698",
+    "tests/test_rights_yuanta_20261027.py": "30ad340b2c04ce5c947fcad367e5ab9e67530eeb922f84bc07b1a1fa8afe4216",
+    "CODE/real_share_event_adapter_20261027.py": "dfde9f20ae95ca4da0a5233e1b543d139e67054c76491e3ab4ef6e2caeb9bf4a",
+    "tests/test_real_share_event_adapter_20261027.py": "8d2564ca5d490858122aff8a7357c2ffe10d138e78ce442cbe3ee4c66ed7c21e"
+  },
+  "receipts": {
+    "bridge_red.txt": "f9de3f4e524f4a96bc766d98eb09db881a21eb51a8558a565d8548ec4b062b48",
+    "bridge_boundary_red.txt": "d1ad79ddd14e0f48157f89626ae9808c9290996ee8361536d56cca06da08fbd1",
+    "bridge_default_state_red.txt": "1bf7d5d6b962640281ed08421e431a6bc295e03dd5d3ccbe97ac9986bd0ec81d",
+    "bridge_review_red.txt": "786c27ec45b35840067121b151dd174b85be184cfae9cca8fada4660aae92c33",
+    "bridge_actual_chain_red.txt": "ba744604deb3d9c32f03d6b0d8f8c1f2d435c72afe15c1e4a8a2af3e5413c642",
+    "bridge_actual_codec_red.txt": "4861cf81e6b5cbf58430cd4ef0b8ec040d19fe40a0b9fe9090009021d479195d",
+    "bridge_final_tests.txt": "1294a645de63e5137d7f60348e56c65e096a037f2360e6d41b75ce6f8247477b",
+    "yuanta_parser_red.txt": "265cac10e873b6d85f349b1f10c7d011a5e3cd323255ad66924bc2c67025044a",
+    "yuanta_date_red.txt": "6341b0c214aeee1c7c1c1820cefeca4e422f87bd2295e99ba74e9c33b89c26b5",
+    "yuanta_parser_final.txt": "2fb923475942709c83abe9f81d61907b9f0ce5eb594650222765296315d87ec3",
+    "event_adapter_red.txt": "d342819260f2d8e1111f3813839ab9a164392bcc89ed2d6ef70afc6b02cd99d6",
+    "event_adapter_boundary_red.txt": "75107adf855bf7bf722dd2b4268c29e240412f4c8e05666499bcb080f5612756",
+    "event_adapter_provenance_red.txt": "ef4f4e2bbd88f4838d5271eaa8531d4f91f00c1eff523ccd533b9ff233de8ca3",
+    "event_adapter_review_red.txt": "8abd39b13239214d2a30d7e41db659be0f6686781da2a1ef965950f10792ce22",
+    "event_adapter_final.txt": "c2bee484643d31983b8156f15ca23896631783ba36e9374486bad1d1a062ba52"
+  },
+  "independent_reviews": [
+    "BRIDGE_CODE_REVIEW_INTEGRATION.json",
+    "BRIDGE_FINAL_REVIEW_INTEGRATION.json",
+    "EVENT_SOURCE_REVIEW_INTEGRATION.json"
+  ],
+  "old_accounts_replayed": 0,
+  "new_accounts": 0,
+  "CI": "NOT_RUN",
+  "LIVE": false,
+  "full_pair_admitted": false,
+  "package_result": "PACKAGE PASS: 726 copied source identities,17 unchanged calculation files,4 frozen profiles,22 full research wallets,2 benchmarks,6 compact sensitivities; originals_checked=False; no simulation",
+  "package_stdout_sha256": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f",
+  "verified_at_utc": "2026-10-27T10:24:22.027725+00:00",
+  "accepted_input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "source_parent": "403fc72466aa170e8a9bea764e1ebabe529d3a5d"
+}

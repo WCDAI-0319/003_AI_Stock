@@ -16,7 +16,7 @@ completion_sha: null
 writer_status: ACTIVE
 writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
-report_path: RESULTS/c1-target-research-20261026/RUNTIME_REPORT.md
+report_path: RESULTS/c1-target-research-20261026/EVENT_ADAPTER_REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -37,7 +37,7 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 50
+research_rounds_used: 53
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -46,14 +46,14 @@ current_historical_multiple: 160.32657409440688
 current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
-phase: UNCAPPED_REAL_RIGHTS_COLLECTION
-phase_status: OWN_STATE_PLANNING_EXECUTION_BRIDGE_RUNNING
-readiness: PARTIAL_RIGHTS_SOURCE_TERMS_REAL_SHARE_LEDGER_NOT_COMPUTABLE
+phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
+phase_status: BENCHMARK_SOURCE_ADMISSION_PREFLIGHT_RUNNING
+readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/RUNTIME_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/EVENT_ADAPTER_REPORT.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
@@ -245,3 +245,6 @@ C18isdeliveredsourceincrement, nottaskstop. Source35de722remoteMATCH; originalSl
 
 ## C19 frame/snapshot and2421source progress
 17runtime+6sourcecasesPASS/195evidence,2421explicitE/subscriptionwindow obtainedfromrenderedappointedregistrarmodal,ordinarydeliveryunknown.50units45wallets0newaccount,40helperfinals35CALL_BOUND5unbound. Sameoriginal66turnACTIVEcontinuesB050ownstateplanning/executionbridge; no newGO/fullpairadmission/CI/LIVE.
+
+## C20-C22 same-writer source and integration progress
+B05018/B05110/B05211 affectedcasesPASS,53units31accountbatches22zeroaudits/45wallets/234test evidence.23newclaims16events69fields,218partialprimary/E123/P85/stockdelivery13;79cashcomponentscompile/16explicitzero/239componentgaps, no fullpairadmission.43actualhelperfinals38CALL_BOUND5unbound/allcomplete. Currentphase BENCHMARK_SOURCE_ADMISSION_PREFLIGHT_RUNNING, original66WriterACTIVE; B0530050sourceadmissiononlypredeclared,0newaccountsstarted, no oldidentityreplay/CI/LIVE/newprices/genericGO.

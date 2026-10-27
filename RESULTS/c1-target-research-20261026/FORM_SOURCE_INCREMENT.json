@@ -1,0 +1,1018 @@
+{
+  "parent_overlay": "C19 cumulative append-only source overlay, original seed unchanged",
+  "parent_overlay_sha256": "06bb9a06946c8551fccf252749f75bad6e812f7e9ab3b93a2c7215ac4d1bd85b",
+  "original_seed_sha256": "8a2b51cb1b2453c2904d52ab36db734f01fff664c1d45273401326db13f3346d",
+  "semantics": "APPEND_ONLY_PUBLIC_SOURCE_CLAIMS_NOT_FULL_ACCOUNT_ADMISSION",
+  "records": [
+    {
+      "code": "6873",
+      "model_effective_date": "2025-04-01",
+      "issuer_name": "泓德能源",
+      "fields": {
+        "real_ex_date": "2025-04-01",
+        "cash_total_per_old_share": "5.25940226",
+        "last_transfer_date": "2025-04-04",
+        "record_date": "2025-04-09",
+        "cash_payment_date": "2025-04-23"
+      },
+      "raw_cells": [
+        "6873",
+        "泓德能源",
+        "0005.25940226",
+        "114/04/01",
+        "114/04/04",
+        "114/04/09",
+        "114/04/23",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 1",
+      "source_id": "c21-yuanta-6873-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "a8a21130ca8ba4715a3c6092fa157a5ff2e7a32d0d281bff72655ad63974ee1c",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "6873",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:38:54.393792+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "6873",
+      "model_effective_date": "2026-08-25",
+      "issuer_name": "泓德能源",
+      "fields": {
+        "real_ex_date": "2026-08-25",
+        "cash_total_per_old_share": "2.53772939",
+        "last_transfer_date": "2026-08-26",
+        "record_date": "2026-08-31",
+        "cash_payment_date": "2026-09-22"
+      },
+      "raw_cells": [
+        "6873",
+        "泓德能源",
+        "0002.53772939",
+        "115/08/25",
+        "115/08/26",
+        "115/08/31",
+        "115/09/22",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 2",
+      "source_id": "c21-yuanta-6873-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "a8a21130ca8ba4715a3c6092fa157a5ff2e7a32d0d281bff72655ad63974ee1c",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "6873",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:38:54.393792+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "6873",
+      "model_effective_date": "2025-07-28",
+      "issuer_name": "泓德能源",
+      "fields": {
+        "real_ex_date": "2025-07-28",
+        "stock_bonus_declared_per_old_share": "0.1420847258",
+        "last_transfer_date": "2025-07-29",
+        "record_date": "2025-08-03"
+      },
+      "raw_cells": [
+        "6873",
+        "泓德能源",
+        "000142.08472580",
+        "000000.00000000",
+        "114/07/28",
+        "114/07/29",
+        "114/08/03",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "盈餘(仟股)",
+        "公積(仟股)",
+        "除權 交易日",
+        "最後 過戶日",
+        "除權 基準日",
+        "市場別"
+      ],
+      "unit_basis": "CONTEXT: registrar stock-distribution table abbreviated 盈餘(仟股)/公積(仟股); interpreted as allotment per 1000 old shares, corroborated separately against the same issuer/event; not a literal 每仟股 header",
+      "locator": "HTML desktop row 1",
+      "source_id": "c21-yuanta-6873-stock-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/ExRights2Info",
+      "source_sha256": "bdfba3fbbd5b8afbceaad15e6380e1e0d0678c59879575dfae66400d1192edab",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "6873",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:42:43.707269+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "8261",
+      "model_effective_date": "2026-07-09",
+      "issuer_name": "富鼎先進",
+      "fields": {
+        "real_ex_date": "2026-07-09",
+        "cash_total_per_old_share": "5",
+        "last_transfer_date": "2026-07-10",
+        "record_date": "2026-07-15",
+        "cash_payment_date": "2026-07-29"
+      },
+      "raw_cells": [
+        "8261",
+        "富鼎先進",
+        "0005.00000000",
+        "115/07/09",
+        "115/07/10",
+        "115/07/15",
+        "115/07/29",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 1",
+      "source_id": "c21-yuanta-8261-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "ee036f9f169d285c556341920d6118627f743dbadf100b5d761dc73a3838d3cd",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "8261",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:47:39.877555+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "8261",
+      "model_effective_date": "2025-07-08",
+      "issuer_name": "富鼎先進",
+      "fields": {
+        "real_ex_date": "2025-07-08",
+        "cash_total_per_old_share": "3.19059065",
+        "last_transfer_date": "2025-07-09",
+        "record_date": "2025-07-14",
+        "cash_payment_date": "2025-07-28"
+      },
+      "raw_cells": [
+        "8261",
+        "富鼎先進",
+        "0003.19059065",
+        "114/07/08",
+        "114/07/09",
+        "114/07/14",
+        "114/07/28",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 2",
+      "source_id": "c21-yuanta-8261-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "ee036f9f169d285c556341920d6118627f743dbadf100b5d761dc73a3838d3cd",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "8261",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:47:39.877555+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "8261",
+      "model_effective_date": "2024-07-17",
+      "issuer_name": "富鼎先進",
+      "fields": {
+        "real_ex_date": "2024-07-17",
+        "cash_total_per_old_share": "2.48833407",
+        "last_transfer_date": "2024-07-18",
+        "record_date": "2024-07-23",
+        "cash_payment_date": "2024-08-06"
+      },
+      "raw_cells": [
+        "8261",
+        "富鼎先進",
+        "0002.48833407",
+        "113/07/17",
+        "113/07/18",
+        "113/07/23",
+        "113/08/06",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 3",
+      "source_id": "c21-yuanta-8261-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "ee036f9f169d285c556341920d6118627f743dbadf100b5d761dc73a3838d3cd",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "8261",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:47:39.877555+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "9935",
+      "model_effective_date": "2025-07-02",
+      "issuer_name": "慶豐富",
+      "fields": {
+        "real_ex_date": "2025-07-02",
+        "cash_total_per_old_share": "1.8",
+        "last_transfer_date": "2025-07-03",
+        "record_date": "2025-07-08",
+        "cash_payment_date": "2025-07-24"
+      },
+      "raw_cells": [
+        "9935",
+        "慶豐富",
+        "0001.80000000",
+        "114/07/02",
+        "114/07/03",
+        "114/07/08",
+        "114/07/24",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 1",
+      "source_id": "c21-yuanta-9935-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "f6f4deb80bf56835ed6d7d15b459a77291b2cdbc44ac77c090f92acbf5094676",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "9935",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:47:47.137969+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "9935",
+      "model_effective_date": "2026-07-06",
+      "issuer_name": "慶豐富",
+      "fields": {
+        "real_ex_date": "2026-07-06",
+        "cash_total_per_old_share": "1.2",
+        "last_transfer_date": "2026-07-07",
+        "record_date": "2026-07-12",
+        "cash_payment_date": "2026-07-24"
+      },
+      "raw_cells": [
+        "9935",
+        "慶豐富",
+        "0001.20000000",
+        "115/07/06",
+        "115/07/07",
+        "115/07/12",
+        "115/07/24",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 2",
+      "source_id": "c21-yuanta-9935-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "f6f4deb80bf56835ed6d7d15b459a77291b2cdbc44ac77c090f92acbf5094676",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "9935",
+      "logical_query_date_range": null,
+      "captured_at_utc": "2026-10-27T09:47:47.137969+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "1783",
+      "model_effective_date": "2026-09-01",
+      "issuer_name": "和康生技",
+      "fields": {
+        "real_ex_date": "2026-09-01",
+        "cash_total_per_old_share": "1.99959865",
+        "last_transfer_date": "2026-09-02",
+        "record_date": "2026-09-07",
+        "cash_payment_date": "2026-09-30"
+      },
+      "raw_cells": [
+        "1783",
+        "和康生技",
+        "0001.99959865",
+        "115/09/01",
+        "115/09/02",
+        "115/09/07",
+        "115/09/30",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 11",
+      "source_id": "c21-yuanta-date-cash-public-form",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "08123ee44f171e36684c7ffa0023fb7a2d8072810517ece1cd4407b5857615d9",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T09:57:28.477374+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "6873",
+      "model_effective_date": "2026-08-25",
+      "issuer_name": "泓德能源",
+      "fields": {
+        "real_ex_date": "2026-08-25",
+        "cash_total_per_old_share": "2.53772939",
+        "last_transfer_date": "2026-08-26",
+        "record_date": "2026-08-31",
+        "cash_payment_date": "2026-09-22"
+      },
+      "raw_cells": [
+        "6873",
+        "泓德能源",
+        "0002.53772939",
+        "115/08/25",
+        "115/08/26",
+        "115/08/31",
+        "115/09/22",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 3",
+      "source_id": "c21-yuanta-date-cash-page-02",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "863e1265fc882a999717d305bc6528cf25827c922cfb7889c4627ad8910a936d",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:08:25.878155+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "8261",
+      "model_effective_date": "2026-07-09",
+      "issuer_name": "富鼎先進",
+      "fields": {
+        "real_ex_date": "2026-07-09",
+        "cash_total_per_old_share": "5",
+        "last_transfer_date": "2026-07-10",
+        "record_date": "2026-07-15",
+        "cash_payment_date": "2026-07-29"
+      },
+      "raw_cells": [
+        "8261",
+        "富鼎先進",
+        "0005.00000000",
+        "115/07/09",
+        "115/07/10",
+        "115/07/15",
+        "115/07/29",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 14",
+      "source_id": "c21-yuanta-date-cash-page-05",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "868ecf7829d4c248bbd1299a101cb14b2fa933caee975aeb5421e39e4dd3e9f6",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:08:34.747837+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "9935",
+      "model_effective_date": "2026-07-06",
+      "issuer_name": "慶豐富",
+      "fields": {
+        "real_ex_date": "2026-07-06",
+        "cash_total_per_old_share": "1.2",
+        "last_transfer_date": "2026-07-07",
+        "record_date": "2026-07-12",
+        "cash_payment_date": "2026-07-24"
+      },
+      "raw_cells": [
+        "9935",
+        "慶豐富",
+        "0001.20000000",
+        "115/07/06",
+        "115/07/07",
+        "115/07/12",
+        "115/07/24",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 10",
+      "source_id": "c21-yuanta-date-cash-page-06",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "c91e3300515c72978d9caf9e327eebf28dcee021fd3fe27d042773e2b67a73d4",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:08:37.659402+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "2481",
+      "model_effective_date": "2026-04-16",
+      "issuer_name": "強茂",
+      "fields": {
+        "real_ex_date": "2026-04-16",
+        "cash_total_per_old_share": "1.8",
+        "last_transfer_date": "2026-04-19",
+        "record_date": "2026-04-24",
+        "cash_payment_date": "2026-05-20"
+      },
+      "raw_cells": [
+        "2481",
+        "強茂",
+        "0001.80000000",
+        "115/04/16",
+        "115/04/19",
+        "115/04/24",
+        "115/05/20",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 15",
+      "source_id": "c21-yuanta-date-cash-page-09",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "42c5e0a95e61bf198ddc058a1c3ebd6aee0a7294a6b30e47f1b986c654280b73",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:08:47.172516+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "1783",
+      "model_effective_date": "2025-09-05",
+      "issuer_name": "和康生技",
+      "fields": {
+        "real_ex_date": "2025-09-05",
+        "cash_total_per_old_share": "0.82996297",
+        "last_transfer_date": "2025-09-08",
+        "record_date": "2025-09-13",
+        "cash_payment_date": "2025-09-30"
+      },
+      "raw_cells": [
+        "1783",
+        "和康生技",
+        "0000.82996297",
+        "114/09/05",
+        "114/09/08",
+        "114/09/13",
+        "114/09/30",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 16",
+      "source_id": "c21-yuanta-date-cash-page-11",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "e8d03fa0fb6ab6fcc9bc138c05d0d8dc983fc99938c5660465ef1e301e0cfc4b",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:08:53.371796+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "6230",
+      "model_effective_date": "2025-08-22",
+      "issuer_name": "尼得科超眾",
+      "fields": {
+        "real_ex_date": "2025-08-22",
+        "cash_total_per_old_share": "0.222",
+        "last_transfer_date": "2025-08-25",
+        "record_date": "2025-08-30",
+        "cash_payment_date": "2025-09-15"
+      },
+      "raw_cells": [
+        "6230",
+        "尼得科超眾",
+        "0000.22200000",
+        "114/08/22",
+        "114/08/25",
+        "114/08/30",
+        "114/09/15",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 13",
+      "source_id": "c21-yuanta-date-cash-page-12",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "e8c259e386ad720ae3c25f0422963d87a05076533dba0ba1df6d10fe33d3f20f",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:08:56.337121+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "2481",
+      "model_effective_date": "2025-07-10",
+      "issuer_name": "強茂",
+      "fields": {
+        "real_ex_date": "2025-07-10",
+        "cash_total_per_old_share": "1.4",
+        "last_transfer_date": "2025-07-11",
+        "record_date": "2025-07-16",
+        "cash_payment_date": "2025-08-08"
+      },
+      "raw_cells": [
+        "2481",
+        "強茂",
+        "0001.40000000",
+        "114/07/10",
+        "114/07/11",
+        "114/07/16",
+        "114/08/08",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 4",
+      "source_id": "c21-yuanta-date-cash-page-16",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "0e2bad14c9f4eebf85f958a0e62c6a2462efa2836a5c6c93d712e5a54e45a8e4",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:11.054764+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "8261",
+      "model_effective_date": "2025-07-08",
+      "issuer_name": "富鼎先進",
+      "fields": {
+        "real_ex_date": "2025-07-08",
+        "cash_total_per_old_share": "3.19059065",
+        "last_transfer_date": "2025-07-09",
+        "record_date": "2025-07-14",
+        "cash_payment_date": "2025-07-28"
+      },
+      "raw_cells": [
+        "8261",
+        "富鼎先進",
+        "0003.19059065",
+        "114/07/08",
+        "114/07/09",
+        "114/07/14",
+        "114/07/28",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 14",
+      "source_id": "c21-yuanta-date-cash-page-16",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "0e2bad14c9f4eebf85f958a0e62c6a2462efa2836a5c6c93d712e5a54e45a8e4",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:11.054764+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "9935",
+      "model_effective_date": "2025-07-02",
+      "issuer_name": "慶豐富",
+      "fields": {
+        "real_ex_date": "2025-07-02",
+        "cash_total_per_old_share": "1.8",
+        "last_transfer_date": "2025-07-03",
+        "record_date": "2025-07-08",
+        "cash_payment_date": "2025-07-24"
+      },
+      "raw_cells": [
+        "9935",
+        "慶豐富",
+        "0001.80000000",
+        "114/07/02",
+        "114/07/03",
+        "114/07/08",
+        "114/07/24",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 8",
+      "source_id": "c21-yuanta-date-cash-page-17",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "7e32998b95d68ab90b1a53ccddbdbcb73604099c9f883783a60385bd8d520bf2",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:14.037255+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "6873",
+      "model_effective_date": "2025-04-01",
+      "issuer_name": "泓德能源",
+      "fields": {
+        "real_ex_date": "2025-04-01",
+        "cash_total_per_old_share": "5.25940226",
+        "last_transfer_date": "2025-04-04",
+        "record_date": "2025-04-09",
+        "cash_payment_date": "2025-04-23"
+      },
+      "raw_cells": [
+        "6873",
+        "泓德能源",
+        "0005.25940226",
+        "114/04/01",
+        "114/04/04",
+        "114/04/09",
+        "114/04/23",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 10",
+      "source_id": "c21-yuanta-date-cash-page-20",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "6401879bdef90466e775c700012793d60c28d0c20422302b90ed374abe6aaf81",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:23.442915+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "6230",
+      "model_effective_date": "2024-08-22",
+      "issuer_name": "尼得科超眾",
+      "fields": {
+        "real_ex_date": "2024-08-22",
+        "cash_total_per_old_share": "1.053",
+        "last_transfer_date": "2024-08-25",
+        "record_date": "2024-08-30",
+        "cash_payment_date": "2024-09-13"
+      },
+      "raw_cells": [
+        "6230",
+        "尼得科超眾",
+        "0001.05300000",
+        "113/08/22",
+        "113/08/25",
+        "113/08/30",
+        "113/09/13",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 10",
+      "source_id": "c21-yuanta-date-cash-page-22",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "be30096ef455ff164f772effeeafbf74df39a90492c83de661ac719f2ee981b8",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:29.840658+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "2481",
+      "model_effective_date": "2024-08-02",
+      "issuer_name": "強茂",
+      "fields": {
+        "real_ex_date": "2024-08-02",
+        "cash_total_per_old_share": "1.2",
+        "last_transfer_date": "2024-08-05",
+        "record_date": "2024-08-10",
+        "cash_payment_date": "2024-08-30"
+      },
+      "raw_cells": [
+        "2481",
+        "強茂",
+        "0001.20000000",
+        "113/08/02",
+        "113/08/05",
+        "113/08/10",
+        "113/08/30",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 10",
+      "source_id": "c21-yuanta-date-cash-page-23",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "e78d1bb5af9b216af5a9ac8825cd3ade3483b71891b2c0e94c645dee39064f6d",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:32.798582+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "1783",
+      "model_effective_date": "2024-07-23",
+      "issuer_name": "和康生技",
+      "fields": {
+        "real_ex_date": "2024-07-23",
+        "cash_total_per_old_share": "0.99873133",
+        "last_transfer_date": "2024-07-24",
+        "record_date": "2024-07-29",
+        "cash_payment_date": "2024-08-16"
+      },
+      "raw_cells": [
+        "1783",
+        "和康生技",
+        "0000.99873133",
+        "113/07/23",
+        "113/07/24",
+        "113/07/29",
+        "113/08/16",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 13",
+      "source_id": "c21-yuanta-date-cash-page-24",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "23a2aacf9fc621f0a6b97acb40537927600aff0d4b73383e46ecf6146e187912",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:35.717085+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    },
+    {
+      "code": "8261",
+      "model_effective_date": "2024-07-17",
+      "issuer_name": "富鼎先進",
+      "fields": {
+        "real_ex_date": "2024-07-17",
+        "cash_total_per_old_share": "2.48833407",
+        "last_transfer_date": "2024-07-18",
+        "record_date": "2024-07-23",
+        "cash_payment_date": "2024-08-06"
+      },
+      "raw_cells": [
+        "8261",
+        "富鼎先進",
+        "0002.48833407",
+        "113/07/17",
+        "113/07/18",
+        "113/07/23",
+        "113/08/06",
+        "上市"
+      ],
+      "raw_headers": [
+        "證券代號",
+        "公司名稱",
+        "每股現金 股利(元)",
+        "除息 交易日",
+        "最後 過戶日",
+        "除息 基準日",
+        "發放日",
+        "市場別"
+      ],
+      "unit_basis": "EXPLICIT_PER_SHARE_CURRENCY_HEADER",
+      "locator": "HTML desktop row 8",
+      "source_id": "c21-yuanta-date-cash-page-25",
+      "source_url": "https://www.yuanta.com.tw/eYuanta/agent/AgentAPI/InterestInfo",
+      "source_sha256": "9cd632f24e1217f1f1e47b75ae3a79d9d7273f3047b30e3e8e99a6ad0a68b9cb",
+      "source_form": "SAVED_PUBLIC_FORM_POST_BODY",
+      "logical_query_code": "",
+      "logical_query_date_range": [
+        "2017-01-01",
+        "2026-10-12"
+      ],
+      "captured_at_utc": "2026-10-27T10:09:39.259863+00:00",
+      "vintage_status": "CURRENT_RETRIEVAL_NOT_FIRST_VINTAGE_CERTIFIED"
+    }
+  ]
+}

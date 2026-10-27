@@ -1,0 +1,21 @@
+{
+  "checkpoint": 20,
+  "status": "DELIVERED_TASK_CONTINUES",
+  "writer_status": "ACTIVE",
+  "writer_stopped": false,
+  "goal_met": false,
+  "completion_sha": null,
+  "research_units_total": 51,
+  "account_batches": 31,
+  "zero_account_audits": 20,
+  "wallets_total": 45,
+  "new_accounts": 0,
+  "old_accounts_replayed": 0,
+  "new_tests_PASS": 18,
+  "total_test_evidence": 213,
+  "report": "BRIDGE_REPORT.md",
+  "full_pair_admitted": false,
+  "CI": "NOT_RUN",
+  "LIVE": false,
+  "background_running": false
+}

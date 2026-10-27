@@ -14,10 +14,12 @@
     "CODE/real_share_runtime_20261027.py": "0358552fc372e55772dc7a424eb26682365821fb9b4b1bc9774ee29d0f8c5c68",
     "tools/rights_gfortune_20261027.py": "9e6659322cb9ef17f702d0714cbebdbbf428be5825d00d94eb90c8acce921fc5",
     "tests/test_real_share_runtime_20261027.py": "735e21d227b681f93e5e1a464e72bda30626086404de5db68727a25c63a32a33",
-    "tests/test_rights_gfortune_20261027.py": "42e5f4439e09edf39eed943589a86ae518818857d2709bfa0a76bbeb1f6f40b9"
+    "tests/test_rights_gfortune_20261027.py": "42e5f4439e09edf39eed943589a86ae518818857d2709bfa0a76bbeb1f6f40b9",
+    "RESULTS/c1-target-research-20261026/RUNTIME_SLACK_DELIVERY.json": "6a503ad03e06ac61e90325bde16506a3290538eb6a623402c79677be98f85451"
   },
   "old_wallet_replays": 0,
   "new_accounts": 0,
   "CI": "NOT_RUN",
-  "Slack_delivery": "PENDING_ACTUAL_PROGRESS_REPORT"
+  "Slack_delivery": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
+  "Slack_receipt": "RUNTIME_SLACK_DELIVERY.json"
 }

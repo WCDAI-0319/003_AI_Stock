@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "share-bridge-final-check",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "8f9b661c2b37d0545070567a60af1a15b890836d462aa3c0fccb54879ecc4ab8",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_BOUNDED_NO_NEW_BLOCKING_FINDING_KEEP_ALL_EXPLICIT_LIMITS",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

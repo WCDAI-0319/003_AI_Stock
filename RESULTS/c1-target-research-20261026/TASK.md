@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: BLOCKED
-writer_status: STOPPED
-writer_stopped: true
+status: RUNNING
+writer_status: ACTIVE
+writer_stopped: false
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -17,7 +17,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 43
+research_rounds_used: 53
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -26,14 +26,14 @@ current_historical_multiple: 160.32657409440688
 current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
-phase: USER_SELECTED_160X_BASELINE_NEXT_STAGE
-phase_status: DELIVERED
-readiness: PAPER_PREPARATION_ONLY_NOT_STARTED
+phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
+phase_status: BENCHMARK_SOURCE_ADMISSION_PREFLIGHT_RUNNING
+readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/BASELINE160_NEXT_STAGE_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/EVENT_ADAPTER_REPORT.md
 
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
@@ -788,3 +788,34 @@ B049 runtime: newstandaloneclone-commitframes andtaggedDecimal/tuple/set snapsho
 50units31accountbatches19zeroaudits/45wallets/195test evidence. C18documents/code unchanged; newC19source/runtime separate. goalfalse/completionnull, fullpairnotadmitted. CurrentwriterACTIVE, ordinarynextworkcontinueswithoutnewGO; no backgroundcapability, CI/LIVE/newprice/paidAPI.
 
 B050 predeclare zero-wallet own-state planning/execution integration. New separate CODE module andaffectedsyntheticcases; preservealloldcode andfixed160/0050signals/costs. Bridgeexistingcontroller/Planner to ownpriorNAV, explicitlydistinguish economicexposurefromtradableinventory andconfirmedtradecash; cap15actualtickets andunifiedpreopenreservations, excludeunpaiddividendsfrombuyingpower. ReusefrozenOHLCexecutionkernelwithoutsyntheticfactorblock, replayonlysmallsyntheticfixtures, notoldresearchwallets. Qualifiedaction/capture clocks explicit; unsupportedrights failclosed. Persist ownfullbookandcontroller/plannerstate, rawmarks anddependencies for newmodelonly. Sourcegapsstillblocknewperformanceadmission, butdonotblockthisindependentintegration. No newwriter/fork/scheduler/generalGO.
+
+C19source403fc724remoteMATCH/cleantree; actualSlackprogress1793091212.907219/22repliesvisible/reportlinkexact, snapshotreceipt saved. No read/acceptanceclaim, no redispatch ormentiontrigger; nextB050currentlysameoriginal66turn. RoadmapLFlineendingspreservedbeforefirstpush; ownunpublishedcommitamendedonlyfornewline-onlynoise,no publishedhistoryrewrite.
+
+
+B050 current18syntheticcasesPASS andboundedsecondreviewnofurtherblockingfinding; originalfixed160classchainwithtoyfeatures tested. ThreefindingsRED/GREENfixed: freshpostactionmark, exactgross/fee/duecash/dividendseparate reconciliation, decisionchain/source/parameter binding. Actualexistinggeneratedwrappersrequiretwoexplicitknownlabels plusoriginalclass-source andactualcode structure; marshal interning falsemismatch reproduced(allsemanticcodeattributes equal), stabletypedcode structurefix. Newwrapper restoresoptional_source_exposureabsenceafterfailedactualchainstep, oldcodeunchanged. Wholefundedmarket15ticketkernelonly, no realwallet/performance/newsignal.
+
+B051 predeclare one bounded normal public-form retrieval for6873cash. Browser query currentlyUNKNOWN/CDPcontroltimeout, no source-denial observed. Actualpublic form action is /eYuanta/agent/AgentAPI/InterestInfo; actualHTML shows stock querySelectType1 anddatequery2. Newmethod may use onefresh anonymoussession GET to that exactpublishedform-action URL (not previouslyrawGET), then one ordinary read-only formPOST for6873, no user/browsercookies/login/accountcredentials/accesschanges. Anonymous site-issued anti-CSRF token/cookie, ifrequired, staysonlyprivateprocessmemory; notprinted/tracked/reusedascredentials. Thisreplacescurrentbrowser-controlmethod, notforbiddenTWSE/MOPS/a-power/proxy access. Recordone logicalstepbeforeattempt; unknown/deniedresponse preserved, no blindPOSTresend orURLvariants. Onlyexact334seedcode/exdate matches maybeaccepted. PublicformnormalGET/POST protocolwithinexistingfreeprimaryscope; no paid/newAPI ordata-permission expansion.
+
+B051cash actualnormalanonymousformPOST succeeded:6873cash2025-04-01 total5.25940226/pay4-23 matchesC17components;2026-08-25cash2.53772939/pay9-22. Site-issuedanonymousCSRFhandledinprivateopeneronly,nouser/browsercredentials. Exactpublishedstocknav302canonicalExRights2Info reviewedandactualformactionconfirmed; extendone6873stockformquerysameboundednormalprotocol, notnewissuer/deniedhost. Oldrawclaimsnotrewritten; newprimarytotal/datebindingbeforeanyresolution.
+
+B051validatedpublishednormalformprotocol nowreturns6873exactcodes/E/date/total; stockqueryreturns142.08472580 under盈餘(仟股), recordedrawunitseparatebeforeinterpretation. ExtendonceeachtoalreadyknownYuantaagents8261/9935within334seed. ThisisnewnormalHTTPformmethodafterbrowser-controlfailureand8261unfilteredGET, preservepriorattempts/UNKNOWN, no source-denialbypass, no native/projectdispatchresend, no retryafterthisstep. Eachrootreceiptpercode stable andneveroverwritten; no user/browsercookiesorcredentials/paidAPI/newpopulation. Exactmatchingonly; currenttableabsencewillnotbezeroorfullhistoryNO_DATA.
+
+B051 further bounded source route: published Yuanta SetType(2) date-query form is distinct from code-query(1), whose observed results only cover recent years. One normal date-query POST for cash with existing2017-01-01..2026-10-12 range, no invented hidden endpoint/date limit/security changes; response incidental otherissuers remain local, only exact334seed event keys can become evidence. Stable receipt/no resend after UNKNOWN. This tests historical coverage once, not a claim completearchive. Separately use cached LOTES public navigation act=contact once (or reuse exactcachedreceipt) to identify3533 appointedregistrar; no deniedhosts/auth or newmarketprices. Root sole collector; B/oldwallets unchanged.
+
+B051datequery actual200 firstpage20rows/publicpagination30pages; this is paginated, not proof historicalabsence. No coverage/zero inferred from unvisitedpages. LOTEScached-navigation contact actual200 names永豐金股務; publicly indexed appointed registrar dividends URL may now be inspected once. Historical3533date mismatch seen only secondarydiscovery(not accepted evidence), preserve3533seed8/4 and investigate primarymapping separately; no nearest/year overwrite.
+
+B051SinoPac publicrenderedpage shows current/future dates only,4pages and no historical/date/code controls inobservedDOM; no login/privateAPI attempted, no historicalNO_DATA claim. Nextsingle issuerpublished2024annualreport PDF fromcached LOTESshareholderslink1718697352763626775.pdf to test2023actualeventtype/timing; one GET/reusecached, rootparseonlynoaccount. Modeldate/actualdate remain separate if primary mismatch; require explicitmapping evidence before adaptation.
+
+B051source boundary actual: SinoPac company3533配股配息 link navigatedto login with 股東請先登入; no login/credential/privateendpoint attempt. Annualreportpage124confirmscashincreaseprice660 andcapitalbase2023-04-07, page125shows2023cash25.18 rounded financialstatement, butneither is actualex/paynotice; keepunbound context/no invented3533seedmapping. OnepublishedYuanta datequery last-page30 (actualHTML postPage(30)/PageIndex) to assess archivebounds, distinctpaginatedstepnotretry; no laterpages/datevariants ifunavailable.
+
+B051 lastpage30 actual200 ends2023-12-25, currentdatequery archiveis30publicpages. Complete onlyremainingpublishedpages2..29 onceeach at2s spacing, freshanonymousnormalform state perstep/stableperpagereceipt; no login/deniedsource/newpopulation or arbitraryURLgrid. Sourceparser add3boundeddatequerytests firstRED; validate publishedSelectType2/exdateSelectMode1/range, exact334keyfilter andout-of-range response failclosed. Incidentalnonseedrows stayignoredlocal/notpublished. This completes thisspecificarchivepagination, doesnotclaim wholemarket/historycoverage.
+
+B05018PASS finalized unchanged; B05130datepages plus4codeforms completed,23normalizedsourceclaims/16events/6codes/69changedfields, E111->123/P73->85/record27->40/partial209->218.10sourcecasesPASS/223cumulativeevidence=195prior+18bridge+10parser,52units31accountbatches21zeroaudits/45wallets. Original13rawcashconflicts preserved; cashTOTAL15separatepreciseclaims andstockdeclaredratio1contextbound. No newperformance/source-complete claim.
+
+B052 predeclare zero-account source-to-cash-component adapter andaffectedsyntheticchecks. Rootsolecoder/calculator; originalmainmapping/INPUT unchanged. Bind approvedseed(code,modeldate), explicitactualex/pay/amount plusarchivedsourceURL/SHA/locator; preferexplicitTOTALsemanticfield withoutrewritingrawCONFLICT. Exactcalendar previousclose capture isdeclared research eligibilityrule, paydateCLOSE/grossunrounded explicitresearchclock, notindividualbank/tax/roundingcertification. Cashcomponents maycompile independently ofunknownstock/subscriptioncomponents; full-event/fullpairadmission staysfalse. firstvintage/bankrecords notblanketprerequisitesfor retrospectiveaccounting. Rejectunbound/exmismatch/missingorconflictingterms; exbeyondcutoffreject, payaftercutoff remainsreceivable. No newwallets/fullperiodsimulation/oldresultreplay.
+
+B052 source/cash reviewer packet prepared for originalhistory_structural_review, acceptedASTRA_MEDIUM/observedUNKNOWN. Exactnewcode/tests anddeclaredhelperdependencies only; no sharedraw/calculations/writes. Current10parser+9adapterPASS, futurehelperfinal notyetclaimed.
+
+B052 finalized11adapterPASS afterP2review RED/GREEN pluslegacyprovenanceboundary regression. Current334offlinepreflight79cashcomponentscompiled/16explicitzero/239notcompiled (197noE/36noP/6cashunknownconflict). Original2461receiptACCESSflag retained; savedHTTP200bodySHA/publictable re-read only, no sourcequery/securityinteraction; explicitcurrentallowlist proof added for8rows. 53units31accountbatches22zeroaudits/45wallets/234test evidence=195prior+18+10+11.43actualhelperfinals38CALL_BOUND5historicalunbound/onlyoriginaltwo/allcomplete. Nonewaccount/performance/CI/LIVE; source/executionbranch staysACTIVE.
+
+B053 predeclare source admission for0050alone: inspect existing20cash+1integer4for1split, unchangedcombinedpanel/sourcecalendar/benchmarksettings only. If necessaryclocks/units/source bindings fullysupport thisasset, prepare1newbenchmark fullhistory+own2026 continuous identity, exactsource/codecase STARTED once before anyaccountcall, independentlysaved-fill/action accounting; no new160strategy untilits encounteredrightsqualify, no oldidentity replay, no newprices/enddate/fullpairclaim. 0050 standalonecalculation isindependent usefulbenchmark progress withinoriginalminimum-pair authority, not winnerselection ornewrisk/capitalpolicy. CurrentlyADMISSION_ONLY/0accountsstarted; materialblocker staysspecific.

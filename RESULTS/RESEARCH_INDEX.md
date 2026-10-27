@@ -1,5 +1,11 @@
 # 研究、結論與歷史索引
 
+C22 [現金事件接線](c1-target-research-20261026/EVENT_ADAPTER_REPORT.md)：11項案例PASS，79現金組件／16明示零，整事件／完整新績效未准入。
+
+C21 [公開股務表單增量](c1-target-research-20261026/FORM_SOURCE_REPORT.md)：30日期頁＋4代碼表單，16精確事件／69欄位增量，現金支付日85；10項解析案例PASS。
+
+C20 [自有帳戶下單與帳務接線](c1-target-research-20261026/BRIDGE_REPORT.md)：18項案例PASS，固定160類別鏈加toy features，0舊帳戶重播。
+
 C19 [帳務frame／快照與2421來源](c1-target-research-20261026/RUNTIME_REPORT.md)：17＋6新案例PASS，認購繳款窗首次取得，普通股交付仍缺；同回合續接controller／Planner，45帳戶不變。
 
 C18 [原股務資料增量](c1-target-research-20261026/NOTICE_INCREMENT_REPORT.md)：23來源記錄／21事件，現金發放日73、股票發放日13；11新增測試PASS，完整新實股帳仍缺精確事件條款，原45帳戶不變。
