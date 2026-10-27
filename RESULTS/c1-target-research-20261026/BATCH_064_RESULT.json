@@ -1,0 +1,9 @@
+{
+  "batch": 64,
+  "status": "SAVED_PRECISION_METHOD_AUDIT_COMPLETE_STRICT_SOURCE_CONFLICTS_UNRESOLVED",
+  "cash_conflict_events_audited": 6,
+  "research_only_choices": 3,
+  "strict_conflicts_resolved": 0,
+  "new_accounts": 0,
+  "new_tests": 0
+}

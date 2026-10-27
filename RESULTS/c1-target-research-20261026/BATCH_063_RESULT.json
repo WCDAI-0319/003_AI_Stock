@@ -1,0 +1,13 @@
+{
+  "batch": 63,
+  "status": "BOUNDED_DISCOVERY_AND_MOMO_SOURCE_INCREMENT_COMPLETE_FULL_BOOK_SOURCE_BLOCKED",
+  "helper_company_directions": 12,
+  "root_new_HTTP_GETs": 3,
+  "root_rendered_named_modals": 2,
+  "source_event_records": 2,
+  "exact_seed_events": 1,
+  "new_known_nonfinal_source_fields": 11,
+  "new_strict_cash_payment_dates": 0,
+  "new_accounts": 0,
+  "new_tests": 0
+}

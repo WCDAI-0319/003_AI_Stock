@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "cash-precision-source-method-review",
+  "native_admitted": true,
+  "agent_id": "/root/history_structural_review",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "7ba7ca71a9984844b4204df5848c8aa1db096ac353a1cbdf56bf945c2fa12ff5",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "**窄範圍接受：可作為三筆 3588 的「發行人公布值優先」研究假設；不能標示為來源衝突已解決或最終支付率已證實。**\n\n依[草稿](C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/RESULTS/c1-target-research-20261026/CASH_PRECISION_METHOD_DRAFT.json)，依據不只是小數位相容：root 記錄了「元／股」、單一「現金股利」欄，以及三筆各自明示的除息日、發放日，並保留本文與衍生結果雜湊。這足以支持**選用該發行人表列現金股利作為研究輸入**。\n\n採用時須保持以下界線：\n\n- `cash_total` 應明示為該單一現金股利欄的語意映射及研究來源優先選擇，不能用新欄位名稱掩蓋同一經濟金額仍存在的來源差異。\n- 原 generic `CONFLICT`、兩個來源值及版本差異保持未解。更多小數位不能證明較終局、較晚修訂，或 TWSE 確實截位。\n- 若要升格為「已確認最終適用率」，仍缺明確最終／調整後發放公告，或來源版本關係的證據；目前表頭與日期不能單獨證明。\n- 此判斷不延伸至 2421、2461、6235；分列資本現金的破折號不得當零。\n\n**證據限制：** 只讀草稿；表頭、日期與來源驗證均為 root 的正規化陳述，未獨立讀取原文。未計算、寫入、聯網或認證實際付款、來源完整性與績效。\n\n**Native runtime：** requested ASTRA_MEDIUM 保持不變；observed runtime／model／effort 均為 **UNKNOWN**。",
+  "integration_decision": "ACCEPT_NARROW_RESEARCH_ASSUMPTION_ONLY_NO_STRICT_CONFLICT_RESOLUTION",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "parent_resolution": "Three3588issuer rates maydefineanexplicit research-source preference scenario, but notconfirmedfinalcashrates orstrictconflictresolution. No normalcash_total override, no newbook/research performance. Other3casesstayunresolved; capitalcashdashnotzero."
+}

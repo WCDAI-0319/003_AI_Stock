@@ -1,0 +1,280 @@
+{
+  "records": [
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "fields": {
+        "real_ex_date": "2026-06-11",
+        "cash_total_per_old_share": "10",
+        "cash_announced_total_amount": "2649752750",
+        "cash_notice_date": "2026-05-27",
+        "last_transfer_date": "2026-06-12",
+        "book_closure_start": "2026-06-13",
+        "book_closure_end": "2026-06-17",
+        "record_date": "2026-06-17",
+        "cash_originally_scheduled_payment_date": "2026-07-13"
+      },
+      "source_id": "momo_20260527_rendered",
+      "source_url": "https://corp.momo.com.tw/investor/announcemet",
+      "source_sha256": "9760f3fc4cb6982ea4372e2757b5231d00e4b21f52e00bb402670400896b10db",
+      "source_form": "ROOT_OBSERVED_RENDERED_MODAL_DOM",
+      "locator": "Namedissuerpublishedmodal numberednoticefields",
+      "date_basis": "EXPLICIT_EX_DATE_AND_INITIAL_OR_CONDITIONAL_PAYMENT_DATE; NOT_ACTUAL_P_INFERENCE",
+      "parent_source_sha256": null
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "fields": {
+        "cash_payment_condition_notice_date": "2026-07-09",
+        "cash_conditional_deferred_payment_date": "2026-07-14",
+        "cash_payment_condition": "ONLY_IF_TYPHOON_CLOSURE_DELAYS_CLEARING_AND_FINANCIAL_INSTITUTION_OPERATIONS; OTHERWISE_ORIGINAL_20260713"
+      },
+      "source_id": "momo_20260709_rendered",
+      "source_url": "https://corp.momo.com.tw/investor/announcemet",
+      "source_sha256": "5049228bee536456dbcff5032c701da6931dc9a9976e39e6ca292117051000f4",
+      "source_form": "ROOT_OBSERVED_RENDERED_MODAL_DOM",
+      "locator": "Namedissuerpublishedmodal numberednoticefields",
+      "date_basis": "EXPLICIT_EX_DATE_AND_INITIAL_OR_CONDITIONAL_PAYMENT_DATE; NOT_ACTUAL_P_INFERENCE",
+      "parent_source_sha256": "9760f3fc4cb6982ea4372e2757b5231d00e4b21f52e00bb402670400896b10db"
+    }
+  ],
+  "field_changes": [
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "cash_notice_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-05-27",
+        "status": "KNOWN",
+        "values": [
+          "2026-05-27"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "cash_total_per_old_share",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "10",
+        "status": "KNOWN",
+        "values": [
+          "10"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "book_closure_start",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-06-13",
+        "status": "KNOWN",
+        "values": [
+          "2026-06-13"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "cash_payment_condition_notice_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-09",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-09"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "last_transfer_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-06-12",
+        "status": "KNOWN",
+        "values": [
+          "2026-06-12"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "cash_announced_total_amount",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2649752750",
+        "status": "KNOWN",
+        "values": [
+          "2649752750"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "book_closure_end",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-06-17",
+        "status": "KNOWN",
+        "values": [
+          "2026-06-17"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "cash_originally_scheduled_payment_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-13",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-13"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "cash_payment_condition",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "ONLY_IF_TYPHOON_CLOSURE_DELAYS_CLEARING_AND_FINANCIAL_INSTITUTION_OPERATIONS; OTHERWISE_ORIGINAL_20260713",
+        "status": "KNOWN",
+        "values": [
+          "ONLY_IF_TYPHOON_CLOSURE_DELAYS_CLEARING_AND_FINANCIAL_INSTITUTION_OPERATIONS; OTHERWISE_ORIGINAL_20260713"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "record_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-06-17",
+        "status": "KNOWN",
+        "values": [
+          "2026-06-17"
+        ]
+      }
+    },
+    {
+      "code": "8454",
+      "model_effective_date": "2026-06-11",
+      "field": "cash_conditional_deferred_payment_date",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-14",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-14"
+        ]
+      }
+    }
+  ],
+  "source_records": 2,
+  "exact_seed_events": 1,
+  "new_known_fields": 11,
+  "strict_cash_payment_date_unchanged": true,
+  "actual_payment_date": null,
+  "initial_date": "2026-07-13",
+  "conditional_date": "2026-07-14",
+  "condition_unresolved": true,
+  "government_condition_sources": [
+    {
+      "id": "c33-dgpa-20260713-index",
+      "url": "https://www.dgpa.gov.tw/information?pid=13040&uid=374",
+      "primary_authority": "government_closure_calendar",
+      "purpose": "ResolveonlypublishedMomo8454cash-paymentcondition; no quote/financialsignal/calendarreplacement",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/a3f9cdb5d0cd9ae5edf599a9",
+      "requested_at_utc": "2026-10-27T12:13:22.015384+00:00",
+      "collector_sha256": "b02f45515b63727be064cec9fcf44cbb042cc59fa6217746040354d1d0b179e9",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e67719e8a584c031a06a076f8a2ee36d3456ef4e0839bf4260131728a1618df3",
+      "bytes": 37789,
+      "encoding": "utf-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "c33-dgpa-20260713-attachment",
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202607%2F2e27cafd-1c42-41fc-a912-7209df5bff75.html&name=nds.html&nfix=",
+      "primary_authority": "government_closure_calendar",
+      "purpose": "ResolveonlypublishedMomo8454cash-paymentcondition; no quote/financialsignal/calendarreplacement",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/6c91646c086c64537b97dd44",
+      "requested_at_utc": "2026-10-27T12:13:22.384579+00:00",
+      "collector_sha256": "b02f45515b63727be064cec9fcf44cbb042cc59fa6217746040354d1d0b179e9",
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "d6c43e0107cf447f91ac66089f40574cc4476013fd701bcd01528ef6b3deaa9e",
+      "bytes": 15583,
+      "encoding": "UTF-8",
+      "replacement_characters": 0
+    }
+  ],
+  "government_scope_limit": "DGPAattachment lists publicoffice/schoolclosures inlimitedHsinchu/Miaolilocations; privatefinancialinstitutions notcertified by thisscope. No absence-of-Taipeientry orprice-calendar inference tobank/clearingoperation.",
+  "source_notices_complete_amendment_chain": false,
+  "full_event_admitted": false
+}

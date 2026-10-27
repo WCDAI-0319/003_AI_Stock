@@ -1,0 +1,12 @@
+{
+  "status": "SENT_AND_VISIBLE_IN_ORIGINAL_THREAD",
+  "source_commit": "9623474681a577731bb4efc7409f656e5913a7e7",
+  "channel_id": "C0C866E6LJF",
+  "thread_ts": "1793050979.884279",
+  "message_ts": "1793102668.638299",
+  "message_url": "https://wcdai.slack.com/archives/C0C866E6LJF/p1793102668638299?thread_ts=1793050979.884279&cid=C0C866E6LJF",
+  "read_or_acceptance": "UNKNOWN",
+  "composer_empty_after_send": true,
+  "screenshot_sha256": "e58a72b71c3e612444233e33b6a32bb05b1411adad7ea8660cbb01d8a241ac3d",
+  "no_redispatch": true
+}

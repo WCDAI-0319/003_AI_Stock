@@ -1,0 +1,305 @@
+{
+  "six_facts": [
+    {
+      "code": "3588",
+      "E": "2021-09-02",
+      "P": "2021-10-08",
+      "old_generic_cash_status": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "0.599525",
+          "0.59952561"
+        ]
+      },
+      "original_cash_claims": [
+        {
+          "value": "0.599525",
+          "source_id": "twse-rights-3588-20210902",
+          "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=3588&T1=20210902&response=json",
+          "source_sha256": "2c5266818361011ee8ff3fe8306ce180ee75ac435451d200bdd3db329f3c2176",
+          "locator": "TWSE exact 12-field response; see raw_fields in query results",
+          "date_basis": "PUBLIC_UI_DATE_QUERY; DATE_NOT_ECHOED_IN_RESPONSE"
+        },
+        {
+          "value": "0.59952561",
+          "source_id": "3588-dividend",
+          "source_url": "https://www.leadtrend.com.tw/tw/investor/shareholder-services/dividend-information",
+          "source_sha256": "b8855e669c817a72e781d5bfe61cd87057ec712a77eaa512707356c476915402",
+          "locator": "transposed table column 5",
+          "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+          "derivation_sha256": "2699884db17686531d7060840dcdd283bf4ef72cae127fd28e55db6e8a553314"
+        }
+      ],
+      "proposal": "CANDIDATE_DIRECT_ISSUER_SINGLE_CASH_COLUMN"
+    },
+    {
+      "code": "2461",
+      "E": "2023-06-20",
+      "P": "2023-07-17",
+      "old_generic_cash_status": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "1.4785",
+          "1.478549"
+        ]
+      },
+      "original_cash_claims": [
+        {
+          "value": "1.478549",
+          "source_id": "twse-rights-2461-20230620",
+          "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=2461&T1=20230620&response=json",
+          "source_sha256": "0e69c384237dead4add43fd705029ed83562fa93890d366b90312a83b199d0fe",
+          "locator": "TWSE exact 12-field response; see raw_fields in query results",
+          "date_basis": "PUBLIC_UI_DATE_QUERY; DATE_NOT_ECHOED_IN_RESPONSE"
+        },
+        {
+          "value": "1.4785",
+          "source_id": "2461",
+          "source_url": "https://www.klasergroup.com/zh-hant/investors-shareholder-services/",
+          "source_sha256": "e1458a2bb1a8376ff6e407914b46eb7598c08ab598244eb844dfd975f99fbdee",
+          "locator": "row 4, column 1",
+          "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+          "derivation_sha256": "4912587221e3b991dc9568f3172d4316f2da9571ac17fe6875c4606782887f40"
+        }
+      ],
+      "proposal": "KEEP_UNRESOLVED"
+    },
+    {
+      "code": "3588",
+      "E": "2023-07-13",
+      "P": "2023-08-18",
+      "old_generic_cash_status": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "0.907216",
+          "0.90721673"
+        ]
+      },
+      "original_cash_claims": [
+        {
+          "value": "0.907216",
+          "source_id": "twse-rights-3588-20230713",
+          "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=3588&T1=20230713&response=json",
+          "source_sha256": "33a4eb3f0ad0928e38fe2c0072831d08d8a8e5279231f830056b878de0630175",
+          "locator": "TWSE exact 12-field response; see raw_fields in query results",
+          "date_basis": "PUBLIC_UI_DATE_QUERY; DATE_NOT_ECHOED_IN_RESPONSE"
+        },
+        {
+          "value": "0.90721673",
+          "source_id": "3588-dividend",
+          "source_url": "https://www.leadtrend.com.tw/tw/investor/shareholder-services/dividend-information",
+          "source_sha256": "b8855e669c817a72e781d5bfe61cd87057ec712a77eaa512707356c476915402",
+          "locator": "transposed table column 3",
+          "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+          "derivation_sha256": "2699884db17686531d7060840dcdd283bf4ef72cae127fd28e55db6e8a553314"
+        }
+      ],
+      "proposal": "CANDIDATE_DIRECT_ISSUER_SINGLE_CASH_COLUMN"
+    },
+    {
+      "code": "6235",
+      "E": "2025-03-21",
+      "P": "2025-04-23",
+      "old_generic_cash_status": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "1.2196",
+          "1.219664"
+        ]
+      },
+      "original_cash_claims": [
+        {
+          "value": "1.219664",
+          "source_id": "twse-rights-6235-20250321",
+          "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=6235&T1=20250321&response=json",
+          "source_sha256": "6016a59eebcb67dce01bc9eac3a3ecfa91186254f7f80c06e0a9a8686ed9bb25",
+          "locator": "TWSE exact 12-field response; see raw_fields in query results",
+          "date_basis": "PUBLIC_UI_DATE_QUERY; DATE_NOT_ECHOED_IN_RESPONSE"
+        },
+        {
+          "value": "1.2196",
+          "source_id": "c18-ctbc-cash-dividend",
+          "source_url": "https://ecorp.ctbcbank.com/cts/static/ag_dividend_printer.jsp",
+          "source_sha256": "ac8340b658018958e500f576bdc7605475cea0f48dac010e2c5251a1750aa310",
+          "locator": "HTML row 361",
+          "source_form": "SAVED_HTTP_BODY",
+          "date_basis": "EXACT_CODE_AND_EX_DATE_IN_SOURCE",
+          "retrieved_asof": "2026-10-27_NOT_FIRST_VINTAGE_CERTIFIED"
+        }
+      ],
+      "proposal": "KEEP_UNRESOLVED"
+    },
+    {
+      "code": "3588",
+      "E": "2025-07-10",
+      "P": "2025-08-15",
+      "old_generic_cash_status": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "1.197595",
+          "1.19759592"
+        ]
+      },
+      "original_cash_claims": [
+        {
+          "value": "1.197595",
+          "source_id": "twse-rights-3588-20250710",
+          "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=3588&T1=20250710&response=json",
+          "source_sha256": "18ebd05099108ea6617778648ae41c1a163e942d5dcf4bc864cd832dd78f31ab",
+          "locator": "TWSE exact 12-field response; see raw_fields in query results",
+          "date_basis": "PUBLIC_UI_DATE_QUERY; DATE_NOT_ECHOED_IN_RESPONSE"
+        },
+        {
+          "value": "1.19759592",
+          "source_id": "3588-dividend",
+          "source_url": "https://www.leadtrend.com.tw/tw/investor/shareholder-services/dividend-information",
+          "source_sha256": "b8855e669c817a72e781d5bfe61cd87057ec712a77eaa512707356c476915402",
+          "locator": "transposed table column 1",
+          "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+          "derivation_sha256": "2699884db17686531d7060840dcdd283bf4ef72cae127fd28e55db6e8a553314"
+        }
+      ],
+      "proposal": "CANDIDATE_DIRECT_ISSUER_SINGLE_CASH_COLUMN"
+    },
+    {
+      "code": "2421",
+      "E": "2026-06-10",
+      "P": "2026-07-02",
+      "old_generic_cash_status": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "5.24042",
+          "5.24042062"
+        ]
+      },
+      "original_cash_claims": [
+        {
+          "value": "5.24042",
+          "source_id": "twse-rights-detail-2421",
+          "source_url": "https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=2421&T1=20260610&response=json",
+          "source_sha256": "9997a27ce87ee1c8b738f518e204cec7140be30166dba37efd6c83da9ee35428",
+          "locator": "TWSE exact 12-field response; see raw_fields in query results",
+          "date_basis": "PUBLIC_UI_DATE_QUERY; DATE_NOT_ECHOED_IN_RESPONSE"
+        },
+        {
+          "value": "5.24042062",
+          "source_id": "2421",
+          "source_url": "https://www.sunon.com/download/investor/01/01-1/01-3.pdf",
+          "source_sha256": "e1e2589a5cadd604d6dadc5d4ea0f30e7016be5010318fbfebd1fe0ae74056fc",
+          "locator": "row PDF page 1 table 0 row 2, column 1",
+          "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+          "derivation_sha256": "7a9162f5288e78d7c7ea48facbff3adadb8ef7a00f78c75b1ce7025e09b5287a"
+        }
+      ],
+      "proposal": "KEEP_UNRESOLVED"
+    }
+  ],
+  "source_preference_choices": [
+    {
+      "code": "3588",
+      "model_effective_date": "2021-09-02",
+      "published_issuer_cash": "0.59952561",
+      "issuer_claim": {
+        "value": "0.59952561",
+        "source_id": "3588-dividend",
+        "source_url": "https://www.leadtrend.com.tw/tw/investor/shareholder-services/dividend-information",
+        "source_sha256": "b8855e669c817a72e781d5bfe61cd87057ec712a77eaa512707356c476915402",
+        "locator": "transposed table column 5",
+        "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+        "derivation_sha256": "2699884db17686531d7060840dcdd283bf4ef72cae127fd28e55db6e8a553314"
+      },
+      "old_generic": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "0.599525",
+          "0.59952561"
+        ]
+      },
+      "research_policy": "ISSUER_SINGLE_CASH_COLUMN_PREFERRED_RESEARCH_SCENARIO_ONLY",
+      "strict_cash_total_adopted": false,
+      "strict_source_conflict_resolved": false,
+      "final_rate_confirmed": false,
+      "scenario_compiled": false,
+      "account_run": false,
+      "policy_must_be_in_future_input_fingerprint": true
+    },
+    {
+      "code": "3588",
+      "model_effective_date": "2023-07-13",
+      "published_issuer_cash": "0.90721673",
+      "issuer_claim": {
+        "value": "0.90721673",
+        "source_id": "3588-dividend",
+        "source_url": "https://www.leadtrend.com.tw/tw/investor/shareholder-services/dividend-information",
+        "source_sha256": "b8855e669c817a72e781d5bfe61cd87057ec712a77eaa512707356c476915402",
+        "locator": "transposed table column 3",
+        "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+        "derivation_sha256": "2699884db17686531d7060840dcdd283bf4ef72cae127fd28e55db6e8a553314"
+      },
+      "old_generic": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "0.907216",
+          "0.90721673"
+        ]
+      },
+      "research_policy": "ISSUER_SINGLE_CASH_COLUMN_PREFERRED_RESEARCH_SCENARIO_ONLY",
+      "strict_cash_total_adopted": false,
+      "strict_source_conflict_resolved": false,
+      "final_rate_confirmed": false,
+      "scenario_compiled": false,
+      "account_run": false,
+      "policy_must_be_in_future_input_fingerprint": true
+    },
+    {
+      "code": "3588",
+      "model_effective_date": "2025-07-10",
+      "published_issuer_cash": "1.19759592",
+      "issuer_claim": {
+        "value": "1.19759592",
+        "source_id": "3588-dividend",
+        "source_url": "https://www.leadtrend.com.tw/tw/investor/shareholder-services/dividend-information",
+        "source_sha256": "b8855e669c817a72e781d5bfe61cd87057ec712a77eaa512707356c476915402",
+        "locator": "transposed table column 1",
+        "date_basis": "EXPLICIT_ISSUER_EVENT_DATE",
+        "derivation_sha256": "2699884db17686531d7060840dcdd283bf4ef72cae127fd28e55db6e8a553314"
+      },
+      "old_generic": {
+        "value": null,
+        "status": "CONFLICT",
+        "values": [
+          "1.197595",
+          "1.19759592"
+        ]
+      },
+      "research_policy": "ISSUER_SINGLE_CASH_COLUMN_PREFERRED_RESEARCH_SCENARIO_ONLY",
+      "strict_cash_total_adopted": false,
+      "strict_source_conflict_resolved": false,
+      "final_rate_confirmed": false,
+      "scenario_compiled": false,
+      "account_run": false,
+      "policy_must_be_in_future_input_fingerprint": true
+    }
+  ],
+  "review_event_sha256": "7ba7ca71a9984844b4204df5848c8aa1db096ac353a1cbdf56bf945c2fa12ff5",
+  "strict_resolutions": 0,
+  "new_normal_cash_total_overrides": 0,
+  "raw_generic_conflicts_preserved": 13,
+  "other_three_kept_unresolved": [
+    "2421/2026-06-10",
+    "2461/2023-06-20",
+    "6235/2025-03-21"
+  ],
+  "capital_cash_dash_not_zero": true,
+  "no_precision_mechanism_or_revision_finality_inferred": true,
+  "new_accounts": 0,
+  "new_tests": 0
+}

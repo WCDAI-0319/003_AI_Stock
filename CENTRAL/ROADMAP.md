@@ -1,5 +1,8 @@
 # C1 完整專案 Roadmap
 
+**C33/C34：完整新策略卡在可核驗原始條款，原Writer保留並停止等待資料。** 富邦媒原件含7/13／條件式7/14，未擅選日期；銘鈺索引3筆未升成原件；三筆精度來源選擇只列未執行研究假設。嚴格E328／付款86／現金組件80，65單位／46帳戶／263既有測試證據。goal_met=false、completion_sha=null，未啟CI／LIVE，未要求重選B或一般GO。[缺口與接續資料](../RESULTS/c1-target-research-20261026/SOURCE_INPUT_BLOCKER_REPORT.md)。
+
+
 C27–C32：六筆日期差異已核為原模型處理移轉；補三事件停過區間，集保公開查詢交叉確認泓德既知交付日。E328／付款86／現金組件80，策略新版仍未完成。63單位／46帳戶／263測試證據不變，同Writer續補一手事件條款；未啟CI／LIVE。[報告](../RESULTS/c1-target-research-20261026/SOURCE_CLOCK_PAYMENT_REPORT.md)。
 
 

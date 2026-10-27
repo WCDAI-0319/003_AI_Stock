@@ -1,0 +1,92 @@
+{
+  "root_new_HTTP_GETs": 3,
+  "root_cached_receipts_reused": 2,
+  "root_rendered_source_visits": 1,
+  "root_rendered_named_modals": 2,
+  "requests": [
+    {
+      "id": "c33-momo-payment-notice",
+      "code": "8454",
+      "url": "https://corp.momo.com.tw/investor/announcemet",
+      "purpose": "Actualpublishedissuerannouncementspelling; preservescheduledP and conditional postponement wording separately",
+      "primary_authority": "issuer",
+      "requested_at_utc": "2026-10-27T11:58:51.090994+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/70b9defb6e70acc2fe089ed1",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://corp.momo.com.tw/investor/announcemet",
+      "sha256": "65a37d88b59f4afdf35c6f29852b586b61b8da1568d367d44b4bccbcb6442ec7",
+      "bytes": 122248,
+      "retrieved_at_utc": "2026-10-27T11:58:52.979713+00:00",
+      "encoding": "UTF-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "c33-dgpa-20260713-index",
+      "url": "https://www.dgpa.gov.tw/information?pid=13040&uid=374",
+      "primary_authority": "government_closure_calendar",
+      "purpose": "ResolveonlypublishedMomo8454cash-paymentcondition; no quote/financialsignal/calendarreplacement",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/a3f9cdb5d0cd9ae5edf599a9",
+      "requested_at_utc": "2026-10-27T12:13:22.015384+00:00",
+      "collector_sha256": "b02f45515b63727be064cec9fcf44cbb042cc59fa6217746040354d1d0b179e9",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e67719e8a584c031a06a076f8a2ee36d3456ef4e0839bf4260131728a1618df3",
+      "bytes": 37789,
+      "encoding": "utf-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "c33-dgpa-20260713-attachment",
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202607%2F2e27cafd-1c42-41fc-a912-7209df5bff75.html&name=nds.html&nfix=",
+      "primary_authority": "government_closure_calendar",
+      "purpose": "ResolveonlypublishedMomo8454cash-paymentcondition; no quote/financialsignal/calendarreplacement",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/6c91646c086c64537b97dd44",
+      "requested_at_utc": "2026-10-27T12:13:22.384579+00:00",
+      "collector_sha256": "b02f45515b63727be064cec9fcf44cbb042cc59fa6217746040354d1d0b179e9",
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "sha256": "d6c43e0107cf447f91ac66089f40574cc4476013fd701bcd01528ef6b3deaa9e",
+      "bytes": 15583,
+      "encoding": "UTF-8",
+      "replacement_characters": 0
+    }
+  ],
+  "cached_MAPI_failure": {
+    "id": "4545",
+    "url": "https://www.mapi.com.tw/zh-Hant/investor/news",
+    "primary_authority": "issuer",
+    "purpose": "approved seed issuer archive; historical data only; source differences retained",
+    "requested_at_utc": "2026-10-27T03:23:49.829834+00:00",
+    "request_method": "GET",
+    "request_attempts": 1,
+    "status": "UNAVAILABLE_DO_NOT_RETRY",
+    "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/61c7e9efe45cf37b134a9a32",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "MAPI_new_request_sent": false,
+  "MAPI_indexed_witness_admitted": false,
+  "rendered_sources": [
+    {
+      "file": "momo_20260527_rendered.json",
+      "sha256": "9760f3fc4cb6982ea4372e2757b5231d00e4b21f52e00bb402670400896b10db",
+      "screenshot_sha256": "3ac1eb8bdb5cf727008026c2194f92f9b5847e80abb47ecf25a4fdffd1832b80"
+    },
+    {
+      "file": "momo_20260709_rendered.json",
+      "sha256": "5049228bee536456dbcff5032c701da6931dc9a9976e39e6ca292117051000f4",
+      "screenshot_sha256": "0c67f4fc790fcd337d4ac88c3daceb5973f6fca89f6c7c07578cf621047049e9"
+    }
+  ],
+  "no_private_API_or_denied_source_retry": true,
+  "full_statement_uses_root_snapshots_not_index_only": true
+}

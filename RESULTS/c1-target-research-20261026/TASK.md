@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: RUNNING
-writer_status: ACTIVE
-writer_stopped: false
+status: BLOCKED
+writer_status: RETAINED_SOURCE_BLOCKED
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -17,7 +17,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 63
+research_rounds_used: 65
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -27,13 +27,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: PRIMARY_PAYMENT_AND_DELIVERY_SOURCE_RESEARCH_RUNNING
+phase_status: WAITING_FOR_VERIFIABLE_PRIMARY_EVENT_INPUT
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/SOURCE_CLOCK_PAYMENT_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/SOURCE_INPUT_BLOCKER_REPORT.md
 
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
@@ -877,3 +877,13 @@ B061predeclare same334source-only savedpublicpayment-calendar inventory. Filenam
 B062predeclare one anonymous TDCCpublicformquery code6873 only, newprimarydepository source calibration againstalreadyknown2025deliverynotice. LandingpageactuallyexposesPOST /portal/zh/smWeb/qryPS with stockNo/code-mode and freshanonymoussiteissuedsecuritystate; no CAPTCHA/login observed. One privatecookiejar normalsetupGET+read-onlyPOST, no user/browsercookies/credentials, tokens notlogged/published, rawsetupignored. No hiddenAPI/guessedendpoint/denialbypass. PreserveexclusiveSTARTED/no automaticretry, inspectliteralresponsecolumns beforeanydateadmission. Onlyexistingseedterms admitted ifsourceeventidentity explicit; no delivery-to-ex/year/nearestjoin. Originalscope59/334/cutoff fixed,0newaccounts/quotes.
 
 B061actualfilenameonlyinventorynoTWT48/dividendcalendar matches inreadonlyDATA (rgexit1), no payloadread;1focusedTDCCquery/1rootpubliclandingGET200 exposesnormalcode/name/deliverydate form. B062actualprivatefreshsetupGET+onepublicPOST6873HTTP200,4literalbookentrydates/reasons;2025-08-29無償配股 exactlyconfirmsalreadyknownissuer2025-07-28eventdelivery viaownissuerexplicitdate, no yearjoin. Other3rowsnotmapped/admitted; sourcehasnoE/cashP/ordinarytradablecolumn. No cashpaymentdateornewknownfield, share_delivery13/tradable1/P86/E328unchanged. TDCCclassifiedcentral_depository, notexchange/issuer; oldcollectorandhashesnotmodified. Rawanonymoussecuritystateignored/private,nocredentials/usercookies/login.63units32accountbatches31zeroaudits/46wallets/263testevidence,0newaccounts/replays;helper49finals43bound5historicalunbound1currentunbound/allcompleted. Originalwriter continuesprimaryevent-payment linkage.
+
+B063predeclare one batched12issuer2383/2404/1455/3607/2543/2387/6477/4545/6120/4976/6753/8454 primarypayment discovery usingoriginalmethodhelper/requestedASTRA_MEDIUM. Exacttargetdatesembedded preparedpacket/callbeforeactualsend, onefocused directionandmax2actualpublished detailpagesperissuer; no prior9directionsrecheck/deniedhosts/guessedgrid/login ordatawork. StrongexactE/P sourceURL senttooriginalparentforrootsolecollection; finalper12limits. Originalpopulation/cutoff/writer unchanged,no newaccount orprices. C27-C32source9623474 pushed/readbackmatched/cleantree beforethisnextbatch.
+
+B064predeclare zero-account savedcashconflict/source-role audit only for6C26preflightcashamountblocked events withknownE/P: [('2421', '2026-06-10'), ('2461', '2023-06-20'), ('3588', '2021-09-02'), ('3588', '2023-07-13'), ('3588', '2025-07-10'), ('6235', '2025-03-21')]. Read onlyalreadyboundclaims andtheirprimarysavedbody/derivatives/receipts, audit per-shareunit/earnings+capitalcomponents/rounding/explicitrevisionlink. Preserveoldgeneric13CONFLICT/oldcohort andallaccounts. Only explicitunambiguous finalTOTALwithitsactualprimarylocator mayappendnewcash_total; otherwise recordboundedgap. No pricefactor/year/nearest inference/newsourcequery orsignal. Root solecollector/calculator/writer whileB063independentdiscoveryruns.
+
+B063rootMAPIcollectorreturnedoriginal03:23cached403(no newGET/no retry), exactrootbodyunavailable; helper3publishednotices stayindexedwitnessonly/notadmitted, no browser/proxy attempt ondeniedhost. MomoannouncementsrootnewGET1/currentdividendbodyreused; actualnormalrendered5/27E/Pnotice and7/9conditionalnotice savedtypedDOMsnapshots/screenshots. E6/11cash10/initialP7/13, laterconditionalP7/14ifbank/clearingclosureelse7/13. Preservebothdates andactualconditionUNKNOWN, notchoosebyprice-calendar/year/currentwebsiteabsence. One focusedofficialDGPA/clearingstatus discovery allowed asnecessaryevent-condition evidence only; no quotes/signals or deniedhostrequests.
+
+C33/C34actualfinalintegration:12issuerdiscoveryandprecisionreview bothCALL_BOUND=>51actualfinals45bound5historicalunbound1currentunbound/originaltwoallcompleted. RootMAPIcached403guardnotretried/indexed3noticesnotadmitted. Momofull5/27and7/9publicrenderednotices saved2snapshots/screenshots: E6/11/cash10/initialP7/13; conditionalP7/14onlyifclearing/banksdelayedotherwise7/13. DGPA2actualofficialbodies200bound/0replacement; publicoffice/schoolclosure scope doesnotcertifyprivatebank/clearingcondition, no price-calendar inference. 11nonfinalsourcefieldchanges, actualcashPstillUNKNOWN; strictE328/P86/cash80. Precision6audited,3Leadtrendissuer-ratechoices acceptedonlyasexplicitresearchassumption, notfinalrate/source-conflictresolution; no normalTOTALoverrides/scenario/account. Old13CONFLICT retained.65units32accountbatches33zeroaudits/46wallets/263test evidence;0newaccounts/tests/oldreplays. Fullstrategyneedsverifiableoriginaleventterms; inputpathquestion pending, no newGO/B choice.
+
+Actualexternalinputblocker reached, notordinarymodulecheckpoint: fullnewstrategy cannotadmitwithoutverifiedhistoricalE/cashP/bonus/subscription/fractionterms. OriginalfailedMAPI403/Merry2025canonical404 receipts preserved/noretry; indexednotices, conditionalMomoP and threeprecisionresearchchoices do notresolveformalinputs. Source_input_requirements334CSV saved; localInitial_FilesfilenameinventoryhasnoPDF/dividend/CAfiles, inputpathquestion pending. Notclaimallfreeprimarypaths exhausted; sourceavailability/originalfiles nowneeded forfullaccount. OriginalWriterretained/statusBLOCKED/writer_stoppedtrue/no backgroundaccountcomputation, allhelperscompleted. Currentnew0050COMPLETE preserved; newstrategyunstarted/unadmitted, goalfalse/completionnull. SameTASK/INPUT/Bscope andallpriorPASS retained; resumeonlysource/inputdelta onprovidedverifiablefiles, no newWriter/replay/GOreset.
