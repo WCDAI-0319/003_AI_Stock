@@ -17,7 +17,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-research_rounds_used: 57
+research_rounds_used: 63
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -27,13 +27,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: PAYMENT_AND_EVENT_DATE_MAPPING_SOURCE_RESEARCH_RUNNING
+phase_status: PRIMARY_PAYMENT_AND_DELIVERY_SOURCE_RESEARCH_RUNNING
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/SOURCE_CLOCK_PAYMENT_REPORT.md
 
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
@@ -857,3 +857,23 @@ B056predeclare zero-account historicalsaved-calendarprovenance audit. Existingca
 B056actual historicalsavedraw/9source_manifest hashes matchedoriginalCSV pointers; rawdate/codekeys equalderivedCSV, 275exactseedrows/179newKNOWNexdates; totalE328/334. HistoricalPIT_PROXY/late retrieval remains, noindependentcorroboration/firstvintageclaim.7newparserRED/GREENPASS; no network/account/oldreplay. Sourcepayment86unchanged; cashcomponentpreflight now{'COMPILED_CASH_COMPONENT_ONLY': 80, 'CASH_COMPONENT_NOT_COMPILED': 238, 'EXPLICIT_ZERO_CASH_COMPONENT_NOT_REQUIRED': 16}, gaps{'known unambiguous cash_payment_date required': 226, 'known unambiguous cash_per_old_share required': 6, 'known unambiguous real_ex_date required': 6}. Fullstrategy/pairnotadmitted; sameWritercontinues to source-pay/stock/subscription gap prioritization fromsaved334only.
 
 C25/C26review actualFINAL observed originalhelper; oneP2 acceptedinvalidrange regressionRED then16GREEN. No pre-dispatchformalpacket for thiscall, so actualFINAL keptUNBOUND/completion_verifiedfalse ratherthanclaimCALL_BOUND;47actualfinals41bound5historicalunbound1currentunbound. Originalsaved52claims identicalafterdateboundaryfix, revalidationseparatelybinds initial/finalparserhashes.57units32accountbatches25zeroaudits/46wallets/263testevidence;0newnetwork/accounts.328E/86P/80cashcomponents;6exactdategaps preserved. NextsameTASKlegalwork cash/source-pay and source/modeldate-lineageaudit fromsavedonly, no genericGO.
+
+B057predeclare zero-account same-source calendar-lineage diagnostic only. Read actual discovered existing_original/cache/history_deferred_events.csv + history_alignment_correction.json and raw_2026/coverage.json, bindtheirbytes and originalsource/combinedpanel identities; match onlyexplicitrecorded code+originaldate+effective_clock_date to6remainingseedkeys. Preservecalendar-source-date vsmodelprocessingdate distinction; no nearest-dateadmission, no originalsource/date/factor/account changes or hostquery. Diagnosis doesnotcertifyofficialrescheduling/closure noradmitfullreal-shareevents. Continuecash-payment discoveryfromexistingissuer/registrarpublicpaths separately; no newprices/GO.
+
+B058predeclare bounded publicissuer payment-source discovery for existing3406/2748seeds only. Already saved issuer pages pointpublichistoricalannual/meeting documents but no paymenttable. One focusedsearchperofficialissuerdomain for explicitcashdistribution/paynotices, no querygrid/guessedURL/privateAPI/deniedhostretry. Root independentlypreservebestactualprimarybody andexactE/P/rate-role match; proposals/year-only/secondarysnippet notadmitted. Existing59code334scope/cutoff unchanged, no financialsignal/quote extraction. No account replay.
+
+B059predeclare newthreeissuer6166/6491/2417 independentPRIMARYpayment discovery via originalmethodhelper, preparedpacket/call beforeactualsend; root remainssoledatareader/calculator/writer, sameacceptedASTRA_MEDIUM, no metadataobservation. ExistingMerry/Faraday/FDC/GSEOdirections not repeated. New3issuerphrasesevidence only; no newpopulation/quotes/credentials or deniedhosts.
+
+B057actual6/6source-vs-modelcalendar differences tracedtoexplicitoriginal frozenmappingrows andsamepanelactionfactor;77historicaldeferredrowsauditpolicy bound, currentforwardcoverage bound. 3533source8/3->model8/4;2365/6442source7/25->7/26;2722source10/2->10/4;3055/6477source2026/7/10->7/13. Thisisprocessinglineage, notofficialrescheduling/closure oractualrightsqualification. No real_ex_dateadoption/nearestjoin;328E/86P/80componentsunchanged. Saved-source-only,0newtests/accounts/network. C25/C26Slack sentvisible1793100369.625769/emptycomposer,readacceptanceUNKNOWN.
+
+B060predeclare newnonoverlapping2337/2615/3704PRIMARYpayment discovery, originalmethodhelper/preparedpacketcall, no datareads/calculation/writes/deniedhosts/previous6issuerrepeat. C29KGIpublishedentry403 isstrictboundary/no otherhost orproxy; AVerIR normalrenderoneattempt navigationtimedout/no observedtab, no repeat. RootintegratedC29actualCALL_BOUNDfinal,48actualfinals42bound5historicalunbound1currentunbound; sourcewitnessnottermadmission.
+
+B058actual2focusedofficialsearchqueries/1rootGET; GSEOmeetingnotice savedHTTP2001065572bytes/rawSHAverified/PDFlocalderivative, genericremittance/accountchange/AGM dates notsourceE/P. FDCindexed2025annualreportundeterminedP/proposal notrootadmitted.0neweventterms/tests/accounts. B059root2GETs saved6491issueragentauthority andKGIissuerliteralentry40317bytes, noalternatehost/proxy/retry; AVerIR oneactualnormalrendernavigationtimeout/noobservedtab, nofollowuprequest. HelperactualFINALCALL_BOUND/rootadoption0terms;48finals42bound5historicalunbound1currentunbound. E328/P86/cash80unchanged. B060new3issuerdiscoveryinprogress; originalrootcontinues.
+
+B060actualmethodFINALCALL_BOUND integrated49actualfinals43bound5historicalunbound1currentunbound/alloriginalhelperscompleted. Root5GETs: Zyxelsavedissueriframe/Macronixbody/MEGAissuerliteralentry302->literalindex.do->actualpublishedagencyA.do. Savedbanktable3exactexisting2026seeds2365/3704/6753; explicitE+closureintervals 6fieldchanges/6newKNOWNclosurefields, notcashP. Cashfieldunits heterogeneousandunlabelled, --/blanknotzero, allnotadmitted. IssuerZyxel2026label7/12notE7/6; equalsbankclosureendbutnotrenamedrecord. Macronixindexedannualrecorddate/payment witnessnotrootadmitted; ownrawbody hasnotable. SameE328/P86/cash80.61units32accountbatches29zeroaudits/46wallets/263testsreused unchanged. Fullstrategy/pairunadmitted, noall-free-exhaustion claim, originalWritercontinues.
+
+B061predeclare same334source-only savedpublicpayment-calendar inventory. Filename-onlyscan originalreadonly TW_Stock/DATA forTWT48U/dividendcalendar sourcepaths, thenonlyactualrelevantpointers/hash/metadata beforepayload; no quote/financialsignal read/import. One focused TDCCprimarypublicdividend-payment discovery query, no personalaccount/login/credentials, no MOPSproxy/deniedhostbypass/newquotes. Anyactualsourcecalendarfields onlyexactcode/E map, dates/pricepolicyunchanged, originalwriteronly. No full-free-exhaustion claim.
+
+B062predeclare one anonymous TDCCpublicformquery code6873 only, newprimarydepository source calibration againstalreadyknown2025deliverynotice. LandingpageactuallyexposesPOST /portal/zh/smWeb/qryPS with stockNo/code-mode and freshanonymoussiteissuedsecuritystate; no CAPTCHA/login observed. One privatecookiejar normalsetupGET+read-onlyPOST, no user/browsercookies/credentials, tokens notlogged/published, rawsetupignored. No hiddenAPI/guessedendpoint/denialbypass. PreserveexclusiveSTARTED/no automaticretry, inspectliteralresponsecolumns beforeanydateadmission. Onlyexistingseedterms admitted ifsourceeventidentity explicit; no delivery-to-ex/year/nearestjoin. Originalscope59/334/cutoff fixed,0newaccounts/quotes.
+
+B061actualfilenameonlyinventorynoTWT48/dividendcalendar matches inreadonlyDATA (rgexit1), no payloadread;1focusedTDCCquery/1rootpubliclandingGET200 exposesnormalcode/name/deliverydate form. B062actualprivatefreshsetupGET+onepublicPOST6873HTTP200,4literalbookentrydates/reasons;2025-08-29無償配股 exactlyconfirmsalreadyknownissuer2025-07-28eventdelivery viaownissuerexplicitdate, no yearjoin. Other3rowsnotmapped/admitted; sourcehasnoE/cashP/ordinarytradablecolumn. No cashpaymentdateornewknownfield, share_delivery13/tradable1/P86/E328unchanged. TDCCclassifiedcentral_depository, notexchange/issuer; oldcollectorandhashesnotmodified. Rawanonymoussecuritystateignored/private,nocredentials/usercookies/login.63units32accountbatches31zeroaudits/46wallets/263testevidence,0newaccounts/replays;helper49finals43bound5historicalunbound1currentunbound/allcompleted. Originalwriter continuesprimaryevent-payment linkage.

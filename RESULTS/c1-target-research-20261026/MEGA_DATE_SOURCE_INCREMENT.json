@@ -1,0 +1,192 @@
+{
+  "records": [
+    {
+      "code": "2365",
+      "model_effective_date": "2026-07-16",
+      "fields": {
+        "real_ex_date": "2026-07-16",
+        "book_closure_start": "2026-07-18",
+        "book_closure_end": "2026-07-22"
+      },
+      "source_id": "c30-mega-public-exright",
+      "source_url": "https://www.emega.com.tw/emegaRegistrar/exRight/agencyA.do",
+      "source_sha256": "2880426a2a2b2f98379a79e50dcc0d46d9033d2f01661635025fc9a61af012c1",
+      "source_form": "SAVED_APPOINTED_REGISTRAR_PUBLIC_TABLE",
+      "locator": "main10columnstable row 6; explicit cash-ex-date and closure interval",
+      "date_basis": "EXPLICIT_CASH_EX_TRANSACTION_DATE_AND_SEPARATELY_LABELLED_CLOSURE_RANGE",
+      "source_row_index": 6,
+      "issuer_binding": "Saved3704officialIRiframe namesMEGA/publisheswww.emega.com.tw; publicappointedregistrar multiple-issuer table uses literal trading-code",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "3704",
+      "model_effective_date": "2026-07-06",
+      "fields": {
+        "real_ex_date": "2026-07-06",
+        "book_closure_start": "2026-07-08",
+        "book_closure_end": "2026-07-12"
+      },
+      "source_id": "c30-mega-public-exright",
+      "source_url": "https://www.emega.com.tw/emegaRegistrar/exRight/agencyA.do",
+      "source_sha256": "2880426a2a2b2f98379a79e50dcc0d46d9033d2f01661635025fc9a61af012c1",
+      "source_form": "SAVED_APPOINTED_REGISTRAR_PUBLIC_TABLE",
+      "locator": "main10columnstable row 14; explicit cash-ex-date and closure interval",
+      "date_basis": "EXPLICIT_CASH_EX_TRANSACTION_DATE_AND_SEPARATELY_LABELLED_CLOSURE_RANGE",
+      "source_row_index": 14,
+      "issuer_binding": "Saved3704officialIRiframe namesMEGA/publisheswww.emega.com.tw; publicappointedregistrar multiple-issuer table uses literal trading-code",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "6753",
+      "model_effective_date": "2026-09-02",
+      "fields": {
+        "real_ex_date": "2026-09-02",
+        "book_closure_start": "2026-09-04",
+        "book_closure_end": "2026-09-08"
+      },
+      "source_id": "c30-mega-public-exright",
+      "source_url": "https://www.emega.com.tw/emegaRegistrar/exRight/agencyA.do",
+      "source_sha256": "2880426a2a2b2f98379a79e50dcc0d46d9033d2f01661635025fc9a61af012c1",
+      "source_form": "SAVED_APPOINTED_REGISTRAR_PUBLIC_TABLE",
+      "locator": "main10columnstable row 24; explicit cash-ex-date and closure interval",
+      "date_basis": "EXPLICIT_CASH_EX_TRANSACTION_DATE_AND_SEPARATELY_LABELLED_CLOSURE_RANGE",
+      "source_row_index": 24,
+      "issuer_binding": "Saved3704officialIRiframe namesMEGA/publisheswww.emega.com.tw; publicappointedregistrar multiple-issuer table uses literal trading-code",
+      "first_vintage": "UNKNOWN",
+      "full_event_admitted": false
+    }
+  ],
+  "field_changes": [
+    {
+      "code": "3704",
+      "model_effective_date": "2026-07-06",
+      "field": "book_closure_start",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-08",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-08"
+        ]
+      }
+    },
+    {
+      "code": "3704",
+      "model_effective_date": "2026-07-06",
+      "field": "book_closure_end",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-12",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-12"
+        ]
+      }
+    },
+    {
+      "code": "2365",
+      "model_effective_date": "2026-07-16",
+      "field": "book_closure_start",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-18",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-18"
+        ]
+      }
+    },
+    {
+      "code": "2365",
+      "model_effective_date": "2026-07-16",
+      "field": "book_closure_end",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-07-22",
+        "status": "KNOWN",
+        "values": [
+          "2026-07-22"
+        ]
+      }
+    },
+    {
+      "code": "6753",
+      "model_effective_date": "2026-09-02",
+      "field": "book_closure_start",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-09-04",
+        "status": "KNOWN",
+        "values": [
+          "2026-09-04"
+        ]
+      }
+    },
+    {
+      "code": "6753",
+      "model_effective_date": "2026-09-02",
+      "field": "book_closure_end",
+      "before": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "after": {
+        "value": "2026-09-08",
+        "status": "KNOWN",
+        "values": [
+          "2026-09-08"
+        ]
+      }
+    }
+  ],
+  "unknown_to_known": 6,
+  "cash_and_blank_unit_limits": [
+    {
+      "code": "2365",
+      "model_effective_date": "2026-07-16",
+      "raw_cash_field": "300",
+      "cash_field_admitted": false,
+      "reason": "No explicit per-share cash unit in table; heterogeneous values300/0.4/1249.35115 are not normalized. No paymentdatecolumn. Blank/-- stock/subscription entries are not explicitzero."
+    },
+    {
+      "code": "3704",
+      "model_effective_date": "2026-07-06",
+      "raw_cash_field": "0.4",
+      "cash_field_admitted": false,
+      "reason": "No explicit per-share cash unit in table; heterogeneous values300/0.4/1249.35115 are not normalized. No paymentdatecolumn. Blank/-- stock/subscription entries are not explicitzero."
+    },
+    {
+      "code": "6753",
+      "model_effective_date": "2026-09-02",
+      "raw_cash_field": "1,249.35115",
+      "cash_field_admitted": false,
+      "reason": "No explicit per-share cash unit in table; heterogeneous values300/0.4/1249.35115 are not normalized. No paymentdatecolumn. Blank/-- stock/subscription entries are not explicitzero."
+    }
+  ],
+  "parent_overlay_sha256": "b03f8bcff6a74c1bd3fc61d57df5c3c0c40647127c0df77164ffdee05cb8d6c5",
+  "full_pair_admitted": false,
+  "new_accounts": 0
+}

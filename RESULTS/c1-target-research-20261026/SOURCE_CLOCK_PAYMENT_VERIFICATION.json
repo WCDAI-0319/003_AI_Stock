@@ -1,0 +1,72 @@
+{
+  "status": "PASS_SOURCE_BINDINGS_AND_AFFECTED_PREFLIGHT_TASK_CONTINUES",
+  "research_units": 63,
+  "account_batches": 32,
+  "zero_account_audits": 31,
+  "wallets": 46,
+  "new_accounts": 0,
+  "old_account_replays": 0,
+  "tests_run_this_bundle": 0,
+  "total_test_evidence": 263,
+  "reused_C25_C26_tests": 16,
+  "package_evidence_reused": "package_c26.txt",
+  "package_stdout_sha256": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f",
+  "old_benchmark_delivery_inputs_all_hash_match": true,
+  "old_C25_C26_deliverables_all_hash_match": true,
+  "affected_three_cash_preflight": [
+    {
+      "code": "3704",
+      "date": "2026-07-06",
+      "reason": "known unambiguous cash_payment_date required"
+    },
+    {
+      "code": "2365",
+      "date": "2026-07-16",
+      "reason": "known unambiguous cash_payment_date required"
+    },
+    {
+      "code": "6753",
+      "date": "2026-09-02",
+      "reason": "known unambiguous cash_payment_date required"
+    }
+  ],
+  "original_input_blob_unchanged": true,
+  "field_known_counts": {
+    "real_ex_date": 328,
+    "cash_payment_date": 86,
+    "share_delivery_date": 13,
+    "share_tradable_date": 1
+  },
+  "files": {
+    "SOURCE_CLOCK_PAYMENT_REPORT.md": "d83f31ba7d7e36d490a3610813d6f7dd3d189cf100d1c1b07ddd32348b008eca",
+    "SOURCE_CLOCK_LINEAGE_DIAGNOSIS.json": "6c5014bdf6a5d08ee2f2850d6a866b4402de2b427de69225c0817d0535678e91",
+    "PAYMENT_DISCOVERY_GSEO_FDC.json": "8799b3eb8a1c216a0d97541af8ea587dc2f4bbe209314cf9c3b762a7c5421d6e",
+    "THREE_ISSUER_PAYMENT_DISCOVERY_INTEGRATION.json": "96dc5110312cb1437a3e3171b00d7302cb3a4e1739f42cc1fc5ffc4743b3a2f4",
+    "THREE_ISSUER_PAYMENT_ROOT_FOLLOWUP.json": "fd4102c2b2190ec03ee8c73f889bfe058f78c0bb861a20d46333c5bb014caa32",
+    "FRESH_ISSUER_PAYMENT_DISCOVERY_INTEGRATION.json": "00769baf88e48b88ee0e9f9aec71659efa23c42d84dd00165891d780e7972604",
+    "MEGA_DATE_SOURCE_INCREMENT.json": "240c618f06156a91bbe13efca966fd8fe0eb66244174c323af90cc30ba7166ce",
+    "MEGA_DATE_SOURCE_MANIFEST.json": "c0a3df0b511008b5ad714003ce94d87c3d295cc12cde05f0b55c36ff4b69a43d",
+    "TDCC_PUBLIC_DELIVERY_QUERY.json": "80db9ea46878e4f0b3a0564e4188cb89b642bd8a56c6dc589e8dfd0de3a791a7",
+    "SAVED_CALENDAR_SLACK_DELIVERY.json": "be72107b05f722893c0e89ba48d98785e466fe04f90d4b8061605fb8d0a3bb94",
+    "BATCH_057_RESULT.json": "38fb1004f37e3157f6b5329ec9139a0ef60dc1afd8daa2d646b34ac219086afb",
+    "BATCH_058_RESULT.json": "1614d70f0fe6c6e46b826422ae4d5230bd47c45acc23ef5170294de5140c9cd6",
+    "BATCH_059_RESULT.json": "95b355eab7c049dbdb1bc676044f6bc6b09518e0510e10afc432caccccf97e56",
+    "BATCH_060_RESULT.json": "5b68b091b7699493c17e47903d4b23c10e17ced0bd1d071ef68c7afa64ab72cc",
+    "BATCH_061_RESULT.json": "a114582af96abc626466202a069181875e743375c624c2231d6ff24204376e09",
+    "BATCH_062_RESULT.json": "14ebf622ca649bdfa261c9c431ad50771e6524cd045fbf469490cb3cb201fc73"
+  },
+  "builder_hashes": {
+    "build_c27.py": "c898b20841a82b22ecb142f8f26724bac05a8d6b617a3213ca2d4af39f438815",
+    "build_c30.py": "8e63297b97f98da53630ee03df1d388f8880a294fe1ae95cab95376e1b167c86",
+    "tdcc_public_once.py": "e472cf063dcca3b9f013fe560ec68caa16359bc8c0ca3e8273e35ea4e3403f11",
+    "tdcc_query_once.py": "699e061b2131fb49f7ac197cea139121101f6046577a01bff0d87ff0104b8aaa"
+  },
+  "helper_actual_finals": 49,
+  "helper_CALL_BOUND": 43,
+  "helper_historical_unbound": 5,
+  "helper_current_unbound": 1,
+  "CI": "NOT_RUN",
+  "LIVE": "NOT_STARTED",
+  "goal_met": false,
+  "completion_sha": null
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "three-issuer-payment-source-discovery",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "43088e4b0231b1d37e4254f66bcd9cfb27d8313ca4524ec993d740b0b1dfe85c",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "**本次三家公司均未取得指定事件的精確 E／P 配對；以下是實際查得的來源與限制。** 未用年度或鄰近日補配。\n\n| 公司／指定範圍 | 官方來源與實際結果 | 判定 |\n|---|---|---|\n| **6166 凌華：2019–2026指定八筆** | [官方股利資訊](https://www.adlinktech.com/en/bonus)擷取行432–447，確有「除權息交易日」及現金「發放日期」欄，但目前取得的資料列僅民國93–104股利年度，最新事件日期為105年。已公開的[股東專區](https://www.adlinktech.com/websites/tw/Shareholders-Services.aspx)本次擷取逾時。 | 八筆P均 **UNKNOWN**；舊年度表不能填入2019–2026事件。逾時不代表網站永久不可用。 |\n| **6491 晶碩：2020–2026指定八筆，含2023-07-17** | [公司重大訊息頁](https://www.pegavision.com/tw/investor3_page01.php)行62–64要求至MOPS輸入代號6491查詢，未在該頁提供事件正文；行66、73–78指定**凱基證券股務代理部**，公布代理網站及電話。 | 八筆E／P配對均 **UNKNOWN**。未點擊MOPS；代理身分已確認，但未取得代理人事件紀錄。 |\n| **2417 圓剛：2020–2026指定七筆** | [圓剛官方首頁](https://www.avermedia.com/)行45–49、84–88連至[投資人關係頁](https://ir.avermedia.com/irwebsite_c/)；沿該公開連結擷取回報 `Timeout fetching`。 | 七筆P均 **UNKNOWN**；本次也未從可讀頁確認指定股務代理。 |\n\n晶碩搜尋另出現公司年報提及**2024-06-25除息基準日、2024-07-10發放日**，但本次未取得同一事件明示**2024-06-19除息交易日**的完整證據，因此**沒有採用或配對**。基準日不得當成除息交易日。\n\n**執行／原生證據**\n\n- 僅沿三家公司公開來源搜尋及已發布連結閱讀；未猜測URL或編號、未重試逾時端點、未請求拒絕來源、未以第三方轉載認證。\n- 未讀本地資料或帳本，未計算、保存檔案、寫入、執行Git／Slack或建立代理。\n- 未宣稱全部免費來源耗盡。\n- 原生代理：`/root/history_method_design`；請求配置Astra／Medium；觀察模型、推理強度與配置認證：**UNKNOWN**。",
+  "integration_decision": "ACCEPT_BOUNDED_DISCOVERY_NOT_EVENT_TERM_ADMISSION",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_followup": "Root will preserve6491issuer registrar authority and inspect one normal rendered AVerMedia IR view after search-fetch timeout; no denial bypass/repeatedblindGET. ADLINK oldbonus rows and timedoutshareholderURL do notfill targetdates."
+}

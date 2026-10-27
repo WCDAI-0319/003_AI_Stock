@@ -1,0 +1,108 @@
+{
+  "status": "CALIBRATION_PASS_NO_NEW_DATE_KNOWNNESS",
+  "public_query_receipt": {
+    "id": "c32-tdcc-6873-public-query",
+    "url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+    "landing_url": "https://www.tdcc.com.tw/portal/zh/smWeb/QryPS.aspx",
+    "primary_authority": "central_depository",
+    "logical_fields": {
+      "sqlMethod": "stockNo",
+      "stockNo": "6873",
+      "stockName": "",
+      "stockDate": "",
+      "method": "submit"
+    },
+    "status": "RETRIEVED_REQUIRES_SOURCE_DATE_ROLE_REVIEW",
+    "request_attempts": 1,
+    "methods": [
+      "GET_ANONYMOUS_PUBLIC_FORM_SETUP",
+      "POST_PUBLIC_READ_ONLY_QUERY"
+    ],
+    "user_browser_cookies_accessed": false,
+    "credential_source": "NONE; fresh anonymous site-issued form state in private memory only",
+    "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/c844dc40f7f8960194b1efcc",
+    "started_at_utc": "2026-10-27T11:47:28.619323+00:00",
+    "collector_sha256": "699e061b2131fb49f7ac197cea139121101f6046577a01bff0d87ff0104b8aaa",
+    "setup": {
+      "http_status": 200,
+      "sha256": "0b57a5a8bf4c4c71e726a1defb313b60fecd20c70c972c09262e91781231ae0c",
+      "bytes": 63461
+    },
+    "query": {
+      "http_status": 200,
+      "sha256": "ff1cb4860ba0313b8ee30c272f816fa98f26d28b4f66a6e294ae3906496de71a",
+      "bytes": 65482
+    },
+    "finished_at_utc": "2026-10-27T11:47:29.082461+00:00"
+  },
+  "landing_receipt": {
+    "id": "c31-tdcc-public-delivery-date",
+    "url": "https://www.tdcc.com.tw/portal/zh/smWeb/QryPS.aspx",
+    "primary_authority": "central_depository",
+    "purpose": "Public book-entry delivery-date query discovery only; no personal holdings/login or quote fields",
+    "request_method": "GET",
+    "request_attempts": 1,
+    "status": "RETRIEVED",
+    "requested_at_utc": "2026-10-27T11:46:05.294950+00:00",
+    "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/76fc4c9f76b05d1ce3ad8188",
+    "collector_sha256": "e472cf063dcca3b9f013fe560ec68caa16359bc8c0ca3e8273e35ea4e3403f11",
+    "http_status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "3eb13c6f801573492867b87cb96b888f29eb626ad860d1e585393f232e86e760",
+    "bytes": 63461
+  },
+  "source_result_rows": [
+    {
+      "code": "6873",
+      "company": "泓德能源",
+      "delivery_date": "2022-05-31",
+      "delivery_reason": "有償認股",
+      "source_row_index": 5
+    },
+    {
+      "code": "6873",
+      "company": "泓德能源",
+      "delivery_date": "2024-09-05",
+      "delivery_reason": "無償配股",
+      "source_row_index": 6
+    },
+    {
+      "code": "6873",
+      "company": "泓德能源",
+      "delivery_date": "2024-09-26",
+      "delivery_reason": "有償認股",
+      "source_row_index": 7
+    },
+    {
+      "code": "6873",
+      "company": "泓德能源",
+      "delivery_date": "2025-08-29",
+      "delivery_reason": "無償配股",
+      "source_row_index": 8
+    }
+  ],
+  "admitted_confirmation": {
+    "code": "6873",
+    "model_effective_date": "2025-07-28",
+    "field": "share_delivery_date",
+    "value": "2025-08-29",
+    "claim": {
+      "value": "2025-08-29",
+      "source_id": "c32-tdcc-6873-public-query",
+      "source_url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "source_sha256": "ff1cb4860ba0313b8ee30c272f816fa98f26d28b4f66a6e294ae3906496de71a",
+      "source_form": "CENTRAL_DEPOSITORY_ANONYMOUS_PUBLIC_QUERY",
+      "locator": "Resulttable row 8 literalcode6873 + 無償配股 + 114年08月29日",
+      "date_basis": "EXACT_EXISTING_ISSUER_DECLARED_DELIVERY_DATE_CODE_AND_BONUS_REASON; NOT_YEAR_JOIN",
+      "retrieved_asof": "2026-10-27T11:47:29.082461+00:00"
+    }
+  },
+  "other_rows_admitted": false,
+  "ordinary_tradability_not_inferred": true,
+  "no_payment_date_column": true,
+  "join_basis": "ExactalreadyverifiedissuerE+deliverynotice matched independentcode+deliverydate+bonusreason; sourcebook-entrydate notsubstituted forE",
+  "new_known_fields": 0,
+  "new_accounts": 0,
+  "new_tests": 0,
+  "raw_security_fields_published": false
+}

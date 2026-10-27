@@ -1,0 +1,22 @@
+{
+  "batch": 61,
+  "status": "SAVED_FILENAME_AND_PRIMARY_PUBLIC_SERVICE_DISCOVERY_COMPLETE_TASK_CONTINUES",
+  "readonly_filename_inventory": {
+    "root": "originalTW_Stock/DATA",
+    "patterns": [
+      "*TWT48*",
+      "*twt48*",
+      "*dividend*calendar*",
+      "*dividend*schedule*"
+    ],
+    "matching_paths": 0,
+    "rg_exit_code": 1,
+    "payloads_read": 0
+  },
+  "focused_TDCC_search_queries": 1,
+  "root_landing_HTTP_GETs": 1,
+  "actual_public_delivery_form_discovered": true,
+  "not_all_free_sources_exhausted": true,
+  "new_accounts": 0,
+  "new_tests": 0
+}

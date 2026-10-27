@@ -1,0 +1,15 @@
+{
+  "batch": 60,
+  "status": "BOUNDED_SOURCE_DISCOVERY_AND_REGISTRAR_DATE_INCREMENT_COMPLETE_TASK_CONTINUES",
+  "new_accounts": 0,
+  "new_tests": 0,
+  "new_payment_dates": 0,
+  "root_HTTP_GETs": 5,
+  "exact_source_events": 3,
+  "changed_fields": 6,
+  "new_known_fields": 6,
+  "source_E_known": 328,
+  "cash_P_known": 86,
+  "cash_components_unchanged": 80,
+  "helper_completion_event_sha256": "647d1f39b5df8f9d7b092025e8e9059750e952ba9695d117af75bed824763209"
+}

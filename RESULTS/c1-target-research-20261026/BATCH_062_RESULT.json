@@ -1,0 +1,15 @@
+{
+  "batch": 62,
+  "status": "TDCC_PUBLIC_QUERY_CALIBRATION_COMPLETE_TASK_CONTINUES",
+  "code": "6873",
+  "root_setup_GETs": 1,
+  "root_public_readonly_POSTs": 1,
+  "exact_result_rows": 4,
+  "existing_issuer_delivery_confirmation": 1,
+  "new_known_fields": 0,
+  "new_accounts": 0,
+  "new_tests": 0,
+  "delivery_date_known": 13,
+  "ordinary_tradable_known": 1,
+  "cash_payment_dates_known": 86
+}

@@ -1,5 +1,8 @@
 # C1 完整專案 Roadmap
 
+C27–C32：六筆日期差異已核為原模型處理移轉；補三事件停過區間，集保公開查詢交叉確認泓德既知交付日。E328／付款86／現金組件80，策略新版仍未完成。63單位／46帳戶／263測試證據不變，同Writer續補一手事件條款；未啟CI／LIVE。[報告](../RESULTS/c1-target-research-20261026/SOURCE_CLOCK_PAYMENT_REPORT.md)。
+
+
 C25/C26：原件日期328／334，付款86／現金組件80；策略新實股配對未完成。同Writer續作，[目前來源報告](../RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REPORT.md)。57單位／46帳戶／263測試證據，0新帳戶／網路請求／CI／LIVE。
 
 

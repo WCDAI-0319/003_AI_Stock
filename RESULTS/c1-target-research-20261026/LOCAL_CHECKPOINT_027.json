@@ -1,0 +1,15 @@
+{
+  "checkpoint": 27,
+  "batch": 57,
+  "status": "SOURCE_INCREMENT_TASK_CONTINUES",
+  "bundled_publication_units": 63,
+  "new_accounts": 0,
+  "new_tests": 0,
+  "wallets_total": 46,
+  "total_test_evidence": 263,
+  "source_E_known": 328,
+  "cash_P_known": 86,
+  "compiled_cash_components": 80,
+  "goal_met": false,
+  "completion_sha": null
+}

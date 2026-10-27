@@ -16,7 +16,7 @@ completion_sha: null
 writer_status: ACTIVE
 writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
-report_path: RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REPORT.md
+report_path: RESULTS/c1-target-research-20261026/SOURCE_CLOCK_PAYMENT_REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -37,7 +37,7 @@ completion_policy: TARGET_MET_AND_REQUIRED_LOCAL_EVIDENCE_COMPLETE
 continuation_policy: AUTONOMOUS_RESEARCH_SAME_TASK_UNTIL_TARGET_OR_REAL_BLOCKER
 aggregate_research_round_limit: NONE_FIXED_BY_THIS_TASK
 aggregate_account_limit: NONE_FIXED_BY_THIS_TASK
-research_rounds_used: 57
+research_rounds_used: 63
 historical_wallets_used: 32
 forward_wallets_used: 7
 current_selected_version: confirmed_regime_first_quality_strong_recycle
@@ -47,13 +47,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: PAYMENT_AND_EVENT_DATE_MAPPING_SOURCE_RESEARCH_RUNNING
+phase_status: PRIMARY_PAYMENT_AND_DELIVERY_SOURCE_RESEARCH_RUNNING
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/SAVED_CALENDAR_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/SOURCE_CLOCK_PAYMENT_REPORT.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false

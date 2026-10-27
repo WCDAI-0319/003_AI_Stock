@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "three-fresh-issuer-payment-discovery",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "647d1f39b5df8f9d7b092025e8e9059750e952ba9695d117af75bed824763209",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "**本次未取得指定事件的完整「除息交易日 E＋現金支付日 P」配對。找到兩個需防止誤接的日期欄位問題，以及萬海的公開頁擷取限制。**\n\n| 公司 | 可核驗來源與具體限制 | 指定事件狀態 |\n|---|---|---|\n| **2337 旺宏** | [官方英文股利頁](https://www.macronix.com/en-us/about/investor-relations/shareholder-services/Pages/dividend.aspx)搜尋索引將2024/06/30等日期標為“Ex-Dividend Date”；但[2024年報](https://www.macronix.com/en-us/about/investor-relations/Documents/annualreport_2024_en.pdf)索引明稱2024/06/30為 **Ex-dividend Record Date**，並載2024/07/29支付、每股NT$0.5。因此該股利頁日期不可直接當除息交易日。直接開啟股利頁時，工具取得的正文未呈現表格。 | 2020-07-24、2021-09-08、2022-07-13、2023-06-20、2024-06-24之E／P配對均 **UNKNOWN**。年報支付日僅為待核驗線索，未按年度接入。 |\n| **2615 萬海** | [公司首頁](https://www.wanhai.com/)實際轉至[Main.xhtml](https://www.wanhai.com/views/Main.xhtml)，本次工具回傳 **0行可擷取正文**。集中搜尋僅取得公司股東會文件的股利政策／提案內容，沒有指定事件E／P公告。 | 2024-06-13、2025-06-24、2026-07-06之P均 **UNKNOWN**。未將提案金額當最終事件條款。 |\n| **3704 合勤控** | 從[官方首頁](https://www.zyxelgroup.com/)沿「股東服務專區」及實際iframe取得[官方股東會資訊](https://zyxelgroup.irpro.co/tw/shareholdermeeting.php)。行41–48指定**兆豐證券**為股務代理。股利表未列支付日，且標為「除息日」的日期不等於任務指定E。 | 六筆P及精確E／P配對均 **UNKNOWN**；不以鄰近日或年度修正。 |\n\n合勤控表格的具體差異，可供 root 防止誤接：\n\n| 官方頁原列「除息日」 | 同列現金元／股 | 任務指定E |\n|---|---:|---|\n| 2026-07-12 | 0.4 | 2026-07-06 |\n| 2025-07-12 | 0.29923797 | 2025-07-04 |\n| 2024-07-13 | 1.49523666 | 2024-07-05 |\n| 2023-09-02 | 1.23809158 | 2023-08-25 |\n| 2022-09-02 | 0.50873939 | 2022-08-25 |\n\n定位為上述[官方股東會資訊](https://zyxelgroup.irpro.co/tw/shareholdermeeting.php)行50–56、90–96、129–135、169–175、204–210。**本次未證明這些日期實際屬基準日，僅確認與指定E不同且缺P；2021事件未見於取得的表格。**\n\n**執行／原生證據**\n\n- 僅沿三家公司公開來源及已發布連結閱讀；未讀本地資料／帳本，未計算、寫入、保存原件或建立代理。\n- 未查其他已排除公司、KGI或拒絕的TWSE／MOPS／a-power端點，未登入、繞過限制或用第三方轉載認證。\n- 頁面附帶行情或財務內容未提取作分析；未宣稱所有免費來源耗盡。\n- 原生代理：`/root/history_method_design`；請求Astra／Medium；觀察模型、推理強度、配置認證：**UNKNOWN**。",
+  "integration_decision": "ACCEPT_DATE_ROLE_CAUTION_AND_PUBLISHED_REGISTRAR_DISCOVERY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "parent_resolution": "Rootsavedtwoissuerbodies; Zyxel literalpublishedMEGAentry302->literalindex.do thenactualpublicexRightlink200. ThreeexactseedE/closureintervals saved, no ambiguouscashunits ormissingP adopted. Macronix rootbody hasnotable, helperannualrecorddatewitness notrootadmitted. WanHai0text remainsboundedaccessobservation."
+}

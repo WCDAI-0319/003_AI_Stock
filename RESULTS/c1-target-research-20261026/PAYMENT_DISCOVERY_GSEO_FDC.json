@@ -1,0 +1,41 @@
+{
+  "batch": 58,
+  "status": "BOUNDED_DISCOVERY_NO_EVENT_TERMS_ADMITTED",
+  "official_search_queries": [
+    "site:gseo.com 現金股利 發放日 除息",
+    "site:fdc-i.com 現金股利 發放日 除息"
+  ],
+  "root_HTTP_GETs": 1,
+  "official_search_queries_count": 2,
+  "root_primary_receipt": {
+    "id": "c28-gseo-2026-meeting-notice",
+    "code": "3406",
+    "url": "https://www.gseo.com/uploads/shareholdersmeetingfiles/6a02d463026f1.pdf",
+    "primary_authority": "issuer",
+    "purpose": "One primary published-search candidate; inspect exact payment/date roles, no proposal or generic remittance-date inference",
+    "requested_at_utc": "2026-10-27T11:33:02.177227+00:00",
+    "request_method": "GET",
+    "request_attempts": 1,
+    "status": "RETRIEVED",
+    "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/082175cd4cd1e96220e03537",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "final_url": "https://www.gseo.com/uploads/shareholdersmeetingfiles/6a02d463026f1.pdf",
+    "sha256": "14efd2849075b320a37f5423748a4851739d8c7ded5571b55b7c64f464b606b1",
+    "bytes": 1065572,
+    "retrieved_at_utc": "2026-10-27T11:33:05.325964+00:00"
+  },
+  "pdf_derivative_sha256": "849f403e66c69e685f0d0dd32393b8fa47df9e9d61f8fb66182e6f0e126b7f9a",
+  "pdf_pages": 2,
+  "accepted_date_terms": 0,
+  "GSEO_boundary": "Saved2026AGMnotice has generic payment-day remittance instructions and written account-change deadline; no explicit target ex-date/payment-date pair adopted. Account-change deadline is not a dividend payment date.",
+  "FDC_indexed_primary_witness": {
+    "url": "https://www.fdc-i.com/wp-content/uploads/2025/05/%E9%9B%B2%E5%93%81-1140528%E8%82%A1%E6%9D%B1%E6%9C%83-04.%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%8A.pdf",
+    "root_saved_body": false,
+    "observation": "Undetermined payment date afterAGM; proposal/authorization wording cannot fill a date",
+    "admitted": false
+  },
+  "no_official_source_exhaustion_claim": true,
+  "new_accounts": 0,
+  "new_tests": 0
+}
