@@ -1,3 +1,5 @@
+最新C17：[共同帳務稽核與另版模組](SHARE_ACCOUNTING_REPORT.md)：25項新小案例PASS，2份新原件釐清差異；完整事件條款仍缺，0新實股績效，原45帳戶保留。
+
 # Current C15: B uncapped compounding execution sensitivities
 
 最新C16：[334筆權益補查](RIGHTS_COLLECTION_REPORT.md)已交付；197筆部分一手條款、52付款日、12現金差異。來源仍未齊，沒有新的實股績效／帳戶。原B與C15數值保留；精確缺口及停止位置見[C16](LOCAL_CHECKPOINT_016.json)。

@@ -1,5 +1,7 @@
 # 研究、結論與歷史索引
 
+C17 [共同實股帳務稽核／另版模組](c1-target-research-20261026/SHARE_ACCOUNTING_REPORT.md)：25新小案例PASS／2原件，原45帳戶保留，完整實股對照未開算。
+
 Current C16 originalB approved334-event rights scope:197partialprimary/52cashpay/12cashconflicts; sourcegaps/accessrefusal, no realshare performance oroldwallet replay. Report/sourcecoverage/C16 arelatest; C15 retained. [報告](c1-target-research-20261026/RIGHTS_COLLECTION_REPORT.md)。
 
 Current C15 humanB uncappedcompounding: twofixedexecution sensitivities delivered/fulltape332.928921x/zeroodd253.308603x,4newwallets45accountingPASS/119tests. Realrights334eventcohortnotready. [Breport](c1-target-research-20261026/UNCAPPED_REPORT.md) / [C15](c1-target-research-20261026/LOCAL_CHECKPOINT_015.json) / [data scope](c1-target-research-20261026/UNCAPPED_REAL_RIGHTS_COLLECTION_SCOPE.md). No capquestion/CI/LIVE.

@@ -1,0 +1,40 @@
+{
+  "status": "PASS_BOUNDED_MODULE_TESTS_AND_IDENTITY_NOT_FULL_ENGINE_OR_PERFORMANCE",
+  "verified_at_utc": "2026-10-27T06:53:07.570532+00:00",
+  "module_sha256": "c7e0286e1e66cb90c0c973ecf65f99b0b6ef3386b6e17ba5d54f2e1e5d6f3a7a",
+  "test_sha256": "12066618c656b32c0ee6d95982cb46172f795a4b7fa5fde432778054e48147d0",
+  "tests_new_PASS": 25,
+  "test_stdout": "DATA\\local\\c1-target-research-20261026\\share_book_final_tests.txt",
+  "test_stdout_sha256": "adc273115040c524137a7ba218596ac0cdd80c152bf46d3c41d5a91a501235ca",
+  "red_green_receipts": {
+    "share_book_red.txt": "c73e143e02d5d62b51f994619be79866105543f3944bfec5adc7ddc30cd5c694",
+    "share_book_calendar_red.txt": "87df6e62a4b66e2432ae0c94826696db2da570251d8628652c00fd82581bbbef",
+    "share_book_calendar_red_2.txt": "6930b281aa64aae2e666f1d3518bf9f885201ecb964e2cddf1d7ab7fbaeb30d5",
+    "share_book_collision_red.txt": "b395456cc4437369d099424c5e81d644118a470c9fae9a0edf233f39743c1868"
+  },
+  "prior_evidence_reused": 136,
+  "total_evidence": 161,
+  "full_test_suite_rerun": false,
+  "original_frozen_source_guard": "repository_runtime.verify_calculation_sourcesPASS",
+  "unchanged_from_c16": [
+    "OriginalINPUT",
+    "MODEL/FREEZE",
+    "allpreviousCODEfiles",
+    "RESULTS/LEDGER_INDEX.json",
+    "trackedwalletledgers",
+    "C16cohort/report/checkpoint",
+    "C15financialresultsandfingerprints"
+  ],
+  "source_verification": "TwoPDFbodyhashes+textandrootvisualinspection; nofullsourcecoverageorfirstvintagecertification",
+  "C16_accounting_PASS_reused": 45,
+  "new_wallets": 0,
+  "old_wallet_replays": 0,
+  "CI": "NOT_RUN",
+  "limitations": [
+    "Eligibility quantity/provenance iscallerresponsibility",
+    "Gross exactsyntheticcash; actualentitlementrounding/tax/remittance rulesnotimplemented",
+    "Pendingwholesharesmarkedatrawcommonpriceassumption; fractionNAVrequires explicit separatevalue",
+    "No subscription/capitalreduction/mergeradapter/fullstate serialization orfullengineintegration",
+    "No actualexecutableprice/venue/brokerbankcertification"
+  ]
+}

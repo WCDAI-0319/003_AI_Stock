@@ -1,0 +1,16 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "share-primary-conflicts",
+  "native_admitted": true,
+  "agent_id": "/root/history_method_design",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "e62281f3c06a70abfa642145751c21884ffc28c4046b5518cd7ec4817a81ae82",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPT_PRIMARY_PDF_CANDIDATE_ROOT_MUST_VERIFY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

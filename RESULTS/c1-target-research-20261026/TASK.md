@@ -716,3 +716,19 @@ Currentoriginalthread inProgress observed; currentauthenticatedAgentrelay0000006
 | Minimum account admission / delivery | root | No new fullperiod account until source/initialization/signal-price protocol complete; exactremaininggap, oldresults unchanged; localchecks only/no CI |
 
 Brainstorming questions optedout byexplicit ordinary-method autonomy inlatesthumanGO; useexistingPython, separate typedmodule, testsfirst. No newplan/worktree/writer/lock/ACK. Researchskillrequiresindependent research; reuseonlytwo completedhelpers underacceptedmapping. Mainsolecollector/calculator. AnyfinalSlackdelivery musthaveactualtoolsuccess; otherwise distinguish channelunavailable from delivered.
+
+B047 predeclare zero-wallet commonaccounting module/audit; no historicalperformance calculation. Separate new Decimalcash/shareclaims with explicit source-qualifiedeligibility and intradayboundary; tradeT+2 cash commitments separatefrom dividends, pendingstocknotavailable, fractionalresidue separate/notfreecash, rawexecution marks only. Missing timing/conflicts failclosed. Signal/targetsource unchanged; fulladapter/sourceadmission notyetmet. Originaltwohelpercalls actuallyissued once, emptyreturn preservednull. Slackread tool actualunavailable, no sent/deliveredclaim. Preparation omittedcompletioncriteria andfailedbeforepacket/call writes, corrected then actualdispatch once. Early PowerShell rg glob/missingoptional spec andencodingread errors performed no source/accountwrites; corrected scopedreads only.
+
+B047 DONE commonengine actualaudit: synthetic qtyfactor explicitnotrealshares; no provenoldsemanticdefect orallreturnswrongclaim. Newstandalone Decimalsharebook separates cashclaims/tradeobligations/available/pending/fraction states, explicit qualification/time/rawmark/validatedT+2 calendar; 25synthetictestsPASS. It isnotfullengineadapter/sourcecertification. ReviewP1crossnamespaceclaimoverwrite reproducedbothorders thenfixednamespacedkeys; no oldcodechange. Grosscash/tax/rounding, subscriptions, fullsnapshot/adapter remain outsidevalidatedprimitive; do notadmitfullpairuntilcompleteinputs.
+
+Two neworiginalPDFs normalfreeGETonce:6873issuerAGMcash4.30314731+reserve.95625495=5.25940226, preservesC16conflictanddatesnotyetfinal;2421TAIFEXletter5/29quotesissuer5/25cash5.24042062, consistentC16issuerprecisevalue; derivativeadjustmentdate notsubstitutedequityexdate. Rootrawhash/text/visualcheckedboth; helper's indexed-only6873candidate upgradedonlybyrootactualPDFinspection, oldhelperreportunchanged. 3actualhelperfinals CALL_BOUND integrated=>37total32bound5historicalunbound, originaltwo/allcompleted/requestedmappingunchanged/observedUNKNOWN.
+
+## Checkpoint17: validated common-accounting primitive; exact full-pair input blocker
+status: BLOCKED
+writer_status: STOPPED
+writer_stopped: true
+goal_met: false
+completion_sha: null
+phase_status: TESTED_PRIMITIVE_DELIVERED_FULL_PAIR_BLOCKED_BY_EVENT_INPUTS
+
+48units31accountbatches17zeroaudits,45wallets/45oldaccountingPASSreused,136oldtest evidence+25newPASS=161/notallrerun. 0newaccount/oldreplay/newprices/signals; originalINPUT/CODE/MODEL/ledgerindex/C15/C16preserved. Complete160/0050newpair remainsauthorizedbutnotadmitted: eventqualification/amountcomponents/payment/delivery/tradability/fraction/subscription/revision insufficient. SHARE_ACCOUNTING_REPORT/ADMISSION/SOURCE_SUPPLEMENT/VERIFICATION/C17 delivered; normalfreesourcesnotclaimedexhausted/no repeatedgeneralGO. No background/LIVE/CI. Slackconnectorread actualunavailable; existingSlacktab/sourceparent verifiedbyUI, pendingfinalpublication/reportdelivery trackedseparately.

@@ -1,0 +1,47 @@
+{
+  "status": "BLOCKED_NO_FULL_PERIOD_PAIR_ADMITTED",
+  "new_account_ids": [],
+  "original_identity_replayed": false,
+  "fixed_strategy": "confirmed_regime_first_quality_strong_recycle",
+  "benchmark": "0050",
+  "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+  "cost": "0.0035single_side",
+  "cutoff": "2026-10-12",
+  "required_difference": [
+    "Sourcequalified cashcomponents/qualification/ex/pay/fraction/stockdelivery/tradability/subscription/revision data for eventsactuallyencountered",
+    "Raw execution/valuation prices and sharevolume unitmanifest, independentlyfrozen unchanged signal dependency",
+    "Own controller/Planner uses newbookNAV/tradableinventory/confirmedtradecash, 15tickets andexplicit reservationseam",
+    "Validatedevent adapter/unsupportedtype rejection/fullsnapshot andindependentnewledgeraccounting beforeminimum160strategy/0050pair"
+  ],
+  "current_module": "Separate accounting primitive tested withsyntheticfixtures; notintegratedfullengine",
+  "minimum_external_gaps": [
+    {
+      "code": "2421",
+      "date": "2026-02-24",
+      "known": "Querybound subscriptionrate0.03715055513andprice125",
+      "missing": "Explicitex/qualification/subscriptionpaymentwindow/delivery/tradability/choiceprotocol; noautomatic freeallocation"
+    },
+    {
+      "code": "6873",
+      "date": "2025-04-01",
+      "known": "Cashcomponents verifiedfromissuerPDF",
+      "missing": "Sameeventprimaryfinaltimingandrounding/revisionchain"
+    },
+    {
+      "code": "6873",
+      "date": "2025-07-28",
+      "known": "Issuerstockcurrency1.42084725/TWSEquerybound0.1421share; issuerdelivery8/29",
+      "missing": "Finalactualallocationratio/rounding andexplicittradabledate; earlier150per1000proposalnotfinal"
+    },
+    {
+      "code": "3533",
+      "date": "2023-08-04",
+      "known": "SavedexactTWSEqueryNO_DATA; notzero",
+      "missing": "Originaleventtype/actualrights andrequiredpaymentorstockclocks"
+    }
+  ],
+  "scope_note": "334seed isapproved discoveryseed, notproofeveryrow isnecessarynorcompleteundernewdynamicpositions; a newnecessaryeventrequiresminimaldeclareddifference",
+  "no_personal_bank_record_prerequisite": true,
+  "no_new_generic_GO_required": true,
+  "normal_free_sources_exhausted": false
+}

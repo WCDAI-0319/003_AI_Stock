@@ -1,0 +1,16 @@
+{
+  "batch": 47,
+  "kind": "ZERO_WALLET_COMMON_SHARE_ACCOUNTING_AUDIT",
+  "declared_in": "TASK.md current00000065resumption beforemoduleandmath",
+  "status": "DELIVERED_MODULE_SOURCE_GAPS_REMAIN",
+  "new_accounts": 0,
+  "old_accounts_replayed": 0,
+  "new_tests_PASS": 25,
+  "full_account_pair_admitted": false,
+  "source_docs_new": 2,
+  "helper_finals": 3,
+  "helper_ids": [
+    "/root/history_structural_review",
+    "/root/history_method_design"
+  ]
+}

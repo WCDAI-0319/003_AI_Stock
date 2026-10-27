@@ -1,0 +1,87 @@
+{
+  "scope": "Only2existingseed conflicts; C16unchanged",
+  "created_at_utc": "2026-10-27T06:53:07.570532+00:00",
+  "sources": [
+    {
+      "id": "c17-6873-2025-meeting-notice",
+      "url": "https://www.hdrenewables.com/wp-content/uploads/2025/11/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83%E9%96%8B%E6%9C%83%E9%80%9A%E7%9F%A5%E6%9B%B8.pdf",
+      "primary_authority": "issuer",
+      "codes": [
+        "6873"
+      ],
+      "purpose": "Verify cashdividend vsreserve-cash components; fixed2025-04-01seed, notnewmarket/signal data",
+      "requested_at_utc": "2026-10-27T06:40:18.777338+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/b19e3f6c6c17ecd278d82e76",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.hdrenewables.com/wp-content/uploads/2025/11/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83%E9%96%8B%E6%9C%83%E9%80%9A%E7%9F%A5%E6%9B%B8.pdf",
+      "sha256": "b06201966ee2a63502029cd3371def7668fc16564d02d09bdf3194a77fbfd4aa",
+      "bytes": 472379,
+      "retrieved_at_utc": "2026-10-27T06:40:19.607160+00:00",
+      "parsed_text_sha256": "4424a4c8467c52799569dfae22f96b3dd68d5fb2b0e67e6326e0e2df1cf20346"
+    },
+    {
+      "id": "c17-taifex-2421-20260610",
+      "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/2421_20260610.pdf",
+      "primary_authority": "exchange",
+      "codes": [
+        "2421"
+      ],
+      "purpose": "Independent exchange originalnotice quoting exact cash per share and adjustmenteffective date; no futures trading",
+      "requested_at_utc": "2026-10-27T06:42:53.628678+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/62e9bf98d6b7056607fc5116",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/2421_20260610.pdf",
+      "sha256": "1391a1b6500e6240c826491e04d64cd6a415b766cae542d6d846513f462cfef8",
+      "bytes": 128642,
+      "retrieved_at_utc": "2026-10-27T06:42:54.538382+00:00",
+      "parsed_text_sha256": "d514c6e2dae6b2d29cbc96b8a2e5bfa5f6bbaa7ac8b0dd62f1accfc3ca263807"
+    }
+  ],
+  "findings": [
+    {
+      "code": "6873",
+      "model_effective_date": "2025-04-01",
+      "status": "COMPONENT_DIFFERENCE_EXPLAINED_FINAL_TERMS_NOT_COMPLETE",
+      "cash_dividend_per_share": "4.30314731",
+      "reserve_cash_per_share": "0.95625495",
+      "component_sum": "5.25940226",
+      "saved_twse_value": "5.259402",
+      "six_decimal_comparison": "Matchesat6decimalsprecision; doesnotcertifyTWSEroundingpolicy",
+      "evidence_locator": "Issuer114AGMnotice PDFpage2 section二 items1/2; rootrawtext+visualchecked",
+      "remaining": [
+        "Primaryoriginalex/record/paynotice explicitlycoveringbothcomponents",
+        "Finalrevisionchain/cashrounding/eligibilityterms"
+      ],
+      "stock_note": "Noticeproposal1.5currency/150per1000 isnotfinal2025stockratio; do notapplytoJulyseed"
+    },
+    {
+      "code": "2421",
+      "model_effective_date": "2026-06-10",
+      "status": "PRECISE_ISSUER_VALUE_CORROBORATED_NOT_ALL_REVISIONS_RESOLVED",
+      "cash_per_share": "5.24042062",
+      "source_document_issue_date": "2026-05-29",
+      "issuer_announcement_date_cited": "2026-05-25",
+      "saved_twse_value": "5.24042",
+      "evidence_locator": "TAIFEXoriginalletterpage1 explanation2, independentofC16SunonPDF",
+      "date_role": "Page2isfuturescontractadjustmenteffective date; notsubstitutedforequityexdate",
+      "remaining": [
+        "IssuerMay25originalfinalrate/amendmentnotice andcashroundingterms",
+        "No fabricatedrulethatTWSEmusttruncate"
+      ],
+      "first_vintage": "UNKNOWN_CURRENT_DOWNLOAD_DOES_NOT_CERTIFY_HISTORICAL_AVAILABILITY"
+    }
+  ],
+  "source_collection_complete": false,
+  "old_cohort_statuses_changed": false,
+  "new_market_inputs": 0,
+  "source_urls_retried": 0,
+  "denied_twse_mops_queries": 0
+}
