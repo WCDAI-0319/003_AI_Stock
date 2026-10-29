@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-29",
+  "event_count": 29,
+  "unique_events": 29,
+  "selection": "237 cash-component-blocked strategy events; prior saved exposure strictly >5%; not all strategy events",
+  "rights_groups": {
+    "BONUS_OR_SUBSCRIPTION": 2,
+    "SOURCE_CLASSIFIED_CASH_ONLY": 17,
+    "UNKNOWN_COMPONENTS": 10
+  },
+  "payment_date_leads": 20,
+  "known_cash_proxies": 18,
+  "new_formal_admissions": 0,
+  "new_accounts": 0,
+  "input_hashes": {
+    "RESULTS\\c1-target-research-20261026\\CAPACITY_HELD_ACTION_TRACE.csv": "bb6551db86c44adfb5aa7814ce423c2f4a1f879ed100027c24a9a17eb07710a5",
+    "RESULTS\\c1-target-research-20261026\\SOURCE_INPUT_REQUIREMENTS.csv": "3a9c650193d6a52511f69a893e40ac502f9862d11952a9340d3ea16f1af5de98",
+    "DATA\\local\\c1-target-research-20261026\\rights_notice_increment\\overlay_cohort_c33.json": "da97b97a03ab0ca7938563e9f89d7bfc4bdad2b43fa16435a392df889e125085",
+    "RESULTS\\c1-target-research-20261026\\ledgers\\82f8851e5a58d02c69770c99\\daily_account.csv": "b8f741a0f6569aa0db19b29f0e1651bbfe4c9b6aec95fc6116e428ef161d102c",
+    "DATA\\local\\c1-repaired-baseline-research-20261021\\combined_panel.npz": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff"
+  },
+  "discovery_receipts": {
+    "materiality29_search_a.json": "ce23fd22b923902ca03b4334bbf67f0d06ff90729b07a44d4fe41a2ffb4e633d",
+    "materiality29_search_b.json": "154969c49709947b8a00f68ef67941862fe3845f343194a4e34baa3b50df7127",
+    "materiality29_search_c.json": "59c0584f2b1e26881852341db900f0b6a8639f882ebaee7d774101eb2e31f754",
+    "materiality29_search_d.json": "79b0c934eaedb73ebdb9353a07d837461fd185717891c1e8b0bfff22b1b0b5be",
+    "materiality29_search_e.json": "22e7b7db5a455bab1bc23a7a01557aeaf4607fb90980fc07f9f0243cc2db6b81",
+    "materiality29_search_f.json": "3ac2467dd0856a108b6468bd06ad7dc6375b16bd7097b1a907e28eb2db0f3090",
+    "materiality29_search_g.json": "c5f4d03ca0a43c3a109db566135e01997445d489fc2962b0fbbe991b2398248f",
+    "materiality29_search_h.json": "07e5f3190e06268f73b7af8a35714119ebb3da6d9c2f5104e81ca553666f29b9",
+    "materiality29_search_i.json": "113e0f6cb14e667eb2380f9800e821f6e55483c1d406f6593f9281dd3e94e48f",
+    "materiality29_search_j.json": "d719815359b1a6d83c2a1696a6263447cbc3857079af2b2fde57f5e55e1ba605",
+    "materiality29_search_k.json": "9089a50780d880b9953542741dfffcaa419fe3c892a47efdb2a7a9c3e612ae76",
+    "materiality29_search_l.json": "7a5b9b1337c64e2e2358a75e46a2fc8d88665f7840348fc5ca34ef88bf86e72c"
+  },
+  "output_sha256": "be2e005695da5f4c7c792e890c256f2098afd6b64ee96a7f626276be7fff06a5",
+  "local_checks": "PASS:29 unique strict>5%;20 date leads; source and output hashes"
+}
