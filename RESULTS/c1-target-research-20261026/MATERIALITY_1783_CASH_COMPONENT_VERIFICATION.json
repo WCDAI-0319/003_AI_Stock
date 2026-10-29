@@ -1,0 +1,25 @@
+{
+  "event": [
+    "1783",
+    "2021-08-19"
+  ],
+  "component_check": "PASS",
+  "cash_rate": "0.73074297",
+  "ex_date": "2021-08-19",
+  "record_date": "2021-08-27",
+  "issuer_expected_pay_date": "2021-09-13",
+  "payment_clock": "PAY_DATE_CLOSE_GROSS_UNROUNDED_V1",
+  "full_event_admitted": false,
+  "new_account_count": 0,
+  "new_comparison_available": false,
+  "overlay_sha256": "4b1fb23a7d27889b5f75435ccedbf334be7e9748b72ca37d3bdfcc1832c8c64e",
+  "source_hashes": [
+    "8c015b8ba4e0b7c7e53416f13813b33fc5a35cd8319f859697227c4913d9335b",
+    "2c054d2d37219931c06afa9526f08e2d95eaff199f413cf8ac039e083a03f7d1"
+  ],
+  "source_url": [
+    "https://mbi-bio.com/zh-hans/press-releases/%e5%85%ac%e5%91%8a%e6%9c%ac%e5%85%ac%e5%8f%b8%e7%8e%b0%e9%87%91%e8%82%a1%e5%88%a9%e5%88%86%e6%b4%be%e5%9f%ba%e5%87%86%e6%97%a5-2/",
+    "https://mbi-bio.com/zh-hans/press-releases/%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%B0%83%E6%95%B4%E7%8E%B0%E9%87%91%E8%82%A1%E5%88%A9%E9%85%8D%E6%81%AF%E7%8E%87/"
+  ],
+  "qualification": "Retrospective scheduled cash component only; not bank receipt or complete event/share admission"
+}

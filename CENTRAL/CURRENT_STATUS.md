@@ -1,5 +1,7 @@
 # 目前狀態
 
+**2026-10-30：1783一筆現金組件已以公司原件接入adapter，編譯PASS。** 原始cohort保持、另版overlay；不代表完整事件或新版策略完成。另保存2027承銷原件及6120年度精確率；其餘配股／認股／事件條款仍缺，尚無新版策略與0050配對結果。[核驗報告](../RESULTS/c1-target-research-20261026/MATERIALITY_RIGHTS_ADMISSION_REPORT.md)。
+
 **2026-10-29：依使用者指定，已逐筆處理超過5%曝險的29筆缺口。** 17純現金／2配股認股／10組成未知；20付款日線索尚待原件驗證，正式准入0、新帳戶0。18筆直接現金規模代理與下一保存買單位置已列；使用者無本機原件，沒有待補路徑問題。[逐筆查核](../RESULTS/c1-target-research-20261026/MATERIALITY_OVER5_REPORT.md)。
 
 **C33/C34：完整新策略卡在可核驗原始條款，原Writer保留並停止等待資料。** 富邦媒原件含7/13／條件式7/14，未擅選日期；銘鈺索引3筆未升成原件；三筆精度來源選擇只列未執行研究假設。嚴格E328／付款86／現金組件80，65單位／46帳戶／263既有測試證據。goal_met=false、completion_sha=null，未啟CI／LIVE，未要求重選B或一般GO。[缺口與接續資料](../RESULTS/c1-target-research-20261026/SOURCE_INPUT_BLOCKER_REPORT.md)。
