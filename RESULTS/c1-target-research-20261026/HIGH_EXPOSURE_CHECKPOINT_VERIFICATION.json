@@ -1,0 +1,48 @@
+{
+  "checkpoint": "HIGH_EXPOSURE_RIGHTS_CASH_20261104",
+  "verified_at_utc": "2026-11-04T13:27:18.546998+00:00",
+  "checks": {
+    "only_two_overlay_events_changed": true,
+    "overlay_hashes_and_strict_immutability": true,
+    "accepted_input_unchanged": true,
+    "twelve_source_receipts_raw_hash_and_status": true,
+    "same29_and_cash_component_counts": true,
+    "two_actual_cash_compilations_and_no_whole_event_claim": true,
+    "decimal_proxy_independent_reconciliation": true,
+    "rights_literal_and_pdf_checks_recorded": true,
+    "report_links_resolve": true,
+    "tracked_preexisting_changes_only_status_and_task": true
+  },
+  "result": "PASS_BOUNDED_CHECKPOINT_VALIDATION",
+  "cash_component_counts": {
+    "CASH_COMPONENT_PASS": 10,
+    "PAYMENT_BODY_MISSING": 12,
+    "SOURCE_MODEL_DATE_MAPPING": 3,
+    "RATE_PRECISION_CONFLICT": 1,
+    "RATE_REVISION_CHAIN": 1,
+    "COMPOSITION_AND_RATE_UNKNOWN": 1,
+    "CONDITIONAL_PAYMENT": 1
+  },
+  "source_receipts": 12,
+  "sources_saved_http200": 10,
+  "new_cash_components_actual_compile_pass": 2,
+  "prior_components_reused": 8,
+  "new_accounts": 0,
+  "full_events_admitted": 0,
+  "package_check": {
+    "result": "PASS",
+    "command": "python tools/verify_package.py",
+    "scope": "source/package identities only; originals_checked=False; no simulation"
+  },
+  "cumulative_historical_tests_not_incremented": 263,
+  "ci": "NOT_RUN",
+  "full_strategy_pair_complete": false,
+  "artifact_sha256": {
+    "HIGH_EXPOSURE_CHECKPOINT_REPORT.md": "c4909b2aff9dce93f03e316a08d4375d274fd2d1a148ba6fc70626be5f19f5a1",
+    "HIGH_EXPOSURE_CHECKPOINT_29.csv": "09131f1c4fec13b1a180a7c3e16659bafdc65f685147780668c8f2a13a5a397f",
+    "HIGH_EXPOSURE_CHECKPOINT_RIGHTS.json": "6ac19814d322f0db77c9aeb11c0bc85174cfb1bd2113238c5f68a7ac39e6f15d",
+    "HIGH_EXPOSURE_CHECKPOINT_CASH.json": "f2ed55d8f95245f31b75203defb17d14631eed9c41c8cc4ab50f21318c570644",
+    "HIGH_EXPOSURE_CHECKPOINT_IMPACT.json": "43f33c90172773c5cc9a08fdbbf43acef1393c7c16740ffcc2cf4debee4d912d",
+    "HIGH_EXPOSURE_CHECKPOINT_SOURCES.json": "ea5f2ea7ed9951802825f6cf57ace3a02a8ddf91c665087cd4e7e2bad3daf26e"
+  }
+}

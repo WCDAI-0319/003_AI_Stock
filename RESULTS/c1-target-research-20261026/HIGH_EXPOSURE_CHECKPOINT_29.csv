@@ -1,0 +1,30 @@
+﻿code,event,prior_exposure_pct,current_composition_review,cash_component_status,saved_fullbody_payment,other_terms_still_required,full_event_admitted,new_wallet_eligible
+2543,2024-10-22,40.290369,CASH_AND_BONUS,CASH_COMPONENT_PASS,2024-11-15,bonus/fraction/subscription operation,False,False
+6658,2025-05-22,34.326372,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2025-06-19,event/source completeness and own-book eligibility,False,False
+3583,2018-07-26,33.474923,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+3583,2023-06-19,32.807724,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+2417,2020-07-06,32.722916,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+1783,2021-08-19,31.562787,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2021-09-13 scheduled,event/source completeness and own-book eligibility,False,False
+6155,2018-07-04,30.909069,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+6830,2026-04-09,29.164763,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2026-05-08,event/source completeness and own-book eligibility,False,False
+2387,2019-07-22,25.597256,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+2013,2021-08-30,24.030405,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2021-09-28,event/source completeness and own-book eligibility,False,False
+2027,2018-08-24,23.826096,MIXED_BONUS_SUBSCRIPTION,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,bonus/fraction/subscription operation,False,False
+2365,2024-07-26,22.096124,CASH_EVENT_PRIORITIZATION_ONLY,SOURCE_MODEL_DATE_MAPPING,2024-08-15,event/source completeness and own-book eligibility,False,False
+6491,2020-06-11,20.761885,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+3055,2026-07-13,19.290739,CASH_EVENT_PRIORITIZATION_ONLY,SOURCE_MODEL_DATE_MAPPING,2026-08-07,event/source completeness and own-book eligibility,False,False
+2439,2018-08-10,18.817493,CASH_EVENT_PRIORITIZATION_ONLY,RATE_PRECISION_CONFLICT,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+6230,2019-08-01,15.819686,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+6120,2023-07-20,14.975311,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2023-08-14,event/source completeness and own-book eligibility,False,False
+9935,2019-10-29,14.586766,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+6442,2024-07-26,13.578103,CASH_EVENT_PRIORITIZATION_ONLY,SOURCE_MODEL_DATE_MAPPING,2024-08-21,event/source completeness and own-book eligibility,False,False
+2543,2024-05-30,13.492831,MIXED_BONUS_SUBSCRIPTION,CASH_COMPONENT_PASS,2024-07-03,bonus/fraction/subscription operation,False,False
+8261,2018-06-26,11.940124,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+4545,2024-06-27,11.626652,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2024-07-17,event/source completeness and own-book eligibility,False,False
+2404,2025-07-17,11.535729,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2025-08-15,event/source completeness and own-book eligibility,False,False
+3026,2018-07-12,8.920465,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+2383,2023-08-24,8.161839,CASH_EVENT_PRIORITIZATION_ONLY,RATE_REVISION_CHAIN,2023-09-22;initial rate notice only,event/source completeness and own-book eligibility,False,False
+6477,2020-08-03,7.675178,UNKNOWN,COMPOSITION_AND_RATE_UNKNOWN,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+8454,2026-06-11,7.423831,CASH_EVENT_PRIORITIZATION_ONLY,CONDITIONAL_PAYMENT,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False
+6753,2025-09-03,6.418264,CASH_EVENT_PRIORITIZATION_ONLY,CASH_COMPONENT_PASS,2025-09-25,event/source completeness and own-book eligibility,False,False
+3533,2017-07-27,5.914595,CASH_EVENT_PRIORITIZATION_ONLY,PAYMENT_BODY_MISSING,UNKNOWN_OR_DISCOVERY_ONLY,event/source completeness and own-book eligibility,False,False

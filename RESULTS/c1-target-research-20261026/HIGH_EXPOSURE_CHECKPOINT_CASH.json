@@ -1,0 +1,70 @@
+{
+  "checkpoint": "HIGH_EXPOSURE_RIGHTS_CASH_20261104",
+  "source_scenario": "TRANSCRIPT_ASSUMPTION_V1",
+  "new_cash_components": [
+    {
+      "code": "2013",
+      "model_effective_date": "2021-08-30",
+      "cash_per_old_share": "2.8",
+      "cash_payment_date": "2021-09-28",
+      "record_date": "2021-09-05",
+      "source_id": "2013_ex_20210812",
+      "source_announcement_date": "2021-08-26",
+      "filename_date_is_not_announcement_date": true,
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2f3e7a6b-6132-49fc-9399-8a0251a20764",
+      "source_sha256": "02a5f3a1a40df9e8912c6f664914382f0437a8a5766ece2579626b2823aea9e9",
+      "literal_checks": [
+        "(2013)",
+        "110/08/30",
+        "110/09/28",
+        "2.80",
+        "110/09/05"
+      ],
+      "compile_result": "PASS",
+      "capture_at": [
+        "2021-08-27",
+        "CLOSE"
+      ],
+      "amount_field": "cash_per_old_share",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2404",
+      "model_effective_date": "2025-07-17",
+      "cash_per_old_share": "28",
+      "cash_payment_date": "2025-08-15",
+      "record_date": "2025-07-25",
+      "source_id": "2404_ex_20250620",
+      "source_announcement_date": "2025-07-01",
+      "filename_date_is_not_announcement_date": true,
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d96094e5-9835-4408-9423-ebd3ec8e3be8",
+      "source_sha256": "85b159461c62bd4eaeb197bd1af9a3f4b9855bf28e595bb13af0a65cc635e8cf",
+      "literal_checks": [
+        "(2404)",
+        "114/07/17",
+        "114/08/15",
+        "28元",
+        "114/07/25"
+      ],
+      "compile_result": "PASS",
+      "capture_at": [
+        "2025-07-16",
+        "CLOSE"
+      ],
+      "amount_field": "cash_per_old_share",
+      "full_event_admitted": false
+    }
+  ],
+  "new_cash_components_count": 2,
+  "previous_seven_transcript_components_reused": true,
+  "previous_primary_1783_component_reused": true,
+  "selected29_cash_components_pass_cumulative": 10,
+  "full_events_admitted": 0,
+  "new_accounts": 0,
+  "overlay_v2_sha256": "af6412e64c74899660f60a99fd918d068091cc0ae8ca90aea9c644f6119014a6",
+  "overlay_v3_sha256": "e84deb3652f34102ecf1eef459c4bb8f77250e4f241e0be36427af87cf175c77",
+  "strict_cohort_sha256": "da97b97a03ab0ca7938563e9f89d7bfc4bdad2b43fa16435a392df889e125085",
+  "original_input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "cutoff": "2026-10-12",
+  "ci": "NOT_RUN"
+}

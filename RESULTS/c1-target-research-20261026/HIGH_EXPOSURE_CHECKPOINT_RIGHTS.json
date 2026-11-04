@@ -1,0 +1,174 @@
+{
+  "checkpoint": "HIGH_EXPOSURE_RIGHTS_CASH_20261104",
+  "source_reviews": [
+    {
+      "source_id": "2543_subscription_20240523",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8e5a1dd5-f238-4b1e-a3d5-8631fa40d988",
+      "source_sha256": "7e2badc82cbc84b80842822c9b0155523cce448c6d30a5f6588230a6c7ca4c34",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "literal_checks": [
+        "(2543)",
+        "202.11906001",
+        "33元",
+        "113/06/12-113/06/18",
+        "113/06/07"
+      ],
+      "validation": "PASS_SAVED_BODY_AND_LITERAL_FIELDS"
+    },
+    {
+      "source_id": "2543_subscription_listing_20240729",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=799d155c-a10c-4a80-8ef5-27f1700d6ae1",
+      "source_sha256": "bd07476fd99ba8383d4110082271978d8c9e1c4ac62ecaad9f344c25d0b54ad2",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "literal_checks": [
+        "(2543)",
+        "60,000,000",
+        "113年6月26日",
+        "113年07月31日",
+        "股款繳納憑證",
+        "普通股"
+      ],
+      "validation": "PASS_SAVED_BODY_AND_LITERAL_FIELDS"
+    },
+    {
+      "source_id": "2543_approval_20240430",
+      "source_url": "https://news.cnyes.com/news/id/5541571",
+      "source_sha256": "6e413117a6df260f4832cebae8977552255ed1d40b8de242187fab985214eb04",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "literal_checks": [
+        "2543",
+        "113/04/30",
+        "通過盈餘轉增資發行新股案"
+      ],
+      "validation": "PASS_SAVED_BODY_AND_LITERAL_FIELDS"
+    },
+    {
+      "source_id": "2027_subscription_paid_20181015",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d51acc66-bcdf-46b1-a979-a0028fbe79e7",
+      "source_sha256": "41f81a17b65e859e858443edbf973e244d8849f6f32b35f7a6139dadf1a9a611",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "literal_checks": [
+        "(2027)",
+        "250,000仟股",
+        "42元",
+        "10,500,000仟元",
+        "107年10月18日"
+      ],
+      "validation": "PASS_SAVED_BODY_AND_LITERAL_FIELDS"
+    },
+    {
+      "source_id": "2383_ex_20230801",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=52101341-dcc6-48d1-acf6-dec9556f3f90",
+      "source_sha256": "940c751ae76670911ab7cacd59177a4ecf2ce65761efcf9a55d8662fca2612b3",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "literal_checks": [
+        "(2383)",
+        "8.5元",
+        "112/08/24",
+        "112/09/22"
+      ],
+      "validation": "PASS_SAVED_BODY_AND_LITERAL_FIELDS"
+    },
+    {
+      "source_id": "2543-20240430-approved-minutes",
+      "source_url": "https://www.hcgc.com.tw/attach_file/download/info_financial/cec38ef6cd656a8a140c69b6ee92e2e2.pdf",
+      "source_sha256": "a2f8214ce81327cb49b64e657b3f9f071959aa5f48a39b9d0ecb0516913b8e3b",
+      "source_role": "ISSUER_PRIMARY",
+      "locator": "PDF page3 second motion and vote",
+      "validation": "PASS_APPROVED_FRACTION_RULE"
+    },
+    {
+      "source_id": "2543_combined_20240523",
+      "source_url": "https://www.nstock.tw/news/article_m?id=175597",
+      "source_sha256": "7db36340c3b3d657bf8bdf3f5dcd70fb415e3813fa35c0b763a1cf796f40cacb",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "source_announcement_date": "2024-05-15",
+      "filename_date_is_not_announcement_date": true,
+      "extraction": "Full saved Nuxt JSON string decoded without Javascript execution; initial meta-only extraction rejected and unused",
+      "derived_sha256": "da6add2b56a57bc7ceee3cafb8883bba59178ac5654cdc8c061f8e5ace6413a8",
+      "validation": "PASS_FULL_ISSUER_ANNOUNCEMENT_FIELDS"
+    }
+  ],
+  "bonus_components": [
+    {
+      "code": "2543",
+      "event": "2024-05-30",
+      "new_per_old": "0.14",
+      "approval": "2024-04-30",
+      "approved_vote_pct": "91.40",
+      "delivery": "2024-07-08",
+      "ordinary_tradable": "2024-07-08",
+      "delivery_corroboration": "Prior TDCC saved row and prior stock-listing transcript reused",
+      "fraction_rule": "Pool within five days from transfer stop; remaining less than one share or late fractions paid at face10; floor to whole NTD",
+      "fraction_rule_status": "NOW_VERIFIED_ISSUER_APPROVED_MINUTES_PAGE3",
+      "fraction_cash_payment_date": "UNKNOWN",
+      "direct_fraction_cash_max_per_account_ntd": "9",
+      "direct_fraction_bound_scope": "This one residual claim only; no full-path return or controller-error bound"
+    },
+    {
+      "code": "2543",
+      "event": "2024-10-22",
+      "new_per_old": "0.27",
+      "approval": "2024-09-23",
+      "delivery": "2024-11-25",
+      "ordinary_tradable": "2024-11-25",
+      "fraction_rule_status": "PRIOR_APPROVED_PRIMARY_MINUTES_REUSED",
+      "fraction_cash_payment_date": "UNKNOWN",
+      "direct_fraction_cash_max_per_account_ntd": "9"
+    }
+  ],
+  "subscription_components": [
+    {
+      "code": "2543",
+      "event": "2024-05-30",
+      "component_status": "NEWLY_EXPLICITLY_BOUND_FROM_COMBINED_EX_RIGHT_NOTICE",
+      "new_per_old": "0.20211906001",
+      "price": "33",
+      "record_date": "2024-06-07",
+      "payment_window": [
+        "2024-06-12",
+        "2024-06-18"
+      ],
+      "pooling": "within5daysfromtransferstop",
+      "unpooled_unsubscribed": "chairman designated subscriber; no assumed compensation",
+      "receipt_delivery": "2024-06-26",
+      "receipt_tradable": "2024-06-26",
+      "ordinary_share_conversion_and_listing_scheduled": "2024-07-31",
+      "listing_basis": "ISSUER_SCHEDULED_NOTICE_NOT_BROKER_ACTUAL_CERTIFICATION",
+      "delivery_corroboration": "Prior TDCC paid-subscription delivery2024-06-26",
+      "bonus_and_subscription_dates_kept_separate": true,
+      "exercise_policy_applied": false
+    },
+    {
+      "code": "2027",
+      "event": "2018-08-24",
+      "new_per_old": "0.19821302280",
+      "price": "42",
+      "payment_window": [
+        "2018-09-06",
+        "2018-10-08"
+      ],
+      "receipt_delivery": "2018-10-18",
+      "receipt_listing": "2018-10-18 scheduled announcement now saved, TDCC corroboratesdelivery",
+      "ordinary_share_tradable": "UNKNOWN_SAVED_LOCAL_BODY;2018-11-08 indexed lead remains unadmitted",
+      "bonus_fraction_rule": "UNKNOWN",
+      "cash_payment_date": "UNKNOWN",
+      "exercise_policy_applied": false
+    }
+  ],
+  "rate_revision_review": {
+    "code": "2383",
+    "event": "2023-08-24",
+    "newly_saved_initial_notice_cash": "8.5",
+    "prior_strict_generic_cash": "8.40683",
+    "additional_secondary_table_precision_lead": "8.40683084 NOT_ADMITTED_NO_REVISION_NOTICE",
+    "source_ex": "2023-08-24",
+    "source_payment": "2023-09-22",
+    "source_record": "2023-09-01",
+    "status": "UNRESOLVED_RATE_REVISION_CHAIN;payment lead now fullbody saved but no compilation",
+    "original_fields_modified": false
+  },
+  "full_events_admitted": 0,
+  "new_accounts": 0,
+  "strict_cohort_modified": false
+}
