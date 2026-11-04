@@ -959,3 +959,16 @@ Twelve URLs once each:8saved secondary full transcripts,1secondary404;2primarysu
 Deliverables: HIGH_EXPOSURE_CHECKPOINT_REPORT.md, HIGH_EXPOSURE_CHECKPOINT_29.csv, *_RIGHTS.json, *_CASH.json, *_IMPACT.json, *_SOURCES.json and *_VERIFICATION.json. Latest ignored overlayv3 only2013/2404 differs fromv2. Strict334seed/cohort, original INPUT blob774d4e8da14d5b77e9cdf26c4c21a41039dc893c, cutoff2026-10-12, B, existing46wallets and historical263test evidence unchanged. No newaccounts/replay/controller simulation/price/signal/CI/LIVE/helper/model escalation. User-approved routing change remains an unimplemented separate pending item in this TASK; accepted runtime snapshots not hot-switched. Root requested SOL_HIGH retained, observed effort/tokens/cost UNKNOWN.
 
 Checkpoint reached per direct user instruction; original task remains incomplete/goalfalse/completionnull. Stop at checkpoint after verification and authorized normal push, not a new generalGO/data-path question. Next work: remaining2027rights, source/model clock admission and6477rate, then payment/revision gaps and a concrete own-funds subscription policy before new real-share strategy identity. Deferred208events are not zeroed. New0050 result reused only; no matched pair claimed.
+
+
+## 2026-11-04 使用者 GO：認股政策決策包、必要來源續查與已同意 routing 落實
+
+接續 HIGH_EXPOSURE_CHECKPOINT_REPORT.md 與75c857d，仍由原 C2／Codey 在同 TASK 執行，不走 Slack。先同步並核本機在途／未發布成果，復用已有10筆現金組件與來源證據，不重做已完成帳戶。原 INPUT、B 全額複利及研究截止保持。
+
+本批做到下一個真正需要使用者決斷的點：整理最多2–3個可實作認股政策，逐一明確是否參加、資格日與數量、繳款時點及資金預留、資金不足、畸零、繳款憑證與普通股轉換／交易處理；交叉現金閒置、原買單排擠與容量影響，提出一個推薦並解釋代價。可用已保存帳務作規模與局部敏感性分析，未知明列；不得把舊持股規模當新帳資格／可支付證明，不能自行選定認購、加本金、借款或強制賣股政策。政策待決只阻擋依賴它的新策略帳戶，不阻擋正常來源核實與其他獨立工作。
+
+同批續查大成鋼剩餘權益條款、三筆來源／模型日期映射、安集組成與率及有價值的付款／修訂缺口，依已批准全文轉載研究情境保存來源身份；29筆及208筆暫緩事件不當作歸零，來源遭拒不繞過，不聲稱所有免費來源耗盡。更新現況／Roadmap必要當前摘要，歷史保留。若資料及已授權執行政策均足夠才進入同口徑實股比較；需要認股取捨時交上述決策包，不用泛泛GO代替決策。
+
+另完成已明確批准的 routing 調整：L1 Luna medium／L2 Terra medium／L3 Sol high／L4 Sol xhigh／L5 Sol max／L6 Astra xhigh逐案同意。同步單一映射、相關引用和路由測試，驗證舊已接受快照保留及L6封印；當前研究主模型不熱切換，不將映射更新當實際宿主模型已生效。一般查找不整包升L5；新映射適用後續明確採用的工作。此有限治理差異不擴建角色／服務，不作來源工作的全域前置。
+
+正常non-force提交推送 [skip ci]，只做受影響本地驗證；不新增CI／付費／LIVE／排程。回報一份研究結果、具體待決政策與推薦，以及routing實作／測試／宿主可用性各自狀態。這是發布指示，尚非原生受理或完成證明。
