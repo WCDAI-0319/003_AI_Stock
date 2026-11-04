@@ -1,0 +1,120 @@
+{
+  "records": [
+    {
+      "id": "twse-20240725-official-market-closure",
+      "url": "https://investoredu.twse.com.tw/Mobile_Pages/..%2FFileSystem%2FFileUpload%2Fee7dd88d-92fa-4e40-adcb-a94006f30f40.pdf",
+      "source_role": "exchange",
+      "status": "RETRIEVED",
+      "http_status": 200,
+      "body_sha256": "8b692c24c8b7a0877206f06278ea953b70ba8155d90244bd15595b4efd820e8c",
+      "receipt_sha256": "e0f13d68548fe6102549e2ba21b0b91170ca4877f9949b1abad35eefe56f0877",
+      "request_attempts": 1
+    },
+    {
+      "id": "capital-appointed-company-index",
+      "url": "https://agency.capital.com.tw/Company/CompanyTotal/1",
+      "source_role": "appointed_registrar",
+      "status": "RETRIEVED",
+      "http_status": 200,
+      "body_sha256": "e97af941814c03e30dfa1a565a73e9a1c676db29c14320ba660eec50ee430de6",
+      "receipt_sha256": "c852c8b6c35c47c9cd4669d5a2251aa217af37ba787e84482c24b4a812ca867d",
+      "request_attempts": 1
+    },
+    {
+      "id": "capital-3055-dividend-detail-list",
+      "url": "https://agency.capital.com.tw/Bulletin/PayableTotal?PageNum=9",
+      "source_role": "appointed_registrar",
+      "status": "RETRIEVED",
+      "http_status": 200,
+      "body_sha256": "a651d7afcbcb8f5c3e5f4a201c79146788c91828a4e6a51b117895a7cce9e988",
+      "receipt_sha256": "77c98fe825a7ae037de59b1b4ad9e88d7caa2a652bb9005c997f4e4c7becc92a",
+      "request_attempts": 1
+    },
+    {
+      "id": "capital-3055-specific-payment-history",
+      "url": "https://agency.capital.com.tw/Bulletin/Payable/1?SPID=8d066bc4-51ff-4abd-b994-f67a48e3a069",
+      "source_role": "appointed_registrar",
+      "status": "RETRIEVED",
+      "http_status": 200,
+      "body_sha256": "01a147fa7f2328c336070b6dc944583d35b7a25e70fb2b302336fcaad0a2a0bb",
+      "receipt_sha256": "c2643885aca49ac63c4fa4086d03e852d64276ed7c79a71de8af8a5a25e38895",
+      "request_attempts": 1
+    },
+    {
+      "id": "twse-disaster-exdate-rule-faq",
+      "url": "https://www.twse.com.tw/zh/about/suspended_faq.html",
+      "source_role": "exchange",
+      "status": "RETRIEVED",
+      "http_status": 200,
+      "body_sha256": "55bc9e149ad69b33a7d773f3cf5bd5c484f302502724373f5c28bbd95f4daf15",
+      "receipt_sha256": "98c93cee3c99c450e3d68fdc88d34a1fe644208564d82b75f498c15c8f547586",
+      "request_attempts": 1
+    },
+    {
+      "id": "twse-20240724-official-market-closure",
+      "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d6906d4d340190df83a6ac0170.pdf",
+      "source_role": "exchange",
+      "status": "RETRIEVED",
+      "http_status": 200,
+      "body_sha256": "d5f52fc6670b50da79fd5c45af9cfcf3c138ee687046d30a2c6588e24ffc56c0",
+      "receipt_sha256": "3fcd26661da77b31e3e3ec1e6e46a4cbce0bb767a6f34a6f3cb5d415cb56eaf2",
+      "request_attempts": 1
+    },
+    {
+      "id": "3055_board_cash_20260624",
+      "url": "https://pchome.megatime.com.tw/news/cat2/20260624/9700003055202606242.html",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "http_status": 302,
+      "body_sha256": null,
+      "receipt_sha256": "bf4632385794b4940f60498fdb5d226850dd5b23a789fe2b4d00ba6ab110f59d",
+      "request_attempts": 1
+    },
+    {
+      "id": "3055_board_full_20260624",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7a3ee421-072d-4752-ae01-81537859aa60",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION",
+      "status": "SAVED_TRANSCRIPT_PENDING_CONTENT_VALIDATION",
+      "http_status": 200,
+      "body_sha256": "e58d274e47b892aa87a266645e0475df2b377956145348311d421c7e3b2c0f73",
+      "receipt_sha256": "14cd04b2b1c9407b1351f229dc20e7e13b1d9e89908c1fbef1df5d8e669c9652",
+      "request_attempts": 1
+    },
+    {
+      "id": "twse_20260710_notice_transcript_context",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4c36dc2c-dffb-4d60-8501-722cbf356d06",
+      "source_role": "CONTEXT_ONLY_NOT_APPROVED_EVENT_INPUT",
+      "status": "SAVED_TRANSCRIPT_PENDING_CONTENT_VALIDATION",
+      "http_status": 200,
+      "body_sha256": "3ea9c6acdd6839d391b3fe4bf1871fd489e857a6e205fc41e8edf09ab6791781",
+      "receipt_sha256": "fab0e7e36d5af906ec8377f0722224a12e0160241288cf0009ae34f09ac5161f",
+      "request_attempts": 1
+    },
+    {
+      "id": "twsa_20260710_closure_context",
+      "url": "https://www.twsa.org.tw/F01/F011.html",
+      "source_role": "CONTEXT_ONLY_NOT_APPROVED_EVENT_INPUT",
+      "status": "SAVED_TRANSCRIPT_PENDING_CONTENT_VALIDATION",
+      "http_status": 200,
+      "body_sha256": "bffa3ad55c96bf822374f2668a6796cbdd32b63673a9a02b00fcb7eaeeb18736",
+      "receipt_sha256": "bafac0e2f9d988b5d20ed30a17542f9ee90cfb7f1b4fd457eec2a4bf43ce2478",
+      "request_attempts": 1
+    },
+    {
+      "id": "2027_exact_title_search_20181106",
+      "url": "https://www.moneydj.com/KMDJ/search/list.aspx?_QueryType_=NW&_Query_=%E5%A4%A7%E6%88%90%E9%8B%BC107%E5%B9%B4%E7%8F%BE%E5%A2%9E%E8%82%A111/8&index1=1",
+      "source_role": "CONTEXT_ONLY_NOT_APPROVED_EVENT_INPUT",
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "http_status": 302,
+      "body_sha256": null,
+      "receipt_sha256": "63328dd8a56d60b7cd84cd09590aa466af29c7059021abdee952f74b0b1707b5",
+      "request_attempts": 1
+    }
+  ],
+  "url_receipts": 11,
+  "http200_saved": 9,
+  "http302_not_followed": 2,
+  "context_only_sources_do_not_expand_event_source_qualification": true,
+  "no_denied_retry": true,
+  "remaining2027_and6477": "No qualifying full-body delta; existing Yahoo404/Anji403 receipts not retried; market tables not used to fill exact rate"
+}

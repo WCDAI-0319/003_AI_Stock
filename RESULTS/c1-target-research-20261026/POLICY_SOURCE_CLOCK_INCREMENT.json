@@ -1,0 +1,125 @@
+{
+  "source_scenario": "TRANSCRIPT_ASSUMPTION_V1",
+  "records": [
+    {
+      "code": "2365",
+      "original_field": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "announced_ex_date": "2024-07-25",
+      "effective_trading_session": "2024-07-26",
+      "cash": "0.3",
+      "pay": "2024-08-15",
+      "compile_result": "PASS_DERIVED_TRADING_CLOCK_RESEARCH_ONLY",
+      "capture_at": [
+        "2024-07-23",
+        "CLOSE"
+      ],
+      "source_clock_derivation": {
+        "announced_date": "2024-07-25",
+        "effective_trading_session": "2024-07-26",
+        "last_eligible_session_research": "2024-07-23",
+        "closures": [
+          {
+            "date": "2024-07-24",
+            "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d6906d4d340190df83a6ac0170.pdf",
+            "sha256": "d5f52fc6670b50da79fd5c45af9cfcf3c138ee687046d30a2c6588e24ffc56c0",
+            "authority": "exchange"
+          },
+          {
+            "date": "2024-07-25",
+            "url": "https://investoredu.twse.com.tw/Mobile_Pages/..%2FFileSystem%2FFileUpload%2Fee7dd88d-92fa-4e40-adcb-a94006f30f40.pdf",
+            "sha256": "8b692c24c8b7a0877206f06278ea953b70ba8155d90244bd15595b4efd820e8c",
+            "authority": "exchange"
+          }
+        ],
+        "rule_source_url": "https://www.twse.com.tw/zh/about/suspended_faq.html",
+        "rule_source_sha256": "55bc9e149ad69b33a7d773f3cf5bd5c484f302502724373f5c28bbd95f4daf15",
+        "rule_locator": "Official FAQ question5; same-day ex-right/ex-dividend opening/reference terms carry to next trading day",
+        "original_model_lineage_proof": "SOURCE_CLOCK_LINEAGE_DIAGNOSIS.json",
+        "not_nearest_date_join": true,
+        "source_vintage_certified": false
+      },
+      "notice_source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=562fae22-df2a-4159-bf09-14fa62d790fd",
+      "notice_source_sha256": "26b611d549836d43d88ff2ec66776fdd7af527de284878673771d9cbc477baca",
+      "literal_issuer_exdate_amendment_saved": false,
+      "full_event_admitted": false
+    },
+    {
+      "code": "6442",
+      "original_field": {
+        "value": null,
+        "status": "UNKNOWN",
+        "values": []
+      },
+      "announced_ex_date": "2024-07-25",
+      "effective_trading_session": "2024-07-26",
+      "cash": "2.1",
+      "pay": "2024-08-21",
+      "compile_result": "PASS_DERIVED_TRADING_CLOCK_RESEARCH_ONLY",
+      "capture_at": [
+        "2024-07-23",
+        "CLOSE"
+      ],
+      "source_clock_derivation": {
+        "announced_date": "2024-07-25",
+        "effective_trading_session": "2024-07-26",
+        "last_eligible_session_research": "2024-07-23",
+        "closures": [
+          {
+            "date": "2024-07-24",
+            "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d6906d4d340190df83a6ac0170.pdf",
+            "sha256": "d5f52fc6670b50da79fd5c45af9cfcf3c138ee687046d30a2c6588e24ffc56c0",
+            "authority": "exchange"
+          },
+          {
+            "date": "2024-07-25",
+            "url": "https://investoredu.twse.com.tw/Mobile_Pages/..%2FFileSystem%2FFileUpload%2Fee7dd88d-92fa-4e40-adcb-a94006f30f40.pdf",
+            "sha256": "8b692c24c8b7a0877206f06278ea953b70ba8155d90244bd15595b4efd820e8c",
+            "authority": "exchange"
+          }
+        ],
+        "rule_source_url": "https://www.twse.com.tw/zh/about/suspended_faq.html",
+        "rule_source_sha256": "55bc9e149ad69b33a7d773f3cf5bd5c484f302502724373f5c28bbd95f4daf15",
+        "rule_locator": "Official FAQ question5; same-day ex-right/ex-dividend opening/reference terms carry to next trading day",
+        "original_model_lineage_proof": "SOURCE_CLOCK_LINEAGE_DIAGNOSIS.json",
+        "not_nearest_date_join": true,
+        "source_vintage_certified": false
+      },
+      "notice_source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=802b7360-be72-4232-9a14-7020ac63aefe",
+      "notice_source_sha256": "49e6271747844d3e9148b47575cd6c1b484b5bca313cd8bb67ca58413ac9b436",
+      "literal_issuer_exdate_amendment_saved": false,
+      "full_event_admitted": false
+    }
+  ],
+  "new_cash_components_compiled": 2,
+  "selected29_cumulative_cash_components_pass": 12,
+  "admission_scope": "CASH_COMPONENT_WITH_DECLARED_OFFICIAL_CLOSURE_TRADING_CLOCK_DERIVATION;not full legal event certification",
+  "cash_adapter_modified": false,
+  "strict_cohort_sha256": "da97b97a03ab0ca7938563e9f89d7bfc4bdad2b43fa16435a392df889e125085",
+  "previous_overlay_sha256": "e84deb3652f34102ecf1eef459c4bb8f77250e4f241e0be36427af87cf175c77",
+  "new_overlay_sha256": "b081d8c57a5e70df6866235c8c9fedbff7d631bc913e4f43f974629c6d2984d0",
+  "event3055": {
+    "explicit_cash_per_share": "0.5",
+    "cash_kind": "capital_reserve",
+    "ex_date_literal": "2026-07-10",
+    "model_date": "2026-07-13",
+    "last_transfer_date": "2026-07-13",
+    "payment": "2026-08-07",
+    "record_date": "2026-07-18",
+    "registrar_url": "https://agency.capital.com.tw/Bulletin/Payable/1?SPID=8d066bc4-51ff-4abd-b994-f67a48e3a069",
+    "registrar_sha256": "01a147fa7f2328c336070b6dc944583d35b7a25e70fb2b302336fcaad0a2a0bb",
+    "board_transcript_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7a3ee421-072d-4752-ae01-81537859aa60",
+    "board_transcript_sha256": "e58d274e47b892aa87a266645e0475df2b377956145348311d421c7e3b2c0f73",
+    "market_closure_secondary_and_association_context": "SAVED_CONTEXT_ONLY_NOT_APPROVED_EVENT_INPUT",
+    "compile_result": "REJECTED_EXPECTED_EXACT_EVENT_MAPPING_GUARD",
+    "cash_amount_gap_resolved": true
+  },
+  "new_accounts": 0,
+  "full_events_admitted": 0,
+  "bound_calendar_panel_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+  "bound_calendar_dates_sha256": "b2559ab8a7527894ea0e0882cf4e66ad30898594719be357b155314b212a9590",
+  "original_model_lineage_artifact_sha256": "6c5014bdf6a5d08ee2f2850d6a866b4402de2b427de69225c0817d0535678e91"
+}

@@ -13,14 +13,14 @@ class RoutingPlanTests(unittest.TestCase):
         value=dict(task_id='routing-task',subtask_id='reference-inventory',role='read_only_reviewer',objective='Locate references',read_scopes=['AGENTS.md','README.md','AGENTS.md'],write_scopes=[],dependencies=[],completed_dependencies=[],parallel_independent=False,current_main_profile='SOL_HIGH',current_main_configuration=dict(profile='SOL_HIGH',model='gpt-6.1-sol',reasoning='high'),deliverable='exact matching lines',completion_criteria=['Return matching lines only'],decomposition_reason='different requested class',reuse='checked existing agent',expected_tokens='UNKNOWN',expected_wall_seconds=120)
         value.update(extra);return value
     def test_each_class_has_exactly_one_runtime_and_kind_only_selects_skills(self):
-        expected={'L1':('LUNA_HIGH','gpt-6-luna','high',True),'L2':('SOL_MEDIUM','gpt-6.1-sol','medium',True),'L3':('SOL_HIGH','gpt-6.1-sol','high',True),'L4':('SOL_XHIGH','gpt-6.1-sol','xhigh',True),'L5':('ASTRA_MEDIUM','gpt-6-astra','medium',True),'L6':('ASTRA_XHIGH','gpt-6-astra','xhigh',False)}
+        expected={'L1':('LUNA_MEDIUM','gpt-6-luna','medium',True),'L2':('TERRA_MEDIUM','gpt-6.1-terra','medium',True),'L3':('SOL_HIGH','gpt-6.1-sol','high',True),'L4':('SOL_XHIGH','gpt-6.1-sol','xhigh',True),'L5':('SOL_MAX','gpt-6.1-sol','max',True),'L6':('ASTRA_XHIGH','gpt-6-astra','xhigh',False)}
         for cls,want in expected.items():
             with self.subTest(cls=cls):
                 route=self.route(work_class=cls,reason='specific located complexity or design tradeoff')
                 self.assertEqual((route['profile'],route['requested_model'],route['requested_reasoning'],route['automatic']),want)
                 self.assertEqual(route['eligible_profiles'],[want[0]])
         for kind in ['code','research','validate']:
-            self.assertEqual(self.route(kind,'L2')['profile'],'SOL_MEDIUM')
+            self.assertEqual(self.route(kind,'L2')['profile'],'TERRA_MEDIUM')
     def test_missing_unknown_and_conflicting_class_do_not_default_or_override(self):
         self.assertIn('work_class',inspect.signature(d.route_task).parameters)
         for kwargs in [{},{'work_class':'unknown'},{'work_class':['L2','L3']},{'work_class':'L2','profile':'SOL_HIGH'},{'work_class':'L3','profile':'ASTRA_XHIGH'},{'work_class':'L3','deep':True,'reason':'unsupported escalation'}]:
@@ -30,7 +30,7 @@ class RoutingPlanTests(unittest.TestCase):
     def test_priority_independent_of_difficulty_and_doc_semantics_not_extension(self):
         for priority in ['必修','順手修']:
             route=self.route(work_class='L1',reason='literal typo replacement only',fix_priority=priority,fix_reason='same approved scope',governance_impact='format')
-            self.assertEqual(route['profile'],'LUNA_HIGH')
+            self.assertEqual(route['profile'],'LUNA_MEDIUM')
         with self.assertRaises(ValueError):self.route(work_class='L1',fix_priority='必修',fix_reason='auth rule in AGENTS.md',governance_impact='boundary')
         with self.assertRaises(ValueError):self.route(work_class='L3',governance_impact='boundary')
         boundary=self.route(work_class='L3',reason='auth rule changed in markdown',fix_priority='必修',fix_reason='user requested permission boundary',governance_impact='boundary')
@@ -38,10 +38,10 @@ class RoutingPlanTests(unittest.TestCase):
     def test_main_recommendation_and_subtask_target_are_independent(self):
         route=self.route(work_class='L1')
         self.assertEqual(route['recommended_main_profile'],'SOL_HIGH')
-        self.assertEqual(route['profile'],'LUNA_HIGH')
+        self.assertEqual(route['profile'],'LUNA_MEDIUM')
         self.assertIsNone(route['observed_runtime'])
         self.assertFalse(route['native_work_started'])
-    def test_astra_medium_automatic_but_xhigh_stays_sealed(self):
+    def test_sol_max_automatic_only_for_l5_and_xhigh_stays_sealed(self):
         self.assertTrue(self.route(work_class='L5',reason='unresolved design choices')['execution_allowed'])
         route=self.route(work_class='L6',reason='cross-layer problem still unresolved',request_jev=True)
         self.assertTrue(route['requires_user_decision']);self.assertFalse(route['execution_allowed'])
@@ -89,6 +89,25 @@ class RoutingPlanTests(unittest.TestCase):
         self.assertTrue(result['completed']);self.assertEqual(packet,before)
         self.assertEqual(packet['route']['requested_model'],'gpt-6.1-sol');self.assertEqual(result['observed_model'],'UNKNOWN')
 
+    def test_prechange_accepted_mapping_preserves_all_three_replaced_runtime_choices(self):
+        current,policy=d._policies();old=copy.deepcopy(current)
+        prior={'L1':('LUNA_HIGH','gpt-6-luna','high'),'L2':('SOL_MEDIUM','gpt-6.1-sol','medium'),'L5':('ASTRA_MEDIUM','gpt-6-astra','medium')}
+        for cls,(profile,model,effort) in prior.items():
+            old['work_classes'][cls]['profile']=profile
+            old['profiles'][profile]=dict(model=model,reasoning=effort,automatic=True)
+        plan=self.make_plan(levels=['L1','L2','L3','L5','L6'],accepted_snapshot=old);before=copy.deepcopy(plan)
+        for cls,(profile,model,effort) in prior.items():
+            route=self.route(work_class=cls,reason='resume exact accepted historical scope',runtime_plan=plan,task_id='mapping-job',accepted_mapping_digest=plan['mapping_digest'])
+            self.assertEqual((route['profile'],route['requested_model'],route['requested_reasoning']),(profile,model,effort))
+            self.assertTrue(route['execution_allowed'])
+        self.assertEqual(plan,before)
+        with self.assertRaisesRegex(ValueError,'PROFILE_CLASS_CONFLICT'):
+            self.route(work_class='L3',profile='SOL_MAX')
+
+    def test_replaced_current_profiles_are_manual_legacy_only(self):
+        for profile in ['LUNA_HIGH','SOL_MEDIUM','ASTRA_MEDIUM']:
+            self.assertFalse(self.route(profile=profile)['execution_allowed'])
+
     def make_plan(self,task='mapping-job',levels=None,**kwargs):
         self.assertTrue(callable(getattr(d,'resolve_runtime_plan',None)),'versioned batch resolution missing')
         return d.resolve_runtime_plan(task,levels or ['L1','L3'],**kwargs)
@@ -116,10 +135,10 @@ class RoutingPlanTests(unittest.TestCase):
         with self.assertRaises(ValueError):self.route(work_class='L3',runtime_plan=corrupt,task_id='mapping-job')
     def test_l6_stays_sealed_when_its_mapped_runtime_becomes_automatic(self):
         self.make_plan();runtimes,policy=d._policies();changed=copy.deepcopy(runtimes)
-        changed['work_classes']['L6']['profile']='SOL_MEDIUM'
+        changed['work_classes']['L6']['profile']='TERRA_MEDIUM'
         with patch('dispatch._policies',return_value=(changed,policy)):
             plan=self.make_plan(levels=['L3','L6'])
-            route=self.route(work_class='L6',reason='specific unresolved cross-layer scope',runtime_plan=plan,task_id='mapping-job',profile='SOL_MEDIUM',request_jev=True)
+            route=self.route(work_class='L6',reason='specific unresolved cross-layer scope',runtime_plan=plan,task_id='mapping-job',profile='TERRA_MEDIUM',request_jev=True)
             self.assertTrue(route['requires_user_decision']);self.assertFalse(route['execution_allowed'])
             self.assertFalse(route['automatic']);self.assertFalse(plan['resolved_classes']['L6']['automatic'])
         manual=self.route(work_class='L3',profile='ASTRA_HIGH');self.assertFalse(manual['execution_allowed'])
@@ -138,7 +157,7 @@ class NativeCallTests(unittest.TestCase):
     route = RoutingPlanTests.route
     spec = RoutingPlanTests.spec
     def schema(self,tool='collaboration.spawn_agent'):
-        fields = (dict(task_name={'type':'string'}, message={'type':'string'}, fork_turns={'type':'string','enum':['none']}, model={'type':'string','enum':['gpt-6-luna','gpt-6.1-sol','gpt-6-astra']}, reasoning_effort={'type':'string','enum':['medium','high','xhigh']}) if tool.endswith('spawn_agent') else dict(target={'type':'string'}, message={'type':'string'}))
+        fields = (dict(task_name={'type':'string'}, message={'type':'string'}, fork_turns={'type':'string','enum':['none']}, model={'type':'string','enum':['gpt-6-luna','gpt-6.1-terra','gpt-6.1-sol','gpt-6-astra']}, reasoning_effort={'type':'string','enum':['medium','high','xhigh','max']}) if tool.endswith('spawn_agent') else dict(target={'type':'string'}, message={'type':'string'}))
         return dict(native_tool=tool,evidence_ref='SYNTHETIC_TEST_SCHEMA',parameters=dict(type='object',properties=fields,required=list(fields),additionalProperties=False))
     def packet(self,**spec):
         return d.prepare_subtask(self.spec(**spec),self.route(work_class='L1'))
@@ -150,6 +169,16 @@ class NativeCallTests(unittest.TestCase):
         self.assertEqual(call['arguments']['fork_turns'],'none');self.assertEqual(p,before)
         self.assertIn(p['packet_sha256'],call['arguments']['message'])
         self.assertFalse(call['native_work_started'])
+    def test_current_terra_and_sol_max_native_arguments_are_pinned_or_blocked(self):
+        for cls,model,effort in [('L2','gpt-6.1-terra','medium'),('L5','gpt-6.1-sol','max')]:
+            route=self.route(work_class=cls,reason='specific approved bounded scope')
+            packet=d.prepare_subtask(self.spec(),route)
+            call=d.prepare_native_call(packet,self.schema())
+            self.assertEqual((call['arguments']['model'],call['arguments']['reasoning_effort']),(model,effort))
+            unavailable=self.schema();unavailable['parameters']['properties']['model']['enum']=['unsupported']
+            with self.assertRaisesRegex(ValueError,'BLOCKED_NATIVE'):
+                d.prepare_native_call(packet,unavailable)
+
     def test_missing_capability_or_blocked_dependency_never_silently_drops_configuration(self):
         for field in ['model','reasoning_effort']:
             schema=self.schema();schema['parameters']['properties'].pop(field)
@@ -159,11 +188,11 @@ class NativeCallTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'NOT_READY'):d.prepare_native_call(self.packet(dependencies=['missing']),self.schema())
         with self.assertRaisesRegex(ValueError,'SCHEMA'):d.prepare_native_call(self.packet(),{})
     def test_same_configuration_followup_has_exact_target_and_cannot_reconfigure_implicitly(self):
-        agent=dict(agent_id='/root/existing',status='completed',saved=True,context_fit=True,requested_configuration=dict(profile='LUNA_HIGH',model='gpt-6-luna',reasoning='high'))
+        agent=dict(agent_id='/root/existing',status='completed',saved=True,context_fit=True,requested_configuration=dict(profile='LUNA_MEDIUM',model='gpt-6-luna',reasoning='medium'))
         p=self.packet(existing_agent=agent);call=d.prepare_native_call(p,self.schema('collaboration.followup_task'))
         self.assertEqual(call['arguments']['target'],'/root/existing')
         self.assertEqual(set(call['arguments']),{'target','message'})
-        agent['requested_configuration']['reasoning']='medium';agent['can_reconfigure']=True
+        agent['requested_configuration']['reasoning']='high';agent['can_reconfigure']=True
         with self.assertRaisesRegex(ValueError,'BLOCKED_NATIVE'):d.prepare_native_call(self.packet(existing_agent=agent),self.schema('collaboration.followup_task'))
     def test_bound_receipt_checks_exact_call_tool_target_and_observed_configuration(self):
         p=self.packet();call=d.prepare_native_call(p,self.schema())

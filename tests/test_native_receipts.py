@@ -12,8 +12,8 @@ class NativeReceiptTests(unittest.TestCase):
         opts = {}
         if followup:
             opts['existing_agent'] = dict(agent_id=agent_id, status='completed', saved=True,
-                context_fit=True, requested_configuration=dict(profile='LUNA_HIGH',
-                model='gpt-6-luna', reasoning='high'))
+                context_fit=True, requested_configuration=dict(profile='LUNA_MEDIUM',
+                model='gpt-6-luna', reasoning='medium'))
         packet = fixture.packet(**opts)
         tool = 'collaboration.followup_task' if followup else 'collaboration.spawn_agent'
         call = d.prepare_native_call(packet, fixture.schema(tool))

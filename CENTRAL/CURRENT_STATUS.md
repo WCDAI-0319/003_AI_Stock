@@ -1,5 +1,7 @@
 # 目前狀態
 
+**2026-11-04：認股政策決策包與已批准路由已完成本地核驗。** 推薦方案2「原買單優先、以可支付餘款認股」，未套用，待使用者選1／2／3；原本金B不變。29筆現金組件12筆可接線，含2筆官方休市規則推導研究交易時鐘；仍有17筆現金缺口及配股／認股完整性限制。70項路由及11項現金adapter案例PASS，Terra唯讀回覆與有效模型觀測分列，未啟Astra／CI／LIVE。[同批成果](../RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_BATCH_REPORT.md)／[政策選項](../RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_DECISION.md)。
+
 **2026-11-04下一checkpoint：皇昌5月正式議事錄與認股條款已核，29筆現金組件累計10筆PASS。** 新補中鋼構／漢唐兩筆；19筆現金來源／日期問題分組列明，配股／認股整體及新版策略實股比較仍未完成。原Writer依使用者要求停於本checkpoint，原任務未結案。[逐筆結果與資金影響](../RESULTS/c1-target-research-20261026/HIGH_EXPOSURE_CHECKPOINT_REPORT.md)。
 
 **2026-11-04：使用者已同意公告全文轉載的限定研究情境；7筆現金組件實際編譯PASS。** 皇昌兩筆／汎銓／達運／龍德／銘鈺／聯策，另版資料保留轉載假設；原嚴格版及舊帳不改。配股與認股取得明確對應／交付條款，仍缺部分付款／畸零／普通股可交易與日期映射，尚無新版實股配對。[已批准情境實作](../RESULTS/c1-target-research-20261026/TRANSCRIPT_ASSUMPTION_REPORT.md)。

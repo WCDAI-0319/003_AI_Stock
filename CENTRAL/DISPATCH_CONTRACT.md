@@ -46,7 +46,7 @@ route.execution_allowed只表示該runtime可自動請求，不代表任務權�
 
 主Agent保持既有default L3／上級指定，不因child升級而調高整輪。每次準備派工以recommended_main_work_class、child work_class及原因為意圖；recommended_main_profile/model/effort是同一映射解析產物與快照；用--main-work-class／--main-reason，依主Agent親自負責的判斷選，不機械取子項最高。子target獨立；這不是主Agent熱切，requested與observed仍分開。舊receipt／profile保留原model/effort語意，相容讀取不暗轉新配置；legacy profiles不作常態自動eligible。新工作缺／衝突class即拒絕，不按research/code默認High；--deep只可和明示L4及理由共用。
 
-L1～L5沿現行映射授權自動，L6為封印級別。要用L6，Codex先提出具體問題、已試方案及不足、預期交付、可得產品成本資訊，由user明示同意本次task/subtask/scope及當時解析的mapping digest、profile/model/effort，再由宿主在該範圍執行；映射改變後不繼承成新配置授權；工具保持automatic=false，沒有永久解封flag，Jev／override／helper或別次同意不能擴權。原Max／Pro及舊manual項維持受限。
+L1～L5沿現行映射授權自動，L6為封印級別。要用L6，Codex先提出具體問題、已試方案及不足、預期交付、可得產品成本資訊，由user明示同意本次task/subtask/scope及當時解析的mapping digest、profile/model/effort，再由宿主在該範圍執行；映射改變後不繼承成新配置授權；工具保持automatic=false，沒有永久解封flag，Jev／override／helper或別次同意不能擴權。目前L5明確採SOL_MAX（Sol max），依具體工作理由可自動請求；其餘legacy／Pro項維持受限。L1 Luna medium、L2 Terra medium、L3 Sol high、L4 Sol xhigh的精確值只由單一映射解析；既有已接受快照不熱切換，宿主工具列出可選模型也不代表已啟動或已觀測。
 
 復用須閒置／完成、前作已保存且上下文適用，核當時映射身份與完整requested_configuration（profile/model/reasoning）對得上；同L或profile字面不能補出未知配置。不同配置只能記requires_host_reconfiguration或new_agent_required，沒有宿主更配能力就不冒充。有效agent config優先序無宿主證據仍UNKNOWN；requested配置匹配不等於effective已認證。Agent數按可獨立驗收工作與宿主能力決定，不設固定第二審批或核對者硬上限；同級小工作批次、最小背景，不讓全history逐人fork。根／child的輸入（含重讀與可驗cache）、輸出／推理、回收／重試、牆鐘與產品費率／訂閱credit分開估計；缺數字記UNKNOWN，不拿API價當訂閱實付或虛稱省X%。
 

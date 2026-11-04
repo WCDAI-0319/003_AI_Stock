@@ -1,0 +1,42 @@
+{
+  "result": "PASS_BOUNDED_POLICY_SOURCE_ROUTING_VERIFICATION",
+  "verified_at_utc": "2026-11-04T14:10:50.102827+00:00",
+  "checks": {
+    "original_input_unchanged": true,
+    "accepted_main_snapshot_fields_preserved": true,
+    "cash_adapter_and_book_unmodified": true,
+    "separate_overlay_only_three_target_events_changed": true,
+    "two_official_closure_derivations_and_original_lineage_bound": true,
+    "selected29_retained_12_cash_components_only": true,
+    "eleven_normal_source_receipts_hash_and_status": true,
+    "saved_window_inputs_bound_no_replay_claim": true,
+    "routing_mapping_seal_and_truthful_native_receipts": true,
+    "affected_70_case_test_logs_bound": true,
+    "decision_and_result_links_resolve": true,
+    "no_policy_selection_or_full_pair_claim": true
+  },
+  "source_cash_component_pass": 12,
+  "derived_clock_subset": 2,
+  "whole_event_admissions": 0,
+  "new_accounts": 0,
+  "original_task_complete": false,
+  "policy_selected": false,
+  "package_check": "PASS;originals_checked=False;no simulation",
+  "tests": {
+    "affected_routing": 70,
+    "unchanged_cash_adapter": 11,
+    "historical_research_evidence_count": 263,
+    "historical_count_not_incremented": true
+  },
+  "ci": "NOT_RUN",
+  "artifact_sha256": {
+    "SUBSCRIPTION_POLICY_DECISION.md": "2923c47187b1ca907b971a03e45b1c04ecb77c4f49a31d7af612e90208b85d31",
+    "SUBSCRIPTION_POLICY_BATCH_REPORT.md": "fbab425a983eaf0bfb9f975ac24e0400722add4aff9dd868a50cd803fbce6873",
+    "SUBSCRIPTION_POLICY_SAVED_WINDOW_ANALYSIS.json": "38ded963182aa0187218bcafd7402018b9f65d3d524b0f466433d2df09e9506a",
+    "SUBSCRIPTION_POLICY_WINDOW_BUDGET.csv": "3834c7d20cff30750af301b7b8ced58cd31be61163f93b9ec9481667c8ef0cae",
+    "SUBSCRIPTION_POLICY_EVENT_STATUS.csv": "fab237404d7b9a329fe4451470edb0b273b1896efe9abb63a6698b812b18e7e4",
+    "POLICY_SOURCE_CLOCK_INCREMENT.json": "c18fd426035dd019ee2976cdb507ef060eadb9109c5aad95788838072cdd79ee",
+    "POLICY_SOURCE_INCREMENT_MANIFEST.json": "e03f4799e301fdc356b20be6e7f4b7e96c632fdb2e991c86d123be9c2107ab7e",
+    "ROUTING_20261104_VERIFICATION.json": "0849caa398a7002d867cd42c79f1c005e6f2c0f4cfba67de9b42a671adf4af13"
+  }
+}

@@ -17,7 +17,7 @@ def route_task(kind, **kwargs):
 
 class DispatchTests(unittest.TestCase):
     def test_routine_and_research_model_floors(self):
-        self.assertEqual(route_task('organize',work_class='L1')['profile'], 'LUNA_HIGH')
+        self.assertEqual(route_task('organize',work_class='L1')['profile'], 'LUNA_MEDIUM')
         result = route_task('research')
         self.assertEqual((result['requested_model'], result['requested_reasoning']),
                          ('gpt-6.1-sol', 'high'))
@@ -36,7 +36,7 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(calls, [])
 
     def test_manual_profiles_cannot_be_auto_enabled(self):
-        for name in ['ASTRA_HIGH', 'SOL_MAX', 'PRO']:
+        for name in ['ASTRA_HIGH', 'ASTRA_MAX', 'PRO']:
             result = route_task('research', profile=name)
             self.assertTrue(result['requires_user_decision'])
             self.assertFalse(result['execution_allowed'])
