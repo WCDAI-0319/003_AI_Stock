@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,10 +13,10 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: ACTIVE_SAME_WRITER_NO_SUBSCRIPTION
-writer_stopped: false
+writer_status: RETAINED_PAYMENT_DATE_SOURCE_DECISION
+writer_stopped: true
 task_path: RESULTS/c1-target-research-20261026/TASK.md
-report_path: RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_BATCH_REPORT.md
+report_path: RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -47,13 +47,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: IMPLEMENT_APPROVED_NO_SUBSCRIPTION_AND_NECESSARY_SOURCE_GAPS
+phase_status: OPTION1_IMPLEMENTED_PAYMENT_SOURCE_DECISION_AND_TERMS_GAPS
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_BATCH_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
@@ -253,20 +253,31 @@ B05018/B05110/B05211 affectedcasesPASS,53units31accountbatches22zeroaudits/45wal
 One new0050id56e8cdfc2ce23cd7b720fd38 COMPLETE/independent2380day21eventPASS; full8.622864062525x/own2026+78.17874116880328pct, fixed160strategynewbookpending. Original1481rows preserved/899tailrows resumed,0prefixenginecalls/0oldidentityreplays, source/calendarrepair explicitcertificate.13testsPASS/247evidence/55units32accountbatches23zeroaudits/46wallets. Merry2026P9/23 andexplicitrevision4.08423671 saved; P86/cashcomponents80.46helperfinals41bound5unbound/allcomplete. OriginalWriterACTIVE continuesB055existingprimarydate audit; goalfalse/completionnull/no CI/LIVE/newgenericGO.
 
 source_qualification_decision: APPROVED_TRANSCRIPT_ASSUMPTION_V1_BY_DIRECT_USER_AGREE
-latest_source_increment: RESULTS/c1-target-research-20261026/POLICY_SOURCE_CLOCK_INCREMENT.json
-latest_increment_cash_components_compiled: 2
+latest_source_increment: RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_SOURCE_PREFLIGHT.json
+latest_increment_cash_components_compiled: 0
 latest_increment_new_accounts: 0
 
 selected29_cash_components_pass_cumulative: 12
-latest_checkpoint: SUBSCRIPTION_POLICY_SOURCE_ROUTING_20261104
+latest_checkpoint: OPTION1_IMPLEMENTATION_SOURCE_PREFLIGHT_20261104
 latest_checkpoint_whole_task_complete: false
-latest_checkpoint_stop_basis: CONCRETE_SUBSCRIPTION_POLICY_DECISION
+latest_checkpoint_stop_basis: PAYMENT_DATE_TABLE_SOURCE_QUALIFICATION_DECISION_AND_REMAINING_TERMS
 
-latest_continuation_started_at_utc: 2026-11-04T13:49:56.593827+00:00
-latest_continuation_authority: DIRECT_USER_DO_AND_SAME_TASK_234bc98
+latest_continuation_started_at_utc: 2026-11-04T15:20:32.157942+00:00
+latest_continuation_authority: DIRECT_USER_DO_AND_TASK_A28463B_PLUS_EXPLICIT_AI_ROUTING_DELEGATION
 latest_continuation_native_turn_id: UNKNOWN_NOT_EXPOSED_BY_HOST
 
 subscription_policy_decision: OPTION_1_DECLINE_ALL_PAID_SUBSCRIPTION_APPROVED_A28463B
-subscription_policy_path: RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_DECISION.md
+subscription_policy_path: RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_STRATEGY_IDENTITY.json
 current_mapping_digest_for_new_work: 96355a9de108e376f73a2e6347df85e677c124195e28b847f96b1b0c4b55db5b
 accepted_runtime_snapshot_rewritten: false
+
+current_total_cash_components_recompiled: 92
+current_source_preflight_rows: 334
+payment_date_table_source_decision: PENDING_NOT_APPLIED
+payment_date_table_source_decision_path: RESULTS/c1-target-research-20261026/PAYMENT_DATE_TABLE_SOURCE_DECISION.md
+latest_affected_test_cases_run: 109
+latest_new_synthetic_cases: 25
+latest_new_agents: 2
+latest_bound_subtask_completions: 3
+latest_context_only_table_bodies: 4
+latest_full_strategy_account_started: false

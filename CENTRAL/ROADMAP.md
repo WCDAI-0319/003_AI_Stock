@@ -1,5 +1,7 @@
 # C1 完整專案 Roadmap
 
+**2026-11-04：使用者已選認股方案1，另版實作及外派完成。** 不參加付費認股；現金／免費配股分帳、資格與不可撤回放棄留證。L3 Sol high 實作、L2 Terra medium 來源查找，共2 agent／3完成回傳；109項受影響測試與package PASS。334列現金元件預檢92可接線；優先29筆仍12通過／17缺口，新策略實股比較未完成。已備妥限定第三方完整表格補付款日的具體取捨，尚未套用；原B不變、不再等認股選擇。[本批成果](../RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md)／[付款日來源取捨](../RESULTS/c1-target-research-20261026/PAYMENT_DATE_TABLE_SOURCE_DECISION.md)。以下保留歷史階段紀錄。
+
 **2026-11-04：認股政策決策包與已批准路由已完成本地核驗。** 推薦方案2「原買單優先、以可支付餘款認股」，未套用，待使用者選1／2／3；原本金B不變。29筆現金組件12筆可接線，含2筆官方休市規則推導研究交易時鐘；仍有17筆現金缺口及配股／認股完整性限制。70項路由及11項現金adapter案例PASS，Terra唯讀回覆與有效模型觀測分列，未啟Astra／CI／LIVE。[同批成果](../RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_BATCH_REPORT.md)／[政策選項](../RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_DECISION.md)。
 
 **C33/C34：完整新策略卡在可核驗原始條款，原Writer保留並停止等待資料。** 富邦媒原件含7/13／條件式7/14，未擅選日期；銘鈺索引3筆未升成原件；三筆精度來源選擇只列未執行研究假設。嚴格E328／付款86／現金組件80，65單位／46帳戶／263既有測試證據。goal_met=false、completion_sha=null，未啟CI／LIVE，未要求重選B或一般GO。[缺口與接續資料](../RESULTS/c1-target-research-20261026/SOURCE_INPUT_BLOCKER_REPORT.md)。

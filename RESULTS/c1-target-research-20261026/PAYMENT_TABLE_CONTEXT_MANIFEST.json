@@ -1,0 +1,86 @@
+{
+  "records": [
+    {
+      "code": "3583",
+      "url": "https://toalpha.tw/stock/3583/filings",
+      "role": "SECONDARY_STRUCTURED_TABLE_CONTEXT_ONLY_NOT_APPROVED_TERMS",
+      "status": "SAVED_CONTEXT_ONLY_NOT_ADMITTED",
+      "request_attempts": 1,
+      "collected_at_utc": "2026-11-04T15:37:39.457587+00:00",
+      "http_status": 200,
+      "sha256": "23b045ff127d49076625becfeafe0addd0248b5bdba5d1781d1c2bbe896edb73",
+      "bytes": 229450
+    },
+    {
+      "code": "2387",
+      "url": "https://toalpha.tw/stock/2387/filings",
+      "role": "SECONDARY_STRUCTURED_TABLE_CONTEXT_ONLY_NOT_APPROVED_TERMS",
+      "status": "SAVED_CONTEXT_ONLY_NOT_ADMITTED",
+      "request_attempts": 1,
+      "collected_at_utc": "2026-11-04T15:37:43.541145+00:00",
+      "http_status": 200,
+      "sha256": "f83286fc6a30600b3c4266f527d64b6374302eaa3bbbed403d934bd2dad8e603",
+      "bytes": 199459
+    },
+    {
+      "code": "6477",
+      "url": "https://toalpha.tw/stock/6477/filings",
+      "role": "SECONDARY_STRUCTURED_TABLE_CONTEXT_ONLY_NOT_APPROVED_TERMS",
+      "status": "SAVED_CONTEXT_ONLY_NOT_ADMITTED",
+      "request_attempts": 1,
+      "collected_at_utc": "2026-11-04T15:37:45.811427+00:00",
+      "http_status": 200,
+      "sha256": "51b8986a3237577017f20f87016065bd017fa448677d07f4b0b379ae1d8d947c",
+      "bytes": 207791
+    },
+    {
+      "code": "2383",
+      "url": "https://toalpha.tw/stock/2383/filings",
+      "role": "SECONDARY_STRUCTURED_TABLE_CONTEXT_ONLY_NOT_APPROVED_TERMS",
+      "status": "SAVED_CONTEXT_ONLY_NOT_ADMITTED",
+      "request_attempts": 1,
+      "collected_at_utc": "2026-11-04T15:37:47.808545+00:00",
+      "http_status": 200,
+      "sha256": "fd2d0fbfdd11202f84620eaa712d444f23a5de6cfdd67a988f4367351b415452",
+      "bytes": 240870
+    },
+    {
+      "code": "8261",
+      "url": "https://www.findprice.com.tw/f/8261/dividend",
+      "role": "SECONDARY_STRUCTURED_TABLE_CONTEXT_ONLY_NOT_APPROVED_TERMS",
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "request_attempts": 1,
+      "collected_at_utc": "2026-11-04T15:37:50.034369+00:00",
+      "http_status": 403,
+      "error_type": "HTTPError"
+    },
+    {
+      "code": "9935",
+      "url": "https://www.findprice.com.tw/f/9935/dividend",
+      "role": "SECONDARY_STRUCTURED_TABLE_CONTEXT_ONLY_NOT_APPROVED_TERMS",
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "request_attempts": 1,
+      "collected_at_utc": "2026-11-04T15:37:50.450005+00:00",
+      "http_status": 403,
+      "error_type": "HTTPError"
+    },
+    {
+      "code": "2027",
+      "url": "https://tw.stock.yahoo.com/quote/2027.TW/dividend",
+      "role": "SECONDARY_STRUCTURED_TABLE_CONTEXT_ONLY_NOT_APPROVED_TERMS",
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "request_attempts": 1,
+      "collected_at_utc": "2026-11-04T15:37:50.687915+00:00",
+      "http_status": 404,
+      "error_type": "HTTPError"
+    }
+  ],
+  "role": "CONTEXT_ONLY_NOT_APPROVED_EVENT_INPUT",
+  "new_primary_or_issuer_transcript_terms_admitted": 0,
+  "raw_bodies_tracked": false,
+  "two_payment_date_rows_prepared_not_applied": true,
+  "root_search_queries": 19,
+  "helper_search_queries": 11,
+  "wrong_issuer_queries_rejected": 3,
+  "all_free_sources_exhausted": false
+}

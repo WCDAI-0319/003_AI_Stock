@@ -20,6 +20,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'CODE/c1_execution_activation_20261014'))
 import engine_activation as kernel
 from real_share_runtime_20261027 import ResearchRuntime, base, canonical, digest
+from real_share_no_subscription_20261104 import SubscriptionTerms
 
 
 def pack(value):
@@ -265,7 +266,7 @@ class OwnAccountBridge:
             raise ValueError('finite nonnegative prior target vector required')
         if np.asarray(raw_ohlc).shape!=(len(self.codes),4) or np.asarray(volume_shares).shape!=(len(self.codes),):
             raise ValueError('bound current bar dimensions required')
-        candidate=ResearchRuntime.restore(self.runtime.snapshot(),self.runtime.book.calendar,self.runtime.identity)
+        candidate=type(self.runtime).restore(self.runtime.snapshot(),self.runtime.book.calendar,self.runtime.identity)
         decisions_before=self.save_decisions(self.controller,self.planner)
         try:
             candidate.frame((day,'PREOPEN'))
@@ -295,7 +296,7 @@ class OwnAccountBridge:
             if reservation>view['confirmed']:raise ValueError('unfunded preopen reservation')
             actions=tuple(actions)
             for terms,eligible in actions:
-                if isinstance(terms,(base.CashTerms,base.BonusTerms)) and self.eligibility.get((terms.code,terms.event_id))!=eligible:
+                if isinstance(terms,(base.CashTerms,base.BonusTerms,SubscriptionTerms)) and self.eligibility.get((terms.code,terms.event_id))!=eligible:
                     raise ValueError('own captured eligibility required')
             candidate.frame((day,'PREOPEN'),actions=actions)
             affected={terms.code for terms,_ in actions if hasattr(terms,'code')}
@@ -394,7 +395,7 @@ class OwnAccountBridge:
                 or payload.get('cfg')!=pack(self.cfg) or payload.get('codec_id')!=self.codec_id
                 or payload.get('code_identity')!=self.code_identity or payload.get('decision_binding')!=self._decision_binding):
             raise ValueError('session dependency/configuration mismatch')
-        candidate=ResearchRuntime.restore(payload['book'],self.runtime.book.calendar,self.runtime.identity)
+        candidate=type(self.runtime).restore(payload['book'],self.runtime.book.calendar,self.runtime.identity)
         state=unpack(payload['state'])
         required={'marks','last_seen','last_date','t','eligibility','decisions'}
         if set(state)!=required:raise ValueError('complete session state required')

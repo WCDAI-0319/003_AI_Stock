@@ -1,0 +1,80 @@
+{
+  "status": "PASS_IMPLEMENTATION_AND_SOURCE_PREFLIGHT_FULL_PAIR_BLOCKED",
+  "verified_at_utc": "2026-11-04T15:42:34.767399+00:00",
+  "checks": {
+    "original_INPUT_unchanged": true,
+    "original_cohort_and_index_bytes_equal_HEAD": true,
+    "strict_C33_and_transcript_v4_hashes_retained": true,
+    "source_preflight334_keys_unchanged": true,
+    "selected29_pass12_gaps17": true,
+    "one_exact_subscription_component_compiled_without_paid_schedules": true,
+    "thirdparty_table_dates_not_admitted": true,
+    "context_bodies4_hash_match_failed3_not_retried": true,
+    "old0050_COMPLETE_file_hashes_all_match": true,
+    "new_strategy_identity_declared_not_run": true,
+    "affected109_tests_PASS": true,
+    "package_PASS_no_simulation": true
+  },
+  "files": {
+    "CODE/real_share_no_subscription_20261104.py": "95c2b2c4d77419bb1275309e0775a6afc3c30b81fe8472816ef31ff9c70bf213",
+    "CODE/real_share_no_subscription_adapter_20261104.py": "fe32edce6631cda81194ddd5367d37fae8bded93d4bbf9ad6a02bc5b8d169b2c",
+    "CODE/real_share_bridge_20261027.py": "0fc16a04214ad798db6a0d84cfe13210922d6029a12341620288f8954f619bdd",
+    "tests/test_real_share_no_subscription_20261104.py": "d5b7ea881100d32cf6a6ade1106e76b3c678753875761072a2346e25572f61dc",
+    "tests/test_no_subscription_adapter_20261104.py": "a382dda5af92a271a8506ce5627fe7bf12ab1a555b6760ad47eeaa0dd7042a0d",
+    "tests/test_no_subscription_bridge_20261104.py": "c7a6217fe2b107043b8e6d67519fcb71dee7d950e3531cb5f65e29e684475fce",
+    "RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md": "f8fb379c27b997eccc3ac8583b4a7f71f74cd4fd003f5bb31221c2db4f8b39c7",
+    "RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_SOURCE_PREFLIGHT.json": "cf97358e9bff8faa06889ee4013191f4a95684abb240f33c9b2056a85b4bc965",
+    "RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_EVENT_STATUS.csv": "3e5ff71f5b329cef051156a3c114c604a0247a399cc99b133f71e8798a8697be",
+    "RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_STRATEGY_IDENTITY.json": "979f3a462a8c5ee81bfd19d5094b6bb9b0eb752b2f1624628a885e55162a41ab",
+    "RESULTS/c1-target-research-20261026/PAYMENT_DATE_TABLE_SOURCE_DECISION.md": "c5acf9cfd4e958f948e34f0ce247a0098d2c8e3afd7a4a4c0808f0e86e33b611"
+  },
+  "tests_run": 109,
+  "new_synthetic_cases": 25,
+  "old_scientific_test_evidence": 263,
+  "old_scientific_counter_not_incremented": true,
+  "new_accounts": 0,
+  "old_accounts_replayed": 0,
+  "cash_components": 92,
+  "selected29_cash_components": 12,
+  "selected29_cash_gaps": 17,
+  "whole_strategy_pair_complete": false,
+  "goal_met": false,
+  "completion_sha": null,
+  "helpers": [
+    {
+      "subtask_id": "necessary-notice-discovery-20261104",
+      "packet_sha256": "5bfaeee54d253e84eaa6b967c71e699f01a9e6d2c520f4e98bcd1fec2278d3c6",
+      "native_call_sha256": "5f205072c2ba6b8f6d5dceed8fb82736419dcbe329edd965ecff20e140c3499d",
+      "completion_event_sha256": "4494b100b66fdf058390683e424dd72e3b1156810a5c27748638294165b2dab2",
+      "completion_verified": true,
+      "root_adoption": "Search bounded complete; zero terms adopted; indexed leads not full source; independent source work continues."
+    },
+    {
+      "subtask_id": "no-subscription-code-20261104",
+      "packet_sha256": "0802d317b54a551074d9586a6e99037f3d3ad5baf93a747bb46c17bf588e73e2",
+      "native_call_sha256": "a0a02e62aa867a16227350db57e8b6869d47c89078cb3f232a58b43f0c010e28",
+      "completion_event_sha256": "bca7062afe07791904b6e9a2fece1b7e25ee7fa6b31d660fde4822f795ff1fcc",
+      "completion_verified": true,
+      "root_adoption": "Code reviewed and integrated; root synthetic bridge and source adapter checks PASS; no performance claim"
+    },
+    {
+      "subtask_id": "remaining-payment-discovery-20261104",
+      "packet_sha256": "64b804c9e40079e38ebb66262a576ab30a1b419d99b1626e9efcf7a4f1c53432",
+      "native_call_sha256": "13c56ce40d1801f1b1a9c4592f3d1fdd8632c22f66eee112ea2bdab4dee484a7",
+      "completion_event_sha256": "9c2ef87c5e05e90e7f1e7b57bed49a4b9a449580538544ac7829ef57df81b922",
+      "completion_verified": true,
+      "root_adoption": "Bounded discovery completed; zero fullbody terms adopted; indexed leads and news summary not promoted"
+    }
+  ],
+  "native_model_effort_and_cost": "UNKNOWN",
+  "CI": "NOT_RUN_USER_NO_CI",
+  "payment_table_source_decision": "PENDING_NOT_APPLIED",
+  "logs": {
+    "no_subscription_affected_tests.txt": "d273f55c2e1ed5f0f8f0faa7d4aa4fad88a397ab4de0110e706fb423b2dfc971",
+    "no_subscription_package.txt": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f",
+    "no_subscription_bridge_red.txt": "8498b49d9395fe295c2c9a9d4445dbc6f2902a1c46ec52b5ae767d7bfe100829",
+    "no_subscription_bridge_green.txt": "52f8796457faa6ace34a4b7bca459a081048bee4bbdac00cf20375ca8984830b",
+    "no_subscription_adapter_red.txt": "8ee1612d963f8788ce432b993dc0513b32ffec6f1481160d246e4c5a599992a7",
+    "no_subscription_adapter_green.txt": "f52ea6e62a3b600f7c1e173c5ddafe5d4d185db676a8c772c3815030b92f3183"
+  }
+}

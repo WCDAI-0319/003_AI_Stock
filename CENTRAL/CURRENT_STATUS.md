@@ -1,5 +1,7 @@
 # 目前狀態
 
+**2026-11-04：使用者已選認股方案1，另版實作及外派完成。** 不參加付費認股；現金／免費配股分帳、資格與不可撤回放棄留證。L3 Sol high 實作、L2 Terra medium 來源查找，共2 agent／3完成回傳；109項受影響測試與package PASS。334列現金元件預檢92可接線；優先29筆仍12通過／17缺口，新策略實股比較未完成。已備妥限定第三方完整表格補付款日的具體取捨，尚未套用；原B不變、不再等認股選擇。[本批成果](../RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md)／[付款日來源取捨](../RESULTS/c1-target-research-20261026/PAYMENT_DATE_TABLE_SOURCE_DECISION.md)。以下保留歷史階段紀錄。
+
 **2026-11-04：認股政策決策包與已批准路由已完成本地核驗。** 推薦方案2「原買單優先、以可支付餘款認股」，未套用，待使用者選1／2／3；原本金B不變。29筆現金組件12筆可接線，含2筆官方休市規則推導研究交易時鐘；仍有17筆現金缺口及配股／認股完整性限制。70項路由及11項現金adapter案例PASS，Terra唯讀回覆與有效模型觀測分列，未啟Astra／CI／LIVE。[同批成果](../RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_BATCH_REPORT.md)／[政策選項](../RESULTS/c1-target-research-20261026/SUBSCRIPTION_POLICY_DECISION.md)。
 
 **2026-11-04下一checkpoint：皇昌5月正式議事錄與認股條款已核，29筆現金組件累計10筆PASS。** 新補中鋼構／漢唐兩筆；19筆現金來源／日期問題分組列明，配股／認股整體及新版策略實股比較仍未完成。原Writer依使用者要求停於本checkpoint，原任務未結案。[逐筆結果與資金影響](../RESULTS/c1-target-research-20261026/HIGH_EXPOSURE_CHECKPOINT_REPORT.md)。

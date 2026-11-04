@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "strategy_id": "confirmed_regime_first_quality_strong_recycle_REAL_SHARE_DECLINE_V1",
+    "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+    "signal_input_sha256": "15adafd82e2c6718e1cae7f1840bdb7059523590b0b65705108e7aecb7b97a74",
+    "raw_prices_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "event_terms_sha256": "d74239f690f422ccdab531a22f13f189b6b1ae66e410f6935dc048653191d620",
+    "cutoff": "2026-10-12",
+    "single_side_fee": "0.0035",
+    "subscription_policy": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1"
+  },
+  "identity_sha256": "3d99a2adb8d5cafe07c690052d41476b89470581afd8a4d78c7d0247d9727332",
+  "status": "DECLARED_POLICY_BOUND_IDENTITY_NOT_EXECUTION_ADMISSION",
+  "original_selected_id": "60ce875748ded23e26ec4d2b",
+  "parent_receipt_sha256": "da6ac56b7229126be4b36210ad640659b1b0840be55681bab2dba13bab126807",
+  "actual_signal_payload_sha256": "NOT_YET_BOUND_FOR_EXECUTION",
+  "signal_identity_scope": "Digest of original accepted signal input manifest, not an execution payload certificate",
+  "event_binding": {
+    "overlay_sha256": "5e36443a62c4c09d661ac0f2affa43dbe70a3cbb28b184696b55838696d8c132",
+    "rights_source_review_sha256": "6ac19814d322f0db77c9aeb11c0bc85174cfb1bd2113238c5f68a7ac39e6f15d",
+    "preflight_sha256": "cf97358e9bff8faa06889ee4013191f4a95684abb240f33c9b2056a85b4bc965"
+  },
+  "producer_sources": {
+    "CODE/real_share_no_subscription_20261104.py": "95c2b2c4d77419bb1275309e0775a6afc3c30b81fe8472816ef31ff9c70bf213",
+    "CODE/real_share_no_subscription_adapter_20261104.py": "fe32edce6631cda81194ddd5367d37fae8bded93d4bbf9ad6a02bc5b8d169b2c",
+    "CODE/real_share_bridge_20261027.py": "0fc16a04214ad798db6a0d84cfe13210922d6029a12341620288f8954f619bdd",
+    "CODE/real_share_runtime_20261027.py": "0358552fc372e55772dc7a424eb26682365821fb9b4b1bc9774ee29d0f8c5c68",
+    "CODE/real_share_book_20261027.py": "c7e0286e1e66cb90c0c973ecf65f99b0b6ef3386b6e17ba5d54f2e1e5d6f3a7a"
+  },
+  "new_account_started": false,
+  "full_pair_admitted": false,
+  "goal_met": false
+}
