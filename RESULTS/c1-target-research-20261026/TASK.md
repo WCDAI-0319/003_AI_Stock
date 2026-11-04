@@ -990,3 +990,16 @@ Source delta:11normalURLrequests,9HTTP200/2HTTP302notfollowed, no denied retry. 
 Routing: approved single JSON mapping nowL1Luna medium/L2Terra medium/L3Sol high/L4Sol xhigh/L5Sol max/L6Astra xhighsealed; replacedprofiles legacy semantics retained. Contract references and affectedtests updated. RED22cases7fail3error then GREEN70affectedcases (including3newcompatibilitycases);11cashadaptercasesreusedGREEN. Main and accepted INPUT/runtime snapshot fields notchanged; future clearly resolved work usesnewmapping, no main hot-switch/automaticL6. Actual one new read-only routingmetadata agent requestedtop-levelTerra medium, availableinventoryhadonlyroot/no reusableagent. Initial embeddedpacketmodel transcriptionmismatchguardactuallyrejectedNATIVE_CALL_INTENT_MISMATCH; originalmistakepreserved/unbound, nofakePASS. Sameagent one corrective followup only(no relaunch/reconfiguration/reread) FINAL_ANSWER actualpayload integratedcompletion_verifiedtrue. Staticreview accepted after root tests, observedmodel/effort/tokens/costUNKNOWN. No Astra spawned/sharedsource data sent/newWriter/paidAPI/service.
 
 Deliverables: SUBSCRIPTION_POLICY_BATCH_REPORT.md, decision MD, saved window JSON/CSV, current event status CSV, source clock JSON/manifest and ROUTING_20261104_VERIFICATION.json. Current scientific statusBLOCKED at concreteuserpolicychoice/sourcegaps, writer_stoppedtrue after resultpush; goalfalse/completionnull. Policy pending only blocks dependent newstrategy account, not future independent sources. Do not reinterpret generalGO as choosing one of the policies. New0050 result remains reusable; no fullpairedcomparison or newprices/signals/2026tuning/CI/LIVE/Slack/scheduler. Historical263researchtest evidence and65unitcounters notinflated by routing or reusedtests.
+
+
+## 2026-11-04 使用者選定認股方案1：不參加付費認股，簡化並接續研究
+
+使用者明示「先選1 簡化」，正式選定 SUBSCRIPTION_POLICY_DECISION.md 的方案1；不再等待認股政策1/2/3選擇，也不先比較方案2或3。原B本金政策保持：100萬元起始、全額複利、不加本金、不借款、不提款。
+
+原C2／Codey接續同TASK，先同步並核是否已有在途／未發布成果。新研究版本對普通股原股東現金增資認購一律不參加：依方案1記錄資格與權利，在除權處理時不可撤回放棄、權利價值按已明示研究政策記0，不扣款、不預留、不產生認購股份或憑證。這是明確執行政策，不將未知來源改成沒有權利。免費配股、現金股利、股數調整、稀釋及畸零仍依實際適用條款正常處理，不以「不認股」忽略其他公司行動。
+
+依此縮小必要缺口：只為被放棄的付費認股所需繳款、資金預留、認購憑證與轉普通股交易日期，不再作新實股帳的通用前置；若同份條款仍影響資格、來源分類、免費配股、除權價格或其他實際持有權益，則保留具體必要查核。尤其不要繼續為不會持有的付費認股新股追上市日期而阻擋主線，也不擅自刪掉大成鋼免費配股／畸零與現金付款缺口。
+
+將選定政策落實至獨立新實股策略身份及必要帳務驗證，復用原12筆可接線現金組件、已完成0050與舊帳戶，續補實際仍會影響新帳的來源／日期／率。29筆優先與208筆暫緩不等於後者歸零；以新帳實際權益完整性判定可計算範圍。資料足夠後完成選定160版與0050同口徑比較，報逐年、2026截至2026-10-12、資金利用／集中／容量限制；不足時繼續獨立可做項目，到真正成本／權限／重大假設取捨或可查證的阻塞才回報具體方案，不逐小步要求GO。
+
+不透過Slack、不變原已接受INPUT及歷史身份、不重跑已完成帳戶／不以已曝光2026調參、不自動升模型、不啟CI／付費／LIVE／排程；正常non-force提交推送[skip ci]。已交付routing與測試直接復用，不重做。本文是使用者決策與接續指示發布，尚非Codex已受理或新實股結果完成。
