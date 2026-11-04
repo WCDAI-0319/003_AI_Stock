@@ -1,0 +1,26 @@
+{
+  "event": [
+    "6658",
+    "2025-05-22"
+  ],
+  "source_id": "6658_revision_20250505",
+  "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e28f2c55-a9f1-4ce8-adc4-807c2dc4e31f",
+  "source_sha256": "c63b6abf26f30a7d21fd1fdaeab9ec4f856233da06a2440d8325e9ad5fd67bb7",
+  "old_generic_cash_per_old_share": {
+    "value": "1.08452",
+    "status": "KNOWN",
+    "values": [
+      "1.08452"
+    ]
+  },
+  "chosen_announced_revised_total": "1.08452021",
+  "source_rate_revision": "1.2->1.08452021 explicit 2025-05-05 notice",
+  "source_priority": "DECLARED_RESEARCH_ASSUMPTION_ISSUER_REVISION_TRANSCRIPT_TOTAL;not_proof_exchange_truncation",
+  "cash_payment_date": "2025-06-19",
+  "compile_result": "PASS",
+  "amount_field": "cash_total_per_old_share",
+  "full_event_admitted": false,
+  "new_accounts": 0,
+  "scenario_overlay_sha256": "af6412e64c74899660f60a99fd918d068091cc0ae8ca90aea9c644f6119014a6",
+  "strict_cohort_modified": false
+}

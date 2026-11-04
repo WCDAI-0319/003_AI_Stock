@@ -1,0 +1,170 @@
+{
+  "authority": "Direct human Agree; separate research data scenario only",
+  "source_reviews": [
+    {
+      "source_id": "2543_stock_20241119",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=df946043-1210-45ff-a79b-2e7e1d6d8373",
+      "source_sha256": "7cddbc8ed2f019801d6d650a84d46b41b10f47904a73fb7f250ad4049af64423",
+      "literal_checks": [
+        "89,297,509",
+        "113年9月23日",
+        "113年11月25日",
+        "同日上市買賣"
+      ],
+      "status": "PASS_EXPLICIT_TRANSCRIPT_FIELDS",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION"
+    },
+    {
+      "source_id": "2543_stock_20240627",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=335f09fe-6c59-4630-b56c-c26664e4e05d",
+      "source_sha256": "2dd0f1e652058a609dd2197e2d027b8bb4f05900c3cf110293f2a8d63faf6ac3",
+      "literal_checks": [
+        "33,247,730",
+        "113年4月30日",
+        "113年7月8日",
+        "同日上市買賣"
+      ],
+      "status": "PASS_EXPLICIT_TRANSCRIPT_FIELDS",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION"
+    },
+    {
+      "source_id": "2027_subscription_20180817",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d518e933-ca8d-40a4-b938-8f93bf495c7e",
+      "source_sha256": "0212ca1876e8ccfc079b0b57e097bf4c285d9603d85aabd7e9ab876829402d4d",
+      "literal_checks": [
+        "107/08/17",
+        "198.21302280",
+        "42",
+        "107/09/06-107/10/08",
+        "基準日起五日"
+      ],
+      "status": "PASS_EXPLICIT_TRANSCRIPT_FIELDS",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION"
+    },
+    {
+      "source_id": "2027_bonus_listing_20180926",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b4ae5498-28d4-452f-8d29-46fda93f1ecc",
+      "source_sha256": "8f25ff0993384a1bab09ae1dc066500908bd3955f7ef1ae4f1d94ea77fad024d",
+      "literal_checks": [
+        "37,838,079",
+        "107年09月27日",
+        "107年08月01日"
+      ],
+      "status": "PASS_EXPLICIT_TRANSCRIPT_FIELDS",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION"
+    },
+    {
+      "source_id": "2365_ex_20240702",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=562fae22-df2a-4159-bf09-14fa62d790fd",
+      "source_sha256": "26b611d549836d43d88ff2ec66776fdd7af527de284878673771d9cbc477baca",
+      "literal_checks": [
+        "113/07/25",
+        "113/08/15",
+        "0.30"
+      ],
+      "status": "PASS_EXPLICIT_TRANSCRIPT_FIELDS",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION"
+    },
+    {
+      "source_id": "3055_ex_20260624",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1c010dcc-438b-402e-a144-451d818aa7ed",
+      "source_sha256": "5e205d92edbc1caeff863fe7177411b8caa3d86e03ea49c2871dfbc21289c1ab",
+      "literal_checks": [
+        "115/07/10",
+        "115/08/07",
+        "56,543,459"
+      ],
+      "status": "PASS_EXPLICIT_TRANSCRIPT_FIELDS",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION"
+    },
+    {
+      "source_id": "6442_ex_20240709",
+      "source_url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=802b7360-be72-4232-9a14-7020ac63aefe",
+      "source_sha256": "49e6271747844d3e9148b47575cd6c1b484b5bca313cd8bb67ca58413ac9b436",
+      "literal_checks": [
+        "113/07/25",
+        "113/08/21",
+        "2.10"
+      ],
+      "status": "PASS_EXPLICIT_TRANSCRIPT_FIELDS",
+      "source_role": "SECONDARY_HOST_ISSUER_ANNOUNCEMENT_ASSUMPTION"
+    }
+  ],
+  "stock_components": [
+    {
+      "code": "2543",
+      "model_event": "2024-10-22",
+      "issuer_decision_date": "2024-09-23",
+      "issued_shares": "89297509",
+      "new_per_old": "0.27",
+      "delivery": "2024-11-25",
+      "ordinary_share_tradable": "2024-11-25",
+      "primary_corroboration": [
+        "issuer approved minutes page3:89297509shares/270per1000/fraction rule",
+        "TDCC no-charge delivery2024-11-25"
+      ],
+      "fraction_cash_payment_date": "UNKNOWN",
+      "full_event_admitted": false
+    },
+    {
+      "code": "2543",
+      "model_event": "2024-05-30",
+      "issuer_decision_date": "2024-04-30",
+      "issued_shares": "33247730",
+      "new_per_old": "0.14",
+      "delivery": "2024-07-08",
+      "ordinary_share_tradable": "2024-07-08",
+      "primary_corroboration": [
+        "TDCC no-charge delivery2024-07-08"
+      ],
+      "fraction_rule_board_proposal": "pool within5daysfromtransferstop;unpooledface10cashfloorNTD",
+      "fraction_rule_final_approval": "NOT_YET_VERIFIED",
+      "full_event_admitted": false
+    }
+  ],
+  "subscription_component": {
+    "code": "2027",
+    "model_event": "2018-08-24",
+    "new_per_old": "0.19821302280",
+    "price": "42",
+    "record_date": "2018-09-01",
+    "payment_window": [
+      "2018-09-06",
+      "2018-10-08"
+    ],
+    "pooling_window": "within5daysfromrecorddate",
+    "unpooled_or_unsubscribed": "chairman-designatedsubscriber",
+    "receipt_delivery": "2018-10-18 TDCC paidsubscription",
+    "ordinary_share_tradable": "UNVERIFIED_LOCAL_SOURCE; YahooURL404 preserved/no retry; indexed lead2018-11-08 notadmitted",
+    "ordinary_versus_certificate_distinguished": true,
+    "full_event_admitted": false
+  },
+  "date_mappings": [
+    {
+      "code": "2365",
+      "model_date": "2024-07-26",
+      "source_ex_date": "2024-07-25",
+      "pay_date": "2024-08-15",
+      "cash": "0.3",
+      "status": "EXPLICIT_SOURCE_DATE;existing_adapter_rejects_model_date_mismatch"
+    },
+    {
+      "code": "6442",
+      "model_date": "2024-07-26",
+      "source_ex_date": "2024-07-25",
+      "pay_date": "2024-08-21",
+      "cash": "2.1",
+      "status": "EXPLICIT_SOURCE_DATE;existing_adapter_rejects_model_date_mismatch"
+    },
+    {
+      "code": "3055",
+      "model_date": "2026-07-13",
+      "source_ex_date": "2026-07-10",
+      "pay_date": "2026-08-07",
+      "cash": "UNKNOWN;sourceonlytotal56543459",
+      "status": "EXPLICIT_SOURCE_DATE;no_implied_per_share_rate"
+    }
+  ],
+  "strict_cohort_modified": false,
+  "new_accounts": 0
+}
