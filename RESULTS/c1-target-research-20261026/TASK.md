@@ -1036,3 +1036,16 @@ Deliverables NO_SUBSCRIPTION_REPORT.md, SOURCE_PREFLIGHT/STRATEGY_IDENTITY/VERIF
 status: BLOCKED
 writer_stopped: true
 stop_basis: PAYMENT_DATE_SOURCE_QUALIFICATION_DECISION_AND_REMAINING_TERMS
+
+
+## 2026-11-05 使用者 Read and go next：原來源邊界內續研至實質決策點
+
+已讀47064ae成果及NO_SUBSCRIPTION_REPORT／VERIFICATION：方案1已落實；2位agent、3個完成事件及主Writer採納已有交付紀錄，109項受影響測試／package PASS。這是repo證據核對，不等於本對話獨立觀測宿主有效模型或token節省。下一批復用上述成果，不再為展示分級重測routing或重派已完成模組。
+
+原C_AIStock_2／Codey、同TASK、accepted INPUT與主runtime快照不變，不走Slack。先同步核在途／未發布成果，已有執行則只納入本指示，不重送。沿方案1與B全額複利，續處理仍影響實際現金／免費配股／畸零／事件配對的必要來源；優先現有29筆中的17缺口，並依新帳實際權益依賴核其他事件，不把334種子全部視為必持或把208暫緩列歸零。付費認股已放棄的新股上市／繳款日不再作前置。
+
+本次Go沒有明示選擇PAYMENT_DATE_TABLE_SOURCE_DECISION的A，不擴張來源授權：第三方彙整表付款日保持context／PENDING_NOT_APPLIED。既有原件、股務來源、已批准發行人公告全文轉載及先前具名研究時鐘情境照原邊界續作；付款表選擇只阻擋依賴其假設的工作，其他已授權來源與整合工作繼續。不要重複已失敗搜尋／遭拒URL；下一批須有具體新來源方向或尚未核的已保存原文，無新方法就交付精確缺口，不盲搜、不升模型解資料拒絕。
+
+來源查找合包為L2，先核原necessary_notice_discovery_20261104是否閒置、配置與上下文仍適用，能復用才followup；不適用則記原因。主Writer負責來源准入、衝突／時鐘判斷與唯一共享數據計算；至多1個來源helper，只有另有真正獨立工作才用第2個。沿既有映射／原生call→完成事件→採納紀錄留證，不新增證據制度；requested與observed分列，無宿主觀測仍UNKNOWN，不啟Astra。
+
+資料足夠即完成固定160版另版實股帳、獨立核帳及同口徑0050比較，保留逐年、2026截至10/12、資金利用與容量限制；不足則自主做仍可完成的獨立項目。下一次交回以實股配對結果，或會改變結論的具體來源／重大假設取捨為checkpoint，附一個推薦及實際影響／未知；不以一般進度要求GO，也不承諾查找必然補齊。禁止重跑舊身份、用已曝光2026調參、擅延截止、CI／付費／LIVE／排程；正常non-force提交[skip ci]。本文僅發布接續指示，原Writer受理／實際啟動須有新的真實回執；不改前次BLOCKED／writer_stopped歷史為RUNNING。
