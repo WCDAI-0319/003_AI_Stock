@@ -916,3 +916,12 @@ Actualsourcecab4490754512a13308cfd8440bbf4f7796acf6d normalpush/readbackmatched/
 2026-10-29 user authorizes same task rights/unknown first, then cash, real-share paired comparison only if data sufficient, commit and push. Original writer sourced two fresh primary documents: 1783 2021-07-27 issuer HTML SHA256 8c015b8ba4e0b7c7e53416f13813b33fc5a35cd8319f859697227c4913d9335b binds ex 08-19 and record 08-27 to expected payment 09-13 and earlier adjusted-rate primary. 2027 underwriting PDF SHA256 a44f4dd1878b22185f5009400f7e77257dc9644afd616553c396153651603fc5 page 14 issuer-underwriter issued price42 and 0.8 cash/0.4 stock; public-offer procedure is not shareholder subscription procedure. No cohort admission, adapter execution, new account or comparison; outstanding rights and cash source work preserved. See RIGHTS_FIRST_PRIMARY_INCREMENT_02.md.
 
 2026-10-30 actual source increment: user asks completion. Existing official failed detail receipts inspected, not retried. 1783 source-bound cash component compiled PASS under existing scheduled-date-close research clock, full_event_admitted false, new overlay local only; original c33 cohort untouched. 2027 issuer-underwriter price42 is independent support for already-known value, not newly added right. Darwin issuer annual table exact cash0.15321035 and zero stock saved; no annual-to-event automatic mapping. No new wallet or completed pair, original goal false. See MATERIALITY_RIGHTS_ADMISSION_REPORT.md and MATERIALITY_1783_CASH_COMPONENT_VERIFICATION.json. User has no original local documents; no pending-path question. Remaining external event terms unresolved; all free sources not claimed exhausted.
+
+
+## 2026-11-04 使用者指示：接續至下一個實質決策點
+
+使用者要求不透過 Slack，以 GitHub 原 TASK 接續派工；原 C2／Codey 為唯一 Writer。先同步遠端並核本機是否已有在途工作或未發布成果，避免重複執行；本段僅為發布指示，不表示已受理或已啟動。沿原已接受 INPUT 與原任務，保留 B：100 萬起始、全額複利、不設上限及不提款。
+
+自主完成重大權益缺口分析與正常可取得來源核實：優先配股、認股與權益組成未知，再依影響處理現金付款日，檢查資金閒置、買力、股數與交易路徑的交互；保留已核 1783 增量及全部舊帳戶。29 筆為優先序而非其餘事件可歸零。證據足夠時，完成使用者選定 160 倍策略與既有 0050 新實股帳的同口徑比較，報逐年、2026 截止及資金／容量限制；若不足，繼續可做工作並交可量化影響、最小未解缺口、可行方案及建議，未知不猜補，不宣稱誤差上限或達標。
+
+一般研究與方法選擇自主決定，不為小步驟要求 GO；只在同口徑比較完成、必須使用者決定重大取捨或真正無法繼續時回報，正常保存與 non-force push [skip ci]。不重跑既有身份、不以已曝光 2026 調參、不使用 Slack、不新增付費、CI、LIVE 或自動升級主模型。報告實際成果、限制及接續建議；不要把本文發布當作 Codex 受理。
