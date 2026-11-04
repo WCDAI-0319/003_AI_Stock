@@ -1,0 +1,22 @@
+{
+  "issuer": "2543",
+  "document": "2024-09-23 extraordinary shareholders meeting minutes",
+  "source_url": "https://www.hcgc.com.tw/attach_file/download/info_financial/6cfe33b7bf8ac8d525623682fa2a59f6.pdf",
+  "sha256": "7d6db089d2f6bf3dcd8f0950caff8fde9bb640c7f770f8cc4fd1c944dd64acf6",
+  "page": 3,
+  "source_role": "ISSUER_APPROVED_MEETING_MINUTES",
+  "declared_bonus_new_shares_per_old_share": "0.27",
+  "approval_passed": true,
+  "fraction_rule": {
+    "pooling_window": "within5daysfromtransferstoppagestart",
+    "unpooled_fraction": "cash at face value",
+    "face_value_per_share_ntd": "10",
+    "cash_rounding": "floor_to_whole_NTD"
+  },
+  "declared_issued_shares": "89297509",
+  "source_rate_revision_caveat": true,
+  "effective_ex_date": "NOT_IN_THIS_DOCUMENT",
+  "source_revision_finality": "UNKNOWN",
+  "full_event_admitted": false,
+  "source_text_extraction_sha256": "c68f335572f43fb36129097ba244c97b8c72f92441710de8317a3b57cf623d15"
+}

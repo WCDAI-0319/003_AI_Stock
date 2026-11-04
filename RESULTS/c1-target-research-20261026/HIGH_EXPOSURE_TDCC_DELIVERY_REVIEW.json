@@ -1,0 +1,117 @@
+{
+  "records": [
+    {
+      "code": "2543",
+      "delivery_date": "2024-06-26",
+      "delivery_reason": "有償認股",
+      "source_sha256": "cbad15367bfe73d01d7a376c9c2a54866aeba9f5bc235296d87c38a3266c0c19",
+      "source_url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "logical_query": {
+        "sqlMethod": "stockNo",
+        "stockNo": "2543"
+      },
+      "source_role": "CENTRAL_DEPOSITORY_DELIVERY_RECORD",
+      "model_event_mapping": "UNRESOLVED; no date-nearest or year-only matching",
+      "ordinary_share_tradable_date": "UNKNOWN"
+    },
+    {
+      "code": "2543",
+      "delivery_date": "2024-07-08",
+      "delivery_reason": "無償配股",
+      "source_sha256": "cbad15367bfe73d01d7a376c9c2a54866aeba9f5bc235296d87c38a3266c0c19",
+      "source_url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "logical_query": {
+        "sqlMethod": "stockNo",
+        "stockNo": "2543"
+      },
+      "source_role": "CENTRAL_DEPOSITORY_DELIVERY_RECORD",
+      "model_event_mapping": "UNRESOLVED; no date-nearest or year-only matching",
+      "ordinary_share_tradable_date": "UNKNOWN"
+    },
+    {
+      "code": "2543",
+      "delivery_date": "2024-11-25",
+      "delivery_reason": "無償配股",
+      "source_sha256": "cbad15367bfe73d01d7a376c9c2a54866aeba9f5bc235296d87c38a3266c0c19",
+      "source_url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "logical_query": {
+        "sqlMethod": "stockNo",
+        "stockNo": "2543"
+      },
+      "source_role": "CENTRAL_DEPOSITORY_DELIVERY_RECORD",
+      "model_event_mapping": "UNRESOLVED; no date-nearest or year-only matching",
+      "ordinary_share_tradable_date": "UNKNOWN"
+    },
+    {
+      "code": "2027",
+      "delivery_date": "2018-09-27",
+      "delivery_reason": "無償配股",
+      "source_sha256": "a823ff25ce35cd41d54152f54f73ca0e137f12b3f37e28f417e6d50c2f501562",
+      "source_url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "logical_query": {
+        "sqlMethod": "stockNo",
+        "stockNo": "2027"
+      },
+      "source_role": "CENTRAL_DEPOSITORY_DELIVERY_RECORD",
+      "model_event_mapping": "UNRESOLVED; no date-nearest or year-only matching",
+      "ordinary_share_tradable_date": "UNKNOWN"
+    },
+    {
+      "code": "2027",
+      "delivery_date": "2018-10-18",
+      "delivery_reason": "有償認股",
+      "source_sha256": "a823ff25ce35cd41d54152f54f73ca0e137f12b3f37e28f417e6d50c2f501562",
+      "source_url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "logical_query": {
+        "sqlMethod": "stockNo",
+        "stockNo": "2027"
+      },
+      "source_role": "CENTRAL_DEPOSITORY_DELIVERY_RECORD",
+      "model_event_mapping": "UNRESOLVED; no date-nearest or year-only matching",
+      "ordinary_share_tradable_date": "UNKNOWN"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "materiality-tdcc-2543-public-query",
+      "status": "RETRIEVED_REQUIRES_SOURCE_DATE_ROLE_REVIEW",
+      "url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "landing_url": "https://www.tdcc.com.tw/portal/zh/smWeb/QryPS.aspx",
+      "logical_fields": {
+        "sqlMethod": "stockNo",
+        "stockNo": "2543",
+        "stockName": "",
+        "stockDate": "",
+        "method": "submit"
+      },
+      "query": {
+        "http_status": 200,
+        "sha256": "cbad15367bfe73d01d7a376c9c2a54866aeba9f5bc235296d87c38a3266c0c19",
+        "bytes": 67356
+      },
+      "collector_sha256": "3bec73ebd3975b5a45c18b25147a5607bd049b0fe894645caf73de44800330be"
+    },
+    {
+      "id": "materiality-tdcc-2027-public-query",
+      "status": "RETRIEVED_REQUIRES_SOURCE_DATE_ROLE_REVIEW",
+      "url": "https://www.tdcc.com.tw/portal/zh/smWeb/qryPS",
+      "landing_url": "https://www.tdcc.com.tw/portal/zh/smWeb/QryPS.aspx",
+      "logical_fields": {
+        "sqlMethod": "stockNo",
+        "stockNo": "2027",
+        "stockName": "",
+        "stockDate": "",
+        "method": "submit"
+      },
+      "query": {
+        "http_status": 200,
+        "sha256": "a823ff25ce35cd41d54152f54f73ca0e137f12b3f37e28f417e6d50c2f501562",
+        "bytes": 71796
+      },
+      "collector_sha256": "ab870e5eb8453b41c5df7fa86c67aedf8ff7431173ddf38935f312b096c4ec5d"
+    }
+  ],
+  "full_events_admitted": 0,
+  "new_accounts": 0,
+  "qualification": "Delivery date and type are primary; no cash or rights-rate field; no complete seed-event binding"
+}
