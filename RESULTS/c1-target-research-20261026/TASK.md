@@ -1003,3 +1003,16 @@ Deliverables: SUBSCRIPTION_POLICY_BATCH_REPORT.md, decision MD, saved window JSO
 將選定政策落實至獨立新實股策略身份及必要帳務驗證，復用原12筆可接線現金組件、已完成0050與舊帳戶，續補實際仍會影響新帳的來源／日期／率。29筆優先與208筆暫緩不等於後者歸零；以新帳實際權益完整性判定可計算範圍。資料足夠後完成選定160版與0050同口徑比較，報逐年、2026截至2026-10-12、資金利用／集中／容量限制；不足時繼續獨立可做項目，到真正成本／權限／重大假設取捨或可查證的阻塞才回報具體方案，不逐小步要求GO。
 
 不透過Slack、不變原已接受INPUT及歷史身份、不重跑已完成帳戶／不以已曝光2026調參、不自動升模型、不啟CI／付費／LIVE／排程；正常non-force提交推送[skip ci]。已交付routing與測試直接復用，不重做。本文是使用者決策與接續指示發布，尚非Codex已受理或新實股結果完成。
+
+
+## Same Writer resumes approved option1 from a28463b
+
+Accepted at UTC 2026-11-04T15:20:32.157942+00:00; direct Do and published user decision `先選1 簡化` checked. Original INPUT blob774d4e8da14d5b77e9cdf26c4c21a41039dc893c and accepted runtime snapshots retained. No subscription policy decision pending. Current host turn ID UNKNOWN_NOT_EXPOSED_BY_HOST, not fabricated/reused. Original sole shared-data reader/calculator C_AIStock_2 retained.
+
+|Work/dependency|Role and class|Scope and acceptance|Reuse / actual execution|
+|---|---|---|---|
+|Approved option1 implementation and new account identity/readiness|Root L3 original SOL_HIGH; shared data sole owner|real-share book/runtime/adapter working modules and synthetic tests; irreversible decline audit, zero paid shares/cash/reserve; free bonus and cash remain source-bound|Reuse existing account interfaces/12 cash components/0050; TDD affected checks, no old wallet replay|
+|Necessary source gaps after policy narrowing|Root L3 sole collector/calculator; any independent discovery confined to public URL directions|Existing29 plus actually needed own-account seed coverage; no payment/listing hunt for declined paid shares, no rejected URL retry; exact provenance only|Original sources/334 keys immutable; unknown free/fraction/payment terms remain unknown|
+|Integration/verification and result publication|Root L3|Unique policy-bound working identity; exact new account admission only if necessary data complete, otherwise concrete gaps; normal skip-ci push|No CI/Slack/LIVE/newprices/tuning, old wallets retained; no routing rerun|
+
+Work is same-task continuation. Child work only if safely separable under contract; no new registry/task/Writer. Token/cost estimates UNKNOWN; no claim of savings. goalfalse/completionnull.
