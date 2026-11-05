@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: BLOCKED
-writer_status: STOPPED_CURRENT_INCREMENT_COMPLETE_FORMAL_NEXT_STAGE_NOT_STARTED
-writer_stopped: true
+status: RUNNING
+writer_status: ACTIVE_RECENT_FIVE_SESSION_ENTRY_DIAGNOSTIC
+writer_stopped: false
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -1534,3 +1534,15 @@ completion_sha: null
 交付只要一張六列簡表：股票、窗口內首次入選訊號日、首次實際提出買單交易日／限價、依原成交模型首次可買進日／價格（如未成／未入選／已在窗口前入選則明列），加一句原因與時點假設。入選不等於有資金／通過門檻、不等於限價成交；須保留原35bps／15票／T+2／零股時段／不預支未成賣款及同帳戶資金路徑。若原短窗成交／帳務接線尚不足，只能報可確定的訊號／委託及觸價，不把觸價或六檔各自理想買入當作共同資金下的已成交；明列不能確定哪一欄，不為單問擴建整個紙上系統。先查同窗已有精確結果，存在則復用。
 
 完成短窗與必要局部核驗後一次回收，帶清楚的具體日期表，無需普通GO；不額外擴展候選／重選規則／計算十年報酬。原403日帳／最新11/6清單／v2狀態／已完成45測試原位保留。若主工作已有在途，本診斷排在同一原Writer，不雙跑。
+
+
+## 2026-11-05 original Writer accepts bounded recent six-name entry-date diagnostic
+
+Accepted 2026-11-05T14:21:50.353198+00:00 from userDo plus publisher852eef43838650d2a46683c59c4e3184738de5d3 (TASK-only diff reviewed/fast-forwarded). Original sameWriter/task/thread/input774d4e8da14d5b77e9cdf26c4c21a41039dc893c andacceptedSOL_HIGH snapshot retained/effectiveUNKNOWN. Scope exactly five completed order sessions10/30,11/2,11/3,11/4,11/5, fresh1m atwindowstart thencontinuouscontroller/account; fulloriginaluniverse, trace1416/2466/2468/4526/4720/7711 onlyinreport. No exactpriorwindow resultfound inknownportablelocaloutputs. No network/newraw, old403/0050replays/ten-yearstrategy/60day/LIVE/schedulers/CI/paid.11/6currentplan/state/sourceledger remainimmutable.
+
+First-seen financial11/5 andnewmembershipD0 prevent certifyingearlierhistoricaldecisions. Main table explicitlycounterfactual with11/5financialobservations+currentmembership assumedknown fromfirstsignalinwindow only; sourceprefix andfirst_seenledger notrewritten. Need inspect existing shortwindowfill/account interface; use exactoriginalexecutionif complete, else publishonly signals/orders/touch under explicit commonfunding/no-fillscenario, no fabricated actualfills. Rootsoledatareader/Writer/calculator. Independent boundedcode review mayreuseSOL_HIGHhelper afterconcretescript, no separatedatawriter/mainmodelswitch. Five-session model/admission/causality/order/state checks targeted; preciseold45evidence reused. Publishsix-rowtable+oneclearassumption andnecessarysavedprovenance; normalmain[skipci] commit/push. No repeatGO.
+
+status: RUNNING
+writer_stopped: false
+goal_met: false
+completion_sha: null
