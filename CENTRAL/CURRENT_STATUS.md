@@ -1,5 +1,7 @@
 # 目前狀態
 
+**2026-11-05：已接入台光電來源選擇，完成自有持股136日來源診斷。** 雲品640股付款由公司年報補核，前111日不重播、續25日；136日／183筆保存成交與現金／股數／NAV獨立核帳通過。現帳停在2017-07-26，下一事件嘉澤423股缺合格付款日；第三方完整表格快取的來源延伸待決，未套用。優先29筆現金13通過／16缺口，全部現金元件94；完整策略與0050配對仍未完成。[本批成果](../RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_REPORT_20261105.md)／[實際來源取捨](../RESULTS/c1-target-research-20261026/OWN_FRONTIER_PAYMENT_SOURCE_DECISION_20261105.md)。
+
 **2026-11-05：原來源邊界續查完成一手補證，台光電金額優先序待決。** 公司原PDF已目視核到8.40683084元、2023/9/1基準日及9/22付款；初始公告8.5元保留，未選值、未新增現金元件准入。推薦另版採公司歷史紀錄；舊持股差額約977.44元，完整策略影響未知。29筆仍12通過／17缺口，新實股比較未完成。復用原L2來源helper及109項／package證據，未重跑帳戶或routing；第三方付款表仍未套用。[本批成果](../RESULTS/c1-target-research-20261026/SOURCE_CONTINUATION_20261105_REPORT.md)／[一手金額取捨](../RESULTS/c1-target-research-20261026/SOURCE_PRIMARY_2383_DECISION_20261105.md)。
 
 **2026-11-04：使用者已選認股方案1，另版實作及外派完成。** 不參加付費認股；現金／免費配股分帳、資格與不可撤回放棄留證。L3 Sol high 實作、L2 Terra medium 來源查找，共2 agent／3完成回傳；109項受影響測試與package PASS。334列現金元件預檢92可接線；優先29筆仍12通過／17缺口，新策略實股比較未完成。已備妥限定第三方完整表格補付款日的具體取捨，尚未套用；原B不變、不再等認股選擇。[本批成果](../RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md)／[付款日來源取捨](../RESULTS/c1-target-research-20261026/PAYMENT_DATE_TABLE_SOURCE_DECISION.md)。以下保留歷史階段紀錄。

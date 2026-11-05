@@ -1,0 +1,18 @@
+{
+  "status": "PASS_INDEPENDENT_DECIMAL_SAVED_FILLS_CASH_SHARES_NAV",
+  "rows": 136,
+  "fills": 183,
+  "fees": "55527.574165",
+  "last_day": "2017-07-26",
+  "last_inventory": {
+    "8201": "121",
+    "3443": "1766",
+    "2399": "12680",
+    "2031": "1926",
+    "3533": "423",
+    "1444": "6000",
+    "3167": "8633"
+  },
+  "engine_planner_controller_calls": 0,
+  "performance_admitted": false
+}

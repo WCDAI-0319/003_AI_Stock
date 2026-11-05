@@ -1,0 +1,120 @@
+{
+  "at_utc": "2026-11-05T02:10:26.012363+00:00",
+  "original_writer": "C_AIStock_2 / Codey",
+  "authority_commit": "bf2e4fb6e87ad17fbc172fbb5d7ac8c8c3155980",
+  "resume_commit": "a2c7bfbd062064fcb7c06652eeaf15011259384a",
+  "primary_requests": [
+    {
+      "id": "2748-2018-annual-frontier-2017-cash-20261105",
+      "url": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2018.pdf",
+      "primary_authority": "issuer",
+      "purpose": "Own causal source frontier640shares2017-06-22; inspect2018 annual execution of2017 approved dividend; no year-only join",
+      "requested_at_utc": "2026-11-05T01:58:50.537828+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/095692112aa6321084d8b9e1",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2018.pdf",
+      "sha256": "1d399a70755998785c1734854f7fab13895f5349b8b5c0a278659946f6136c8d",
+      "bytes": 2567667,
+      "retrieved_at_utc": "2026-11-05T01:58:54.323538+00:00"
+    },
+    {
+      "id": "2748-2017-annual-execution-frontier-20261105",
+      "url": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2017.pdf",
+      "primary_authority": "issuer",
+      "purpose": "Exact own2017-06-22source dependency; published2017 annual with2017 governance execution, not year-only link",
+      "requested_at_utc": "2026-11-05T01:59:27.450431+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/628cfe7d2d5c1d3d7a2ee49d",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2017.pdf",
+      "sha256": "8ca703896e795fa7d886a7746d47f5bc30b32343a2321562b13eedc4e6791fa4",
+      "bytes": 2431278,
+      "retrieved_at_utc": "2026-11-05T01:59:30.175369+00:00"
+    },
+    {
+      "id": "3533-106-annual-actual-frontier-20261105",
+      "url": "https://www.lotes.cc/data/shareholder/file/106%E5%B9%B4%E5%B9%B4%E5%A0%B1(%E4%B8%8A%E5%82%B3).pdf",
+      "primary_authority": "issuer",
+      "purpose": "Own423shares2017-07-27 payment frontier; actual published106 annual distinct from previous107 annual covering2018 governance",
+      "requested_at_utc": "2026-11-05T02:03:27.185276+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/5c04c78a0fcb3f356a2124a5",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.lotes.cc/data/shareholder/file/106%E5%B9%B4%E5%B9%B4%E5%A0%B1(%E4%B8%8A%E5%82%B3).pdf",
+      "sha256": "4126628492e1ee456d72f1d6a7b455b050ccff189663e9546fe01341cacb079a",
+      "bytes": 2700013,
+      "retrieved_at_utc": "2026-11-05T02:03:30.088226+00:00"
+    }
+  ],
+  "new_primary_GETs": 3,
+  "new_primary200s": 3,
+  "new_context_GETs": 3,
+  "new_context200s": 2,
+  "new_context403s": 1,
+  "root_new_search_queries": 11,
+  "helper_new_search_queries": 4,
+  "denied_resource_retries": 0,
+  "new_market_signal_dataset_ingests": 0,
+  "producer_snapshots": {
+    "integrate_routine_sources_20261105.py": "db54dc1a495791b6656e863078d2d8cf61c55648dd51ff1cad1786376e911efe",
+    "own_dependency_frontier_20261105.py": "7c034002fd5d6b5a4ce93ca721a116ca4b3e83888f693ccb5b27e489bb71be06",
+    "verify_own_prefix_20261105.py": "29f034494a6ce6c9632b57db860560f1853f84dc935c6683d7ea485ea428d906",
+    "resume_own_frontier_after_2748_20261105.py": "18f1844acf0138d69644cfc7b74eccec9b1123b7ed2def19553a04d0d8229e06",
+    "verify_own_source_delivery_20261105.py": "0f84172f0c3f9113c158e2b34c85c88c6ab521d67ab34afcb538257d994ef8cd"
+  },
+  "initial_prefix_sha256": "846d4a46210efc27fd1c155132ed5740b8bd4cd51abedf6cdc1d9662e3b9843a",
+  "initial_prefix_state_sha256": "a292dc164e3661d3c6d47bca299a2406148ef4ed40404a9f3437f4ebd2332710",
+  "final_prefix_sha256": "02f1150cbb962b77d7d7e0a7017e87e9f343767b5fe216f1c4587c4eccbc51fa",
+  "final_state_sha256": "484514736fa11b0bdb4663402585dbe15c80915fdfed37f7f6c4d5bc3be50b93",
+  "global_source_cash_components": 94,
+  "selected29_cash_components": 13,
+  "selected29_cash_gaps": 16,
+  "initial_new_prefix_rows": 111,
+  "only_unprocessed_tail_rows": 25,
+  "old_account_replays": 0,
+  "benchmark_reruns": 0,
+  "full_strategy_accounts_completed": 0,
+  "helper_completion_event_sha256": "15050f9b1174a22f6f7587e3772a29d5e9e8f06901bd0d384eea88089eba88b5",
+  "LOTE106_scan": "GARBLED_CMAP_NOT_ABSENCE_EVIDENCE",
+  "LOTE106_visual_pages": [
+    3,
+    34,
+    35,
+    42,
+    43
+  ],
+  "LOTE107_additional_visual_pages": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "FDC2017_visual_pages": [
+    44
+  ],
+  "FDC_history_visual_pages": [
+    1
+  ],
+  "primary_source_new_terms_admitted": [
+    "2748/2017-06-22 payment2017-07-19"
+  ],
+  "other_source_selections": [
+    "2383 historical issuer8.40683084 explicit approval",
+    "2439 issuer reported15.8246 routine priority; payment stillUNKNOWN"
+  ],
+  "thirdparty_dates_applied": false,
+  "CI": "NOT_RUN",
+  "goal_met": false,
+  "raw_action_day_tickets_in_saved136_prefix": 0
+}

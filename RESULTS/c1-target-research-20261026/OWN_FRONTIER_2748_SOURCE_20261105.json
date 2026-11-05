@@ -1,0 +1,64 @@
+{
+  "event": [
+    "2748",
+    "2017-06-22"
+  ],
+  "terms": {
+    "code": "2748",
+    "model_effective_date": "2017-06-22",
+    "status": "COMPILED_CASH_COMPONENT_ONLY",
+    "capture_at": [
+      "2017-06-21",
+      "CLOSE"
+    ],
+    "terms": {
+      "event_id": "SOURCE_EVENT:2748:2017-06-22",
+      "code": "2748",
+      "ex_at": [
+        "2017-06-22",
+        "PREOPEN"
+      ],
+      "pay_at": [
+        "2017-07-19",
+        "CLOSE"
+      ],
+      "per_share": "2.5",
+      "evidence": [
+        "[\"cash_payment_date\",\"2017-07-19\",\"2748-2017-annual-execution-frontier-20261105\",\"https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2017.pdf\",\"8ca703896e795fa7d886a7746d47f5bc30b32343a2321562b13eedc4e6791fa4\",\"PDF p44 printed40;106/05/31 shareholder decision105FY distribution execution: cash2.5 distributed106/07/19; visually inspected. Join issuer historical PDF p1 FY105/cash2.5/ex106/06/22/meeting106/05/31, not year-only.\"]",
+        "[\"cash_per_old_share\",\"2.5\",\"2748-dividend-pdf\",\"https://www.fdc-i.com/wp-content/uploads/2026/01/05.%E8%82%A1%E5%88%A9%E8%B3%87%E8%A8%8A.pdf\",\"6525637074d31ecc87f986231d6a70b2e598e3d23f7a234d889afa988f914fd4\",\"row PDF page 1 table 0 row 10, column 1\"]",
+        "[\"cash_per_old_share\",\"2.5\",\"twse-rights-probe-2748-2017\",\"https://www.twse.com.tw/rwd/zh/exRight/TWT49UDetail?STK_NO=2748&T1=20170622&response=json\",\"9211fd4997f8bb36107f226424c2ad31483ddad7b8bcaddecdbaa2a957abbb4f\",\"TWSE exact 12-field response; see raw_fields in query results\"]",
+        "[\"real_ex_date\",\"2017-06-22\",\"2748-dividend-pdf\",\"https://www.fdc-i.com/wp-content/uploads/2026/01/05.%E8%82%A1%E5%88%A9%E8%B3%87%E8%A8%8A.pdf\",\"6525637074d31ecc87f986231d6a70b2e598e3d23f7a234d889afa988f914fd4\",\"row PDF page 1 table 0 row 10, explicit ex-date\"]",
+        "[\"real_ex_date\",\"2017-06-22\",\"existing-frozen-en-twt49u-20170101-20171231\",\"https://www.twse.com.tw/rwd/en/exRight/TWT49U?response=json&startDate=20170101&endDate=20171231\",\"62c5529c85879c17f5aab0038baf1faaea295d5f2098b8511aff29034ddc2b1f\",\"data[54] Date + Security Code in official ex-right/ex-dividend table\"]"
+      ]
+    },
+    "amount_field": "cash_per_old_share",
+    "full_event_admitted": false
+  },
+  "source": {
+    "id": "2748-2017-annual-execution-frontier-20261105",
+    "url": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2017.pdf",
+    "primary_authority": "issuer",
+    "purpose": "Exact own2017-06-22source dependency; published2017 annual with2017 governance execution, not year-only link",
+    "requested_at_utc": "2026-11-05T01:59:27.450431+00:00",
+    "request_method": "GET",
+    "request_attempts": 1,
+    "status": "RETRIEVED",
+    "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/628cfe7d2d5c1d3d7a2ee49d",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "final_url": "https://www.fdc-i.com/wp-content/uploads/2020/07/%E9%9B%B2%E5%93%81%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-2017.pdf",
+    "sha256": "8ca703896e795fa7d886a7746d47f5bc30b32343a2321562b13eedc4e6791fa4",
+    "bytes": 2431278,
+    "retrieved_at_utc": "2026-11-05T01:59:30.175369+00:00"
+  },
+  "source_overlay_sha256": "0481c9554d491bd11ac5da6eef4ac15f2c3b85c4c7ae974f63094fc7fb88e984",
+  "parent_overlay_sha256": "f9952a021590160f0c6ef3e2b3f1ca6907d0ecd0894e5a652e84112844963410",
+  "exact_binding": "PDF p44 printed40;106/05/31 shareholder decision105FY distribution execution: cash2.5 distributed106/07/19; visually inspected. Join issuer historical PDF p1 FY105/cash2.5/ex106/06/22/meeting106/05/31, not year-only.",
+  "primary_render_sha256": "c478ce030e5adf0537f082576981910963310b1d4c8ae71315005d75a929d98e",
+  "history_render_sha256": "303bc5e19e9ee17d57197400cd91744ae6db7eda7bf2db01f0fdafe1d6d8fe95",
+  "source_admitted": true,
+  "revision_chain_or_first_publication_certified": false,
+  "third_party_tables_applied": false,
+  "global_cash_components": 94,
+  "selected29_cash_components": 13
+}

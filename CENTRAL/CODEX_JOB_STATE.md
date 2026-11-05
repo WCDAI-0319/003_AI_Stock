@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,10 +13,10 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: ACTIVE_ORIGINAL_FULL_PAIR_CONTINUATION
-writer_stopped: false
+writer_status: RETAINED_OWN_ACCOUNT_PAYMENT_SOURCE_DECISION
+writer_stopped: true
 task_path: RESULTS/c1-target-research-20261026/TASK.md
-report_path: RESULTS/c1-target-research-20261026/SOURCE_CONTINUATION_20261105_REPORT.md
+report_path: RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_REPORT_20261105.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -47,13 +47,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: SOURCE_INTEGRATION_TO_OWN_ACCOUNT_COMPARISON
+phase_status: OWN_3533_PAYMENT_SOURCE_POLICY_BLOCKED_BEFORE_20170727
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/SOURCE_CONTINUATION_20261105_REPORT.md
+current_stage_report: RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_REPORT_20261105.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false
@@ -253,17 +253,17 @@ B05018/B05110/B05211 affectedcasesPASS,53units31accountbatches22zeroaudits/45wal
 One new0050id56e8cdfc2ce23cd7b720fd38 COMPLETE/independent2380day21eventPASS; full8.622864062525x/own2026+78.17874116880328pct, fixed160strategynewbookpending. Original1481rows preserved/899tailrows resumed,0prefixenginecalls/0oldidentityreplays, source/calendarrepair explicitcertificate.13testsPASS/247evidence/55units32accountbatches23zeroaudits/46wallets. Merry2026P9/23 andexplicitrevision4.08423671 saved; P86/cashcomponents80.46helperfinals41bound5unbound/allcomplete. OriginalWriterACTIVE continuesB055existingprimarydate audit; goalfalse/completionnull/no CI/LIVE/newgenericGO.
 
 source_qualification_decision: APPROVED_TRANSCRIPT_ASSUMPTION_V1_BY_DIRECT_USER_AGREE
-latest_source_increment: RESULTS/c1-target-research-20261026/SOURCE_PRIMARY_2383_REVIEW_20261105.json
-latest_increment_cash_components_compiled: 0
+latest_source_increment: RESULTS/c1-target-research-20261026/OWN_FRONTIER_2748_SOURCE_20261105.json
+latest_increment_cash_components_compiled: 2
 latest_increment_new_accounts: 0
 
-selected29_cash_components_pass_cumulative: 12
-latest_checkpoint: SOURCE_BOUND_PRIMARY_RECORD_REVIEW_20261105
+selected29_cash_components_pass_cumulative: 13
+latest_checkpoint: OWN_SOURCE_DEPENDENCY_FRONTIER_20170727
 latest_checkpoint_whole_task_complete: false
-latest_checkpoint_stop_basis: PRIMARY_ISSUER_RECORD_RATE_PRIORITY_DECISION_AND_REMAINING_SOURCE_GAPS
+latest_checkpoint_stop_basis: ACTUAL_OWNED_PAYMENT_SOURCE_GAP_REQUIRES_NEW_SOURCE_CLASS_DECISION
 
-latest_continuation_started_at_utc: 2026-11-05T01:18:09.344853+00:00
-latest_continuation_authority: DIRECT_USER_DO_AND_TASK_C60EC6F
+latest_continuation_started_at_utc: 2026-11-05T01:51:23.824882+00:00
+latest_continuation_authority: DIRECT_USER_DO_AND_TASK_BF2E4FB
 latest_continuation_native_turn_id: UNKNOWN_NOT_EXPOSED_BY_HOST
 
 subscription_policy_decision: OPTION_1_DECLINE_ALL_PAID_SUBSCRIPTION_APPROVED_A28463B
@@ -279,11 +279,25 @@ latest_affected_test_cases_run: 0
 latest_new_synthetic_cases: 0
 latest_new_agents: 0
 latest_bound_subtask_completions: 1
-latest_context_only_table_bodies: 0
+latest_context_only_table_bodies: 2
 latest_full_strategy_account_started: false
 
-primary_rate_source_priority_2383: APPROVED_TASK_BF2E4FB_PENDING_INTEGRATION
+primary_rate_source_priority_2383: APPROVED_BF2E4FB_APPLIED_ISSUER_RECORD8_40683084
 primary_rate_source_priority_path: RESULTS/c1-target-research-20261026/SOURCE_PRIMARY_2383_DECISION_20261105.md
 latest_new_primary_cash_payment_date_bound: 1
 latest_prior_109_tests_and_package_reused: true
-latest_helper_scope_acceptance: PARTIAL_WITH_DEVIATION_DUPLICATE_SUCCESSFUL_PUBLIC_PAGE_REQUEST
+latest_helper_scope_acceptance: CURRENT_COMPLETION_CONTRACT_REPORT_MATCH_EFFECTIVE_SANDBOX_UNKNOWN
+
+latest_partial_own_prefixes_started: 1
+latest_partial_own_prefix_rows: 136
+latest_saved_fills_independently_verified: 183
+latest_old_prefix_rows_preserved: 111
+latest_unprocessed_tail_rows_newly_simulated: 25
+latest_prior_prefix_rows_replayed: 0
+latest_complete_strategy_real_share_accounts: 0
+latest_cash_components_total: 94
+latest_selected29_cash_components: 13
+latest_selected29_cash_gaps: 16
+latest_partial_accounting: RESULTS/c1-target-research-20261026/OWN_PREFIX_ACCOUNTING_AFTER_2748_20261105.json
+public_table_tool_extract_source_decision: PENDING_NOT_APPLIED
+public_table_tool_extract_source_decision_path: RESULTS/c1-target-research-20261026/OWN_FRONTIER_PAYMENT_SOURCE_DECISION_20261105.md

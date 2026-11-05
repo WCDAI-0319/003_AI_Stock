@@ -1,0 +1,3251 @@
+{
+  "case": {
+    "version": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "purpose": "STOP_BEFORE_FIRST_OWNED_UNQUALIFIED_ACTION_NO_PERFORMANCE",
+    "overlay_sha256": "f9952a021590160f0c6ef3e2b3f1ca6907d0ecd0894e5a652e84112844963410",
+    "initial_cash": "1000000",
+    "cutoff": "2026-10-12",
+    "fee": "0.0035",
+    "old_account_replay": false,
+    "future_source_repair": {
+      "kind": "ONLY_UNPROCESSED_2748_CASH_PAYMENT",
+      "overlay_sha256": "0481c9554d491bd11ac5da6eef4ac15f2c3b85c4c7ae974f63094fc7fb88e984",
+      "parent_overlay_sha256": "f9952a021590160f0c6ef3e2b3f1ca6907d0ecd0894e5a652e84112844963410",
+      "preserved_prefix_sha256": "846d4a46210efc27fd1c155132ed5740b8bd4cd51abedf6cdc1d9662e3b9843a",
+      "preserved_state_sha256": "a292dc164e3661d3c6d47bca299a2406148ef4ed40404a9f3437f4ebd2332710",
+      "processed_event_changes": 0
+    }
+  },
+  "frontier": {
+    "stopped_before_day": "2017-07-27",
+    "last_completed_day": "2017-07-26",
+    "completed_prefix_rows": 136,
+    "blocked_events": [
+      {
+        "code": "3533",
+        "event": "2017-07-27",
+        "own_eligible_whole_shares": "423",
+        "own_eligibility": {
+          "event_id": "SOURCE_EVENT:3533:2017-07-27",
+          "code": "3533",
+          "quantity": "423",
+          "captured_at": [
+            "2017-07-26",
+            "CLOSE"
+          ],
+          "evidence": [
+            "SOURCE_DEPENDENCY_PROBE_ONLY_RAW_ACTION_FLAG:cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+            "own_book_snapshot_sha256:76efebed45940577102bb9f9acdae8612e65f1fdff0fc3a5e4cc2b398e1b067c"
+          ]
+        },
+        "source_gaps": [
+          "known unambiguous cash_payment_date required"
+        ],
+        "seed_key": true
+      }
+    ],
+    "phase": "BEFORE_PREOPEN_NO_BLOCKED_EVENT_APPLIED",
+    "own_account_comparison_admitted": false
+  },
+  "processed_cash_events": [
+    {
+      "code": "2748",
+      "event": "2017-06-22",
+      "own_eligible_whole_shares": "640",
+      "cash_rate": "2.5",
+      "pay_at": [
+        "2017-07-19",
+        "CLOSE"
+      ]
+    },
+    {
+      "code": "2421",
+      "event": "2017-06-26",
+      "own_eligible_whole_shares": "6402",
+      "cash_rate": "2",
+      "pay_at": [
+        "2017-07-20",
+        "CLOSE"
+      ]
+    }
+  ],
+  "zero_own_exposure_actions_skipped": [
+    {
+      "code": "6422",
+      "event": "2017-01-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2457",
+      "event": "2017-01-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3514",
+      "event": "2017-01-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "0050",
+      "event": "2017-02-08",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": true
+    },
+    {
+      "code": "1536",
+      "event": "2017-02-08",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2311",
+      "event": "2017-02-09",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2836",
+      "event": "2017-02-23",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4414",
+      "event": "2017-03-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2601",
+      "event": "2017-03-23",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9928",
+      "event": "2017-04-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2884",
+      "event": "2017-04-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2430",
+      "event": "2017-05-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2101",
+      "event": "2017-05-16",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1256",
+      "event": "2017-06-01",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6281",
+      "event": "2017-06-02",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8070",
+      "event": "2017-06-02",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3443",
+      "event": "2017-06-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8261",
+      "event": "2017-06-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8454",
+      "event": "2017-06-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2809",
+      "event": "2017-06-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3030",
+      "event": "2017-06-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8150",
+      "event": "2017-06-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1598",
+      "event": "2017-06-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2739",
+      "event": "2017-06-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4968",
+      "event": "2017-06-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6414",
+      "event": "2017-06-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6456",
+      "event": "2017-06-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1464",
+      "event": "2017-06-15",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1590",
+      "event": "2017-06-15",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3094",
+      "event": "2017-06-15",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8467",
+      "event": "2017-06-15",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2359",
+      "event": "2017-06-16",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2017",
+      "event": "2017-06-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2408",
+      "event": "2017-06-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2851",
+      "event": "2017-06-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3416",
+      "event": "2017-06-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5007",
+      "event": "2017-06-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6552",
+      "event": "2017-06-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1773",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2327",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2385",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2480",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2722",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2910",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5533",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6155",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6412",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1773",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2327",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2385",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2480",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2722",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2910",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5533",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6155",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6412",
+      "event": "2017-06-22",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2015",
+      "event": "2017-06-23",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2467",
+      "event": "2017-06-23",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3669",
+      "event": "2017-06-23",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9934",
+      "event": "2017-06-23",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1307",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2032",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2107",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2330",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2415",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2727",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4915",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4977",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6164",
+      "event": "2017-06-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1592",
+      "event": "2017-06-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3305",
+      "event": "2017-06-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2024",
+      "event": "2017-06-28",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2433",
+      "event": "2017-06-28",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2820",
+      "event": "2017-06-28",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3040",
+      "event": "2017-06-28",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3056",
+      "event": "2017-06-28",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4557",
+      "event": "2017-06-28",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6505",
+      "event": "2017-06-28",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1310",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1437",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1451",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1612",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1710",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1711",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1733",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1906",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2373",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2867",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5234",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6128",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6196",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6283",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6464",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8271",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8473",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9943",
+      "event": "2017-06-29",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1439",
+      "event": "2017-06-30",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1568",
+      "event": "2017-06-30",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2362",
+      "event": "2017-06-30",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2395",
+      "event": "2017-06-30",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2723",
+      "event": "2017-06-30",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5525",
+      "event": "2017-06-30",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9940",
+      "event": "2017-06-30",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1109",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1215",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1452",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1560",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2308",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2369",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2409",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2425",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2451",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2455",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2642",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2731",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2881",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2882",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3021",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4551",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4916",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6213",
+      "event": "2017-07-03",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1262",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1454",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1536",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1558",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1615",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1731",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2010",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2034",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2449",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2459",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2483",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2612",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2906",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3006",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6215",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6278",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6415",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6525",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8081",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9911",
+      "event": "2017-07-04",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1232",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1419",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1504",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1507",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2031",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2832",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2883",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3338",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3528",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3607",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5225",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6405",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8072",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9931",
+      "event": "2017-07-05",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1326",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1445",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2376",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2453",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2454",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2461",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2597",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2606",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3019",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3090",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3596",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4144",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6108",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6115",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6120",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6605",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8163",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8213",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8249",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8463",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9802",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9904",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9910",
+      "event": "2017-07-06",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1220",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1727",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1776",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2850",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2856",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3653",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3706",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4952",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4958",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6192",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6451",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8016",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8442",
+      "event": "2017-07-07",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1236",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1410",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1521",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1735",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1909",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2114",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2397",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2417",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2493",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2538",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2605",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3028",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3047",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3050",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3054",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3645",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4164",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4737",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4755",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8210",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8481",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9930",
+      "event": "2017-07-10",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1233",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1707",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1713",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1734",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2303",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2345",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2404",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2419",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2439",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2634",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3003",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3034",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3045",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3481",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4190",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4807",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8341",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9907",
+      "event": "2017-07-11",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1256",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1301",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1463",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1605",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2102",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2313",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2385",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2423",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2427",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2849",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3014",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3060",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4904",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5706",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8374",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8422",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8427",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9939",
+      "event": "2017-07-12",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1338",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1457",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1535",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1589",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1702",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1708",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1904",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1905",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2020",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2314",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2317",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2353",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2354",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2356",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2401",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2548",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2608",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2904",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3026",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3033",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3055",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4722",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4999",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5284",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6141",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6214",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6412",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6442",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8112",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9924",
+      "event": "2017-07-13",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1104",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1312",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1319",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1323",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1618",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2543",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2636",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2885",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3023",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3413",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3419",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3583",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4526",
+      "event": "2017-07-14",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1477",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1721",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2033",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2492",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2527",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2891",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2897",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2908",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3031",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3454",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3550",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3705",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4306",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5531",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6409",
+      "event": "2017-07-17",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1303",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1414",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1532",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2206",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2207",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2426",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2501",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2535",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3044",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3450",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3617",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5538",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9918",
+      "event": "2017-07-18",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1582",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2029",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2520",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2546",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2903",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3032",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3532",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4536",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5305",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5388",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6176",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6177",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9919",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9942",
+      "event": "2017-07-19",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1110",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1219",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1325",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1402",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1455",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1474",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1524",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1531",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1614",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1723",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1724",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2013",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2201",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2204",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2352",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2468",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2616",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3048",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3605",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3679",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4906",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4927",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4935",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5215",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5515",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6189",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6449",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8046",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8131",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8411",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8443",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9917",
+      "event": "2017-07-20",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1473",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1519",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1712",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2412",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2634",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2637",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2838",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3130",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4912",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6277",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8110",
+      "event": "2017-07-21",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1434",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1540",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1590",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1604",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1762",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2340",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2360",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5471",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6166",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6205",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6224",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9926",
+      "event": "2017-07-24",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1101",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1234",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1470",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1476",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1701",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2105",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2108",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2414",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2511",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2936",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5285",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6271",
+      "event": "2017-07-25",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1108",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1315",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1525",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1526",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1715",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1909",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2002",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2027",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2030",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2069",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2462",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2464",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2481",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2496",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2545",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4106",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6230",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "6235",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8404",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9908",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9925",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9933",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9938",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9941",
+      "event": "2017-07-26",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1304",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1305",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1308",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1416",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1515",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1522",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1537",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1725",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "1730",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2324",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2393",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2456",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2495",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2707",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2852",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "2888",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3005",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "3501",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "4720",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5522",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "5871",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "8222",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    },
+    {
+      "code": "9937",
+      "event": "2017-07-27",
+      "own_quantity": "0",
+      "account_specific_only": true,
+      "seed_key": false
+    }
+  ],
+  "partial_new_prefix_only": true,
+  "full_strategy_accounts_completed": 0,
+  "old_account_replays": 0,
+  "benchmark_reruns": 0,
+  "new_market_or_signal_data": 0,
+  "identity": {
+    "strategy_id": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+    "signal_input_sha256": "c311535f511b4919498fc1a0ba989a3bcd59f0ce72cc9ba50981f858e329aebf",
+    "raw_prices_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "event_terms_sha256": "a0d90fc62342f425b85c296fd118fe7944c51351003cc6d55122812d326fd215",
+    "cutoff": "2026-10-12",
+    "single_side_fee": "0.0035",
+    "subscription_policy": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1"
+  },
+  "producer_sha256": "18f1844acf0138d69644cfc7b74eccec9b1123b7ed2def19553a04d0d8229e06",
+  "prefix_sha256": "02f1150cbb962b77d7d7e0a7017e87e9f343767b5fe216f1c4587c4eccbc51fa",
+  "state_sha256": "484514736fa11b0bdb4663402585dbe15c80915fdfed37f7f6c4d5bc3be50b93",
+  "scientific_complete": false,
+  "preserved_prior_rows": 111,
+  "resumed_new_rows": 25,
+  "prior_rows_replayed": 0,
+  "source_overlay_path": "DATA\\local\\c1-target-research-20261026\\rights_notice_increment\\overlay_own_frontier_2748_v1.json",
+  "accounting": {
+    "status": "PASS_INDEPENDENT_DECIMAL_SAVED_FILLS_CASH_SHARES_NAV",
+    "rows": 136,
+    "fills": 183,
+    "fees": "55527.574165",
+    "last_day": "2017-07-26",
+    "last_inventory": {
+      "8201": "121",
+      "3443": "1766",
+      "2399": "12680",
+      "2031": "1926",
+      "3533": "423",
+      "1444": "6000",
+      "3167": "8633"
+    },
+    "engine_planner_controller_calls": 0,
+    "performance_admitted": false
+  }
+}

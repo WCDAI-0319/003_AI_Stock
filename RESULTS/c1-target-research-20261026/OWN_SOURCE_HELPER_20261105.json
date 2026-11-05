@@ -1,0 +1,29 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "free-rights-necessary-directions-20261105",
+  "native_admitted": true,
+  "agent_id": "/root/necessary_notice_discovery_20261104",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "15050f9b1174a22f6f7587e3772a29d5e9e8f06901bd0d384eea88089eba88b5",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "本批未找到符合三個指定事件的發行人或股代公告全文連結；無償配股畸零股的處理與付款日期，以及本批所查的 2027 現金股利付款日期，均維持 **UNKNOWN**。\n\n執行紀錄：一次網頁工具呼叫、四項新搜尋，未開啟全文頁面或重複請求網址。實際模型、推理設定及 sandbox 認證均為 UNKNOWN。",
+  "integration_decision": "ADOPT_BOUNDED_NEGATIVE_SEARCH_FINDINGS_ONLY_NO_NEW_SOURCE_TERMS",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "new_source_terms_admitted": 0,
+  "queries": [
+    "2543 2024 05 30 配股 畸零股 折發現金 發放日期 公告",
+    "2543 2024 10 22 除權 無償 畸零股 折發現金 發放日 公告",
+    "2027 大成鋼 107年 盈餘轉增資 配股 畸零股 折發現金 107年9月 公告",
+    "大成鋼 2018 股東股票股利 零股 折發現金 9月27 除權基準日"
+  ],
+  "query_count": 4,
+  "full_document_opens": 0,
+  "repeated_urls": 0,
+  "scope_acceptance": "CONTRACT_REPORT_MATCH_NO_OS_SANDBOX_CERTIFICATION",
+  "excluded_source": "2543 official2025-03-10 board PDF wrong year, not opened; third-party tables/different issuers excluded"
+}

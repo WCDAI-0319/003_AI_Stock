@@ -1,0 +1,84 @@
+{
+  "status": "PARTIAL_SOURCE_DEPENDENCY_DIAGNOSTIC_NOT_FULL_PERFORMANCE",
+  "first": "2017-01-03",
+  "last": "2017-07-26",
+  "rows": 136,
+  "fills": 183,
+  "full_strategy_accounts_completed": 0,
+  "partial_prefixes_started": 1,
+  "preserved_first111_rows": true,
+  "resumed_rows": 25,
+  "prior_rows_replayed": 0,
+  "original_strategy_version": "confirmed_regime_first_quality_strong_recycle",
+  "subscription": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1",
+  "fees_bps": 35,
+  "capital": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+  "cash_events": [
+    {
+      "code": "2748",
+      "event": "2017-06-22",
+      "own_eligible_whole_shares": "640",
+      "cash_rate": "2.5",
+      "pay_at": [
+        "2017-07-19",
+        "CLOSE"
+      ]
+    },
+    {
+      "code": "2421",
+      "event": "2017-06-26",
+      "own_eligible_whole_shares": "6402",
+      "cash_rate": "2",
+      "pay_at": [
+        "2017-07-20",
+        "CLOSE"
+      ]
+    }
+  ],
+  "frontier": {
+    "stopped_before_day": "2017-07-27",
+    "last_completed_day": "2017-07-26",
+    "completed_prefix_rows": 136,
+    "blocked_events": [
+      {
+        "code": "3533",
+        "event": "2017-07-27",
+        "own_eligible_whole_shares": "423",
+        "own_eligibility": {
+          "event_id": "SOURCE_EVENT:3533:2017-07-27",
+          "code": "3533",
+          "quantity": "423",
+          "captured_at": [
+            "2017-07-26",
+            "CLOSE"
+          ],
+          "evidence": [
+            "SOURCE_DEPENDENCY_PROBE_ONLY_RAW_ACTION_FLAG:cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+            "own_book_snapshot_sha256:76efebed45940577102bb9f9acdae8612e65f1fdff0fc3a5e4cc2b398e1b067c"
+          ]
+        },
+        "source_gaps": [
+          "known unambiguous cash_payment_date required"
+        ],
+        "seed_key": true
+      }
+    ],
+    "phase": "BEFORE_PREOPEN_NO_BLOCKED_EVENT_APPLIED",
+    "own_account_comparison_admitted": false
+  },
+  "daily_uncompressed_sha256": "02f1150cbb962b77d7d7e0a7017e87e9f343767b5fe216f1c4587c4eccbc51fa",
+  "daily_gzip_sha256": "1900b71902281c0b9151ad0de84e8ec74797ac3bcf2e1bb96d6a09ddb0176e8a",
+  "full_resume_state_local_sha256": "484514736fa11b0bdb4663402585dbe15c80915fdfed37f7f6c4d5bc3be50b93",
+  "full_resume_state_published": false,
+  "accounting": "OWN_PREFIX_ACCOUNTING_AFTER_2748_20261105.json",
+  "identity": {
+    "strategy_id": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+    "signal_input_sha256": "c311535f511b4919498fc1a0ba989a3bcd59f0ce72cc9ba50981f858e329aebf",
+    "raw_prices_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "event_terms_sha256": "a0d90fc62342f425b85c296fd118fe7944c51351003cc6d55122812d326fd215",
+    "cutoff": "2026-10-12",
+    "single_side_fee": "0.0035",
+    "subscription_policy": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1"
+  }
+}
