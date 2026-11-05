@@ -1,0 +1,171 @@
+{
+  "primary_requests": [
+    {
+      "id": "3583-board-index-20261105",
+      "url": "https://www.scientech.com.tw/zh-hant/Investor/Governance/BoardOfDirectors",
+      "primary_authority": "issuer",
+      "purpose": "Actual published archival links, distinguish new paths from failed2023PDF without retries",
+      "requested_at_utc": "2026-11-05T01:22:43.224516+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/25a0a3f49bd84afba0c34c7e",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.scientech.com.tw/zh-hant/Investor/Governance/BoardOfDirectors",
+      "sha256": "a01d26b547e7caa36dbbd40c54cf406c0bb9609ff89d169e6d1934bbdd2b358a",
+      "bytes": 191281,
+      "retrieved_at_utc": "2026-11-05T01:22:43.653176+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "2439-board-decisions-20261105",
+      "url": "https://www.merry.com.tw/investor-detail/174/",
+      "primary_authority": "issuer",
+      "purpose": "Actual link from saved issuer dividend page to decision archive; inspect source payment/rate notices only",
+      "requested_at_utc": "2026-11-05T01:22:43.685269+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/248d0cb25a98f80357456d91",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.merry.com.tw/investor-detail/174/",
+      "sha256": "f60703dc8fda1e2e5e1c7edf1dd663a35bd9a05a4d78b017588006bde6703eb9",
+      "bytes": 102856,
+      "retrieved_at_utc": "2026-11-05T01:22:44.130816+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 0
+    },
+    {
+      "id": "2439-shareholder-services-20261105",
+      "url": "https://www.merry.com.tw/investor-detail/178/",
+      "primary_authority": "issuer",
+      "purpose": "Actual saved issuer navigation shareholder services path for explicit historical dividend documents",
+      "requested_at_utc": "2026-11-05T01:22:44.162405+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/53b78c21b1fa9d880e883a82",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.merry.com.tw/investor-detail/178/",
+      "sha256": "070a2303af35a20cf6694217f3c4e8d5b738d3571601e25991de3f0af970349a",
+      "bytes": 104000,
+      "retrieved_at_utc": "2026-11-05T01:22:44.342469+00:00",
+      "encoding": "utf-8",
+      "replacement_characters": 2
+    },
+    {
+      "id": "6155-published-meeting-minutes-index-20261105",
+      "url": "https://www.kingcore.com/tw/investorarea-68-82",
+      "primary_authority": "issuer",
+      "purpose": "Published minutes archive distinct from failedYahoo notice; locate exact2018 dividend record only",
+      "requested_at_utc": "2026-11-05T01:24:03.245846+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/da73feaffb81af9ba7755931",
+      "http_status": 302,
+      "location": "https://www.kingcore.com/tw/proceedings",
+      "error": "HTTPError: HTTP Error 302: Moved Temporarily",
+      "sha256": "3699cc855ed773ff13893f68e44c56ad73c48606a8731fe02e4998d036258dc1",
+      "bytes": 396
+    },
+    {
+      "id": "3533-2018-0-published-document-20261105",
+      "url": "https://www.lotes.cc/data/shareholder/file/107%E5%B9%B4%E5%A0%B1.pdf",
+      "primary_authority": "issuer",
+      "purpose": "Actual published2018issuer document; necessary2017cash payment or prior-year actual distribution; no annual-only event admission",
+      "requested_at_utc": "2026-11-05T01:24:51.221892+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/c5d4aa42f075965d14198d4d",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.lotes.cc/data/shareholder/file/107%E5%B9%B4%E5%A0%B1.pdf",
+      "sha256": "da978b971d98b8ac0d49aae2167dcc49f2f34547e5269732782a7fb092cce284",
+      "bytes": 3259843,
+      "retrieved_at_utc": "2026-11-05T01:24:52.517402+00:00"
+    },
+    {
+      "id": "3533-2018-1-published-document-20261105",
+      "url": "https://www.lotes.cc/data/shareholder/file/107%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+      "primary_authority": "issuer",
+      "purpose": "Actual published2018issuer document; necessary2017cash payment or prior-year actual distribution; no annual-only event admission",
+      "requested_at_utc": "2026-11-05T01:24:52.517402+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "RETRIEVED",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/f099ff5a071176087ce9ee6c",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.lotes.cc/data/shareholder/file/107%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+      "sha256": "9a4e12d302e8492e582124db6247517f0e9c3e26fa8444a89063b119bb72020d",
+      "bytes": 834870,
+      "retrieved_at_utc": "2026-11-05T01:24:53.144519+00:00"
+    }
+  ],
+  "cached_prior_failure_reused": [
+    {
+      "id": "3026-history-link",
+      "url": "https://www.holystone.com.tw/page_details.php?&mlevel1=4&mlevel2=50",
+      "primary_authority": "issuer",
+      "purpose": "approved dividend rights source",
+      "requested_at_utc": "2026-10-27T03:16:02.395161+00:00",
+      "request_method": "GET",
+      "request_attempts": 1,
+      "status": "UNAVAILABLE_DO_NOT_RETRY",
+      "cache_stem": "DATA/local/c1-target-research-20261026/rights_collection/sources/bf5482611176c335d5091fc9",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+  ],
+  "saved_primary_reinspection": {
+    "source_id": "2383-2023",
+    "source_sha256": "1c8044210e008f77ff5699061304d741d789f92514c95d649437714fbb3a1a55",
+    "new_request": false,
+    "derivation_sha256": "2759746725c5ec153fe1dd96161fa4d95c2d9933dba49b9711cdd0268e63fcfd",
+    "render_sha256": "0429e49dde225ebd7366e3c6fb5c485dfe81cfb69a10580c0e20984ff2bd0652"
+  },
+  "lotes_scan_limits": [
+    {
+      "source_id": "3533-2018-0-published-document-20261105",
+      "source_url": "https://www.lotes.cc/data/shareholder/file/107%E5%B9%B4%E5%A0%B1.pdf",
+      "source_sha256": "da978b971d98b8ac0d49aae2167dcc49f2f34547e5269732782a7fb092cce284",
+      "pages": 203,
+      "hits": [],
+      "text_search_status": "UNUSABLE_GARBLED_CMAP_NOT_ABSENCE_EVIDENCE",
+      "extracted_characters": 148170,
+      "visually_inspected_pdf_pages": [
+        3,
+        4,
+        41,
+        42,
+        43,
+        44
+      ],
+      "limits": "Only TOC and relevant capital/dividend chapter visually inspected; no all203page absence claim"
+    },
+    {
+      "source_id": "3533-2018-1-published-document-20261105",
+      "source_url": "https://www.lotes.cc/data/shareholder/file/107%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf",
+      "source_sha256": "9a4e12d302e8492e582124db6247517f0e9c3e26fa8444a89063b119bb72020d",
+      "pages": 22,
+      "hits": [],
+      "text_search_status": "UNUSABLE_IMAGE_ONLY_NOT_ABSENCE_EVIDENCE",
+      "extracted_characters": 0,
+      "visually_inspected_pdf_pages": [
+        2
+      ],
+      "limits": "Only relevant visible profit distribution resolution page2 inspected; no whole22page absence claim"
+    }
+  ],
+  "helper_actual_requests": 4,
+  "helper_duplicate_successful_page_requests": 1,
+  "helper_terms_adopted": 0,
+  "helper_native_completion_verified": true,
+  "helper_scope_acceptance": "PARTIAL_WITH_DEVIATION",
+  "new_source_class_admitted": false
+}

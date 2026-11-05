@@ -1,0 +1,128 @@
+{
+  "event": [
+    "2383",
+    "2023-08-24"
+  ],
+  "decision": "SOURCE_PRIORITY_PENDING_NOT_APPLIED",
+  "primary_record": {
+    "url": "https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2023_Dividend_TW.pdf",
+    "sha256": "1c8044210e008f77ff5699061304d741d789f92514c95d649437714fbb3a1a55",
+    "page": 1,
+    "cash": "8.40683084",
+    "record": "2023-09-01",
+    "payment": "2023-09-22",
+    "board": "2023-02-23",
+    "ex_date_not_in_pdf": true
+  },
+  "initial_notice": {
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=52101341-dcc6-48d1-acf6-dec9556f3f90",
+    "sha256": "940c751ae76670911ab7cacd59177a4ecf2ce65761efcf9a55d8662fca2612b3",
+    "actual_notice_date": "2023-07-26",
+    "cash": "8.5",
+    "ex": "2023-08-24",
+    "record": "2023-09-01",
+    "payment": "2023-09-22"
+  },
+  "binding": "Exact code + initial E + identical record/payment dates; not year-only or nearest-day join",
+  "admitted_date_fields": [
+    "record_date",
+    "cash_payment_date"
+  ],
+  "recorded_rate_field": "issuer_recorded_cash_per_old_share",
+  "generic_cash_preserved": "8.40683",
+  "cash_total_status": "CONFLICT",
+  "strict_adapter_rejection": "conflicting cash_total_per_old_share requires semantic resolution",
+  "revision_notice_saved": false,
+  "revision_chain_complete": false,
+  "projections": [
+    {
+      "selected_source_id": "2383-2023",
+      "cash_rate": "8.40683084",
+      "adapter_result": "PASS_CONDITIONAL_REVIEW_PROJECTION_ONLY",
+      "terms": {
+        "event_id": "SOURCE_EVENT:2383:2023-08-24",
+        "code": "2383",
+        "ex_at": [
+          "2023-08-24",
+          "PREOPEN"
+        ],
+        "pay_at": [
+          "2023-09-22",
+          "CLOSE"
+        ],
+        "per_share": "8.40683084",
+        "evidence": [
+          "[\"cash_payment_date\",\"2023-09-22\",\"2383-2023\",\"https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2023_Dividend_TW.pdf\",\"1c8044210e008f77ff5699061304d741d789f92514c95d649437714fbb3a1a55\",\"PDF p1 visually inspected exact row111; cash record date112.09.01 and payment112.09.22; NOT ex date\"]",
+          "[\"cash_payment_date\",\"2023-09-22\",\"2383_ex_20230801\",\"https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=52101341-dcc6-48d1-acf6-dec9556f3f90\",\"940c751ae76670911ab7cacd59177a4ecf2ce65761efcf9a55d8662fca2612b3\",\"Full issuer announcement actual2023-07-26; explicit E112/08/24 and record112/09/01/payment112/09/22; identity link not annual join\"]",
+          "[\"cash_total_per_old_share\",\"8.40683084\",\"2383-2023\",\"https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2023_Dividend_TW.pdf\",\"1c8044210e008f77ff5699061304d741d789f92514c95d649437714fbb3a1a55\",\"EXPLICIT_HYPOTHETICAL_SOURCE_PRIORITY_FOR_REVIEW_ONLY\"]",
+          "[\"real_ex_date\",\"2023-08-24\",\"existing-frozen-en-twt49u-20230101-20231231\",\"https://www.twse.com.tw/rwd/en/exRight/TWT49U?response=json&startDate=20230101&endDate=20231231\",\"f9460b5218455f666c801eef086ffb686253164802648ce0fa442e677481249a\",\"data[859] Date + Security Code in official ex-right/ex-dividend table\"]"
+        ]
+      },
+      "capture_at": [
+        "2023-08-23",
+        "CLOSE"
+      ],
+      "adopted": false,
+      "new_account": false
+    },
+    {
+      "selected_source_id": "2383_ex_20230801",
+      "cash_rate": "8.5",
+      "adapter_result": "PASS_CONDITIONAL_REVIEW_PROJECTION_ONLY",
+      "terms": {
+        "event_id": "SOURCE_EVENT:2383:2023-08-24",
+        "code": "2383",
+        "ex_at": [
+          "2023-08-24",
+          "PREOPEN"
+        ],
+        "pay_at": [
+          "2023-09-22",
+          "CLOSE"
+        ],
+        "per_share": "8.5",
+        "evidence": [
+          "[\"cash_payment_date\",\"2023-09-22\",\"2383-2023\",\"https://www.emctw.com/upload/media/New_Investors/Shareholder_Service/Dividend/CH/2023_Dividend_TW.pdf\",\"1c8044210e008f77ff5699061304d741d789f92514c95d649437714fbb3a1a55\",\"PDF p1 visually inspected exact row111; cash record date112.09.01 and payment112.09.22; NOT ex date\"]",
+          "[\"cash_payment_date\",\"2023-09-22\",\"2383_ex_20230801\",\"https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=52101341-dcc6-48d1-acf6-dec9556f3f90\",\"940c751ae76670911ab7cacd59177a4ecf2ce65761efcf9a55d8662fca2612b3\",\"Full issuer announcement actual2023-07-26; explicit E112/08/24 and record112/09/01/payment112/09/22; identity link not annual join\"]",
+          "[\"cash_total_per_old_share\",\"8.5\",\"2383_ex_20230801\",\"https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=52101341-dcc6-48d1-acf6-dec9556f3f90\",\"940c751ae76670911ab7cacd59177a4ecf2ce65761efcf9a55d8662fca2612b3\",\"EXPLICIT_HYPOTHETICAL_SOURCE_PRIORITY_FOR_REVIEW_ONLY\"]",
+          "[\"real_ex_date\",\"2023-08-24\",\"existing-frozen-en-twt49u-20230101-20231231\",\"https://www.twse.com.tw/rwd/en/exRight/TWT49U?response=json&startDate=20230101&endDate=20231231\",\"f9460b5218455f666c801eef086ffb686253164802648ce0fa442e677481249a\",\"data[859] Date + Security Code in official ex-right/ex-dividend table\"]"
+        ]
+      },
+      "capture_at": [
+        "2023-08-23",
+        "CLOSE"
+      ],
+      "adopted": false,
+      "new_account": false
+    }
+  ],
+  "impact": {
+    "old_saved_quantity": "10491.0",
+    "old_saved_nav": "56813443.28491388",
+    "issuer_record_cash_proxy": "88196.062342440",
+    "initial_notice_cash_proxy": "89173.50",
+    "initial_minus_record_cash_proxy": "977.437657560",
+    "delta_as_old_nav_percent": "0.001720433758359347146464191058",
+    "record_minus_generic_cash_proxy": "0.008812440",
+    "scope": "SAVED_OLD_POSITION_SCALE_ONLY_NOT_NEW_ELIGIBILITY_OR_FULL_PATH_RETURN_BOUND",
+    "full_controller_cash_and_return_effect": "UNKNOWN_NO_ACCOUNT_REPLAY"
+  },
+  "parent_overlay_sha256": "5e36443a62c4c09d661ac0f2affa43dbe70a3cbb28b184696b55838696d8c132",
+  "new_overlay_sha256": "76b2f29d6e84ed7080d0c43c3027475ccdbdf241763e0780cbd243e7d484b3f9",
+  "changed_keys": [
+    [
+      "2383",
+      "2023-08-24"
+    ]
+  ],
+  "raw_primary_body_reused_no_new_request": true,
+  "source_class_not_expanded": true,
+  "cash_components_remain": 92,
+  "selected29_cash_components_remain": 12,
+  "selected29_gaps_remain": 17,
+  "primary_payment_date_reinspection_newly_bound": 1,
+  "new_accounts": 0,
+  "old_accounts_replayed": 0,
+  "projection_pass_is_not_source_priority_approval": true,
+  "render_sha256": "0429e49dde225ebd7366e3c6fb5c485dfe81cfb69a10580c0e20984ff2bd0652"
+}

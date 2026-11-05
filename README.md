@@ -1,6 +1,6 @@
 # AI Stock 台股策略研究
 
-使用者已選不參加付費認股，另版帳務及AI routing外派已完成；109項受影響測試PASS。29筆優先現金元件12通過、17缺口；完整新版實股比較仍待必要來源，限定付款日表格來源提案尚未採用。[本批成果](RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md)。
+認股方案1保持；本批補核台光電一手付款／精確金額，初始公告衝突仍待取捨。29筆現金元件12通過、17缺口，新策略實股比較未完成；不擴大第三方表格授權。[目前來源成果](RESULTS/c1-target-research-20261026/SOURCE_CONTINUATION_20261105_REPORT.md)。
 
 延續既有研究，主線為 **C1最大複利**。沿用[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)主要資料夾與文件權責，研究歷史／結論合併管理、模型架構／版本合併說明，採精簡派工。
 
