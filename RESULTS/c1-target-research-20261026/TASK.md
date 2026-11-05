@@ -1134,3 +1134,19 @@ writer_stopped: true
 goal_met: false
 completion_sha: null
 stop_basis: ACTUAL_OWN_3533_PAYMENT_SOURCE_CLASS_DECISION_AND_REMAINING_NECESSARY_RIGHTS_DEPENDENCIES
+
+
+## 2026-11-05 original Writer resumes explicit finish request
+
+Accepted at UTC 2026-11-05T02:22:22.234082+00:00; current native turnID UNKNOWN_NOT_EXPOSED_BY_HOST. User explicitly requests completion without partial deliverables. Origin/main8c7355361b1c30b519f28fa4334fc63d4ecd9868 freshly verified, clean local worktree and no ongoing account attempt. Original INPUT774d4e8da14d5b77e9cdf26c4c21a41039dc893c/task/thread/Writer/runtime retained. Existing136row183fill own diagnostic and verified0050 must be reused, not replayed. No inference that a broad completion request itself selects the pending public-table/cache source exception. Continue actual source work within existing issuer/exchange/appointed registrar and approved full issuer-transcript class; preserve unapproved dates as leads.
+
+| Work | Owner and exact scope | Acceptance | Configuration / rationale |
+|---|---|---|---|
+| Public exchange issuer-announcement UI | Original root only; new3533/2017 issuer notice, then necessary actual-held events and29priority sources; no denied URL retry | Public listing to actual full detail, save visible full source/URL/hash, exact code/E/P; absence and incomplete UI remain literal | ExistingL3 SOL_HIGH; root source admission/only shared calculator |
+| Distinct appointed-registrar source discovery | Reuse completed necessary_notice_discovery_20261104, public SinoPac issuer archive directions only, no localraw/account/writes | Genuine primary notice pointers and request log; root writes integrated findings | ExistingL2 TERRA_MEDIUM gpt-6.1-terra medium; independent public navigation while root usesMOPS |
+| Integration and paired results | Original root only after exact dependencies available | Future-only source repairs preserving own prefix; full fixed160 versus0050, annual/cumulative/MDD2026/utilization/capacity and independent verification | Existing109affectedtests/package/code and benchmark exact reuse; no2026tuning |
+
+No internal checkpoint/one-event progress stop. No new task/Writer/lock, Slack, CI, paid APIs, credentials, LIVE, scheduler, quote/signal dataset or cutoff extension. B/option1/35bps unchanged. Concrete unresolved external source policy remains bounded; not certify its exhaustion from prior negative searches.
+
+status: RUNNING
+writer_stopped: false

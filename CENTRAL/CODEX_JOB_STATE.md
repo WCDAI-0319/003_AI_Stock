@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
+status: RUNNING
 publication_status: PUBLISHED_REMOTE_MATCH
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: RETAINED_OWN_ACCOUNT_PAYMENT_SOURCE_DECISION
-writer_stopped: true
+writer_status: ACTIVE_PRIMARY_SOURCE_COMPLETION_REQUEST
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_REPORT_20261105.md
 work_class: L3
@@ -47,7 +47,7 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: OWN_3533_PAYMENT_SOURCE_POLICY_BLOCKED_BEFORE_20170727
+phase_status: PRIMARY_PUBLIC_NOTICE_UI_AND_REGISTRAR_SOURCE_RECOVERY
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
@@ -262,8 +262,8 @@ latest_checkpoint: OWN_SOURCE_DEPENDENCY_FRONTIER_20170727
 latest_checkpoint_whole_task_complete: false
 latest_checkpoint_stop_basis: ACTUAL_OWNED_PAYMENT_SOURCE_GAP_REQUIRES_NEW_SOURCE_CLASS_DECISION
 
-latest_continuation_started_at_utc: 2026-11-05T01:51:23.824882+00:00
-latest_continuation_authority: DIRECT_USER_DO_AND_TASK_BF2E4FB
+latest_continuation_started_at_utc: 2026-11-05T02:22:22.234082+00:00
+latest_continuation_authority: DIRECT_USER_FINISH_REQUEST_20261105_AND_ORIGINAL_TASK_BF2E4FB
 latest_continuation_native_turn_id: UNKNOWN_NOT_EXPOSED_BY_HOST
 
 subscription_policy_decision: OPTION_1_DECLINE_ALL_PAID_SUBSCRIPTION_APPROVED_A28463B
