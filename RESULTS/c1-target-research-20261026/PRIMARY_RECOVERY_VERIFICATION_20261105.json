@@ -1,0 +1,70 @@
+{
+  "status": "PASS_PRIMARY_RECOVERY_FULL_PAIR_EXTERNALLY_BLOCKED",
+  "verified_at_utc": "2026-11-05T02:52:26.086104+00:00",
+  "checks": {
+    "accepted_INPUT_blob_unchanged": true,
+    "all_prior_delivery_evidence_hashes_unchanged": true,
+    "own136_prefix_and_complete_resumestate_unchanged": true,
+    "exact334_event_keys_retained": true,
+    "five_primary_cash_components_actually_compiled": true,
+    "only_five_source_event_changes": true,
+    "primary_body_and_visual_render_hashes_match": true,
+    "unique_full_year_official_event_bindings": true,
+    "ninety_nine_global_eighteen_selected_cash_components": true,
+    "no_third_party_table_exception_applied": true,
+    "three_native_FINALs_bound_separately_once": true,
+    "producer_snapshots_match_executed_bytes": true,
+    "no_CODE_or_test_changes": true,
+    "no_new_account_or_full_pair_claim": true,
+    "current_STATE_truthful_blocked_and_not_complete": true,
+    "same_original_writer_and_task_retained": true
+  },
+  "count": 16,
+  "source_summary": {
+    "status": "PASS_FIVE_PRIMARY_CASH_COMPONENTS_ONLY",
+    "parent_overlay_sha256": "0481c9554d491bd11ac5da6eef4ac15f2c3b85c4c7ae974f63094fc7fb88e984",
+    "overlay_sha256": "b7340a9693fcb0063e1014d38c5580f6ec53f0c9a796d6c4c34ccb86f835df3c",
+    "source_rows": 334,
+    "global_status_counts": {
+      "COMPILED_CASH_COMPONENT_ONLY": 99,
+      "CASH_COMPONENT_NOT_COMPILED": 219,
+      "EXPLICIT_ZERO_CASH_COMPONENT_NOT_REQUIRED": 16
+    },
+    "selected29_cash_components": 18,
+    "selected29_cash_gaps": 11,
+    "changed_keys": [
+      [
+        "3583",
+        "2018-07-26"
+      ],
+      [
+        "6230",
+        "2019-08-01"
+      ],
+      [
+        "9935",
+        "2019-10-29"
+      ],
+      [
+        "6491",
+        "2020-06-11"
+      ],
+      [
+        "3583",
+        "2023-06-19"
+      ]
+    ],
+    "third_party_payment_tables_applied": false,
+    "new_account_calls": 0,
+    "full_pair_admitted": false
+  },
+  "full_pair_complete": false,
+  "goal_met": false,
+  "new_accounts": 0,
+  "prior109_affected_tests_reused": true,
+  "tests_rerun": 0,
+  "CI": "NOT_RUN",
+  "manifest_sha256": "45279d92b841f693b56bc87091cbfcea0ef21065a6debbc4c69b903195e9a217",
+  "preflight_sha256": "0ae94e30c02629039ae4476a721fb983a3d2a01a1d033e59a17cbc98735082fa",
+  "matrix_sha256": "c83ae4a9980f8acdd11cc8c6b787256f626b22f413746e3ddb1f4154254748b1"
+}

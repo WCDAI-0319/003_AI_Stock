@@ -1,6 +1,6 @@
 # AI Stock 台股策略研究
 
-自有持股來源診斷已走136日、183筆成交獨立核帳通過；嘉澤423股的付款來源阻塞後續。優先29筆現金13通過／16缺口；完整新版策略與0050比較尚未完成。[目前成果](RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_REPORT_20261105.md)／[重大來源取捨](RESULTS/c1-target-research-20261026/OWN_FRONTIER_PAYMENT_SOURCE_DECISION_20261105.md)。
+公司原件新補5筆付款，優先29筆現金元件18通過／11缺口；完整策略與0050仍受嘉澤2017自有事件付款證據阻塞。本機公開公告瀏覽器被Work設定停用，未採未批准表格日期。[查核與接續](RESULTS/c1-target-research-20261026/PRIMARY_RECOVERY_REPORT_20261105.md)。
 
 延續既有研究，主線為 **C1最大複利**。沿用[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)主要資料夾與文件權責，研究歷史／結論合併管理、模型架構／版本合併說明，採精簡派工。
 
