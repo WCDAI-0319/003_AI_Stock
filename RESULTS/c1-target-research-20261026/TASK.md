@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: BLOCKED
-writer_status: STOPPED_AFTER_CSV_ADMISSION_REMAINING_HISTORY_GAPS
-writer_stopped: true
+status: RUNNING
+writer_status: ACTIVE_OFFICIAL_ALTERNATIVE_SOURCE_COMPLETION
+writer_stopped: false
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -1482,3 +1482,15 @@ completion_sha: null
 supplied_file_admission_status: COMPLETE_4582_202608_21ROWS
 current_increment_status: INCOMPLETE_REMAINING28_MEMBER_HISTORY_GAPS_343_MONTH_PAIRS
 stop_basis: SINGLE_USER_CSV_ADMITTED_REMAINING_HISTORY_UNVERIFIED_NO_PERMISSION_OR_EVIDENCE_TO_RETRY_DENIED_API
+
+
+## 2026-11-05 user directs completion; original Writer resumes normal official alternative sources
+
+Accepted at 2026-11-05T13:44:01.776379+00:00. Original same Writer/thread/task/input774d4e8da14d5b77e9cdf26c4c21a41039dc893c and accepted SOL_HIGH snapshot retained; effective UNKNOWN. User explicitly rejects stopping at a single-file admission. Published current-source scope already allows normal alternative official public entries after an endpoint refusal; prior stop wrongly treated the STOCK_DAY-specific denial as a general stop. Correct that interpretation without retrying the denied STOCK_DAY endpoint, changing headers/cookies/IP/authentication, or altering strategy/data semantics. Root will test the previously qualified MI_INDEX daily full-market report for independently required historical sessions, and obtain any genuinely necessary market lifecycle proof. Preserve immutable denied/user CSV receipts, raw original prefix and first-seen financial ledger. No missing-member exclusion, historical account replay, new strategy, CI, paid sources, LIVE, services or schedules.
+
+Root sole shareddata reader/Writer/calculator; reuse completed evidence. Independent primary-source semantics/lifecycle helper L2 Terra medium may be reused under exact saved configuration and same-task packet. Adapter/code review L3 Sol high after concrete changes if useful; no main model change. Complete all useful independent work through complete fresh1m planned orders/v2state, or precise unavoidable necessary-source boundary with tested alternatives. New runtime/cache only003 ignored DATA/local, normalmain[skip ci] commit/push already authorized.
+
+status: RUNNING
+writer_stopped: false
+goal_met: false
+completion_sha: null
