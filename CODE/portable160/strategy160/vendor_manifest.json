@@ -1,0 +1,78 @@
+{
+  "signals_cash.py": {
+    "source_path": "CODE/c1_independent_cash/signals_cash.py",
+    "sha256": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948"
+  },
+  "signals70.py": {
+    "source_path": "CODE/research_70x/signals70.py",
+    "sha256": "a56180bb1d1db6c1a1570575b907f30c3c81d5208a877a8bf203fcc81432dca2"
+  },
+  "signals70_stage2.py": {
+    "source_path": "CODE/research_70x/signals70_stage2.py",
+    "sha256": "d329d97c3be3b691955fedcbdde9e49a8ac4433cc2025e8c83f8ceee947e74e7"
+  },
+  "signals70_stage4.py": {
+    "source_path": "CODE/research_70x/signals70_stage4.py",
+    "sha256": "4de5287a4814b02fa617de83ad746410f68ca83a7fd7cece48f5ced54a3602ee"
+  },
+  "signals.py": {
+    "source_path": "CODE/src/signals.py",
+    "sha256": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07"
+  },
+  "alpha.py": {
+    "source_path": "CODE/c1_p2_annual_20261015/alpha.py",
+    "sha256": "68ba6fb2e6edc65a62868c9258e31ab237c3d56b82b09a8889a6cf55b7cc132b"
+  },
+  "alpha_p3.py": {
+    "source_path": "CODE/c1_p3_annual_20261015/alpha_p3.py",
+    "sha256": "321d02d5f43f1a80fdf6dec865f8f2bcbcf26be1272f7a52e47001f5a14ba2ea"
+  },
+  "core_shrinkage_20261026.py": {
+    "source_path": "CODE/core_shrinkage_20261026.py",
+    "sha256": "1367b64aa7f13215bd277d3f403ee04183cad3c4592391c91e89c208bcf79f87"
+  },
+  "rotation_economics_20261022.py": {
+    "source_path": "CODE/rotation_economics_20261022.py",
+    "sha256": "e700ffde4515c15d24e0690629e5c28bd34692cbcae70ee3efc8ea79103befa6"
+  },
+  "rules.py": {
+    "source_path": "CODE/c1_frcs_20261016/rules.py",
+    "sha256": "38993d6f08f407db93646d1d0099597fa117374ea753208637a2d10e7d78c984"
+  },
+  "state_execution.py": {
+    "source_path": "CODE/state_entry_exit_20261017/state_execution.py",
+    "sha256": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f"
+  },
+  "strong_recycle_20261026.py": {
+    "source_path": "CODE/strong_recycle_20261026.py",
+    "sha256": "fca577e62f5178f68746594111dfdc232863dee2fd99b8f3606c0fd4ab293c55"
+  },
+  "integration_planner.py": {
+    "source_path": "CODE/c1_integrate_20261016/integration_planner.py",
+    "sha256": "b73f87407fcad0a799179a1dfdbe38103d1a21f19956300bb8c51ccd4c8e7abf"
+  },
+  "engine_activation.py": {
+    "source_path": "CODE/c1_execution_activation_20261014/engine_activation.py",
+    "sha256": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71"
+  },
+  "engine_cash.py": {
+    "source_path": "CODE/c1_independent_cash/engine_cash.py",
+    "sha256": "cd67411d86b89c0ea3cb75858c21ef6c5aec773041476e1522c559f5f7f29a71"
+  },
+  "engine_contingent.py": {
+    "source_path": "CODE/c1_independent_cash/engine_contingent.py",
+    "sha256": "a044d5f5e8391364398624ab3d07142c30d957615b7964e79404031e56ad09cf"
+  },
+  "execution_cash.py": {
+    "source_path": "CODE/c1_independent_cash/execution_cash.py",
+    "sha256": "fdb4d227eb6426f92a4ce609bf83bbbdcccd631fa198991f3c9b5b7ed7ef131d"
+  },
+  "contingent_cash.py": {
+    "source_path": "CODE/c1_independent_cash/contingent_cash.py",
+    "sha256": "085b677178c1b8fb1567f7d5303ff5233b90bb5f262a2297b9637432db95bbd6"
+  },
+  "select_quality_planner_20261023_a02c7858f97c.py": {
+    "source_path": "RESULTS/c2-select-freshness-quality-20261022/PRODUCER_SOURCE/select_quality_planner_20261023_a02c7858f97c.py",
+    "sha256": "a02c7858f97cc1f6af0d685d9a106c2827eb57b3c6322113cd4b447091a7acc9"
+  }
+}
