@@ -1,0 +1,19 @@
+{
+  "account_replays": 0,
+  "checks": [
+    {
+      "capsule_digest": "PASS",
+      "continuation_prefix": "FRESH",
+      "dates_inputs_environment_code_and_calendars": "PASS",
+      "day": 1
+    },
+    {
+      "capsule_digest": "PASS",
+      "continuation_prefix": "PASS",
+      "dates_inputs_environment_code_and_calendars": "PASS",
+      "day": 2
+    }
+  ],
+  "method": "INDEPENDENT_DIGEST_NORMALIZATION_AND_ACCOUNT_DATE_CALENDAR_PREFIX_BINDING",
+  "status": "PASS"
+}

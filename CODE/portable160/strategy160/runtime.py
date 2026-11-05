@@ -15,6 +15,7 @@ NUMERIC=('open','high','low','close','volume','actions','revenue_yoy_pct','prior
 FIELDS={'dates','codes','eligible','revenue_available_at',*NUMERIC}
 ACCOUNT={'schema','dataset_type','signal_date','order_date','price_basis','volume_unit','bank_cash',
          'positions','trade_obligations','dividend_claims','pending_positions','calendar','actions_today'}
+OPTIONAL_ACCOUNT={'trading_calendar'}
 
 
 def canonical(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False)
@@ -101,18 +102,46 @@ def holdings(raw,codes,label):
     return values
 
 
+def calendar_dates(value,label):
+    if not isinstance(value,list):raise ValueError(label+' requires sorted unique dates')
+    for item in value:iso(item,label)
+    if value!=sorted(set(value)):raise ValueError(label+' requires sorted unique dates')
+    return list(value)
+
+
+def calendar_binding(raw):
+    settlement=calendar_dates(raw['calendar'],'settlement calendar')
+    if 'trading_calendar' in raw:
+        trading=calendar_dates(raw['trading_calendar'],'trading calendar')
+        mode='EXPLICIT_TRADING_AND_SETTLEMENT_V1'
+    else:
+        if raw['dataset_type']!='SYNTHETIC':
+            raise ValueError('USER_SUPPLIED requires explicit trading_calendar')
+        trading=settlement.copy();mode='SYNTHETIC_V1_SHARED_CALENDAR'
+    return dict(mode=mode,trading_calendar=trading,settlement_calendar=settlement)
+
+
+def guard_calendar_resume(previous,current):
+    if not isinstance(previous,dict) or set(previous)!=set(current):
+        raise ValueError('state calendar binding required')
+    if previous['mode']!=current['mode']:raise ValueError('state calendar mode changed')
+    for key in ['trading_calendar','settlement_calendar']:
+        old=calendar_dates(previous[key],'state '+key)
+        if current[key][:len(old)]!=old:raise ValueError('state calendar prefix changed: '+key)
+
+
 def account_view(raw,panel,kernel):
-    if not isinstance(raw,dict) or set(raw)!=ACCOUNT:raise ValueError('account fields must be exactly '+','.join(sorted(ACCOUNT)))
+    if not isinstance(raw,dict) or set(raw) not in (ACCOUNT,ACCOUNT|OPTIONAL_ACCOUNT):
+        raise ValueError('account fields must be required fields and optional trading_calendar')
     if raw['schema']!='strategy160.account.v1':raise ValueError('unknown account schema')
     if raw['dataset_type'] not in ['SYNTHETIC','USER_SUPPLIED']:raise ValueError('dataset_type must be SYNTHETIC or USER_SUPPLIED')
     if raw['price_basis']!='RAW_UNADJUSTED' or raw['volume_unit']!='SHARES':raise ValueError('RAW_UNADJUSTED prices and SHARES volume required')
     signal=iso(raw['signal_date'],'signal_date');day=iso(raw['order_date'],'order_date')
     if signal!=str(panel['dates'][-1]) or day<=signal:raise ValueError('signal_date must be final observed date; order_date must be later')
-    cal=raw['calendar']
-    if not isinstance(cal,list) or cal!=sorted(set(cal)):raise ValueError('calendar must be a sorted unique date list')
-    for v in cal:iso(v,'calendar')
+    binding=calendar_binding(raw);cal=binding['settlement_calendar'];trading=binding['trading_calendar']
+    if signal not in trading or day not in trading or trading.index(day)!=trading.index(signal)+1:
+        raise ValueError('order_date must be the next session in trading_calendar')
     if day not in cal or signal not in cal or cal.index(day)+2>=len(cal):raise ValueError('calendar must contain signal/order dates and T+2 extension')
-    if cal.index(day)!=cal.index(signal)+1:raise ValueError('order_date must be the next session in calendar')
     codes=list(panel['codes']);actual=holdings(raw['positions'],codes,'positions');pending=holdings(raw['pending_positions'],codes,'pending_positions')
     if ((actual+pending)>2**53).any():raise ValueError('position total exceeds exact share range')
     marks=np.full(len(codes),np.nan);seen=['']*len(codes)
@@ -139,7 +168,8 @@ def account_view(raw,panel,kernel):
     if not math.isfinite(nav) or nav<=0:raise ValueError('positive finite account NAV required')
     due=book.due_date(day)
     return dict(codes=codes,qty=actual+pending,tradable=actual,marks=marks,seen=seen,
-        planning_cash=planning_cash,nav=nav,confirmed=book.available(due,'net'),due=due)
+        planning_cash=planning_cash,nav=nav,confirmed=book.available(due,'net'),due=due,
+        calendar_binding=binding)
 
 
 def prepare(panel,c):
@@ -176,8 +206,9 @@ def run(market_path,account_path,state_path=None):
     state_input=None
     if state_path:
         state=json.loads(Path(state_path).read_text(encoding='utf8'));p=state.get('payload',{})
-        if state.get('sha256')!=digest(p) or p.get('schema')!='strategy160.state.v1':raise ValueError('state digest/schema mismatch')
+        if state.get('sha256')!=digest(p) or p.get('schema')!='strategy160.state.v2':raise ValueError('state digest/schema mismatch')
         if p.get('code_identity')!=calc.identity or p.get('environment')!=environment or p.get('codes')!=codes:raise ValueError('state dependency mismatch')
+        guard_calendar_resume(p.get('calendar_binding'),view['calendar_binding'])
         if p.get('last_signal_date')!=str(panel['dates'][-2]) or p.get('last_order_date')!=account['signal_date']:
             raise ValueError('state requires exactly one new session; duplicate/stale state rejected')
         if p.get('market_prefix_sha256')!=panel_hash(panel,n-1):raise ValueError('state historical market prefix changed')
@@ -201,7 +232,8 @@ def run(market_path,account_path,state_path=None):
         row['status']='STALE_ACTION' if row['code'] in account['actions_today'] else 'STALE_MARK' if view['seen'][row['index']]!=account['signal_date'] else 'PLANNED'
     reserved=sum(o['reserved_cash'] for o in orders)
     if reserved>view['confirmed']+1e-6:raise ValueError('reservation exceeds confirmed buying power')
-    payload=dict(schema='strategy160.state.v1',code_identity=calc.identity,environment=environment,codes=codes,
+    payload=dict(schema='strategy160.state.v2',code_identity=calc.identity,environment=environment,codes=codes,
+        calendar_binding=copy.deepcopy(view['calendar_binding']),
         last_signal_date=account['signal_date'],last_order_date=date,market_prefix_sha256=panel_hash(panel),
         p3=dict(current=float(base.current),good=int(base.good)),
         probe=dict(restore=probe.restore.tolist(),confirm=probe.confirm.tolist(),blocked=probe.blocked.tolist(),nav=probe.nav),
@@ -209,6 +241,8 @@ def run(market_path,account_path,state_path=None):
     result=dict(schema='strategy160.decision.v1',dataset_type=account['dataset_type'],signal_date=account['signal_date'],order_date=date,
         environment=environment,code_identity=calc.identity,market_sha256=panel_hash(panel),account_sha256=digest(account),
         input_state_sha256=state_input,initialization='CONTINUATION' if state_input else 'FRESH_CONTROLLER',
+        calendar_mode=view['calendar_binding']['mode'],calendar_binding_sha256=digest(view['calendar_binding']),
+        settlement_due_date=view['due'],
         nav_at_prior_marks=view['nav'],confirmed_buying_power=view['confirmed'],reserved_cash=reserved,
         unreserved_buying_power=max(0.,view['confirmed']-reserved),orders=orders,
         targets=[dict(code=c,weight=float(w),stock_state=['UNKNOWN','STRONG','WEAK','MIXED'][int(stock[n,i])]) for i,(c,w) in enumerate(zip(codes,weights))],

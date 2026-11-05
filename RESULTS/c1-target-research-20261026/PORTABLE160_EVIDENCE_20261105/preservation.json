@@ -1,0 +1,11 @@
+{
+  "benchmark_replays": 0,
+  "freeze_or_original19_module_changes": 0,
+  "generic_fraction_policy_applied": false,
+  "new_historical_account_days": 0,
+  "old_account_replays": 0,
+  "original403_prefix_sha256": "9250d284d7de207dd84860f42ad0f3b4ee80b7ca44e93263784618b8df469c3e",
+  "original403_resume_state_sha256": "97c925745ec88fe25fe984322a8b8f6b4a5517138ad51f03bc344a6efec34d31",
+  "single2027_exception_applied_to_old_book": false,
+  "status": "PASS_UNCHANGED_BYTES"
+}

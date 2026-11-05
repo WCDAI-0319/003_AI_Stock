@@ -1,0 +1,109 @@
+{
+  "account_mode": "EACH_DAY_UNFILLED_1M_CASH_EMPTY_POSITIONS_CONTROLLER_STATE_ONLY_CONTINUES",
+  "actions": "ORIGINAL_SIGNAL_NEUTRALIZATION_FACTOR_NOT_SHARE_ENTITLEMENT",
+  "availability": "EXISTING_EXPLICIT_PIT_PROXY_NOT_CERTIFIED_FIRST_ANNOUNCEMENT",
+  "availability_rule": "M_PLUS_1_DAY_10_AFTER_CLOSE_THEN_NEXT_TW_OPEN",
+  "calendar_limitations": "Published calendar limitations retained; tail calendar dates are not observed trading quotes.",
+  "days": [
+    {
+      "action_isolation_codes": [],
+      "actions_today_vintage": "RETROSPECTIVE_PINNED_CACHE_NOT_PROOF_OF_PREOPEN_NOTICE_AVAILABILITY",
+      "codes": 2040,
+      "finite_current_yoy": 1912,
+      "fresh_within_120_days": 0,
+      "input_files": {
+        "day1_input/account.json": "5485f6a2b5be668f94a0df6520dd6611bfe1455e8ccbb47f222250aed4a00721",
+        "day1_input/market.npz": "7482a8a39421719fdf58e454dc895453ec7376c6c4c0cea6c7cd58b1933a63a7"
+      },
+      "known_proxy_dates": 1918,
+      "observed_sessions": 2378,
+      "order": "2026-10-08",
+      "settlement_due": "2026-10-13",
+      "signal": "2026-10-07",
+      "unknown_availability": 122
+    },
+    {
+      "action_isolation_codes": [
+        "1449"
+      ],
+      "actions_today_vintage": "RETROSPECTIVE_PINNED_CACHE_NOT_PROOF_OF_PREOPEN_NOTICE_AVAILABILITY",
+      "codes": 2040,
+      "finite_current_yoy": 1912,
+      "fresh_within_120_days": 0,
+      "input_files": {
+        "day2_input/account.json": "9806379c4950080aa2ead15dd166c694f2f433167c973836f73f6ca7db73a6ec",
+        "day2_input/market.npz": "c55c9f7f46ef0df5e03c6e2fca00fed9e86d382b1cf6b67eff57462c7fc9bef8"
+      },
+      "known_proxy_dates": 1918,
+      "observed_sessions": 2379,
+      "order": "2026-10-12",
+      "settlement_due": "2026-10-14",
+      "signal": "2026-10-08",
+      "unknown_availability": 122
+    }
+  ],
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.14"
+  },
+  "excluded_last_signal": {
+    "date": "2026-10-12",
+    "reason": "NO_VERIFIED_NEXT_TRADING_SESSION_AND_COMPLETE_T_PLUS_2_EXTENSION"
+  },
+  "financial_extension": "UNCHANGED_LAST_OBSERVATION_DATE_AND_VALUES_AGE_ADVANCES_ONLY_NO_2026_REFRESH",
+  "financial_observation_cutoff": "2025-12-31",
+  "price_basis": "RAW_UNADJUSTED",
+  "raw_market_cutoff": "2026-10-12",
+  "revenue_unit": "PERCENT_20_MEANS_20_PERCENT",
+  "schema": "portable160.cached_real_inputs.v1",
+  "settlement_axis": "PINNED_HISTORICAL_PLUS_2026_CALENDARS_WITH_SETTLEMENT_ONLY_DAYS",
+  "settlement_only_dates": [
+    "2017-01-25",
+    "2017-01-26",
+    "2018-02-13",
+    "2018-02-14",
+    "2019-01-31",
+    "2019-02-01",
+    "2020-01-21",
+    "2020-01-22",
+    "2021-02-08",
+    "2021-02-09",
+    "2022-01-27",
+    "2022-01-28",
+    "2023-01-18",
+    "2023-01-19",
+    "2024-02-06",
+    "2024-02-07",
+    "2025-01-23",
+    "2025-01-24",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-10-13",
+    "2026-10-14"
+  ],
+  "sources": [
+    {
+      "alias": "raw_market",
+      "bytes": 55288380,
+      "sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff"
+    },
+    {
+      "alias": "financial_cache",
+      "bytes": 3943781,
+      "sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a"
+    },
+    {
+      "alias": "historical_settlement",
+      "bytes": 44691,
+      "sha256": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f"
+    },
+    {
+      "alias": "2026_settlement",
+      "bytes": 3899,
+      "sha256": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9"
+    }
+  ],
+  "trading_axis": "OBSERVED_QUOTE_DATES_ONLY_NO_FUTURE_WEEKDAY_INFERENCE",
+  "volume_unit": "SHARES"
+}

@@ -1,0 +1,29 @@
+test_calendar_revision_rejected_on_continuation (test_calendars.CalendarTests.test_calendar_revision_rejected_on_continuation) ... ok
+test_invalid_explicit_calendar_never_falls_back_to_market_dates (test_calendars.CalendarTests.test_invalid_explicit_calendar_never_falls_back_to_market_dates) ... ok
+test_real_account_requires_declared_trading_calendar (test_calendars.CalendarTests.test_real_account_requires_declared_trading_calendar) ... ok
+test_settlement_only_dates_do_not_become_order_sessions (test_calendars.CalendarTests.test_settlement_only_dates_do_not_become_order_sessions) ... ok
+test_skipping_real_trading_day_rejects_even_with_settlement_tail (test_calendars.CalendarTests.test_skipping_real_trading_day_rejects_even_with_settlement_tail) ... ok
+test_state_emits_calendar_binding_and_allows_append_only (test_calendars.CalendarTests.test_state_emits_calendar_binding_and_allows_append_only) ... ok
+test_unbound_old_state_and_calendar_mode_switch_rejected (test_calendars.CalendarTests.test_unbound_old_state_and_calendar_mode_switch_rejected) ... ok
+test_accepts_exact_next_session_continuation (test_portable.PortableTests.test_accepts_exact_next_session_continuation) ... ok
+test_changed_historical_prefix_is_rejected (test_portable.PortableTests.test_changed_historical_prefix_is_rejected) ... ok
+test_clean_directory_runs_nonempty_orders_and_same_bytes (test_portable.PortableTests.test_clean_directory_runs_nonempty_orders_and_same_bytes) ... ok
+test_does_not_use_same_day_sell_proceeds (test_portable.PortableTests.test_does_not_use_same_day_sell_proceeds) ... ok
+test_existing_output_not_overwritten (test_portable.PortableTests.test_existing_output_not_overwritten) ... ok
+test_future_dividend_is_not_buying_power (test_portable.PortableTests.test_future_dividend_is_not_buying_power) ... ok
+test_missing_latest_market_quote_fails (test_portable.PortableTests.test_missing_latest_market_quote_fails) ... ok
+test_missing_revenue_availability_is_rejected (test_portable.PortableTests.test_missing_revenue_availability_is_rejected) ... ok
+test_rejects_duplicate_axes (test_portable.PortableTests.test_rejects_duplicate_axes) ... ok
+test_rejects_future_signal_and_wrong_units (test_portable.PortableTests.test_rejects_future_signal_and_wrong_units) ... ok
+test_rejects_insufficient_warmup_without_output (test_portable.PortableTests.test_rejects_insufficient_warmup_without_output) ... ok
+test_rejects_negative_or_nan_cash_and_unknown_position (test_portable.PortableTests.test_rejects_negative_or_nan_cash_and_unknown_position) ... ok
+test_rejects_skipped_next_session (test_portable.PortableTests.test_rejects_skipped_next_session) ... ok
+test_rejects_truncated_dates (test_portable.PortableTests.test_rejects_truncated_dates) ... ok
+test_sources_are_self_contained_and_checked (test_portable.PortableTests.test_sources_are_self_contained_and_checked) ... ok
+test_state_cannot_consume_same_signal_twice (test_portable.PortableTests.test_state_cannot_consume_same_signal_twice) ... ok
+test_tampered_state_is_rejected (test_portable.PortableTests.test_tampered_state_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 30.654s
+
+OK

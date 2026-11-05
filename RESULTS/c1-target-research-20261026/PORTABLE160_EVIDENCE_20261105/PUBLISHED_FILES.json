@@ -1,0 +1,68 @@
+{
+  "schema": "portable160.published_evidence.v2",
+  "files": {
+    "ADAPTER_SOURCE/accept_cached.py": "5bdaf2b00ec62e70c434b415e32d809222aff9bffee30b83f17d6d78266af1c6",
+    "ADAPTER_SOURCE/cached_inputs.py": "e3d00e28465bc2231a23f9c68ca0c720ffea4b9ccf5dbd0fb35b6aa2a152bfad",
+    "ADAPTER_SOURCE/executed_reference_v1.py": "8c43bca40dda9049c840ffd948189609b377915dc5a61cb5729f4e0f7cb9fa9b",
+    "ADAPTER_SOURCE/reference_check.py": "52fdd12e3e16e552604ad11b417014cb08fd179002ee09f42f2a00e3ab1792ce",
+    "ADAPTER_SOURCE/test_artifact_bindings.py": "b262b445d84d112dc5eebd2947bcddcc312bf478a2f1b86e6be53e936a85bde5",
+    "ADAPTER_SOURCE/test_cached_inputs.py": "d99e21eca9e76f4977d8c8b1bc3ec26599485f189ccffc344bb86adff3bccaaf",
+    "artifact_bindings.json": "58b819291528eaaacb25b75b486c20e49d4e2bed0451668bbd152a0e1c03969c",
+    "day1/decision.json.gz": "2c11d3db23c8de927df36978441f69398590300e0b2e5cd5b2407762c60ab267",
+    "day1/next_state.json.gz": "7a90fbf128096a84171ea92575e699bb6d6a0644558a1e3cf195d303045898ba",
+    "day1/orders.csv": "97f39c3327c28d1f4045c9f6c8336d69e72cdaff979d1d27fadbc635181c69be",
+    "day1/reference.json.gz": "98ad3243a64ac5193c825101e1c067cfed3fd7d74561093d31b9e09a0b315204",
+    "day1/unfilled_account.json.gz": "dcf2126a032c69dc79c1e73463c94d1bea4b8a94b8c6ad1f619895bf764bc749",
+    "day2/decision.json.gz": "664afcc0ceed629df2b34c9d8f17edd52bb41f719c08e94d20f1cce894673538",
+    "day2/next_state.json.gz": "874231158dc3bd327dee43499000dafd201c55ec3777b881643bfee710cdd23d",
+    "day2/orders.csv": "f355a0638f7f72e55a7f7844003fed66c88cf4969d06f5dc5fb355fe9b802e1d",
+    "day2/reference.json.gz": "5c1c61c6312bafa64078238c848d227eac25a14ae90bbd7ea9e0e6abb4fc4349",
+    "day2/unfilled_account.json.gz": "08c7abf15ce99addcbabcc3cf52fac6336340d4bad46aa9a8757a695f4b421d8",
+    "final_adapter_tests.txt": "d8853faf7e71a822584dcfd25d7ee2e8301a76a48a1bafda3cb5fea0699d8708",
+    "input_manifest.initial.json": "745d950e5825bcbe38236e97a8678cf2f1acc41503198320998613a62ff411e1",
+    "input_manifest.json": "2f98ae951435ee948c29733d617b6e4b3274fc34731e9f594d0de2ac1b034885",
+    "local_artifact_manifest.json": "5b21945e5adf62368282b7f546e1c7d50b4b51166556634f8b240f443bd1face",
+    "parity.json": "4a20b152aac090ebe1441f34102f9ca428d18d784ebc3507800f495223f32ed0",
+    "portable_tests.txt": "2bf3b08e0aa475d2bf79e691677610c833e14d86681d33bd50a6620184dd4351",
+    "preservation.json": "e0b6d051284da5fa3674a036833f5ae53b0e2c5967137f0a4639c2e8e3ae34a3",
+    "reference_cli.txt": "151700942366da2832f325c3e2b6f68a36f19772ddc6991fea31ead258e53e90",
+    "review_integration.json": "363b83e39ccecfd88ecbef2c73541454310b5958b14104e17c3188d97a57ff5b",
+    "source_field_audit.json": "5e8dc63a9fa243d23dbe5bb5f728b74ad16587e579501144b118529cda73d528"
+  },
+  "lossless_compression": {
+    "day1/decision.json.gz": {
+      "decompressed_sha256": "93cbfc9e50b056a594edd0d0f36aacb8ac1c06c68ae6ea23bf4762744ccb4aa2",
+      "decompressed_name": "day1/decision.json"
+    },
+    "day1/next_state.json.gz": {
+      "decompressed_sha256": "4af07a745f8c4f04cf983250c96e42c95d3c51194d05b5f645569aed2f2c38a2",
+      "decompressed_name": "day1/next_state.json"
+    },
+    "day1/reference.json.gz": {
+      "decompressed_sha256": "bbb90c64686a3d4dbf966f0c21b4392e66d450bb0fb15b0673d12b4f82cd713b",
+      "decompressed_name": "day1/reference.json"
+    },
+    "day1/unfilled_account.json.gz": {
+      "decompressed_sha256": "5485f6a2b5be668f94a0df6520dd6611bfe1455e8ccbb47f222250aed4a00721",
+      "decompressed_name": "day1/unfilled_account.json"
+    },
+    "day2/decision.json.gz": {
+      "decompressed_sha256": "ff4bd89fca4bafabcfef682aa11d4c5fd4c1eb25acd4a2cf6f33a1ab90e3939d",
+      "decompressed_name": "day2/decision.json"
+    },
+    "day2/next_state.json.gz": {
+      "decompressed_sha256": "afb9cb6e0f976630b74a2506d729a24995cd2250a1130a5a704acca28fbb4565",
+      "decompressed_name": "day2/next_state.json"
+    },
+    "day2/reference.json.gz": {
+      "decompressed_sha256": "777f8215da031070ebdf71d0a669f310a680ec21e9b7ff7c56704ce82f85f9ee",
+      "decompressed_name": "day2/reference.json"
+    },
+    "day2/unfilled_account.json.gz": {
+      "decompressed_sha256": "9806379c4950080aa2ead15dd166c694f2f433167c973836f73f6ca7db73a6ec",
+      "decompressed_name": "day2/unfilled_account.json"
+    }
+  },
+  "raw_market_or_financial_arrays_published": false,
+  "local_venv_published": false
+}

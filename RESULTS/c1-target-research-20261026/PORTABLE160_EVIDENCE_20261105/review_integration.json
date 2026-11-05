@@ -1,0 +1,18 @@
+{
+  "agent_id": "/root/no_subscription_code_20261104",
+  "completed": true,
+  "completion_event_sha256": "6a0ddf5c8239a40ea742bfb71401d73df0b028e7fbbead3965eae76731587ee6",
+  "completion_verified": true,
+  "evidence_mode": "CALL_BOUND",
+  "integration_decision": "ADOPTED_BOTH_P2_FINDINGS_WITH_ROOT_RED_GREEN_TESTS",
+  "native_admitted": true,
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "observed_effort": "UNKNOWN",
+  "observed_model": "UNKNOWN",
+  "report": "Two bounded findings:\n\n- **P2 — nonconsecutive pair selection**, `DATA/local/portable160/cached_inputs.py:49–57`. The last two individually usable pairs need not be consecutive if an intervening pair lacks settlement coverage. The generated bundle then conflicts with the wrapper’s one-session continuation guard. Select the latest two usable pairs satisfying `first['order'] == second['signal']`, or fail explicitly. Add a regression with an unusable middle pair. This is not demonstrated to affect the reported admitted run.\n\n- **P2 — incomplete artifact validation in parity checker**, `DATA/local/portable160/reference_check.py:48–49,100–116`. The checker compares calculated fields and controller memory, but does not verify state capsule digests or bind decision dates/input hashes and state calendar bindings to the files being checked. Corruption confined to these fields can therefore escape its `PASS`. Independently verify capsule digests, account/market hashes, signal/order dates, state schema and calendar binding before calculation comparisons. Add a regression that changes only a state calendar or decision date.\n\nThe trading/settlement separation, explicit synthetic compatibility mode and append-only resume binding appear consistent. Cached availability validation preserves supplied clocks without deriving missing dates. Reference controller memory is carried independently rather than loaded from actual output; full imported module internals remain outside this review’s scope.\n\nNative evidence: inspected only the six authorized source/specification files; three read-only shell commands completed with exit0. No execution, tests, raw/account/output reads, writes, Git, network or delegation. The reported **24+7 tests and two-day parity** were not independently verified here. Requested configuration: SOL_HIGH / gpt-6.1-sol / high; effective model, effort and certification: **UNKNOWN**.",
+  "root_validation": "BOTH_P2_FIXED;12 local adapter/artifact tests PASS; two-day artifact-only actual verification PASS; exact two-day mathematical parity retained without replay.",
+  "subtask_id": "portable160-final-code-review-20261105",
+  "task_id": "c1-target-research-20261026"
+}

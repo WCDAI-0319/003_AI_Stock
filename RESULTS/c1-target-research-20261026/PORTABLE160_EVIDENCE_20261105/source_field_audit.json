@@ -1,0 +1,303 @@
+{
+  "actual_original_filing_dates_certified": 0,
+  "days": [
+    {
+      "day": 1,
+      "fields": {
+        "actions": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "close": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "codes": {
+          "dtype": "<U4",
+          "exact_value_equality": true,
+          "shape": [
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "dates": {
+          "dtype": "<U10",
+          "exact_value_equality": true,
+          "shape": [
+            2378
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "eligible": {
+          "dtype": "bool",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "high": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "low": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "open": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "prior_revenue_yoy_pct": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "revenue_age_days": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "revenue_available_at": {
+          "dtype": "<U10",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "revenue_yoy_pct": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "volume": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2378,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        }
+      },
+      "shape": [
+        2378,
+        2040
+      ]
+    },
+    {
+      "day": 2,
+      "fields": {
+        "actions": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "close": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "codes": {
+          "dtype": "<U4",
+          "exact_value_equality": true,
+          "shape": [
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "dates": {
+          "dtype": "<U10",
+          "exact_value_equality": true,
+          "shape": [
+            2379
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "eligible": {
+          "dtype": "bool",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "high": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "low": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "open": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        },
+        "prior_revenue_yoy_pct": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "revenue_age_days": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "revenue_available_at": {
+          "dtype": "<U10",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "revenue_yoy_pct": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "EXPLICIT_FINANCIAL_CACHE_ORIGINAL_EXTENSION"
+        },
+        "volume": {
+          "dtype": "float64",
+          "exact_value_equality": true,
+          "shape": [
+            2379,
+            2040
+          ],
+          "source": "RAW_MARKET_SAME_FIELD"
+        }
+      },
+      "shape": [
+        2379,
+        2040
+      ]
+    }
+  ],
+  "field_units": {
+    "OHLC": "RAW_UNADJUSTED_TWD",
+    "actions": "ORIGINAL_SIGNAL_NEUTRALIZATION_FACTOR",
+    "eligible": "ORIGINAL_POINT_IN_TIME_BOOLEAN",
+    "prior_revenue_yoy_pct": "PERCENT",
+    "revenue_age_days": "CALENDAR_DAYS_FROM_EXPLICIT_AVAILABLE_AT",
+    "revenue_yoy_pct": "PERCENT",
+    "volume": "SHARES"
+  },
+  "fixed_pair_after_review_change": "UNCHANGED",
+  "fresh_within_120_days": 0,
+  "issuer_clock_evidence": {
+    "availability_rule": "M_PLUS_1_DAY_10_AFTER_CLOSE_THEN_NEXT_TW_OPEN",
+    "pit_status": "PIT_PROXY_RESEARCH_ONLY"
+  },
+  "issuer_headers": [
+    "revenue_month",
+    "company_code",
+    "company_name",
+    "revenue_yoy_pct",
+    "market",
+    "company_class",
+    "prior_revenue_yoy_pct",
+    "positive_yoy",
+    "accelerating_yoy",
+    "published_after_close",
+    "available_at",
+    "availability_rule",
+    "pit_status"
+  ],
+  "issuer_source_bytes": 3330979,
+  "issuer_source_sha256": "12f0e1de4839b9a0ed20f722a4a17f57a1cc7f9f80e8020ac47b4172a86aac82",
+  "no_new_2026_financial_observations": true,
+  "no_raw_overwrites": true,
+  "no_reverse_engineered_availability": true,
+  "proxy_latest_rows": 1918,
+  "source_alias_hashes": {
+    "2026_settlement": "b3fda40dd4c666810677406b38054dc3219f799ca5bfd44109b5a8072cdfc7d9",
+    "financial_cache": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a",
+    "historical_settlement": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "raw_market": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff"
+  },
+  "source_paths": {
+    "financial_cache": "EXTERNAL_ROOT:research_70x/revenue_asof_history.npz",
+    "issuer_source": "READ_ONLY_TW_STOCK_DATA:derived/job3_third_revision/i_revenue_inventory_20260922/i_mops_revenue_issuer_panel_2017_2025.csv.gz",
+    "raw_market": "003:DATA/local/c1-repaired-baseline-research-20261021/combined_panel.npz"
+  },
+  "status": "PASS_EXACT_RAW_AND_EXISTING_PROXY_FIELD_MAPPING",
+  "unknown_latest_rows": 122,
+  "verified_utc": "2026-11-05T11:51:22.781054+00:00"
+}

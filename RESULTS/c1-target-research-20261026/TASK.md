@@ -1328,3 +1328,29 @@ Use existing explicit portable handoff as approved design; implementation choice
 
 status: RUNNING
 writer_stopped: false
+
+
+## 2026-11-05 portable160 real-data checkpoint delivered; original Writer stopped
+
+Latest accepted fa4e911 portable handoff fulfilled, not old403book continuation. SameC_AIStock_2/Codey, originalINPUT774d4e8da14d5b77e9cdf26c4c21a41039dc893c/thread01a15f28-0a1d-7ef2-9f40-6cbc374a5746 retained. Admissionc51293034c1a5c2722dba7af5764aab976aab1b6 was pushed/readback before substantive work; final result normalmainpush follows. No INPUT rewrite, newtask, Writer, lock or model switch.
+
+Delivered PORTABLE160_REAL_DATA_ACCEPTANCE_20261105.md / PORTABLE160_EVIDENCE_20261105: four hash-verified existing sources, real2dayinput manifests/field-unit audit,2040targets/day,10tickets/day,states,full-original-module reference,artifact binding proof and executable saved-result verifier. True rawcutoff2026-10-12; latestusable consecutive signalpair10/7,10/8 withorders10/8,10/12 andsettlementdues10/13,10/14. ExactoriginalOHLCV/actions/eligible arrays preserved, explicitfinancialcache through2025-12-31 extended only withoriginalsource-boundhelper.1918proxy/122unknown/0fresh<=120/0certifiedoriginalfirstfiling perlatestrow. No age-derived dates or2026financialrefresh; originalunknown/stalebranches unchanged. Calendar-onlyfuturetail isnot claimed settlement-only orobservedquote; actions_today retrospectiveflag notfirst-vintagepreopenproof.
+
+Root sole data reader/Writer/calculator. Bothsnapshots cash1memptypositions/noorderssent/nofills; only controllerstate continues. Reference fulloriginalmoduleimports do not callwrapperrun/prepare/account_view orsimulate; ownreferencecontroller memory reused, notactualnextstate. Alltarget/qty/limit/venue/fee/reservation/buyingpower/risk/planner/probe/P3 exactequal. Day1reserve991921.51665;day2reserve991681.027875,10tickets each4board+6odd. Freshinitialization andoneappendedsessionstateexactlyverified. No investment/performance ornewOOS claim.
+
+Calendarboundary TDD: original7regressions6fail beforepatch, then24portabletestsPASS withisolated pinnedPython3.12.14/numpy2.3.5/pandas2.2.3 (30.654s). `calendar` settlement andexplicitreal`trading_calendar` split;synthetic-onlysharedcompatibility;statev2bindsbothappend-onlycalendars andmode;oldunboundv1rejected.19originalmodules/settings/FREEZE unchanged;acceptedZIPretainsoldversion,repo wrapperidentity intentionallychanged. Newlocaladapter sixRED tests thenGREEN; metadata calendar-tail regressionREDthenGREEN. FinalreviewP2adjacency andartifactbinding regressionsREDthenGREEN:12localtestsPASS. Actualbinding-onlycheck oncompletedrealoutputsPASS; mathematicalparity reused withoutcalculation/accountreplay. Onecommand savedresultverifierPASS26artifacts/4sources, packagePASS726sourcecopies/original17calculationfiles/savedwalletmetadata,0simulate. No unrelated old105test rerun/CI.
+
+Reused no_subscription_code_20261104 SOL_HIGH gpt-6.1-sol high forinitialboundedcalendarproposal andfinal6-source-filecode review, no newagent/Astra/main switch;effective/model/effort/tokensUNKNOWN. Finalpacket c7c38f7aade5529ed890255fe4fbf04d2b023a1931140d122e761843f46c432c,actualfollowup once/emptyreturn preservednull;actual FINAL canonicallybound/consumed once, completion_event_sha2566a0ddf5c8239a40ea742bfb71401d73df0b028e7fbbead3965eae76731587ee6. Parent adoptedbothP2s withtargetedtests/actualartifactguards, fullmodules outsidehelperreadscope; helperdidnotindependentlytest/readrawresults. Initialproposal evidence isnot substitutedforthisnewfinal. Priorconsumed699fefcf64cf01a454075b890f9b3f64b94fa30a4369ce81200fa4c53d642f36 retained; newconsumeddigest mustbe supplied onfutureintegration. Publicfinalreviewintegration andlocalpacket/call/actualreceipt retained; no fabricatedhostACK/configcertification.
+
+Auditpublish caughtWindowsdefaultcp950 onUTF8source-registry thenUTF8helperreport;failedpasses savednoresultpublication andnoaccountcalls;explicitencodingfixed beforethirdpublicationattempt. Initialmanifest mislabeled10/13,10/14calendar-onlytail assettlement-only;retainedinitialbytes/erratum andcorrectedmetadata, inputmarket/accounts/decisionbytes unchanged. Completedreferencev1source retained; finalbindingchecksadditive, nooldaccountreplay orsilentresultreplacement. TwoP2changes leaveactualadmitteddatepairandallnumericaloutputs unchanged.
+
+Originalown403prefixsha9250d284d7de207dd84860f42ad0f3b4ee80b7ca44e93263784618b8df469c3e andresumestatesha97c925745ec88fe25fe984322a8b8f6b4a5517138ad51f03bc344a6efec34d31 freshlycheckedunchanged. No2027singlefractionexceptionappliedtooldbook, nogenericface10policy; originalone-eventapprovalretained.0historicalaccountdays/oldwalletor0050replays,0newmarket/financialdownloads. Publicwebmetadataonlylookupsfornextsourceproposal:TWSEdailyquotesandgovernmentmonthlyrevenuecatalog;TPEXdocs403/TWSEswaggernotcertified. No retryofdenieddataURL,no paidAPI/credentials/Slack/scheduler/broker/LIVE.
+
+Currentcheckpoint fullydelivered; nextdecisionperlatesthandoff iscurrentofficialfree sources plusconservativefirst-seenclockandstart. ProposedD0=firstcompleteverifiedsavedclosesnapshot afterapproval, D1=confirmednexttradingsession, withcompletewarmup/currentOHLC/eligible/actions/revenue/currentandpriorYoY/calendarfirst; no invented11/6start. Newsourceacquisition/60dayobservation notauthorized bythischeckpoint. Originalfullrealsharepairgoal remainsfalse/completionnull, no fabricatednew0050comparison. Stopped onlyafter allcurrentcheckpointworkandverification completed, at explicitnext-source/startdecision boundary.
+
+status: BLOCKED
+writer_stopped: true
+goal_met: false
+completion_sha: null
+checkpoint_status: DELIVERED_PORTABLE160_REAL_DATA_TWO_DAY_EXACT_PARITY_36_TESTS
+stop_basis: CHECKPOINT_COMPLETE_NEXT_CURRENT_SOURCE_FIRST_SEEN_START_DECISION_REQUIRED_BY_LATEST_HANDOFF
