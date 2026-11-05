@@ -1573,3 +1573,35 @@ counterfactual_diagnostic_status: COMPLETE_VALIDATED_5_SESSIONS_24_ORDERS_20_MOD
 checkpoint_status: DELIVERED_SIX_ROW_DATES_WITH_EXPLICIT_ASSUMPTIONS
 goal_met: false
 completion_sha: null
+
+
+## 2026-11-05 user-directed 11/6–11/30 forward paper trial and daily spreadsheet
+
+使用者本輪明確要求：「產生台股策略試算表，每天記錄行動；先模擬到11/30，初始資金100萬，從明天開始」。此為新的當期紙上試跑增量，優先於舊歷史考古。此前原Writer已在同TASK及STATE明記停止；本段僅發布新需求，**不宣稱原C2已受理、啟動或已有完整無人值守能力**。保留原INPUT bytes、歷史成果與accepted runtime snapshot，不改成新主研究task。若最新原Writer已有其他工作在途，將本增量排在原Writer，不雙跑。
+
+### 已交付及責任邊界
+
+已建立使用者可見固定試算表「台股策略_模擬紀錄_20261106_1130.xlsx」，Library ID `libfile_ea05c6b0c0748191aaa68599e3f8ceff`，初始版本0。含每日紀錄／委託成交／帳戶快照／持股明細／規則來源。首日11張PLANNED買票直接復用CURRENT_PLAN_EVIDENCE_20261105/orders.csv（blob 5cca30fc15cd5b643a9b947eec156ae9c92d62a2）；預留942827.88825元，尚無成交。期初為100萬元空倉，不接近期五日反事實帳戶。試算表未來淨值與報酬留白，期初0不是未來每日0。
+
+**原C2只作共享資料／策略狀態／模擬帳務的唯一Writer與計算者**；新增每日排程只消費已核交付並更新此固定試算表，不與原C2同改repo／帳戶。若原C2不具Library寫入能力，交可用機讀成果即可，不把試算表工具能力當資料接線前置，也不另建每日xlsx。GitHub與本對話交付，不用Slack／Email；不觸碰早晚報Task。
+
+### 做到的下一個checkpoint
+
+1. 接續已核11/5 final_ready完整行情前綴、v2 next_state及100萬元空倉account，封存11/6既有11票為第一日計畫，不重算或倒改。將後續真資料逐日追加、原first_seen營收時鐘／完整標的軸／五日相位／恢復計數保留。先完成可每日安全呼叫的一個入口，區分盤前計畫、盤後模擬成交、T+2結算及次日計畫。復用recent_entries已驗的OwnAccountBridge／ResearchRuntime／原OHLC核，不另寫不同成交引擎、不拿可攜包未含帳務假稱完整。
+2. 固定策略與原35bps單邊、15實際票、整零時段、原盤前確認買力、不預支當日未成賣款／未付款股利、放棄全部付費認股；免費配股與現金股利仍按實際權益處理。缺來源／必要條款只標精確缺口，未知不當0，不改策略湊成交。
+3. 日期範圍2026-11-06至2026-11-30 Asia/Taipei；這是短期流程試跑，不自動延長為60交易日／LIVE。11/30收盤估值，不為結案強制賣光；保留跨期應收付與持股。休市記休市，臨時日曆每日核。首日尚在未來，現階段不可宣稱已處理11/6成交。
+4. 發布小型機讀消費契約：同本RESULTS的 `PAPER_20261106_1130/latest.json` 及必要逐日小明細，schema明列日期、plan_sealed_at/source_asof、訂單/票ID、成交/未成交及原因、股數/價格/費用/交割日、銀行現金/交易應收/交易應付/股利應收/可交易及待交付股份市值/其他負債/累計費用/NAV、完整持股快照、run/source/hash及實際處理狀態。所有機讀金額明列currency=TWD與unit=TWD，試算表消費時除10000，不把表上萬元當元。latest須指可驗逐日成果；修正保留原版本與原因。raw全市場資料留ignored，不上Git。
+5. 同時備妥同起日、同100萬元、同35bps、同日曆的0050買進持有紙上基準。事前固定可驗證買價/零股/買力/費用規則，採既有0050對照方法；未驗證基準暫留白，不拿11/5以前報酬拼接。本試跑不進行參數優化；相同identity/date只處理一次，重跑必復用已存事件，不重扣費或多買。
+
+驗收以必要小案例與保存成交獨立核帳，包含「封存計畫不等於成交、未成交、整零拆票、T+2及跨期義務、來源缺口、同日重入與隔日接續」，未受影響45／7等已驗證據直接復用。明天還未發生，只驗實作和已保存資料，禁止造未來行情。交付清楚列：本機自動入口是否可用、每日宿主是否可達原cache／程式、排程是否僅能讀GitHub、下一個實際資料日及阻塞。**若排程環境無法存取原本機執行環境，明說尚缺執行接線；不可把建立排程當成策略已自動運轉。**
+
+配置：主原C2沿已接受Sol high快照，不自動升級。共享帳戶與逐日狀態依賴，建議主線單線；獨立、範圍明確的來源核對或局部程式審閱可沿現行routing復用適任helper，按契約OR及原生證據記錄，不為展示增加agent／重讀全部raw。L6／付費／新憑證仍未授權。只做受影響測試與一次成果發布[skip ci]；不重新十年回測、不延伸美股實作、不重啟風控表／Slack／CI。美股本輪僅架構建議，尚未授權建新repo或移植。
+
+publisher_status: PUBLISHED_PAPER_TRIAL_INCREMENT_NOT_ADMITTED
+paper_trial_start: 2026-11-06
+paper_trial_end: 2026-11-30
+paper_trial_initial_cash_TWD: 1000000
+paper_trial_first_plan_tickets: 11
+paper_trial_first_day_fills: NOT_OCCURRED
+paper_trial_spreadsheet_library_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
+paper_trial_native_acceptance: UNKNOWN_NOT_YET_CONFIRMED
