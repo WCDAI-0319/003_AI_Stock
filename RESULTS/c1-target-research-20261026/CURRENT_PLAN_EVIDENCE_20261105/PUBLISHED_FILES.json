@@ -1,0 +1,17 @@
+{
+  "files": {
+    "LOCAL_OUTPUT_MANIFEST.json": "91538a58ffd5d28fb872d3639b6e6d2e7ea4fa56d994212e7dc95d67fc762da5",
+    "POST_REVIEW_VALIDATION.json": "91011f8e1976ef4bee1102542aa126c1f3cc0f277e21e0b57e99c514a36ca261",
+    "READY_SUMMARY.json": "c0b9c572d7fe0fd3f005782d7b9a1e4924dca12b759f0d2d49b486f6fad2fae8",
+    "SOURCE_RECEIPTS.json": "dbb6e100a0026c962e3e6038186beae451a3fec3943ef1468889164913fabe13",
+    "account.json": "8f71e0b6b9974e4673c7b6ff6d8bc5cece2eaa22b89f04610634e7b7e961655e",
+    "fullmarket-adapter-review-20261105_integration.json": "35ad3491a8f06cd7c454af38c1943983bad7da6e1f2697adf5e8f01b8cd43473",
+    "fullmarket-source-semantics-20261105_integration.json": "b24297c0957681578b9dcfe05f8b795c33daf61f38509d786282a0d29fe9ae38",
+    "new_member_quote_coverage.csv": "e21e61c77bb8deb9b9631b85761959496909f95bf55ff949c37e3f54c3fd94e4",
+    "next_state.json": "cf32a6cb7d056382f93a95a4d7a23d5a0971a94c875984a5ebe6f813f5e03bcd",
+    "orders.csv": "ed2d9167918165c3b8cd2a12f947ca2503308bf297b7a549c380ee1f54228ad0",
+    "targets.csv": "e251d890c0fd2f7775a059c4ef484d68258f7f68d7027f3224739fe6a29afbc9",
+    "tests.txt": "70954f22347999aa1514ee0bdfcc18443dc3f84df0e0c9915daeb308dafba1a5"
+  },
+  "raw_price_or_revenue_bodies_published": false
+}

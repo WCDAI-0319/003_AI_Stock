@@ -151,3 +151,47 @@ def required_warmup_inventory(codes,signal_date):
     while d<=end:
         months.add(d.strftime('%Y%m'));d=date(d.year+int(d.month==12),d.month%12+1,1)
     return {str(code):set(months) for code in codes}
+
+
+def fullmarket_history_plan(manifest,expected_dates):
+    if manifest.get('schema')!='portable160.fullmarket_history.v1':raise ValueError('fullmarket manifest schema')
+    entries=manifest['entries']
+    if sorted(e['date'] for e in entries)!=list(expected_dates):raise ValueError('fullmarket session coverage incomplete or duplicate')
+    for entry in entries:
+        if entry['alias']!='fullmarket_warmup_'+entry['date'].replace('-',''):raise ValueError('fullmarket alias/date mismatch')
+    return sorted((e['date'],e['alias']) for e in entries)
+
+
+def admit_fullmarket_history(panel,dates,codes,new_codes,missing_sources,records,expected_dates):
+    """Admit complete TWSE daily reports, preserving old columns and true gaps.
+
+    Absence is only absence in the qualified TWSE report, never a global
+    first-trade or OTC lifecycle claim. Actual quote-coverage gates still apply.
+    """
+    if sorted(records)!=list(expected_dates) or not set(expected_dates)<=set(dates):
+        raise ValueError('fullmarket session coverage incomplete')
+    if not set(new_codes)<=set(codes):raise ValueError('fullmarket code outside axis')
+    di={d:i for i,d in enumerate(dates)};ci={c:i for i,c in enumerate(codes)}
+    updates=[];overlap=0;absent={c:0 for c in new_codes}
+    for day in expected_dates:
+        for code in new_codes:
+            row=records[day].get(code)
+            if row is None:
+                if any(np.isfinite(panel[k][di[day],ci[code]]) for k in ('open','high','low','close','volume')):
+                    raise ValueError('fullmarket/monthly absence conflict: '+day+'/'+code)
+                absent[code]+=1;continue
+            for field in ('open','high','low','close','volume'):
+                value=row[field];prior=panel[field][di[day],ci[code]]
+                if np.isfinite(prior):
+                    if not np.isfinite(value) or not np.isclose(value,prior,rtol=0,atol=1e-9):
+                        raise ValueError('fullmarket/monthly source conflict: '+day+'/'+code+'/'+field)
+                    overlap+=1
+                updates.append((field,di[day],ci[code],value))
+    # Validate all source overlaps before changing even one cell or month gate.
+    for field,i,j,value in updates:panel[field][i,j]=value
+    months={d[:4]+d[5:7] for d in expected_dates}
+    cleared=sum(len(missing_sources.get(c,set())&months) for c in new_codes)
+    for code in new_codes:missing_sources.setdefault(code,set()).difference_update(months)
+    return dict(source_kind='OFFICIAL_TWSE_FULLMARKET_DAILY',sessions=len(expected_dates),
+        matched_existing_numeric_cells=overlap,cleared_missing_month_pairs=cleared,
+        absent_code_sessions=absent,absence_policy='TWSE_REPORT_ABSENCE_ONLY;NAN_PRESERVED;NO_GLOBAL_OR_OTC_LIFECYCLE_INFERENCE')

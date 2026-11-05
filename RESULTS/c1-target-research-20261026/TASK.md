@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: RUNNING
-writer_status: ACTIVE_OFFICIAL_ALTERNATIVE_SOURCE_COMPLETION
-writer_stopped: false
+status: BLOCKED
+writer_status: STOPPED_CURRENT_INCREMENT_COMPLETE_FORMAL_NEXT_STAGE_NOT_STARTED
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -1492,5 +1492,32 @@ Root sole shareddata reader/Writer/calculator; reuse completed evidence. Indepen
 
 status: RUNNING
 writer_stopped: false
+goal_met: false
+completion_sha: null
+
+
+## 2026-11-05 completed current official source / latest named plan and v2 state
+
+Original Writer continuation0a2886a pushed/readback before substantive work; originalINPUT774d4e8da14d5b77e9cdf26c4c21a41039dc893c/thread/task/requestedSOL_HIGH snapshot retained/effectiveUNKNOWN. User requested finishing, not single-file handoff. Corrected prior overly broad stop: published scope expressly permits normal other official public entries. No retry of denied STOCK_DAY4582Aug, headers/cookies/IP/auth/paid/third-party substitution. Existing official MI_INDEX fullmarket source succeeded anonymously; official menu exact ALLBUT0999 value says all excluding warrants/bullbear/extendable bullbear, verified raw cached page not parameter inference. Its body/receipt bound in newmanifest. No current membership backward fill and no market/universe reduction.
+
+Captured228/228 original observed sessions2025-11-03..2026-10-12 via normal official fullmarket dated endpoint sequentially,0retry; combined existing16tail sessions to11/5 =244. Reused47 monthly/export source units;5840finite overlap cells OHLC/SHARE exactlyagree. Independent required390code-month pairs all source-complete,343outstandingmonthpairs cleared; all30newcodes retained,2070axis. Source-complete absentTWSErecords remainNaN;22codes below original61quote gate explicit, no global first-trade/OTCabsence claim, no fabricated bars or changedthresholds. Full-source report coverage and actualbarcoverage now correctly separate.997currentdomestic/993current-priorYoY/4UNKNOWN,actualfirstseen2026-11-05T12:41:05.881111+00:00/ledgerbytesunchanged. Old2040OHLCV/actions/eligibilityprefix and original403book/state hashes verifiedunchanged. Complete qualifiedaction ranges andofficialclosureproof retained; no missingactions=1 bypass.
+
+Fresh1memptyaccount/no fills, actual once-onlystrategydecision:signal11/5/order11/6/T2=11/10,6positiveSTRONGtargets,totalweight.95,11PLANNEDtickets=5BOARD+6ODD. Reserved942827.8882500001/unreserved57172.11174999992; per-ticketqty*limit*1.0035,sum,reserve<=confirmed1m,sharelotunits<=15 andaccount/market/state/calendar bindings independentlyPASS. State schema strategy160.state.v2, freshcontroller/input_state=null, no orderssent. Initial local sealed fullmarket_ready preserved, final_ready separatelysealed12files andverify-existing actualexit0/READY. Ready codepath exercised on actualcurrentdata, not inferredfromtests. Original19/settings/runtimeidentity hash still matches exactdecision; prior36parity/package reused, no broadunaffectedreruns orperformanceclaim.
+
+Source/manifest guards TDD:5initialREDmissingfunction then5GREEN;4manifestREDmissingfunction then9GREEN. Codehelper P2absentdailyrowvsfinitemonthlyquote reproducedFAIL thenfixed before mutations/clearing, final45affectedtestsPASS. First isolated oldCSV testcommand hadmissingPYTHONPATH12importerrors; corrected supportedCODE/portable160 path forcombinedrunner,45PASSactual, oldfailedlogs retained. Root revalidated fixedabsenceguard against all244savedreports andfinalmarket; no conflicts orarraychanges. Purevalidationfix only, original1decision/state reused byteforbyte into final_ready; executionadapter snapshot hashes vsfinalvalidation hashes explicitlyretained, not falselyrelabeled calculationversion. POST_REVIEW_VALIDATION andsourceexecutionmanifest chain published; no repeatedsharedcalculation forreporting.
+
+Rootsoledatareader/Writer/calculator. ReusedTerra mediumsource-docshelper andSol highcodehelper;noAstra/newagent/mainconfigurationchange. Sol actualFINAL canonicaleventfc9410ac4eebf07d6a1fffc4ddcf9014abacd48630c18954390706db1b4e56aa verified/consumedonce;adoptedP2/fixed/tested/rootverified. Terra actualmessage containedroottranscriptionextra route.schedule=parallel; exactnativeintentguardREJECTED,actualcall/receipt preserved,completionnotcertified andnotretried. Reportonlyunverifiedleads;rootindependentraw menu/overlap tests establishedneededfacts. Actualmodel/effort/tokensUNKNOWN,requestedconfigsnotruntimeproof.
+
+Deliver CURRENT_PLAN_REPORT_20261105 plus13smallpublicevidencefiles:11namedorders/6targets/fullv2state/freshemptyaccount/sourcecapturereceipts/READYsummary/45tests/proof/helperintegrations/hashes. Newrawprice/revenue/body/market.npz/ledger remain003ignoredDATA/local. One actual testedofflineverify command report, sourceupdatemethod andexisting state-bearingCLI described; initializer notfalselyadvertised asappend-onlydailycollector. Latestnavigation synchronized without rewriting priorreports. No60session/paperobservationstart/schedules/CI/Slack/broker/LIVE/pay/USdata/old403/0050replay. No old335archaeology or genericfractionpolicy. Currentincrement complete; originalfullhistoricalrealsharecomparison goalstillfalse/completionnull. Stop after authorizedcheckpointcompleted, no remainingcurrent-sourceblock orclaimofbackgroundexecution.
+
+Initialization actually executed once:
+& './DATA/local/portable160/.venv/Scripts/python.exe' -B CODE/portable160/prepare_official.py --cache DATA/local/portable160/current_official_20261105 --output DATA/local/portable160/current_official_20261105/fullmarket_ready --previous-ledger DATA/local/portable160/current_official_20261105/supplied_csv_readiness/first_seen_ledger.json --user-exports DATA/local/portable160/current_official_20261105/supplied_4582_202608_manifest.json --fullmarket-history DATA/local/portable160/current_official_20261105/fullmarket_history_manifest.json
+
+status: BLOCKED
+writer_stopped: true
+current_increment_status: COMPLETE_CURRENT_OFFICIAL_NAMED_PLAN_AND_V2_STATE
+checkpoint_status: DELIVERED_ACTUAL_READY11_PLANNED_TICKETS45_TESTS
+stop_basis: AUTHORIZED_CURRENT_INCREMENT_COMPLETE_FORMAL_NEXT_STAGE_NOT_STARTED
+source_blocker: NONE_FOR_THIS_CURRENT_INITIALIZATION
 goal_met: false
 completion_sha: null

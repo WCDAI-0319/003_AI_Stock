@@ -1,0 +1,19 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "fullmarket-adapter-review-20261105",
+  "native_admitted": true,
+  "agent_id": "/root/no_subscription_code_20261104",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "fc9410ac4eebf07d6a1fffc4ddcf9014abacd48630c18954390706db1b4e56aa",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "**P2 — absent daily rows bypass overlap validation**, `official_inputs.py:178–179`.\n\nIf a qualified daily report omits a code while the same-day monthly/CSV source already supplied finite OHLC or volume, the function silently continues. It retains that quote and clears the month despite contradictory sources.\n\nMinimal fix: before accepting absence, reject any finite existing cell for that code/date. Keep validation before all updates and month clearing. Add a regression asserting the entire panel and missing-month sets remain unchanged on this conflict. Do not erase the existing quote.\n\nOtherwise, the inspected path enforces complete declared sessions, date-bound aliases, exact historical source URLs and body hashes, and updates only new columns. Present-row conflicts are checked before mutation. CSV outputs preserve decision fields; state creation delegates to the existing runtime, whose internals were outside this review.\n\nNative evidence: one read-only command inspected exactly the three scoped files, exit0. No data/output reads, execution, tests, writes, Git, network or delegation. The finding is not demonstrated in the actual source overlaps. Requested SOL_HIGH / gpt-6.1-sol / high; effective configuration and runtime results: **UNKNOWN**.",
+  "integration_decision": "ADOPTED_P2_FIXED_RED_GREEN_NO_ACTUAL_CONTRADICTION_ALL244_SOURCE_DAYS_REVALIDATED",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "final_tests": "45 PASS actual parent",
+  "strategy_decision_runs": 1
+}

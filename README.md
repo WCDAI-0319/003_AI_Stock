@@ -1,8 +1,6 @@
 # AI Stock 台股策略研究
 
-當期官方資料已接至11/5；使用者提供4582八月CSV核對21筆後接入，月份來源累計47／390，28檔仍未核齊完整歷史，尚無最新完整委託清單。原403日帳及全期實股比較仍未完成。[最新補件結果與缺口](RESULTS/c1-target-research-20261026/SUPPLIED_4582_CSV_REPORT_20261105.md)。
-
-延續既有研究，主線為 **C1最大複利**。沿用[002_TW_Stock](https://github.com/WCDAI-0319/002_TW_Stock)主要資料夾與文件權責，研究歷史／結論合併管理、模型架構／版本合併說明，採精簡派工。
+當期官方資料與最新清單已完整驗收：11/5訊號、11/6預定下單，6檔／11張PLANNED委託，含成本預留942,827.89元，剩餘57,172.11元；完整v2接續狀態與45項測試證據已保存。尚未送單／成交；舊全期實股績效比較仍未完成。[最新清單、狀態與重驗命令](RESULTS/c1-target-research-20261026/CURRENT_PLAN_REPORT_20261105.md)。
 
 先讀本檔 → [目前狀態](CENTRAL/CURRENT_STATUS.md) → 有派工時讀固定 [CODEX_INPUT](CENTRAL/CODEX_INPUT.md)／[CODEX_JOB_STATE](CENTRAL/CODEX_JOB_STATE.md) → 同一 task_id 的 TASK；策略工作再讀[模型架構與目前版本](MODEL/LATEST_MODEL.md)。過去研究從[單一索引](RESULTS/RESEARCH_INDEX.md)找指定報告，不整樹重讀。下表為原Champion的10bps歷史口徑，見[原報告](RESULTS/c1_execution_activation_20261014/REPORT.md)及[比較表](RESULTS/c1_execution_activation_20261014/final_kpi_comparison.csv)；後續研究候選／35bps結果見目前狀態，完整研究順序見[Roadmap](CENTRAL/ROADMAP.md)。
 

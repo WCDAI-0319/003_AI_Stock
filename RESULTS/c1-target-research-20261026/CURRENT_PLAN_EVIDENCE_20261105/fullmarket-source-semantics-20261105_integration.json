@@ -1,0 +1,8 @@
+{
+  "status": "REJECTED_EXACT_CALL_BINDING",
+  "error": "NATIVE_CALL_INTENT_MISMATCH",
+  "cause": "Root added redundant route.schedule=parallel while transcribing native message; scope and requested model remained same; not retried",
+  "completion_verified": false,
+  "report_used_as": "unverified documentary leads; root independently qualified cached menu and all overlapping raw values",
+  "effective_model_effort_tokens": "UNKNOWN"
+}

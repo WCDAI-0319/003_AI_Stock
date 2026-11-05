@@ -18,8 +18,8 @@ import sys
 
 import numpy as np
 import pandas as pd
-from official_inputs import (action_factors,attach_current_financials,calendar_axes,financial_records,numeric,
-    quotes,required_warmup_inventory,roc_date,warmup_readiness)
+from official_inputs import (action_factors,admit_fullmarket_history,attach_current_financials,calendar_axes,financial_records,numeric,
+    fullmarket_history_plan,quotes,required_warmup_inventory,roc_date,warmup_readiness)
 from user_exports import KIND as USER_EXPORT_KIND,load_admitted_export
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -30,7 +30,7 @@ def sha(path):
 def write(path,value):
     Path(path).write_text(json.dumps(value,ensure_ascii=False,indent=2,sort_keys=True,allow_nan=False)+'\n',encoding='utf8',newline='\n')
 
-def prepare(cache,output,previous_ledger=None,user_exports=None):
+def prepare(cache,output,previous_ledger=None,user_exports=None,fullmarket_history=None):
     if output.exists():raise FileExistsError('preserve prior snapshot; use --verify-existing')
     sources={}
     def load(name,raw=False):
@@ -112,6 +112,23 @@ def prepare(cache,output,previous_ledger=None,user_exports=None):
                 for k,col in mapping.items():panel[k][di[day],ci[code]]=numeric(row[col])
         warmup_audit.append(dict(code=code,month=month,rows=len(doc['data']),source=aliases.get((code,month),name)))
         missing[code].discard(month)
+    daily_audit=None
+    if fullmarket_history:
+        supplied=json.loads(fullmarket_history.read_text(encoding='utf8'))
+        page=load('twse_actual_market_page',True).decode('utf8')
+        if '<option value="ALLBUT0999">全部(不含權證、牛熊證、可展延牛熊證)</option>' not in page:
+            raise ValueError('fullmarket target-type coverage not qualified by official menu')
+        start=min(required[new[0]]) if new else signal[:4]+signal[5:7]
+        start=start[:4]+'-'+start[4:]+'-01'
+        expected=[d for d in old['dates'].astype(str) if d>=start]
+        historical={}
+        for day,name in fullmarket_history_plan(supplied,expected):
+            doc=load(name)
+            url='https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date='+day.replace('-','')+'&type=ALLBUT0999&response=json'
+            if sources[name]['url']!=url or sources[name]['final_url']!=url:raise ValueError('fullmarket source URL mismatch')
+            historical[day]=quotes(doc,day)
+        historical.update(records)
+        daily_audit=admit_fullmarket_history(panel,dates,codes,new,missing,historical,expected+[d for d,q in records])
     # Current classification is observed now, not projected into past rows.
     eligible=np.zeros(shape,bool);eligible[:n,oi]=old['eligible']
     eligible[n:,oi]=old['eligible'][-1]
@@ -145,10 +162,12 @@ def prepare(cache,output,previous_ledger=None,user_exports=None):
         signal_date=signal,planned_order_date=order,settlement_due_date=due,first_complete_verified_D0=None if not status['ready'] else signal,
         requested_capture_day=observed[:10],observed_revenue_clock_utc=observed,coverage=coverage,readiness=status,
         sources=sources,base_market_sha256=sha(original),base_financial_sha256=sha(financial),
-        required_warmup_month_pairs=sum(len(v) for v in required.values()),validated_warmup_month_pairs=len(warmup_audit),declared_request_pairs=len(request_pairs),
-        warmup_inventory_policy='INDEPENDENT_FULL241_SESSION_LOOKBACK;shorter history requires explicit lifecycle/first-trade proof;TWSE listing date alone doesnot exclude earlier OTC trading',
+        required_warmup_month_pairs=sum(len(v) for v in required.values()),validated_warmup_month_pairs=sum(len(v) for v in required.values())-sum(len(v) for v in missing.values()),validated_monthly_exports=len(warmup_audit),declared_request_pairs=len(request_pairs),
+        warmup_inventory_policy='INDEPENDENT_FULL241_SESSION_LOOKBACK;complete TWSE daily sources;absent TWSE records stay NaN;no global or OTC first-trade claim' if daily_audit else 'INDEPENDENT_FULL241_SESSION_LOOKBACK;shorter history requires explicit lifecycle/first-trade proof;TWSE listing date alone doesnot exclude earlier OTC trading',
         parent_first_seen_ledger_sha256=sha(previous_ledger) if previous_ledger else None,
         supplied_exports_manifest_sha256=sha(user_exports) if user_exports else None,
+        fullmarket_history_manifest_sha256=sha(fullmarket_history) if fullmarket_history else None,
+        fullmarket_history_audit=daily_audit,
         environment=dict(python=platform.python_version(),numpy=np.__version__,pandas=pd.__version__),
         adapter_sources={p.name:sha(p) for p in (Path(__file__),Path(__file__).with_name('official_inputs.py'),Path(__file__).with_name('user_exports.py'))},
         historical_calendar_fix=dict(date='2026-10-23',reason='OFFICIAL_TYPHOON_FULL_DAY_CLOSURE_AND_SETTLEMENT_POSTPONED',proof_sha256=sources['twse_oct23_closure_actual_pdf']['sha256']),
@@ -180,8 +199,11 @@ def prepare(cache,output,previous_ledger=None,user_exports=None):
     from strategy160.runtime import run
     decision,state=run(market,output/'account.json')
     write(output/'decision.json',decision);write(output/'next_state.json',state)
+    names={c:r['name'] for c,r in records[-1][1].items()}
     with (output/'orders.csv').open('w',encoding='utf8',newline='') as f:
-        columns=['code','side','quantity','limit_price','venue','reserved_cash','status'];w=csv.DictWriter(f,fieldnames=columns,extrasaction='ignore');w.writeheader();w.writerows(decision['orders'])
+        columns=['code','name','side','quantity','limit_price','venue','reserved_cash','status'];w=csv.DictWriter(f,fieldnames=columns,extrasaction='ignore');w.writeheader();w.writerows(dict(r,name=names.get(r['code'],'')) for r in decision['orders'])
+    with (output/'targets.csv').open('w',encoding='utf8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=['code','name','weight','stock_state']);w.writeheader();w.writerows(dict(r,name=names.get(r['code'],'')) for r in decision['targets'] if r['weight']>0)
     manifest.update(orders_generated=True,state_generated=True,sources=sources,initialization='NEW_FIRST_SEEN_FRESH_1M_EMPTY_ACCOUNT_NO_FILLS')
     write(output/'readiness.json',manifest);seal(output)
     print(json.dumps(dict(status='READY_PLANNED_NO_SEND',signal_date=signal,order_date=order,tickets=len(decision['orders']))));return 0
@@ -212,11 +234,12 @@ def verify(cache,output):
     return 0 if manifest['readiness']['ready'] else 2
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--verify-existing',action='store_true');p.add_argument('--previous-ledger',type=Path);p.add_argument('--user-exports',type=Path)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--verify-existing',action='store_true');p.add_argument('--previous-ledger',type=Path);p.add_argument('--user-exports',type=Path);p.add_argument('--fullmarket-history',type=Path)
     a=p.parse_args();cache=a.cache.resolve();out=a.output.resolve();local=(ROOT/'DATA/local/portable160').resolve()
     if not cache.is_relative_to(local) or not out.is_relative_to(local):raise ValueError('runtime files must stay under local portable160')
     if a.previous_ledger and not a.previous_ledger.resolve().is_relative_to(local):raise ValueError('ledger outside local workspace')
     if a.user_exports and not a.user_exports.resolve().is_relative_to(cache):raise ValueError('export manifest outside selected cache')
-    return verify(cache,out) if a.verify_existing else prepare(cache,out,a.previous_ledger,a.user_exports)
+    if a.fullmarket_history and not a.fullmarket_history.resolve().is_relative_to(cache):raise ValueError('fullmarket manifest outside selected cache')
+    return verify(cache,out) if a.verify_existing else prepare(cache,out,a.previous_ledger,a.user_exports,a.fullmarket_history)
 
 if __name__=='__main__':raise SystemExit(main())
