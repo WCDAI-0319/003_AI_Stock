@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,10 +13,10 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: ACTIVE_RECENT_FIVE_SESSION_ENTRY_DIAGNOSTIC
-writer_stopped: false
+writer_status: STOPPED_RECENT_FIVE_SESSION_ENTRY_DIAGNOSTIC_COMPLETE
+writer_stopped: true
 task_path: RESULTS/c1-target-research-20261026/TASK.md
-report_path: RESULTS/c1-target-research-20261026/CURRENT_PLAN_REPORT_20261105.md
+report_path: RESULTS/c1-target-research-20261026/RECENT_ENTRY_REPORT_20261105.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -47,13 +47,13 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: CURRENT_OFFICIAL_NAMED_PLAN_AND_V2_STATE_COMPLETE
+phase_status: RECENT_SIX_STOCK_ENTRY_DATES_COMPLETE_COUNTERFACTUAL_NOT_PIT
 readiness: CURRENT_PLAN_READY_FULL_HISTORICAL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285
 current_continuous_2026_return: 0.8087302361427118
 matched_continuous_0050_return: 0.7853714028976047
-current_stage_report: RESULTS/c1-target-research-20261026/CURRENT_PLAN_REPORT_20261105.md
+current_stage_report: RESULTS/c1-target-research-20261026/RECENT_ENTRY_REPORT_20261105.md
 
 cloud_ci: NOT_REQUESTED_NO_CI_ALLOWED
 cloud_ci_pass: false

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "ASSUMPTIONS.json": "51f8e0438398cb5cdf231e3c24f91de7ea54c7ecab3464d3371bfe64447e881a",
+    "LOCAL_OUTPUT_MANIFEST.json": "eec42840e9bf9a8750db42035647d7401e8ad9720f97e5375e85004454194bff",
+    "METHOD_AND_VALIDATION.md": "da0be8fe010f611e2d398e86377127de0b514aff8b4230de8466deff6e9b7b22",
+    "ORDERS_AND_MODEL_FILLS.json": "573f0219e273699b37313bc304f85780c5562b7847ed97e451984a589dd49f67",
+    "REVIEW_INTEGRATION.json": "98bade88b4be77005585c8def57db1a1f8e765d1ca00b2e73f4f890a866e847f",
+    "SIX_STOCK_ENTRY_DATES.json": "355927fa25dd763bb98b83b0edfae3ad6b6c0c8e06ea6d97ed16c67026ff1e83",
+    "VALIDATION.json": "7cf5ec26b555ebda870c9acb3bf2a6ed5bbcd2a5785610b6ca28c6768632df0c",
+    "six_stock_entry_dates.csv": "4dd11631f202bbd020297c475cda933b2f61ad6d60815e9db9ee31037ddc0af5",
+    "tests.txt": "7edbc39c966a429b321b725620fd182e5b9b03cc76e5ac050d32438e25945036"
+  },
+  "raw_market_and_revenue_published": false
+}

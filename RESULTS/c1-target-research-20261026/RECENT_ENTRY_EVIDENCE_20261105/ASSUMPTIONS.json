@@ -1,0 +1,32 @@
+{
+  "actual_first_seen": "2026-11-05T12:41:05.881111+00:00",
+  "core_warmup": "Original full-history causal signal warmup; fresh portfolio/controller at window start; fixed global session phase",
+  "counterfactual_market_sha256": "591834e3e370873c45af57660fa74d596ffd6e40a30ab45e0382a8cce0a0991b",
+  "formal_1106_state_sha256": "cf32a6cb7d056382f93a95a4d7a23d5a0971a94c875984a5ebe6f813f5e03bcd",
+  "formal_observation_started": false,
+  "fresh_start_capital": 1000000,
+  "frozen_code_identity": "db4c70f9a276d9504eb72e10458327be60f00f55747a4098a5af59dc39c9b50a",
+  "historical_decisions_certified": false,
+  "hypothetical_availability": "2026-10-29",
+  "order_dates": [
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05"
+  ],
+  "orders_sent": 0,
+  "scenario": "2026-11-05 revenue observations and current997 membership assumed known from2026-10-29 signal only",
+  "scenario_code_sha256": "2b210414e27a6c60e5fcbd7162c1eb0b8c749c08cf7846b859495996d6f4c820",
+  "schema": "recent-entry-counterfactual.v1",
+  "signal_dates": [
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04"
+  ],
+  "source_first_seen_ledger_sha256": "a651923d6a9880f0320f07ba6d85e575fca42bdb0686ceed8375aa883c3062eb",
+  "source_manifest_sha256": "91538a58ffd5d28fb872d3639b6e6d2e7ea4fa56d994212e7dc95d67fc762da5",
+  "source_market_sha256": "452c170c5c23d7f2910be365cd6afcb4a88fdf1c2652204e7b992901c97785be"
+}

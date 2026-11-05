@@ -1,0 +1,21 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "recent-entry-five-session-review-20261105",
+  "native_admitted": true,
+  "agent_id": "/root/no_subscription_code_20261104",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "95d463b0c6152333a6d155cd5f6256679ddc6d475cff1b7d2ba3acb544f83359",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Two findings:\n\n- **P2 — stale financial clocks are refreshed outside the hypothesis**, `recent_entries.py:21–27`. Every nonempty latest availability date is reset to October29, including retained old proxy observations. This can make stale financial values newly eligible and alter full-universe selection. Restrict the backdating mask to the explicitly assumed November5 observations; preserve older records and their ages. Add a test with finite values and an old, nonempty availability date. Actual affected holdings/counts are UNKNOWN.\n\n- **P2 — blocked tickets can become “first order”**, `recent_entries.py:35–40`. The summary includes BUY tickets marked `STALE_ACTION` or `STALE_MARK`, but omits their status. Distinguish first generated ticket from first executable order, or expose status explicitly. Add a quarantined-first-ticket regression.\n\nThe code clearly labels the exercise counterfactual, copies the formal panel, uses prior-row weights with current-day execution bars, and checks formal artifact hashes afterward. Causality inside the full-history feature preparation and bridge/core internals remains outside this review.\n\nNative evidence: one read-only command inspected exactly the two authorized files, exit0. No data/output reads, execution, tests, writes, network, Git or delegation. Requested SOL_HIGH / gpt-6.1-sol / high; effective configuration and runtime results: **UNKNOWN**.",
+  "integration_decision": "ADOPTED_TWO_P2_BOTH_REPRODUCED_RED_FIXED_SEVEN_GREEN;CORRECTED_WINDOW_REQUIRED_BEFORE_DELIVERY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "parent_verified_old_clock_bug_count": 862,
+  "parent_verified_old_clock_bug_eligible_count": 0,
+  "initial_run_status": "SUPERSEDED_HYPOTHESIS_MASK_TOO_BROAD_NOT_FINAL",
+  "actual_effective_configuration": "UNKNOWN"
+}

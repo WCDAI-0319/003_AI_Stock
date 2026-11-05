@@ -1,0 +1,12 @@
+test_hypothesis_never_mutates_formal_panel_or_earlier_rows (test_recent_entries.RecentEntryTests.test_hypothesis_never_mutates_formal_panel_or_earlier_rows) ... ok
+test_missing_window_day_or_not_five_sessions_rejected (test_recent_entries.RecentEntryTests.test_missing_window_day_or_not_five_sessions_rejected) ... ok
+test_old_nonempty_proxy_clock_is_not_refreshed_by_hypothesis (test_recent_entries.RecentEntryTests.test_old_nonempty_proxy_clock_is_not_refreshed_by_hypothesis) ... ok
+test_quarantined_ticket_is_not_first_executable_order (test_recent_entries.RecentEntryTests.test_quarantined_ticket_is_not_first_executable_order) ... ok
+test_selection_order_and_fill_are_distinct (test_recent_entries.RecentEntryTests.test_selection_order_and_fill_are_distinct) ... ok
+test_unknown_financial_values_remain_unknown (test_recent_entries.RecentEntryTests.test_unknown_financial_values_remain_unknown) ... ok
+test_unselected_never_assigned_a_date (test_recent_entries.RecentEntryTests.test_unselected_never_assigned_a_date) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.128s
+
+OK

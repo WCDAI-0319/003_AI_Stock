@@ -1,9 +1,9 @@
 # C1 target-directed autonomous research
 
 task_id: c1-target-research-20261026
-status: RUNNING
-writer_status: ACTIVE_RECENT_FIVE_SESSION_ENTRY_DIAGNOSTIC
-writer_stopped: false
+status: BLOCKED
+writer_status: STOPPED_RECENT_FIVE_SESSION_ENTRY_DIAGNOSTIC_COMPLETE
+writer_stopped: true
 completion_sha: null
 executor: C_AIStock_2 / Codey; original sole shared-data calculator
 codex_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -1544,5 +1544,32 @@ First-seen financial11/5 andnewmembershipD0 prevent certifyingearlierhistoricald
 
 status: RUNNING
 writer_stopped: false
+goal_met: false
+completion_sha: null
+
+
+## 2026-11-05 six-name entry-date diagnostic completed and independently reconciled
+
+Accepted802a17b pushed/readback fromTASK-only852eef4/userDo before shareddata/calculation. SameoriginalWriter/task/thread/input774d4e8da14d5b77e9cdf26c4c21a41039dc893c/requestedSOL_HIGH snapshot retained/effectiveUNKNOWN. Usedonlysavedcurrentofficial final_ready andexistingfixed19calc/OwnAccountBridge/ResearchRuntime/originalOHLCkernel. Historicaldecisionavailability cannotbecertified:formalcurrentrevenuefirstseen11/5/current997membershipD0 notknownbefore; actualtruthcolumnUNVERIFIED. Separateexplicitcounterfactual assumescurrent11/5observations+membership from10/29signal; preservesoldprefixbefore10/29/rawOHLCV/actions/full2070axis andformalledger/market/state. No network/newraw/tenyear/old403/0050replay/strategychoice/60day/LIVE/schedule/CI/pay/USdata.
+
+Fresh1memptyportfolio/controller starting10/30;fiveorderdates10/30,11/2,11/3,11/4,11/5 verifiedagainstcachedofficialtradingaxis,signals10/29,10/30,11/2,11/3,11/4. Full997eligiblestrategyselection;onlyreporttracesixnames, notsix-stockwhitelist. Originalcausalwarmupthroughfullhistory/globalphase preserved;controller/accountneverresetbetweenwindowdays. RecordingQuality onlyrecordsfinalprior-targetweights then delegatesunchangedoriginalplanner. ExistingOwnAccountBridgeexecutedoriginalOHLC/15actualtickets/35bps/T2/oddproxy/preopenfunding model, genuinecommoncashandholdings, notindependentidealstockfills. Heldactiontermsunknownwouldfailclosed;noheldactiontriggered inthiswindow. No unknownentitlementszeroed.
+
+Finalsixrows:1416/7711windowunselected;2466signal10/29/order10/30limit318.5/modelfirstfill10/30price304;4526signal10/29/order10/30limit52.2/modelfill10/30price50.2;4720signal10/29/order10/30limit28.95/modelfill10/30price27.9;2468signal10/30/order11/2limit52.6UNFILLED(basicsource11/2low52.7),new11/3orderlimit57.9/modelfill11/3price57.9. Three10/29firstsignalsleftcensored:alreadyselectedatwindowstart,earlierfirstdateUNKNOWN, notclaimedfirstever. Latest11/6freshplan/stateonlyreferenceuntouched;notreplayedorsilentlyusedascontinuedaccountD6. Noclaimthat1416/7711woulddefinitelybuy11/6inthiscontinuedwallet.
+
+TDD5initialmissingmoduleRED->5GREEN. ActualreadonlySOL_HIGHhelperFINAL95d463b0c6152333a6d155cd5f6256679ddc6d475cff1b7d2ba3acb544f83359 bound/consumedonce. AdoptedtwoP2:overbroadhypothesismask refreshedallnonemptylatestproxyclocks;summarycountedquarantinedBUYticketasfirstexecutableorder. BothregressionsactualRED->fixed7GREEN. Scope masknowonlysourceavailability11/5,1083currentobservationsonaxis;862oldproxyrecords/clocks/ages preserved(all862ineligibleincurrent997universe). Summarydistinguishesgeneratedticket/statusfromfirstvalidorder/statusandfill. Initialcompleted5sessionrunretainedasSUPERSEDED_INVALID_HYPOTHESIS_MASK,initialscriptbytespreservedlocal. Necessarycorrectedsecond5sessionrunaccepted;nohidden10sessioncostorparametersearch. Corrected24orders/20modelfills/sixrowdates/numericcashdecisions equalinitial becauseaffectedoldobservationsnoteligible;fixedregressionstillnecessary. NoAstra/newagent/mainmodelchange;actualmodel/effort/tokensUNKNOWN.
+
+IndependentDecimalvalidationfromsaved20fillsreconstructscommongrossT2obligations/bank/shareinventory/closeNAVeachday,confirmsallfiveconfirmedpreopenbuyingpower/reservations/15ticketcap/lotunits/limitdirection/oddtimeboundaries;hashmanifest/exactfileinventory/codedeps/sourceidentity/oldprefix/oldclock/unchangedformal11/6artifactsPASS. Rootsoledatareader/Writer/calculator. FinalcorrectedlocalDATA/local/portable160/recent_entries_corrected_20261105sealed14artifacts,rawmarketkeptignored. PublicRECENT_ENTRY_REPORT_20261105 isone6rowtableplusexplicitcounterfactual/boundary/2468limitexplanation;10small evidencefilesincludeCSV/dailyordersandmodelfills/assumptions/tests/parentvalidation/helperintegration/hash/technicalnotes. Reuseoriginal45and36parityunaffectedchecks, no fullrepeat. Formerfullrealsharegoalstillfalse/completionnull;boundednewquestionfulfilledandstoppedafterpublication.
+
+Executedcorrected command (existingoutputrefusesoverwrite):
+& './DATA/local/portable160/.venv/Scripts/python.exe' -B CODE/portable160/recent_entries.py --output DATA/local/portable160/recent_entries_corrected_20261105
+Savedverification(no strategy rerun):
+& './DATA/local/portable160/.venv/Scripts/python.exe' -B DATA/local/portable160/verify_recent_entry_saved.py
+
+status: BLOCKED
+writer_stopped: true
+current_increment_status: COMPLETE_RECENT_FIVE_SESSION_SIX_STOCK_ENTRY_DATES
+historical_pit_decisions_certified: false
+counterfactual_diagnostic_status: COMPLETE_VALIDATED_5_SESSIONS_24_ORDERS_20_MODEL_FILLS
+checkpoint_status: DELIVERED_SIX_ROW_DATES_WITH_EXPLICIT_ASSUMPTIONS
 goal_met: false
 completion_sha: null

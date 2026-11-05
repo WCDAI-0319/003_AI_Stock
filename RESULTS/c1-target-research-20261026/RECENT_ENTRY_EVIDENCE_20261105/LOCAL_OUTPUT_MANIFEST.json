@@ -1,0 +1,28 @@
+{
+  "code_sources": {
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "CODE/portable160/recent_entries.py": "2b210414e27a6c60e5fcbd7162c1eb0b8c749c08cf7846b859495996d6f4c820",
+    "CODE/real_share_book_20261027.py": "c7e0286e1e66cb90c0c973ecf65f99b0b6ef3386b6e17ba5d54f2e1e5d6f3a7a",
+    "CODE/real_share_bridge_20261027.py": "caa4bd725ca5f541cb7fe8f969be73786d4c8b7afc6b1d9506ee1d857e559966",
+    "CODE/real_share_runtime_20261027.py": "0358552fc372e55772dc7a424eb26682365821fb9b4b1bc9774ee29d0f8c5c68"
+  },
+  "completed_at_utc": "2026-11-05T14:34:35.045905+00:00",
+  "files": {
+    "2026-10-30.json": "0501613a0e59fc390527d75688ca65ad6ed9fa29fd304102a96f79bdc4f2463d",
+    "2026-10-30_session.json": "6e321ce68053da30336082319d25be3817f4d98308713fe952fba7a2101fb1ee",
+    "2026-11-02.json": "015f8ef9113933ff005f0da1f60a20b3e3dd2776180871562c8e3e7f270e72b1",
+    "2026-11-02_session.json": "2a3af01a2b295131b09c91d7189edb51d08b100910ef811d6c2bd8f16560608e",
+    "2026-11-03.json": "9d6467d9ddab58e50470d238e4b3a1e642c1ff468b6ecc54446d35589b2b5823",
+    "2026-11-03_session.json": "639df37b350cc67f0c5b120e1fb2ffebf4aee01c3f6e495a8939501082857886",
+    "2026-11-04.json": "b94c32c54220a8134e03ff6a436782534996790e7d2eef7e7b0973bfdddad54e",
+    "2026-11-04_session.json": "e3ccb54cd6dab41e8b56d621f79356798b93fe6d31e519d04fc071f5a3dffab4",
+    "2026-11-05.json": "a3003086ca9e4a13ab51f0f881b6cdf7dd396f64b71fe1e0e647a059ee9d4e65",
+    "2026-11-05_session.json": "bca2c48d17473b62b930282fa8f3e9149b5430e493c62f0f182727b208c50627",
+    "ASSUMPTIONS.json": "51f8e0438398cb5cdf231e3c24f91de7ea54c7ecab3464d3371bfe64447e881a",
+    "SIX_STOCK_ENTRY_DATES.json": "355927fa25dd763bb98b83b0edfae3ad6b6c0c8e06ea6d97ed16c67026ff1e83",
+    "counterfactual_market.npz": "591834e3e370873c45af57660fa74d596ffd6e40a30ab45e0382a8cce0a0991b",
+    "six_stock_entry_dates.csv": "4dd11631f202bbd020297c475cda933b2f61ad6d60815e9db9ee31037ddc0af5"
+  },
+  "frozen_code_identity": "db4c70f9a276d9504eb72e10458327be60f00f55747a4098a5af59dc39c9b50a",
+  "source_formal_output_manifest_sha256": "91538a58ffd5d28fb872d3639b6e6d2e7ea4fa56d994212e7dc95d67fc762da5"
+}
