@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "supplied4582-csv-parser-review-20261105",
+  "native_admitted": true,
+  "agent_id": "/root/no_subscription_code_20261104",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "3eb541fba09d244846c45207711fb31c855c5764246879868359cfa297a80678",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "No important correctness finding for the narrowly admitted 4582/August CSV path.\n\n- `user_exports.py:53–63` binds alias, code, month, original CSV hash and normalized-body hash, then reparses and compares the mapping.\n- Provenance requires `USER_ATTACHMENT` with `http_status=None`; normalized `stat='OK'` does not replace the failed HTTP receipt.\n- `prepare_official.py:85–114` limits overrides to required months, rejects replacement of HTTP200 machine sources, retains denials separately, and clears only the admitted month.\n- Parsing checks exact fields, share units, finite OHLC, integer volumes, ordered unique dates, expected coverage and footer placement.\n\nLimits: session coverage relies on the admitted receipt’s `expected_dates`; these three files do not independently establish that calendar’s completeness. The override policy also conservatively rejects every HTTP200 receipt, including one whose payload might contain no usable data.\n\nUseful missing regressions: forged HTTP200 user provenance, normalized-body mismatch, alias mismatch, and refusal to replace a successful machine source.\n\nNative evidence: one read-only command inspected exactly the three scoped files, exit0. No execution, tests, data/output reads, writes, Git, network or delegation. Coverage improvements, unchanged BLOCKED status and reported **9+4 passing tests** were not independently verified. Requested SOL_HIGH / gpt-6.1-sol / high; effective configuration and runtime results: **UNKNOWN**.",
+  "integration_decision": "ADOPT_NO_IMPORTANT_FINDING_WITH_LIMITS;ROOT_CALENDAR_VERIFIED_SEPARATELY;3_SUGGESTED_INTEGRITY_REGRESSIONS_ADDED",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_validation": "12 parser/export tests and4affectedpreflight tests PASS; actual provided21dates exactlymatch cachedofficial3051August andqualifiedannualcalendar; original307receiptpreserved; normalized/statOKneverHTTP200; successfulmachine override refusal remainsconservativeguard, no unrelatedpolicyrelaxation"
+}

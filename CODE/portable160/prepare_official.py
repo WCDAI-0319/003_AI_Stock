@@ -20,6 +20,7 @@ import numpy as np
 import pandas as pd
 from official_inputs import (action_factors,attach_current_financials,calendar_axes,financial_records,numeric,
     quotes,required_warmup_inventory,roc_date,warmup_readiness)
+from user_exports import KIND as USER_EXPORT_KIND,load_admitted_export
 
 ROOT=Path(__file__).resolve().parents[2]
 
@@ -29,7 +30,7 @@ def sha(path):
 def write(path,value):
     Path(path).write_text(json.dumps(value,ensure_ascii=False,indent=2,sort_keys=True,allow_nan=False)+'\n',encoding='utf8',newline='\n')
 
-def prepare(cache,output,previous_ledger=None):
+def prepare(cache,output,previous_ledger=None,user_exports=None):
     if output.exists():raise FileExistsError('preserve prior snapshot; use --verify-existing')
     sources={}
     def load(name,raw=False):
@@ -75,15 +76,30 @@ def prepare(cache,output,previous_ledger=None):
                 for k in panel:panel[k][di[day],ci[c]]=r[k]
     requests=json.loads((cache/'new_axis_warmup_requests.json').read_text(encoding='utf8'))
     missing=required_warmup_inventory(new,signal);required={c:set(v) for c,v in missing.items()};warmup_audit=[];request_pairs=set()
+    aliases={}
+    if user_exports:
+        supplied=json.loads(user_exports.read_text(encoding='utf8'))
+        if supplied.get('schema')!='portable160.user_exports.v1':raise ValueError('user export manifest schema')
+        for entry in supplied['entries']:
+            code=entry['code'];month=entry['month'];key=(code,month)
+            if key in aliases or code not in required or month not in required[code]:raise ValueError('user export outside required scope or duplicate')
+            aliases[key]=entry['alias']
+        declared={tuple(name.split('_')[1:]) for name,url in requests}
+        requests.extend((f'warmup_{c}_{m}',None) for c,m in aliases if (c,m) not in declared)
     for name,url in requests:
         _,code,month=name.split('_');rp=cache/'probes'/f'{name}.receipt.json'
         if code not in required or month not in required[code] or (code,month) in request_pairs:raise ValueError('warmup request inventory mismatch')
         request_pairs.add((code,month))
-        if not rp.exists():missing[code].add(month);continue
-        r=json.loads(rp.read_text(encoding='utf8'))
-        if r['http_status']!=200:
-            sources[name]=r;missing[code].add(month);continue
-        doc=load(name)
+        r=json.loads(rp.read_text(encoding='utf8')) if rp.exists() else None
+        if (code,month) in aliases:
+            if r and r['http_status']==200:raise ValueError('supplied export cannot silently replace successful machine source')
+            if r:sources[name]=r  # Retain original denial; no forged successful receipt.
+            alias=aliases[(code,month)];doc,user_receipt=load_admitted_export(cache,alias,code,month);sources[alias]=user_receipt
+        else:
+            if r is None:continue
+            if r['http_status']!=200:
+                sources[name]=r;continue
+            doc=load(name)
         if doc.get('stat')!='OK' or not doc.get('data'):
             missing[code].add(month);continue
         if not doc.get('title','').startswith(str(int(month[:4])-1911)+'年') or code not in doc.get('title',''):
@@ -94,7 +110,7 @@ def prepare(cache,output,previous_ledger=None):
             if day[:7]!=month[:4]+'-'+month[4:]:raise ValueError('warmup source month mismatch')
             if day in di:
                 for k,col in mapping.items():panel[k][di[day],ci[code]]=numeric(row[col])
-        warmup_audit.append(dict(code=code,month=month,rows=len(doc['data']),source=name))
+        warmup_audit.append(dict(code=code,month=month,rows=len(doc['data']),source=aliases.get((code,month),name)))
         missing[code].discard(month)
     # Current classification is observed now, not projected into past rows.
     eligible=np.zeros(shape,bool);eligible[:n,oi]=old['eligible']
@@ -132,8 +148,9 @@ def prepare(cache,output,previous_ledger=None):
         required_warmup_month_pairs=sum(len(v) for v in required.values()),validated_warmup_month_pairs=len(warmup_audit),declared_request_pairs=len(request_pairs),
         warmup_inventory_policy='INDEPENDENT_FULL241_SESSION_LOOKBACK;shorter history requires explicit lifecycle/first-trade proof;TWSE listing date alone doesnot exclude earlier OTC trading',
         parent_first_seen_ledger_sha256=sha(previous_ledger) if previous_ledger else None,
+        supplied_exports_manifest_sha256=sha(user_exports) if user_exports else None,
         environment=dict(python=platform.python_version(),numpy=np.__version__,pandas=pd.__version__),
-        adapter_sources={p.name:sha(p) for p in (Path(__file__),Path(__file__).with_name('official_inputs.py'))},
+        adapter_sources={p.name:sha(p) for p in (Path(__file__),Path(__file__).with_name('official_inputs.py'),Path(__file__).with_name('user_exports.py'))},
         historical_calendar_fix=dict(date='2026-10-23',reason='OFFICIAL_TYPHOON_FULL_DAY_CLOSURE_AND_SETTLEMENT_POSTPONED',proof_sha256=sources['twse_oct23_closure_actual_pdf']['sha256']),
         old_eligibility_prefix='EXACT_PRESERVED;last-known classifications carried after10/12;new first-seen membership applied onD0 only',
         financial_history='Old proxy retained separately;newcurrent/prior observations are first-seen now, never backdated',
@@ -186,16 +203,20 @@ def verify(cache,output):
         if sha(path)!=digest:raise ValueError('original input identity changed')
     for name,receipt in manifest['sources'].items():
         if sha(cache/'probes'/f'{name}.body')!=receipt['sha256']:raise ValueError('saved source body changed: '+name)
+        if receipt.get('source_kind')==USER_EXPORT_KIND:
+            _,actual=load_admitted_export(cache,name,receipt['code'],receipt['month'])
+            if actual['original_csv_sha256']!=receipt['original_csv_sha256']:raise ValueError('saved user CSV identity changed')
     for name,digest in manifest['adapter_sources'].items():
         if sha(Path(__file__).with_name(name))!=digest:raise ValueError('saved adapter identity changed: '+name)
     print(json.dumps(dict(status=manifest['status'],verified_saved_files=len(proof['files']),readiness=manifest['readiness'],orders_generated=manifest['orders_generated']),ensure_ascii=True))
     return 0 if manifest['readiness']['ready'] else 2
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--verify-existing',action='store_true');p.add_argument('--previous-ledger',type=Path)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--verify-existing',action='store_true');p.add_argument('--previous-ledger',type=Path);p.add_argument('--user-exports',type=Path)
     a=p.parse_args();cache=a.cache.resolve();out=a.output.resolve();local=(ROOT/'DATA/local/portable160').resolve()
     if not cache.is_relative_to(local) or not out.is_relative_to(local):raise ValueError('runtime files must stay under local portable160')
     if a.previous_ledger and not a.previous_ledger.resolve().is_relative_to(local):raise ValueError('ledger outside local workspace')
-    return verify(cache,out) if a.verify_existing else prepare(cache,out,a.previous_ledger)
+    if a.user_exports and not a.user_exports.resolve().is_relative_to(cache):raise ValueError('export manifest outside selected cache')
+    return verify(cache,out) if a.verify_existing else prepare(cache,out,a.previous_ledger,a.user_exports)
 
 if __name__=='__main__':raise SystemExit(main())

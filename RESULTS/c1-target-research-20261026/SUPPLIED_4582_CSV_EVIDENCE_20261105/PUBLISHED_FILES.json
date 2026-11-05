@@ -1,0 +1,11 @@
+{
+  "files": {
+    "ADMISSION_DELTA.json": "079d54b287ad195aa52f1aeeb84b5da631c37bd77fadb661fe679864a2385354",
+    "CSV_ADMISSION.json": "d6d2c2911019f8b33edd9973fabc7b408cc4d9203c88649ec486bca36ca7578b",
+    "OUTPUT_MANIFEST.json": "8e4f552a9f5262af327381957ff5dc9597bc5a56a61c0e9c463187a85b013584",
+    "csv_tests.txt": "c74a1746e3148e54531f18bddee58114b6fd6dffed21d40f6607de31eeaf675e",
+    "missing_warmup.csv": "f3c9ca23d23e229940c8cf4219b314a170296e289b9e662f9d139219f7fdf0fa",
+    "review_integration.json": "d934f68841e8f13c741cd6e4b18867f0bd2ec1d44a007e23f154b368ab065265"
+  },
+  "raw_csv_or_normalized_price_data_published": false
+}
