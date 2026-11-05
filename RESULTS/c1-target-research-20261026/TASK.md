@@ -1171,3 +1171,21 @@ completion_sha: null
 stop_basis: EXTERNAL_PRIMARY_NOTICE_UI_DISABLED_AND_UNAPPROVED_PAYMENT_SOURCE_CLASS_AT_OWN_3533_EVENT
 
 NoSlack/CI/paid/LIVE/services/scheduler/newmarketorsignaldataset/cutoffextension/2026tuning. Fixed160/option1/B/35bps preserved. Normalnonforcepushskip-ci only;exactresultSHAandremotecheckbelongactualGitreceipt.
+
+
+## 2026-11-05 user explicitly approves limited secondary payment tables
+
+Accepted at UTC 2026-11-05T02:58:52.326445+00:00; currentnative turnID UNKNOWN_NOT_EXPOSED_BY_HOST. User replied 同意 directly to the concrete proposal to use third-party public complete dividend tables, including tool-preserved complete tables, only to supplement cash payment dates; exact company/code/ex-date and amount must be matched, original sources and research-assumption labels retained, conflicts stay UNKNOWN. This supersedes the previously pending payment-table source decision only. Approved scenario SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1; raw source bodies and full table extracts remain distinct with honest hash basis. No search snippets, guessed joins, amount/bonus/subscription/fraction-rule substitution or false primary/PIT certification. Scope includes necessary own-held events beyond old29 because full own-account comparison remains the deliverable; each exact event requires separate source row verification. No denied source retry/bypass, browser setting change, new quotes/signals, fee/strategy/cutoff/B/option1 change.
+
+Original C_AIStock_2 / Codey, thread01a15f28-0a1d-7ef2-9f40-6cbc374a5746, accepted INPUT774d4e8da14d5b77e9cdf26c4c21a41039dc893c and main SOL_HIGH snapshot retained. Live local6a978ecfa32302ab30cf718d0dbf41c964aff48d/remote matched and clean, no in-flight account attempt. Existing136day183fill own prefix/state/0050 reused exactly; no old account or processed-prefix replay. Source repairs only affect unprocessed events and preserve book/controller/planner state.
+
+| Work / dependency | Owner and scope | Acceptance / routing |
+|---|---|---|
+| Complete public payment tables and exact source joins | Root sole shared source reader/Writer; existing source helper may handle distinct public direction only | Full header+exact code/E/amount/P, body or full tool extract hash accurately labeled; L3 SOL_HIGH main, L2 Terra medium source helper only if independent |
+| Own strategy account continuation | Root sole calculator after source qualification | Preserve136row bytes/state; future-only source binding; stop atomically on real necessary unknowns, resolve ordinary approved choices autonomously |
+| Full strategy vs0050 delivery | Root, reuse existing benchmark/tests | Complete annual2017-25/cumulative/MDD,2026through10/12/utilization/capacity, independent own cash/shares/saved-fill accounting; commit normal push [skip ci] |
+
+No intermediate source-count checkpoint stop. Browser enablement is no longer a prerequisite for this approved table route; user is away from computer. No new task/Writer/lock, Slack/CI/paid/LIVE/scheduler/2026tuning. All formal complete/goal claims still require full matched evidence.
+
+status: RUNNING
+writer_stopped: false
