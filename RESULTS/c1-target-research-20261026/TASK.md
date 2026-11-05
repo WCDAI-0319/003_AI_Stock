@@ -1094,3 +1094,19 @@ stop_basis: PRIMARY_2383_SOURCE_PRIORITY_DECISION_WITH_REMAINING_MATERIAL_TERMS
 普通查找與無效方向由Codex自行收斂，沿既有routing優先復用1位適任L2來源helper；主Writer作來源判斷與唯一共享資料計算。只有另有可獨立驗收且不重讀／雙寫的工作才加第2位。真實派工／完成／採納沿原TASK記錄，effective及token無證仍UNKNOWN；不為展示智能體重測、不升主模型／啟Astra。
 
 做到完整配對結果，或確實無法繼續的重大來源／研究假設取捨才交回；後者須彙整已做工作、精確缺口、能繼續與被阻擋的範圍、可行最小方案及一個推薦，不再用小額來源差或例行checkpoint要求GO。此授權不保證資料必能補齊；不得為交付而捏造可比報酬。保持方案1不付費認股、B全額複利、35bps及截止，禁止2026調參、CI／付費／LIVE／排程，正常non-force推送[skip ci]。本段是發布指示，尚非原Writer本次受理／啟動證明；由原Writer接手時同步真實狀態，前次停止歷史保留。
+
+
+## 2026-11-05 same Writer accepts bf2e4fb and current Do
+
+Accepted at UTC 2026-11-05T01:51:23.824882+00:00; native current turn ID UNKNOWN_NOT_EXPOSED_BY_HOST. Live origin bf2e4fb6e87ad17fbc172fbb5d7ac8c8c3155980 fast-forwarded without conflict; no in-flight or unpublished local result existed. Original accepted INPUT774d4e8da14d5b77e9cdf26c4c21a41039dc893c, sole C_AIStock_2 / Codey, runtime snapshot SOL_HIGH and original thread retained. Generic Do is coupled to explicit latest published source-choice authority, not inferred approval. Primary2383 choice A is approved by bf2e4fb; third-party payment-table proposal remains unapproved.
+
+| Work / dependency | Owner and scope | Acceptance / reuse | Routing / actual evidence |
+|---|---|---|---|
+| Source selection, necessary event integration and own-account admissibility | Original root only, shared panel/cohort/account data and003 writes | Bind approved2383 primary record; preserve alternatives and unknown revision clock; resolve ordinary approved-source conflicts; no fabricated terms | Existing L3 SOL_HIGH snapshot, effective/tokens UNKNOWN |
+| Distinct public source directions | Reuse one completed L2 Terra source helper only when concrete independent packet ready; no local raw/account/write scope | Actual public document pointers, no failed URL/search repeats; root admits terms | TERRA_MEDIUM gpt-6.1-terra medium, native call and final must be bound |
+| Fixed160 strategy vs0050 | Root only after own-event dependencies sufficient | Reuse completed0050 and109tests/package; new own-account identity, independent cash/shares/fills verification; annual/cumulative/MDD2026/capacity | No old account replay or2026 tuning |
+
+No new task/Writer/lock, no Slack/CI/paid/LIVE/scheduler/new price or financial signals/cutoff change. Option1/B/35bps retained. This acceptance is real local execution, remote admission only after successful normal push/readback. No single event or routine report becomes a new stopping point.
+
+status: RUNNING
+writer_stopped: false
