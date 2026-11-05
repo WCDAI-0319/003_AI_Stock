@@ -1,0 +1,28 @@
+test_action_dates_outside_qualified_range_rejected (test_official_inputs.OfficialInputsTests.test_action_dates_outside_qualified_range_rejected) ... ok
+test_action_duplicate_axes_rejected (test_official_inputs.OfficialInputsTests.test_action_duplicate_axes_rejected) ... ok
+test_action_one_requires_complete_explicit_range (test_official_inputs.OfficialInputsTests.test_action_one_requires_complete_explicit_range) ... ok
+test_action_ratio_uses_reference_not_stock_dividend_units (test_official_inputs.OfficialInputsTests.test_action_ratio_uses_reference_not_stock_dividend_units) ... ok
+test_complete_source_with_missing_price_coverage_remains_explicit (test_official_inputs.OfficialInputsTests.test_complete_source_with_missing_price_coverage_remains_explicit) ... ok
+test_current_financials_do_not_backfill_historical_rows (test_official_inputs.OfficialInputsTests.test_current_financials_do_not_backfill_historical_rows) ... ok
+test_first_seen_cannot_be_backdated_to_old_price_date (test_official_inputs.OfficialInputsTests.test_first_seen_cannot_be_backdated_to_old_price_date) ... ok
+test_future_financial_attachment_rejected (test_official_inputs.OfficialInputsTests.test_future_financial_attachment_rejected) ... ok
+test_invalid_ohlc_rejected (test_official_inputs.OfficialInputsTests.test_invalid_ohlc_rejected) ... ok
+test_missing_member_warmup_blocks_entire_ready_claim (test_official_inputs.OfficialInputsTests.test_missing_member_warmup_blocks_entire_ready_claim) ... ok
+test_no_data_is_not_a_holiday_or_an_empty_success (test_official_inputs.OfficialInputsTests.test_no_data_is_not_a_holiday_or_an_empty_success) ... ok
+test_previous_yoy_is_not_current_month_mom (test_official_inputs.OfficialInputsTests.test_previous_yoy_is_not_current_month_mom) ... ok
+test_prior_month_mismatch_remains_unknown (test_official_inputs.OfficialInputsTests.test_prior_month_mismatch_remains_unknown) ... ok
+test_request_inventory_does_not_define_required_universe (test_official_inputs.OfficialInputsTests.test_request_inventory_does_not_define_required_universe) ... ok
+test_settlement_only_day_not_an_order_day (test_official_inputs.OfficialInputsTests.test_settlement_only_day_not_an_order_day) ... ok
+test_synthetic_price_fill_cannot_cure_source_gap (test_official_inputs.OfficialInputsTests.test_synthetic_price_fill_cannot_cure_source_gap) ... ok
+test_unchanged_record_keeps_original_first_seen (test_official_inputs.OfficialInputsTests.test_unchanged_record_keeps_original_first_seen) ... ok
+test_volume_is_shares_and_raw_ohlc_preserved (test_official_inputs.OfficialInputsTests.test_volume_is_shares_and_raw_ohlc_preserved) ... ok
+test_wrong_quote_date_never_accepted_as_latest (test_official_inputs.OfficialInputsTests.test_wrong_quote_date_never_accepted_as_latest) ... ok
+test_changed_environment_rejected (test_official_preflight.SavedPreflightTests.test_changed_environment_rejected) ... ok
+test_changed_source_body_rejected (test_official_preflight.SavedPreflightTests.test_changed_source_body_rejected) ... ok
+test_complete_saved_blocked_audit_returns_two_not_ready (test_official_preflight.SavedPreflightTests.test_complete_saved_blocked_audit_returns_two_not_ready) ... ok
+test_extra_orders_artifact_rejected (test_official_preflight.SavedPreflightTests.test_extra_orders_artifact_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.348s
+
+OK

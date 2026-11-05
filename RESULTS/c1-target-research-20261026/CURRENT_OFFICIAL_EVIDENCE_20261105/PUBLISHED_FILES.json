@@ -1,0 +1,17 @@
+{
+  "files": {
+    "CAPTURE_SOURCE/fetch_new_axis_warmup.py": "4b911af2f8497c73865d140d3a732af4703f59a9f82f6e798d702f10cf2f9bd2",
+    "CAPTURE_SOURCE/probe_fetch.py": "3568028aa79e3e17a6780ab6595ea68dfe9cb406363f77983f074d85d9a09937",
+    "captured_warmup.json": "34c016739ce717be3e8ef1f612da1cd445147e8fca9d29fa072b171155d8438c",
+    "code_helper_integration.json": "c804df0d3939dbddcd543dd0177b2b2f3f1b9b0c4bac5a16a8df406df0fa3842",
+    "current_tests.txt": "a8b38912d3fc17c9e2daf289480d8aaa2867910de0a404977b185dbe75432709",
+    "endpoint_helper_integration.json": "e03358d466c971ec06746a1fd0b0b334975cd5708ba29fb5b39972bf8a409091",
+    "missing_warmup.csv": "d320d0ae3833ccc6ffe4ebc6ef1b67df0d00da7720b78a91670455682900ed8d",
+    "OUTPUT_MANIFEST.json": "0f5124a47f8cc8f1302e46e684ddfbec323d89982f0740093f8e1cbf7b6befd0",
+    "readiness.json": "1454d6a32541ae227b47486eb15dc850760e4482858a63132c8441360d9e1d7e",
+    "SOURCE_CAPTURE_MANIFEST.json": "840258db2f0c9827afea28d4232227a119da5a9654506622830b1ce0f783e3ff",
+    "SOURCE_DATE_AUDIT.json": "561eecf4c31972276bb228095164c6679ae9781b371a7a85d39b0e63ca2bab7a",
+    "VERIFICATION.json": "da1fdb5befdcc7008097cedb200e8bcda975f324d28c7851afd9a76bbc2b2244"
+  },
+  "raw_price_financial_bodies_published": false
+}

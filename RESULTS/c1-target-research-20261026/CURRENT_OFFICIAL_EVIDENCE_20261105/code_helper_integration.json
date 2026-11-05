@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "current-official-adapter-review-20261105",
+  "native_admitted": true,
+  "agent_id": "/root/no_subscription_code_20261104",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "10da53de3f88615b39858d5c4ef616ae47dfe7bd627bb5eedd46bebcce501f9a",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Two concrete findings:\n\n- **P1 — omitted requests can bypass source completeness**, `prepare_official.py:76–85,120`. Every new code starts with an empty missing set; only listed requests add gaps. An empty or truncated request inventory can therefore reach READY despite absent warmup sources, because quote-gated members intentionally do not block readiness. Initialize missing coverage from an independently validated required code/month inventory, reconcile the request list, and remove gaps only after successful source validation. Add a regression for an omitted member/month. The reported 307 path still remains BLOCKED.\n\n- **P2 — uncovered action dates default to 1**, `official_inputs.py:41–59`. Source title coverage is checked, but requested `dates` need not fall inside `[start,end]`. Out-of-range dates silently receive neutral factors. Reject requested dates outside the qualified range; also validate unique, increasing date/code axes. Add an out-of-range regression.\n\nAdditional limits: `prepare_official.py:113` always starts a fresh first-seen ledger, so preservation across later capture batches is not implemented. `verify()` checks listed saved artifacts and adapter hashes; it does not reject extra artifacts or revalidate source bodies. Its claims should remain limited accordingly.\n\nThe inspected BLOCKED branch seals audit outputs and returns before market/account/order/state generation. Current financial attachment changes only the final row, preserving historical observations.\n\nNative evidence: read only the three authorized files, with one scoped import recheck; both commands exited0. No execution, tests, data/output reads, writes, Git, network or delegation. Root’s 16 passing tests and actual BLOCKED result remain reported evidence. Requested SOL_HIGH / gpt-6.1-sol / high; effective configuration and test results: **UNKNOWN**.",
+  "integration_decision": "ADOPTED_P1_P2_WITH_RED_GREEN_TESTS;ADDED_PRIOR_LEDGER_AND_EXTRA_ARTIFACT_SOURCE_ENVIRONMENT_BASE_HASH_GUARDS",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "root_validation": "19 new tests PASS; independent full241-session source inventory supersedes insufficient listing-age shortcut; actual blocker remains; initial StringIO suggestion withdrawn because import already present, not recorded asfixed"
+}

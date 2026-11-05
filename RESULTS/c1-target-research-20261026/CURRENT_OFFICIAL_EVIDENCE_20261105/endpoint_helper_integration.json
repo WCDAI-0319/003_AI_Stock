@@ -1,0 +1,17 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "current-official-endpoint-directions-20261105",
+  "native_admitted": true,
+  "agent_id": "/root/necessary_notice_discovery_20261104",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "a085aa214a4e53159ec362539e2f3545158f30d611aec871e496bf342ed490a5",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "已交付官方文件方向與未解限制。櫃買資料集文件列出日行情欄位及成交股數，但本次未能證實歷史日期參數、匿名存取和價格是否未調整；除權息資料也不能因缺列就假定調整因子為 1。\n\n櫃買 OpenAPI 規格文件回傳 **403 Forbidden**，未重試。歷史證券類型、日曆尾端及月營收逐筆公開時間仍為 UNKNOWN；未下載資料或讀寫本地檔案。",
+  "integration_decision": "ADOPT_LIMITATIONS_NO_NEW_DATA_FIELDS_OR_ACTION_FACTORS_FROM_HELPER;ROOT_VERIFIED_ORIGINAL_SCOPE_DOMESTIC_TWSE_ONLY",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+}

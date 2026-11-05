@@ -1,0 +1,9 @@
+{
+  "files": {
+    "captured_warmup.json": "34c016739ce717be3e8ef1f612da1cd445147e8fca9d29fa072b171155d8438c",
+    "first_seen_ledger.json": "a651923d6a9880f0320f07ba6d85e575fca42bdb0686ceed8375aa883c3062eb",
+    "missing_warmup.csv": "d320d0ae3833ccc6ffe4ebc6ef1b67df0d00da7720b78a91670455682900ed8d",
+    "readiness.json": "1454d6a32541ae227b47486eb15dc850760e4482858a63132c8441360d9e1d7e",
+    "revenue_snapshot.json": "420dce68dfdeee7b5637da9dd9e760965ba487565840523518a4ad5e824a7443"
+  }
+}

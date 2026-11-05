@@ -1,0 +1,17 @@
+{
+  "company_reported_dates": [
+    "1151104"
+  ],
+  "company_first_seen_utc": "2026-11-05T12:35:09.334412+00:00",
+  "revenue_reported_dates": [
+    "1151017"
+  ],
+  "revenue_months": [
+    "11509"
+  ],
+  "revenue_first_seen_utc": "2026-11-05T12:35:08.870267+00:00",
+  "prior_revenue_month": "2026-08",
+  "prior_revenue_first_seen_utc": "2026-11-05T12:41:05.881111+00:00",
+  "original_first_filing_times": "UNKNOWN_NOT_INFERRED",
+  "source_dates_are_not_first_seen": true
+}

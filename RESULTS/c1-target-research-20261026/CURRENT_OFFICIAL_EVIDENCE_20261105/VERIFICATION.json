@@ -1,0 +1,58 @@
+{
+  "CI": "NOT_RUN",
+  "actual_build_exit": 2,
+  "actual_verify_exit": 2,
+  "base_quote_cutoff_preserved": "2026-10-12",
+  "complete_new_member_warmup": 2,
+  "conservative_month_pairs": 390,
+  "current_and_prior_yoy_known": 993,
+  "current_domestic_members": 997,
+  "current_yoy_unknown": [
+    {
+      "code": "6467",
+      "name": "泰合"
+    },
+    {
+      "code": "6919",
+      "name": "康霈*"
+    },
+    {
+      "code": "7710",
+      "name": "東擎科技"
+    },
+    {
+      "code": "7867",
+      "name": "特力屋"
+    }
+  ],
+  "expected_preflight_exit": 2,
+  "formal60day_observation_started": false,
+  "formal_D0_assigned": false,
+  "full_goal_met": false,
+  "helpers_effective_and_tokens": "UNKNOWN",
+  "initial_declared_request_pairs": 158,
+  "latest_raw_quote_date": "2026-11-05",
+  "main_effective": "UNKNOWN",
+  "main_requested": "SOL_HIGH gpt-6.1-sol high",
+  "new_axis_members": 30,
+  "new_observed_quote_sessions": 16,
+  "new_tests_pass": 23,
+  "next_state_generated": false,
+  "old403_prefix_sha256": "9250d284d7de207dd84860f42ad0f3b4ee80b7ca44e93263784618b8df469c3e",
+  "old403_state_sha256": "97c925745ec88fe25fe984322a8b8f6b4a5517138ad51f03bc344a6efec34d31",
+  "old_wallet_or_benchmark_replays": 0,
+  "orders_generated": false,
+  "orders_sent": 0,
+  "prior36tests_and_exact_parity_reused": true,
+  "saved_files_verified": 5,
+  "security_denial_retries": 0,
+  "security_denials": 1,
+  "settings_and_FREEZE_unchanged": true,
+  "status": "VERIFIED_BLOCKED_NOT_ORDER_LIST_COMPLETE",
+  "strategy_decisions_executed": 0,
+  "unchanged_original_calculation_modules": 19,
+  "unchanged_wrapper_identity": "db4c70f9a276d9504eb72e10458327be60f00f55747a4098a5af59dc39c9b50a",
+  "unverified_new_member_warmup": 28,
+  "validated_month_pairs": 46,
+  "verified_utc": "2026-11-05T13:03:47.054791+00:00"
+}
