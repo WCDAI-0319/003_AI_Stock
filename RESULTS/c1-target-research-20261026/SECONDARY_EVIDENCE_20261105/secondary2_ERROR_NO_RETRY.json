@@ -1,0 +1,7 @@
+{
+  "type": "AssertionError",
+  "error": "ZERO_OWNED_RAW_ACTION_ORDER_GUARD_REQUIRES_REPAIR",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\User\\Desktop\\OPEN_AI\\AI選股\\research_output\\003_AI_Stock\\DATA\\local\\c1-target-research-20261026\\resume_secondary_account_components_v2_20261105.py\", line 68, in <module>\n    assert not any(o['code'] in {codes[int(j)] for j in affected} and o.get('status')!='STALE_ACTION' for o in result['orders']),'ZERO_OWNED_RAW_ACTION_ORDER_GUARD_REQUIRES_REPAIR'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ZERO_OWNED_RAW_ACTION_ORDER_GUARD_REQUIRES_REPAIR\n",
+  "last_persisted_day": "2017-08-15",
+  "start": 148
+}

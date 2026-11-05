@@ -255,8 +255,13 @@ class OwnAccountBridge:
             planning_cash=cash_proxy,confirmed=book.buying_power(due))
 
     def step(self,*,day,signal_date,prior_weights,raw_ohlc,volume_shares,
-             price_basis,volume_unit,actions=(),prior_fraction_values=None,close_fraction_values=None):
+             price_basis,volume_unit,actions=(),prior_fraction_values=None,close_fraction_values=None,
+             raw_action_codes=()):
         self._guard()
+        if (not isinstance(raw_action_codes,(tuple,list,set,frozenset))
+                or any(not isinstance(code,str) or code not in self.codes for code in raw_action_codes)):
+            raise ValueError('bound raw action codes required')
+        raw_action_codes=frozenset(raw_action_codes)
         if price_basis!='RAW_UNADJUSTED' or volume_unit!='SHARES':
             raise ValueError('raw execution prices and shares volume required')
         if signal_date!=self.last_date or (self.last_date is not None and day<=self.last_date):
@@ -299,7 +304,9 @@ class OwnAccountBridge:
                 if isinstance(terms,(base.CashTerms,base.BonusTerms,SubscriptionTerms)) and self.eligibility.get((terms.code,terms.event_id))!=eligible:
                     raise ValueError('own captured eligibility required')
             candidate.frame((day,'PREOPEN'),actions=actions)
-            affected={terms.code for terms,_ in actions if hasattr(terms,'code')}
+            # Raw corporate-action days quarantine orders even when this book
+            # has zero eligibility and therefore no entitlement to apply.
+            affected=raw_action_codes|{terms.code for terms,_ in actions if hasattr(terms,'code')}
             for order in batch:
                 order.update(date=day,signal_date=signal_date,settlement_date=due[0])
                 if order['code'] in affected:order['status']='STALE_ACTION'

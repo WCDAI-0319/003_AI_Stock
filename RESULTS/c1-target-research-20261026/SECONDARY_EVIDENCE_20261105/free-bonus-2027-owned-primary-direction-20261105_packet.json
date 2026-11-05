@@ -1,0 +1,93 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "role": "read_only_reviewer",
+  "read_scopes": [
+    "RESULTS/c1-target-research-20261026/RIGHTS_ISSUER_PRIMARY_REVIEW.md"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "existing_agent": {
+    "agent_id": "/root/necessary_notice_discovery_20261104",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_configuration": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium"
+    },
+    "can_reconfigure": false
+  },
+  "expected_tokens": "UNKNOWN",
+  "expected_wall_seconds": "UNKNOWN",
+  "subtask_id": "free-bonus-2027-owned-primary-direction-20261105",
+  "objective": "Locate actual107/2018 Tachen2027 FREE bonus fraction-rule original document pointers. Own10647creates425+.88fraction E2018-08-24. Saved full issuer listing9/26 (MoneyDJ b4ae5498-28d4-452f-8d29-46fda93f1ecc, do not reopen) says original issuance/dividend notice posted2018-08-01,37838079free shares/trading9/27. Need actual2018issuer minutes/prospectus/annual orfullissuer-announcement transcript. Distinguish250million PAID shares and later2023policies. Rootalreadyread tachen.com.tw/stock.asp (only110-112annual links), PSC current115list and notices (no historical form), searched generic2018/107fractions,37838079fraction,107annualminutes/prospectus, no repeat. At most3 fresh archive-specific searches2freshpublicindexopens,0PDFopens(rootalone savesdocuments). No guessed paths/IDs, MOPS/Goodinfo/failed-source retries, private/login/browser/settings/bypass, localfiles/raw/account/Git/writes/subagents. Actual linked primary/fullissuertranscript pointers and request log only; boundedmissing notuniversalabsence. RequestedTerra medium, actualconfigUNKNOWN.",
+  "deliverable": "Actual linked2018freebonus source pointers and bounded requestlog, no terms adopted",
+  "completion_criteria": [
+    "Correct2027/freebonus2018notpaid/laterpolicy",
+    "Actual published links only",
+    "Within3freshsearches2indexopens, no local/account access or deniedretry"
+  ],
+  "decomposition_reason": "Independent archive discovery while root bindsalreadyknown9/27freebonusdelivery and verifies403dayprefix.",
+  "reuse": "Same completedTerra medium agent; prior actualFINAL and message mismatch deviation saved, no native retry/configswitch.",
+  "route": {
+    "kind": "research",
+    "profile": "TERRA_MEDIUM",
+    "requested_model": "gpt-6.1-terra",
+    "requested_reasoning": "medium",
+    "reason": null,
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L2",
+    "eligible_profiles": [
+      "TERRA_MEDIUM"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Root sole source adjudicator and shared account Writer",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "c1-target-research-20261026",
+    "mapping_digest": "96355a9de108e376f73a2e6347df85e677c124195e28b847f96b1b0c4b55db5b",
+    "runtime_plan_digest": null,
+    "configuration_source": "current_mapping",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": true
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "9477b9dbd32c28de6f3dce9d224dad1e4a680ca25f315619ea10e8088e7502e8"
+}

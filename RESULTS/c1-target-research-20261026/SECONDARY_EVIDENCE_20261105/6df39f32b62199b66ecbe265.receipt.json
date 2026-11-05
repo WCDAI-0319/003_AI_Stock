@@ -1,0 +1,13 @@
+{
+  "label": "8261-priority-payment",
+  "url": "https://www.wantgoo.com/stock/8261/dividend-policy/ex-dividend",
+  "source_role": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+  "authority": "DIRECT_USER_APPROVAL_20261105",
+  "requested_at_utc": "2026-11-05T03:03:35.890917+00:00",
+  "request_attempts": 1,
+  "status": "UNAVAILABLE_DO_NOT_RETRY",
+  "cache_stem": "DATA/local/c1-target-research-20261026/approved_secondary_payment_v1/6df39f32b62199b66ecbe265",
+  "http_status": 403,
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden"
+}

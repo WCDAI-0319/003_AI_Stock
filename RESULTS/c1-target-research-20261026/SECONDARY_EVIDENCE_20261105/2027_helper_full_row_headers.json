@@ -1,0 +1,41 @@
+{
+  "source_url": "https://stock.itw.one/stocks/2027",
+  "company_code": "2027",
+  "headers": [
+    "配發年度期間",
+    "公告日",
+    "權利分派基準日",
+    "除息日",
+    "除權日",
+    "現金股利",
+    "股票股利",
+    "現金股利發放日",
+    "股票股利發放日",
+    "填息基準價",
+    "填息天數填息日",
+    "狀態",
+    "資料來源"
+  ],
+  "cells": [
+    "2017*",
+    "2018-08-17",
+    "2018-09-01",
+    "2018-08-24",
+    "2018-08-24",
+    "0.8",
+    "0.4",
+    "2018-09-27",
+    "—",
+    "—",
+    "資料不足",
+    "已除權息",
+    "公開資訊觀測站除權息公告"
+  ],
+  "tool_evidence": "Actual MESSAGE from necessary_notice_discovery_20261104 in approved-secondary-payment-table-discovery-20261105, full literal headers and target row with public open line locator",
+  "locator": "open/find lines111,121; line162 explicitly aggregate/cache and inferred year; no year join or stock terms adopted",
+  "source_role": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+  "hash_basis": "SAVED_LITERAL_COMPLETE_TARGET_ROW_AND_HEADER_TRANSCRIPTION_NOT_ORIGINAL_HTTP_BYTES",
+  "direct_original_body_obtained": false,
+  "direct_original_request_status": "HTTP403_ONCE_NOT_RETRIED",
+  "assumption_approval": "DIRECT_USER_APPROVAL_20261105"
+}

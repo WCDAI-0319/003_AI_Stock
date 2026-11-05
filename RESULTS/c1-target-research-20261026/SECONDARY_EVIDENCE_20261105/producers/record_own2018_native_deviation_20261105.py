@@ -1,0 +1,14 @@
+from pathlib import Path
+import sys,json,copy
+R=Path.cwd();L=R/'DATA/local/c1-target-research-20261026';sys.path.insert(0,str(R/'tools'));import dispatch as d
+read=lambda p:json.loads(p.read_text(encoding='utf8'));name='own2018-next-payment-table-directions-20261105';packet=read(L/(name+'_packet.json'));expected=read(L/(name+'_call.json'));actual=copy.deepcopy(expected);needle='"requested_model": "gpt-6.1-terra"';assert actual['arguments']['message'].count(needle)==1;actual['arguments']['message']=actual['arguments']['message'].replace(needle,'"requested_model": "gpt-6.1-sol"',1);actual.pop('native_call_sha256');actual['native_call_sha256']=d._digest(actual)
+report='已交付四個代碼的公開表格線索；其中 2492 的欄名抽取不夠明確，仍需核對。1439 與 2375 未找到符合要求的完整表格列，維持 UNKNOWN。所有資料均未採認。\n\n本次每個代碼搜尋一次，四個不同頁面各開啟一次。原始呼叫中的模型欄位誤填已記錄；實際模型、推理設定、token 用量及 sandbox 認證均為 UNKNOWN。'
+evidence='Current actual FINAL_ANSWER necessary_notice_discovery_20261104 own2018-next-payment-table-directions-20261105 after one native followup and corrective send_message, no re-dispatch'
+receipt=dict(task_id=packet['task_id'],subtask_id=name,packet_sha256=packet['packet_sha256'],native_call_sha256=actual['native_call_sha256'],native_tool=actual['native_tool'],agent_id=actual['arguments']['target'],native_response=None,response_evidence_ref='Actual current empty followup return',status='completed',report=report,completion_event=dict(type='FINAL_ANSWER',sender=actual['arguments']['target'],payload=report),completion_evidence_ref=evidence)
+try:d.integrate_subtask(packet,receipt,native_call=actual)
+except ValueError as err:guard=str(err)
+else:raise AssertionError('Noncanonical actual message must not gain canonical binding')
+assert guard=='NATIVE_CALL_INTENT_MISMATCH';eventhash=d._digest(dict(event=receipt['completion_event'],evidence_ref=evidence))
+result=dict(task_id=packet['task_id'],subtask_id=name,completion_event_sha256=eventhash,actual_FINAL_observed=True,completion_verified=False,canonical_call_binding='REJECTED_NATIVE_CALL_INTENT_MISMATCH',guard_error=guard,scope_acceptance='NATIVE_ARGUMENT_TRANSCRIPTION_DEVIATION_PRESERVED',root_error='One route.requested_model field transcribedSol instead ofTerra; expected packet/existing_agent requestedTerra medium, no host config change available; correction sent without new dispatch',requested_model='gpt-6.1-terra',actual_model='UNKNOWN',actual_effort='UNKNOWN',tokens_cost='UNKNOWN',source_adoption_count=0,source_leads_only=['2327 full2018table','2492 compressed genericDate row unadmitted','2426 full2018table','2415 full2018table'],bounded_negative_codes=['1439','2375'],source_searches=6,full_page_opens=4,failed_resource_retries=0)
+for suffix,value in [('actual_call',actual),('receipt',receipt),('integration',result)]: (L/(name+'_'+suffix+'.json')).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+print(json.dumps(dict(actual_FINAL_observed=True,completion_verified=False,guard=guard,source_terms_adopted=0)))

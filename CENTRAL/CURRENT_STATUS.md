@@ -1,5 +1,7 @@
 # 目前狀態
 
+**2026-11-05：已採批准的完整公開付款表格，完整比較待畸零權益政策。** 優先29筆現金26可接線／3缺口；原334筆現金109，加新帳真正自有2030事件1筆，合計335列／110現金元件。新帳保存403日到2018-08-23、1,043筆成交，原136日前綴保持／只續267日；獨立現金／股數／NAV通過。下筆2027自有10,647股應得425整股＋0.88股畸零權益；整股交付／上市9/27已核，畸零折現規則／付款時點UNKNOWN，有限研究假設待決、尚未採用。修正raw action隔離漏傳，105項受影響測試及package PASS；四次helper FINAL含一次root抄參偏差，canonical guard拒絕並保留，未冒稱全PASS或effective模型。原Writer保存停止，完整配對及goal未完成，completion_sha=null；瀏覽器啟用不再是已批准表格路徑前置。[本批報告](../RESULTS/c1-target-research-20261026/SECONDARY_CONTINUATION_REPORT_20261105.md)／[一項待決取捨](../RESULTS/c1-target-research-20261026/FRACTION_RESEARCH_DECISION_20261105.md)。以下為歷史階段。
+
 **2026-11-05：原件新補5筆付款，完整比較仍未完成。** 優先29筆現金18通過／11缺口，全334列現金99可接線；16項來源／身分檢查PASS，未重播136日／183筆自身帳本。下一事件嘉澤2017-07-27自有423股缺付款證據；正常MOPS公告瀏覽器被Work設定停用、一般讀取受限，未繞過或採未批准第三方日期。原Writer保存外部阻塞／completion_sha=null。[原件與精確接續位置](../RESULTS/c1-target-research-20261026/PRIMARY_RECOVERY_REPORT_20261105.md)。
 
 **2026-11-05：已接入台光電來源選擇，完成自有持股136日來源診斷。** 雲品640股付款由公司年報補核，前111日不重播、續25日；136日／183筆保存成交與現金／股數／NAV獨立核帳通過。現帳停在2017-07-26，下一事件嘉澤423股缺合格付款日；第三方完整表格快取的來源延伸待決，未套用。優先29筆現金13通過／16缺口，全部現金元件94；完整策略與0050配對仍未完成。[本批成果](../RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_REPORT_20261105.md)／[實際來源取捨](../RESULTS/c1-target-research-20261026/OWN_FRONTIER_PAYMENT_SOURCE_DECISION_20261105.md)。

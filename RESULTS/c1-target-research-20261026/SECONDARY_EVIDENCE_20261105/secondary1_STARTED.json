@@ -1,0 +1,63 @@
+{
+  "at_utc": "2026-11-05T03:03:20.644673+00:00",
+  "case": {
+    "version": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "purpose": "STOP_BEFORE_FIRST_OWNED_UNQUALIFIED_ACTION_NO_PERFORMANCE",
+    "overlay_sha256": "f9952a021590160f0c6ef3e2b3f1ca6907d0ecd0894e5a652e84112844963410",
+    "initial_cash": "1000000",
+    "cutoff": "2026-10-12",
+    "fee": "0.0035",
+    "old_account_replay": false,
+    "future_source_repair": {
+      "label": "secondary1",
+      "overlay_sha256": "501913860bd8218603d4d7c02ac46f913a93c57ea0bb2a45d9bca72092fa282f",
+      "parent_overlay_sha256": "0481c9554d491bd11ac5da6eef4ac15f2c3b85c4c7ae974f63094fc7fb88e984",
+      "preserved_prefix_sha256": "02f1150cbb962b77d7d7e0a7017e87e9f343767b5fe216f1c4587c4eccbc51fa",
+      "preserved_state_sha256": "484514736fa11b0bdb4663402585dbe15c80915fdfed37f7f6c4d5bc3be50b93",
+      "processed_event_changes": 0,
+      "changed_keys": [
+        [
+          "3533",
+          "2017-07-27"
+        ],
+        [
+          "3583",
+          "2018-07-26"
+        ],
+        [
+          "2387",
+          "2019-07-22"
+        ],
+        [
+          "6230",
+          "2019-08-01"
+        ],
+        [
+          "9935",
+          "2019-10-29"
+        ],
+        [
+          "6491",
+          "2020-06-11"
+        ],
+        [
+          "3583",
+          "2023-06-19"
+        ]
+      ]
+    },
+    "source_scenario": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1"
+  },
+  "identity": {
+    "strategy_id": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+    "signal_input_sha256": "c311535f511b4919498fc1a0ba989a3bcd59f0ce72cc9ba50981f858e329aebf",
+    "raw_prices_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "event_terms_sha256": "16fff941d938af85f6dfc92b1085c1e98b8768fe3d926878ba310bb50be38130",
+    "cutoff": "2026-10-12",
+    "single_side_fee": "0.0035",
+    "subscription_policy": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1"
+  },
+  "start": 136,
+  "no_automatic_retry": true
+}

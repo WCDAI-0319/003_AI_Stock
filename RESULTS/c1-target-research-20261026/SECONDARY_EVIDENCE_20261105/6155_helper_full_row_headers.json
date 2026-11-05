@@ -1,0 +1,39 @@
+{
+  "source_url": "https://www.wantgoo.com/stock/6155/dividend-policy/ex-dividend",
+  "company_code": "6155",
+  "headers": [
+    "年度",
+    "現金股利_股利",
+    "現金股利_除息日",
+    "現金股利_發放日",
+    "除息前股價",
+    "填息天數",
+    "年股利",
+    "年殖利率",
+    "股票股利_股利",
+    "股票股利_除權日",
+    "除權前股價",
+    "填權天數"
+  ],
+  "cells": [
+    "2018",
+    "0.45",
+    "2018/07/04",
+    "2018/07/31",
+    "44.1",
+    "2",
+    "0.45",
+    "1.02",
+    "--",
+    "--",
+    "--",
+    "--"
+  ],
+  "tool_evidence": "Actual MESSAGE from necessary_notice_discovery_20261104 in approved-secondary-payment-table-discovery-20261105, full literal headers and target row with public open line locator",
+  "locator": "open lines131-145",
+  "source_role": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+  "hash_basis": "SAVED_LITERAL_COMPLETE_TARGET_ROW_AND_HEADER_TRANSCRIPTION_NOT_ORIGINAL_HTTP_BYTES",
+  "direct_original_body_obtained": false,
+  "direct_original_request_status": "HTTP403_ONCE_NOT_RETRIED",
+  "assumption_approval": "DIRECT_USER_APPROVAL_20261105"
+}

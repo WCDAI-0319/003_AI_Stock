@@ -1,0 +1,47 @@
+{
+  "at_utc": "2026-11-05T03:15:49.055300+00:00",
+  "case": {
+    "version": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "purpose": "FULL_FIXED160_REAL_SHARE_COMPARISON_AUTHORIZED_WITH_CAUSAL_SOURCE_BOUNDARIES",
+    "overlay_sha256": "f9952a021590160f0c6ef3e2b3f1ca6907d0ecd0894e5a652e84112844963410",
+    "initial_cash": "1000000",
+    "cutoff": "2026-10-12",
+    "fee": "0.0035",
+    "old_account_replay": false,
+    "future_source_repair": {
+      "label": "secondary4",
+      "overlay_sha256": "dba576d892c6a190b4ddc4ffa782e9b27118e1b7efb4cffbbe2932ea6070d201",
+      "parent_overlay_sha256": "db7f28b190275a39865b8dd666283f73010870e2c2145a9b7495623169dd0f2f",
+      "preserved_prefix_sha256": "602b1abdfb4b798954874efaf79f874561966a19cc6d416b568a5227634388f0",
+      "preserved_state_sha256": "ef06a15cf581c266b89fbd9dade86a4b49e658b3411a6e6de98d3c3964fad1eb",
+      "processed_event_changes": 0,
+      "changed_keys": [
+        [
+          "1455",
+          "2018-07-12"
+        ]
+      ]
+    },
+    "source_scenario": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+    "bridge_raw_action_guard_repair": {
+      "previous_code_identity": {
+        "real_share_bridge_20261027.py": "caa4bd725ca5f541cb7fe8f969be73786d4c8b7afc6b1d9506ee1d857e559966",
+        "engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71"
+      },
+      "new_bridge_sha256": "caa4bd725ca5f541cb7fe8f969be73786d4c8b7afc6b1d9506ee1d857e559966",
+      "preserved_saved150_rows_guard_violations": 0
+    }
+  },
+  "identity": {
+    "strategy_id": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+    "signal_input_sha256": "c311535f511b4919498fc1a0ba989a3bcd59f0ce72cc9ba50981f858e329aebf",
+    "raw_prices_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "event_terms_sha256": "e1248c1ddf461c1fa75d209cfb53124ff9071f10eea747a5c33f46e7757b8d6b",
+    "cutoff": "2026-10-12",
+    "single_side_fee": "0.0035",
+    "subscription_policy": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1"
+  },
+  "start": 372,
+  "no_automatic_retry": true
+}

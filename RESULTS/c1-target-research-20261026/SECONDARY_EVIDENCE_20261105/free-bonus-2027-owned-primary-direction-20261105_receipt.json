@@ -1,0 +1,18 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "free-bonus-2027-owned-primary-direction-20261105",
+  "packet_sha256": "9477b9dbd32c28de6f3dce9d224dad1e4a680ca25f315619ea10e8088e7502e8",
+  "native_call_sha256": "866a7f3d9f49825e5a6ef9398cc82976ea82ac43dda5279e1106a7acbf974fb4",
+  "native_tool": "collaboration.followup_task",
+  "agent_id": "/root/necessary_notice_discovery_20261104",
+  "native_response": null,
+  "response_evidence_ref": "Actual empty native followup for free-bonus-2027-owned-primary-direction-20261105",
+  "status": "completed",
+  "report": "本批未找到大成鋼 2018 年無償配股畸零股條款的原始文件或完整公告，條款及付款日期維持 **UNKNOWN**。\n\n三項搜尋中有一項實質重複了先前已查過的方向，超出本次「不重複」的限制；未開啟任何頁面或 PDF。實際模型、推理設定、token 用量及 sandbox 認證均為 UNKNOWN。",
+  "completion_event": {
+    "type": "FINAL_ANSWER",
+    "sender": "/root/necessary_notice_discovery_20261104",
+    "payload": "本批未找到大成鋼 2018 年無償配股畸零股條款的原始文件或完整公告，條款及付款日期維持 **UNKNOWN**。\n\n三項搜尋中有一項實質重複了先前已查過的方向，超出本次「不重複」的限制；未開啟任何頁面或 PDF。實際模型、推理設定、token 用量及 sandbox 認證均為 UNKNOWN。"
+  },
+  "completion_evidence_ref": "Actual FINAL_ANSWER necessary_notice_discovery_20261104 free-bonus-2027-owned-primary-direction-20261105, preserved in prior context"
+}

@@ -1,0 +1,37 @@
+{
+  "source_url": "https://www.findprice.com.tw/f/2439/dividend",
+  "company_code": "2439",
+  "headers": [
+    "日期",
+    "股息_元",
+    "現金發放日",
+    "除息前股價",
+    "殖利率",
+    "填息天數",
+    "股票股利",
+    "股票發放日",
+    "除權前股價",
+    "股票殖利率",
+    "填權天數"
+  ],
+  "cells": [
+    "2018/08/10",
+    "15.8246",
+    "2018/08/31",
+    "173.5",
+    "9.12%",
+    "207",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "tool_evidence": "Actual MESSAGE from necessary_notice_discovery_20261104 in approved-secondary-payment-table-discovery-20261105, full literal headers and target row with public open line locator",
+  "locator": "open lines9-21; first field literallyDate, joined to issuer exact E2018-08-10/cash15.8246; not claimed literal E header",
+  "source_role": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+  "hash_basis": "SAVED_LITERAL_COMPLETE_TARGET_ROW_AND_HEADER_TRANSCRIPTION_NOT_ORIGINAL_HTTP_BYTES",
+  "direct_original_body_obtained": false,
+  "direct_original_request_status": "HTTP403_ONCE_NOT_RETRIED",
+  "assumption_approval": "DIRECT_USER_APPROVAL_20261105"
+}

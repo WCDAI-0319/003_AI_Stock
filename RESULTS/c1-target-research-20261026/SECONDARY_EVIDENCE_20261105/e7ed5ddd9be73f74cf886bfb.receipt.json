@@ -1,0 +1,13 @@
+{
+  "label": "3533-first-owned-frontier",
+  "url": "https://superpy.kgieworld.com.tw/kgipythonapi/stockInfo/finance/exDividend?stockCode=3533",
+  "source_role": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+  "authority": "DIRECT_USER_APPROVAL_20261105",
+  "requested_at_utc": "2026-11-05T02:59:54.702863+00:00",
+  "request_attempts": 1,
+  "status": "UNAVAILABLE_DO_NOT_RETRY",
+  "cache_stem": "DATA/local/c1-target-research-20261026/approved_secondary_payment_v1/e7ed5ddd9be73f74cf886bfb",
+  "http_status": 403,
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden"
+}

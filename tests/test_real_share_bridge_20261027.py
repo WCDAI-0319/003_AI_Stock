@@ -1,6 +1,7 @@
 """Synthetic own-account controller/planner/execution seam, never old wallets."""
 import copy
 import importlib.util
+import inspect
 from decimal import Decimal as D
 from pathlib import Path
 import sys
@@ -86,6 +87,50 @@ class OwnAccountBridgeTests(unittest.TestCase):
         self.assertEqual(b.runtime.book.bank_cash,D('10000'))
         self.assertEqual(b.runtime.book.trade_cash_total,D('-100.3500'))
         self.assertEqual(out['fills'][0]['settlement_date'],'2025-01-21')
+
+    def test_raw_action_day_blocks_buy_when_own_eligibility_is_zero(self):
+        b=self.bridge(inventory={},orders=(self.intent(),))
+        self.assertIn('raw_action_codes',inspect.signature(b.step).parameters)
+        out=self.step(b,raw_action_codes=('2421',))
+        self.assertEqual(out['orders'][0]['status'],'STALE_ACTION')
+        self.assertEqual(out['fills'],[])
+        self.assertEqual(b.runtime.book.economic_shares('2421'),D('0'))
+        self.assertEqual(b.runtime.book.cash_claims_total,D('0'))
+
+    def test_raw_action_quarantine_does_not_block_other_stocks(self):
+        b=self.bridge(inventory={},orders=(self.intent(),))
+        self.assertIn('raw_action_codes',inspect.signature(b.step).parameters)
+        out=self.step(b,raw_action_codes=('0050',))
+        self.assertEqual(len(out['fills']),1)
+        self.assertEqual(b.runtime.book.tradable('2421'),D('1'))
+
+    def test_invalid_raw_action_code_rejects_before_book_or_decision_mutation(self):
+        b=self.bridge(inventory={},orders=(self.intent(),));before=b.snapshot()
+        self.assertIn('raw_action_codes',inspect.signature(b.step).parameters)
+        with self.assertRaisesRegex(ValueError,'raw action'):
+            self.step(b,raw_action_codes=('UNKNOWN',))
+        self.assertEqual(b.snapshot(),before)
+
+    def test_raw_only_held_code_requires_fresh_close_and_rolls_back(self):
+        b=self.bridge();before=b.snapshot()
+        with self.assertRaisesRegex(ValueError,'close|unit|mark'):
+            self.step(b,raw_action_codes=('0050',),
+                raw_ohlc=np.array([[100,101,99,np.nan],[100,101,99,100]],float))
+        self.assertEqual(b.snapshot(),before)
+        empty=self.bridge(inventory={})
+        self.step(empty,raw_action_codes=('0050',),
+            raw_ohlc=np.array([[100,101,99,np.nan],[100,101,99,100]],float))
+        self.assertEqual(empty.runtime.book.economic_shares('0050'),D('0'))
+
+    def test_raw_quarantine_and_qualified_cash_entitlement_coexist(self):
+        b=self.bridge(orders=(self.intent(),))
+        eligible=b.capture_eligibility('cash','0050',('2025-01-16','CLOSE'),('fixture',))
+        cash=base.CashTerms('cash','0050',('2025-01-17','PREOPEN'),
+            ('2025-01-22','CLOSE'),'2',('fixture',))
+        out=self.step(b,actions=((cash,eligible),),raw_action_codes=('2421',))
+        self.assertEqual(out['fills'],[])
+        self.assertEqual(b.runtime.book.cash_claims_total,D('2000'))
+        self.assertEqual(b.runtime.book.tradable('0050'),D('1000'))
 
     def test_unfunded_plan_rolls_back_book_and_decision_state(self):
         b=self.bridge(cash='0',orders=(self.intent(quantity=100),));before=b.snapshot()

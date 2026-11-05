@@ -1,0 +1,29 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "own2018-next-payment-table-directions-20261105",
+  "completion_event_sha256": "6002175b3bf2c92a18d6383067f6b064a9e71161da41636cf2f5ebb5754eaf77",
+  "actual_FINAL_observed": true,
+  "completion_verified": false,
+  "canonical_call_binding": "REJECTED_NATIVE_CALL_INTENT_MISMATCH",
+  "guard_error": "NATIVE_CALL_INTENT_MISMATCH",
+  "scope_acceptance": "NATIVE_ARGUMENT_TRANSCRIPTION_DEVIATION_PRESERVED",
+  "root_error": "One route.requested_model field transcribedSol instead ofTerra; expected packet/existing_agent requestedTerra medium, no host config change available; correction sent without new dispatch",
+  "requested_model": "gpt-6.1-terra",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "tokens_cost": "UNKNOWN",
+  "source_adoption_count": 0,
+  "source_leads_only": [
+    "2327 full2018table",
+    "2492 compressed genericDate row unadmitted",
+    "2426 full2018table",
+    "2415 full2018table"
+  ],
+  "bounded_negative_codes": [
+    "1439",
+    "2375"
+  ],
+  "source_searches": 6,
+  "full_page_opens": 4,
+  "failed_resource_retries": 0
+}

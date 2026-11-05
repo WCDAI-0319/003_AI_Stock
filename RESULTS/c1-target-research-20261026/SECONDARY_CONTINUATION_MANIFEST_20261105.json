@@ -1,0 +1,339 @@
+{
+  "created_utc": "2026-11-05T03:39:58.172539+00:00",
+  "base_commit": "51f72a70397ac57c14840ced3723ba97fbda53ce",
+  "source_scenario": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+  "table_source_artifacts": [
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/2027_helper_full_row_headers.json",
+      "sha256": "59811414d1177056edc5bf6d1eebb56a60f11bdbca65453edd7dc655f071aca5"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/2417_helper_full_row_headers.json",
+      "sha256": "6625abf40a2c1e9aa91a6bc8c78f52fbc834a7e3141f80ad4ca4b76b88ac18f0"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/2439_helper_full_row_headers.json",
+      "sha256": "08308d1c9c6c4eb02d5c436fc493ae1abf0fe19bfed1169d1c4f5d7539f19bb6"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/3026_helper_full_row_headers.json",
+      "sha256": "71f13368298b0e091d7fd2195100736162006638bbbf2db3a70cbd21c5f45acb"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/3533_saved_full_target_row_and_headers.json",
+      "sha256": "b1a68c8361d5466b55ab72fb2ff6287abc36ae773deeaf7b7643e142d51ce8bf"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/53c53636338f0d8b3612d926.receipt.json",
+      "sha256": "59a17614b2f3b5e1e3b90770fbe91448761a559b91fc5a4dda88ca3fb061184b"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/6155_helper_full_row_headers.json",
+      "sha256": "881615b155772efc645bdfeaf3d7b799b582bd094e39c341e82fe35280c65286"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/6df39f32b62199b66ecbe265.receipt.json",
+      "sha256": "eebbc7f4e85816e6fe226d30e6d891814b36169dec52d23896bc7964c6526a8a"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/8261_helper_full_row_headers.json",
+      "sha256": "0165aa8cb4fd1e5851ab514b57920def05dccf6cb9881813e2d691d0dc9872b9"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/8b9464228412ad8241316432.receipt.json",
+      "sha256": "f249d91a53be22893c388a782bad4b1d224720a28ae0f8bf4e53539d7b8473ba"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/9bbe15610c61c9a46756e9dc.receipt.json",
+      "sha256": "f799a7497385a7e6d8d1108f0f666b23bcf998e2910145fda4e28e7a806f9bc8"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/9e5a61f9c613319ed02cc630.receipt.json",
+      "sha256": "83e3982efcf5037355e9ca5f711720107ca8eece66c18e67d4f330e336673ea8"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/c2b62f2d46a01cfd95bd9c77.receipt.json",
+      "sha256": "35408cc583f5a3edfc1f51f1a08d9aa32a9775e827297ea11fe74b442e1f3480"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/e7ed5ddd9be73f74cf886bfb.receipt.json",
+      "sha256": "631ab23fda963a4bf62ae2f344485e3ebcfd0023b4b9665117e09115e4be91f4"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary1455_1455_2018-07-12_table_extract.json",
+      "sha256": "bdfaa94d691ffaffa0301119f83412fb0143a3bf90121f8c1c0339d06665b3e6"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary2030_2030_2018-07-20_table_extract.json",
+      "sha256": "28fa40ef5bc655abcd2cef9be069c468f53227281420e6e9b3813bbaf8345e2d"
+    },
+    {
+      "file": "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary3607_3607_2018-07-13_table_extract.json",
+      "sha256": "c83c6df03362c739d461b67be0d362ffac84db456e6e855a186d2b93231eb0fa"
+    }
+  ],
+  "stage_chain": [
+    {
+      "stage": "secondary1",
+      "file": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary1_FRONTIER_20261105.json",
+      "sha256": "6b9733cef812eb7ed559427cb592ea67eb87a6b9df2df03a0bb54c404d00a6ab",
+      "rows": 148,
+      "last_day": "2017-08-11",
+      "publication": "LOCAL_ONLY_HASH_BOUND_STAGE_METADATA_FINAL_PUBLIC_IN_EVIDENCE_DIRECTORY"
+    },
+    {
+      "stage": "secondary2",
+      "file": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/SECONDARY_GUARD_RECOVERED_PREFIX_20261105.json",
+      "sha256": "b14e9d9c68120f0d8b3ee52b736cd734e86e2ac7a207a03fd81eff31d0dd808c",
+      "rows": 150,
+      "last_day": "2017-08-15",
+      "publication": "LOCAL_ONLY_HASH_BOUND_STAGE_METADATA_FINAL_PUBLIC_IN_EVIDENCE_DIRECTORY"
+    },
+    {
+      "stage": "secondary3",
+      "file": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary3_RECOVERED_FRONTIER_20261105.json",
+      "sha256": "e8048b1fd602ebe3ea36f2129c854dc720d4249f7b8328e70ed4ad6b746ace8e",
+      "rows": 372,
+      "last_day": "2018-07-11",
+      "publication": "LOCAL_ONLY_HASH_BOUND_STAGE_METADATA_FINAL_PUBLIC_IN_EVIDENCE_DIRECTORY"
+    },
+    {
+      "stage": "secondary4",
+      "file": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary4_FRONTIER_20261105.json",
+      "sha256": "a886530a42a36e48291f6271d8c154214c3289afc1047544ab807531e07ce0ba",
+      "rows": 373,
+      "last_day": "2018-07-12",
+      "publication": "LOCAL_ONLY_HASH_BOUND_STAGE_METADATA_FINAL_PUBLIC_IN_EVIDENCE_DIRECTORY"
+    },
+    {
+      "stage": "secondary5",
+      "file": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary5_FRONTIER_20261105.json",
+      "sha256": "f4a40210c6a549d6cb857cf47729158a3f333dac7090cc28e1779c5901977415",
+      "rows": 378,
+      "last_day": "2018-07-19",
+      "publication": "LOCAL_ONLY_HASH_BOUND_STAGE_METADATA_FINAL_PUBLIC_IN_EVIDENCE_DIRECTORY"
+    },
+    {
+      "stage": "secondary6",
+      "file": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary6_FRONTIER_20261105.json",
+      "sha256": "363c4a14e592e6145a8b4b8e589ec27fcdf712d7bfa121917689a92b902128f2",
+      "rows": 403,
+      "last_day": "2018-08-23",
+      "publication": "LOCAL_ONLY_HASH_BOUND_STAGE_METADATA_FINAL_PUBLIC_IN_EVIDENCE_DIRECTORY"
+    }
+  ],
+  "all_local_stage_hashes": {
+    "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/APPROVED_SECONDARY_PAYMENT_PREFLIGHT_20261105.json": "f2e05a91b359904ba230bba820280cabe3a15820e7b8093d763ef93565bed12f",
+    "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/APPROVED_SECONDARY_SIX_PREFLIGHT_20261105.json": "cc6417fcff3cb87d45e80baa8f97815c5a545659704f521c1a05e974d923a8a5",
+    "RESULTS/c1-target-research-20261026/EVENT_CASH_PREFLIGHT.json": "952758f6c84fe5856f880437518ed88c029c9159b2474059cd5d20f95d5aedcd",
+    "RESULTS/c1-target-research-20261026/EVENT_CASH_PREFLIGHT_C24_INCREMENT.json": "ca635e14bf3b5fdccf584db8ead5363caa6ea518be8afc1d0234db5b15a166a2",
+    "RESULTS/c1-target-research-20261026/EVENT_CASH_PREFLIGHT_C26_INCREMENT.json": "5eeb93827b72183eb047bab86d24a13db7b90bbe45197a153b565503338629b4",
+    "RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_SOURCE_PREFLIGHT.json": "cf97358e9bff8faa06889ee4013191f4a95684abb240f33c9b2056a85b4bc965",
+    "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/own2030primary_PREFLIGHT.json": "062d4fa4217aaf2d34d1d964abfcc52b75820a5b1127839a6e1e0fb0d35e1093",
+    "RESULTS/c1-target-research-20261026/OWN_ACCOUNT_SOURCE_PREFLIGHT_20261105.json": "8fa922fc5df4402bf672ead2c615f4921719ccae6092d49a1901c9996cfbbc1a",
+    "RESULTS/c1-target-research-20261026/RECOVERED_PRIMARY_PAYMENT_PREFLIGHT_20261105.json": "0ae94e30c02629039ae4476a721fb983a3d2a01a1d033e59a17cbc98735082fa",
+    "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary1455_PREFLIGHT.json": "569f13ba3b508e0cacb9170413b84fbce39729d0c845b834f3639c6cc138dc6c",
+    "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary2027delivery_PREFLIGHT.json": "152839ffb051d518d7353daa0ed274795ab49d3c82e4d728eecffc63ef4d1376",
+    "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary2030_PREFLIGHT.json": "fbf233ea5da877813800937e2d5d7957c129bca6d6efee2816e2c8feb60fce92",
+    "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary3607_PREFLIGHT.json": "7c61d74fdc641d9d507033f85d4811b936f6186ea17c1c29a7329cdad529dfbf"
+  },
+  "preserved_prior_delivery_files": [
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_ACCOUNT_SOURCE_PREFLIGHT_20261105.json",
+      "sha256": "8fa922fc5df4402bf672ead2c615f4921719ccae6092d49a1901c9996cfbbc1a"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_ACCOUNT_SOURCE_STATUS_29_20261105.csv",
+      "sha256": "19f4ca8f09f350669684572ba5003d0031598f81d82f4a73788bb0723b29b4c0"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_DEPENDENCY_FRONTIER_20261105.json",
+      "sha256": "6d61766557de941b3a797b7e9787fd31eceb8ac6c1904741ed1b3fd2087a1732"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_DEPENDENCY_FRONTIER_AFTER_2748_20261105.json",
+      "sha256": "8aa65f10b7325f4d7fc7bd5579ea5f0b8c30f46d7e11e874689ff8abb0f471b2"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_FRONTIER_2748_SOURCE_20261105.json",
+      "sha256": "c44d58c08c737bbaea907a7727f4f1fdb853a34f3b1108263ec3ae6829abcf8e"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_FRONTIER_PAYMENT_CONTEXT_20261105.json",
+      "sha256": "d0daba2cac65b0ea57c0cff484a30956cc93b86e9c212947bd6a8928e4b3e2ef"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_FRONTIER_PAYMENT_SOURCE_DECISION_20261105.md",
+      "sha256": "936111fd516acf2f724c812b74aa0d9b0cfa2f601b2fba1be9b2a89debb3274c"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_PREFIX_ACCOUNTING_20261105.json",
+      "sha256": "b5e77890ca9d477457ebbaff701c2a3a81b0169faeaba2d3e3042032ff519c55"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_PREFIX_ACCOUNTING_AFTER_2748_20261105.json",
+      "sha256": "0e553e534a4c21b08c3b6efe05a3f429fef554e34ce82d0ebfa9d9eb4a7e89d9"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_MANIFEST_20261105.json",
+      "sha256": "6b3bd9cb9dbe9ab48a625d123aefc22e4aed69f91791c52192c3958c3b665b8e"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_SOURCE_CONTINUATION_REPORT_20261105.md",
+      "sha256": "ec31f371b0f3cb21bbe51e48d3deaac95e54ca8fbe8d4f1baa6827d7de8388d6"
+    },
+    {
+      "path": "RESULTS/c1-target-research-20261026/OWN_SOURCE_HELPER_20261105.json",
+      "sha256": "d8a4c0dacd3c3f783d3257c4b971e1787d4b9faa5b5f3b40638a085bddfafcb6"
+    }
+  ],
+  "evidence_files": {
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/2027_helper_full_row_headers.json": "59811414d1177056edc5bf6d1eebb56a60f11bdbca65453edd7dc655f071aca5",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/2417_helper_full_row_headers.json": "6625abf40a2c1e9aa91a6bc8c78f52fbc834a7e3141f80ad4ca4b76b88ac18f0",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/2439_helper_full_row_headers.json": "08308d1c9c6c4eb02d5c436fc493ae1abf0fe19bfed1169d1c4f5d7539f19bb6",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/3026_helper_full_row_headers.json": "71f13368298b0e091d7fd2195100736162006638bbbf2db3a70cbd21c5f45acb",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/3533_saved_full_target_row_and_headers.json": "b1a68c8361d5466b55ab72fb2ff6287abc36ae773deeaf7b7643e142d51ce8bf",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/53c53636338f0d8b3612d926.receipt.json": "59a17614b2f3b5e1e3b90770fbe91448761a559b91fc5a4dda88ca3fb061184b",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/6155_helper_full_row_headers.json": "881615b155772efc645bdfeaf3d7b799b582bd094e39c341e82fe35280c65286",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/6df39f32b62199b66ecbe265.receipt.json": "eebbc7f4e85816e6fe226d30e6d891814b36169dec52d23896bc7964c6526a8a",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/8261_helper_full_row_headers.json": "0165aa8cb4fd1e5851ab514b57920def05dccf6cb9881813e2d691d0dc9872b9",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/8b9464228412ad8241316432.receipt.json": "f249d91a53be22893c388a782bad4b1d224720a28ae0f8bf4e53539d7b8473ba",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/9bbe15610c61c9a46756e9dc.receipt.json": "f799a7497385a7e6d8d1108f0f666b23bcf998e2910145fda4e28e7a806f9bc8",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/9e5a61f9c613319ed02cc630.receipt.json": "83e3982efcf5037355e9ca5f711720107ca8eece66c18e67d4f330e336673ea8",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/approved-secondary-payment-table-discovery-20261105_call.json": "d05604ad04b17a1b07aa7b1c3dc7875b02cf40671204bb5b97ba2d96e6e37575",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/approved-secondary-payment-table-discovery-20261105_integration.json": "a33e92f5606f614f25bc15b7ac0b42160369f581488f24ec05f955eabeac2b76",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/approved-secondary-payment-table-discovery-20261105_packet.json": "d37ceac17bdd67d147dc0247da3d9355587500eea4e1d0f51fb1cd27803038a5",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/approved-secondary-payment-table-discovery-20261105_receipt.json": "0ccb901f8164c5e075b0a138b1219d2e0bf323eb25e451294b9c6c23b22fba9b",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/bonus_delivery_initial_assertion_error_20261105.json": "cf0fee0db1c552643834fdf9ae39848d110ba9528bfeb244d7d77a1e8b44e741",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/bridge_raw_action_GREEN.log": "69740487039605602a3e99658f805eb55f3a1071d67e9711daab6924053d16d3",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/bridge_raw_action_RED.log": "b48aed5b27f0c20952c5b858ee7bd5bd1916e1e5f655c1e4f2e60b37e36b103c",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/c2b62f2d46a01cfd95bd9c77.receipt.json": "35408cc583f5a3edfc1f51f1a08d9aa32a9775e827297ea11fe74b442e1f3480",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/cash_preflight.json": "152839ffb051d518d7353daa0ed274795ab49d3c82e4d728eecffc63ef4d1376",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/daily.jsonl.gz": "3ec8e398009ffda282166586b9e91df1172943fa2f835d3ae6a4c41fb974fae3",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/e7ed5ddd9be73f74cf886bfb.receipt.json": "631ab23fda963a4bf62ae2f344485e3ebcfd0023b4b9665117e09115e4be91f4",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/final_frontier.json": "363c4a14e592e6145a8b4b8e589ec27fcdf712d7bfa121917689a92b902128f2",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/free-bonus-2027-owned-primary-direction-20261105_call.json": "9223f652287c3464b60b972a0c49e136be362fa2fe671b4cc81c46c6cdc129fd",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/free-bonus-2027-owned-primary-direction-20261105_integration.json": "dc36636a1b20b03798005eb43fbc8a29b709467dcff78cc0bb82a6bd05255bd5",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/free-bonus-2027-owned-primary-direction-20261105_packet.json": "1f95f144471f57faaa116832bc185172f311dab8d3fbf8ecc6cb6e6809d4ef4c",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/free-bonus-2027-owned-primary-direction-20261105_receipt.json": "830f53cda9ca10e08a342207ed3bdaf4281daf18a223cf9709c79d1e9f3af200",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/own2018-next-payment-table-directions-20261105_actual_call.json": "f75c889d78980e0d7abbbd00c03ef4e8d56b68fc12c9c98402799464dd634615",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/own2018-next-payment-table-directions-20261105_call.json": "4824639feff8c7ec711c23494f94ab75ad2dcdc28d41bc1e52fce85b4f6655bd",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/own2018-next-payment-table-directions-20261105_integration.json": "52ea675c5a9fc61c615b64ca2f121867e8a9a5e464ef7a525071adc8eff0ff75",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/own2018-next-payment-table-directions-20261105_packet.json": "7365ae095c95052d2ff3a251af4852ba4b31968398ac43632cf4e0c67688af65",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/own2018-next-payment-table-directions-20261105_receipt.json": "614f9ac2cf2499ef297257b6188d126774283454ebca9b6c62a03d6aceb86345",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/raw-action-zero-owned-guard-review-20261105_call.json": "9a2707bfa50ca08c1283a15c76d7b0e40489178b1b5e111e00c1ef0bf567c260",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/raw-action-zero-owned-guard-review-20261105_integration.json": "b5ef88bdf9cccbd6d6cbde9d84f4a9939bc0627b18a052d8eb93030b98a13ee0",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/raw-action-zero-owned-guard-review-20261105_packet.json": "b7a54810a36a85eea24e0c61394c4479b841190cf8ac6d54bf1e808e5a872920",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/raw-action-zero-owned-guard-review-20261105_receipt.json": "1ac5039e4d988703732eb7bfa6c5326d1ff28395eebf79036bc038d63e83314b",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/real_share_affected_suite_GREEN.log": "7fb1a3e952b728c4576048437f458dab5aeef1ff73d3ce5e6ce8f6fb34382829",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary1455_1455_2018-07-12_table_extract.json": "bdfaa94d691ffaffa0301119f83412fb0143a3bf90121f8c1c0339d06665b3e6",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary1_STARTED.json": "52d2d57e9848c7286e37de4d69c3e65e4295722f26182b116ed6a34bb4a111c7",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary2027delivery_overlay.json.gz": "814e80149ea8cb9e90d9ee97348e1c944bb40e2d4368becd107ea47e179fe017",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary2030_2030_2018-07-20_table_extract.json": "28fa40ef5bc655abcd2cef9be069c468f53227281420e6e9b3813bbaf8345e2d",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary2_ERROR_NO_RETRY.json": "1b66650a82de97a10deca12316a2cd5df7d2b84d6a4473efb6b99ff06a791888",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary2_STARTED.json": "d08f4f7c8bf381f541176fbd3b625af90fcf11aaa4f9c5baeb4ef5d16de9c73d",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary3607_3607_2018-07-13_table_extract.json": "c83c6df03362c739d461b67be0d362ffac84db456e6e855a186d2b93231eb0fa",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary3_ERROR_NO_RETRY.json": "90915a0115236e6f8a5523cc386ae887a5bde0694b86be80c1d25531902cc9dc",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary3_STARTED.json": "14366b2f138bde02ecfecb8ea36f39e75202406f7d8a570da8d1932862b0ff30",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary4_STARTED.json": "634286db9bce14fbe2140851e17b010422dff8e91ce326c2ba3cfce7da4749e6",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary5_STARTED.json": "007ba9367165ad0a5f3d2c21cd2d7fa7dd787fa3919bc75f1db34ec8f51ab73a",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/secondary6_STARTED.json": "a1d02675efaefe72ed22711bf94a3a9c667b1b02a96c3531cc3dc2d2ed917e2a",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/add_necessary_primary_event_20261105.py": "71bfa4814f444563308a997bef099f8290510fd5f7f0021e06155903977c1008",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/apply_secondary_payment_increment_20261105.py": "b453c0e4b3d2d8439787b7eeadabc54b517ad3b2114f31029a38ed05e18f0131",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/integrate_bonus_delivery_and_final_20261105.py": "c080af576c12c5da329e827108e2e3b5d738df3fa048d977afc600868ca01dc2",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/integrate_bonus_delivery_v2_20261105.py": "4cc7902c9f8cde7ca0e0c31daa99199ecff8eb7261fc6a669c65b1ed8510cc47",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/integrate_raw_guard_review_20261105.py": "5674972032da88c6d7ff69b74b3739ba37ab545a15c07f82ed3f0561df035df5",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/integrate_secondary_frontier_20261105.py": "97f8410712927e37782399f995cf8f0723a338795b4780eb4010c386245fe7c5",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/integrate_secondary_six_rows_20261105.py": "70a068e88e97e2848dd5b4f0c9550204efb05521ecec3b440862a72c04cb6da4",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/publish_secondary_evidence_20261105.py": "29d61ae1802321de79f98f0f5459770e784d55a609f65fb68628b3924aefb6fc",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/record_own2018_native_deviation_20261105.py": "447b38d9aff5f44f98e75e8555271a5ef7d166b322d09f6bca30147fb123d75a",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/recover_saved_account_metadata_20261105.py": "296a4ea26a752e5c93e525cfdc8f8d36dec4f292f5e490198a8b5cc63297ba5c",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/resume_secondary_account_20261105.py": "7c65b85dd103666a4754e7f63ff3917d67f80f1f7017df6f8d5c386c66e316f8",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/resume_secondary_account_components_v2_20261105.py": "20390878f3c270a9ad01af958563461774d88d1bee17e95d88d46a087fc57b60",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/resume_secondary_account_guarded_v3_20261105.py": "fa097c25860ba8d638ed5dfca2db01ec6b8767d25531d27764018dac7343815a",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/resume_secondary_account_guarded_v4_20261105.py": "cfea2dc746c1ca398dc0fbd9e83863287842748dc923ffbc2ec8071347571353",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/secondary_payment_sources_20261105.py": "dafcba2b06b0fef60f5c6e6c4571bb421855bf8c8d7620aa5ad51df20696f50a",
+    "RESULTS/c1-target-research-20261026/SECONDARY_EVIDENCE_20261105/producers/verify_own_prefix_20261105.py": "29f034494a6ce6c9632b57db860560f1853f84dc935c6683d7ea485ea428d906"
+  },
+  "raw_primary_retained_locally": true,
+  "complete_resume_state": {
+    "path": "DATA/local/c1-target-research-20261026/own_dependency_frontier_20261105/current_state.json",
+    "sha256": "97c925745ec88fe25fe984322a8b8f6b4a5517138ad51f03bc344a6efec34d31",
+    "publication": "LOCAL_ONLY_HASH_BOUND"
+  },
+  "raw_http_hash_not_extract_hash": true,
+  "intermediate_artifact_locations": {
+    "RESULTS/c1-target-research-20261026/APPROVED_SECONDARY_PAYMENT_PREFLIGHT_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/APPROVED_SECONDARY_PAYMENT_PREFLIGHT_20261105.json",
+      "sha256": "f2e05a91b359904ba230bba820280cabe3a15820e7b8093d763ef93565bed12f"
+    },
+    "RESULTS/c1-target-research-20261026/APPROVED_SECONDARY_SIX_PREFLIGHT_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/APPROVED_SECONDARY_SIX_PREFLIGHT_20261105.json",
+      "sha256": "cc6417fcff3cb87d45e80baa8f97815c5a545659704f521c1a05e974d923a8a5"
+    },
+    "RESULTS/c1-target-research-20261026/SECONDARY_GUARD_RECOVERED_PREFIX_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/SECONDARY_GUARD_RECOVERED_PREFIX_20261105.json",
+      "sha256": "b14e9d9c68120f0d8b3ee52b736cd734e86e2ac7a207a03fd81eff31d0dd808c"
+    },
+    "RESULTS/c1-target-research-20261026/own2030primary_PREFLIGHT.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/own2030primary_PREFLIGHT.json",
+      "sha256": "062d4fa4217aaf2d34d1d964abfcc52b75820a5b1127839a6e1e0fb0d35e1093"
+    },
+    "RESULTS/c1-target-research-20261026/secondary1455_PREFLIGHT.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary1455_PREFLIGHT.json",
+      "sha256": "569f13ba3b508e0cacb9170413b84fbce39729d0c845b834f3639c6cc138dc6c"
+    },
+    "RESULTS/c1-target-research-20261026/secondary1_ACCOUNTING_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary1_ACCOUNTING_20261105.json",
+      "sha256": "17fca866f6bd48dddfa6f6de95f896448d636c96893d4d63636582b6461166d4"
+    },
+    "RESULTS/c1-target-research-20261026/secondary1_FRONTIER_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary1_FRONTIER_20261105.json",
+      "sha256": "6b9733cef812eb7ed559427cb592ea67eb87a6b9df2df03a0bb54c404d00a6ab"
+    },
+    "RESULTS/c1-target-research-20261026/secondary2030_PREFLIGHT.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary2030_PREFLIGHT.json",
+      "sha256": "fbf233ea5da877813800937e2d5d7957c129bca6d6efee2816e2c8feb60fce92"
+    },
+    "RESULTS/c1-target-research-20261026/secondary3607_PREFLIGHT.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary3607_PREFLIGHT.json",
+      "sha256": "7c61d74fdc641d9d507033f85d4811b936f6186ea17c1c29a7329cdad529dfbf"
+    },
+    "RESULTS/c1-target-research-20261026/secondary3_ACCOUNTING_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary3_ACCOUNTING_20261105.json",
+      "sha256": "f0a4936d821a5c3b2e72a6d79302e3f9c3cb1077c67aa003604ef0f972f50557"
+    },
+    "RESULTS/c1-target-research-20261026/secondary3_RECOVERED_FRONTIER_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary3_RECOVERED_FRONTIER_20261105.json",
+      "sha256": "e8048b1fd602ebe3ea36f2129c854dc720d4249f7b8328e70ed4ad6b746ace8e"
+    },
+    "RESULTS/c1-target-research-20261026/secondary4_ACCOUNTING_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary4_ACCOUNTING_20261105.json",
+      "sha256": "b86e23c1999783939fb07c524b1a04dec82ab60872bdeeb6a1e4702e704f505e"
+    },
+    "RESULTS/c1-target-research-20261026/secondary4_FRONTIER_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary4_FRONTIER_20261105.json",
+      "sha256": "a886530a42a36e48291f6271d8c154214c3289afc1047544ab807531e07ce0ba"
+    },
+    "RESULTS/c1-target-research-20261026/secondary5_ACCOUNTING_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary5_ACCOUNTING_20261105.json",
+      "sha256": "60bda3494c4095b00efb1e659b897fe053ff55d903dec452dcb728156214c7d4"
+    },
+    "RESULTS/c1-target-research-20261026/secondary5_FRONTIER_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary5_FRONTIER_20261105.json",
+      "sha256": "f4a40210c6a549d6cb857cf47729158a3f333dac7090cc28e1779c5901977415"
+    },
+    "RESULTS/c1-target-research-20261026/secondary6_ACCOUNTING_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary6_ACCOUNTING_20261105.json",
+      "sha256": "a0e59f50df0f1b7be4970ea4a1b2c95d614c19a423ac4cbca6300b6cef7fff4f"
+    },
+    "RESULTS/c1-target-research-20261026/secondary6_FRONTIER_20261105.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary6_FRONTIER_20261105.json",
+      "sha256": "363c4a14e592e6145a8b4b8e589ec27fcdf712d7bfa121917689a92b902128f2"
+    },
+    "RESULTS/c1-target-research-20261026/secondary2027delivery_PREFLIGHT.json": {
+      "path": "DATA/local/c1-target-research-20261026/secondary_stage_snapshots_20261105/secondary2027delivery_PREFLIGHT.json",
+      "sha256": "152839ffb051d518d7353daa0ed274795ab49d3c82e4d728eecffc63ef4d1376"
+    }
+  }
+}

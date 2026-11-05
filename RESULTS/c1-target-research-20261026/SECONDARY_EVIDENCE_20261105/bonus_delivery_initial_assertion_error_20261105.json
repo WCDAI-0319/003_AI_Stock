@@ -1,0 +1,10 @@
+{
+  "error": "ROOT_AGGREGATE_FLOOR_ASSERTION_INVALID",
+  "producer_sha256": "c080af576c12c5da329e827108e2e3b5d738df3fa048d977afc600868ca01dc2",
+  "expected_floor": "37838078",
+  "declared_issue": "37838079",
+  "gross_ratio_product": "37838078.92",
+  "account_runs": 0,
+  "helper_completion_already_integrated": true,
+  "repair": "Reuse integrated final without reintegrating; source-declared issue equals post minus pre; .04 aggregate is within one share, no issuer or investor fraction policy inferred"
+}

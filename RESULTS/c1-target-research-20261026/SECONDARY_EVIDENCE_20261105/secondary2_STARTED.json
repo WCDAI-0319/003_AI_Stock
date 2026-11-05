@@ -1,0 +1,34 @@
+{
+  "at_utc": "2026-11-05T03:05:41.416821+00:00",
+  "case": {
+    "version": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "purpose": "STOP_BEFORE_FIRST_OWNED_UNQUALIFIED_ACTION_NO_PERFORMANCE",
+    "overlay_sha256": "f9952a021590160f0c6ef3e2b3f1ca6907d0ecd0894e5a652e84112844963410",
+    "initial_cash": "1000000",
+    "cutoff": "2026-10-12",
+    "fee": "0.0035",
+    "old_account_replay": false,
+    "future_source_repair": {
+      "label": "secondary2",
+      "overlay_sha256": "501913860bd8218603d4d7c02ac46f913a93c57ea0bb2a45d9bca72092fa282f",
+      "parent_overlay_sha256": "501913860bd8218603d4d7c02ac46f913a93c57ea0bb2a45d9bca72092fa282f",
+      "preserved_prefix_sha256": "794094333a3ac5e1a532b54efe8644965baf6f99a911033d306a96181b7f7b96",
+      "preserved_state_sha256": "215043f11e8b73bd7c9419811eed74e04eb8a978c63d2701dc5eb12a737c9b7c",
+      "processed_event_changes": 0,
+      "changed_keys": []
+    },
+    "source_scenario": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1"
+  },
+  "identity": {
+    "strategy_id": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+    "signal_input_sha256": "c311535f511b4919498fc1a0ba989a3bcd59f0ce72cc9ba50981f858e329aebf",
+    "raw_prices_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "event_terms_sha256": "54d151da20edd6754372ca531b0a964e1073c56df4a1983b275384323a57aaa2",
+    "cutoff": "2026-10-12",
+    "single_side_fee": "0.0035",
+    "subscription_policy": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1"
+  },
+  "start": 148,
+  "no_automatic_retry": true
+}

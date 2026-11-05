@@ -1,0 +1,22 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "subtask_id": "free-bonus-2027-owned-primary-direction-20261105",
+  "native_admitted": true,
+  "agent_id": "/root/necessary_notice_discovery_20261104",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "52c6abcf88f6d425da3c3b6f7297acb5fee3ad88edc0770e7af4f061c869bac4",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "本批未找到大成鋼 2018 年無償配股畸零股條款的原始文件或完整公告，條款及付款日期維持 **UNKNOWN**。\n\n三項搜尋中有一項實質重複了先前已查過的方向，超出本次「不重複」的限制；未開啟任何頁面或 PDF。實際模型、推理設定、token 用量及 sandbox 認證均為 UNKNOWN。",
+  "integration_decision": "ADOPT_BOUNDED_NEGATIVE_FINDING_ONLY_NO_TERMS_ADOPTED",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "scope_acceptance": "PARTIAL_ONE_OF_THREE_QUERIES_SUBSTANTIVELY_DUPLICATED_PRIOR_DIRECTION",
+  "new_qualified_terms": 0,
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "tokens_cost": "UNKNOWN"
+}

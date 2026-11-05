@@ -1,0 +1,67 @@
+{
+  "at_utc": "2026-11-05T03:12:06.581003+00:00",
+  "case": {
+    "version": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "purpose": "FULL_FIXED160_REAL_SHARE_COMPARISON_AUTHORIZED_WITH_CAUSAL_SOURCE_BOUNDARIES",
+    "overlay_sha256": "f9952a021590160f0c6ef3e2b3f1ca6907d0ecd0894e5a652e84112844963410",
+    "initial_cash": "1000000",
+    "cutoff": "2026-10-12",
+    "fee": "0.0035",
+    "old_account_replay": false,
+    "future_source_repair": {
+      "label": "secondary3",
+      "overlay_sha256": "db7f28b190275a39865b8dd666283f73010870e2c2145a9b7495623169dd0f2f",
+      "parent_overlay_sha256": "501913860bd8218603d4d7c02ac46f913a93c57ea0bb2a45d9bca72092fa282f",
+      "preserved_prefix_sha256": "0f2878f21b37811e761e1416696372e71e7e9e40e6007d3bacaec69ce25d3e6c",
+      "preserved_state_sha256": "f60ec1e311172dad43e4548eb5f3e9f43a8517e81579d18a8a7ef550ffba7d19",
+      "processed_event_changes": 0,
+      "changed_keys": [
+        [
+          "8261",
+          "2018-06-26"
+        ],
+        [
+          "6155",
+          "2018-07-04"
+        ],
+        [
+          "3026",
+          "2018-07-12"
+        ],
+        [
+          "2439",
+          "2018-08-10"
+        ],
+        [
+          "2027",
+          "2018-08-24"
+        ],
+        [
+          "2417",
+          "2020-07-06"
+        ]
+      ]
+    },
+    "source_scenario": "SECONDARY_PUBLIC_TABLE_TOOL_EXTRACT_ASSUMPTION_V1",
+    "bridge_raw_action_guard_repair": {
+      "previous_code_identity": {
+        "real_share_bridge_20261027.py": "0fc16a04214ad798db6a0d84cfe13210922d6029a12341620288f8954f619bdd",
+        "engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71"
+      },
+      "new_bridge_sha256": "caa4bd725ca5f541cb7fe8f969be73786d4c8b7afc6b1d9506ee1d857e559966",
+      "preserved_saved150_rows_guard_violations": 0
+    }
+  },
+  "identity": {
+    "strategy_id": "FIXED160_OPTION1_SOURCE_DEPENDENCY_PREFIX_V1",
+    "capital_policy": "B_UNLIMITED_FULL_COMPOUNDING_NO_CAP_NO_WITHDRAWALS",
+    "signal_input_sha256": "c311535f511b4919498fc1a0ba989a3bcd59f0ce72cc9ba50981f858e329aebf",
+    "raw_prices_sha256": "cfc8ee5a3c1c1d2a0cd1723fafc907775e63c0e4f9dbf8248fe8edd4105db5ff",
+    "event_terms_sha256": "17adbedccf6d42d25c652728a0806b76336d4a8bd438fe44154b915f5f25325e",
+    "cutoff": "2026-10-12",
+    "single_side_fee": "0.0035",
+    "subscription_policy": "DECLINE_ALL_PAID_ORDINARY_SUBSCRIPTIONS_EX_PREOPEN_V1"
+  },
+  "start": 150,
+  "no_automatic_retry": true
+}
