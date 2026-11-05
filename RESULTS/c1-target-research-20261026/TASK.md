@@ -1273,3 +1273,15 @@ stop_basis: OWN2027_FRACTION_POLICY_PENDING_WITH_RETAINED6477_2020_PRIMARY_SOURC
 原Writer下次續算須將此單筆研究省略綁定新工作政策身分、核對不重複實現，保留403日／1043成交前綴及恢復狀態，只續未處理日期；不重播既有帳戶。名目小款不代表後續訂單／全期報酬影響已證為零，最終報告須揭露例外。沿既有範圍推進至完整策略對0050交付或真正決策點，不以資料筆數或普通checkpoint停工。
 
 本次僅記錄已批准決策，未寄信、未啟動Codex／助手／回測／CI、未套用帳本；INPUT／STATE、原Writer／thread及原績效保持。正式續算及實際受理仍待原Writer回執，不回填RUNNING或虛稱已續跑。
+
+
+## 2026-11-05 使用者轉為落實：可復刻規格已交付
+
+使用者要求「不要再花一大堆時間考古，重點是如何落實」，並Go next完成既有策略規格。GPT本對話直接完成[STRATEGY_160X_IMPLEMENTATION](../../MODEL/STRATEGY_160X_IMPLEMENTATION.md)，原CODE、freeze、INPUT、STATE與帳戶不改；文件來源pin82519d8a0b6e02efcfbd93bf560f1d7d23d97025。核對13份已讀freeze依賴hash、6個離線公式範例及26個相對連結；未啟Codex／助手、回測、CI或新行情／財務取得。單線處理是同一決策鏈的文件對照，不為讀檔另拆agent。
+
+規格列出核心6檔／10-20-60日動能與營收公式、市場確認漂移、240日慢速混合、probe分段復原／強勢再配置、首次弱勢買入阻擋、差額門檻、ranked_cash／6賣票優先／15總票、0050停泊、T+2與真實權益邊界。明確區分舊正式profile、使用者選定160基準及未完成實股帳；不宣稱舊run_c1 preopen命令會直接執行160候選。
+
+後續停止擴大歷史資料考古，不以全335／207缺口補完作落實前置；這不是把所有未知歸零或擴大2027單筆省略。原完整實股比較仍未完成、保存403日前綴與證據，不因文件完成改成goal_met或COMPLETE。當期必要資料／初始狀態足夠才產生新現金帳票單；新行情／財務來源及開始日沿原紙上協定另落定，未自動啟動觀察／LIVE。普通核對自主處理，僅真正策略／來源取捨交使用者。
+
+spec_delivery_status: PUBLISHED_REMOTE_READBACK_VERIFIED
+numerical_writer_status: UNCHANGED_STOPPED_NO_NATIVE_RESUME
