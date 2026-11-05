@@ -1,6 +1,6 @@
 # Codex Job State
 task_id: c1-target-research-20261026
-status: BLOCKED
+status: RUNNING
 publication_status: PUBLISHED_REMOTE_MATCH
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
@@ -13,8 +13,8 @@ accepted_input_blob_sha: 774d4e8da14d5b77e9cdf26c4c21a41039dc893c
 accepted_at: 2026-10-26T06:29:37.186626+00:00
 native_receipt_turn_id: 01a176e2-fc56-7ac0-babd-8ce76d5da115
 completion_sha: null
-writer_status: RETAINED_PAYMENT_DATE_SOURCE_DECISION
-writer_stopped: true
+writer_status: ACTIVE_ORIGINAL_SOURCE_BOUND_CONTINUATION
+writer_stopped: false
 task_path: RESULTS/c1-target-research-20261026/TASK.md
 report_path: RESULTS/c1-target-research-20261026/NO_SUBSCRIPTION_REPORT.md
 work_class: L3
@@ -47,7 +47,7 @@ current_2026_return: 0.6904571734353708
 benchmark_2026_return: 0.7629156310850786
 goal_met: false
 phase: REAL_SHARE_SOURCE_AND_EXECUTION_INTEGRATION
-phase_status: OPTION1_IMPLEMENTED_PAYMENT_SOURCE_DECISION_AND_TERMS_GAPS
+phase_status: NECESSARY_SOURCE_TERMS_WITHOUT_PAYMENT_TABLE_EXPANSION
 readiness: RESEARCH_ONLY_FULL_PAIR_NOT_ADMITTED
 continuation_wallets_used: 2
 current_true_cumulative_multiple: 289.9875222217285

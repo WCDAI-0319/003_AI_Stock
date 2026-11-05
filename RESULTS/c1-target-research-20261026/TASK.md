@@ -1049,3 +1049,16 @@ stop_basis: PAYMENT_DATE_SOURCE_QUALIFICATION_DECISION_AND_REMAINING_TERMS
 來源查找合包為L2，先核原necessary_notice_discovery_20261104是否閒置、配置與上下文仍適用，能復用才followup；不適用則記原因。主Writer負責來源准入、衝突／時鐘判斷與唯一共享數據計算；至多1個來源helper，只有另有真正獨立工作才用第2個。沿既有映射／原生call→完成事件→採納紀錄留證，不新增證據制度；requested與observed分列，無宿主觀測仍UNKNOWN，不啟Astra。
 
 資料足夠即完成固定160版另版實股帳、獨立核帳及同口徑0050比較，保留逐年、2026截至10/12、資金利用與容量限制；不足則自主做仍可完成的獨立項目。下一次交回以實股配對結果，或會改變結論的具體來源／重大假設取捨為checkpoint，附一個推薦及實際影響／未知；不以一般進度要求GO，也不承諾查找必然補齊。禁止重跑舊身份、用已曝光2026調參、擅延截止、CI／付費／LIVE／排程；正常non-force提交[skip ci]。本文僅發布接續指示，原Writer受理／實際啟動須有新的真實回執；不改前次BLOCKED／writer_stopped歷史為RUNNING。
+
+
+## 2026-11-05 same Writer accepts c60ec6f and direct Do
+
+Accepted at UTC 2026-11-05T01:18:09.344853+00:00; originalINPUT774d4e8da14d5b77e9cdf26c4c21a41039dc893c checked, clean main c60ec6f before local changes. Prior BLOCKED history retained. Actual current tool execution is native work; current host turn ID UNKNOWN_NOT_EXPOSED_BY_HOST. Payment-table proposal remains PENDING_NOT_APPLIED, no new source authority from genericDo. Option1 and B fixed, original accepted main SOL_HIGH snapshot retained, effective runtime UNKNOWN.
+
+|Work / dependencies|Owner and routing|Exact scope / acceptance|Reuse and boundary|
+|---|---|---|---|
+|New source directions or unread saved documents for17selectedgaps|Root sole rawsource reader/calculator; one eligible existing source helper L2 Terra medium after packet|Saved source metadata and public document navigation only for helper; root verifies exact bodies/terms|No repetition of failed query directions/denied URLs; no newsource-class admission|
+|Independent entitlement necessity/integration audit|Root L3 same Writer|Existing source terms and current account seams only; identify consequential assumptions without old wallet replay|Reuse25new/109affected checks,12cashcomponents,completed0050,policy1 module; don't restage routing or paidsharelisting work|
+|Verification and result|Root L3|A real paired result if qualified; otherwise concrete consequential source/assumption decision with evidence and recommendation|No genericGO, no CI/Slack/paidAPI/LIVE/newprices/signals/extension, normal skip-ci push|
+
+Actual agent inventory: source-discovery Terra completed and saved, requestedgpt-6.1-terra/medium matches currentL2 and context relevant; reuse possible, no newagent required. Other completed modules reused, no dispatch for display. At most one source helper, no shared panel/account processing delegated. Estimates/token/cost UNKNOWN.
