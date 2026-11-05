@@ -1311,3 +1311,20 @@ CODE/portable160/ 已將同一計算介面納入repo。19份原計算碼沿原�
 交付：一條可執行命令＋真資料的輸入manifest／兩日決策與委託／對照核驗；或已定位且不能在既有來源內修好的具體資料缺口與最小方案。普通schema／軸／單位／程式錯誤自主修到驗收完，不逐項問GO。最終只摘要「規則有無差異、真資料截止、委託是否對上、接續是否可重現、下一個真正決策」。通過後再提出當期免費資料來源與最早可用起點，尚不自動啟動正式60日／新資料採集／排程／券商／LIVE。
 
 本次不跑十年帳戶、不重播舊wallet、不換策略／35bps／15票／T+2、不重啟公司行動考古、不啟CI或Slack。User選擇的2027單筆省略及其他原決策原位保留。本段已發布／待原Writer實際受理，不宣稱背景執行。
+
+
+## 2026-11-05 original Writer accepts latest portable160 real-data offline acceptance handoff
+
+2026-11-05T11:26:51.605301+00:00. User currentDo received; latest origin advanced fromd33ad79 tofa4e911f3c2ba5774cfd62737da7e14b1b90b9d2, reviewed9commits and fast-forwarded cleanly. Follow latest sameTASK handoff: portable decision/order generator, existing real-data adapter, independent two latest signal-day freshNT1m/no-fills acceptance, source/axis/unit/asof/calendar verification and original frozen-function comparison. Initial commentary mistakenly referred to old403book/fraction proposal before remote read; corrected before any policy/code/account change. No genericfraction approval inferred or applied: remote82519d8 explicitly approves single2027 .88fraction cash omission only; genericface10proposal remains unapproved. No old403account continuation, historicalarchaeology, ten-yearaccount,60day/newdata observation/LIVE.
+
+OriginalC_AIStock_2/Codey, INPUT774d4e8da14d5b77e9cdf26c4c21a41039dc893c/thread01a15f28-0a1d-7ef2-9f40-6cbc374a5746/SOL_HIGH accepted snapshot retained; no new task/Writer/lock. Source discovery is directed by existing paths.json/source manifests;002/TW_Stock/DATA/Initial_Files recursively read-only. All adapters and execution outputs under003 DATA/local/portable160; necessary wrapper fixes only inportable160, original19pinned modules/frozen strategy unchanged. No source permission expansion or invented availability dates from age. B/fresh1m/emptypositions/no-fills/35bps/15tickets/T+2 preserved.
+
+| Work | Owner and scope | Acceptance/configuration |
+|---|---|---|
+|Exact real-data source/adapter and once-only shared comparison|Root sole shared data reader/Writer/calculator|Inspect actualsourceaxes/cutoff/fields/units/financialclocks; explicit qualified/unknown/proxy coverage; two outputs plus independent original-method parity or precise truly missing fields; existingSOL_HIGH requested/effectiveUNKNOWN|
+|Portable calendar boundary patch/review direction|Reuse completed originalcodehelper only, isolated runtime/INPUTS/tests scope, no raw/account/Git/network/write|Read-only proposedpatch/tests on genuine trading versus settlement calendars; root applies viaTDD; L3SOL_HIGH same snapshot, parallelindependent|
+
+Use existing explicit portable handoff as approved design; implementation choices/TDD plan appended in sameTASK, no new standalone planning registry. Preserve all prior403state/0050 and source evidence byhash. No CI/Slack/paid/credentials/newquote/financialdata acquisition/scheduler/broker. Ordinary schema/axis/unit bugs fixed autonomously, only actualsource assumptions require concrete decision. This is localacceptance until successful normalpush/readback.
+
+status: RUNNING
+writer_stopped: false
