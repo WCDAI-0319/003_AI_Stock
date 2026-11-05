@@ -1,0 +1,13 @@
+{
+  "url": "https://www.twse.com.tw/res/js/main.js?cRmf",
+  "label": "twse_public_main_js",
+  "started_utc": "2026-11-05T04:18:50.410324+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "application/javascript",
+  "sha256": "71199f09be305810c1600804c19a14706064e60304a249ae5c3bd2556de94426",
+  "bytes": 128855
+}

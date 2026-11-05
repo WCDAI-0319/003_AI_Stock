@@ -1,0 +1,13 @@
+{
+  "url": "https://emstop.fbs.com.tw/api/dividendList?keyword=8454",
+  "label": "fubon_public_momo_listing",
+  "started_utc": "2026-11-05T04:28:37.613573+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf-8",
+  "content_type": "application/json",
+  "sha256": "69114442bc46137ff2100002076f22096e0c208699413d6ae41a0ba98a539953",
+  "bytes": 519
+}

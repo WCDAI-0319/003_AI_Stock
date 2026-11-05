@@ -1,0 +1,13 @@
+{
+  "url": "https://emstop.fbs.com.tw/api/dividend?exrcomp=J5&p=&n=",
+  "label": "fubon_public_momo_detail",
+  "started_utc": "2026-11-05T04:29:16.874754+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf-8",
+  "content_type": "application/json",
+  "sha256": "dd11b7b152288850537816a066b0ca71cc1a53cb53d8982e7309c4f77bcf3e49",
+  "bytes": 5194
+}

@@ -1,0 +1,409 @@
+{
+  "created_utc": "2026-11-05T04:35:59.453062+00:00",
+  "acceptance_commit": "258de955899d5ed3216e47821ee659aa94cdd77c",
+  "original_input_blob": "774d4e8da14d5b77e9cdf26c4c21a41039dc893c",
+  "source_requests": [
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/anji_2022_issuer_report_proxy.receipt.json",
+      "record": {
+        "url": "https://www.entrust.com.tw/upload/entrust/otherInfo/202207_6477_B05_20220713_085946.pdf",
+        "label": "anji_2022_issuer_report_proxy",
+        "started_utc": "2026-11-05T04:30:03.494381+00:00",
+        "request_attempts": 1,
+        "status": "UNAVAILABLE_DO_NOT_RETRY",
+        "no_retry": true,
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404
+      },
+      "body_local_only": null
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/anji_meeting_archive.receipt.json",
+      "record": {
+        "url": "https://www.anjitek.com/data-24750",
+        "label": "anji_meeting_archive",
+        "started_utc": "2026-11-05T04:21:51.612254+00:00",
+        "request_attempts": 1,
+        "status": "UNAVAILABLE_DO_NOT_RETRY",
+        "no_retry": true,
+        "error_type": "HTTPError",
+        "error": "HTTP Error 403: Forbidden",
+        "http_status": 403
+      },
+      "body_local_only": null
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_api_js.receipt.json",
+      "record": {
+        "url": "https://emstop.fbs.com.tw/scripts/api.js",
+        "label": "fubon_public_api_js",
+        "started_utc": "2026-11-05T04:28:00.618731+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "text/javascript",
+        "sha256": "4c137e98b5a39e06a5582e092aa090f90f375cfa7891b438c81e13d365e3af6c",
+        "bytes": 165880
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_api_js.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_index_js.receipt.json",
+      "record": {
+        "url": "https://emstop.fbs.com.tw/scripts/index.js",
+        "label": "fubon_public_index_js",
+        "started_utc": "2026-11-05T04:27:33.859017+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "text/javascript",
+        "sha256": "c8931dc22943eace9e34cd1c01b6e2e9447daeab082c9aa19d6013ecaf88d005",
+        "bytes": 5972
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_index_js.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_momo_detail.receipt.json",
+      "record": {
+        "url": "https://emstop.fbs.com.tw/api/dividend?exrcomp=J5&p=&n=",
+        "label": "fubon_public_momo_detail",
+        "started_utc": "2026-11-05T04:29:16.874754+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "content_type": "application/json",
+        "sha256": "dd11b7b152288850537816a066b0ca71cc1a53cb53d8982e7309c4f77bcf3e49",
+        "bytes": 5194
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_momo_detail.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_momo_listing.receipt.json",
+      "record": {
+        "url": "https://emstop.fbs.com.tw/api/dividendList?keyword=8454",
+        "label": "fubon_public_momo_listing",
+        "started_utc": "2026-11-05T04:28:37.613573+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "content_type": "application/json",
+        "sha256": "69114442bc46137ff2100002076f22096e0c208699413d6ae41a0ba98a539953",
+        "bytes": 519
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_momo_listing.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_momo_page.receipt.json",
+      "record": {
+        "url": "https://emstop.fbs.com.tw/dividends/index.html?exrcomp=J5",
+        "label": "fubon_public_momo_page",
+        "started_utc": "2026-11-05T04:33:29.591277+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "text/html",
+        "sha256": "53035aaf7b5a75b70eb594961322f3c0c1cd4420ea9d6b2b1ea6fab8edf85d40",
+        "bytes": 13328
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_public_momo_page.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_registrar_dividend_index.receipt.json",
+      "record": {
+        "url": "https://emstop.fbs.com.tw/dividends/index.html?exrcomp=G2",
+        "label": "fubon_registrar_dividend_index",
+        "started_utc": "2026-11-05T04:27:06.930475+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "text/html",
+        "sha256": "53035aaf7b5a75b70eb594961322f3c0c1cd4420ea9d6b2b1ea6fab8edf85d40",
+        "bytes": 13328
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/fubon_registrar_dividend_index.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_dividend_index.receipt.json",
+      "record": {
+        "url": "https://www.gfortune.com.tw/DEV/Index",
+        "label": "gfortune_dividend_index",
+        "started_utc": "2026-11-05T04:27:06.013751+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "content_type": "text/html",
+        "sha256": "49a2ad9189c91eff7f874f38391486a135d68258739e757c2604d313eda03310",
+        "bytes": 11078
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_dividend_index.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_public_agency_js.receipt.json",
+      "record": {
+        "url": "https://www.gfortune.com.tw/Scripts/new/agency.js",
+        "label": "gfortune_public_agency_js",
+        "started_utc": "2026-11-05T04:27:33.143230+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "application/javascript",
+        "sha256": "33c4e130d2e72ce252b2b4d97fd23fc1a339521722051007f36a0f90fbdbcbde",
+        "bytes": 27214
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_public_agency_js.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_public_anji_detail.receipt.json",
+      "record": {
+        "url": "https://www.gfortune.com.tw/DEV/GetB2",
+        "method": "POST_PUBLIC_READ_ONLY_DIVIDEND_MODAL",
+        "request_fields": {
+          "id": "8H"
+        },
+        "company_code": "6477",
+        "public_company_directory_sha256": "d7a978f2b030711c9c11d625c5a0a08e6c3f6b59482b2f8403b97ebf8afcf0f4",
+        "public_client_sha256": "33c4e130d2e72ce252b2b4d97fd23fc1a339521722051007f36a0f90fbdbcbde",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PUBLIC_REGISTRAR_TERMS_PENDING_YEAR_AND_UNIT_REVIEW",
+        "started_utc": "2026-11-05T04:29:15.874725+00:00",
+        "user_cookies_or_credentials_accessed": false,
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "sha256": "0e634bacf16af8a0d433c4684f169db0fb31a1da55adb480e2dc92969f8df81d",
+        "bytes": 284
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_public_anji_detail.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_public_dividend_companies.receipt.json",
+      "record": {
+        "url": "https://www.gfortune.com.tw/DEV/GetB3",
+        "label": "gfortune_public_dividend_companies",
+        "started_utc": "2026-11-05T04:27:59.715211+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "content_type": "application/json",
+        "sha256": "d7a978f2b030711c9c11d625c5a0a08e6c3f6b59482b2f8403b97ebf8afcf0f4",
+        "bytes": 19092
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/gfortune_public_dividend_companies.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/tch_typhoon_notice.receipt.json",
+      "record": {
+        "url": "https://www.twnch.org.tw/news/115/1150710_%E9%A2%B1%E9%A2%A8%E6%96%B0%E8%81%9E%E7%A8%BF(%E9%83%A8%E5%88%86%E5%9C%B0%E5%8D%80%E6%94%BE%E5%81%87).html",
+        "label": "tch_typhoon_notice",
+        "started_utc": "2026-11-05T04:18:51.414357+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "text/html",
+        "sha256": "ec74857493e2db73222a4f141bc192a9968c31781c9c06cd7ef98c13bb58d036",
+        "bytes": 4490
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/tch_typhoon_notice.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_content.receipt.json",
+      "record": {
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d69ef76943019f46cb86bf0111",
+        "label": "twse_jul10_closure_content",
+        "started_utc": "2026-11-05T04:19:21.413101+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "text/html",
+        "sha256": "c8605aeb6692a71bef2d21d5ad1357f3299721335ab23a3abecc6c7715b4646c",
+        "bytes": 11619
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_content.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_detail.receipt.json",
+      "record": {
+        "url": "https://www.twse.com.tw/rwd/zh/news/newsDetail?id=8a8216d69ef76943019f46cb86bf0111",
+        "label": "twse_jul10_closure_detail",
+        "started_utc": "2026-11-05T04:19:39.090946+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "content_type": "application/json",
+        "sha256": "af23f921a3376a5aaded78a31e239dd68f3261a741ce3387bb80814803ca06fb",
+        "bytes": 390
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_detail.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_pdf.receipt.json",
+      "record": {
+        "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69ef76943019f46cb86ae0110.pdf",
+        "label": "twse_jul10_closure_pdf",
+        "started_utc": "2026-11-05T04:19:47.044910+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "application/pdf",
+        "sha256": "e5873b1ea8b10d185e0a7a89332cb59a7913ffc2268861146012aef11b79075e",
+        "bytes": 112268
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_pdf.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul_closure_index.receipt.json",
+      "record": {
+        "url": "https://www.twse.com.tw/rwd/zh/news/newsList?startDate=20260709&endDate=20260710&tag=%E4%BC%91%E5%B8%82",
+        "label": "twse_jul_closure_index",
+        "started_utc": "2026-11-05T04:19:11.472565+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "content_type": "application/json",
+        "sha256": "9c3c9c8964c2b2bd00eda402f5f8851563d7e00fcfcbae03e371940bebdc4679",
+        "bytes": 911
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul_closure_index.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_news_list.receipt.json",
+      "record": {
+        "url": "https://www.twse.com.tw/zh/about/news/news/list.html",
+        "label": "twse_news_list",
+        "started_utc": "2026-11-05T04:17:54.332265+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "text/html",
+        "sha256": "75d95189339eaac986c8377087d55e491d0be78d92e5712ca2500c9aa3ee188d",
+        "bytes": 12258
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_news_list.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_public_main_js.receipt.json",
+      "record": {
+        "url": "https://www.twse.com.tw/res/js/main.js?cRmf",
+        "label": "twse_public_main_js",
+        "started_utc": "2026-11-05T04:18:50.410324+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "application/javascript",
+        "sha256": "71199f09be305810c1600804c19a14706064e60304a249ae5c3bd2556de94426",
+        "bytes": 128855
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_public_main_js.body"
+    },
+    {
+      "receipt": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_public_news_js.receipt.json",
+      "record": {
+        "url": "https://www.twse.com.tw/res/js/web-news.js?bRRH",
+        "label": "twse_public_news_js",
+        "started_utc": "2026-11-05T04:19:30.593704+00:00",
+        "request_attempts": 1,
+        "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+        "no_retry": true,
+        "http_status": 200,
+        "encoding": "utf8",
+        "content_type": "application/javascript",
+        "sha256": "6d14473fa41468ee6c59b2a9550232540165aec213c79604939840faf306c0fe",
+        "bytes": 2948
+      },
+      "body_local_only": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_public_news_js.body"
+    }
+  ],
+  "old_official_FAQ_and_registrar_source_bodies_reused": true,
+  "new_overlay_local": "DATA/local/c1-target-research-20261026/rights_notice_increment/three_gap_primary_payment_overlay.json",
+  "new_overlay_sha256": "94fa0a3be844ef821abda8f92f1e70aeadb595db490d1788ebe2bdfe4469b0e1",
+  "new_preflight_local": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/three_gap_primary_final_PREFLIGHT.json",
+  "new_preflight_sha256": "05f9a6f13455aaa71aa6a5dc5f10a8e570af5fb19af64dbd3069612403117a1e",
+  "all_evidence_files": {
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/anji_2022_issuer_report_proxy.receipt.json": "814275d087ed89d4b112d6ae360d2a52d7e54e75e79c1aa3a00d1b00b21d98fa",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/anji_meeting_archive.receipt.json": "20bf28ebd559b69a89835f78fe448152a79f47328371a678e2d2d5738aaf91c2",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/cash_preflight.json.gz": "f896183b5d759d603259bd4a02887a289dc0cb0156b4347649153005761d10cf",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_public_api_js.receipt.json": "11fb9f048a0e6dde9886f1c9557c7f70acfa16cd306bda21f6853b3e78bed1cd",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_public_index_js.receipt.json": "a39db0946bf192d2c93b9c7178f96d074177c199c84ecfb64b0eab503e41eca5",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_public_momo_detail.json": "dd11b7b152288850537816a066b0ca71cc1a53cb53d8982e7309c4f77bcf3e49",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_public_momo_detail.receipt.json": "57ca6efff1495518c066db65ac6b3297ca2178a27d8ab485239dfa0d3afdeb2c",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_public_momo_listing.json": "69114442bc46137ff2100002076f22096e0c208699413d6ae41a0ba98a539953",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_public_momo_listing.receipt.json": "96dcf03d1d0eaffb20eb59e925f333b29f141ee4a292d4d4358ea674bede074e",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_public_momo_page.receipt.json": "3b2c1ff1b288b41305b632847e44477db7723fe4dd1cc9f49dc30b3a7849d394",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/fubon_registrar_dividend_index.receipt.json": "4bb662749fa706628ee5db1a994bdc487e41442ebca7c3e2a79eb7ef7f2e72c3",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/gfortune_dividend_index.receipt.json": "031863f465c0ce7d684fb88e180ce2772c71f68b54b06bd4d60fadc964d24abf",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/gfortune_public_agency_js.receipt.json": "9aec2f0b7c83bfc84921086754e5f5fce623609a1e6faf1718317c44a8b02cb8",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/gfortune_public_anji_detail.json": "0e634bacf16af8a0d433c4684f169db0fb31a1da55adb480e2dc92969f8df81d",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/gfortune_public_anji_detail.receipt.json": "15ca5f1b72eff3a150af80da820511a52042c3531f5fce900109fd10e8e3f326",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/gfortune_public_dividend_companies.json": "d7a978f2b030711c9c11d625c5a0a08e6c3f6b59482b2f8403b97ebf8afcf0f4",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/gfortune_public_dividend_companies.receipt.json": "761a7b9ca218d3bb6341941e9733116a97f0d7cc7d3db2b2ee683a8e31470fba",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/momo_source_amount_allowlist_error_20261105.json": "9b13f4dd50dd8e44dda772a9f8b49a92c94af3e35d4282d4dc156d01b433192c",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/source_context.json": "0976d1d96438b411bf7acab67d9671db80347a4c40c7186a41e7d245dd5955c3",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/source_overlay.json.gz": "dedc00727218d2b59d578b139d9ccc1c7debb50cc07e334efb536d2995645b4f",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/tch_typhoon_notice.receipt.json": "6259fe64bf1a2dda48d501da82149b5dcee47138617e2647f4fe444829ce4735",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/three-priority-cash-source-directions-20261105_call.json": "f0577dcdc8bea95a3452bc1a6895c02c61f6d8fb2a52564bb47e6bdf960228a8",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/three-priority-cash-source-directions-20261105_integration.json": "3cb2757275b920b2269e8319ccacd7c38fa895c148761ac8cda98d03a716850b",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/three-priority-cash-source-directions-20261105_packet.json": "ad1d045683c06b655b137baeb2d181d2154986fb61fec44caee3400b87853e00",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/three-priority-cash-source-directions-20261105_receipt.json": "9a4a3c40cb37476c4ef2b9c200d60c3f45d5e765f9bd2e3ddb2e7d3f4e461b50",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/three_gap_direct_code_guard_failure_20261105.json": "0c5586eeca1a996726afa1847323c91643ef242937eee86f0df8ae606cdbd73e",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/three_gap_initial_source_allowlist_error_20261105.json": "d0a0f677655305b441dd89fcc25cf81582d0efd1166640cf1914e9235e908da2",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/three_gap_source_literal_encoding_error_20261105.json": "ed24effc2163e7b41d97c35959389e817d4f32a2328d25dbd7bd5c3f4f380c08",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_jul10_closure_content.receipt.json": "948211dabcc9d545b736f34c8f0d61cf30101a6df85137edc31244b57418a490",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_jul10_closure_detail.json": "af23f921a3376a5aaded78a31e239dd68f3261a741ce3387bb80814803ca06fb",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_jul10_closure_detail.receipt.json": "87db75d00a0062f6f00f44a97718a2bcb0943cdec6ce20d1f961958b2b526d1d",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_jul10_closure_pdf.receipt.json": "829a7663b201493fe47d8058778615b6d9f0ee2f099d0f2dc4679b75d38841a7",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_jul_closure_index.json": "9c3c9c8964c2b2bd00eda402f5f8851563d7e00fcfcbae03e371940bebdc4679",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_jul_closure_index.receipt.json": "7975dc172599d903d72fdf423c7cca03a98627b5560fc4f9e4a5a968242100a6",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_news_list.receipt.json": "78058d8d03aa967114512d73289706e13cbae5d6ccf2b7fd3febfb422b658946",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_public_main_js.receipt.json": "529487e51fbda72aa93d555ebe7ec489dc222af01e930ce130359c0dde5e738d",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/twse_public_news_js.receipt.json": "f2ab00d9fbe80f5988fbd67e23a0fbab2abb0e5f6231368ff61393476ef4eea6",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/fetch_anji_registrar_form_20261105.py": "1fd4989ad8dabf1fe272d4de8e1b8c8d21585c245f203dbbfe333df7244e43f1",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/fetch_three_gap_primary_20261105.py": "a00920efb485020665bd17ff6613024ef9ad4a4bbb754f76c2fa78bc3761254c",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/integrate_momo_registrar_payment_20261105.py": "99a8c9808fe26b3b672841d6b02b8f22203f5e9077e374d38e234faf540a8862",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/integrate_momo_registrar_payment_v2_20261105.py": "cb52846212d7282efee8f1e48d8e0287e29687e9ddeb657814f85a3675f9050b",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/integrate_three_gap_clock_20261105.py": "47e78fb407ef069497f1237236473d7a62f9ec852792a740bff3dbf648f5754a",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/integrate_three_gap_clock_v2_20261105.py": "de258b6426e17f57d2a18fd4802c02155c90f4cb61dc1ce191bb37e2e4b5a3d4",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/integrate_three_gap_clock_v3_20261105.py": "70ac76465d24b701a7fe68bc78e7a87e0a05938d5d014d94dae53937bb89b104",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/integrate_three_gap_clock_v4_20261105.py": "12d2b8d39007de906240439d9e05c3eff22f352ed11aacaef23c3804e2df0ab3",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/prepare_three_gap_sources_20261105.py": "c93d6f44043f407eee42299450cab35f658c32ac35a2712e97cbfa51ec24140d",
+    "RESULTS/c1-target-research-20261026/THREE_GAP_EVIDENCE_20261105/producers/publish_three_gap_evidence_20261105.py": "e7df511247a57b261f0dd07606c495da006a6a0fb28c13f5ce26ce71afc07b29"
+  },
+  "raw_official_pdf_local": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_pdf.body",
+  "raw_official_pdf_sha256": "e5873b1ea8b10d185e0a7a89332cb59a7913ffc2268861146012aef11b79075e",
+  "visual_render_local": "DATA/local/c1-target-research-20261026/three_gap_primary_20261105/twse_jul10_closure_p1.png",
+  "visual_render_sha256": "0d589e76d7909b257b0c69c69689a5b00e8c82e433996617a79ab8da508f145d",
+  "all_source_bodies_local_only_except_small_public_report_JSON": true,
+  "errors_retained": true
+}

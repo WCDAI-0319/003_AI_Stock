@@ -1,0 +1,13 @@
+{
+  "url": "https://www.twnch.org.tw/news/115/1150710_%E9%A2%B1%E9%A2%A8%E6%96%B0%E8%81%9E%E7%A8%BF(%E9%83%A8%E5%88%86%E5%9C%B0%E5%8D%80%E6%94%BE%E5%81%87).html",
+  "label": "tch_typhoon_notice",
+  "started_utc": "2026-11-05T04:18:51.414357+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "text/html",
+  "sha256": "ec74857493e2db73222a4f141bc192a9968c31781c9c06cd7ef98c13bb58d036",
+  "bytes": 4490
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://emstop.fbs.com.tw/dividends/index.html?exrcomp=G2",
+  "label": "fubon_registrar_dividend_index",
+  "started_utc": "2026-11-05T04:27:06.930475+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "text/html",
+  "sha256": "53035aaf7b5a75b70eb594961322f3c0c1cd4420ea9d6b2b1ea6fab8edf85d40",
+  "bytes": 13328
+}

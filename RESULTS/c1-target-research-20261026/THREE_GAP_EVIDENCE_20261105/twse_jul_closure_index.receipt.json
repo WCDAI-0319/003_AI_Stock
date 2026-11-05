@@ -1,0 +1,13 @@
+{
+  "url": "https://www.twse.com.tw/rwd/zh/news/newsList?startDate=20260709&endDate=20260710&tag=%E4%BC%91%E5%B8%82",
+  "label": "twse_jul_closure_index",
+  "started_utc": "2026-11-05T04:19:11.472565+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf-8",
+  "content_type": "application/json",
+  "sha256": "9c3c9c8964c2b2bd00eda402f5f8851563d7e00fcfcbae03e371940bebdc4679",
+  "bytes": 911
+}

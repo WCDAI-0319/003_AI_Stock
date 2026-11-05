@@ -1,0 +1,11 @@
+{
+  "url": "https://www.anjitek.com/data-24750",
+  "label": "anji_meeting_archive",
+  "started_utc": "2026-11-05T04:21:51.612254+00:00",
+  "request_attempts": 1,
+  "status": "UNAVAILABLE_DO_NOT_RETRY",
+  "no_retry": true,
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://emstop.fbs.com.tw/scripts/api.js",
+  "label": "fubon_public_api_js",
+  "started_utc": "2026-11-05T04:28:00.618731+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "text/javascript",
+  "sha256": "4c137e98b5a39e06a5582e092aa090f90f375cfa7891b438c81e13d365e3af6c",
+  "bytes": 165880
+}

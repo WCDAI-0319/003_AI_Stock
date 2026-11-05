@@ -1,0 +1,113 @@
+{
+  "status": "PASS_ONE_CASH_CLOCK_GAP_CLOSED_TWO_REMAIN",
+  "verified_utc": "2026-11-05T04:26:01.440765+00:00",
+  "checks": {
+    "original_clock_rejected": true,
+    "real_public_index_id_and_title": true,
+    "detail_pdf_explicit_link": true,
+    "raw_official_pdf_sha": true,
+    "literal_full_day_closure": true,
+    "existing_official_faq_sha": true,
+    "explicit_same_day_ex_terms_carry_rule": true,
+    "original_explicit_model_mapping": true,
+    "bound_sessions_and_intervening_weekend": true,
+    "registrar_primary_body_sha": true,
+    "registrar_appointment_index_hash": true,
+    "exact_code_to_registrar_company_id": true,
+    "exact_registrar_issuer_E_amount_P_headers": true,
+    "cash_compiled_exact_schedule": true,
+    "only_unprocessed3055_changed": true,
+    "exact335_keys_retained": true,
+    "one_added_cash_component": true,
+    "saved403_account_state_unchanged": true,
+    "CODE_and_tests_unchanged": true,
+    "selected29_now27_cash_components": true
+  },
+  "count": 20,
+  "source_clock_derivation": {
+    "announced_date": "2026-07-10",
+    "effective_trading_session": "2026-07-13",
+    "last_eligible_session_research": "2026-07-09",
+    "closures": [
+      {
+        "date": "2026-07-10",
+        "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69ef76943019f46cb86ae0110.pdf",
+        "sha256": "e5873b1ea8b10d185e0a7a89332cb59a7913ffc2268861146012aef11b79075e",
+        "authority": "exchange"
+      }
+    ],
+    "rule_source_url": "https://www.twse.com.tw/zh/about/suspended_faq.html",
+    "rule_source_sha256": "55bc9e149ad69b33a7d773f3cf5bd5c484f302502724373f5c28bbd95f4daf15",
+    "rule_locator": "Official FAQ question5; originally scheduled ex-right/ex-dividend opening/reference terms apply to next trading session",
+    "original_model_lineage_proof": "SOURCE_CLOCK_LINEAGE_DIAGNOSIS.json",
+    "not_nearest_date_join": true,
+    "source_vintage_certified": false,
+    "literal_issuer_exdate_amendment_saved": false
+  },
+  "primary_pdf": {
+    "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69ef76943019f46cb86ae0110.pdf",
+    "sha256": "e5873b1ea8b10d185e0a7a89332cb59a7913ffc2268861146012aef11b79075e",
+    "local_body": "DATA\\local\\c1-target-research-20261026\\three_gap_primary_20261105\\twse_jul10_closure_pdf.body",
+    "visual_page1_checked": true,
+    "render_sha256": "0d589e76d7909b257b0c69c69689a5b00e8c82e433996617a79ab8da508f145d"
+  },
+  "negative_original": {
+    "original_unmapped": "exact event mapping required; no nearest-date join"
+  },
+  "compiled_terms": {
+    "event_id": "SOURCE_EVENT:3055:2026-07-13",
+    "code": "3055",
+    "ex_at": [
+      "2026-07-13",
+      "PREOPEN"
+    ],
+    "pay_at": [
+      "2026-08-07",
+      "CLOSE"
+    ],
+    "per_share": "0.5",
+    "evidence": [
+      "[\"cash_payment_date\",\"2026-08-07\",\"capital-3055-specific-payment-history\",\"https://agency.capital.com.tw/Bulletin/Payable/1?SPID=8d066bc4-51ff-4abd-b994-f67a48e3a069\",\"01a147fa7f2328c336070b6dc944583d35b7a25e70fb2b302336fcaad0a2a0bb\",\"Exact3055 detail2026 dividend table with explicit header; not last-transfer-date column\"]",
+      "[\"cash_total_per_old_share\",\"0.5\",\"capital-3055-specific-payment-history\",\"https://agency.capital.com.tw/Bulletin/Payable/1?SPID=8d066bc4-51ff-4abd-b994-f67a48e3a069\",\"01a147fa7f2328c336070b6dc944583d35b7a25e70fb2b302336fcaad0a2a0bb\",\"Exact3055 detail2026 dividend table with explicit header; not last-transfer-date column\"]",
+      "[\"real_ex_date\",\"2026-07-13\",\"DERIVED_CLOSURE_CLOCK:3055\",\"https://www.twse.com.tw/zh/about/suspended_faq.html\",\"55bc9e149ad69b33a7d773f3cf5bd5c484f302502724373f5c28bbd95f4daf15\",\"DERIVED per FAQ5 + dated official2026-07-10 closure + bound session calendar; literal announced_date2026-07-10 preserved separately\"]"
+    ]
+  },
+  "capture_at": [
+    "2026-07-09",
+    "CLOSE"
+  ],
+  "parent_overlay_sha256": "080b1442aa60cf9c9caeed62c4d155d8e0b98fb27e792b8dc24377a3329b6156",
+  "new_overlay_sha256": "052da6ae167924cee88a6d0dcdbc846c6ca842444e9b21ce5e0ae1f95e072914",
+  "account_prefix_sha256": "9250d284d7de207dd84860f42ad0f3b4ee80b7ca44e93263784618b8df469c3e",
+  "account_state_sha256": "97c925745ec88fe25fe984322a8b8f6b4a5517138ad51f03bc344a6efec34d31",
+  "new_account_days": 0,
+  "new_full_strategy_accounts": 0,
+  "benchmark_reruns": 0,
+  "full_pair_complete": false,
+  "fraction_assumption_applied": false,
+  "source_helper_integration": {
+    "task_id": "c1-target-research-20261026",
+    "subtask_id": "three-priority-cash-source-directions-20261105",
+    "native_admitted": true,
+    "agent_id": "/root/necessary_notice_discovery_20261104",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "699fefcf64cf01a454075b890f9b3f64b94fa30a4369ce81200fa4c53d642f36",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "UNKNOWN",
+    "observed_effort": "UNKNOWN",
+    "report": "未找到安集目標事件的完整原始公告，也未找到富邦媒現金股利在 2026-07-13 或 07-14 實際支付的直接證據。安集精確金額與富邦媒實際付款日均維持 **UNKNOWN**。\n\n本次執行六項搜尋，未開啟頁面或 PDF；完整請求紀錄已交給主代理。實際模型、推理設定、token 用量及 sandbox 認證均為 UNKNOWN。",
+    "integration_decision": "PENDING_PARENT_REVIEW",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+    "source_terms_adopted": 0,
+    "searches": 6,
+    "opens": 0,
+    "pdf_fetches": 0,
+    "scope_acceptance": "REPORTED_BOUNDED_PUBLIC_ONLY_SEARCH_NO_NEW_QUALIFIED_SOURCE_NOT_EXHAUSTION",
+    "actual_model": "UNKNOWN",
+    "actual_effort": "UNKNOWN",
+    "tokens": "UNKNOWN"
+  }
+}

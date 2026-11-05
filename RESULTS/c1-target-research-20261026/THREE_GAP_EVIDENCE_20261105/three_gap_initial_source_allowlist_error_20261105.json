@@ -1,0 +1,8 @@
+{
+  "error": "source evidence required for cash_payment_date",
+  "producer_sha256": "47e78fb407ef069497f1237236473d7a62f9ec852792a740bff3dbf648f5754a",
+  "reason": "Source projection exposed prior registrar primary pair missing from preflight allowlist; verify existing raw receipt/body and exact table headers then add same already-approved appointed registrar authority",
+  "native_final_already_integrated": true,
+  "account_executions": 0,
+  "overlay_written": false
+}

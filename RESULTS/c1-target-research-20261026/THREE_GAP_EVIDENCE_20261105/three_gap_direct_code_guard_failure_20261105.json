@@ -1,0 +1,8 @@
+{
+  "error": "specific_dividend_page_has_company_name_but_no_literal_3055",
+  "producer_sha256": "70ac76465d24b701a7fe68bc78e7a87e0a05938d5d014d94dae53937bb89b104",
+  "new_method": "Use already saved appointed registrar index exact3055 link to SAME SPID; retain full header and literal name on dividend page",
+  "new_network_requests": 0,
+  "account_executions": 0,
+  "overlay_written": false
+}

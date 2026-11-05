@@ -1,0 +1,13 @@
+{
+  "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d69ef76943019f46cb86bf0111",
+  "label": "twse_jul10_closure_content",
+  "started_utc": "2026-11-05T04:19:21.413101+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "text/html",
+  "sha256": "c8605aeb6692a71bef2d21d5ad1357f3299721335ab23a3abecc6c7715b4646c",
+  "bytes": 11619
+}

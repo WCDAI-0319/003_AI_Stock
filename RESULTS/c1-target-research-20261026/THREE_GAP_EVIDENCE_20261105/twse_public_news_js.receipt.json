@@ -1,0 +1,13 @@
+{
+  "url": "https://www.twse.com.tw/res/js/web-news.js?bRRH",
+  "label": "twse_public_news_js",
+  "started_utc": "2026-11-05T04:19:30.593704+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "application/javascript",
+  "sha256": "6d14473fa41468ee6c59b2a9550232540165aec213c79604939840faf306c0fe",
+  "bytes": 2948
+}

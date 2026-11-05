@@ -1,0 +1,13 @@
+{
+  "url": "https://www.gfortune.com.tw/DEV/GetB3",
+  "label": "gfortune_public_dividend_companies",
+  "started_utc": "2026-11-05T04:27:59.715211+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf-8",
+  "content_type": "application/json",
+  "sha256": "d7a978f2b030711c9c11d625c5a0a08e6c3f6b59482b2f8403b97ebf8afcf0f4",
+  "bytes": 19092
+}

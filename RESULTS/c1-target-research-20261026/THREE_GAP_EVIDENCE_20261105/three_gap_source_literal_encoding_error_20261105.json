@@ -1,0 +1,9 @@
+{
+  "error": "ROOT_POWERSHELL_STDIN_UNICODE_LITERAL_CORRUPTION",
+  "producer_sha256": "de258b6426e17f57d2a18fd4802c02155c90f4cb61dc1ce191bb37e2e4b5a3d4",
+  "repair": "Exact labels expressed by ASCII Unicode code points; source raw UTF8 body untouched",
+  "account_executions": 0,
+  "source_requests": 0,
+  "native_reintegration": 0,
+  "overlay_written": false
+}

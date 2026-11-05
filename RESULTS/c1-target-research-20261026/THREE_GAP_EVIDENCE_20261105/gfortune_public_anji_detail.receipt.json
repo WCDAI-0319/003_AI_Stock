@@ -1,0 +1,19 @@
+{
+  "url": "https://www.gfortune.com.tw/DEV/GetB2",
+  "method": "POST_PUBLIC_READ_ONLY_DIVIDEND_MODAL",
+  "request_fields": {
+    "id": "8H"
+  },
+  "company_code": "6477",
+  "public_company_directory_sha256": "d7a978f2b030711c9c11d625c5a0a08e6c3f6b59482b2f8403b97ebf8afcf0f4",
+  "public_client_sha256": "33c4e130d2e72ce252b2b4d97fd23fc1a339521722051007f36a0f90fbdbcbde",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PUBLIC_REGISTRAR_TERMS_PENDING_YEAR_AND_UNIT_REVIEW",
+  "started_utc": "2026-11-05T04:29:15.874725+00:00",
+  "user_cookies_or_credentials_accessed": false,
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf-8",
+  "sha256": "0e634bacf16af8a0d433c4684f169db0fb31a1da55adb480e2dc92969f8df81d",
+  "bytes": 284
+}

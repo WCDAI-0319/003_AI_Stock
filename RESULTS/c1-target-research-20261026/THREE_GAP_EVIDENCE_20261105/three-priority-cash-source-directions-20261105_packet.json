@@ -1,0 +1,93 @@
+{
+  "task_id": "c1-target-research-20261026",
+  "role": "read_only_reviewer",
+  "read_scopes": [
+    "RESULTS/c1-target-research-20261026/RIGHTS_ISSUER_PRIMARY_REVIEW.md"
+  ],
+  "write_scopes": [],
+  "dependencies": [],
+  "completed_dependencies": [],
+  "parallel_independent": true,
+  "current_main_configuration": {
+    "profile": "SOL_HIGH",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high"
+  },
+  "existing_agent": {
+    "agent_id": "/root/necessary_notice_discovery_20261104",
+    "status": "completed",
+    "saved": true,
+    "context_fit": true,
+    "requested_configuration": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium"
+    },
+    "can_reconfigure": false
+  },
+  "expected_tokens": "UNKNOWN",
+  "expected_wall_seconds": "UNKNOWN",
+  "subtask_id": "three-priority-cash-source-directions-20261105",
+  "objective": "Two issuer gaps only:6477 Anji E2020-08-03 needs full primary or already-approved complete issuer-announcement transcript with precise cash amount/composition and/or explicit P2020-08-31; market tables show .9566 truncation versus .9567 rounding, neither amount admitted.8454 momo E2026-06-11 cash10 needs actual conditional payment outcome: full issuer5/27 notice originalP7/13, full issuer7/9 notice only if typhoon disrupts clearing/bank operations P7/14 otherwise7/13. Need primary outcome or actual bank/clearing operations evidence for7/13, not just exchange closure7/10. Root handles3055 official exchange closure; do not research3055/2027. Public web ONLY, max6 genuinely new targeted queries across both issuers and4 distinct full-page opens;0PDF retrieval, return real discovered original PDF URL if useful. No local raw/source/account/panel reads, writes, Git, subagents, MOPS/browser/settings/login/private API, guessed URLs/IDs or any denied URL retry. Prior6477 issuer annual GET403 and TWSE detail unavailable: do not retry. Already read ToAlpha6477filings and stock.itw6477 full rows (.9567/P8/31), PChome (.9566), Goodinfo full schedule (.957/P8/31); no need reopen/research tables. Prior queries to avoid include Anji109 .9566; Anji2020 ex-record-date .9567; Anji109/07/17 dividend; Anji .9567 August31; Anji per-share109year8month31; Anji2020/07/17 ex-date; Anji2020 7 17 ex-date .9566; Anji109 .956682; Anji109/08/31; momo115 P7/14; momo115/07/13 dividend; momo2026 actual cash dividend payment. Use distinct precise source directions beyond these. Never promote isolated snippets or year-only matches. Return one concise Markdown report with full exact literal relevant clauses/URL/locator, search/open log, and bounded negative findings if no result. Root sole source adjudicator and Writer. Requested Terra medium preserved, effective model/effort/tokens UNKNOWN.",
+  "deliverable": "New primary or full issuer-transcript directions for precise6477/2020 terms and8454/2026 conditional payment outcome; exact request log, no source adoption",
+  "completion_criteria": [
+    "At most6 new targeted searches and4 distinct opens;0PDF/local/account/Git/write access",
+    "No denied URL or already-exhausted market-table reread",
+    "Separate actual outcome, conditional notice and unrelated bank/exchange facts"
+  ],
+  "decomposition_reason": "Independent public source work for two remaining cash gaps while original root retrieves exact primary exchange closure and applies existing clock method.",
+  "reuse": "Reuse completed saved necessary_notice_discovery_20261104 with requested Terra medium configuration verified from prior packet; no main configuration switch.",
+  "route": {
+    "kind": "research",
+    "profile": "TERRA_MEDIUM",
+    "requested_model": "gpt-6.1-terra",
+    "requested_reasoning": "medium",
+    "reason": null,
+    "skills": [
+      "research"
+    ],
+    "automatic": true,
+    "work_class": "L2",
+    "eligible_profiles": [
+      "TERRA_MEDIUM"
+    ],
+    "recommended_main_work_class": "L3",
+    "recommended_main_profile": "SOL_HIGH",
+    "recommended_main_model": "gpt-6.1-sol",
+    "recommended_main_effort": "high",
+    "main_recommendation_reason": "Original root sole source admissibility and event/accounting integration",
+    "fix_priority": null,
+    "fix_reason": null,
+    "governance_impact": null,
+    "requires_user_decision": false,
+    "execution_allowed": true,
+    "authorization_changed": false,
+    "task_id": "c1-target-research-20261026",
+    "mapping_digest": "96355a9de108e376f73a2e6347df85e677c124195e28b847f96b1b0c4b55db5b",
+    "runtime_plan_digest": null,
+    "configuration_source": "current_mapping",
+    "resolution_reused": false,
+    "native_work_started": false,
+    "observed_runtime": null,
+    "jev": {
+      "status": "not_requested"
+    },
+    "jev_triggers": [],
+    "note": "Runtime request only; task scope and actual host admission remain separate."
+  },
+  "dispatch_required": true,
+  "ready_to_dispatch": true,
+  "schedule": "parallel",
+  "reuse_decision": "reuse_requested_configuration",
+  "runtime_configuration_certification": "UNKNOWN",
+  "delegation_triggers": {
+    "parallel_independent": true,
+    "different_requested_configuration": true
+  },
+  "native_work_started": false,
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "native_agent_id": null,
+  "host_scope_enforcement": "read/write contract; host sandbox not certified",
+  "packet_sha256": "ff8075952e1c15b00ec82a753418fb8237571a2a1c3d750009e118afd292b849"
+}

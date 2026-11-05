@@ -1,0 +1,11 @@
+{
+  "url": "https://www.entrust.com.tw/upload/entrust/otherInfo/202207_6477_B05_20220713_085946.pdf",
+  "label": "anji_2022_issuer_report_proxy",
+  "started_utc": "2026-11-05T04:30:03.494381+00:00",
+  "request_attempts": 1,
+  "status": "UNAVAILABLE_DO_NOT_RETRY",
+  "no_retry": true,
+  "error_type": "HTTPError",
+  "error": "HTTP Error 404: Not Found",
+  "http_status": 404
+}

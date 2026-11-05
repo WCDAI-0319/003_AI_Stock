@@ -1239,3 +1239,26 @@ Using research and dispatching-parallel-agents skills for one public-source help
 
 status: RUNNING
 writer_stopped: false
+
+
+## 2026-11-05 three priority cash gaps: two resolved using direct primary sources
+
+Accepted258de955899d5ed3216e47821ee659aa94cdd77c actuallypushed/remotematched. OriginalWriter/INPUT/thread/SOL_HIGH kept. Actualsource increment3055 and8454 only, selected29 cash26->28/gaps3->1; original334 cash111 plus previously necessary2030 one =335rows/112cash,16explicitzero,207cashgaps. Complete335cashpreflight freshly recompiled; original keys and all other events unchanged. Own403day/1043fill prefix and complete resume-state hashes unchanged,0new accountdays/old-wallet or0050 replays. Full events and fullstrategy-vs0050 still incomplete, no comparative return invented.
+
+3055: root navigated actual official investor-news link->TWSE public news form/client->exact returned newsID->detail explicit PDF path, no guessed document IDs/private API/auth/cookies/denied URL retry. New direct officialPDF e5873b1ea8b10d185e0a7a89332cb59a7913ffc2268861146012aef11b79075e says115/7/10 concentratedmarket full-day closure, rootrendered/visuallycheckedpage1. Existing officialFAQ5 and original explicit model mapping give declared research effective7/13/eligible7/9CLOSE; literalissuer7/10 retained separately, no literalamendednotice claim. Qualified appointedCapital directory3055->sameSPID exact named detail /0.5/E7/10/R7/18/P8/7; fullheader checked and primarypair added to missing allowlist.20source/integrationchecksPASS, actualunchangedcashadapterPASS.
+
+8454: root discovered appointedFubon primarypublic directory keyword8454->J5, ordinary publicclient-declared detail17historyrecords; sourceexactcompany8454/J5/27365925 and unique E115/6/11/R6/17/P7/13 cash10000 per1000=existing10. No change ofcashrate. Under existingbf2e4fb ordinary primaryhistorical-source priority, retrospective payment clock selects currentregistrarhistory7/13CLOSE; prior issueroriginal7/13 andconditional7/14 fields unchanged, conditionactualoutcome/revisionclock/firstvintage/bankreceipts UNKNOWN. This is not secondarytable override or inferred bankopen.21source/integrationchecksPASS, actualcashadapterPASS. New primaryamountclaim also fixes priorcash_total source-pair allowlistgap while preserving same10 and oldDOMclaims.
+
+6477/2020 remainsUNKNOWN: newissuerdata24750GET403 and distinct2022report publicproxyURLGET404 retained/no retry; priorIR/2021annual/TWSEdetail denials unchanged. Official saved2020calendar hasreferenceprices butno explicitcash, no pricedifference inference. AppointedGfortune directory public6477->8H; observedpublicclient rowId->normalanonymousread-onlyPOST returns only2026/115 E7/10/cash.35/P7/31, nottarget2020. No hiddenyearparameter/IDenumeration, no borrowed2026terms, no .9566/.9567 guess. This retained prioritygap is not assumed a mandatory own-account event until actual2020 owneligibility known. No allwebsourcesexhaustedclaim, no need to askuser for unavailable localfiles again.
+
+TCHprimarynotice saved: onlypartialregionalreturned-checkrelief, notMomo actualpaymentconditionproof; excluded. OtherETFdelay notices and brokerreporttables leads notadopted. All exact sourceGET/POST/rawhash/JSfieldmapping receipts in THREE_GAP_SOURCE_MANIFEST and compact THREE_GAP_EVIDENCE; rawHTML/client/PDF staylocal. Publicreport endpoints and formparameters came fromactualpublic UI/client; no credentials/authheader/usercookies/login/settingschange. Incidental othercompany/yearrows contextonly, notnew market/signaldata.
+
+Reused originalTerra medium helper once forbounded6477/8454 publicdirections:6searches/0opens/0PDF/0newadoptedterms, actualFINAL canonicalbound/consumedonce completion699fefcf64cf01a454075b890f9b3f64b94fa30a4369ce81200fa4c53d642f36. Root alone found/admitted direct official/registrar results. Requested L2TERRA_MEDIUM snapshot matches currentmapping; actualmodel/effort/tokensUNKNOWN; no newagent/Astra/mainmodelchange. Sourcebuild guards caught missing oldregistrar allowlist, PowerShell literalencoding, absenceofliteralcode onspecificnamedpage, and oldMomoDOM amountallowlist. Failedproducer/errorrecords retained; exactsourcecode->SPID chain and newverifiedsamevalue primaryclaim corrected inputs.0networkdenialretries/0accountreplays, no guardrelaxation.
+
+CODE/tests unchanged since47c6fc8; exact105affectedtests/package/completed0050 reused,0testreruns/CI. Newreports THREE_GAP_SOURCE_REPORT, THREE_GAP_FINAL_STATUS_29, THREE_GAP_3055_CLOCK_VERIFICATION, THREE_GAP_MOMO_PAYMENT_VERIFICATION, THREE_GAP_DELIVERY_VERIFICATION and SOURCE_MANIFEST; latestlocaloverlay rights_notice_increment/three_gap_primary_payment_overlay.json and localpreflight three_gap_primary_20261105/three_gap_primary_final_PREFLIGHT.json ready forfuture-only identity rebind. No nextbookstage started. Original403prefix/state and 2027deliveryfacts remain intact. Current actualbookblocker remains2027 E2018/8/24 free425whole+.88fraction; pending substantive fractionpolicy not approved by So it inthree-gapcontext and notapplied. No ordinarysourcechoice/policyB/option1/tablepermission/GO re-ask.
+
+status: BLOCKED
+writer_stopped: true
+goal_met: false
+completion_sha: null
+stop_basis: OWN2027_FRACTION_POLICY_PENDING_WITH_RETAINED6477_2020_PRIMARY_SOURCE_GAP

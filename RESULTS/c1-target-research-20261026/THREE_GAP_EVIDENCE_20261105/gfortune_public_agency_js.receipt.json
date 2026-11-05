@@ -1,0 +1,13 @@
+{
+  "url": "https://www.gfortune.com.tw/Scripts/new/agency.js",
+  "label": "gfortune_public_agency_js",
+  "started_utc": "2026-11-05T04:27:33.143230+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "application/javascript",
+  "sha256": "33c4e130d2e72ce252b2b4d97fd23fc1a339521722051007f36a0f90fbdbcbde",
+  "bytes": 27214
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d69ef76943019f46cb86ae0110.pdf",
+  "label": "twse_jul10_closure_pdf",
+  "started_utc": "2026-11-05T04:19:47.044910+00:00",
+  "request_attempts": 1,
+  "status": "RETRIEVED_PRIMARY_OR_OFFICIAL_PUBLIC_NAVIGATION_PENDING_QUALIFICATION",
+  "no_retry": true,
+  "http_status": 200,
+  "encoding": "utf8",
+  "content_type": "application/pdf",
+  "sha256": "e5873b1ea8b10d185e0a7a89332cb59a7913ffc2268861146012aef11b79075e",
+  "bytes": 112268
+}

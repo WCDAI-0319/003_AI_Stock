@@ -1,5 +1,7 @@
 # 目前狀態
 
+**2026-11-05：三筆現金缺口已解兩筆，優先29筆28可接線／1缺口。** 蔚華科取得證交所7/10全日休市原PDF，按既有官方FAQ方法建立7/13研究時鐘；富邦媒以受託股務同事件歷史紀錄採7/13付款，保留條件式7/14及銀行實收／修訂時鐘UNKNOWN。兩筆實際cash adapter PASS，20及21項來源檢查；335列現金112，原334中111＋必要自有2030一筆。安集2020原件仍受403／404及股務只供2026資料限制，未猜率／借年份。403日／1,043筆帳本及resume state保持，0重跑／新增日；CODE/tests不變，105項／package／0050精確復用。完整比較仍待大成鋼畸零權益政策，原Writer保存停止／goal=false／completion_sha=null。[本批報告](../RESULTS/c1-target-research-20261026/THREE_GAP_SOURCE_REPORT_20261105.md)／[逐筆矩陣](../RESULTS/c1-target-research-20261026/THREE_GAP_FINAL_STATUS_29_20261105.csv)。以下為歷史階段。
+
 **2026-11-05：已採批准的完整公開付款表格，完整比較待畸零權益政策。** 優先29筆現金26可接線／3缺口；原334筆現金109，加新帳真正自有2030事件1筆，合計335列／110現金元件。新帳保存403日到2018-08-23、1,043筆成交，原136日前綴保持／只續267日；獨立現金／股數／NAV通過。下筆2027自有10,647股應得425整股＋0.88股畸零權益；整股交付／上市9/27已核，畸零折現規則／付款時點UNKNOWN，有限研究假設待決、尚未採用。修正raw action隔離漏傳，105項受影響測試及package PASS；四次helper FINAL含一次root抄參偏差，canonical guard拒絕並保留，未冒稱全PASS或effective模型。原Writer保存停止，完整配對及goal未完成，completion_sha=null；瀏覽器啟用不再是已批准表格路徑前置。[本批報告](../RESULTS/c1-target-research-20261026/SECONDARY_CONTINUATION_REPORT_20261105.md)／[一項待決取捨](../RESULTS/c1-target-research-20261026/FRACTION_RESEARCH_DECISION_20261105.md)。以下為歷史階段。
 
 **2026-11-05：原件新補5筆付款，完整比較仍未完成。** 優先29筆現金18通過／11缺口，全334列現金99可接線；16項來源／身分檢查PASS，未重播136日／183筆自身帳本。下一事件嘉澤2017-07-27自有423股缺付款證據；正常MOPS公告瀏覽器被Work設定停用、一般讀取受限，未繞過或採未批准第三方日期。原Writer保存外部阻塞／completion_sha=null。[原件與精確接續位置](../RESULTS/c1-target-research-20261026/PRIMARY_RECOVERY_REPORT_20261105.md)。

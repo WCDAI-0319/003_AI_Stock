@@ -1,0 +1,60 @@
+{
+  "status": "PASS_TWO_OF_THREE_PRIORITY_CASH_GAPS_RESOLVED_ONE_ORIGINAL_SOURCE_BLOCKED",
+  "verified_utc": "2026-11-05T04:35:59.474366+00:00",
+  "all335_components_freshly_recompiled": true,
+  "source_rows": 335,
+  "original334_keys_unchanged": true,
+  "new_necessary_events_this_batch": 0,
+  "only_two_unprocessed_event_changes": [
+    [
+      "8454",
+      "2026-06-11"
+    ],
+    [
+      "3055",
+      "2026-07-13"
+    ]
+  ],
+  "cash_counts": {
+    "COMPILED_CASH_COMPONENT_ONLY": 112,
+    "EXPLICIT_ZERO_CASH_COMPONENT_NOT_REQUIRED": 16,
+    "CASH_COMPONENT_NOT_COMPILED": 207
+  },
+  "original334_cash_components": 111,
+  "necessary_extra_cash_components": 1,
+  "selected29_cash_components": 28,
+  "selected29_cash_gaps": 1,
+  "remaining_event": [
+    "6477",
+    "2020-08-03"
+  ],
+  "new_account_days": 0,
+  "old_account_replays": 0,
+  "benchmark_reruns": 0,
+  "full_strategy_accounts_completed": 0,
+  "full_pair_complete": false,
+  "goal_met": false,
+  "original403_prefix_sha256": "9250d284d7de207dd84860f42ad0f3b4ee80b7ca44e93263784618b8df469c3e",
+  "original403_resume_state_sha256": "97c925745ec88fe25fe984322a8b8f6b4a5517138ad51f03bc344a6efec34d31",
+  "CODE_and_tests_unchanged_since": "47c6fc87f9a08f401f559fac633ff41bd5697e8e",
+  "prior105_tests_and_package_reused": true,
+  "tests_rerun": 0,
+  "package_rerun": 0,
+  "code_clock_adapter_modified": false,
+  "raw_OFFICIAL_PDF_visual_page1_checked": true,
+  "source_projection_and_primary_historical_choice_not_literal_amended_notice_or_bank_receipt": true,
+  "issuer_conditional_payment_fields_retained": true,
+  "fraction_assumption_pending": true,
+  "fraction_assumption_applied": false,
+  "native_helper_FINAL_once_verified": true,
+  "native_helper_completion_digest": "699fefcf64cf01a454075b890f9b3f64b94fa30a4369ce81200fa4c53d642f36",
+  "helper_source_terms_adopted": 0,
+  "actual_helper_model_effort_tokens": "UNKNOWN",
+  "main_requested_snapshot": "SOL_HIGH",
+  "main_effective": "UNKNOWN",
+  "astra_requested": false,
+  "new_market_or_signal_datasets": 0,
+  "CI": "NOT_RUN",
+  "LIVE": "NOT_RUN",
+  "manifest_sha256": "93b67600e178d0f69fbfe53f7bc36607728bcf66f33851d4310ee814282aaad6"
+}
