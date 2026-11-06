@@ -7,6 +7,7 @@ description: Use for multi-step implementation, native subtask dispatch or resum
 
 1. **接手**：讀[DISPATCH_CONTRACT](../../CENTRAL/DISPATCH_CONTRACT.md)及固定INPUT／STATE／同TASK。列目標、必要差異、可精確復用成果及完成界線；原Writer按契約先同步一次接受回執。INPUT已發布保持原bytes，新增指示的優先序與排除範圍留TASK。
 2. **工作包**：依可獨立驗收交付切分，列讀寫範圍、依賴、角色、驗收與共享資料負責者。比較單線／可行拆法的重讀、衝突、計算依賴、轉述整合、牆鐘／tokens；估計與實測分列，UNKNOWN不補數。單Writer／共享資料計算一次；同級零碎步驟合包，不逐grep／檔案重派。
+   - **證據分級**：依 [PROJECT_DATA_TRUST_POLICY](../../DATA/PROJECT_DATA_TRUST_POLICY.md) 區分探索、定版與紙上／LIVE；先算現持股／候選績效材料性，再補來源。局部缺口只擋該比較或正式 KPI，不為舊公司行動／CI 沒跑停止不相依工作；研究結果須明確標記代理，不修改現行任務或定版身份。
 3. **配置**：同批工作一次分類，固定同TASK runtime_plan／mapping_digest與解析請求快照；治理另記fix_priority／fix_reason／governance_impact。主Agent維持既有default／上級指定；升級只限具體子工作，按契約L4／L5差異與L6邊界辦理。只有範圍／難度實質改變才重判，接受快照續作不從新映射倒改舊請求。
 4. **派出**：按契約的安全並行OR不同所需配置處理，依賴未滿則順序、scope衝突重切。先核適任既有Agent的完成／保存／上下文及完整requested配置；可復用才followup。無合適者才spawn，不能更配不假稱effective已變。把同TASK spec交prepare_subtask；packet不是宿主已啟動，Jev依唯一合法選項規則skip，不為展示呼叫。
 5. **原生執行**：從原harness本回合取`{native_tool,evidence_ref,parameters}`真實Schema，呼叫prepare_native_call。主Agent親自執行原生工具完整arguments一次；spawn明示解析model／reasoning_effort／fork_turns=none，followup只用宿主真實target／message欄位。缺工具／配置能力記BLOCKED_NATIVE，未知／拒絕先保存查證，不改參數或nonce盲重送。必要raw回執存同TASK的DATA/local忽略目錄，公開證據剔除憑證／本機敏感資料。
