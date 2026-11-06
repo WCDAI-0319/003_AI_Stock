@@ -1605,3 +1605,10 @@ paper_trial_first_plan_tickets: 11
 paper_trial_first_day_fills: NOT_OCCURRED
 paper_trial_spreadsheet_library_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
 paper_trial_native_acceptance: UNKNOWN_NOT_YET_CONFIRMED
+
+
+## 2026-11-07 使用者維持原拆票並要求上傳既有情境
+
+User explicitly cancelled proposed one-ticket-per-stock comparison and retains original board/odd split. No strategy parameter or rule changed, no alternative backtest. Published earlier discussed 11/6 strictly conservative illustrative scenario as SENSITIVITY_20261106_CONSERVATIVE.md/.json: only 1416 board3000 assumed at13.50, other ten tickets assumed unfilled, close16.35, fixed35bps buy fee141.75, economic cash959358.25, T+2 payable40641.75, NAV1008408.25, PnL8408.25 (+0.840825%). Five other securities opened at their bound daily lower limits; this does not prove those orders could never fill, the assumption is not an actual execution record or a lower bound. Official 11/6 fullmarket response, date/fields/price, original11-ticket plan and Decimal reconciliation verified; source digest/captureclock recorded. No orders sent, no originalaccount/ledger/state or prior historical book edited.
+
+Scope is uploading an existing illustrative sensitivity only, not admission, execution or completion of published d0b340b 11/6–11/30 paper-trial increment. Native acceptance for that separate increment remains UNKNOWN; no fabricated formal11/6 fills, next-day plan or unverified benchmark. Fixed Library workbook remains inaccessible from this session and is not updated. Formal strategy execution rules, 19calculation sources and FREEZE preserved. Existing five-day counterfactual remains separate; prior all11-fill OHLC proxy remains a distinct unverified assumption.

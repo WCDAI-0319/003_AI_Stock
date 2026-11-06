@@ -1,0 +1,42 @@
+{
+  "schema": "sensitivity_20261106.v1",
+  "status": "ILLUSTRATIVE_ASSUMPTION_NOT_CONFIRMED_FILL_NOT_FORMAL_PAPER_ACCOUNT",
+  "date": "2026-11-06",
+  "currency": "TWD",
+  "unit": "TWD",
+  "initial_cash": "1000000",
+  "assumption": "Only 1416 board 3000 shares assumed filled at 13.50; all other 10 tickets assumed unfilled for entire day; not a claim about actual feasibility or a lower bound",
+  "split_policy": "ORIGINAL_BOARD_AND_ODD_LOT_UNCHANGED",
+  "fills": [
+    {
+      "code": "1416",
+      "venue": "BOARD",
+      "quantity": 3000,
+      "price": "13.50",
+      "fee": "141.75",
+      "settlement_date": "2026-11-10",
+      "status": "ASSUMED_NOT_VERIFIED"
+    }
+  ],
+  "assumed_unfilled_tickets": 10,
+  "bank_cash_before_T2": "1000000",
+  "trade_payable_T2": "40641.75",
+  "economic_cash": "959358.25",
+  "mark_price": "16.35",
+  "share_market_value": "49050.00",
+  "nav": "1008408.25",
+  "pnl": "8408.25",
+  "return_pct": "0.840825",
+  "actual_orders_sent": 0,
+  "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261106&type=ALLBUT0999&response=json",
+  "source_sha256": "640803a29e0ec937e96cbcc8b054ba36063f73acb852aa35336bb7ac62c59262",
+  "source_captured_utc": "2026-11-06T17:17:49.192922+00:00",
+  "source_order_sha256": "ed2d9167918165c3b8cd2a12f947ca2503308bf297b7a549c380ee1f54228ad0",
+  "other_five_limit_down_open_codes": [
+    "2466",
+    "2468",
+    "4526",
+    "4720",
+    "7711"
+  ]
+}
