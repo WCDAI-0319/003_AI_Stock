@@ -1,13 +1,13 @@
 # paper-20261106-fill-pnl-20261107
 
 task_id: paper-20261106-fill-pnl-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_AND_ADMITTED
 executor: C_AIStock_2 / Codey
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 writer: C_AIStock_2
-native_codex_started: false
-accepted_input_blob_sha: null
+native_codex_started: true
+accepted_input_blob_sha: 39a2f8629c97da056d9256d51b5fca777d51b4a1
 completion_sha: null
 predecessor: c1-target-research-20261026 (BLOCKED; writer_stopped=true)
 repo: WCDAI-0319/003_AI_Stock
@@ -28,3 +28,11 @@ branch: main
 
 ## Acceptance
 六檔逐檔收益與總收益、11 票逐票成交、現金／NAV 勾稽及同一固定表更新版本有真實證據；缺資料則不得宣稱完成，提供明確最小缺口。首選延續原 C2 認證的同一原生 Codex 對話；GitHub 發布僅為待原生受理，不是已執行。
+
+
+## Original native Writer admission
+
+Accepted 2026-11-06T17:27:09.144221+00:00 by current user DO in original C_AIStock_2 thread. Input blob39a2f8629c97da056d9256d51b5fca777d51b4a1 and predecessor identity preserved; fixed original split policy, no actual orders. Sole shared account Writer. Requested SOL_HIGH remains stated intent; actual model/effort UNKNOWN. Use official source and conservative fill evidence; 11/06 daily OHLC alone cannot establish individual queue or odd-lot execution. Fixed Library workbook must be read at latest version before write; if inaccessible deliver verifiable patch without claiming workbook update. No unrelated strategy/CI/US/live.
+
+status: RUNNING
+writer_stopped: false

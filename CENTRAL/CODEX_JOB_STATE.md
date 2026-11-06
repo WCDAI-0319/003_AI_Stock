@@ -1,20 +1,20 @@
 # Codex Job State — Current 2026-11-07
 
 task_id: paper-20261106-fill-pnl-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 39a2f8629c97da056d9256d51b5fca777d51b4a1
 task_path: RESULTS/paper-20261106-fill-pnl-20261107/TASK.md
 report_path: RESULTS/paper-20261106-fill-pnl-20261107/REPORT.md
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 39a2f8629c97da056d9256d51b5fca777d51b4a1
 completion_sha: null
 backtest_executed: false
 paper_fill_executed: false
