@@ -91,3 +91,9 @@ key只由真正Jev呼叫時依既有loader從程序環境或gitignored本機設�
 Project Agent 負責診斷與原範圍修復；交接列原因、已試方法、可查證據、精確缺口及最小解法。既有 ClawCommander 負責協調，超出權限的決策交使用者；不新增 supervisor、writer 或進度帳。原 task 已 COMPLETE／terminal 不重跑；下一個主線增量依原GO與已發布範圍判斷，不從COMPLETE推導無限授權；accepted/already_running 只觀察，unknown 或拒絕不重送。僅可證先前未受理且目前原授權有效時，沿既有 once/native receipt 路徑處理。
 
 同 task／logical step／cause 的嘗試保留原 ledger，首次加 retry 共三次；request、session、model 或 plan 改名不歸零。reset 須由既有上層以原因已排除或可驗證的新方法背書並保留歷史；權限／資料／斷線缺口不藉模型升級解決，reset 不解封 unknown、terminal 或被拒絕的工作。
+
+## 研究證據 Gate 與跨市場派工（不新設關卡）
+
+依 [PROJECT_DATA_TRUST_POLICY](../DATA/PROJECT_DATA_TRUST_POLICY.md) 三級驗收。派工前先將缺口標為「只影響某候選／某正式 KPI／某紙上成交」或「確實違法、前視、關鍵資料不可信」，不得將局部來源不齊、歷史 334 筆權益未全補、CI 未跑等直接當成整個研究停止。只讓受影響的成果保持 CANDIDATE／UNVERIFIED／BLOCKED_SCOPE，其他已授權工作可自主推進。新 Champion/FREEZE/LIVE 仍按既有正式授權與必要驗收，不暗降標準。
+
+每批研究先核已存成果與錯誤根因、材料性（實際曝險／NAV／策略排序敏感度），只對明確有影響的差異派工；同一 Writer、同級合包、現存 Agent 優先、回執獨立驗。003 對 004 只分享治理觀念，不調用其美股資料、帳務或回執；002 GIM 不是 003 的治理或策略輸入。既有已接受 INPUT/TASK、原 runtime snapshot、舊失敗與已停工狀態不追溯改寫。
