@@ -1,0 +1,12 @@
+﻿date,code,name,side,venue,planned_quantity,limit_twd,regular_market_open_twd,regular_market_low_twd,regular_market_high_twd,regular_market_close_twd,fill_status,filled_quantity,fill_price_twd,fees_twd,pnl_twd,reason
+2026-11-06,2466,冠西電,BUY,BOARD,1000,294.5,268.00,268.00,310.00,299.00,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,2466,冠西電,BUY,ODD_INTRADAY,186,294.5,268.00,268.00,310.00,299.00,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,4526,東台,BUY,BOARD,4000,53.9,49.05,49.05,52.40,49.35,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,4526,東台,BUY,ODD_INTRADAY,992,53.9,49.05,49.05,52.40,49.35,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,2468,華經,BUY,BOARD,2000,58.4,53.10,53.10,64.60,60.20,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,2468,華經,BUY,ODD_INTRADAY,122,58.4,53.10,53.10,64.60,60.20,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,4720,德淵,BUY,BOARD,3000,29.7,27.00,27.00,28.00,27.10,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,4720,德淵,BUY,ODD_INTRADAY,227,29.7,27.00,27.00,28.00,27.10,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,1416,廣豐,BUY,BOARD,3000,14.75,13.50,13.50,16.35,16.35,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,1416,廣豐,BUY,ODD_INTRADAY,892,14.75,13.50,13.50,16.35,16.35,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.
+2026-11-06,7711,永擎,BUY,ODD_INTRADAY,71,620.0,565.00,565.00,595.00,565.00,UNKNOWN,,,,,No order queue or odd-lot execution evidence; ordinary OHLC does not establish this ticket fill.

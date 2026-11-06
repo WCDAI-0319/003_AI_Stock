@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-07
 
 task_id: paper-20261106-fill-pnl-20261107
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md
@@ -21,7 +21,7 @@ paper_fill_executed: false
 spreadsheet_updated_by_codex: false
 ci: NOT_RUN
 
-原長期研究單 c1-target-research-20261026 已 BLOCKED、writer_stopped=true；以下完整舊 State 只作歷史證據保留。新工單要求核 11/06 原 11 票成交及六檔／總 NAV，更新 Library 固定表；不改策略、不送真單。GitHub 已發布但原生 Codex 尚未受理，不宣稱開始或完成。
+原長期研究單 c1-target-research-20261026 已 BLOCKED、writer_stopped=true；以下完整舊 State 只作歷史證據保留。新工單要求核 11/06 原 11 票成交及六檔／總 NAV，更新 Library 固定表；不改策略、不送真單。原生 Writer 已受理並核實官方行情；個別成交與固定 Library 表仍無法驗證，詳見 REPORT。
 
 ---
 

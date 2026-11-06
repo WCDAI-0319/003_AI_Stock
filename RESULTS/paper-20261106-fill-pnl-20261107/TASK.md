@@ -1,7 +1,7 @@
 # paper-20261106-fill-pnl-20261107
 
 task_id: paper-20261106-fill-pnl-20261107
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_AND_ADMITTED
 executor: C_AIStock_2 / Codey
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -34,5 +34,10 @@ branch: main
 
 Accepted 2026-11-06T17:27:09.144221+00:00 by current user DO in original C_AIStock_2 thread. Input blob39a2f8629c97da056d9256d51b5fca777d51b4a1 and predecessor identity preserved; fixed original split policy, no actual orders. Sole shared account Writer. Requested SOL_HIGH remains stated intent; actual model/effort UNKNOWN. Use official source and conservative fill evidence; 11/06 daily OHLC alone cannot establish individual queue or odd-lot execution. Fixed Library workbook must be read at latest version before write; if inaccessible deliver verifiable patch without claiming workbook update. No unrelated strategy/CI/US/live.
 
-status: RUNNING
-writer_stopped: false
+status: BLOCKED
+writer_stopped: true
+
+
+## Evidence and blocker
+
+Official market bars and ex-right snapshot verified; eleven original tickets preserved. Execution, per-name PnL and NAV remain UNKNOWN because the bar data cannot establish the ticket queue or odd-lot matching. Fixed Library workbook is not accessible in this session; semantic patch and report were saved, not applied. See REPORT.md and WORKBOOK_PATCH.json. No CI or live trades.
