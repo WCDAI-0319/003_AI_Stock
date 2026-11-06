@@ -21,3 +21,9 @@ Git保存文件／程式修訂；Git無法恢復的唯一資料才需實體備�
 API key只在真正Jev呼叫時按既有loader讀程序環境或gitignored本機設定所指既有.env，值只留Adapter私有記憶體／認證header。不改全域環境、不放程式、TASK、CI secrets或日誌；普通route／guard／狀態不讀憑證。Jev只接任務摘要及允許選項，不外傳raw行情或完整帳戶。不申請／購買新key。
 
 任務生命週期、派工、路由、原生回執及故障接續由[DISPATCH_CONTRACT](DISPATCH_CONTRACT.md)管理；操作清單用[Planner](../SKILLS/execution-planner/SKILL.md)。本文件只管理寫入、Git、資料保存與檢查邊界。
+
+## 研究治理的執行邊界
+
+研究／新模型定版／紙上與 LIVE 的證據強度，以 [資料可信度與三級驗收](../DATA/PROJECT_DATA_TRUST_POLICY.md) 為單一判定入口；本文件不另造第二套 gate。**候選探索的資料缺口、公司行動或 CI 未完成只阻擋受到重大影響的宣稱與驗收**，其他獨立研究沿原合法 task 繼續；同時不准將錯誤／前視資料當合格正式績效。對歷史事件先核實際持股與可能影響額，再決定是否補完整原件，避免逐筆全資料補齊成為全域前置。
+
+003 只處理台股資料與既定台股帳務。004 的美股行情、美元現金、券商費率、公司行動、標的清單及結果不得以共享快取、跨 Repo 腳本參數或複製 manifest 方式拼接；跨 Repo 可唯讀承接**治理程序**，不得帶入 002 的 GIM 定義。治理修訂只適用新研究判定，不回寫舊 TASK、既有 FREEZE 或正在進行的原生 Executor。
