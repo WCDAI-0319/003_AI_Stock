@@ -1,10 +1,10 @@
 # paper-daily-source-resume-20261108
 
 task_id: paper-daily-source-resume-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-writer_stopped: true
-native_codex_started: false
+status: RUNNING
+publication_status: PUBLISHED_AND_ADMITTED
+writer_stopped: false
+native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
@@ -34,3 +34,7 @@ predecessor_task_blob_sha: a89a736f3ae7c59f1c0db4d53db5c4101ceb065d
 | 回歸／驗收與回報 | C2 | 同 TASK/REPORT | 狀態、CI、hash、下一位接球人 |
 
 重大缺口若屬排程宿主外部權限，維持 BLOCKED_SCOPE 而非假稱自動修復；仍完成本地可用 producer 和可核 Patch。原 C2 受理時把 real native receipt 與 accepted `input_blob_sha` 回寫 STATE/TASK，不沿用前案回執冒充本次。不得觸碰 002/004、LIVE或新的正式模擬表。
+
+## Native admission
+
+Accepted at 2026-11-08T08:07:23.586548+00:00 in original C_AIStock_2 user thread following Do. Input blob fd6796cfa66c9d87e38f33a36c2773ae18a679ad; requested SOL_HIGH remains requested intent; current model explicitly reported by host gpt-6.1-terra, effort UNKNOWN. One shared account Writer.
