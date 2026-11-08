@@ -42,3 +42,8 @@ Accepted at 2026-11-08T08:07:23.586548+00:00 in original C_AIStock_2 user thread
 ## Result and remaining scope
 
 Saved and replay-verified the 11/06 model ledger and 11/09 four-ticket plan with the existing v2 controller and 35 bps costs. The plan is conditional on the original OHLC fill assumptions. Current producer only replays that saved date and plan; it does not automate later sessions. Workbook version/CAS and scheduler execution environment could not be read through available tools. Workbook patch remains unapplied; scheduler failure cause UNKNOWN. 82 portable tests passed locally. See REPORT.md. CI status must be verified against source commit.
+
+
+## 2026-11-08 21:00 consumer debug continuation
+
+Original C_AIStock_2 resumed at user direction after previous turn 01a1bb3a-0e6f-73b1-8a2f-fd77135a0039 completed; this is maintenance of the saved paper task, not admission or resumption of the unrelated research task. Old TASK now points to existing new latest and semantic patch. Added a read-only saved-snapshot consumer with calendar-date freshness guard and synthetic tests. Source details, independently observed results, limitations, and the handed-off minimal prompt correction are in 21H_DEBUG_20261108.md and 21H_HANDOFF.md. No paper ledger, fixed workbook or scheduler was changed; no historical model was rerun. Daily producer beyond 11/06 and actual cloud/Library execution remain BLOCKED_SCOPE. 11/07 and 11/08 scheduler error root causes remain UNKNOWN.
