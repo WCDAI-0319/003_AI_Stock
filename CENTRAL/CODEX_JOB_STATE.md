@@ -1,3 +1,50 @@
+# Codex Job State — Current 2026-11-08
+
+task_id: paper-daily-source-resume-20261108
+status: PUBLISHED_AWAIT_NATIVE_DO
+publication_status: PUBLISHED_NOT_ADMITTED
+repo: WCDAI-0319/003_AI_Stock
+branch: main
+executor: C_AIStock_2 / Codey
+writer: C_AIStock_2
+writer_stopped: true
+native_codex_started: false
+codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+input_path: CENTRAL/CODEX_INPUT.md
+input_blob_sha: fd6796cfa66c9d87e38f33a36c2773ae18a679ad
+accepted_input_blob_sha: null
+task_path: RESULTS/paper-daily-source-resume-20261108/TASK.md
+report_path: RESULTS/paper-daily-source-resume-20261108/REPORT.md
+completion_sha: null
+ci: NOT_RUN
+predecessor_task_id: paper-20261106-fill-pnl-20261107
+predecessor_status: BLOCKED
+predecessor_writer_stopped: true
+predecessor_state_blob_sha: 6891fdc22300e46ebadd7820be4356d231f2025b
+predecessor_task_blob_sha: a89a736f3ae7c59f1c0db4d53db5c4101ceb065d
+predecessor_input_blob_sha: 39a2f8629c97da056d9256d51b5fca777d51b4a1
+scope: REPAIR_EXISTING_DAILY_PAPER_SOURCE_AND_CONSUMER_NO_NEW_AUTOMATION
+simulation_window: 2026-11-06_to_2026-11-30
+fixed_library_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
+existing_automation_id: Automation_f85c2db3a7d08191a79b97bb9cd4fea6
+confirmed_library_state: VERSION_1_11_06_MODEL_RESULT_PRESENT_NOT_BROKER_FILLED
+last_scheduler_run: 2026-11-07T14:24:53Z_FAILED_GENERIC
+paper_ledger_producer_state: NOT_VERIFIED_AUTOMATIC
+paper_daily_consumer_state: LAST_RUN_FAILED
+no_live_no_002_004_change: true
+
+GitHub 派工發布≠原生受理。等使用者在原 C2 執行緒 do job，C2 核 readback 後先寫 RUNNING/原生受理真回執再執行。舊工單 BLOCKED/STOPPED、2017–2025/當期 MODEL 與所有歷史事件不能改寫。以下保存發布前STATE原文快照，唯讀。
+
+---
+
+## Predecessor STATE at publication (immutable copy)
+
 # Codex Job State — Current 2026-11-07
 
 task_id: paper-20261106-fill-pnl-20261107
