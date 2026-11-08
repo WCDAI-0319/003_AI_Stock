@@ -1,10 +1,10 @@
 # tw-foreign-flow-g-reentry-shadow-20261108
 
 task_id: tw-foreign-flow-g-reentry-shadow-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 writer: C_AIStock_2 / Codey
@@ -18,7 +18,7 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-terra
 observed_main_effort: UNKNOWN
 predecessor_task_id: paper-daily-source-resume-20261108
 predecessor_status: BLOCKED_SCOPE
@@ -42,3 +42,7 @@ Test whether official TWSE/TPEx foreign-investor net buy/sell and, when PIT vali
 The paper trial is in progress by separate existing task, so this research MUST NOT alter `MODEL/STRATEGY_160X_IMPLEMENTATION.md`, active 2026 paper signals, `RESULTS/paper-daily-source-resume-20261108/latest.json`, original 11/9 orders, Library workbook, 21:00 automation, or 2026 performance validation. The original predecessor was partially delivered and writer stopped, but producer/schedule remains BLOCKED_SCOPE. Research source incompleteness blocks only affected claims. No cross-market data, paid feeds, trading, model promotion, 2026 tuning.
 
 Original C2 must confirm published task/input/blob and real host reception, then update STATE and TASK with native acceptance before work. Report exact data provenance, work done, tests/CI and next meaningful decision.
+
+## Native admission
+
+Accepted 2026-11-08T12:55:56.290857+00:00 in original C_AIStock_2 thread on user Do, input blob 48ee928952ecebfa17ff629825551c7de5f04f78. Observed host model gpt-6.1-terra; effort UNKNOWN. One read-only source helper was started before this admission commit; this ordering deviation is recorded and no helper may write shared data.

@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: tw-foreign-flow-g-reentry-shadow-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 48ee928952ecebfa17ff629825551c7de5f04f78
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 48ee928952ecebfa17ff629825551c7de5f04f78
 task_path: RESULTS/tw-foreign-flow-g-reentry-shadow-20261108/TASK.md
 report_path: RESULTS/tw-foreign-flow-g-reentry-shadow-20261108/REPORT.md
 work_class: L3
@@ -20,9 +20,10 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-terra
 observed_main_effort: UNKNOWN
 completion_sha: null
+accepted_at: 2026-11-08T12:55:56.290857+00:00
 ci: NOT_RUN
 research_executed: false
 success_gate: TW_FOREIGN_FLOW_EARLY_REENTRY_SHADOW_DECISION_READY
