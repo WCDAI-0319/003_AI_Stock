@@ -79,7 +79,8 @@ class RoutingPlanTests(unittest.TestCase):
         import tempfile
         route=self.route(work_class='L2')
         with tempfile.TemporaryDirectory() as temp:
-            result=d.prepare_task('future-task','new task','report','/root', ['tools/new.py'],route,root=Path(temp))
+            result=d.prepare_task('future-task','new task','report','/root', ['tools/new.py'],route,
+                                  roadmap_alignment='C1-LIVE.1 / evidence acceptance',root=Path(temp))
             self.assertIn('recommended_main_profile: SOL_HIGH',result.read_text(encoding='utf-8'))
     def test_historical_packet_receipt_keeps_original_model_semantics(self):
         folder=ROOT/'RESULTS/governance-routing-handoff-20261016'

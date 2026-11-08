@@ -6,9 +6,24 @@
 
 發布後同INPUT內容／範圍固定，未受理也不原地追加；新增需求留對話，於決策點再決定下一task。明示改派先停舊Writer。同一修改範圍一位主要Writer，共用資料／回測一位計算者。
 
-發布者使用剛讀到的INPUT與STATE blob SHA作條件更新；被拒先重讀核對，不盲目重送／把新範圍merge進已接受任務。`tools/dispatch.py --publication-check NEXT_TASK_ID`可作唯讀檢查，相關SHA參數見`--help`：核本機與呼叫者提供的最新遠端兩blob、前案身分、終態與原TASK停止證據。相同已發布task永遠拒絕；新task只有終態及停止證據相符才回READY_FOR_CONDITIONAL_PUBLICATION。
+發布者使用剛讀到的INPUT與STATE blob SHA作條件更新；被拒先重讀核對，不盲目重送／把新範圍merge進已接受任務。`tools/dispatch.py --publication-check NEXT_TASK_ID`可作唯讀檢查，相關SHA參數見`--help`：核本機與呼叫者提供的最新遠端兩blob、前案身分、終態、原TASK停止證據及新TASK必填欄位。相同已發布task永遠拒絕；READY_FOR_CONDITIONAL_PUBLICATION只代表這些本機檢查通過。
 
 這是本機guard，不代寫兩檔、不授權任務、不獨立認證遠端即時性。真正發布仍需GitHub conditional blob update或正常non-force push；GitHub connector可繞過本機工具，JSON／skill無法約束所有客戶端。舊任務若缺明確停止證據，不靠猜測補過關。
+
+### Roadmap Alignment Gate（發布新工單前）
+
+發布者先讀本 Repo 最新 [Roadmap](ROADMAP.md)／[Spec](SPEC.md) 及當前 TASK／STATE，依現有發布流程檢查新工單草稿。沿用現有發布者與發布程序，適用工具及手工發布。已發布的工單和同單接續沿原規則處理。
+
+新 TASK 草稿在首個二級標題前各填一行，沿用現有模板格式：
+
+- 預計交付：本工單會交付的可驗收成果或結論，以及能查證的證據。
+- Roadmap 對應：當前階段及具體驗收項目，本單直接完成的部分，或直接驗證／解除的已確認阻塞。引用 Roadmap、TASK／STATE 或既有結果中的對應證據。
+
+**PASS**：本單交付直接完成當前階段的一部分，或直接驗證／解除該階段已有證據的阻塞。有證據、可驗收的負結論可通過。依成果決定驗證方法與範圍，無須每單完整回測。
+
+**FAIL**：只有無直接關聯的局部測試、資料完整度／測試數／CI 改善，或只承諾下一單推進，且本單未交付階段所需成果；以未確認阻塞為派工理由，或為過關臨時改寫 Roadmap 階段，同樣不通過。FAIL 時停止發布，先調整方向或擴充本單交付，再用原流程檢查。
+
+既有準備工具的 --deliverable 填「預計交付」，--roadmap-alignment 填「Roadmap 對應」。--publication-check 只核兩欄各存在一次且非空，並回傳 roadmap_alignment_review=PUBLISHER_REQUIRED。語意判定由既有發布者在寫入前對照當前階段與證據完成，兩欄齊全不代表 PASS。
 
 ## 接手：先同步真實回執，再實質工作
 

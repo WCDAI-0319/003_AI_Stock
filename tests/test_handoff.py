@@ -46,7 +46,14 @@ class HandoffTests(unittest.TestCase):
             r=Path(x);args=self.fixture(r,'COMPLETE',False)
             with self.assertRaisesRegex(ValueError,'STOP_EVIDENCE_REQUIRED'):fn('next-task',root=r,**args)
             p=r/'RESULTS/old-task/TASK.md';p.write_text(p.read_text().replace('writer_stopped: false','writer_stopped: true'))
+            with self.assertRaisesRegex(ValueError,'ROADMAP_ALIGNMENT_FIELDS_REQUIRED'):fn('next-task',root=r,**args)
+            draft = r/'RESULTS/next-task/TASK.md'
+            draft.parent.mkdir()
+            draft.write_text('# next-task\n- 預計交付：可核驗報告\n- Roadmap 對應：\n',encoding='utf-8')
+            with self.assertRaisesRegex(ValueError,'ROADMAP_ALIGNMENT_FIELDS_REQUIRED'):fn('next-task',root=r,**args)
+            draft.write_text('# next-task\n- 預計交付：可核驗報告\n- Roadmap 對應：C1-LIVE.1／公司行動入帳\n',encoding='utf-8')
             result=fn('next-task',root=r,**args);self.assertEqual(result['status'],'READY_FOR_CONDITIONAL_PUBLICATION');self.assertFalse(result['published'])
+            self.assertEqual(result['roadmap_alignment_review'],'PUBLISHER_REQUIRED')
             with self.assertRaisesRegex(ValueError,'PUBLISHED_INPUT_IMMUTABLE'):fn('old-task',root=r,**args)
     def test_header_identity_mismatch_is_not_terminal_evidence(self):
         fn=self.api('check_publication')

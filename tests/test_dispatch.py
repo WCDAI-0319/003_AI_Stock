@@ -104,16 +104,27 @@ class DispatchTests(unittest.TestCase):
             root = Path(folder)
             record = prepare_task('new-study', 'new hypothesis', 'comparison report',
                                   '/root/researcher', ['CODE/new_study'],
-                                  route_task('research'), inputs=['RESULTS/RESEARCH_INDEX.md'], root=root)
+                                  route_task('research'), roadmap_alignment='C1-LIVE.1 / real-share benchmark',
+                                  inputs=['RESULTS/RESEARCH_INDEX.md'], root=root)
             self.assertEqual(record, root / 'RESULTS/new-study/TASK.md')
             content = record.read_text(encoding='utf-8')
             self.assertIn('待派工', content)
             self.assertIn('gpt-6.1-sol', content)
             self.assertIn('RESULTS/RESEARCH_INDEX.md', content)
+            self.assertIn('- 預計交付：comparison report', content)
+            self.assertIn('- Roadmap 對應：C1-LIVE.1 / real-share benchmark', content)
             with self.assertRaises(FileExistsError):
                 prepare_task('new-study', 'x', 'y', '/root/a', ['CODE/new_study'],
-                             route_task('research'), root=root)
+                             route_task('research'), roadmap_alignment='C1-LIVE.1', root=root)
             self.assertEqual(record.read_text(encoding='utf-8'), content)
+
+    def test_prepare_requires_roadmap_alignment_before_creating_draft(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with self.assertRaisesRegex(ValueError, 'ROADMAP_ALIGNMENT_FIELDS_REQUIRED'):
+                prepare_task('new-study', 'new hypothesis', 'comparison report',
+                             '/root/researcher', ['CODE/new_study'], route_task('research'), root=root)
+            self.assertFalse((root / 'RESULTS').exists())
 
     def test_scope_cannot_escape_or_cover_frozen_sources(self):
         for scope in ['../outside', 'C:/outside', '.', 'Initial_Files',

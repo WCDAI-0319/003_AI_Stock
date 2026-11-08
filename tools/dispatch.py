@@ -250,6 +250,17 @@ def _header(path):
     return fields
 
 
+_ROADMAP_FIELDS = ('- 預計交付：', '- Roadmap 對應：')
+
+
+def _roadmap_field_values(deliverable, alignment):
+    values = (deliverable, alignment)
+    if any(not isinstance(value, str) or not value.strip() or len(value.splitlines()) != 1
+           or '\n' in value or '\r' in value for value in values):
+        raise ValueError('ROADMAP_ALIGNMENT_FIELDS_REQUIRED')
+    return tuple(value.strip() for value in values)
+
+
 def check_publication(next_task_id, *, expected_input_sha, expected_state_sha,
                       remote_input_sha, remote_state_sha, user_says_running=False, root=ROOT):
     """Read-only optimistic check; caller must supply fresh remote blobs.
@@ -290,9 +301,21 @@ def check_publication(next_task_id, *, expected_input_sha, expected_state_sha,
     if st['status'] == 'COMPLETE' and (not re.fullmatch('[0-9a-f]{40}', st.get('completion_sha', ''))
                                      or evidence.get('completion_sha') != st['completion_sha']):
         raise ValueError('COMPLETION_IDENTITY_MISMATCH')
+    draft = root / 'RESULTS' / next_task_id / 'TASK.md'
+    if not draft.is_file() or not draft.resolve().is_relative_to(root):
+        raise ValueError('ROADMAP_ALIGNMENT_FIELDS_REQUIRED')
+    lines = draft.read_text(encoding='utf-8').split('\n## ', 1)[0].splitlines()
+    values = []
+    for prefix in _ROADMAP_FIELDS:
+        matches = [line[len(prefix):] for line in lines if line.startswith(prefix)]
+        if len(matches) != 1:
+            raise ValueError('ROADMAP_ALIGNMENT_FIELDS_REQUIRED')
+        values.append(matches[0])
+    _roadmap_field_values(*values)
     return dict(status='READY_FOR_CONDITIONAL_PUBLICATION', next_task_id=next_task_id,
                 predecessor=old, expected_input_sha=actual[0], expected_state_sha=actual[1],
                 published=False, native_work_started=False,
+                roadmap_alignment_review='PUBLISHER_REQUIRED',
                 boundary='Local guard; fresh remote evidence and conditional publication remain caller-owned')
 
 
@@ -553,9 +576,11 @@ def integrate_subtask(packet, receipt, *, native_call=None, consumed_events=()):
                 note='Caller-supplied native receipt is correlated, not host authentication or task authorization')
 
 
-def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *, inputs=(), root=ROOT):
+def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
+                 roadmap_alignment=None, inputs=(), root=ROOT):
     inputs = list(inputs)
     reject_credentials({'task_id': task_id, 'objective': objective, 'deliverable': deliverable,
+                        'roadmap_alignment': roadmap_alignment,
                         'agent': agent, 'write_scopes': write_scopes, 'route': route, 'inputs': inputs})
     root = Path(root).resolve()
     if (not re.fullmatch(r'[a-z][a-z0-9_-]{1,63}', task_id) or _reserved(task_id)
@@ -573,6 +598,7 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
     folder = root / 'RESULTS' / task_id
     if not folder.resolve().is_relative_to(root):
         raise ValueError('task path escapes checkout')
+    deliverable, roadmap_alignment = _roadmap_field_values(deliverable, roadmap_alignment)
     skill_links = ', '.join(f'[{s}](../../SKILLS/{s}/SKILL.md)' for s in route['skills'])
     stamp = datetime.now(timezone.utc).isoformat()
     text = (f'# {task_id}\n\n'
@@ -585,7 +611,8 @@ def prepare_task(task_id, objective, deliverable, agent, write_scopes, route, *,
             f'- 狀態：待派工；準備完成不代表宿主受理或執行。\n'
             f'- 建立 UTC：{stamp}\n'
             f'- 目的：{objective}\n'
-            f'- 完成標準／交付：{deliverable}\n'
+            f'{_ROADMAP_FIELDS[0]}{deliverable}\n'
+            f'{_ROADMAP_FIELDS[1]}{roadmap_alignment}\n'
             f'- 主要執行者（待宿主受理）：{agent}\n'
             f'- 寫入範圍：{", ".join(scopes)}\n'
             f'- 請求模型／推理：{route["requested_model"]} / {route["requested_reasoning"]}\n'
@@ -627,7 +654,8 @@ def main():
     parser.add_argument('--uncertain-runtime-choice', action='store_true')
     parser.add_argument('--task-id')
     parser.add_argument('--objective', default='')
-    parser.add_argument('--deliverable')
+    parser.add_argument('--deliverable', help='Verifiable expected deliverable of this task')
+    parser.add_argument('--roadmap-alignment', help='Current Roadmap stage, acceptance item and direct contribution')
     parser.add_argument('--agent')
     parser.add_argument('--write-scope', action='append', default=[])
     parser.add_argument('--input', action='append', default=[])
@@ -681,7 +709,8 @@ def main():
             if not args.deliverable or not args.agent:
                 raise ValueError('task preparation requires deliverable and agent')
             record = prepare_task(args.task_id, args.objective, args.deliverable, args.agent,
-                                  args.write_scope, route, inputs=args.input)
+                                  args.write_scope, route, roadmap_alignment=args.roadmap_alignment,
+                                  inputs=args.input)
             route['task_record'] = record.relative_to(ROOT).as_posix()
         print(json.dumps(route, ensure_ascii=False, indent=2))
     except (ValueError, FileExistsError) as error:
