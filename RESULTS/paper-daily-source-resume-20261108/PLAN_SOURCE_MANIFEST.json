@@ -1,0 +1,45 @@
+{
+  "account_type": "MODEL_SCENARIO",
+  "files": {
+    "2026-11-06.json": "77c0e18306fdb096a007eb5e7c285ef866d0104f99d15b9e34becde7c70e67c6",
+    "2026-11-06_model_account.json": "aeb223f89febdca715a322df47cb234144d0517a41019e6abf91a8f6bd21e643",
+    "2026-11-09_decision.json": "e179118254aff79095d668c809c033803d4ac8a6254cc38eda8cc515ef6a4fc2",
+    "2026-11-09_next_state.json": "1dc27a92deede46240c7070b08125820ba0a6baa5b5eb30e00826ce0f1ae45ef",
+    "2026-11-09_orders.csv": "00baadbaa5ad032342d4dacf611576c9a55e091a68c6c58953b6b984fac39387"
+  },
+  "financial_rule": "11/05 first-seen snapshot retained; exact 11/08 current revenue snapshot identical; no backdating of later snapshot",
+  "frozen_source_date": "2026-11-05",
+  "inputs_script_sha256": "dcb141ca6ca27ccdbefd879f0160acfcf4cbe8b407699303e13b76f6a17588cc",
+  "latest_capture_utc": "2026-11-08T08:09:40.154490+00:00",
+  "market_file_sha256": "010077accd2fc46e9efc2d1e76ba6898e36e808fd6f38535149594ce948daff7",
+  "membership_rule": "997 domestic-code eligible sets match 11/05 and 11/08 captures",
+  "plan_order_date": "2026-11-09",
+  "schema": "paper-plan-source.v1",
+  "signal_date": "2026-11-06",
+  "sources": {
+    "companies": {
+      "bytes": 1332399,
+      "captured_utc": "2026-11-08T08:09:39.693659+00:00",
+      "final_url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
+      "sha256": "f8397da457f38725d827ddf712ec64a9e0ca962fb63d0ef18f1babc8295df2cc",
+      "status": 200,
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+    },
+    "revenue": {
+      "bytes": 607634,
+      "captured_utc": "2026-11-08T08:09:38.054137+00:00",
+      "final_url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "sha256": "a58c04b3bdc2b94632027018ca4f09f6ad053848addb7b9580b372626542fc17",
+      "status": 200,
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+    },
+    "upcoming": {
+      "bytes": 12987,
+      "captured_utc": "2026-11-08T08:09:40.154490+00:00",
+      "final_url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL",
+      "sha256": "06ce8c50446a6924348e9a7e27fe4dcfc0e9a97dab35189b695e5bf7a106ba48",
+      "status": 200,
+      "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL"
+    }
+  }
+}

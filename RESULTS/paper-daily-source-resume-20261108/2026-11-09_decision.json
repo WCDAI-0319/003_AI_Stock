@@ -1,0 +1,10494 @@
+{
+  "account_sha256": "be0455e323696523d6381990aed07a6ebd1eefd5e4b9c22bbfb03fac1b2fc166",
+  "calendar_binding_sha256": "98291779e81ca96ce7fc277541c43f9e946a4a57d504d3b435d1568bcbe4060e",
+  "calendar_mode": "EXPLICIT_TRADING_AND_SETTLEMENT_V1",
+  "code_identity": "db4c70f9a276d9504eb72e10458327be60f00f55747a4098a5af59dc39c9b50a",
+  "confirmed_buying_power": 139714.050925,
+  "dataset_type": "USER_SUPPLIED",
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.14"
+  },
+  "execution": "ORDER_LIST_ONLY_NO_FILLS_NO_BROKER",
+  "initialization": "CONTINUATION",
+  "input_state_sha256": "4958c8658892415990a6cd9c41f6ced7ae5dd8fbc28a8b0f71b3e9ca4263e54d",
+  "market_sha256": "0988fed48cbb5be663a33d08640993cabd2c177c5cbaa9987cd028cc5e40438c",
+  "nav_at_prior_marks": 1059628.550925,
+  "no_order_reason": null,
+  "order_date": "2026-11-09",
+  "orders": [
+    {
+      "code": "2466",
+      "fee_rate": 0.0035,
+      "index": 437,
+      "integer_ticket_proxy": true,
+      "limit": 300.5,
+      "limit_price": 300.5,
+      "lower_limit": 269.5,
+      "ordinal": 0,
+      "parent_intent": 0,
+      "parking_release": false,
+      "qty": 325,
+      "quantity": 325,
+      "reserved_cash": 0.0,
+      "side": "SELL",
+      "status": "PLANNED",
+      "ticket_id": 0,
+      "upper_limit": 328.5,
+      "venue": "ODD_INTRADAY"
+    },
+    {
+      "code": "1416",
+      "fee_rate": 0.0035,
+      "index": 68,
+      "integer_ticket_proxy": true,
+      "limit": 16.15,
+      "limit_price": 16.15,
+      "lower_limit": 14.75,
+      "ordinal": 1,
+      "parent_intent": 1,
+      "parking_release": false,
+      "qty": 8000,
+      "quantity": 8000,
+      "reserved_cash": 129652.2,
+      "side": "BUY",
+      "status": "PLANNED",
+      "ticket_id": 1,
+      "upper_limit": 17.95,
+      "venue": "BOARD"
+    },
+    {
+      "code": "1416",
+      "fee_rate": 0.0035,
+      "index": 68,
+      "integer_ticket_proxy": true,
+      "limit": 16.15,
+      "limit_price": 16.15,
+      "lower_limit": 14.75,
+      "ordinal": 2,
+      "parent_intent": 1,
+      "parking_release": false,
+      "qty": 353,
+      "quantity": 353,
+      "reserved_cash": 5720.903325,
+      "side": "BUY",
+      "status": "PLANNED",
+      "ticket_id": 2,
+      "upper_limit": 17.95,
+      "venue": "ODD_INTRADAY"
+    },
+    {
+      "code": "2468",
+      "fee_rate": 0.0035,
+      "index": 439,
+      "integer_ticket_proxy": true,
+      "limit": 59.5,
+      "limit_price": 59.5,
+      "lower_limit": 54.2,
+      "ordinal": 3,
+      "parent_intent": 2,
+      "parking_release": false,
+      "qty": 67,
+      "quantity": 67,
+      "reserved_cash": 4000.4527500000004,
+      "side": "BUY",
+      "status": "PLANNED",
+      "ticket_id": 3,
+      "upper_limit": 66.2,
+      "venue": "ODD_INTRADAY"
+    }
+  ],
+  "planner": {
+    "actual_tickets": 4,
+    "aged_exit_positions": 0,
+    "confirmed_cash": 139714.050925,
+    "date": "2026-11-09",
+    "desired_buy_value": 221943.6443831711,
+    "eligible_intents": 3,
+    "eligible_unsubmitted": 0,
+    "exit_inventory_value": 0.0,
+    "prior_nav": 1059628.550925,
+    "reserved_cash": 139373.556075,
+    "submitted_intents": 3,
+    "target_tracking_gap": 0.33705647613573164
+  },
+  "quality": {
+    "date": "2026-11-09",
+    "weak_add_names": 0,
+    "weak_buy_names": 0,
+    "weak_desired_value": 0.0,
+    "weak_first_names": 0
+  },
+  "reserved_cash": 139373.556075,
+  "risk": {
+    "bridge_fraction": 0.0,
+    "increment": "probe",
+    "increment_active": true,
+    "increment_cap": 1.0,
+    "known_increment": true,
+    "long_fraction": 0.0,
+    "probe_source_exposure": 0.95,
+    "recipe": "{'kind': 'dynamic', 'source': 'core_market', 'threshold': -0.05, 'high': 0.75, 'low': 0.0, 'market_gate': True, 'long': {'power': 1.25}}",
+    "risk_active": true,
+    "signal_index": 2396,
+    "strong_recycled_exposure": 0.0,
+    "target_exposure": 0.95
+  },
+  "schema": "strategy160.decision.v1",
+  "settlement_due_date": "2026-11-11",
+  "signal_date": "2026-11-06",
+  "targets": [
+    {
+      "code": "0050",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1101",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1102",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1103",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1104",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1108",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1109",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1110",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1201",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1203",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1210",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1213",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1215",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1216",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1217",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1218",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1219",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1220",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1225",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1227",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1229",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1231",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1232",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1233",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1234",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1235",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1236",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1240",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1256",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1258",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1259",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1262",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1264",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1268",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1294",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1295",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1301",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1303",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1304",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1305",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1307",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1308",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1309",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1310",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1312",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1313",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1314",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1315",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1316",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1319",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1321",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1323",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1324",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1325",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1326",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1333",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1336",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1337",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1338",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1339",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1340",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1341",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1342",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1402",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1409",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1410",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1413",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1414",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1416",
+      "stock_state": "STRONG",
+      "weight": 0.18894367407557414
+    },
+    {
+      "code": "1417",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1418",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1419",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1423",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1432",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1434",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1435",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1436",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1437",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1438",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1439",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1440",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1441",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1442",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1443",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1444",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1445",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1446",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1447",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1449",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1451",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1452",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1453",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1454",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1455",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1456",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1457",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1459",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1460",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1463",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1464",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1465",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1466",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1467",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1468",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1469",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1470",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1471",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1472",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1473",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1474",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1475",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1476",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1477",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1503",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1504",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1506",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1507",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1512",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1513",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1514",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1515",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1516",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1517",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1519",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1521",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1522",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1524",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1525",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1526",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1527",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1528",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1529",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1530",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1531",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1532",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1533",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1535",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1536",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1537",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1538",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1539",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1540",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1541",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1558",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1560",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1563",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1565",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1566",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1568",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1569",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1570",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1580",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1582",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1583",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1584",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1586",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1587",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1589",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1590",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1591",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1592",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1593",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1595",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1597",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1598",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1599",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1603",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1604",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1605",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1608",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1609",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1611",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1612",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1613",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1614",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1615",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1616",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1617",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1618",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1623",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1626",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1701",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1702",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1704",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1707",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1708",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1709",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1710",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1711",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1712",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1713",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1714",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1715",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1717",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1718",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1720",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1721",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1722",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1723",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1724",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1725",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1726",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1727",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1729",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1730",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1731",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1732",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1733",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1734",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1735",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1736",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1737",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1742",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1752",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1760",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1762",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1773",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "1776",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1777",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1781",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1783",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1784",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1785",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1786",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1787",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1788",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1789",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "1795",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1796",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1799",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1802",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1805",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1806",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1808",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1809",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1810",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1813",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1815",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1817",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1902",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "1903",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1904",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1905",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1906",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1907",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "1909",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2002",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2006",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2007",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2008",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2009",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2010",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2012",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2013",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2014",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2015",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2017",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2020",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2022",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2023",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2024",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2025",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2027",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2028",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2029",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2030",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2031",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2032",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2033",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2034",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2035",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2038",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2049",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2059",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2061",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2062",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2063",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2064",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2065",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2066",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2067",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2069",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2070",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2072",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2073",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2101",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2102",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2103",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2104",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2105",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2106",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2107",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2108",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2109",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2114",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2115",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2201",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2204",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2206",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2207",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2208",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2211",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2221",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2227",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2228",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2230",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2231",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2233",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2235",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2236",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2237",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2239",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2241",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2243",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2247",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2248",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2250",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2254",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2258",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2301",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2302",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2303",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2305",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2308",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2311",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2312",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2313",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2314",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2316",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2317",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2321",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2323",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2324",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2325",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2327",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2328",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2329",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2330",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2331",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2332",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2337",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2338",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2340",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2342",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2344",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2345",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2347",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2348",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2349",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2351",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2352",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2353",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2354",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2355",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2356",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2357",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2358",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2359",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2360",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2362",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2363",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2364",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2365",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2367",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2368",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2369",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2371",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2373",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2374",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2375",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2376",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2377",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2379",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2380",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2382",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2383",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2385",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2387",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2388",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2390",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2392",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2393",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2395",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2397",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2399",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2401",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2402",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2404",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2405",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2406",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2408",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2409",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2412",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2413",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2414",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2415",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2417",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2419",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2420",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2421",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2423",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2424",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2425",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2426",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2427",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2428",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2429",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2430",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2431",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2432",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2433",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2434",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2436",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2437",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2438",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2439",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2440",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2441",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2442",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2443",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2444",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2448",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2449",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2450",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2451",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2453",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2454",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2455",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2456",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2457",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2458",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2459",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2460",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2461",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2462",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2464",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2465",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2466",
+      "stock_state": "STRONG",
+      "weight": 0.24289660667000917
+    },
+    {
+      "code": "2467",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2468",
+      "stock_state": "STRONG",
+      "weight": 0.2011196589880381
+    },
+    {
+      "code": "2471",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2472",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2474",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2475",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2476",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2477",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2478",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2480",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2481",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2482",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2483",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2484",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2485",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2486",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2488",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2489",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2491",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2492",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2493",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2495",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2496",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2497",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2498",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2499",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2501",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2504",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2505",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2506",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2509",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2511",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2514",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2515",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2516",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2520",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2524",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2527",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2528",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2530",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2534",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2535",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2536",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2537",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2538",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2539",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2540",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2542",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2543",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2545",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2546",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2547",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2548",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2596",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2597",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2601",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2603",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2605",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2606",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2607",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2608",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2609",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2610",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2611",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2612",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2613",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2614",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2615",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2616",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2617",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2618",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2630",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "2633",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2634",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2636",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2637",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2640",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2641",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2642",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2643",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2645",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2646",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2701",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2702",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2704",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2705",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2706",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2707",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2712",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2718",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2719",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2722",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2723",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2724",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2726",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2727",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2729",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2731",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2732",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2734",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2736",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2739",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2740",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2743",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2745",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2748",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2751",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2752",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2753",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2754",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2755",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2756",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2762",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2801",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2809",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2812",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2816",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2820",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2823",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2832",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2834",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2836",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2838",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2841",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2845",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2849",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2850",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2851",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2852",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2855",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2856",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2867",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2880",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2881",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2882",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2883",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2884",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2885",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2886",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2887",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2888",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2889",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2890",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2891",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2892",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2897",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2901",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2903",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2904",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2905",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2906",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2908",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2910",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2911",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2912",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2913",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2915",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2916",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2923",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "2924",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2926",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2928",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2929",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2936",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2937",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2939",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2945",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "2947",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2948",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "2949",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3002",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3003",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3004",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3005",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3006",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3008",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3010",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3011",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3013",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3014",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3015",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3016",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3017",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3018",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3019",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3021",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3022",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3023",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3024",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3025",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3026",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3027",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3028",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3029",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3030",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3031",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3032",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3033",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3034",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3035",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3036",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3037",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3038",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3040",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3041",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3042",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3043",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3044",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3045",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "3046",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3047",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3048",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3049",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3050",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3051",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3052",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3054",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3055",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3056",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3057",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3058",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3059",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3060",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3062",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3064",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3066",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3067",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3068",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3071",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3073",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3078",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3081",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3083",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3085",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3086",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3088",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3089",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3090",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3092",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3093",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3094",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3095",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3105",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3114",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3115",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3118",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3122",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3128",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3130",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3131",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3135",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3138",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3141",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3144",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3147",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3149",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3150",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3152",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3158",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3162",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3163",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3164",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3167",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3168",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3169",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3171",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3176",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3178",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3188",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3189",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3191",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3202",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3205",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3206",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3207",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3209",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3211",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3213",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3217",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3218",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3219",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3221",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3224",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3226",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3227",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3228",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3229",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3230",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3231",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3232",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3234",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3236",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3252",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3257",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3259",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3260",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3264",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3265",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3266",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3268",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3272",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3276",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3284",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3285",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3287",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3288",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3290",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3293",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3294",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3296",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3299",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3303",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3305",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3306",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3308",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3310",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3311",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3312",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3313",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3315",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3317",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3321",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3322",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3323",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3324",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3325",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3332",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3338",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3339",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3346",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3349",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3354",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3356",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3357",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3360",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3362",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3363",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3372",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3373",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3374",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3376",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3379",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3380",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3383",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3388",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3390",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3402",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3406",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3413",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3416",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3419",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3426",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3428",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3430",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3431",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3432",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3434",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3437",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3438",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3441",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3443",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3444",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3447",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3450",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3452",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3454",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3455",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3465",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3466",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3467",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3479",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3481",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3483",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3484",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3489",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3490",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3491",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3492",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3494",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3498",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3499",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3501",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3504",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3508",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3511",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3512",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3514",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3515",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3516",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3518",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3519",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3520",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3521",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3522",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3523",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3526",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3527",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3528",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3529",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3530",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3531",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3532",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3533",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3535",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3536",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3537",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3540",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3541",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3543",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3545",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3546",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3548",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3550",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3551",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3552",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3553",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3555",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3556",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3557",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3558",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3559",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3561",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3562",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3563",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3564",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3567",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3570",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3576",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "3577",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3579",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3580",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3581",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3583",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3587",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3588",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3591",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3592",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3593",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3594",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3596",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3597",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3605",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3607",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3609",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3611",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3615",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3617",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3622",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3623",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3624",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3625",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3628",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3629",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3630",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3631",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3632",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3642",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3645",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3652",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3653",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3661",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3663",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3664",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3665",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3666",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3669",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3672",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3673",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3675",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3679",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3680",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3682",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3684",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3685",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3686",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3687",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3689",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3691",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3693",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3694",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3698",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3701",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3702",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3703",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3704",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3705",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3706",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3707",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3708",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3709",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3710",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3711",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3712",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3713",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3714",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "3715",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "3716",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "3717",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4102",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4103",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4104",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4105",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4106",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4108",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4109",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4111",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4113",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4114",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4116",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4119",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4120",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4121",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4123",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4126",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4127",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4128",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4129",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4130",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4131",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4133",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4137",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4138",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4139",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4141",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4142",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4144",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4147",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4148",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4152",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4153",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4154",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4155",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4157",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4160",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4161",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4162",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4163",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4164",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4166",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4167",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4168",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4169",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4171",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4173",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4174",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4175",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4180",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4183",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4188",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4190",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4192",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4195",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4198",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4205",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4207",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4303",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4304",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4305",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4306",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4401",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4402",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4406",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4413",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4414",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4415",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4416",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4417",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4419",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4420",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4426",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "4429",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4430",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4432",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4433",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4438",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4439",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4440",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4441",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "4442",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4502",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4503",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4506",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4510",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4513",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4523",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4526",
+      "stock_state": "STRONG",
+      "weight": 0.21412990914458463
+    },
+    {
+      "code": "4527",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4528",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4529",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4530",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4532",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4533",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4534",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4535",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4536",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4538",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4540",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4541",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4542",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4543",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4545",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4549",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4550",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4551",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4552",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4554",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4555",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4556",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4557",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "4558",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4560",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4561",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4562",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4563",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4564",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4566",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4568",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4569",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4571",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4572",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4576",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4577",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4580",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4581",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4582",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4583",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4584",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4585",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4588",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4590",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4609",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4702",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4706",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4707",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4711",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4712",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4714",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4716",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4720",
+      "stock_state": "MIXED",
+      "weight": 0.07191940996936141
+    },
+    {
+      "code": "4721",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4722",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4725",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4726",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4728",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4729",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4735",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4736",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4737",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4739",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4741",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4743",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4744",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4745",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4746",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4747",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4749",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4754",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4755",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4760",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4762",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4763",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4764",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4766",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4767",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4768",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4770",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4771",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4772",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4803",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4804",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4806",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4807",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4903",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4904",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "4905",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4906",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4907",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4908",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4909",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4911",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4912",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4915",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4916",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4919",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4923",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4924",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4927",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4930",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4931",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4933",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4934",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4935",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4938",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4939",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4942",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4943",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4944",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4945",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4946",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4947",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4949",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4950",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4951",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4952",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4953",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4956",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4958",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4960",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4961",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4965",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4966",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4967",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "4968",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4971",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4972",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4973",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4974",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4976",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4977",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4979",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4984",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4987",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4989",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "4991",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4994",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "4995",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "4999",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5007",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "5009",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5011",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5013",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5014",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5015",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5016",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5102",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5201",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5202",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5203",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5205",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5206",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5209",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5210",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5211",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5212",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5213",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5215",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5220",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5222",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5223",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5225",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5227",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5228",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5230",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5234",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5236",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5243",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5244",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5245",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5251",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5255",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5258",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5259",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5263",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5264",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5269",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5272",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5274",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5276",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5278",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5281",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5283",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5284",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5285",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5287",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5288",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5289",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5291",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5292",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5299",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5301",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5302",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5304",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5305",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5306",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5309",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5310",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5312",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5314",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5315",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5317",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5321",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5324",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5328",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5340",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5344",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5345",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5347",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5348",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5349",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5351",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5353",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5355",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5356",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5364",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5371",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5381",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5383",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5384",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5386",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5388",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5392",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5398",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5403",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5410",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5425",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5426",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5432",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5434",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5438",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5439",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5443",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5450",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5452",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5455",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5457",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5460",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5464",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5465",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5468",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5469",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5471",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5474",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5475",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5478",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5480",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5481",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5483",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5484",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5487",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5488",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5489",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5490",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5491",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5493",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5498",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5508",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5511",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5512",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5514",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5515",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5516",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5519",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5520",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5521",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5522",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5523",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5525",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5529",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5530",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5531",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5533",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5534",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5536",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5538",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5543",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5546",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "5548",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5601",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5603",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5604",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5607",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5608",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5609",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5701",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5703",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5704",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5706",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5820",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5864",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5871",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5876",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5878",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5880",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "5902",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5903",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5904",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5905",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5906",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "5907",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6005",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6015",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6016",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6020",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6021",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6022",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6023",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6024",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6026",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6101",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6103",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6104",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6105",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6107",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6108",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6109",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6111",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6112",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6113",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6114",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6115",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6116",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6117",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6118",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6120",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6121",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6122",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6123",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6124",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6125",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6126",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6127",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6128",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6129",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6130",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6131",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6133",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6134",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6136",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6138",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6139",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6140",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6141",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6142",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6143",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6144",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6145",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6146",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6147",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6148",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6150",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6151",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6152",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6153",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6154",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6155",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6156",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6158",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6160",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6161",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6163",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6164",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6165",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6166",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6167",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6168",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6169",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6170",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6171",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6172",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6173",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6174",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6175",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6176",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6177",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6179",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6180",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6182",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6183",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6184",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6185",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6186",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6187",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6188",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6189",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6190",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6191",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6192",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6194",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6195",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6196",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6197",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6198",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6199",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6201",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6202",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6203",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6204",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6205",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6206",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6207",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6208",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6209",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6210",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6212",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6213",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6214",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6215",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6216",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6217",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6218",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6219",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6220",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6221",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6222",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6223",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6224",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6225",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6226",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6227",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6228",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6229",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6230",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6231",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6233",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6234",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6235",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6236",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6237",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6238",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6239",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6240",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6241",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6242",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6243",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6244",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6245",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6246",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6247",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6248",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6251",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6257",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6259",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6261",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6263",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6264",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6265",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6266",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6269",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6270",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6271",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6272",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6274",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6275",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6276",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6277",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6278",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6279",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6281",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6282",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6283",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6284",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6285",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6287",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6288",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6289",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6290",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6291",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6292",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6294",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6298",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6404",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6405",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6409",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6411",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6412",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6414",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6415",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6416",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6417",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6418",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6419",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6422",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6423",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6425",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6426",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6431",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6432",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6435",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6438",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6441",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6442",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6443",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6446",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6449",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6451",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6452",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6456",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6457",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6461",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6462",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6464",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6465",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6467",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6469",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6470",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6472",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6474",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6477",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6482",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6485",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6486",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6488",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6491",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6492",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6494",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6496",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6497",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6498",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6499",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6504",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6505",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6506",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6508",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6509",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6510",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6512",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6514",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6515",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6516",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6517",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6523",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6525",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6526",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6527",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6530",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6531",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6532",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6533",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6534",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6535",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6538",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6541",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6542",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6546",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6547",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6548",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6550",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6552",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6554",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6556",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6558",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6560",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6561",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6568",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6569",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6570",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6573",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6574",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6576",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6577",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6578",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6579",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6581",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6582",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6584",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6585",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6588",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6589",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6590",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6591",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6592",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6593",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6594",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6596",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6597",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6598",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6603",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6605",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6606",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6609",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6612",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6613",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6614",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6615",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6616",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6617",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6620",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6624",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6625",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6629",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6637",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6640",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6641",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6642",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6643",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6645",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6649",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6651",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6654",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6655",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6657",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6658",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6661",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6662",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6664",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6666",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6667",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6668",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6669",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6670",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6671",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6672",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6674",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6679",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6680",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6683",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6684",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6689",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6690",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6691",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6692",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6693",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6695",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6697",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6698",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6702",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6703",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6706",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6708",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6712",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6715",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6716",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6719",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6720",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6721",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6722",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6725",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6727",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6728",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6730",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6732",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6733",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6735",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6739",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6741",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6742",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6743",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6747",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6751",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6752",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6753",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6754",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6756",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6757",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6761",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6762",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6763",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6767",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6768",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6770",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6771",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6776",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6781",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6782",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6785",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6788",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6789",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6790",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6791",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6792",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6794",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6796",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6799",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6803",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6804",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6805",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6806",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6807",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6811",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6821",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6823",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6829",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6830",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6831",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6834",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6835",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6838",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6840",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6841",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6843",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6844",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6846",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6854",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6855",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6856",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6859",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6861",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6862",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6863",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6865",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6869",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6870",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6872",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6873",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6874",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6875",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6877",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6881",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6885",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6887",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6890",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6895",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6899",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6901",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6902",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6903",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6904",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6906",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6908",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6909",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6910",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6913",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6914",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6916",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6918",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6919",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6921",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6922",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6923",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6924",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6925",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6928",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6929",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6931",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6933",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6934",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6936",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6937",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6944",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6947",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6949",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6951",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6952",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "6953",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6955",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6957",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6958",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6962",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6965",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6967",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6968",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6969",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6971",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6982",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6988",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "6994",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "6996",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "6997",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7402",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7547",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7556",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7584",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7610",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7631",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7642",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7689",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7703",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7704",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7705",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7708",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7709",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7710",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7711",
+      "stock_state": "MIXED",
+      "weight": 0.03099074115243252
+    },
+    {
+      "code": "7712",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7713",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7714",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7715",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7716",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7717",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7718",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7721",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7722",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7723",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7728",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7730",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7732",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7734",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7736",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7738",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7740",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7743",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7744",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7747",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7749",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7750",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7751",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7753",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7757",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7760",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7765",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7767",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7768",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7769",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7770",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7777",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7780",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7782",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7786",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7788",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7791",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7795",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7799",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7803",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7805",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7810",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "7812",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7818",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7821",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7822",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7835",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "7855",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "7867",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8011",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8016",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8021",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8024",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8027",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8028",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8032",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8033",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8034",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8038",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8039",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8040",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8042",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8043",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8044",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8045",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8046",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8047",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8048",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8049",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8050",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8054",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8059",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8064",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8066",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8067",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8068",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8069",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8070",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8071",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8072",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8074",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8076",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8077",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8080",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8081",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8083",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8084",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8085",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8086",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8087",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8088",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8089",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8091",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8092",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8093",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8096",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8097",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8099",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8101",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8102",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8103",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8104",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8105",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8107",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8109",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8110",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8111",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8112",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8114",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8121",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8131",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8147",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8150",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8155",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8162",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8163",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8171",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8176",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8182",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8183",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8201",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8210",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8213",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8215",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8222",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8227",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8234",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8240",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8249",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8255",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8261",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8271",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8272",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8277",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8279",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8284",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8287",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8289",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8291",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8299",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8341",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8342",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8349",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8354",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8358",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8367",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8374",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8383",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8390",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8401",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8403",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8404",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8406",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8409",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8410",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8411",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8415",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8416",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8418",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8420",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8421",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8422",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8423",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8424",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8426",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8427",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8429",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8431",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8432",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8433",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8435",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8436",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8437",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8438",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8440",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8442",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8443",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8444",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8446",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8450",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8454",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8455",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8462",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8463",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8464",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8466",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8467",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "8472",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8473",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8476",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8477",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8478",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8480",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8481",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8482",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8487",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8488",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8489",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8497",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8499",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "8905",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8906",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8908",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8913",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8916",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8917",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8921",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8923",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8924",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8926",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "8927",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8928",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8929",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8930",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8931",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8932",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8933",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8934",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8935",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8936",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8937",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8938",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8940",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "8941",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8942",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "8996",
+      "stock_state": "WEAK",
+      "weight": 0.0
+    },
+    {
+      "code": "9802",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9902",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9904",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9905",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9906",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9907",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9908",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9910",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "9911",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9912",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "9914",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9917",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9918",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9919",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9921",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9924",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9925",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9926",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "9927",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9928",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9929",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9930",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9931",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9933",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9934",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9935",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9937",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9938",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9939",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9940",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9941",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9942",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9943",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9944",
+      "stock_state": "STRONG",
+      "weight": 0.0
+    },
+    {
+      "code": "9945",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9946",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9949",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "9950",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "9951",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "9955",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9958",
+      "stock_state": "MIXED",
+      "weight": 0.0
+    },
+    {
+      "code": "9960",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    },
+    {
+      "code": "9962",
+      "stock_state": "UNKNOWN",
+      "weight": 0.0
+    }
+  ],
+  "unreserved_buying_power": 340.4948499999882
+}

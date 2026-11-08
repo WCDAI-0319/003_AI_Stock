@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: paper-daily-source-resume-20261108
-status: RUNNING
+status: BLOCKED_SCOPE
 publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 work_class: L3
@@ -36,11 +36,11 @@ fixed_library_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
 existing_automation_id: Automation_f85c2db3a7d08191a79b97bb9cd4fea6
 confirmed_library_state: VERSION_1_11_06_MODEL_RESULT_PRESENT_NOT_BROKER_FILLED
 last_scheduler_run: 2026-11-07T14:24:53Z_FAILED_GENERIC
-paper_ledger_producer_state: NOT_VERIFIED_AUTOMATIC
-paper_daily_consumer_state: LAST_RUN_FAILED
+paper_ledger_producer_state: FIXED_1106_REPLAY_AND_1109_PLAN_ONLY
+paper_daily_consumer_state: HOST_AND_LIBRARY_CAS_NOT_VERIFIED
 no_live_no_002_004_change: true
 
-GitHub 派工發布≠原生受理。等使用者在原 C2 執行緒 do job，C2 核 readback 後先寫 RUNNING/原生受理真回執再執行。舊工單 BLOCKED/STOPPED、2017–2025/當期 MODEL 與所有歷史事件不能改寫。以下保存發布前STATE原文快照，唯讀。
+原 C2 已原生受理並交付 11/06 模型核帳與 11/09 模擬計畫。持續日結生產、21:00 排程宿主及固定 Library 版本寫入仍未完成；詳見本任務 REPORT。以下保存發布前 STATE 原文快照，唯讀。
 
 ---
 

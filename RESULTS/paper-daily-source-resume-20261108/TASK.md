@@ -1,9 +1,9 @@
 # paper-daily-source-resume-20261108
 
 task_id: paper-daily-source-resume-20261108
-status: RUNNING
+status: BLOCKED_SCOPE
 publication_status: PUBLISHED_AND_ADMITTED
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 repo: WCDAI-0319/003_AI_Stock
 executor: C_AIStock_2 / Codey
@@ -38,3 +38,7 @@ predecessor_task_blob_sha: a89a736f3ae7c59f1c0db4d53db5c4101ceb065d
 ## Native admission
 
 Accepted at 2026-11-08T08:07:23.586548+00:00 in original C_AIStock_2 user thread following Do. Input blob fd6796cfa66c9d87e38f33a36c2773ae18a679ad; requested SOL_HIGH remains requested intent; current model explicitly reported by host gpt-6.1-terra, effort UNKNOWN. One shared account Writer.
+
+## Result and remaining scope
+
+Saved and replay-verified the 11/06 model ledger and 11/09 four-ticket plan with the existing v2 controller and 35 bps costs. The plan is conditional on the original OHLC fill assumptions. Current producer only replays that saved date and plan; it does not automate later sessions. Workbook version/CAS and scheduler execution environment could not be read through available tools. Workbook patch remains unapplied; scheduler failure cause UNKNOWN. 82 portable tests passed locally. See REPORT.md. CI status must be verified against source commit.

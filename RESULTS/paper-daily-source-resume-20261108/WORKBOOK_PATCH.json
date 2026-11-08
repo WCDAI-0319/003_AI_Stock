@@ -1,0 +1,266 @@
+{
+  "applied": false,
+  "date": "2026-11-06",
+  "expected_version": null,
+  "keys": {
+    "daily": [
+      "date",
+      "run_id"
+    ],
+    "holdings": [
+      "date",
+      "run_id",
+      "code"
+    ],
+    "planned_tickets": [
+      "order_date",
+      "code",
+      "side",
+      "venue"
+    ],
+    "tickets": [
+      "date",
+      "run_id",
+      "ticket_id"
+    ]
+  },
+  "model_data": {
+    "actual_broker_fills": "UNKNOWN",
+    "bank_cash_twd": "1000000",
+    "benchmark_0050_pnl_twd": null,
+    "cumulative_pnl_twd": "59628.550925",
+    "currency": "TWD",
+    "date": "2026-11-06",
+    "economic_cash_twd": "139714.050925",
+    "fills": [
+      {
+        "close_twd": "299.00",
+        "code": "2466",
+        "cost_twd": "938.00000",
+        "pnl_twd": "30062.00000",
+        "price_source": "OPEN_AUCTION",
+        "price_twd": "268.0",
+        "quantity": 1000,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 1,
+        "venue": "BOARD"
+      },
+      {
+        "close_twd": "299.00",
+        "code": "2466",
+        "cost_twd": "177.72300",
+        "pnl_twd": "4658.27700",
+        "price_source": "DECLARED_PATH_PROXY",
+        "price_twd": "273.0",
+        "quantity": 186,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 2,
+        "venue": "ODD_INTRADAY"
+      },
+      {
+        "close_twd": "49.35",
+        "code": "4526",
+        "cost_twd": "686.700000",
+        "pnl_twd": "513.300000",
+        "price_source": "OPEN_AUCTION",
+        "price_twd": "49.05",
+        "quantity": 4000,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 3,
+        "venue": "BOARD"
+      },
+      {
+        "close_twd": "49.35",
+        "code": "4526",
+        "cost_twd": "171.690400",
+        "pnl_twd": "-270.890400",
+        "price_source": "DECLARED_PATH_PROXY",
+        "price_twd": "49.45",
+        "quantity": 992,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 4,
+        "venue": "ODD_INTRADAY"
+      },
+      {
+        "close_twd": "60.20",
+        "code": "2468",
+        "cost_twd": "371.70000",
+        "pnl_twd": "13828.30000",
+        "price_source": "OPEN_AUCTION",
+        "price_twd": "53.1",
+        "quantity": 2000,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 5,
+        "venue": "BOARD"
+      },
+      {
+        "close_twd": "60.20",
+        "code": "2468",
+        "cost_twd": "23.22880",
+        "pnl_twd": "684.37120",
+        "price_source": "DECLARED_PATH_PROXY",
+        "price_twd": "54.4",
+        "quantity": 122,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 6,
+        "venue": "ODD_INTRADAY"
+      },
+      {
+        "close_twd": "27.10",
+        "code": "4720",
+        "cost_twd": "283.50000",
+        "pnl_twd": "16.50000",
+        "price_source": "OPEN_AUCTION",
+        "price_twd": "27.0",
+        "quantity": 3000,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 7,
+        "venue": "BOARD"
+      },
+      {
+        "close_twd": "27.10",
+        "code": "4720",
+        "cost_twd": "21.570675",
+        "pnl_twd": "-32.920675",
+        "price_source": "DECLARED_PATH_PROXY",
+        "price_twd": "27.15",
+        "quantity": 227,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 8,
+        "venue": "ODD_INTRADAY"
+      },
+      {
+        "close_twd": "16.35",
+        "code": "1416",
+        "cost_twd": "141.75000",
+        "pnl_twd": "8408.25000",
+        "price_source": "OPEN_AUCTION",
+        "price_twd": "13.5",
+        "quantity": 3000,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 9,
+        "venue": "BOARD"
+      },
+      {
+        "close_twd": "16.35",
+        "code": "1416",
+        "cost_twd": "43.239700",
+        "pnl_twd": "2186.760300",
+        "price_source": "DECLARED_PATH_PROXY",
+        "price_twd": "13.85",
+        "quantity": 892,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 10,
+        "venue": "ODD_INTRADAY"
+      },
+      {
+        "close_twd": "565.00",
+        "code": "7711",
+        "cost_twd": "141.39650",
+        "pnl_twd": "-425.39650",
+        "price_source": "DECLARED_PATH_PROXY",
+        "price_twd": "569.0",
+        "quantity": 71,
+        "side": "BUY",
+        "status": "MODEL_FILLED",
+        "ticket_id": 11,
+        "venue": "ODD_INTRADAY"
+      }
+    ],
+    "limitations": [
+      "Opening limit-down fills and odd-lot prices are model assumptions.",
+      "The 11/09 plan uses the 11/05 first-seen revenue snapshot and 11/08 upcoming action observation; the market closes 11/06."
+    ],
+    "market_value_twd": "919914.50",
+    "nav_twd": "1059628.550925",
+    "next_orders": [
+      {
+        "code": "2466",
+        "limit_price": "300.5",
+        "quantity": "325",
+        "reserved_cash": "0.0",
+        "side": "SELL",
+        "status": "PLANNED",
+        "venue": "ODD_INTRADAY"
+      },
+      {
+        "code": "1416",
+        "limit_price": "16.15",
+        "quantity": "8000",
+        "reserved_cash": "129652.2",
+        "side": "BUY",
+        "status": "PLANNED",
+        "venue": "BOARD"
+      },
+      {
+        "code": "1416",
+        "limit_price": "16.15",
+        "quantity": "353",
+        "reserved_cash": "5720.903325",
+        "side": "BUY",
+        "status": "PLANNED",
+        "venue": "ODD_INTRADAY"
+      },
+      {
+        "code": "2468",
+        "limit_price": "59.5",
+        "quantity": "67",
+        "reserved_cash": "4000.4527500000004",
+        "side": "BUY",
+        "status": "PLANNED",
+        "venue": "ODD_INTRADAY"
+      }
+    ],
+    "next_orders_status": "MODEL_PLANNED",
+    "next_plan": {
+      "confirmed_buying_power_twd": "139714.050925",
+      "input_state_sha256": "4958c8658892415990a6cd9c41f6ced7ae5dd8fbc28a8b0f71b3e9ca4263e54d",
+      "reserved_cash_twd": "139373.556075",
+      "settlement_due_date": "2026-11-11",
+      "source_manifest_sha256": "a1f30e477ebc1862c39decb6cb320df35b86978ec3123ef79f8a6591c0023834"
+    },
+    "next_session": "2026-11-09",
+    "positions": {
+      "1416": 3892,
+      "2466": 1186,
+      "2468": 2122,
+      "4526": 4992,
+      "4720": 3227,
+      "7711": 71
+    },
+    "run_id": "003-20261106-frozen-ohlc",
+    "schema": "paper-daily.v1",
+    "source": {
+      "orders_sha256": "ed2d9167918165c3b8cd2a12f947ca2503308bf297b7a549c380ee1f54228ad0",
+      "prior_state_sha256": "cf32a6cb7d056382f93a95a4d7a23d5a0971a94c875984a5ebe6f813f5e03bcd",
+      "quote_sha256": "640803a29e0ec937e96cbcc8b054ba36063f73acb852aa35336bb7ac62c59262",
+      "saved_fills_sha256": "03b7f6b8c3d175248c8c01bfc4c8d214b6a27614bab787f6a4388c7e2237ade6"
+    },
+    "status": "MODEL_SCENARIO",
+    "trade_payable_due": "2026-11-10",
+    "trade_payable_twd": "860285.949075"
+  },
+  "run_id": "003-20261106-frozen-ohlc",
+  "schema": "paper-workbook-semantic-patch.v1",
+  "source_sha256": "8ea0c59d5c504e7e5eba6df012420043d86b2d179e938d5e4fd80f0a9c0086f6",
+  "units": {
+    "cash": "TWD",
+    "spreadsheet_display": "inspect_existing_units"
+  },
+  "unknown_fields": [
+    "actual_broker_fills",
+    "benchmark_0050_pnl_twd"
+  ],
+  "workbook_id": "libfile_ea05c6b0c0748191aaa68599e3f8ceff",
+  "write_policy": "fresh read existing version and semantic rows; compare keys and values; skip matching 11/06 rows; reject conflicting values; use fresh CAS; never clear existing values with unknown"
+}
