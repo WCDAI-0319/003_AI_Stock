@@ -1,0 +1,27 @@
+{
+  "ci": "NOT_VERIFIED",
+  "corrected_input_identity": {
+    "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030",
+    "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+    "working_shrink_context": "ea60f775728ebcd5c4c6f60f46a78be3f51db43130dcf9388bb44931f70c53e7"
+  },
+  "current_baseline_id": "60ce875748ded23e26ec4d2b",
+  "previous_0050_feature_differences": [
+    {
+      "current": 154.5329010678271,
+      "date": "2023-05-25",
+      "old": 152.71191198576008
+    },
+    {
+      "current": 262.61457849694665,
+      "date": "2025-02-06",
+      "old": 261.48519629749103
+    }
+  ],
+  "schema": "source-qualification.v1",
+  "sessions": 2194,
+  "state_mismatch_count": 0
+}

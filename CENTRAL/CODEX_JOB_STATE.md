@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: tw-foreign-flow-g-reentry-shadow-20261108
-status: RUNNING
+status: BLOCKED_SCOPE
 publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md
@@ -24,8 +24,10 @@ observed_main_model: gpt-6.1-terra
 observed_main_effort: UNKNOWN
 completion_sha: null
 accepted_at: 2026-11-08T12:55:56.290857+00:00
-ci: NOT_RUN
-research_executed: false
+ci: NOT_VERIFIED
+source_blocker: TWSE_BFI82U_20170620_HTTP_307_NO_RETRY
+research_result: RESTRICTED_2017_PREFIX_AND_JANUARY_DIAGNOSTIC
+research_executed: true
 success_gate: TW_FOREIGN_FLOW_EARLY_REENTRY_SHADOW_DECISION_READY
 scope: SHADOW_RESEARCH_ONLY_DO_NOT_MODIFY_PAPER
 predecessor_task_id: paper-daily-source-resume-20261108

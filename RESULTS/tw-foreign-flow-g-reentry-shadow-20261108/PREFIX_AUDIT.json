@@ -1,0 +1,17 @@
+{
+  "days": 109,
+  "fee_total_twd": 33705.25441499999,
+  "fill_count": 110,
+  "max_economic_cash_plus_holdings_nav_residual_twd": 4.656612873077393e-10,
+  "max_tickets": 12,
+  "order_count": 208,
+  "paths_equal_for_both_saved_candidates": true,
+  "schema": "prefix-reproduction-audit.v1",
+  "source_report_hashes": {
+    "PREFIX_V3_20170619_DAILY.csv": "b5a0328778a8098d2e3772accb5126758338b4677dae898b6c041ba456e766a1",
+    "PREFIX_WALLET_DAILY.csv": "b0d3b3c6a22f2bd1d61e0a8b246288e5b3ca53f67951f8e31057b9ca508165cc",
+    "PREFIX_WALLET_EVIDENCE_FILLS.csv.gz": "3e6976c02a712c9e1ac0e318f8c0a764764dc21913606d96150bba9dbba1db5b",
+    "PREFIX_WALLET_EVIDENCE_HOLDINGS.csv.gz": "4e9dccbf293d960d02eaad154a382fbaf478ad20774ac3390ea70ffef7a90932",
+    "PREFIX_WALLET_OLHC_DAILY.csv": "a0d352c3d64f4b93dd253c774da33915f262a1d8549b80cc4390c74e8247434f"
+  }
+}

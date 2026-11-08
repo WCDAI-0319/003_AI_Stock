@@ -1,0 +1,1467 @@
+{
+  "baseline_account_sha256": "3d09c3dbccea6929010b904610cffa7e5c5880da08beac3462d8a128aa40e159",
+  "baseline_association": {
+    "closed": {
+      "mean_uninvested_fraction": 0.2195955508272853,
+      "median_uninvested_fraction": 0.17498031944052095,
+      "sessions": 972
+    },
+    "limitation": "G state and uninvested capital association only; not a causal decomposition.",
+    "open": {
+      "mean_uninvested_fraction": 0.15680994835141718,
+      "median_uninvested_fraction": 0.10081035150887302,
+      "sessions": 1102
+    },
+    "unknown_sessions": 120
+  },
+  "counts": {
+    "2017_A": {
+      "events": 6,
+      "g_off_events": 1,
+      "g_off_reopened_20": 1,
+      "median_return_1": 0.0027000034627112646,
+      "median_return_20": 0.02217074623572146,
+      "median_return_5": 0.007557541255994837,
+      "n_return_1": 6,
+      "n_return_20": 6,
+      "n_return_5": 6,
+      "negative_return_1": 0,
+      "negative_return_20": 2,
+      "negative_return_5": 1,
+      "sessions": 109
+    },
+    "2017_A_ONLY": {
+      "events": 1,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": 0.0006798096532971698,
+      "median_return_20": 0.04010876954452769,
+      "median_return_5": -0.0006798096532969478,
+      "n_return_1": 1,
+      "n_return_20": 1,
+      "n_return_5": 1,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 1,
+      "sessions": 109
+    },
+    "2017_B": {
+      "events": 4,
+      "g_off_events": 1,
+      "g_off_reopened_20": 1,
+      "median_return_1": 0.0027000034627112646,
+      "median_return_20": 0.011758638097477181,
+      "median_return_5": 0.009675244480290335,
+      "n_return_1": 4,
+      "n_return_20": 4,
+      "n_return_5": 4,
+      "negative_return_1": 0,
+      "negative_return_20": 2,
+      "negative_return_5": 0,
+      "sessions": 109
+    },
+    "2018_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2018_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2018_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2019_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2019_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2019_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2020_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2020_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2020_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2021_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2021_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2021_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2022_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2022_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2022_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2023_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2023_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2023_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2024_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2024_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2024_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2025_A": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2025_A_ONLY": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    },
+    "2025_B": {
+      "events": 0,
+      "g_off_events": 0,
+      "g_off_reopened_20": 0,
+      "median_return_1": null,
+      "median_return_20": null,
+      "median_return_5": null,
+      "n_return_1": 0,
+      "n_return_20": 0,
+      "n_return_5": 0,
+      "negative_return_1": 0,
+      "negative_return_20": 0,
+      "negative_return_5": 0,
+      "sessions": 0
+    }
+  },
+  "declaration": "FULL_WINDOW_EXTENSION.md",
+  "feature_sha256": "3ffda7e058b537d4478694c048e8d41adc82a852a4d192ac0f8884043e177f43",
+  "output_sha256": "b5a0328778a8098d2e3772accb5126758338b4677dae898b6c041ba456e766a1",
+  "rows": 109,
+  "scope": "PARTIAL_PREFIX_THROUGH_2017-06-19",
+  "sources": {
+    "foreign_20170103": {
+      "bytes": 1361,
+      "ended_utc": "2026-11-08T12:58:25.804177+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170103&type=day&response=json",
+      "sha256": "023119298f7659a8ec0fe5f886ffdef1b9de018def2968c4207b0b3467ca1b67",
+      "started_utc": "2026-11-08T12:58:25.034099+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170103&type=day&response=json"
+    },
+    "foreign_20170104": {
+      "bytes": 1356,
+      "ended_utc": "2026-11-08T12:58:26.864164+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170104&type=day&response=json",
+      "sha256": "a5cb3faa9f20a155752ba9e00133e1f59db6396fdf58288ab9f8c3f46787e995",
+      "started_utc": "2026-11-08T12:58:26.313993+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170104&type=day&response=json"
+    },
+    "foreign_20170105": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T12:58:28.239102+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170105&type=day&response=json",
+      "sha256": "b22f600fa85f9004d4b41b755e9de7a0be6e5d7f810a40e173b4eec2c9cd81ee",
+      "started_utc": "2026-11-08T12:58:27.371808+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170105&type=day&response=json"
+    },
+    "foreign_20170106": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T12:58:30.437447+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170106&type=day&response=json",
+      "sha256": "1391aa81895e2501f140c2f0e4d7ae2b0b40f824d5fc58510ef013a94c44ee79",
+      "started_utc": "2026-11-08T12:58:28.750959+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170106&type=day&response=json"
+    },
+    "foreign_20170109": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T12:58:32.017875+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170109&type=day&response=json",
+      "sha256": "180e15ba1c79a9207295d7b623dbb7aaa12e4075143589ddb5d0f5593a3bb5fd",
+      "started_utc": "2026-11-08T12:58:30.944742+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170109&type=day&response=json"
+    },
+    "foreign_20170110": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T12:58:33.303453+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170110&type=day&response=json",
+      "sha256": "ca2573a56d3f3846cf2d17c7faefed8ccd9a0879b27eb3321a54e4114a311a99",
+      "started_utc": "2026-11-08T12:58:32.529549+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170110&type=day&response=json"
+    },
+    "foreign_20170111": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T12:58:34.532975+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170111&type=day&response=json",
+      "sha256": "efd2aeb6637c2eec942a69f4b4406785158bf67d1b8bc925a077914676fbd949",
+      "started_utc": "2026-11-08T12:58:33.808192+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170111&type=day&response=json"
+    },
+    "foreign_20170112": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T12:58:36.161730+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170112&type=day&response=json",
+      "sha256": "7007aae065d0ffdb4da2288d0c99ce3e80ce98ad6dc68432d81c6f402a897d39",
+      "started_utc": "2026-11-08T12:58:35.037921+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170112&type=day&response=json"
+    },
+    "foreign_20170113": {
+      "bytes": 1361,
+      "ended_utc": "2026-11-08T12:58:37.551934+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170113&type=day&response=json",
+      "sha256": "4ed2dc60833686dbfc79d4616f74d53c6d5a8d4c73e013a37ca6644745fb278f",
+      "started_utc": "2026-11-08T12:58:36.672059+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170113&type=day&response=json"
+    },
+    "foreign_20170116": {
+      "bytes": 1367,
+      "ended_utc": "2026-11-08T12:58:38.922883+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170116&type=day&response=json",
+      "sha256": "5f729c1954449a8fc0900fdc3053de1fc7e932443749d9ad173b29938e29f730",
+      "started_utc": "2026-11-08T12:58:38.056011+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170116&type=day&response=json"
+    },
+    "foreign_20170117": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T12:58:40.271313+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170117&type=day&response=json",
+      "sha256": "4da08b2c4023e1f815bc192de3c4bf3e221b80a0e7da98bfde0609025f740650",
+      "started_utc": "2026-11-08T12:58:39.425352+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170117&type=day&response=json"
+    },
+    "foreign_20170118": {
+      "bytes": 1365,
+      "ended_utc": "2026-11-08T12:58:41.613285+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170118&type=day&response=json",
+      "sha256": "68836096956a5e203bcd805f138ef45ab374807e836fc9ca3a639b1091fddba4",
+      "started_utc": "2026-11-08T12:58:40.774735+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170118&type=day&response=json"
+    },
+    "foreign_20170119": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T12:58:42.857574+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170119&type=day&response=json",
+      "sha256": "31294916d5da2528c5068b223b9a53e2aac98210b44300ba8b78f2fdc49e689d",
+      "started_utc": "2026-11-08T12:58:42.115420+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170119&type=day&response=json"
+    },
+    "foreign_20170120": {
+      "bytes": 1364,
+      "ended_utc": "2026-11-08T12:58:44.145465+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170120&type=day&response=json",
+      "sha256": "907be86e4567739fc6b076798549c4658032dff97a2c2df812c88054a86e57db",
+      "started_utc": "2026-11-08T12:58:43.359910+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170120&type=day&response=json"
+    },
+    "foreign_20170123": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T12:58:45.337779+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170123&type=day&response=json",
+      "sha256": "7705081740aec76ffc65dc07f88c5e35f138bdbe4bdb8d35d690dbb4190bd7b5",
+      "started_utc": "2026-11-08T12:58:44.655431+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170123&type=day&response=json"
+    },
+    "foreign_20170124": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T12:58:46.489052+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170124&type=day&response=json",
+      "sha256": "7c784397399c9e054f3d18e69bf75684169dcf17ca92490b61da5e432cd34d77",
+      "started_utc": "2026-11-08T12:58:45.851160+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170124&type=day&response=json"
+    },
+    "foreign_20170202": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:05:31.961695+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170202&type=day&response=json",
+      "sha256": "bd357f54cd0cb83779e8f640623de31e63be0f7de37ca0a8672e7eb0c3ca13b5",
+      "started_utc": "2026-11-08T13:05:31.172942+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170202&type=day&response=json"
+    },
+    "foreign_20170203": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:05:33.185872+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170203&type=day&response=json",
+      "sha256": "ad12583eb3932999a409bd3c8a329426fc2dcd33af077e859fcd45e78b543244",
+      "started_utc": "2026-11-08T13:05:32.476005+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170203&type=day&response=json"
+    },
+    "foreign_20170206": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:05:34.515010+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170206&type=day&response=json",
+      "sha256": "48263a7583b4af9bab1e254756bc1bde3663dba36935e750e799745e71107be4",
+      "started_utc": "2026-11-08T13:05:33.697340+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170206&type=day&response=json"
+    },
+    "foreign_20170207": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:36.115015+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170207&type=day&response=json",
+      "sha256": "579f18133b37f6ed6fa246e1a239a3318900dca46723e22150abaaf0a64c9860",
+      "started_utc": "2026-11-08T13:05:35.017167+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170207&type=day&response=json"
+    },
+    "foreign_20170208": {
+      "bytes": 1373,
+      "ended_utc": "2026-11-08T13:05:37.503592+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170208&type=day&response=json",
+      "sha256": "d2b6be2c246f9fe02c4e2f4678e215115c98a232fd4acee8165c66b91b1d5271",
+      "started_utc": "2026-11-08T13:05:36.619641+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170208&type=day&response=json"
+    },
+    "foreign_20170209": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:38.664445+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170209&type=day&response=json",
+      "sha256": "5741a8161b607fc5ddcfa4811f3bc7b463ae795475302edd20179eaa902ab62c",
+      "started_utc": "2026-11-08T13:05:38.008131+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170209&type=day&response=json"
+    },
+    "foreign_20170210": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:39.976037+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170210&type=day&response=json",
+      "sha256": "ce81193ccbcf59db78f792b0677979381dc88d2d6b97bd92f044c103a40f1eb3",
+      "started_utc": "2026-11-08T13:05:39.179762+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170210&type=day&response=json"
+    },
+    "foreign_20170213": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:42.387619+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170213&type=day&response=json",
+      "sha256": "6c030f440f3b057a64eadb20da59efa0a81a9c5598096293c348fb0fca0a8168",
+      "started_utc": "2026-11-08T13:05:40.477747+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170213&type=day&response=json"
+    },
+    "foreign_20170214": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:43.631895+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170214&type=day&response=json",
+      "sha256": "e28353d4d7984add7a5fd0d3583c0596cc0c4b9af93dfc92425d89df2cb86d3d",
+      "started_utc": "2026-11-08T13:05:42.890013+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170214&type=day&response=json"
+    },
+    "foreign_20170215": {
+      "bytes": 1373,
+      "ended_utc": "2026-11-08T13:05:44.753355+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170215&type=day&response=json",
+      "sha256": "2e89ef73ea7f911927371fa173f774911c560f406bd486cac43a9fc4f1219fd9",
+      "started_utc": "2026-11-08T13:05:44.135366+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170215&type=day&response=json"
+    },
+    "foreign_20170216": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:05:45.898874+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170216&type=day&response=json",
+      "sha256": "d88212b64451bef3654cb32817b3d623b23986c15579b0adf03324fe4f4c6b43",
+      "started_utc": "2026-11-08T13:05:45.255445+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170216&type=day&response=json"
+    },
+    "foreign_20170217": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:47.152333+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170217&type=day&response=json",
+      "sha256": "a190b16d9412feaa77199554527d96acec2b830b51732fd245247b3bd4a657f1",
+      "started_utc": "2026-11-08T13:05:46.411161+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170217&type=day&response=json"
+    },
+    "foreign_20170218": {
+      "bytes": 1356,
+      "ended_utc": "2026-11-08T13:05:48.509064+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170218&type=day&response=json",
+      "sha256": "190aaa7156ac144686111de31ad8e391e49c2a55d2712ae01c7880e7eb075977",
+      "started_utc": "2026-11-08T13:05:47.659398+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170218&type=day&response=json"
+    },
+    "foreign_20170220": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:49.627177+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170220&type=day&response=json",
+      "sha256": "60d7a9885133302583ea9ae24b2f9af97178ecd7ebee7b83123461234d5696a8",
+      "started_utc": "2026-11-08T13:05:49.010139+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170220&type=day&response=json"
+    },
+    "foreign_20170221": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:50.751471+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170221&type=day&response=json",
+      "sha256": "d4aa52cbb0785b1fe7292231b9721bc3cc0334b94408522ddb2d8198b58acabc",
+      "started_utc": "2026-11-08T13:05:50.143634+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170221&type=day&response=json"
+    },
+    "foreign_20170222": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:05:51.989262+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170222&type=day&response=json",
+      "sha256": "95e9a3692c2ebee0787b2a72b23f80cbdd742e16673edfa725bf19e690aab6a5",
+      "started_utc": "2026-11-08T13:05:51.259735+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170222&type=day&response=json"
+    },
+    "foreign_20170223": {
+      "bytes": 1372,
+      "ended_utc": "2026-11-08T13:05:54.175829+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170223&type=day&response=json",
+      "sha256": "a22f970e2cb001e885fd7f2cd143fb37686d5e3cf31ee5a9c756c257c4a1173d",
+      "started_utc": "2026-11-08T13:05:52.499753+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170223&type=day&response=json"
+    },
+    "foreign_20170224": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:05:55.418554+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170224&type=day&response=json",
+      "sha256": "5842d6a45888ff19c57cb8d9f35c13bbb69928bd319cf0cfdaf9c2282dd9af0f",
+      "started_utc": "2026-11-08T13:05:54.685666+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170224&type=day&response=json"
+    },
+    "foreign_20170301": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:05:56.611262+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170301&type=day&response=json",
+      "sha256": "299f7bc157913889eea3c2b5516c66852505093682a070636d9563428d690075",
+      "started_utc": "2026-11-08T13:05:55.927603+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170301&type=day&response=json"
+    },
+    "foreign_20170302": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:58.072681+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170302&type=day&response=json",
+      "sha256": "59a79e910071d888c98e73283d94fc5ef0461172df9e0e59440783e3f2929479",
+      "started_utc": "2026-11-08T13:05:57.120544+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170302&type=day&response=json"
+    },
+    "foreign_20170303": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:05:59.458241+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170303&type=day&response=json",
+      "sha256": "a8cc6b65b81762ccd6c84dc36bbe87a53333ad9440a8c1c6f4de4d19e0321c52",
+      "started_utc": "2026-11-08T13:05:58.586571+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170303&type=day&response=json"
+    },
+    "foreign_20170306": {
+      "bytes": 1365,
+      "ended_utc": "2026-11-08T13:06:00.672016+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170306&type=day&response=json",
+      "sha256": "73c8edd2025c12c715c484eb3d4f92a995fa46092c87e66d94401db134c6fcad",
+      "started_utc": "2026-11-08T13:05:59.959952+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170306&type=day&response=json"
+    },
+    "foreign_20170307": {
+      "bytes": 1364,
+      "ended_utc": "2026-11-08T13:06:01.940888+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170307&type=day&response=json",
+      "sha256": "c516d9d823ae0bb28b291ed0933450290e5026be6ab0c036b100354fdbc310ec",
+      "started_utc": "2026-11-08T13:06:01.180684+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170307&type=day&response=json"
+    },
+    "foreign_20170308": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T13:06:03.198426+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170308&type=day&response=json",
+      "sha256": "c88095c1dc1357dcc3acb647575f222fdf3405a4ea8d5cd62e47ce403dbe6eb7",
+      "started_utc": "2026-11-08T13:06:02.445580+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170308&type=day&response=json"
+    },
+    "foreign_20170309": {
+      "bytes": 1375,
+      "ended_utc": "2026-11-08T13:06:04.341262+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170309&type=day&response=json",
+      "sha256": "06eac60130f3da0aedd188616394df7eb3a2d219c6eba591fa251ec247fa12ee",
+      "started_utc": "2026-11-08T13:06:03.702180+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170309&type=day&response=json"
+    },
+    "foreign_20170310": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:05.550926+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170310&type=day&response=json",
+      "sha256": "3779c7938cc459560b0041022a629b919eff812c8207db360100e6a1170e236d",
+      "started_utc": "2026-11-08T13:06:04.844924+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170310&type=day&response=json"
+    },
+    "foreign_20170313": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:07.015050+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170313&type=day&response=json",
+      "sha256": "872de457e40437d010c2d9916daa2454f3a10898fe78f1f5d8e7d60307bf0db7",
+      "started_utc": "2026-11-08T13:06:06.053068+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170313&type=day&response=json"
+    },
+    "foreign_20170314": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:08.277164+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170314&type=day&response=json",
+      "sha256": "81b37f16f8ce7f9d329251fbbfa4c346e7301cec956a432a328288a7f1656f6a",
+      "started_utc": "2026-11-08T13:06:07.529857+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170314&type=day&response=json"
+    },
+    "foreign_20170315": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:06:09.470209+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170315&type=day&response=json",
+      "sha256": "d31471affd26a3e6e25cea2938fff4ad8df1fdb527e1839ba840bf742510202d",
+      "started_utc": "2026-11-08T13:06:08.779693+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170315&type=day&response=json"
+    },
+    "foreign_20170316": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:10.798388+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170316&type=day&response=json",
+      "sha256": "604c7d36eb15aa09db98033c768387e8c0a8069dbf0e26f72c9d64b3036a7709",
+      "started_utc": "2026-11-08T13:06:09.975417+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170316&type=day&response=json"
+    },
+    "foreign_20170317": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:11.954147+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170317&type=day&response=json",
+      "sha256": "b4854af4428c281060aaf65ae3463210053bd5353dbfcb78edd08ea5f6abd857",
+      "started_utc": "2026-11-08T13:06:11.299981+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170317&type=day&response=json"
+    },
+    "foreign_20170320": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:06:13.302774+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170320&type=day&response=json",
+      "sha256": "fdd642caa53b65b0b2869f4c41fd2534afbbdf1a9f5073c5fe54ae79361b86c9",
+      "started_utc": "2026-11-08T13:06:12.471023+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170320&type=day&response=json"
+    },
+    "foreign_20170321": {
+      "bytes": 1375,
+      "ended_utc": "2026-11-08T13:06:14.662272+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170321&type=day&response=json",
+      "sha256": "5d2529f84f47df9c0a6243b2f4ea2d3eab33728b52a1a437fd687821ce27a531",
+      "started_utc": "2026-11-08T13:06:13.805356+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170321&type=day&response=json"
+    },
+    "foreign_20170322": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:06:16.351644+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170322&type=day&response=json",
+      "sha256": "c51a668b6e656a6b4c1eca5a379297b4f95dd310054734ee90740625d083fcd4",
+      "started_utc": "2026-11-08T13:06:15.178923+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170322&type=day&response=json"
+    },
+    "foreign_20170323": {
+      "bytes": 1372,
+      "ended_utc": "2026-11-08T13:06:17.548475+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170323&type=day&response=json",
+      "sha256": "db7aedc0dac88ce17750be163e373400a65e99343853da0afb7adfec7450695a",
+      "started_utc": "2026-11-08T13:06:16.862533+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170323&type=day&response=json"
+    },
+    "foreign_20170324": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:06:19.716957+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170324&type=day&response=json",
+      "sha256": "88d791e9fc5c869ed4bfcb86f193da97d34b01756e6da3b3bc5a2cdda79de72d",
+      "started_utc": "2026-11-08T13:06:18.052563+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170324&type=day&response=json"
+    },
+    "foreign_20170327": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:20.910446+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170327&type=day&response=json",
+      "sha256": "035dc5c715a4363f4c5dfe8e16e1ca179380c48ea1f6ed06d7a009cada949201",
+      "started_utc": "2026-11-08T13:06:20.233314+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170327&type=day&response=json"
+    },
+    "foreign_20170328": {
+      "bytes": 1374,
+      "ended_utc": "2026-11-08T13:06:22.348373+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170328&type=day&response=json",
+      "sha256": "9be1e7f5b1d1d60941cd73d371b8224c8d00a89598b1e45aa53a7d53d66f24ee",
+      "started_utc": "2026-11-08T13:06:21.414633+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170328&type=day&response=json"
+    },
+    "foreign_20170329": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:06:23.752879+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170329&type=day&response=json",
+      "sha256": "404bf97b9beba690eb7dc05cc0d2ef6aa049ed30bcff8b783beebb6aa4050c58",
+      "started_utc": "2026-11-08T13:06:22.857221+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170329&type=day&response=json"
+    },
+    "foreign_20170330": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:06:25.115636+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170330&type=day&response=json",
+      "sha256": "10ae585cf2ec50a64f9cbef4ef93879cdb13e92bad1cab0ade73cf44e004b9af",
+      "started_utc": "2026-11-08T13:06:24.267267+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170330&type=day&response=json"
+    },
+    "foreign_20170331": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:26.403834+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170331&type=day&response=json",
+      "sha256": "5a1b1c0a101fc0736f89e06370cc44472f37d2aad61536015e6a322aeb3d7fae",
+      "started_utc": "2026-11-08T13:06:25.623291+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170331&type=day&response=json"
+    },
+    "foreign_20170405": {
+      "bytes": 1373,
+      "ended_utc": "2026-11-08T13:06:27.539318+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170405&type=day&response=json",
+      "sha256": "41d07cecfd440f0a402594016a0207dac81b41602d7d29479e18fedb3523911a",
+      "started_utc": "2026-11-08T13:06:26.906495+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170405&type=day&response=json"
+    },
+    "foreign_20170406": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T13:06:28.845543+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170406&type=day&response=json",
+      "sha256": "a608ada57813c13de977fa36fd1cd510948199e5ff5b3c2eac231e05b9f2e0ac",
+      "started_utc": "2026-11-08T13:06:28.054674+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170406&type=day&response=json"
+    },
+    "foreign_20170407": {
+      "bytes": 1372,
+      "ended_utc": "2026-11-08T13:06:30.249200+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170407&type=day&response=json",
+      "sha256": "a9814ea3de9d92e7fd28f5f2655ff953cc66af6ff3718661aee889c1df4e7f42",
+      "started_utc": "2026-11-08T13:06:29.357826+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170407&type=day&response=json"
+    },
+    "foreign_20170410": {
+      "bytes": 1365,
+      "ended_utc": "2026-11-08T13:06:31.617669+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170410&type=day&response=json",
+      "sha256": "9053aad354b095e4417b80316f3bf3ba396abb9f0afda64ee901c4e57f04e0e3",
+      "started_utc": "2026-11-08T13:06:30.757131+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170410&type=day&response=json"
+    },
+    "foreign_20170411": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:32.919787+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170411&type=day&response=json",
+      "sha256": "5ac20dd7d391c87036fedfcb2eaa4487ea8d316410e9d9494b8d8982fb30c165",
+      "started_utc": "2026-11-08T13:06:32.119529+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170411&type=day&response=json"
+    },
+    "foreign_20170412": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:06:34.047200+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170412&type=day&response=json",
+      "sha256": "63c012d5f1365a6dd5b45f34ae4254c5c40f5bf3ec9ac75411228084e1708bc5",
+      "started_utc": "2026-11-08T13:06:33.426155+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170412&type=day&response=json"
+    },
+    "foreign_20170413": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:06:35.288307+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170413&type=day&response=json",
+      "sha256": "299d1c65aaa8032034bb24cdb44dc3b8b0f215094e663485b2d12f0a9d929ff7",
+      "started_utc": "2026-11-08T13:06:34.549472+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170413&type=day&response=json"
+    },
+    "foreign_20170414": {
+      "bytes": 1372,
+      "ended_utc": "2026-11-08T13:06:36.785225+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170414&type=day&response=json",
+      "sha256": "33a5884a6fcebc6128f4f16f99194366f702fff03dfcca7d7877dfd383d77ca9",
+      "started_utc": "2026-11-08T13:06:35.803458+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170414&type=day&response=json"
+    },
+    "foreign_20170417": {
+      "bytes": 1364,
+      "ended_utc": "2026-11-08T13:06:38.326025+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170417&type=day&response=json",
+      "sha256": "b512e1e3d6bc539c1f8ff3f006820bed2a2e8a1b7895283daa3a2945f6d5b987",
+      "started_utc": "2026-11-08T13:06:37.299722+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170417&type=day&response=json"
+    },
+    "foreign_20170418": {
+      "bytes": 1359,
+      "ended_utc": "2026-11-08T13:06:39.481240+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170418&type=day&response=json",
+      "sha256": "b8ca1796f670c8d1d1b6736fe5eb064a1c143d2a0741cec8c0680af356122f84",
+      "started_utc": "2026-11-08T13:06:38.834939+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170418&type=day&response=json"
+    },
+    "foreign_20170419": {
+      "bytes": 1375,
+      "ended_utc": "2026-11-08T13:06:40.614069+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170419&type=day&response=json",
+      "sha256": "16478a3cf25a1143f333033716a9d7f05d9fdf501a819b659d9be503d6b7dd73",
+      "started_utc": "2026-11-08T13:06:39.989814+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170419&type=day&response=json"
+    },
+    "foreign_20170420": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:06:41.853680+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170420&type=day&response=json",
+      "sha256": "aae7d4eebb977c40836e0092565100fc8fa3d0077502e9ffb3349abd6cad361b",
+      "started_utc": "2026-11-08T13:06:41.122872+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170420&type=day&response=json"
+    },
+    "foreign_20170421": {
+      "bytes": 1362,
+      "ended_utc": "2026-11-08T13:06:43.229475+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170421&type=day&response=json",
+      "sha256": "081f86d623f0bd5c1d959c1c2ba43a7d1a01f462bd6b4ebe1490a8c089f3f909",
+      "started_utc": "2026-11-08T13:06:42.356023+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170421&type=day&response=json"
+    },
+    "foreign_20170424": {
+      "bytes": 1362,
+      "ended_utc": "2026-11-08T13:06:44.477899+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170424&type=day&response=json",
+      "sha256": "a06bfc64cfd62abd1a2fb34b822f12d8aff564428c4d07e7e450c3cd98772a13",
+      "started_utc": "2026-11-08T13:06:43.748911+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170424&type=day&response=json"
+    },
+    "foreign_20170425": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:45.601718+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170425&type=day&response=json",
+      "sha256": "3e15dade2279443c18823d8b7ac661b6b63a114d0ae1b05f7969322644f50f17",
+      "started_utc": "2026-11-08T13:06:44.980201+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170425&type=day&response=json"
+    },
+    "foreign_20170426": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:46.797352+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170426&type=day&response=json",
+      "sha256": "458cc186abebf7d7f029f58816ccfd0b4b9ad0f0876b075ceca58042a6eef219",
+      "started_utc": "2026-11-08T13:06:46.112704+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170426&type=day&response=json"
+    },
+    "foreign_20170427": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:06:49.220404+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170427&type=day&response=json",
+      "sha256": "8c67306a8a600227943125eb47c70c4dcc08b8d5be9d973dd3c10a1a2addd3d7",
+      "started_utc": "2026-11-08T13:06:47.305589+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170427&type=day&response=json"
+    },
+    "foreign_20170428": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:06:50.640847+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170428&type=day&response=json",
+      "sha256": "9d1ee647d79bbad4ad022cb45afe4e9b10148efa9be2143274e36c51865ad3db",
+      "started_utc": "2026-11-08T13:06:49.724962+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170428&type=day&response=json"
+    },
+    "foreign_20170502": {
+      "bytes": 1372,
+      "ended_utc": "2026-11-08T13:06:51.997869+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170502&type=day&response=json",
+      "sha256": "5ead706454428e473b7b2168f2f42b091fe4836bd8286f4680bf97fbe29aa9c1",
+      "started_utc": "2026-11-08T13:06:51.153577+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170502&type=day&response=json"
+    },
+    "foreign_20170503": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:06:53.209079+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170503&type=day&response=json",
+      "sha256": "e85818bd95d2a0017763f83751d81721dc8b110873be1fb53f4db5c04ed4b1e0",
+      "started_utc": "2026-11-08T13:06:52.500403+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170503&type=day&response=json"
+    },
+    "foreign_20170504": {
+      "bytes": 1364,
+      "ended_utc": "2026-11-08T13:06:54.610166+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170504&type=day&response=json",
+      "sha256": "b5dba93326d57fb182afd84dcd8a3c45a32267177cc285e9c974e698920ffda9",
+      "started_utc": "2026-11-08T13:06:53.718089+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170504&type=day&response=json"
+    },
+    "foreign_20170505": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T13:06:55.869149+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170505&type=day&response=json",
+      "sha256": "781cba87ab6158a93c5b550db34bdee182b90bba510cebfcccab14fd2a722f1a",
+      "started_utc": "2026-11-08T13:06:55.123081+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170505&type=day&response=json"
+    },
+    "foreign_20170508": {
+      "bytes": 1367,
+      "ended_utc": "2026-11-08T13:06:56.993951+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170508&type=day&response=json",
+      "sha256": "fa0d1e2aa900d7acf553d61e91859f2ff6069b68dedb828313807446f129eb50",
+      "started_utc": "2026-11-08T13:06:56.373657+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170508&type=day&response=json"
+    },
+    "foreign_20170509": {
+      "bytes": 1375,
+      "ended_utc": "2026-11-08T13:06:58.248749+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170509&type=day&response=json",
+      "sha256": "bc095c54c6c6d4996a9163c9d50fd31cbdd307ac35c87a9b7a3e77b551f8a302",
+      "started_utc": "2026-11-08T13:06:57.506203+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170509&type=day&response=json"
+    },
+    "foreign_20170510": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:06:59.383041+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170510&type=day&response=json",
+      "sha256": "47ac30f4e189370cd357493c1e21efc23fc67926bbfbbf85d41126d737107604",
+      "started_utc": "2026-11-08T13:06:58.759646+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170510&type=day&response=json"
+    },
+    "foreign_20170511": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:07:00.897876+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170511&type=day&response=json",
+      "sha256": "6c2a3d850c9850a03b94081164570bad3493fcee5852ad229582770bf361fdab",
+      "started_utc": "2026-11-08T13:06:59.885327+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170511&type=day&response=json"
+    },
+    "foreign_20170512": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:07:02.220891+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170512&type=day&response=json",
+      "sha256": "9394ffec7f4eb6b43d30555bb2691e0211c25d7e33df7d7ec7b0b4aca32ed621",
+      "started_utc": "2026-11-08T13:07:01.403749+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170512&type=day&response=json"
+    },
+    "foreign_20170515": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T13:07:03.475140+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170515&type=day&response=json",
+      "sha256": "1a3574e935c440f2398f1b3544b81a640245027390c19f2ca599bffd509ebc4f",
+      "started_utc": "2026-11-08T13:07:02.723929+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170515&type=day&response=json"
+    },
+    "foreign_20170516": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:07:04.768923+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170516&type=day&response=json",
+      "sha256": "7744b6f6f894e4db2b650689becc32165b923f22eb911e0f995e44786bac90e7",
+      "started_utc": "2026-11-08T13:07:03.979154+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170516&type=day&response=json"
+    },
+    "foreign_20170517": {
+      "bytes": 1365,
+      "ended_utc": "2026-11-08T13:07:06.118913+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170517&type=day&response=json",
+      "sha256": "c59ca31c51898b459df2a20f257ea6523eae0bc55db73ee2adcbfffd783388c9",
+      "started_utc": "2026-11-08T13:07:05.271386+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170517&type=day&response=json"
+    },
+    "foreign_20170518": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:07:07.375966+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170518&type=day&response=json",
+      "sha256": "af7fada26210b5ed7dd9f33744d350f73cb058e95131d076523776e08a28035a",
+      "started_utc": "2026-11-08T13:07:06.623455+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170518&type=day&response=json"
+    },
+    "foreign_20170519": {
+      "bytes": 1363,
+      "ended_utc": "2026-11-08T13:07:08.572305+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170519&type=day&response=json",
+      "sha256": "ddc087dad16ca5c9691bf97279b9611cc22a0dcb1b0259b12d619e1db42a5adf",
+      "started_utc": "2026-11-08T13:07:07.890042+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170519&type=day&response=json"
+    },
+    "foreign_20170522": {
+      "bytes": 1362,
+      "ended_utc": "2026-11-08T13:07:09.835578+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170522&type=day&response=json",
+      "sha256": "75907f73343701a07cdd4bdddbb5190c5277a161a5a9be120ef3689849359bcc",
+      "started_utc": "2026-11-08T13:07:09.075995+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170522&type=day&response=json"
+    },
+    "foreign_20170523": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T13:07:11.209850+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170523&type=day&response=json",
+      "sha256": "ab30b577d854ab824f8fa73d39397337c56e900f2dfc05df0aeea2a901a8c7ed",
+      "started_utc": "2026-11-08T13:07:10.350581+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170523&type=day&response=json"
+    },
+    "foreign_20170524": {
+      "bytes": 1365,
+      "ended_utc": "2026-11-08T13:07:12.524651+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170524&type=day&response=json",
+      "sha256": "b4fa9d4b1de425f64ab8179a7c84de5f79c32629ef1397480cd8e3761f7e95b6",
+      "started_utc": "2026-11-08T13:07:11.715969+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170524&type=day&response=json"
+    },
+    "foreign_20170525": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:07:13.806615+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170525&type=day&response=json",
+      "sha256": "98999ab34896dd7b0281920b1c8b8fd9488e334f9ea524d64ea07814a122d872",
+      "started_utc": "2026-11-08T13:07:13.026998+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170525&type=day&response=json"
+    },
+    "foreign_20170526": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:07:15.211195+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170526&type=day&response=json",
+      "sha256": "c9d051c74f4f7fee7839ab9f30fe0be277c23d78bee51c4cdcdf664a438efd11",
+      "started_utc": "2026-11-08T13:07:14.318627+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170526&type=day&response=json"
+    },
+    "foreign_20170531": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:07:16.388040+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170531&type=day&response=json",
+      "sha256": "bf3945cf02c528929a5c4352daaec3368358151f3ad2e97db2eea5bfc850de0d",
+      "started_utc": "2026-11-08T13:07:15.725629+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170531&type=day&response=json"
+    },
+    "foreign_20170601": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:07:17.959040+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170601&type=day&response=json",
+      "sha256": "013fff93e28ef2b77d61c6aea32e21ff7600f3853d56bb0707da89cf940d43bc",
+      "started_utc": "2026-11-08T13:07:16.898184+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170601&type=day&response=json"
+    },
+    "foreign_20170602": {
+      "bytes": 1367,
+      "ended_utc": "2026-11-08T13:07:19.233326+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170602&type=day&response=json",
+      "sha256": "3108bc7af55f053ce1cb916d18b673ccc1042bc69bfcfb648afb3f8f385c7861",
+      "started_utc": "2026-11-08T13:07:18.461613+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170602&type=day&response=json"
+    },
+    "foreign_20170603": {
+      "bytes": 1354,
+      "ended_utc": "2026-11-08T13:07:21.054774+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170603&type=day&response=json",
+      "sha256": "ecd585d405111149df6ae507fb05731047919a66760f27ed6a330cc3b8047037",
+      "started_utc": "2026-11-08T13:07:19.739447+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170603&type=day&response=json"
+    },
+    "foreign_20170605": {
+      "bytes": 1367,
+      "ended_utc": "2026-11-08T13:07:22.474482+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170605&type=day&response=json",
+      "sha256": "217dfe6272c345a38cec645f797e9a59461bef50502c784909a5bddec6315642",
+      "started_utc": "2026-11-08T13:07:21.556806+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170605&type=day&response=json"
+    },
+    "foreign_20170606": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:07:23.589064+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170606&type=day&response=json",
+      "sha256": "5348aa0ca0a89fd5919b1816204b307860f72afda2ac88b14effd6f69e63306c",
+      "started_utc": "2026-11-08T13:07:22.980938+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170606&type=day&response=json"
+    },
+    "foreign_20170607": {
+      "bytes": 1370,
+      "ended_utc": "2026-11-08T13:07:24.700910+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170607&type=day&response=json",
+      "sha256": "e8ad1a0adb3c6d70ac33cea942926610be380aa8a011a2f143fa6bb982b14d8c",
+      "started_utc": "2026-11-08T13:07:24.102576+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170607&type=day&response=json"
+    },
+    "foreign_20170608": {
+      "bytes": 1366,
+      "ended_utc": "2026-11-08T13:07:25.816122+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170608&type=day&response=json",
+      "sha256": "fe970a24d6ff816cc1c31df5340a3fab4a277504164b4eee4a24d28b930b3272",
+      "started_utc": "2026-11-08T13:07:25.211838+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170608&type=day&response=json"
+    },
+    "foreign_20170609": {
+      "bytes": 1372,
+      "ended_utc": "2026-11-08T13:07:27.034385+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170609&type=day&response=json",
+      "sha256": "d0e87e1512e81cf30eb93531f4844d5d61a22ce89d655cbe16b1531a90afe68f",
+      "started_utc": "2026-11-08T13:07:26.322717+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170609&type=day&response=json"
+    },
+    "foreign_20170612": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:07:28.359805+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170612&type=day&response=json",
+      "sha256": "8d579f5a7fad6fecbe4c6e4d3db0c70418cadae119112eb95f390189199fc01b",
+      "started_utc": "2026-11-08T13:07:27.545547+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170612&type=day&response=json"
+    },
+    "foreign_20170613": {
+      "bytes": 1369,
+      "ended_utc": "2026-11-08T13:07:29.465620+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170613&type=day&response=json",
+      "sha256": "db0a7f4af15ead6e99f51930d3597198f433cc918939375c2b919b2e4896f250",
+      "started_utc": "2026-11-08T13:07:28.861477+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170613&type=day&response=json"
+    },
+    "foreign_20170614": {
+      "bytes": 1377,
+      "ended_utc": "2026-11-08T13:07:30.588528+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170614&type=day&response=json",
+      "sha256": "139e1e3c921ce07cea6d54cd130007cdd97a5ca6e472bceaede75a042cc4d7a9",
+      "started_utc": "2026-11-08T13:07:29.970042+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170614&type=day&response=json"
+    },
+    "foreign_20170615": {
+      "bytes": 1367,
+      "ended_utc": "2026-11-08T13:07:31.848002+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170615&type=day&response=json",
+      "sha256": "bfcea52ee7a4dcc7ab361a6f57ad47a1c24b7c08ddf6a740e13fc496b453646d",
+      "started_utc": "2026-11-08T13:07:31.105881+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170615&type=day&response=json"
+    },
+    "foreign_20170616": {
+      "bytes": 1371,
+      "ended_utc": "2026-11-08T13:07:33.093066+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170616&type=day&response=json",
+      "sha256": "a10bddffb43bcab1fa281f0c2abd3c335b36b5674b576f16c3cae0e270250d70",
+      "started_utc": "2026-11-08T13:07:32.365011+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170616&type=day&response=json"
+    },
+    "foreign_20170619": {
+      "bytes": 1368,
+      "ended_utc": "2026-11-08T13:07:34.319868+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170619&type=day&response=json",
+      "sha256": "a37cec0512c05e95e5fc29e069498be4ebdc746ca850a20dcd7bed4646e83180",
+      "started_utc": "2026-11-08T13:07:33.609565+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20170619&type=day&response=json"
+    },
+    "turnover_201701": {
+      "bytes": 1759,
+      "ended_utc": "2026-11-08T12:58:12.012014+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170101&response=json",
+      "sha256": "6411ec0b8348baf4b9b4261a896447b0a9cd432ad3e4b0c93c02a81a3bb57e13",
+      "started_utc": "2026-11-08T12:58:11.502595+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170101&response=json"
+    },
+    "turnover_201702": {
+      "bytes": 1944,
+      "ended_utc": "2026-11-08T13:03:30.309573+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170201&response=json",
+      "sha256": "bbe8c0bd9c12ef018b404fb533a61106c28f1a9738d3f84d63b3fecb54df9e98",
+      "started_utc": "2026-11-08T13:03:28.904453+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170201&response=json"
+    },
+    "turnover_201703": {
+      "bytes": 2306,
+      "ended_utc": "2026-11-08T13:03:31.997074+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170301&response=json",
+      "sha256": "5e8da7c5163af1118f510b54ae8857d95c729138586e15050b93c4a4cc5d108a",
+      "started_utc": "2026-11-08T13:03:30.823514+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170301&response=json"
+    },
+    "turnover_201704": {
+      "bytes": 1921,
+      "ended_utc": "2026-11-08T13:03:33.315552+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170401&response=json",
+      "sha256": "6ceb0ba5f1823022b093efb533236c05585e1864075fb971cb3e080e6d0c81b9",
+      "started_utc": "2026-11-08T13:03:32.502959+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170401&response=json"
+    },
+    "turnover_201705": {
+      "bytes": 2079,
+      "ended_utc": "2026-11-08T13:03:34.562867+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170501&response=json",
+      "sha256": "1894aacc63c09ea2b81f0ba83644f8d639571678120355e819ee201e36dd3902",
+      "started_utc": "2026-11-08T13:03:33.817931+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170501&response=json"
+    },
+    "turnover_201706": {
+      "bytes": 2327,
+      "ended_utc": "2026-11-08T13:03:35.727598+00:00",
+      "final_url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170601&response=json",
+      "sha256": "7e52f34aa7b8bdbbb89437c39b4c17210c077f179eb246ff58405f49b22f51e0",
+      "started_utc": "2026-11-08T13:03:35.071714+00:00",
+      "status": 200,
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20170601&response=json"
+    }
+  },
+  "state_sha256": "89e50dfc5cff5cdb181bfc44a7a3f18e4d6f5820025ec8620c45fda13a6f11cd"
+}

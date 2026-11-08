@@ -1,10 +1,10 @@
 # tw-foreign-flow-g-reentry-shadow-20261108
 
 task_id: tw-foreign-flow-g-reentry-shadow-20261108
-status: RUNNING
+status: BLOCKED_SCOPE
 publication_status: PUBLISHED_AND_ADMITTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 writer: C_AIStock_2 / Codey
@@ -46,3 +46,9 @@ Original C2 must confirm published task/input/blob and real host reception, then
 ## Native admission
 
 Accepted 2026-11-08T12:55:56.290857+00:00 in original C_AIStock_2 thread on user Do, input blob 48ee928952ecebfa17ff629825551c7de5f04f78. Observed host model gpt-6.1-terra; effort UNKNOWN. One read-only source helper was started before this admission commit; this ordering deviation is recorded and no helper may write shared data.
+
+## Restricted results and stopped scope
+
+Official BFI82U returned HTTP 307 on 2017-06-20. The approved full-window capture stopped and was not retried. Saved 255 official daily and 108 turnover-month receipts, 2017–2025 January sample and continuous 109-session 2017 prefix. Original 160 model vs same-account A/B candidate through 2017-06-19: OHLC and OLHC candidate NAV 1,233,495.835585, original 1,254,305.118135, difference -20,809.28255 TWD; single early-confirmation session, not nine-year validation. Reproduction persisted full ticket ledgers with exact daily NAV parity. Seven local tests passed; source-commit CI UNKNOWN until independently verified. No current paper account, scheduler, Excel or 2026 selection was changed.
+
+One native read-only helper /root/foreign_flow_sources was spawned before admission commit, without the required prepared routing packet; its completion was observed but not packet-integrated. Its source leads were independently checked against official pages and saved HTTP receipts; requested helper profile and observed model/effort UNKNOWN. Single shared-account Writer retained. Details and limitations are in REPORT.md.

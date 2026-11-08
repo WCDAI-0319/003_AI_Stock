@@ -1,0 +1,31 @@
+{
+  "baseline_account_sha256": "3d09c3dbccea6929010b904610cffa7e5c5880da08beac3462d8a128aa40e159",
+  "baseline_fees": 33345.071865,
+  "baseline_id": "60ce875748ded23e26ec4d2b",
+  "baseline_nav": 1254305.1181349996,
+  "candidate_fees": 33705.254415,
+  "candidate_nav": 1233495.835585,
+  "candidate_order_count": 208,
+  "daily_result_sha256": "b0d3b3c6a22f2bd1d61e0a8b246288e5b3ca53f67951f8e31057b9ca508165cc",
+  "event_source_sha256": "b5a0328778a8098d2e3772accb5126758338b4677dae898b6c041ba456e766a1",
+  "fee_rate": 0.0035,
+  "first_forced_date": "2017-04-26",
+  "forced_sessions": 1,
+  "initial_capital": 1000000,
+  "limitations": [
+    "Retrospective foreign source vintage unknown",
+    "Original financial PIT is a proxy",
+    "Ordinary OHLC execution and synthetic corporate-action convention",
+    "2017 prefix only; no out-of-sample or annual return claim"
+  ],
+  "max_tickets": 12,
+  "mean_baseline_exposure": 0.36036145408452647,
+  "mean_candidate_exposure": 0.3590181353017542,
+  "minimum_projected_balance": 156.48645999997825,
+  "mode": "A_AND_B_IDENTICAL",
+  "nav_difference": -20809.282549999654,
+  "path": "OHLC",
+  "sessions": 109,
+  "source_date_end": "2017-06-19",
+  "status": "RESTRICTED_PROXY_NOT_STRATEGY_ADOPTION"
+}

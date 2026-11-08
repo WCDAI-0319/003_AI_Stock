@@ -1,0 +1,38 @@
+{
+  "baseline_account_sha256": "3d09c3dbccea6929010b904610cffa7e5c5880da08beac3462d8a128aa40e159",
+  "baseline_fees": 33345.071865,
+  "baseline_id": "60ce875748ded23e26ec4d2b",
+  "baseline_nav": 1254305.1181349996,
+  "candidate_fees": 33705.254415,
+  "candidate_nav": 1233495.835585,
+  "candidate_order_count": 208,
+  "daily_result_sha256": "b0d3b3c6a22f2bd1d61e0a8b246288e5b3ca53f67951f8e31057b9ca508165cc",
+  "event_source_sha256": "b5a0328778a8098d2e3772accb5126758338b4677dae898b6c041ba456e766a1",
+  "fee_rate": 0.0035,
+  "first_forced_date": "2017-04-26",
+  "forced_sessions": 1,
+  "initial_capital": 1000000,
+  "limitations": [
+    "Retrospective foreign source vintage unknown",
+    "Original financial PIT is a proxy",
+    "Declared OHLC/OLHC execution and synthetic corporate-action convention",
+    "2017 prefix only; no out-of-sample or annual return claim"
+  ],
+  "max_tickets": 12,
+  "mean_baseline_exposure": 0.36036145408452647,
+  "mean_candidate_exposure": 0.3590181353017542,
+  "minimum_projected_balance": 156.48645999997825,
+  "mode": "A_AND_B_IDENTICAL",
+  "nav_difference": -20809.282549999654,
+  "path": "OHLC",
+  "reproduction_ledger_hashes": {
+    "PREFIX_WALLET_EVIDENCE_FILLS.csv.gz": "3e6976c02a712c9e1ac0e318f8c0a764764dc21913606d96150bba9dbba1db5b",
+    "PREFIX_WALLET_EVIDENCE_HOLDINGS.csv.gz": "4e9dccbf293d960d02eaad154a382fbaf478ad20774ac3390ea70ffef7a90932",
+    "PREFIX_WALLET_EVIDENCE_ORDERS.csv.gz": "68aed2b70abbe0933388a43831ad601b8d744270c0d0cd16954b3e5cfd8dfd26",
+    "PREFIX_WALLET_EVIDENCE_RISK.csv.gz": "bc19b29dc783b2608a81418cc50f1ca7205fc72cd9c787c0e27f97f4d90e1a74",
+    "PREFIX_WALLET_EVIDENCE_SETTLEMENTS.csv.gz": "ccd798f0e5de341fe5778a35fdfc8975d81c5d1c7f9be63e75bbc77bcc7a9545"
+  },
+  "sessions": 109,
+  "source_date_end": "2017-06-19",
+  "status": "RESTRICTED_PROXY_NOT_STRATEGY_ADOPTION"
+}
