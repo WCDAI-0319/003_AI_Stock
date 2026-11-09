@@ -22,8 +22,8 @@ report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-status: BLOCKED_SCOPE
-writer_stopped: true
+status: RUNNING
+writer_stopped: false
 accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 
 - 預計交付：原固定策略可連續每日取數、日結、次一交易日計畫，更新固定 Excel 並驗證既有 21:00 排程，受限時交具體證據與解法。
@@ -74,3 +74,7 @@ C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續�
 依使用者指示，原 C2 以同一固定 INPUT 接續，核對涵蓋 11/09 的官方來源、原控制器、Drive 寫回及實際排程。
 
 證交所 11/06–11/09 區間報表與原 v2 環境均核實。原模型已本機重播 11/09 並產出 11/10 七張計畫，決策 SHA-256 `3ff8ab3fe255a2cd02ba9c00270c242398e38929e4b74d327df217425a7a1f78`。Drive 表更新資料已保存，最新版本比對、條件寫回與原 21:00 實測仍待可用介面。Writer 停止。
+
+## 新排程切換執行
+
+使用者確認以原 11/09 帳戶接續，完成每日程式與原 Drive 表驗收後，另建 21:00 排程並切換唯一寫入者。固定 INPUT 不改。
