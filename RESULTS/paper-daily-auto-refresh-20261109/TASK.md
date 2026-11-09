@@ -22,8 +22,8 @@ report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-status: RUNNING
-writer_stopped: false
+status: BLOCKED_SCOPE
+writer_stopped: true
 accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 
 - 預計交付：原固定策略可連續每日取數、日結、次一交易日計畫，更新固定 Excel 並驗證既有 21:00 排程，受限時交具體證據與解法。
@@ -50,3 +50,7 @@ accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 Drive 目錄 ID 1wzKFMMIQ2XAiPh9Ie4XdNvEBXTxoN_1U。已修復原兩個 HTML 誤存檔，保留原 Drive ID：策略規格 1R335q2Ftic9pYUNJqGLpe6C2yzkkKY9L；Excel 1WOp1kLOwxq-osvEY7DblRT02UdO7E_SO。Excel 是 Library libfile_ea05c6b0c0748191aaa68599e3f8ceff 版本 5 的複本，含每日行動計畫；使用者指定今後以 Drive 表為目標。新執行前 fresh 核 Drive 與 Library 是否變更，按來源、日期、run、票號比對，避免覆寫不同版本；完成遷移後以 Drive 為單一正式來源，不自動雙向同步。不得假設 Drive 舊 HTML 已含策略或帳本。
 
 C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續帳戶和狀態，並核實該目錄和指定 Excel 的實際可寫性、單一 Writer、重複執行及併發衝突處理。既有排程目前仍指向 Library；須實際修正為已驗收的 Drive 路徑並實測，不能只更改文件。不得更改策略或虛稱已打通。原始碼權威仍 003 repo。
+
+## 2026-11-09 checkpoint and stopped writer
+
+使用者 Do 後原 C2 接手並推送受理 `0d0c398`。取得證交所 11/09 官方收盤快照，日期、HTTP 和 SHA-256 已核；Drive 資料夾以瀏覽器可見三個既存檔案，但 connector 與 Library document-session 工具目前回報不可用。這不足以核對 Library 與 Drive 最新表的內容／版本或執行 CAS。故未寫表、未重置帳戶、未宣稱 11/09 結算／11/10 計畫或排程修復。具體來源和下一步見 REPORT。原 Writer 現已停止；完成仍為 null。
