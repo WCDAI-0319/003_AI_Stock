@@ -1,13 +1,13 @@
 # Codex Job State — 2026-11-09
 
 task_id: paper-daily-auto-refresh-20261109
-status: RUNNING
+status: BLOCKED_SCOPE
 publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md

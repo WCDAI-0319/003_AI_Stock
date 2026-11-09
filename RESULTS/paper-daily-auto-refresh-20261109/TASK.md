@@ -22,8 +22,8 @@ report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-status: RUNNING
-writer_stopped: false
+status: BLOCKED_SCOPE
+writer_stopped: true
 accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 
 - 預計交付：原固定策略可連續每日取數、日結、次一交易日計畫，更新固定 Excel 並驗證既有 21:00 排程，受限時交具體證據與解法。
@@ -66,3 +66,5 @@ C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續�
 ## 使用者要求繼續完成
 
 原 C2 接續已受理工單，處理每日帳本、Drive 寫回與排程實測；前次記錄保留，結果以本輪證據更新。
+
+本輪新增單日日結接回原 v2 控制器的離線函式，合成資料的前單→日結→次日決策通過；portable160 測試共 95 項通過。11/09 官方除權息查詢 HTTP 200 但回 Data Not Found，未提供可確認覆蓋範圍，不能當成無事件。Drive／Library 工具仍不可用，原排程只返回卡片無執行回執；正式連續帳、表格寫回與排程實測未完成，Writer 已停止。
