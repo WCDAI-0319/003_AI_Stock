@@ -35,3 +35,12 @@ status: PENDING_NATIVE_ADMISSION
 | 可執行環境及資料 | 驗證直接呼叫 C2，或封裝策略、資料及狀態至可自動執行環境 |
 | 每日帳戶 | 同帳戶日結、再計算下一交易日計畫 |
 | 21:00 接線 | 原排程自動執行、版本條件更新固定 Excel、讀回與下一次排程 |
+
+
+## 2026-11-09 使用者指定 Drive 保存位置
+
+使用者明確指定可執行套件、每日連續帳戶狀態及模擬結果表均以 Google Drive／AI Center／Project／AIStock／TW 為目標，優先沿用此目錄已存在檔案。這是固定 INPUT 發布後的使用者新指示；依使用者指示以 Drive 取代原文對 Library 作為執行套件／狀態／固定表保存位置的要求，其他策略與驗收界線維持。不要由此視為 C2 已受理或工作已完成。
+
+Drive 目錄 ID 1wzKFMMIQ2XAiPh9Ie4XdNvEBXTxoN_1U。已修復原兩個 HTML 誤存檔，保留原 Drive ID：策略規格 1R335q2Ftic9pYUNJqGLpe6C2yzkkKY9L；Excel 1WOp1kLOwxq-osvEY7DblRT02UdO7E_SO。Excel 是 Library libfile_ea05c6b0c0748191aaa68599e3f8ceff 版本 5 的複本，含每日行動計畫；使用者指定今後以 Drive 表為目標。新執行前 fresh 核 Drive 與 Library 是否變更，按來源、日期、run、票號比對，避免覆寫不同版本；完成遷移後以 Drive 為單一正式來源，不自動雙向同步。不得假設 Drive 舊 HTML 已含策略或帳本。
+
+C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續帳戶和狀態，並核實該目錄和指定 Excel 的實際可寫性、單一 Writer、重複執行及併發衝突處理。既有排程目前仍指向 Library；須實際修正為已驗收的 Drive 路徑並實測，不能只更改文件。不得更改策略或虛稱已打通。原始碼權威仍 003 repo。
