@@ -22,8 +22,8 @@ report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-status: RUNNING
-writer_stopped: false
+status: BLOCKED_SCOPE
+writer_stopped: true
 accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 
 - 預計交付：原固定策略可連續每日取數、日結、次一交易日計畫，更新固定 Excel 並驗證既有 21:00 排程，受限時交具體證據與解法。
@@ -78,3 +78,5 @@ C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續�
 ## 新排程切換執行
 
 使用者確認以原 11/09 帳戶接續，完成每日程式與原 Drive 表驗收後，另建 21:00 排程並切換唯一寫入者。固定 INPUT 不改。
+
+每日官方擷取與接續 CLI 以實際 11/09 資料驗證 COMMITTED／NOOP，98 項測試通過。本機帳戶與部署 ZIP 已核雜湊。Drive 連接器回工具不可用，Edge 受本機檔案上傳權限阻擋，未寫入原表、未切換排程。原 Writer 停止，保留原 11/09 帳戶作接續基線。

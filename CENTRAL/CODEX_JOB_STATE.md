@@ -1,13 +1,13 @@
 # Codex Job State — 2026-11-09
 
 task_id: paper-daily-auto-refresh-20261109
-status: RUNNING
+status: BLOCKED_SCOPE
 publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md
@@ -24,7 +24,7 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
 ci: NOT_VERIFIED
-blocker: DRIVE_CONNECTOR_AND_LIBRARY_SESSION_UNAVAILABLE_FOR_FRESH_VERSION_RECONCILIATION
+blocker: DRIVE_VERSION_CONDITIONAL_WRITE_UNVERIFIED_AND_BROWSER_UPLOAD_PERMISSION_MISSING
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
@@ -33,4 +33,4 @@ predecessor_task_blob_sha: d7ed458e5193f2aeea95a5dd9a53246a781cbacc
 original_paper_automation_id: Automation_f85c2db3a7d08191a79b97bb9cd4fea6
 original_paper_workbook_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
 
-原 C2 完成 11/09 官方行情的本機模型日結及 11/10 模型計畫，已準備待寫回資料。Drive 與 Library 最新版本比對、條件寫入及 21:00 排程實際執行回執仍未完成，原 Writer 停止。詳見 REPORT。
+原 C2 以實際 11/09 官方擷取驗證每日入口、同日重跑與原策略接續。接續帳戶和部署 ZIP 已核本機雜湊；Drive 連接工具不可用，Edge 缺本機檔案上傳權限，原表條件寫入與新排程切換未驗收。詳見 REPORT。
