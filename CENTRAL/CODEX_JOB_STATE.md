@@ -1,18 +1,18 @@
 # Codex Job State — 2026-11-09
 
 task_id: paper-daily-auto-refresh-20261109
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 task_path: RESULTS/paper-daily-auto-refresh-20261109/TASK.md
 report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 work_class: L3
@@ -32,4 +32,4 @@ predecessor_task_blob_sha: d7ed458e5193f2aeea95a5dd9a53246a781cbacc
 original_paper_automation_id: Automation_f85c2db3a7d08191a79b97bb9cd4fea6
 original_paper_workbook_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
 
-待原 C2 原生受理；本狀態不表示開始或完成。先 fresh 核執行狀態及單一 Writer，再沿固定 INPUT 工作。
+原 C2 於使用者 Do 後在原 thread 接手；固定 INPUT 指紋如上。本狀態不表示成果或端到端自動化已完成。

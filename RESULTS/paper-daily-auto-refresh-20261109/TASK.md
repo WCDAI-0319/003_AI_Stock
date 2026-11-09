@@ -5,8 +5,8 @@ repo: WCDAI-0319/003_AI_Stock
 branch: main
 target_branch: main
 task_type: paper_operations_maintenance
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
 executor_intended: C_AIStock_2 / Codey
 writer_intended: C_AIStock_2
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
@@ -22,13 +22,19 @@ report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-status: PENDING_NATIVE_ADMISSION
+status: RUNNING
+writer_stopped: false
+accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 
 - 預計交付：原固定策略可連續每日取數、日結、次一交易日計畫，更新固定 Excel 並驗證既有 21:00 排程，受限時交具體證據與解法。
 - Roadmap 對應：C1-LIVE.1/.4/.5 紙上模擬，直接處理 paper-daily-source-resume-20261108 所記錄的每日 producer、排程及固定表寫回阻塞。
 
 ## 執行與驗收
 按 CENTRAL/CODEX_INPUT.md 固定內容執行。原 C2 唯一共享帳戶 Writer，先同步原生受理。依賴、輸入、結果與測試在本 TASK 保存。
+
+## Native admission
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 本次使用者 `Do` 回合 `01a1bf6d-870b-7dc0-8ba7-ca613be5fa86` 原生接手；固定 INPUT git blob `6dffefcbbf825b3de4095c3ca7e673604e7be088`。模型實際配置無證據，維持 UNKNOWN。Drive 新指示沿使用者指定之既有 TASK 記載執行。
 
 | 工作 | 範圍與驗收 |
 |---|---|
