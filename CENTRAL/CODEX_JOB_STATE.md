@@ -24,7 +24,7 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
 ci: NOT_VERIFIED
-blocker: DRIVE_VERSION_CONDITIONAL_WRITE_UNVERIFIED_AND_BROWSER_UPLOAD_PERMISSION_MISSING
+blocker: DRIVE_CONNECTOR_UNAVAILABLE_AND_WORKBOOK_CONDITIONAL_WRITE_UNVERIFIED
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
@@ -33,4 +33,4 @@ predecessor_task_blob_sha: d7ed458e5193f2aeea95a5dd9a53246a781cbacc
 original_paper_automation_id: Automation_f85c2db3a7d08191a79b97bb9cd4fea6
 original_paper_workbook_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
 
-原 C2 以實際 11/09 官方擷取驗證每日入口、同日重跑與原策略接續。接續帳戶和部署 ZIP 已核本機雜湊；Drive 連接工具不可用，Edge 缺本機檔案上傳權限，原表條件寫入與新排程切換未驗收。詳見 REPORT。
+原 C2 以實際 11/09 官方擷取驗證每日入口、同日重跑與原策略接續。接續帳戶和部署 ZIP 已上傳指定 Drive TW 資料夾並讀回檔名與大小。Drive 連接工具仍不可用，原表條件寫入與新排程切換未驗收。詳見 REPORT。

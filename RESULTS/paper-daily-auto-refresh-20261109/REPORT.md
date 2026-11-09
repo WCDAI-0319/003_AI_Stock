@@ -41,3 +41,5 @@ Drive 寫回資料已準備，`expected_version` 仍待受權介面實際讀取�
 本機產物放在忽略的 `DATA/local/paper-daily-auto-refresh-20261109/`。帳戶備存 `AIStock_TW_Paper_Account_Checkpoint_20261109.zip` SHA-256 為 `b497f0428cd8f9e0a1fc0feef24a2b0a577c6582b75f516431d828d83f449856`，含帳戶、決策、策略狀態、結算和原行情封存雜湊。部署候選 `AIStock_TW_Daily_Paper_Deployment_20261109.zip` SHA-256 為 `4644bfb5d61ad9c49bca5ff23413ffaed500cf23219d0f982240fefdf220a896`，已解壓核對模組身分與原 v2 一致。部署仍需合法可讀的相符行情檔、基線收據及精確版本環境。
 
 Drive connector 回工具不可用。Edge 打開指定資料夾並嘗試上傳帳戶備存，檔案選擇器因擴充功能未允許本機檔案網址而拒絕。此權限只影響上傳備存，不能代替排程執行環境的 Drive 條件寫回。營收或公司母體變動須查首次可得時點。休市可由擷取器識別，休市報告、權益事件入帳與每日持續寫回未完成驗收。未切換排程，依使用者核准順序在原表條件寫入、讀回及防重驗證通過後再建立並切換。
+
+使用者完成 Edge 上傳設定後，原 C2 在指定 TW 資料夾上傳 `AIStock_TW_Paper_Account_Checkpoint_20261109.zip` 與 `AIStock_TW_Daily_Paper_Deployment_20261109.zip`。Drive 顯示兩個項目上傳成功，從資料夾清單讀回 31 KB 與 89 KB 的兩份檔案。這次讀回只核檔名與顯示大小。Drive folder 查詢與原 Excel 版本 metadata 工具仍不可用；原表寫回與新排程驗收未執行。
