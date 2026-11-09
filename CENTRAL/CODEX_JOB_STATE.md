@@ -1,51 +1,35 @@
-# Codex Job State — Current 2026-11-08
+# Codex Job State — 2026-11-09
 
-task_id: tw-foreign-flow-g-reentry-shadow-20261108
-status: CANCELLED
-publication_status: PUBLISHED_AND_ADMITTED
+task_id: paper-daily-auto-refresh-20261109
+status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
 executor: C_AIStock_2 / Codey
 writer: C_AIStock_2
 writer_stopped: true
-native_codex_started: true
+native_codex_started: false
 codex_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 48ee928952ecebfa17ff629825551c7de5f04f78
-accepted_input_blob_sha: 48ee928952ecebfa17ff629825551c7de5f04f78
-task_path: RESULTS/tw-foreign-flow-g-reentry-shadow-20261108/TASK.md
-report_path: RESULTS/tw-foreign-flow-g-reentry-shadow-20261108/REPORT.md
+input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+accepted_input_blob_sha: null
+task_path: RESULTS/paper-daily-auto-refresh-20261109/TASK.md
+report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: gpt-6.1-terra
+observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
-accepted_at: 2026-11-08T12:55:56.290857+00:00
 ci: NOT_VERIFIED
-source_blocker: TWSE_BFI82U_20170620_HTTP_307_NO_RETRY
-research_result: RESTRICTED_2017_PREFIX_AND_JANUARY_DIAGNOSTIC
-research_executed: true
-success_gate: TW_FOREIGN_FLOW_EARLY_REENTRY_SHADOW_DECISION_READY
-scope: SHADOW_RESEARCH_ONLY_DO_NOT_MODIFY_PAPER
-predecessor_task_id: paper-daily-source-resume-20261108
-predecessor_status: BLOCKED_SCOPE
+predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
+predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-predecessor_completion_sha: null
-predecessor_input_blob_sha: fd6796cfa66c9d87e38f33a36c2773ae18a679ad
-predecessor_state_blob_sha: d78e15f13f9f9e6cc85d4ec058f8fb0691a5b868
-predecessor_task_blob_sha: fd42d5a47eaf1518b974681f5536f62b435c321a
-predecessor_partial_delivery: 2026_11_06_MODEL_LEDGER_AND_11_09_PLAN
-predecessor_unresolved: DAILY_PRODUCER_AUTOMATION_LIBRARY_CAS
+predecessor_state_blob_sha: 74083fb206d4a44c2c0c2396daf5aaeefd6b79fa
+predecessor_task_blob_sha: d7ed458e5193f2aeea95a5dd9a53246a781cbacc
 original_paper_automation_id: Automation_f85c2db3a7d08191a79b97bb9cd4fea6
 original_paper_workbook_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
-paper_window: 2026-11-06_to_2026-11-30_IMMUTABLE_BY_THIS_TASK
-historical_research_window: 2017-2025
-historical_CAGR_0050_contract: ORIGINAL_BASELINE_UNCHANGED
-trade_cost_side: 35bps
-trade_settlement: TW_T_PLUS_2
-no_live_no_paid_no_crossrepo: true
 
-本新工單只發布到GitHub等待原C_AIStock_2之do job與宿主原生受理。不能把前案BLOCKED_SCOPE宣稱已修復，也不能用2026紙上模擬數據驗新外資訊號。首要結果是2017–2025當時可用的外資源+與原G對照，所有策略變化只供隔離shadow研究，不更新現有模擬或Champion。
+待原 C2 原生受理；本狀態不表示開始或完成。先 fresh 核執行狀態及單一 Writer，再沿固定 INPUT 工作。
