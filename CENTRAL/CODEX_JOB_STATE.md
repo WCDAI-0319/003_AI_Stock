@@ -1,7 +1,7 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: tw-foreign-flow-g-reentry-shadow-20261108
-status: BLOCKED_SCOPE
+status: CANCELLED
 publication_status: PUBLISHED_AND_ADMITTED
 repo: WCDAI-0319/003_AI_Stock
 branch: main
