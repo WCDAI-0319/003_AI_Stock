@@ -22,8 +22,8 @@ report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-status: BLOCKED_SCOPE
-writer_stopped: true
+status: RUNNING
+writer_stopped: false
 accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 
 - 預計交付：原固定策略可連續每日取數、日結、次一交易日計畫，更新固定 Excel 並驗證既有 21:00 排程，受限時交具體證據與解法。
@@ -54,3 +54,7 @@ C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續�
 ## 2026-11-09 checkpoint and stopped writer
 
 使用者 Do 後原 C2 接手並推送受理 `0d0c398`。取得證交所 11/09 官方收盤快照，日期、HTTP 和 SHA-256 已核；Drive 資料夾以瀏覽器可見三個既存檔案，但 connector 與 Library document-session 工具目前回報不可用。這不足以核對 Library 與 Drive 最新表的內容／版本或執行 CAS。故未寫表、未重置帳戶、未宣稱 11/09 結算／11/10 計畫或排程修復。具體來源和下一步見 REPORT。原 Writer 現已停止；完成仍為 null。
+
+## 使用者要求接續修復
+
+原 C2 沿同一已受理 INPUT 恢復此工單，核帳本、Drive 接線及自動執行，完成實測後才回報成功。既有阻塞記錄保留，解決狀態依新證據更新。
