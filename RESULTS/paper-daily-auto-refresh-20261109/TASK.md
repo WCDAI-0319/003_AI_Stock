@@ -22,8 +22,8 @@ report_path: RESULTS/paper-daily-auto-refresh-20261109/REPORT.md
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
-status: BLOCKED_SCOPE
-writer_stopped: true
+status: RUNNING
+writer_stopped: false
 accepted_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
 
 - 預計交付：原固定策略可連續每日取數、日結、次一交易日計畫，更新固定 Excel 並驗證既有 21:00 排程，受限時交具體證據與解法。
@@ -62,3 +62,7 @@ C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續�
 ## 本輪結算進度
 
 保存單日模型結算函式及四項測試，全部 portable160 測試 94 項通過。11/09 本機試算沿既有 11/06 模型與已存四票，2466 零股賣出 325 股模型價 305.5，三張買單未觸限價；累計模型 NAV 1,121,363.344675 元。這是未完成權益／表格比對前的本機試算，未發布為正式帳戶，原跌停及零股假設不變。原 Writer 停止，未完成事項見 REPORT。
+
+## 使用者要求繼續完成
+
+原 C2 接續已受理工單，處理每日帳本、Drive 寫回與排程實測；前次記錄保留，結果以本輪證據更新。
