@@ -1,0 +1,23 @@
+{
+  "fills": 8014,
+  "buy_lots": 3470,
+  "closed": 3394,
+  "open": 76,
+  "unmatched_lot_count": 0,
+  "corporate_entitlement_certified_lots": 0,
+  "corporate_entitlement_unknown_lots": 3470,
+  "sell_tickets": 4544,
+  "unmatched_sell_qty": 0.0,
+  "daily_position_mismatches": 0,
+  "action_stock_days": 254,
+  "closed_action_affected_lots": 122,
+  "max_stock_attribution_abs_diff": 2.60770320892334e-08,
+  "stock_attribution_total_diff": -4.3598674892564304e-08,
+  "panel_sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+  "fills_sha256": "dd86cabda55d6a44cc460ddd395130f08f67b10e03d0d2a51f7f9a55597499a2",
+  "holdings_sha256": "edd30c5d9b906a406e207cdb6961340d58d433a0019b0cd4ab36dfedcd72422a",
+  "classification": "SYNTHETIC_RETURN_UNITS_NOT_CERTIFIED_ENTITLEMENTS",
+  "fees": "35 bps per side as saved fills; no Fubon replacement",
+  "open_mark": "last close; no hypothetical exit fee",
+  "holding_days": "calendar days"
+}

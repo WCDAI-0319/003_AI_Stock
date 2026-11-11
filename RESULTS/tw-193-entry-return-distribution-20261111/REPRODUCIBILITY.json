@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "outputs_sha256": {
+    "entry_lots.csv.gz": "5018cdf8c0d4620ac9a88752895e916517c79fa131100458f896cc2a65bcc194",
+    "sell_allocation.csv.gz": "91b216923ed9bc55a21d536e30e14c62fefca5b1ccb8cc342ae9cd9ace2704c6",
+    "fifo_matches.csv.gz": "bc0af426b4c2ce420373a7c6b2694aa7af0310fce24db19bb5b6c57e30b2a0b0",
+    "annual_distribution.csv": "b5b7d17a41c51a36cd4ad43b8a26fabd22e903d296e7bc6a1e5bb51bf6690a1f",
+    "above_5pct_distribution.csv": "64454bed711a75d4f88c07186b16a29918281eb2f67f58bd011c17b977ad481d",
+    "reconciliation.json": "f194389ec471c81d683c2af65229e33c417f5efa0326baa929e97bcc7722a399"
+  },
+  "command": "python RESULTS/tw-193-entry-return-distribution-20261111/replay_fifo.py",
+  "test_command": "python RESULTS/tw-193-entry-return-distribution-20261111/test_replay.py"
+}
