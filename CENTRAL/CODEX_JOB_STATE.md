@@ -23,7 +23,7 @@ requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
-ci: NOT_VERIFIED
+ci: PASS_SOURCE_a5a9fcfbdafd611d1f7ffefaa88b1c7e576337d2
 blocker: NATIVE_SCHEDULE_NATURAL_RUN_20261111_2100_PENDING
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED

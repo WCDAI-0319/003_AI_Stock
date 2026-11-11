@@ -44,6 +44,8 @@
 
 Library 的依賴與舊測試檔已由原雲端 Writer 分別收進 `003_排程依賴`、`003_歷史與測試`，原 ID 保留；平常只看唯一正式帳本。桌面未重做分類或刪除。
 
+成果原碼已正常推送 main：`a5a9fcfbdafd611d1f7ffefaa88b1c7e576337d2`，遠端 head 讀回相同。GitHub [Package and synthetic tests #95](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/42964954181) **Success**（1m51s），精確綁定此 source SHA。本段純敘事驗收提交沿用該 source CI，不宣稱其自身 CI；未把程式 CI 當成21:00排程成功。
+
 本次桌面重驗：`python tools/run_tests.py` **570 tests／OK**；`python tools/verify_package.py` **PACKAGE PASS**（726 copied source identities、17 unchanged calculation files、4 frozen profiles，未重跑研究）。五份部署原碼 hash 比對及沿用的日期鎖／終止日／期末只讀三項行為檢查均通過。上述為原碼與模型驗收，不能代替 hosted 排程自然觸發。
 
 部署五份原碼逐 bytes 保存於 [CODE/portable193](../../CODE/portable193/README.md)；三份既有回算依賴照封存 bytes 納入 Repo，未重新研究。獨立讀回明細與截圖保存在忽略的 `DATA/local/strategy193_workbook/cloud_recovery_20261111/`：`FORMAL_READBACK.json`、`ARCHIVE_READBACK.json`、`CHECKPOINT_READBACK.json`、`SCHEDULE_READBACK.txt`、`formal193_readback.jpg`。raw／帳戶封存不進 Git。
