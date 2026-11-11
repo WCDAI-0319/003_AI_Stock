@@ -1,5 +1,7 @@
 # AI Stock 台股策略研究
 
+**2026-11-11 紙上帳本最新：** 使用者選定193／富邦費稅已寫入同一正式Library v10，回算至11/10模型淨值120.580685768萬元；原21:00排程已改綁，當晚自然觸發仍待驗。[唯一正式帳本與讀回證據](RESULTS/paper-daily-auto-refresh-20261109/REPORT.md)。以下舊清單與歷史回測維持原口徑。
+
 當期官方資料與最新清單已完整驗收：11/5訊號、11/6預定下單，6檔／11張PLANNED委託，含成本預留942,827.89元，剩餘57,172.11元；完整v2接續狀態與45項測試證據已保存。尚未送單／成交；舊全期實股績效比較仍未完成。[最新清單、狀態與重驗命令](RESULTS/c1-target-research-20261026/CURRENT_PLAN_REPORT_20261105.md)。
 
 先讀本檔 → [目前狀態](CENTRAL/CURRENT_STATUS.md) → 有派工時讀固定 [CODEX_INPUT](CENTRAL/CODEX_INPUT.md)／[CODEX_JOB_STATE](CENTRAL/CODEX_JOB_STATE.md) → 同一 task_id 的 TASK；策略工作再讀[模型架構與目前版本](MODEL/LATEST_MODEL.md)。過去研究從[單一索引](RESULTS/RESEARCH_INDEX.md)找指定報告，不整樹重讀。下表為原Champion的10bps歷史口徑，見[原報告](RESULTS/c1_execution_activation_20261014/REPORT.md)及[比較表](RESULTS/c1_execution_activation_20261014/final_kpi_comparison.csv)；後續研究候選／35bps結果見目前狀態，完整研究順序見[Roadmap](CENTRAL/ROADMAP.md)。

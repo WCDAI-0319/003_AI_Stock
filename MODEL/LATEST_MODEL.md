@@ -2,7 +2,15 @@
 
 本檔合併架構、介面與版本選擇，不另維護 ARCHITECTURE.md。策略數值與參數由版本 JSON 管；績效與限制由 [主報告](../RESULTS/c1_execution_activation_20261014/REPORT.md) 管。
 
-## 使用者選定的160倍研究基準：執行規格
+## 使用者選定的台股紙上策略
+
+2026-11-10 使用者選定 **193 倍版** `original_A_strong_recycle`。以歷史帳戶 `c7c57a57e07f1034009d8d13` 綁定原規則。核心權重採完整自然漂移，名單相同且資料有效即按相對漲跌更新。弱勢股的新買及加碼均擋，0050 豁免；大盤連續兩日符合 UP 的條件仍用於強勢再配置。其餘依[原帳戶規則與指紋](../RESULTS/c1-target-research-20261026/HISTORICAL_RESULT_original_A_strong_recycle.json)。
+
+新委託與模擬成交使用富邦牌告手續費雙邊各 0.1425%，整股逐票最低 NT$20，盤中零股 NT$1；普通股票賣出稅 0.30%，0050 賣出稅 0.10%。買進預留為股數乘限價再加手續費。成交後以成交額計費稅，按原 T+2 淨額交割。折讓、取整及實際分批併筆以已驗券商對帳單為準。[富邦一般費率](https://www.fbs.com.tw/DomesticStocks/DomesticStocks) · [富邦零股說明](https://www.fubon.com/securities/LT-home/index.html) · [證交所交易制度](https://www.twse.com.tw/zh/products/system/trading.html)
+
+2026-11-11 已在同一正式 Library 帳本第 10 版生效。依使用者授權，自 11/05 空倉起點事後回算至 11/10，完整控制器與 11/11 五票已封存，標記 RETROSPECTIVE_MODEL_MIGRATION；不能當當時前瞻績效。舊歷史研究帳與原 193 倍的歷史回測仍保留單邊 35 bps，不以新費率回寫。原 21:00 排程已切換，當晚自然觸發仍待驗。[正式切換與驗收證據](../RESULTS/paper-daily-auto-refresh-20261109/REPORT.md)；[部署原碼](../CODE/portable193/README.md)。
+
+## 160 倍研究基準的歷史執行規格
 
 已完成[強勢資金再配置版可復刻規格](STRATEGY_160X_IMPLEMENTATION.md)，逐項對照固定來源的選股、權重、風險、票數、買力與權益處理。這是使用者選定基準的落實文件，不更換下方正式Champion；完整新實股績效仍未完成。停止以補齊全體歷史缺口作為規格交付前置。
 

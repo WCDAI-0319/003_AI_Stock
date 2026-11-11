@@ -1,0 +1,20 @@
+{
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.12.14"
+  },
+  "note": "Retrospective 11/06 bootstrap; future source guard unchanged",
+  "schema": "strategy193.portable-runtime.v1",
+  "strategy": "original_A_strong_recycle",
+  "runtime_library_id": "libfile_7dce892d4cc88191a6d9393e7ac49175",
+  "runtime_zip_sha256": "46fc4cbbebae45a68b22951035a28bad50c7d1381fbdc482cf1b4ed282b8d751",
+  "dependency_manifest_sha256": "f564dd94597f1a0a933dff27191ac46dc8d07e03611ddabeb1229bd07874203b",
+  "program_files": {
+    "daily193.py": "d7eb4932fcea096cf32c77f15e36eb5b9b149ea9860fa0ba4e4f25ee1d269332",
+    "final193.py": "1be3e4007037a403fb1874953c5bab8b64f9bc28d37c1191b8993a6455c80261",
+    "planner193.py": "1e2a3fbd5a4d2b61dc2df9377d8ae685ccf54bd587a73267ed3fa22fbb3bfcea",
+    "read_final193.py": "382193fb01689cbafdadd2b1c8cf0fb2ecb13fe33d013fdec0c65263ec991360",
+    "transaction193.py": "7292c0a4b68c581c6f5fbc4fa984b5013f536767068ee20ccfb3448ea29cf542"
+  }
+}

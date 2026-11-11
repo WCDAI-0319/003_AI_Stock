@@ -24,7 +24,7 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
 ci: NOT_VERIFIED
-blocker: DRIVE_CONNECTOR_UNAVAILABLE_AND_WORKBOOK_CONDITIONAL_WRITE_UNVERIFIED
+blocker: NATIVE_SCHEDULE_NATURAL_RUN_20261111_2100_PENDING
 predecessor_task_id: tw-foreign-flow-g-reentry-shadow-20261108
 predecessor_status: CANCELLED
 predecessor_writer_stopped: true
@@ -34,3 +34,7 @@ original_paper_automation_id: Automation_f85c2db3a7d08191a79b97bb9cd4fea6
 original_paper_workbook_id: libfile_ea05c6b0c0748191aaa68599e3f8ceff
 
 原 C2 以實際 11/09 官方擷取驗證每日入口、同日重跑與原策略接續。接續帳戶和部署 ZIP 已上傳指定 Drive TW 資料夾並讀回檔名與大小。Drive 連接工具仍不可用，原表條件寫入與新排程切換未驗收。詳見 REPORT。
+
+## 最新驗收 2026-11-11
+
+原正式Library同ID已193／富邦費稅v10，runtime及11/10 checkpoint已保存／獨立下載核hash。原21:00 hosted排程Automation_e7b4c9887db881919f7bd8e5d1c0b1b0已切換並讀回精簡指示，無新排程。11/11自然觸發尚待真實回執，非Drive阻塞；整體不標COMPLETE。部署原碼CODE/portable193與原TASK/REPORT保存證據。上方原始排程ID屬舊派工歷史，不是現行任務。

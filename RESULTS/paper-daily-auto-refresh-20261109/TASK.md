@@ -80,3 +80,9 @@ C2 應於目錄下保存所需可攜執行套件、最小合法資料、連續�
 使用者確認以原 11/09 帳戶接續，完成每日程式與原 Drive 表驗收後，另建 21:00 排程並切換唯一寫入者。固定 INPUT 不改。
 
 每日官方擷取與接續 CLI 以實際 11/09 資料驗證 COMMITTED／NOOP，98 項測試通過。本機帳戶與部署 ZIP 已核雜湊。Drive 連接器回工具不可用，Edge 受本機檔案上傳權限阻擋，未寫入原表、未切換排程。原 Writer 停止，保留原 11/09 帳戶作接續基線。
+
+## 2026-11-11 原帳本193正式切換與自然排程待驗
+
+使用者後續選定193／富邦費稅並授權11/05起點回算覆寫，正式位置改回Library；原 accepted INPUT blob不改。原雲端Writer `6af1fa89-56b4-83ee-825c-982e9f28d58d` 已完成runtime／checkpoint封裝、同一原表v9→v10與同一21:00排程改綁，原C2獨立下載讀回通過；當前NAV1,205,806.85768，事後模型，券商成交UNKNOWN。完整證據、runtime 130檔及checkpoint 31檔核驗、時間分類見REPORT。
+
+桌面此次保存精確部署原碼與讀回證據，沒有另開投資研究、Writer、正式帳本或排程。原生立即執行沒有獨立run ID；11/11 21:00自然觸發尚未發生，該驗收仍PENDING。保留status BLOCKED_SCOPE及completion_sha null，僅此排程原生驗收未關閉，舊Drive阻塞不再作為目前結論。writer_stopped true表示此次桌面寫入已停止；原hosted排程仍啟用。
