@@ -6,9 +6,9 @@ target_branch: main
 executor_intended: C_AIStock_2
 writer_intended: C_AIStock_2
 native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_routing_status: ADMITTED
 work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
@@ -18,8 +18,8 @@ observed_main_effort: UNKNOWN
 historical_account: c7c57a57e07f1034009d8d13
 source_head_sha: 6068de7a1b6edb922943d6f8dee1b9313d7add05
 related_issue: https://github.com/WCDAI-0319/003_AI_Stock/issues/1
-status: PUBLISHED_NOT_ADMITTED
-writer: null
+status: RUNNING
+writer: C_AIStock_2
 
 - 預計交付：193 倍策略 2017–2025 每筆進場報酬逐年分布、逐筆明細、可配對與未知分母、權益和費用假設、核帳及可重播證據。
 - Roadmap 對應：C1 已保存模型帳本的績效與持股路徑分析；使用者直接要求逐年拆解進場後表現，復用已完成歷史資料。
@@ -37,3 +37,7 @@ writer: null
 ## 接手
 
 原 C_AIStock_2 為唯一預定 Writer。核原 thread 執行狀態及既有範圍，避免與其他寫入衝突；本單只寫本目錄及必要的新研究程式、測試／索引。發布不代表原生接手，實際受理時記真實執行身分及回執。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以使用者本回合 `01a1ca2e-d81c-70d0-b77f-ea993dc46735` 原生接手；INPUT blob `682bc5e81b863f57c207e9d5e7299d2407c12a2a`，不修改既有紙上工單。
