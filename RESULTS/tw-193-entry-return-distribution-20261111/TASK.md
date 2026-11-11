@@ -18,8 +18,10 @@ observed_main_effort: UNKNOWN
 historical_account: c7c57a57e07f1034009d8d13
 source_head_sha: 6068de7a1b6edb922943d6f8dee1b9313d7add05
 related_issue: https://github.com/WCDAI-0319/003_AI_Stock/issues/1
-status: RUNNING
+status: COMPLETE
 writer: C_AIStock_2
+writer_stopped: true
+completion_sha: 137be77ac7955948cb8267eee71b985bd3b99640
 
 - 預計交付：193 倍策略 2017–2025 每筆進場報酬逐年分布、逐筆明細、可配對與未知分母、權益和費用假設、核帳及可重播證據。
 - Roadmap 對應：C1 已保存模型帳本的績效與持股路徑分析；使用者直接要求逐年拆解進場後表現，復用已完成歷史資料。
@@ -45,3 +47,7 @@ writer: C_AIStock_2
 ## 研究成果與核帳
 
 按已存 193 帳本與原 panel `81e43d5c…` 先套同日合成權益係數、再按原票事件時序 FIFO。3,470 進場 lot：3,394 已出場、76 期末未出清、模型配對未知0；4,544 賣票無缺口，逐日持股0差異，逐股損益最大誤差 0.000000026 元。逐年及 ≥5% 每5%級距、逐筆 lot／賣票分配、來源hash、重播與4項測試見 [REPORT](REPORT.md)。合成報酬單位不可當實股權益，3,470 筆權益均未認證，歷史費率維持雙邊各35bps。原策略、原紙上帳本及排程均未修改。
+
+## 完成與驗收
+
+成果 source `137be77ac7955948cb8267eee71b985bd3b99640` 已推送並讀回；GitHub CI #97 成功：https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43006290047。本機 570 項 Repo 測試、4 項逐筆核帳測試、封存身分檢查與六項產物重播一致均通過。終態以本研究交付為範圍；真實公司權益仍 UNKNOWN，不冒稱實股績效。原 Writer 已停止。

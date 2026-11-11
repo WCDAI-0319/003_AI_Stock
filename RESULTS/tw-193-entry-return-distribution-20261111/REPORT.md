@@ -48,3 +48,5 @@
 - [逐筆買入明細](entry_lots.csv.gz)、[逐筆賣票配對核對](sell_allocation.csv.gz)、[賣票與進場 lot 對照](fifo_matches.csv.gz)、[年度資料](annual_distribution.csv)、[5% 級距](above_5pct_distribution.csv)、[核帳與來源雜湊](reconciliation.json)、[可重現證據](REPRODUCIBILITY.json)。執行 `python RESULTS/tw-193-entry-return-distribution-20261111/replay_fifo.py`，再執行同目錄 `test_replay.py`；需本機已存在且 hash 完全相符的受限歷史 panel，raw 不上 Git。六份輸出重跑 hash 一致；4 項核帳測試通過。
 
 **限制：** 勝率與平均以票數等權；可有同一檔多筆票、極長期少量畸零單位、分批及跨年出場，不能直接推論每年獨立本金報酬。原成交、零股與排隊均為模型假設，部分權益與股利實際現金、證交稅與券商真實折扣未知；不得將此當真人績效或 2026 樣本外成果。
+
+GitHub source commit `137be77ac7955948cb8267eee71b985bd3b99640` 已推送並讀回；[CI #97](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43006290047) PASS。本機 Repo 測試 570 項與逐筆核帳 4 項通過；封存身分檢查 PASS。
