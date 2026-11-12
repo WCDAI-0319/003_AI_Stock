@@ -29,14 +29,18 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_193_USER_SELECTED_BASELINE_AND_PORTFOLIO_CHANGE_RISK
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-writer: null
-accepted_input_blob_sha: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_routing_status: ADMITTED
+writer: C_AIStock_2
+accepted_input_blob_sha: e805730ea78e8ef2b5c8e0b62a30e43fc3a70f92
 completion_sha: null
 ci: NOT_RUN
 research_executed: false
 
 已發布固定規格，未收到原Writer受理；本環境沒有原thread讀取／啟動工具，宿主即時狀態UNKNOWN。前案Git已記完成及writer_stopped；不得盲開新Writer，接手前核在途並記真回執。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於使用者本回合 `01a1d026-231b-7232-a045-4ec6282f3b3c` 受理；時間 `2026-11-12T22:26:13+08:00`，固定 INPUT blob `e805730ea78e8ef2b5c8e0b62a30e43fc3a70f92`。前案停止及兩 blob 已核，observed 模型維持 UNKNOWN；單 Writer、2017–2025，紙上帳本與排程不動。
