@@ -6,9 +6,9 @@ target_branch: main
 executor_intended: C_AIStock_2
 writer_intended: C_AIStock_2
 native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_routing_status: ADMITTED
 work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
@@ -25,8 +25,8 @@ dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
 research_window: 2017-2025
 research_budget_twd: 0
 reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_RECEIPT
-status: PUBLISHED_NOT_ADMITTED
-writer: null
+status: RUNNING
+writer: C_AIStock_2
 
 - 預計交付：選入／未選入 × 贏家／輸家的入場時點特徵矩陣、逐年有效樣本與漏選原因、少量可解釋規則的按時序驗證及同帳戶淨績效，交保留或淘汰結論與可重播證據。
 - Roadmap 對應：C1 SELECT × CAPITAL × RISK／持有路徑交互；利用 193 版已保存逐筆報酬研究，直接驗證能否少買輸家、保留與找回贏家，並改善完整帳戶複利與年度表現。
@@ -69,3 +69,7 @@ writer: null
 原 C_AIStock_2 為唯一預定 Writer／共享計算者；先核原 thread 與目前任務的真實執行狀態，於本單保存原生受理回執。步驟為復用前案→共用特徵及標籤→四格分析→固定規則與完整帳戶→核帳／驗收。共享 panel 與帳務一處計算，建議單線；獨立唯讀來源稽核只有必要且依既有路由可隔離時才考慮另派，不能並開帳務 Writer。
 
 寫入限本單 RESULTS 及必要的新研究程式／測試，原始 panel、大帳及快取留 DATA/local。單一 TASK 內完成結果、來源／設定／帳本 hash、相關測試、CI、推送與遠端讀回；例行失敗依證據在同單轉向。研究零新增費用。紙上 Excel、既有排程、中央原受理身分及歷史 FREEZE 維持其既有職責；本研究不自動升 Champion 或 LIVE。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以使用者本回合 `01a1cd6d-7f4e-7bc1-aba6-d7da9d3f7192` 原生接手；INPUT blob `d522ce907067dd3925e634792b7114561cdede4a`。前案完成，獨立紙上帳本與排程不作修改。

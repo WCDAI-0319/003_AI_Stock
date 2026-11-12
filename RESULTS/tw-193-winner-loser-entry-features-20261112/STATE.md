@@ -6,9 +6,9 @@ target_branch: main
 executor_intended: C_AIStock_2
 writer_intended: C_AIStock_2
 native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_routing_status: ADMITTED
 work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
@@ -25,13 +25,17 @@ dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
 research_window: 2017-2025
 research_budget_twd: 0
 reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_RECEIPT
-status: PUBLISHED_NOT_ADMITTED
-writer: null
-accepted_input_blob_sha: null
-native_thread_id: null
-native_turn_id: null
+status: RUNNING
+writer: C_AIStock_2
+accepted_input_blob_sha: d522ce907067dd3925e634792b7114561cdede4a
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_turn_id: 01a1cd6d-7f4e-7bc1-aba6-d7da9d3f7192
 research_executed: false
 completion_sha: null
 ci: NOT_RUN
 
 獨立研究發布，待原 C2 原生受理。四格分析與改進績效尚待實算。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以使用者本回合 `01a1cd6d-7f4e-7bc1-aba6-d7da9d3f7192` 原生接手；INPUT blob `d522ce907067dd3925e634792b7114561cdede4a`。前案完成，獨立紙上帳本與排程不作修改。
