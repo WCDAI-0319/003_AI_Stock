@@ -46,3 +46,11 @@ research_executed: false
 
 ## 發布與接球
 使用者核准只管新買／加碼、1%／3%／5%×最低買入門檻的範圍。前案已完成並停止；本環境沒有直接喚起原C2的工具，不另開替代Writer。Git已發布不代表原生啟動；原C2受理後核本機在途、固定INPUT blob、原thread及配置，先同步RUNNING。普通修正自主完成驗收推送。原紙上帳、排程與2026封存不變。
+
+## 2026-11-13 最新使用者指示已追加，未冒稱原生受理
+
+supplement_id: entry-risk-cap-5to15-20261113
+supplement_publication_status: PUBLISHED_PENDING_ORIGINAL_WRITER_ACK
+supplement_accepted_at: UNKNOWN
+
+使用者「派工吧」授權的5%、7.5%、10%、12.5%、15%×兩種買入門檻及生效診斷，見同[TASK](TASK.md)最新補充。原固定INPUT blob 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe保持；不得把新參數回填成先前接受範圍。原C2核本機在途，在受理／安全決策點記真實補充接受回執後續作。上方生命周期僅原已發布狀態，本次未取得即時宿主或執行證據，不另建Writer，不聲稱停止／RUNNING／完成。

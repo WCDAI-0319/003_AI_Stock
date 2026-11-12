@@ -1,7 +1,7 @@
 # 研究目標與共同限制
 
-## 2026-11-13 最新研究：Williams只管新買／加碼
-已發布[tw-193-williams-entry-risk-cap-gate-20261113](../RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/TASK.md)；[固定INPUT](../RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/STATE.md)。保留193原訊號與贏家自然漂移，以1%／3%／5%風險預算×原2%／取消NAV最低買入門檻配對，另交無Williams門檻對照及因果相近曝險對照，辨識部位分配與少買股票效果。上一輪Williams9.91%CAGR、現金82.26%的負結果保留，本單不重跑原矩陣。原C2唯一Writer，PUBLISHED_NOT_ADMITTED；本次僅發布，未開始計算。現行193進攻研究目標／15檔／無每日15票限制保持，2026封存；原紙上中央INPUT／STATE、帳本／排程不改。
+## 2026-11-13 最新派工補充：Williams風險預算5%～15%
+使用者指定只管新買／加碼，並授權發布5%、7.5%、10%、12.5%、15% × 原2%／取消NAV買入門檻的10組完整帳戶。最新優先指示、替代範圍、最多15個不同帳戶及上限生效／碰撞診斷見[原TASK補充](../RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/TASK.md)。原INPUT固定，不回寫其1%／3%／5%原文；低比例不再列本次必跑。原C2唯一Writer，先核在途並在受理／安全決策點記本補充接受回執；目前只有發布證據，原生受理及執行UNKNOWN，本環境無直接喚起原thread工具。2017–2025／2026封存，正式紙上帳與排程不切換。
 
 
 ## 2026-11-12 最新發布：Williams部位管理
