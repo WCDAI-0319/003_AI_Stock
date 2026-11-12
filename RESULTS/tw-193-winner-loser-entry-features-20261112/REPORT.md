@@ -78,3 +78,7 @@
 - [先固定的協定](PROTOCOL.md)、[母體與來源 SHA](sample_identity.json)、[控制器重建](controller_reconstruction.json)、[排序逐日核對](upstream_gate_identity.json)。`build_features.py` → `reconstruct_controller.py` → `analyze_features.py` → `upstream_gate.py` → `position_episodes.py` → `sensitivity.py` → `rolling_prefix.py` → `verify_study.py`。[重播 20 份成果的 SHA 與回執](REPRODUCIBILITY.json) 已由新程序逐一對齊。中間大型特徵只存 `DATA/local`，不把 raw 行情、2026 或個人憑證放入 Git。最終開源結果均為研究統計。
 - 4 項獨立核驗包括抽 500 筆回算 20 日標籤／盤前動能／0050、財務來源日期、2025 尾端不跨入2026、各組分母、全部買入票、歷史持股與損益、rolling 標籤成熟日期及原帳年度對照。
 - 單筆、日期、股票、事件與錢加權口徑不同，長時間重疊、可成交價差、漲跌停排隊與歷史母體／財務 PIT 不確定仍限制外推；合成權益未經實股條款／付款日認證。不能以本結果作實單保證。
+
+## 來源提交與驗收
+
+研究來源提交 `60f180720145768db27350272fc5749a858ebda5`；[GitHub CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43139309953) 通過。CI 執行 Repo 標準檢查；本研究專項核驗與重播依賴本機來源資料，已另於本機執行通過，並非 CI 自動執行。

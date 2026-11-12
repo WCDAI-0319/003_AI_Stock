@@ -25,8 +25,10 @@ dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
 research_window: 2017-2025
 research_budget_twd: 0
 reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_RECEIPT
-status: RUNNING
+status: COMPLETE
 writer: C_AIStock_2
+writer_stopped: true
+completion_sha: 60f180720145768db27350272fc5749a858ebda5
 
 - 預計交付：選入／未選入 × 贏家／輸家的入場時點特徵矩陣、逐年有效樣本與漏選原因、少量可解釋規則的按時序驗證及同帳戶淨績效，交保留或淘汰結論與可重播證據。
 - Roadmap 對應：C1 SELECT × CAPITAL × RISK／持有路徑交互；利用 193 版已保存逐筆報酬研究，直接驗證能否少買輸家、保留與找回贏家，並改善完整帳戶複利與年度表現。
@@ -76,4 +78,8 @@ writer: C_AIStock_2
 
 ## 研究及驗收
 
-以原 panel／target、原 controller 及保存前日NAV重建決策；2,194 日核心名單吻合，四個風控摘要最大差 2.3e-16；1,876,661 個股日四格含 63,152 個20日標籤未知。逐日篩選與持有週期核對、逐年／同日量級匹配、20日區塊與成熟標籤滾動檢驗、事件排除敏感度及 20 項輸出新程序重播見 REPORT 與 REPRODUCIBILITY。發現期未找到時間穩定且不重複既有負例的新規則；依固定協定無候選新帳戶，無改進績效。產業／真實權益／PIT 與全向量原件仍未知。4 項獨立研究核驗、570 項 Repo 測試及 package PASS；待來源 CI。
+以原 panel／target、原 controller 及保存前日NAV重建決策；2,194 日核心名單吻合，四個風控摘要最大差 2.3e-16；1,876,661 個股日四格含 63,152 個20日標籤未知。逐日篩選與持有週期核對、逐年／同日量級匹配、20日區塊與成熟標籤滾動檢驗、事件排除敏感度及 20 項輸出新程序重播見 REPORT 與 REPRODUCIBILITY。發現期未找到時間穩定且不重複既有負例的新規則；依固定協定無候選新帳戶，無改進績效。產業／真實權益／PIT 與全向量原件仍未知。4 項獨立研究核驗、570 項 Repo 測試及 package PASS；來源 CI 已通過。
+
+## 來源提交與驗收紀錄
+
+研究來源提交 `60f180720145768db27350272fc5749a858ebda5`；[GitHub CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43139309953) 通過。CI 執行 Repo 標準檢查；依賴本機資料的研究專項核驗及重播另於本機通過。
