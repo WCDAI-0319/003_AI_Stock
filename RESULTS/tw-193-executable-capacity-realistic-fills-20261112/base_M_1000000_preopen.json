@@ -1,4 +1,6 @@
 {
+  "result_status": "REJECTED_V1_NOT_FOR_INTERPRETATION",
+  "reason": "Initial slippage implementation allowed prices outside daily OHLC; use verified v2 scenario. All v1 outcomes are retained only as failure evidence.",
   "account_id": "base_M_1000000_preopen",
   "seconds": 6.2810000000172295,
   "fingerprint": {
