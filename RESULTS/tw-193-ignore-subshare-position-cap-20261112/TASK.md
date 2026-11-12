@@ -28,10 +28,11 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_193_EXECUTION_AND_HOLDINGS_LIMIT
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+writer: C_AIStock_2
+accepted_input_blob_sha: eadc1e1d5a9a905035a77e2abeb7c2d9bf4205a0
 completion_sha: null
 ci: NOT_RUN
 
@@ -51,3 +52,7 @@ PASS：依最新Roadmap及前案已確認結果，本單直接交完整帳戶和
 3. 比較原15票、無票限制並追查實際受影響委託：同一天、股號、方向、整零票配對標出原被排除／延後、取消後送出、未成交／部分／全部成交、日期與金額；原／新各自路徑變化不能以淨多8票當新增8票或因果影響總數。逐步報收益／錯過賣出、換手成本，無法推定反事實的標UNKNOWN，不以未觸價、買力或容量情境聲稱必成。重用前案L/M/H完整帳戶，至少主日線同成本成對，容量情境按需要明示分對內增量，不能把事後全天量當盤前可得／真實深度。
 4. 全期及逐年表：實際CAGR／年報酬／期末倍數、最大回撤／恢復、總票與同股去重操作數、滿持股上限天數及擋買、平均現金、逐筆費稅、已結束持倉勝率／中位數、大贏家；同引擎0050及有／無15票並列。條件相同只改一因素，L/M/H及日線代理結果分開，保留來源和真實性缺口。2017–2025研究、2026封存。不得將未核權益／零股／券商成本或合成績效宣稱實盤績效；原紙上帳戶與排程不動。
 5. 輸出最合適的研究上限或不存在可靠優勢的負結論，權衡風險、報酬、執行負擔；前案15／30／45／60不能直接視作新方案結果。核帳守恆、1股邊界、跨1股預留、多票同股、不足1股長期留存、真實>=1股部位、未成賣單、公司行動例外和成本。原C2唯一Writer／計算者，自行完成回測、驗收、必要測試、來源CI、推送和遠端讀回，不需一般Go；新單受理前核原C2在途狀況，不並行寫入。無法查原thread即UNKNOWN，不能聲稱已受理。既有中央紙上INPUT／STATE保持原身份，不自動採用、實單、改003正式排程或004／002。記錄結果／接球人。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於使用者本回合 `01a1cff7-d69c-7433-8b8d-927c518f9126` 受理；時間 `2026-11-12T21:35:35+08:00`，固定 INPUT blob `eadc1e1d5a9a905035a77e2abeb7c2d9bf4205a0`。前案停止及兩 blob 已核，observed 模型維持 UNKNOWN；單 Writer、2017–2025，紙上帳本與排程不動。
