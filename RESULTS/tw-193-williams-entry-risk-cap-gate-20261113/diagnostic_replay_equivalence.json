@@ -1,0 +1,171 @@
+[
+  {
+    "v3": "williams_r0000_g1_plain_slots15_v3",
+    "v4": "williams_r0000_g1_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "83498f2d9b1a5a59956ea85afb3bb18109ddd9683998027216cb5a6caf890da0",
+    "v4_result_sha256": "83498f2d9b1a5a59956ea85afb3bb18109ddd9683998027216cb5a6caf890da0"
+  },
+  {
+    "v3": "williams_r0500_g0_M_slots15_v3",
+    "v4": "williams_r0500_g0_M_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "5cd69e109d914f267197270e27ac4e2c9e59d0bf2c363a11913a8558cb24d019",
+    "v4_result_sha256": "5cd69e109d914f267197270e27ac4e2c9e59d0bf2c363a11913a8558cb24d019"
+  },
+  {
+    "v3": "williams_r0500_g0_plain_slots15_v3",
+    "v4": "williams_r0500_g0_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "bff623696adb667a59474c33a5b8cdac45570e739f33b6c1fca929902a5caef5",
+    "v4_result_sha256": "bff623696adb667a59474c33a5b8cdac45570e739f33b6c1fca929902a5caef5"
+  },
+  {
+    "v3": "williams_r0500_g1_plain_slots15_v3",
+    "v4": "williams_r0500_g1_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "ed9e93f8b0a72373517d6625f90e3aaed9c4d4b0a6223ea5b1df72948c82f895",
+    "v4_result_sha256": "ed9e93f8b0a72373517d6625f90e3aaed9c4d4b0a6223ea5b1df72948c82f895"
+  },
+  {
+    "v3": "williams_r0750_g0_plain_slots15_v3",
+    "v4": "williams_r0750_g0_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "c6d93a35140555640c67a8cd3ef93fe84bac66af261fc3cc2afbb9c0f0d6f399",
+    "v4_result_sha256": "c6d93a35140555640c67a8cd3ef93fe84bac66af261fc3cc2afbb9c0f0d6f399"
+  },
+  {
+    "v3": "williams_r0750_g1_plain_slots15_v3",
+    "v4": "williams_r0750_g1_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "99060471c50b86dc215d96650148f3a53296be3fa2b14e2cc0ec8dc6f8c4af7c",
+    "v4_result_sha256": "99060471c50b86dc215d96650148f3a53296be3fa2b14e2cc0ec8dc6f8c4af7c"
+  },
+  {
+    "v3": "williams_r1000_g0_plain_slots15_v3",
+    "v4": "williams_r1000_g0_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "77f51bafc568647ffeefb030c172009cedb8a4ba70627ff6c78516e5d681aafa",
+    "v4_result_sha256": "77f51bafc568647ffeefb030c172009cedb8a4ba70627ff6c78516e5d681aafa"
+  },
+  {
+    "v3": "williams_r1000_g1_plain_slots15_v3",
+    "v4": "williams_r1000_g1_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "372ab2f16fbf8781b5edcb7a3dace00aca695ac0211a487d63b707b66b9d7c17",
+    "v4_result_sha256": "372ab2f16fbf8781b5edcb7a3dace00aca695ac0211a487d63b707b66b9d7c17"
+  },
+  {
+    "v3": "williams_r1250_g0_plain_slots15_v3",
+    "v4": "williams_r1250_g0_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "0c92569e9abd7ed71d06362fefa642193b8b27061fcb4b87ef68cc13a0e26afd",
+    "v4_result_sha256": "0c92569e9abd7ed71d06362fefa642193b8b27061fcb4b87ef68cc13a0e26afd"
+  },
+  {
+    "v3": "williams_r1250_g1_plain_slots15_v3",
+    "v4": "williams_r1250_g1_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "990f39301eb2f0a5b5ec3a46e51bbb7878b7102beded8b3b1784a04ad7e8bff5",
+    "v4_result_sha256": "990f39301eb2f0a5b5ec3a46e51bbb7878b7102beded8b3b1784a04ad7e8bff5"
+  },
+  {
+    "v3": "williams_r1500_g0_M_slots15_v3",
+    "v4": "williams_r1500_g0_M_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "fd46a9c23540c212c749f6d086788650eae78f87bb6263bcdf97b0a55a7a1381",
+    "v4_result_sha256": "fd46a9c23540c212c749f6d086788650eae78f87bb6263bcdf97b0a55a7a1381"
+  },
+  {
+    "v3": "williams_r1500_g0_plain_slots15_v3",
+    "v4": "williams_r1500_g0_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "a620a75e33a9a7b020381dd6374de3c47b27788e5f19c2ad599fb2ee72360372",
+    "v4_result_sha256": "a620a75e33a9a7b020381dd6374de3c47b27788e5f19c2ad599fb2ee72360372"
+  },
+  {
+    "v3": "williams_r1500_g1_plain_slots15_v3",
+    "v4": "williams_r1500_g1_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "v3_result_sha256": "681d77e08c618b979fcb37679fe58b1d7b9e906aba04aa215fb6bc8d95aeb098",
+    "v4_result_sha256": "681d77e08c618b979fcb37679fe58b1d7b9e906aba04aa215fb6bc8d95aeb098"
+  }
+]

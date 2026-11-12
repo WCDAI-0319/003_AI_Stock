@@ -41,8 +41,8 @@ writer_stopped: false
 input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
 accepted_input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
 completion_sha: null
-ci: NOT_RUN_DISPATCH_ONLY
-research_executed: false
+ci: SOURCE_PENDING
+research_executed: true
 
 - **預計交付**：193原配置後疊加「只管新買／加碼」的Williams風險上限，1%／3%／5%×最低買入門檻的完整連續帳戶、相近曝險對照、逐年風險報酬與勝率／中位數／現金／大贏家保留，交可採或負結論與核帳證據。
 - **Roadmap 對應**：193進攻驗證與落地的配置／資金／風險及交易品質。前案1%日線CAGR9.91%／回撤12.86%／現金82.26%，且較低比例與原2%新買門檻衝突。本單直接隔離進場風險上限、最低門檻及降低曝險的效果，維持現有階段及目標，不重掃警報／持股上限。
@@ -114,3 +114,7 @@ fix_priority: 必修；fix_reason: 發布使用者已核准的新研究；govern
 ## 原 C2 真實受理
 
 本對話 CODEX_THREAD_ID／CODEX_SESSION_ID 均為 `01a15f28-0a1d-7ef2-9f40-6cbc374a5746`，原 C_AIStock_2 在使用者本回合 do 接續；受理時間 `2026-11-13T00:44:40+08:00`。前案 COMPLETE／writer_stopped true，固定 INPUT blob `2a7503ef2025038dd2e4b09d3b1bb2b904013ffe` 已核；依 TASK 補充接受 5%～15% × 兩門檻及最多15帳戶，原 INPUT 保持不變。檢查本機無相關 python 計算在途；observed model／effort UNKNOWN。2017–2025，2026 封存，正式帳本與排程不動。
+
+## 研究與本機驗證
+
+完成10個5%～15%×兩門檻完整帳戶、無上限取消2%對照、兩個近似曝險對照及兩個M壓力帳；另重跑原基準並驗逐筆一致。5%原門檻25.76倍／MDD -40.31%／平均現金43.44%；15%原門檻118.55倍／-52.78%／26.43%，原基準220.57倍／-52.50%／21.73%，取捨與限制見REPORT。原生帳戶費稅／時間／額度／現金與成交檢查通過；13組逐項診斷重播與原帳NAV、現金、委託、成交、持倉一致。新增3項邊界測試、repo 570項、package PASS；來源CI待本提交觸發。初版遺漏0050停泊，已拒用並留紀錄。產業歷史時點分類未驗，不宣稱產業集中度；2026封存及正式紙上帳、排程不動。
