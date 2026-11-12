@@ -32,8 +32,11 @@ roadmap_alignment_publisher_review: PASS_CAPACITY_MATERIALITY_TO_EXECUTABLE_LEDG
 
 publication_status: PUBLISHED_AND_ADMITTED
 native_codex_started: true
-status: RUNNING
+status: COMPLETE
 writer: C_AIStock_2
+writer_stopped: true
+completion_sha: 0bbd7ef596ba0fa18373e591e26d306efc1c691b
+ci: PASS_SOURCE_43168117720
 
 - **預計交付**：193／E1／必要A2及0050的盤前可得流動性容量、現實成交與買力情境之完整帳戶比較；按初始與成長後資金拆解超量訂單、可成交性、損益及來源限制，交可執行研究規格、驗收證據及可採／不可採結論。
 - **Roadmap 對應**：003 C1 193進攻策略驗證與落地，直接處理前案已證容量材料性：229.82倍原模型在5%事後容量情境降至84.46倍，且5個股票日模型成交超全天量；同時保留勝率與中位報酬及真實費用的既定比較。
@@ -81,4 +84,8 @@ writer: C_AIStock_2
 
 ## 本機研究與驗收
 
-證交所STOCK_DAY四份月資料對齊五個超量案例，原檔成交股數與OHLC全部相符；真實股數映射及零股／時段量未知。完成26個v2連續帳戶，盤前量均只讀前一日及更早，局部成交、三種價格／零股假設、資金規模和已交割／同日淨額買力分列；D1/D2為事後單因素定位，非選優。原版100萬M為568.74倍，但零股、價格及權益假設主導，不列實盤績效。高曝險2461／2543／6658股數與現金代理及來源限制另報；真實股利與券商接單仍未知。4項獨立驗證、570項repo測試及package PASS；待來源CI。
+證交所STOCK_DAY四份月資料對齊五個超量案例，原檔成交股數與OHLC全部相符；真實股數映射及零股／時段量未知。完成26個v2連續帳戶，盤前量均只讀前一日及更早，局部成交、三種價格／零股假設、資金規模和已交割／同日淨額買力分列；D1/D2為事後單因素定位，非選優。原版100萬M為568.74倍，但零股、價格及權益假設主導，不列實盤績效。高曝險2461／2543／6658股數與現金代理及來源限制另報；真實股利與券商接單仍未知。4項獨立驗證、570項 repo 測試及 package PASS；來源提交 GitHub CI PASS。
+
+## 來源研究與驗收
+
+來源研究提交 `0bbd7ef596ba0fa18373e591e26d306efc1c691b`，GitHub 標準測試 [PASS](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43168117720)。本機另對 26 個情境進行獨立核帳；標準 CI 不等同逐筆真實成交驗證。真實權益股數對應、盤中排隊、券商接單及個人費率仍未知。
