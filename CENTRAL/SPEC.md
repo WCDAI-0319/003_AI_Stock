@@ -1,5 +1,10 @@
 # 研究目標與共同限制
 
+## 2026-11-12 最新發布：Williams部位管理
+
+003／193新單：Williams歷史最大虧損部位管理。以已選15檔、取消每日15票版本為基準；只用決策前可得完整持倉虧損估計，完整重算少量風險比例及容量壓力，報告報酬／回撤／勝率／中位數與閒置現金取捨。前輪警報負結果保留，不重掃上限。 [固定INPUT](../RESULTS/tw-193-williams-position-sizing-20261112/INPUT.md)／[STATE](../RESULTS/tw-193-williams-position-sizing-20261112/STATE.md)／[TASK](../RESULTS/tw-193-williams-position-sizing-20261112/TASK.md)。原C2唯一Writer，Git已發布不等於原生受理；目前PUBLISHED_NOT_ADMITTED，宿主即時狀態UNKNOWN。2017–2025、2026封存，無付費／LIVE。普通修正及驗收由原Writer沿同單做完推送。原紙上中央INPUT／STATE、帳本與排程保持。
+
+
 ## 2026-11-12 使用者選定新研究基準與持倉變化風險研究
 
 使用者已選193原訊號＋取消每日15票上限＋最多15個至少1股持倉為後續研究基準；不足1股合成餘額不占位，但數量與估值仍留帳，不代表清倉或已解決真實權益／成交。配置與來源指標見[研究基準決策](../MODEL/research_baselines/193_holdings15_20261112.json)，前案plain_15完整模型為220.566153倍／年化82.2430%／MDD -52.4960%。這是研究採用，尚未部署紙上runtime，不倒改舊Freeze／帳本。
