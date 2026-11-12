@@ -28,14 +28,14 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE_ORIGINAL_THREAD_TOOL_UNAVAILABLE
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
-accepted_input_blob_sha: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_routing_status: ADMITTED
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
+accepted_input_blob_sha: 7c6cdfd28afc4025ca218cee262883e22778c303
 input_blob_sha: 7c6cdfd28afc4025ca218cee262883e22778c303
 completion_sha: null
 ci: NOT_RUN_DISPATCH_ONLY
@@ -74,3 +74,7 @@ research_executed: false
 - L3理由：已授權固定範圍的PIT／帳務／財務歸因及部位管理整合；主請求SOL_HIGH，映射blob見前文，observed未知不回填。無L6。
 - fix_priority: 必修；fix_reason: 正式發布使用者本次已授權研究及固定範圍；governance_impact: boundary；不改治理政策。
 - 單Writer、共享帳本計算一次；兩repo獨立。原已完成帳本、來源／CI引用與未受影響測試可復用，僅驗新增差異。牆鐘／tokens估計與實測皆UNKNOWN。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於使用者本回合 `01a1d07f-3107-7780-8e67-a34605d54ba0` 受理，時間 `2026-11-13T00:03:25+08:00`；固定 INPUT blob `7c6cdfd28afc4025ca218cee262883e22778c303`。前案STATE／TASK blob及停止狀態已核；observed模型維持UNKNOWN，單Writer，2017–2025，正式紙上帳與排程不動。
