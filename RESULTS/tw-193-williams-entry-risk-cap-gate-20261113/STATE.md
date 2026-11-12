@@ -31,15 +31,15 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_routing_status: BLOCKED_NATIVE_ORIGINAL_THREAD_TOOL_UNAVAILABLE
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_routing_status: ADMITTED
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
 completion_sha: null
 ci: NOT_RUN_DISPATCH_ONLY
 research_executed: false
@@ -50,7 +50,11 @@ research_executed: false
 ## 2026-11-13 最新使用者指示已追加，未冒稱原生受理
 
 supplement_id: entry-risk-cap-5to15-20261113
-supplement_publication_status: PUBLISHED_PENDING_ORIGINAL_WRITER_ACK
-supplement_accepted_at: UNKNOWN
+supplement_publication_status: PUBLISHED_AND_ACCEPTED
+supplement_accepted_at: 2026-11-13T00:44:40+08:00
 
 使用者「派工吧」授權的5%、7.5%、10%、12.5%、15%×兩種買入門檻及生效診斷，見同[TASK](TASK.md)最新補充。原固定INPUT blob 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe保持；不得把新參數回填成先前接受範圍。原C2核本機在途，在受理／安全決策點記真實補充接受回執後續作。上方生命周期僅原已發布狀態，本次未取得即時宿主或執行證據，不另建Writer，不聲稱停止／RUNNING／完成。
+
+## 原 C2 真實受理
+
+本對話 CODEX_THREAD_ID／CODEX_SESSION_ID 均為 `01a15f28-0a1d-7ef2-9f40-6cbc374a5746`，原 C_AIStock_2 在使用者本回合 do 接續；受理時間 `2026-11-13T00:44:40+08:00`。前案 COMPLETE／writer_stopped true，固定 INPUT blob `2a7503ef2025038dd2e4b09d3b1bb2b904013ffe` 已核；依 TASK 補充接受 5%～15% × 兩門檻及最多15帳戶，原 INPUT 保持不變。檢查本機無相關 python 計算在途；observed model／effort UNKNOWN。2017–2025，2026 封存，正式帳本與排程不動。

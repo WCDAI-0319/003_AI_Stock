@@ -31,15 +31,15 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_routing_status: BLOCKED_NATIVE_ORIGINAL_THREAD_TOOL_UNAVAILABLE
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_routing_status: ADMITTED
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
 completion_sha: null
 ci: NOT_RUN_DISPATCH_ONLY
 research_executed: false
@@ -51,8 +51,8 @@ research_executed: false
 ## 2026-11-13 使用者最新派工：5%～15%（優先於原參數與帳戶數上限）
 
 supplement_id: entry-risk-cap-5to15-20261113
-supplement_publication_status: PUBLISHED_PENDING_ORIGINAL_WRITER_ACK
-supplement_accepted_at: UNKNOWN
+supplement_publication_status: PUBLISHED_AND_ACCEPTED
+supplement_accepted_at: 2026-11-13T00:44:40+08:00
 original_input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
 original_state_blob_sha_at_review: df0e94780b3a9fa320f34ee6d267b0a54f562182
 original_task_blob_sha_at_review: c11d3e08b09719e67e0d96115c91429f7d0dcfce
@@ -110,3 +110,7 @@ L3/SOL_HIGH依現行映射請求；observed UNKNOWN，原快照適用性由原�
 Roadmap Alignment Gate: PASS；本單直接完成193配置／風險取捨，並驗證前單已確認的2%門檻交互及低曝險識別限制。已逐項手工核草稿兩個必填欄位各一次、非空、首個二級標題前；未執行本機publication-check，不聲稱工具通過。
 reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_CHECK；前案Git終態／停止與固定INPUT已核，宿主即時狀態／配置UNKNOWN待原端核；spawn_reason: NONE。工作包依序為公式／門檻預宣告→完整矩陣與曝險對照→必要M敏感度→核帳／驗收／結案，同一Writer。
 fix_priority: 必修；fix_reason: 發布使用者已核准的新研究；governance_impact: boundary。L3因PIT、買力／持倉／帳務整合；不調runtime政策或原已接受快照，不L6。成本與時間估計UNKNOWN。
+
+## 原 C2 真實受理
+
+本對話 CODEX_THREAD_ID／CODEX_SESSION_ID 均為 `01a15f28-0a1d-7ef2-9f40-6cbc374a5746`，原 C_AIStock_2 在使用者本回合 do 接續；受理時間 `2026-11-13T00:44:40+08:00`。前案 COMPLETE／writer_stopped true，固定 INPUT blob `2a7503ef2025038dd2e4b09d3b1bb2b904013ffe` 已核；依 TASK 補充接受 5%～15% × 兩門檻及最多15帳戶，原 INPUT 保持不變。檢查本機無相關 python 計算在途；observed model／effort UNKNOWN。2017–2025，2026 封存，正式帳本與排程不動。
