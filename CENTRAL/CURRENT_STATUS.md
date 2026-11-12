@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-12｜**tw-193-ignore-subshare-position-cap-20261112 已發布待原C2受理。** 不足1股合成餘額依使用者指示不占持股名額；不丟棄估值及股數，完整對照有／無15票及不同持股上限，交逐年績效及逐筆交易差異。紙上中央INPUT／STATE保持，2026封存。[INPUT](../RESULTS/tw-193-ignore-subshare-position-cap-20261112/INPUT.md) · [STATE](../RESULTS/tw-193-ignore-subshare-position-cap-20261112/STATE.md) · [TASK](../RESULTS/tw-193-ignore-subshare-position-cap-20261112/TASK.md)。發布不代表已執行。
+
 2026-11-12｜**取消每日15票→統計持倉／同股操作→比較持股限制，已由原C2完成。** 前案容量研究COMPLETE／writer_stopped=true；本單完整順序交原C2唯一Writer，首輪不加持股上限，2026封存。中央紙上INPUT／STATE維持原身分。[固定INPUT](../RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/INPUT.md) · [STATE](../RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/STATE.md) · [TASK](../RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/TASK.md)。原C2已受理並完成，結果及來源CI見本單STATE／TASK。下方待受理文字屬舊輪次記錄，以各案最新STATE／TASK為準。
 
 
