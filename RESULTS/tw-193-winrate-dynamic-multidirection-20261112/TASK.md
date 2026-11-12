@@ -15,8 +15,10 @@ research_budget_twd: 0
 
 publication_status: PUBLISHED_AND_ADMITTED
 native_codex_started: true
-status: RUNNING
+status: COMPLETE
 writer: C_AIStock_2
+writer_stopped: true
+completion_sha: ea18b7061102a3cca596ed1a8dc3e5416e88d4e8
 
 - 預計交付：多方向比較、逐年勝率和報酬、候選策略完整帳戶回測、贏家保留與漏接分析，及可重播結論。
 - Roadmap 對應：C1 SELECT × CAPITAL × RISK／持有路徑。沿前案四格，研究可否少買輸家、找回贏家、改進出場及帳戶結果。
@@ -52,4 +54,8 @@ writer: C_AIStock_2
 
 ## 研究成果與本機驗收
 
-事前固定 A1／A2 與 E1，以同一原始帳務完整重跑及比較原帳；原帳逐日 NAV 最大差 2.98e-8 元。三候選各依已平倉完整週期、原版與候選各自的逐票 FIFO、持股和股票貢獻核帳，含 OLHC 路徑及雙邊各 50bps 壓力比較；多方向矩陣、成熟標籤及資料代理限制見 REPORT。原版／A1／A2／E1 終值分別 193.09／114.40／52.66／183.70 倍；已平倉週期勝率 41.69%／40.43%／43.21%／39.49%。未宣稱取得同時改善勝率及終值的候選。5 項研究專項測試、570 項 Repo 測試及 package PASS；來源 CI 尚待。
+事前固定 A1／A2 與 E1，以同一原始帳務完整重跑及比較原帳；原帳逐日 NAV 最大差 2.98e-8 元。三候選各依已平倉完整週期、原版與候選各自的逐票 FIFO、持股和股票貢獻核帳，含 OLHC 路徑及雙邊各 50bps 壓力比較；多方向矩陣、成熟標籤及資料代理限制見 REPORT。原版／A1／A2／E1 終值分別 193.09／114.40／52.66／183.70 倍；已平倉週期勝率 41.69%／40.43%／43.21%／39.49%。未宣稱取得同時改善勝率及終值的候選。5 項研究專項測試、570 項 Repo 測試及 package PASS；來源 CI 已通過。
+
+## 來源提交與驗收紀錄
+
+研究來源提交 `ea18b7061102a3cca596ed1a8dc3e5416e88d4e8`；[GitHub CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43148188998) 通過。CI 執行 Repo 標準檢查；依賴本機來源的研究專項核驗、逐日核帳與候選回放另於本機通過，不能稱 CI 已重跑完整歷史研究。
