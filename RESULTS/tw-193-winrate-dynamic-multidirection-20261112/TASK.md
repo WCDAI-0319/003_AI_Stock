@@ -13,7 +13,10 @@ historical_account: c7c57a57e07f1034009d8d13
 research_window: 2017-2025
 research_budget_twd: 0
 
-status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+status: RUNNING
+writer: C_AIStock_2
 
 - 預計交付：多方向比較、逐年勝率和報酬、候選策略完整帳戶回測、贏家保留與漏接分析，及可重播結論。
 - Roadmap 對應：C1 SELECT × CAPITAL × RISK／持有路徑。沿前案四格，研究可否少買輸家、找回贏家、改進出場及帳戶結果。
@@ -38,3 +41,7 @@ status: PUBLISHED_NOT_ADMITTED
 ## 執行與驗收
 
 原 C_AIStock_2 為唯一預定 Writer，先 fresh 核原 thread 和工作是否在途再受理，不另開 Writer。單線共用 panel／帳務，必要時可獨立唯讀稽核；自主任務選路、驗證、修正並完成，不因一般決策點停下。結果、完整比較表、設定和來源 hash、測試、CI、推送及遠端讀回一次交付。研究寫入獨立 RESULTS 及必要新程式／測試；不改紙上 Excel、排程、既有正式策略或自動升 Champion/LIVE。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以使用者本回合 `01a1cdc0-25e1-7d70-be0f-581fedfb2ade` 原生接手；INPUT blob `d8de8ffd121861fc685123d49aee1b8a961a1028`。前案已完成；紙上帳本與排程不作修改。

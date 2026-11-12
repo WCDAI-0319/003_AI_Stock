@@ -13,13 +13,20 @@ historical_account: c7c57a57e07f1034009d8d13
 research_window: 2017-2025
 research_budget_twd: 0
 
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-status: PUBLISHED_NOT_ADMITTED
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_routing_status: ADMITTED
+status: RUNNING
+writer: C_AIStock_2
+accepted_input_blob_sha: d8de8ffd121861fc685123d49aee1b8a961a1028
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_turn_id: 01a1cdc0-25e1-7d70-be0f-581fedfb2ade
 research_executed: false
 completion_sha: null
 ci: NOT_RUN
 
-待原 C2 原生受理；研究尚未開始。
+研究由原 C2 接手；研究尚未完成。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以使用者本回合 `01a1cdc0-25e1-7d70-be0f-581fedfb2ade` 原生接手；INPUT blob `d8de8ffd121861fc685123d49aee1b8a961a1028`。前案已完成；紙上帳本與排程不作修改。
