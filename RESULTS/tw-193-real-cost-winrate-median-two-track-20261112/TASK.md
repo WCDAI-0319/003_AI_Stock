@@ -1,5 +1,21 @@
 # 真實交易成本、勝率及中位報酬：兩條策略路徑
 
+## 2026-11-12 協調端取代指示（優先於下方原待執行敘事）
+
+使用者本回合：「之前有未受理派工？還需要嗎 roadmap都調整了」，接續前回合核准新分工並分別派工。協調端據此撤回已被取代的獨立待辦，避免重複研究。
+
+dispatch_instruction_status: WITHDRAWN_SUPERSEDED
+superseded_by: tw-193-validation-and-trade-quality-20261112
+native_execution_status: UNKNOWN
+writer_stop_confirmed: UNKNOWN
+
+本舊案不再作獨立必做工作，也不是新單必須先完成的前置。若原Writer核實尚未受理／未開始，直接保存本案取消及未執行事實，再接受[新工單](../tw-193-validation-and-trade-quality-20261112/TASK.md)；不為了結舊案而先跑舊研究。若已有本機受理或在途工作，由原Writer保存已有成果與狀態、在安全checkpoint停止並同步真實停止回執，然後接新單，不開第二Writer。協調端沒有宿主原thread控制工具，本段只證明撤回舊派工指示，不能冒稱已停止原生執行。
+
+真實成本、193重算和勝率／中位報酬需求在新單保留，已有精確成果直接復用；不要求003再獨立建立跨市場第二套。
+
+舊INPUT與原STATE／受理身份不改寫，原始範圍留作歷史證據；原Writer核實後才記真正CANCELLED／writer_stopped及實際計算情況。
+
+
 task_id: tw-193-real-cost-winrate-median-two-track-20261112
 repo: WCDAI-0319/003_AI_Stock
 target_branch: main

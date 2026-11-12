@@ -34,3 +34,12 @@ completion_sha: null
 ci: NOT_RUN
 
 新接續工單已發布；原生受理及前案執行狀態尚待原Writer核實。未覆寫舊INPUT／STATE，未啟動新研究。
+
+
+## 協調端更新：舊派工已取代
+
+predecessor_dispatch_instruction: WITHDRAWN_SUPERSEDED
+predecessor_completion_required: false
+predecessor_native_stop_verified: UNKNOWN
+
+前案未開始時不用執行；原Writer只須核真狀態並記取消，再接本單。已有在途工作則保存並停止，確認單Writer後接本單。本單仍未受理，不能以此文件視為已執行。

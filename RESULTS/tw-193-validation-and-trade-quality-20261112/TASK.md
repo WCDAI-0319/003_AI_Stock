@@ -57,3 +57,10 @@ status: PUBLISHED_NOT_ADMITTED
 | 比較與結案 | 同一Writer | 依完整帳戶證據，必要測試及CI | 報告、設定／來源／輸出hash、逐年及滾動表、source SHA與遠端讀回 |
 
 建議單線，避免共享資料重讀及帳務衝突；原runtime mapping來源CENTRAL/AI_RUNTIME_LEVELS.json，請求L3 Sol high，實際模型及tokens UNKNOWN，受理者按當時映射保存快照。宿主原thread無可用原生followup工具，協調端只能發布，不能宣稱已啟動。研究零新增費用；本單不動正式模型／紙上帳本／排程／LIVE。fix_priority: 必修；fix_reason: 落實本回合核准目標與驗收；governance_impact: 新方向接續，不熱改已發布或已受理工作。
+
+
+## 2026-11-12 接續優先序澄清
+
+使用者本回合：「之前有未受理派工？還需要嗎 roadmap都調整了」，接續前回合核准新分工並分別派工。協調端據此撤回已被取代的獨立待辦，避免重複研究。
+
+前案 tw-193-real-cost-winrate-median-two-track-20261112 的獨立派工指示已撤回並由本單取代。前案檢查只防止在途雙寫，不要求前案先完成回測。未開始則直接記取消並接本單；已執行則原Writer保存後停止並核實回執。成本／資料／帳戶的可用精確成果直接復用，以193驗證落地與交易品質為主。固定INPUT保留，本次較新使用者優先序留TASK；不重開Writer、不偽造原生停止。
