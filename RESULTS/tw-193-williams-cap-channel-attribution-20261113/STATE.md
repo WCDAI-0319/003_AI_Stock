@@ -30,15 +30,15 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_routing_status: BLOCKED_NATIVE_ORIGINAL_THREAD_TOOL_UNAVAILABLE
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_routing_status: ADMITTED
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: edafe45ad98781665b79f461e315c365e1a9e8d7
-accepted_input_blob_sha: null
+accepted_input_blob_sha: edafe45ad98781665b79f461e315c365e1a9e8d7
 completion_sha: null
 ci: NOT_RUN_DISPATCH_ONLY
 research_executed: false
@@ -48,3 +48,7 @@ research_executed: false
 使用者本回合「派工003 004」授權，本單原C_AIStock_2唯一Writer，沿thread 01a15f28-0a1d-7ef2-9f40-6cbc374a5746。前案Git終態與停止已核；宿主即時狀態／完整配置UNKNOWN，原端先核在途與本INPUT blob、真thread，再同步真受理回執／RUNNING。發布不代表已喚起、已送達或已開始，本環境無原thread啟動工具，不另開替代Writer。2017–2025／2026封存；普通修正及負例自主完成至完整結論、驗收、推送與停止。
 
 [固定INPUT](INPUT.md)／[執行TASK](TASK.md)。舊原INPUT／TASK／結果保留，不回填新範圍為先前授權；正式帳本／排程／FREEZE／Champion／LIVE不變。
+
+## 原 C2 受理
+
+原始對話 CODEX_THREAD_ID `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於 `2026-11-13T01:29:43+08:00` 接受使用者 DO；前案 COMPLETE 且 writer_stopped true，無相關 Python 研究在途，固定 INPUT blob `edafe45ad98781665b79f461e315c365e1a9e8d7` 已核。requested L3/SOL_HIGH，observed UNKNOWN。2017–2025／2026封存，正式帳本與排程不動。
