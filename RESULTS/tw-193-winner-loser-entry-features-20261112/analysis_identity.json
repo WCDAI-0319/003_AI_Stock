@@ -1,0 +1,23 @@
+{
+  "candidate_rows": 1876661,
+  "selected_rows": 15285,
+  "selected_known": 15051,
+  "selected_unknown": 234,
+  "unselected_known": 1798458,
+  "unselected_unknown": 62918,
+  "buy_signal_groups_all": 1953,
+  "buy_signal_groups_in_universe": 1953,
+  "buy_signal_groups_outside_universe": 0,
+  "fully_closed_group": 1889,
+  "not_fully_closed_group": 64,
+  "buy_groups_not_final_target": 0,
+  "selected_no_order_weak": 48,
+  "selected_no_order_other_unknown": 1146,
+  "unselected_winner_20d_known": 833915,
+  "selection_label": "reconstructed final target at t+1, diagnostics match but vector not directly archived",
+  "forward_label": "counterfactual common signal close to close; not actual order fill",
+  "industry_data": "UNKNOWN",
+  "weighting": "equal signal-date-stock; repeated dates and stock dependence; shares in uncertainty only date-block",
+  "rights": "synthetic actions only; not actual entitlements",
+  "outcomes_2026": 0
+}

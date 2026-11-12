@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "days": 2194,
+  "max_diagnostic_abs_diff": {
+    "target_exposure": 2.220446049250313e-16,
+    "long_fraction": 0.0,
+    "probe_source_exposure": 2.220446049250313e-16,
+    "strong_recycled_exposure": 9.71445146547012e-17
+  },
+  "baseline_nav": "saved prior session NAV only",
+  "data_end": "2025-12-31",
+  "recycle_sha256": "cea683d989e90dba8b96c1a5f8027d802d7992a933e1ea659894d162f2cc4f56",
+  "output_sha256": "bd75a8a80cfe6d066df78a43f1a596e396ef908a7cf522df679b9e72c65f9851",
+  "caveat": "four diagnostic scalar paths match; full vector not independently stored in original receipt"
+}

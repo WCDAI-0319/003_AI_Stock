@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "method": "fresh-process reexecution, byte hashes of 20 published outputs",
+  "steps": [
+    {
+      "script": "build_features.py",
+      "returncode": 0,
+      "seconds": 29.45
+    },
+    {
+      "script": "reconstruct_controller.py",
+      "returncode": 0,
+      "seconds": 4.53
+    },
+    {
+      "script": "analyze_features.py",
+      "returncode": 0,
+      "seconds": 43.27
+    },
+    {
+      "script": "upstream_gate.py",
+      "returncode": 0,
+      "seconds": 35.34
+    },
+    {
+      "script": "position_episodes.py",
+      "returncode": 0,
+      "seconds": 2.74
+    },
+    {
+      "script": "sensitivity.py",
+      "returncode": 0,
+      "seconds": 4.51
+    },
+    {
+      "script": "rolling_prefix.py",
+      "returncode": 0,
+      "seconds": 3.64
+    },
+    {
+      "script": "verify_study.py",
+      "returncode": 0,
+      "seconds": 5.11
+    }
+  ],
+  "outputs_sha256": {
+    "daily_coverage.csv": "85a784a2c141f4ef4924daaabd7a89940e8469652b615b73ba9a7aa6cf48116c",
+    "date_cluster_feature_differences.csv": "45ba5cc2b891dc8386acd9197fc3993e9fa3595ea3645fb343a081ea7db36a11",
+    "four_grid_yearly.csv": "d87b105e1e6d75b014fbb9f4e524bc8081b21d91140b3b7e73e8874de90aa61e",
+    "sample_identity.json": "2e8bc40d4225d7f51315b0dc1e494d7046285bdd838b761d610d1be204fb2ae9",
+    "final_target_four_grid.csv": "7f41495ffce76b423567b6bd6fa4e179be90fc69c554550ad8fc102edadbc9ff",
+    "selection_reasons.csv": "544db677ca096b7f6d8ffb36c9f5162275ec068ee36d69ae06b3caea85a2e50f",
+    "block20_feature_differences.csv": "bf29acf34f469583ae16e2d4496db903068b015eaafcc7b9c62369d48a7f1a9a",
+    "annual_feature_differences.csv": "219a08de2ffd9199999fc41e1331cec0e378899975d89b1ee5350c409f47107d",
+    "unselected_liquidity_matched.csv": "7fcee39d94909340941536c918863646bbe5b25923ecce360d107a35a0733503",
+    "actual_buy_signal_groups.csv.gz": "8796e7477b2d62fc938b2aa9be0894740220378f6199cd0336f02482bc524475",
+    "analysis_identity.json": "2ce89114b0083b84d675e136ce15db4d159913df5cbfcc5b420fcc626c6fe303",
+    "upstream_gate_counts.csv": "ec1b3d38ea77d200f38ff398fe10e89dd9b2f2a3b14893833015b33b33a86c27",
+    "upstream_gate_identity.json": "1aaf31d8ee8294ba54f993413c32f917f8b2ce5ced43a1abe7613f5d63eb3036",
+    "position_episodes.csv.gz": "ab0a52358e421c28d019021a6a55a6434a0723843cd7005bd6d03762a2cfdffd",
+    "episode_buy_tickets.csv.gz": "b8d25b66db331bdc44fd5b9c9e8d8d61c3447edcb5548778a29887583b05c27d",
+    "episode_reconciliation.json": "55b76fbff228024930d3be24d729a192d28cb0029c440eb4c41ecd29349cf522",
+    "action_free_sensitivity.csv": "3df80662dfd51f9c1b687bf157ad46dca5e14ece077f18afee22a148b3d8e950",
+    "baseline_annual_comparison.csv": "eba15317bdca98a9e225b8215144b28a391096f1841a51c4edd04ad5999f7438",
+    "decision_examples.csv": "ad76ac4148d07d122e68ac90b8f4d9326dbf90263c0b655928ad3bea19544923",
+    "rolling_prefix.csv": "c6f464f771f49c0d6ac364dffbbac843f3b06b6f869628d7f4f5c53660654399"
+  },
+  "controller_output_note": "numpy container hash checked separately in controller identity; four diagnostics compared with baseline",
+  "raw_data": "local-only",
+  "validation": "same inputs and environment; not independent-source certification",
+  "source_sha256": {
+    "PROTOCOL.md": "6449933b1a792e3886cfaf56eb342624387521f1467e69a2abbc2422f59a151e",
+    "build_features.py": "149cba3a5bd7162f6ef6e56efaf416d228d4bdb9429cfc3f99b217b47d14d38d",
+    "reconstruct_controller.py": "834a69a25bee66e361c77a6aeaa29c045faac2744ae821f8dcebf20371a93c00",
+    "analyze_features.py": "e178f67fb9b4f2cd4d049608a71994352c66fede3846bbbed44846375087ed03",
+    "upstream_gate.py": "5d2071190c3710b43c881e536ba462724c7805f6dcb0c44268a9c8e0b998f153",
+    "position_episodes.py": "cd29aa28ba7125a457a64a8629daf34ee4abe6b48a8f1bdf932619839fa2cde6",
+    "sensitivity.py": "7eef53a988ae2fbf207c2ec577bc012eb485d18a2cc58c2e0d2178748c2698f6",
+    "rolling_prefix.py": "4962813c693cb5b579606514427d1d50dc29644a9eeb5657480aaf93c7a394a7",
+    "verify_study.py": "c8e09a2a91748e55a26147314189137ee231f59463643c2e17ef533ef8fc12ff"
+  },
+  "input_blob_sha": "d522ce907067dd3925e634792b7114561cdede4a",
+  "original_signal_code_sha256": {
+    "CODE/c1_independent_cash/signals_cash.py": "4c366818a98cce61b13a524cdf4ed18a2b8ff076c12deff89524f833d3027948",
+    "CODE/research_70x/signals70.py": "a56180bb1d1db6c1a1570575b907f30c3c81d5208a877a8bf203fcc81432dca2",
+    "CODE/research_70x/signals70_stage2.py": "d329d97c3be3b691955fedcbdde9e49a8ac4433cc2025e8c83f8ceee947e74e7",
+    "CODE/src/signals.py": "6b68e1ad0c6c2ceff8a1166fdd35b747b515db758d13efc1eaca633d873d3b07"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "episodes": 1149,
+  "closed_episodes": 1089,
+  "open_episodes": 60,
+  "same_day_exit_and_reentry": 0,
+  "buy_signal_code_pairs_in_multiple_episodes": 0,
+  "buy_tickets": 3470,
+  "max_daily_units_abs_diff": 2.9103830456733704e-11,
+  "max_stock_pnl_abs_diff": 2.9802322387695312e-08,
+  "fractional_residues": "kept, never deemed closed merely because below one unit",
+  "source_actions": "synthetic model unit factors, not certified actual rights"
+}

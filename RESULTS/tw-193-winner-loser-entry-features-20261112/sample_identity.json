@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "panel": {
+      "sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08"
+    },
+    "native": {
+      "sha256": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95"
+    },
+    "drift": {
+      "sha256": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327"
+    },
+    "revenue": {
+      "sha256": "b20baa0215aca3cf13868050d0db4caee4370b8b52e44b2ef8574e7f5a12519a"
+    }
+  },
+  "fills_sha256": "dd86cabda55d6a44cc460ddd395130f08f67b10e03d0d2a51f7f9a55597499a2",
+  "orders_sha256": "bb3bea77fe118315f34da68886778e67fff685743f12f0f3e6bd2951db9f2fd1",
+  "holdings_sha256": "edd30c5d9b906a406e207cdb6961340d58d433a0019b0cd4ab36dfedcd72422a",
+  "rows": 1876661,
+  "dates": 2170,
+  "label20_known": 1813509,
+  "label20_unknown": 63152,
+  "native_selected": 12798,
+  "drift_selected": 12798,
+  "model_order_samples": 3090,
+  "model_fill_samples": 1953,
+  "model_label_only": "signal close through close horizon; all tickets cost .35% each side; synthetic actions",
+  "financial_vintage": "PIT_PROXY_FIRST_VINTAGE_UNKNOWN",
+  "universe": "4-digit eligible and liquid quote proxy; not certified full historical listed universe",
+  "actual_final_target": "UNKNOWN: native and core-drift layers are not final 193 controller output",
+  "unselected_reason": "UNKNOWN unless saved order status directly supports it",
+  "year_2026_rows": 0
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "exact_native_membership_days": 2194,
+  "mismatch_days": 0,
+  "target_sha256": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+  "guard_sha256": "2201a76a4d3f81b0e0869b61dfd2cee431e0c168dfff04dc747f25d2fd277910",
+  "scope": "native score and membership; final controller reconstructed separately; first failing known gate",
+  "unknown": "sector and outside-panel universe"
+}
