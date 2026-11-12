@@ -1,5 +1,10 @@
 # C1 完整專案 Roadmap
 
+## 2026-11-13 接續工單已發布：Williams績效差距歸因
+
+Williams個股限額×0050限額歸因。固定5%／15%及原買入門檻，復用前案／基準，交有限完整帳戶、加碼／停泊／現金橋與交互；現金為中介，不重複歸因。原C2唯一Writer。 [TASK](../RESULTS/tw-193-williams-cap-channel-attribution-20261113/TASK.md)／[固定INPUT](../RESULTS/tw-193-williams-cap-channel-attribution-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-williams-cap-channel-attribution-20261113/STATE.md)。前案已交付並停止；本單PUBLISHED_NOT_ADMITTED，尚無原生受理／計算證據，本環境無原thread喚起工具。2017–2025／2026封存，不改正式帳本／排程、FREEZE／Champion，不付費、不LIVE。下方為各輪歷史敘述，當前生命週期以各TASK／STATE為準。
+
+
 ## 2026-11-13 最新派工補充：Williams風險預算5%～15%
 使用者指定只管新買／加碼，並授權發布5%、7.5%、10%、12.5%、15% × 原2%／取消NAV買入門檻的10組完整帳戶。最新優先指示、替代範圍、最多15個不同帳戶及上限生效／碰撞診斷見[原TASK補充](../RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/TASK.md)。原INPUT固定，不回寫其1%／3%／5%原文；低比例不再列本次必跑。原C2唯一Writer，先核在途並在受理／安全決策點記本補充接受回執；目前只有發布證據，原生受理及執行UNKNOWN，本環境無直接喚起原thread工具。2017–2025／2026封存，正式紙上帳與排程不切換。
 
