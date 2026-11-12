@@ -29,12 +29,13 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_193_EXECUTION_AND_HOLDINGS_LIMIT
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 writer: C_AIStock_2
+writer_stopped: true
 accepted_input_blob_sha: eadc1e1d5a9a905035a77e2abeb7c2d9bf4205a0
-completion_sha: null
-ci: NOT_RUN
+completion_sha: c935548b0cfac21ca7d16c54f65c65b260aa0f0e
+ci: PASS_SOURCE_43230080934
 
 - 預計交付：不足1股不計持股名額後，無每日15票限制的完整帳戶、實際持股分布、有限持股上限比較、逐年及全期報酬風險與操作量，另交有無15票逐筆買賣差異。
 - Roadmap 對應：003 C1 193進攻策略可執行性與容量；前案峰值61檔中48檔為不足1股合成餘額，直接驗證這種餘額占位扭曲持股上限及買入的已知阻塞。
@@ -60,3 +61,7 @@ PASS：依最新Roadmap及前案已確認結果，本單直接交完整帳戶和
 ## 本機結果與核對
 
 復用前案無15票帳，按至少1股計算：2017–2025收盤中位12檔、最高19、模型盤中最高20。不足1股保留NAV。依此後驗固定8／12／15／20檔，在日線及M各完整連續重跑；逐筆15票配對另存。八帳逐日持股、slot預留、公司行動例外、NAV／費稅／限價／量能代理核驗通過；1股邊界5項、本機repo 570項、package PASS。真實配股、零股成交與券商接單仍UNKNOWN，尚待來源CI。
+
+## 完成與驗收
+
+原C2完成 [研究報告](REPORT.md)、八個新帳及逐票配對。來源提交 `c935548b0cfac21ca7d16c54f65c65b260aa0f0e` 的 [GitHub CI PASS](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43230080934)；本機570項repo測試、package、1股邊界及八帳逐日核驗通過。原日線模型至少1股收盤中位12、最高19檔；真實權益／券商成交及反事實盈虧仍UNKNOWN。未改正式紙上帳本或排程。
