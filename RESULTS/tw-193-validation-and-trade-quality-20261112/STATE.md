@@ -29,7 +29,7 @@ status: RUNNING
 predecessor_check_required: false
 writer: C_AIStock_2
 accepted_input_blob_sha: 601260cd3b4eafbebcb8dc6e919215ccbaa9b9f6
-research_executed: false
+research_executed: true
 completion_sha: null
 ci: NOT_RUN
 
@@ -47,3 +47,7 @@ predecessor_native_stop_verified: NOT_STARTED_CONFIRMED_BY_ORIGINAL_WRITER
 ## 原生接手與前案核查
 
 原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 使用者本回合 `01a1ce0c-0e2c-72d2-8a2d-236991f028fe` 接手，固定 INPUT blob `601260cd3b4eafbebcb8dc6e919215ccbaa9b9f6`。前案發布後原thread未受理、未執行，已由原 Writer 記 CANCELLED／writer_stopped；不先重做已撤回前案。營收、實股權益與滑價依資料可信程度限制結論。
+
+## 研究與本機驗收
+
+原193、A2、E1及0050採同一富邦牌告費稅代理、原歷史資料與100萬元初始連續帳戶重跑；列逐年／252日滾動、已平倉週期、FIFO買組、事件曝險、成本取整、路徑、容量5%／10%事後壓力及標準化TWD NAV匯出。原193／A2／E1／0050主情境期末229.824／63.916／241.636／4.867倍；容量5%下原版／A2／E1為84.461／50.922／74.705倍。牌告外推歷史、帳單取整、實股權益及盤中容量未認證，不作正式實盤認證或升級模型。5項獨立核驗、570項repo測試及package PASS，待來源CI。
