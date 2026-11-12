@@ -24,8 +24,10 @@ roadmap_alignment_publisher_review: PASS_USER_APPROVED_ROLE_AND_ACCEPTANCE_UPDAT
 
 publication_status: PUBLISHED_AND_ADMITTED
 native_codex_started: true
-status: RUNNING
+status: COMPLETE
 writer: C_AIStock_2
+writer_stopped: true
+completion_sha: ac7f9ec3435e91d39b38536fb1cc5f5b1c1fe9cc
 
 - 預計交付：193真實成本身份與完整核帳、執行／權益／容量材料性、勝率及淨報酬中位數改良比較、固定規格與標準化績效匯出。
 - Roadmap 對應：003現行193進攻驗證與落地階段，直接交可比較帳戶、實質差距與採用建議；不只交資料／治理檢查。
@@ -78,4 +80,8 @@ writer: C_AIStock_2
 
 ## 研究與本機驗收
 
-原193、A2、E1及0050採同一富邦牌告費稅代理、原歷史資料與100萬元初始連續帳戶重跑；列逐年／252日滾動、已平倉週期、FIFO買組、事件曝險、成本取整、路徑、容量5%／10%事後壓力及標準化TWD NAV匯出。原193／A2／E1／0050主情境期末229.824／63.916／241.636／4.867倍；容量5%下原版／A2／E1為84.461／50.922／74.705倍。牌告外推歷史、帳單取整、實股權益及盤中容量未認證，不作正式實盤認證或升級模型。5項獨立核驗、570項repo測試及package PASS，待來源CI。
+原193、A2、E1及0050採同一富邦牌告費稅代理、原歷史資料與100萬元初始連續帳戶重跑；列逐年／252日滾動、已平倉週期、FIFO買組、事件曝險、成本取整、路徑、容量5%／10%事後壓力及標準化TWD NAV匯出。原193／A2／E1／0050主情境期末229.824／63.916／241.636／4.867倍；容量5%下原版／A2／E1為84.461／50.922／74.705倍。牌告外推歷史、帳單取整、實股權益及盤中容量未認證，不作正式實盤認證或升級模型。5項獨立核驗、570項repo測試及package PASS，來源CI已通過。
+
+## 來源驗收與未認證界線
+
+研究來源提交 `ac7f9ec3435e91d39b38536fb1cc5f5b1c1fe9cc`；[GitHub CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43157486957) 通過。CI 為 repo 標準檢查，專項歷史重跑與逐筆核帳另於本機通過。研究交付完成；券商實際折扣與取整、真實權益、盤中容量及成交認證仍為 UNKNOWN，未作實盤或正式策略採納。
