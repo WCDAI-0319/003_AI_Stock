@@ -1,0 +1,11 @@
+from pathlib import Path
+import pandas as pd,numpy as np,pickle
+R=Path(__file__).resolve().parents[2];O=Path(__file__).resolve().parent;L=R/'DATA/local/tw-193-holdings15-deterioration-overlay-20261112';events=pd.read_csv(O/'alert_episodes.csv');metrics=pd.read_csv(O/'account_metrics.csv');rows=[]
+for path in sorted(L.glob('recoveryv2_*_slots15_v2')):
+ name=path.name;a=pd.read_csv(path/'alerts.csv.gz');ev=events[events.account.eq(name)];ep=pd.read_csv(L/'episodes'/name/'position_episodes.csv.gz',dtype={'code':str});both=ep[ep.model_return>=1];row=dict(account=name,signal_days=len(a),unknown_holding_days=int(a.hold_trigger.isna().sum()),unknown_market_days=int(a.market_trigger.isna().sum()),holding_trigger_days=int(a.hold_trigger.fillna(False).astype(bool).sum()),market_trigger_days=int(a.market_trigger.fillna(False).astype(bool).sum()),days_portfolio_composition_changed=int(a.holding_composition_changed.sum()),mean_abs_component_breadth_effect=a.composition_breadth_effect.abs().mean(),post_alert_samples=int(ev.market_forward5_from_prior_close.notna().sum()),post_alert_market_nonnegative=int((ev.market_forward5_from_prior_close>=0).sum()),median_trading_days_to_first_buy=ev.days_to_first_later_buy.median(),reentry_observed=int(ev.days_to_first_later_buy.notna().sum()),marked_winners_100pct=int(len(both)),marked_open_winners_100pct=int(both.status.eq('OPEN').sum()))
+ rows.append(row)
+pd.DataFrame(rows).to_csv(O/'signal_metrics.csv',index=False,lineterminator='\n')
+base=pickle.loads((R/'DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2/result.pkl').read_bytes());ref=set(sorted(base['stock_contribution'],key=base['stock_contribution'].get,reverse=True)[:10]);comparison=[]
+for path in sorted(L.glob('recoveryv2_*_slots15_v2')):
+ r=pickle.loads((path/'result.pkl').read_bytes());top=set(sorted(r['stock_contribution'],key=r['stock_contribution'].get,reverse=True)[:10]);comparison.append(dict(account=path.name,baseline_top10_overlap=len(ref&top),baseline_top10='|'.join(sorted(ref)),candidate_top10='|'.join(sorted(top)),interpretation='ATTRIBUTED_MODEL_PNL_NOT_COUNTERFACTUAL_CAPTURE'))
+pd.DataFrame(comparison).to_csv(O/'top_contributor_overlap.csv',index=False,lineterminator='\n')

@@ -1,0 +1,10 @@
+account,signal_days,unknown_holding_days,unknown_market_days,holding_trigger_days,market_trigger_days,days_portfolio_composition_changed,mean_abs_component_breadth_effect,post_alert_samples,post_alert_market_nonnegative,median_trading_days_to_first_buy,reentry_observed,marked_winners_100pct,marked_open_winners_100pct
+recoveryv2_both_adjacent_plain_slots15_v2,2193,66,44,48,168,1162,0.023049306965267403,65,34,1.0,65,1,0
+recoveryv2_both_M_slots15_v2,2193,62,44,156,99,319,0.00626970493104828,62,34,34.0,55,1,0
+recoveryv2_both_plain_slots15_v2,2193,71,44,72,99,848,0.015852062439214054,51,34,1.0,51,1,0
+recoveryv2_both_trim_M_slots15_v2,2193,62,44,150,99,320,0.006326814722775263,61,35,37.5,54,1,0
+recoveryv2_both_trim_plain_slots15_v2,2193,70,44,59,99,1000,0.018968495438042163,43,29,1.0,43,1,0
+recoveryv2_hold_M_slots15_v2,2193,62,44,157,99,324,0.006433926701658027,53,31,32.0,47,1,0
+recoveryv2_hold_plain_slots15_v2,2193,70,44,45,99,1192,0.022508220454396072,19,13,1.0,19,1,0
+recoveryv2_market_M_slots15_v2,2193,62,44,150,99,335,0.00678050095617028,37,24,91.0,33,1,0
+recoveryv2_market_plain_slots15_v2,2193,70,44,45,99,1158,0.021604839518520557,37,24,1.0,37,1,0
