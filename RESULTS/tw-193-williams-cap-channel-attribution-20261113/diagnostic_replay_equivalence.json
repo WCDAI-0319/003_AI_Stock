@@ -1,0 +1,46 @@
+[
+  {
+    "v3": "williams_r0500_etf_only_plain_slots15_v3",
+    "v4": "williams_r0500_etf_only_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ]
+  },
+  {
+    "v3": "williams_r0500_stock_only_plain_slots15_v3",
+    "v4": "williams_r0500_stock_only_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ]
+  },
+  {
+    "v3": "williams_r1500_etf_only_plain_slots15_v3",
+    "v4": "williams_r1500_etf_only_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ]
+  },
+  {
+    "v3": "williams_r1500_stock_only_plain_slots15_v3",
+    "v4": "williams_r1500_stock_only_plain_slots15_v4",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ]
+  }
+]

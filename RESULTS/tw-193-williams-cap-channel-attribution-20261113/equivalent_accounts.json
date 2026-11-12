@@ -1,0 +1,50 @@
+[
+  {
+    "comparison": "0500 etf_only == baseline",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "left_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+    "right_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c"
+  },
+  {
+    "comparison": "1500 etf_only == baseline",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "left_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+    "right_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c"
+  },
+  {
+    "comparison": "1500 stock_only == both",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "left_sha256": "a620a75e33a9a7b020381dd6374de3c47b27788e5f19c2ad599fb2ee72360372",
+    "right_sha256": "a620a75e33a9a7b020381dd6374de3c47b27788e5f19c2ad599fb2ee72360372"
+  },
+  {
+    "comparison": "0500 M etf_only == baseline M",
+    "identical": [
+      "nav",
+      "cash",
+      "orders",
+      "fills",
+      "holdings"
+    ],
+    "left_sha256": "f51e2efe1ef1c3dd79f8b70ec32376c94e24346ce37c1d576d1c9deb085040f0",
+    "right_sha256": "f51e2efe1ef1c3dd79f8b70ec32376c94e24346ce37c1d576d1c9deb085040f0"
+  }
+]

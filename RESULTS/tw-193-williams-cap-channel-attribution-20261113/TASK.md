@@ -40,8 +40,8 @@ writer_stopped: false
 input_blob_sha: edafe45ad98781665b79f461e315c365e1a9e8d7
 accepted_input_blob_sha: edafe45ad98781665b79f461e315c365e1a9e8d7
 completion_sha: null
-ci: NOT_RUN_DISPATCH_ONLY
-research_executed: false
+ci: SOURCE_PENDING
+research_executed: true
 
 - **預計交付**：從既有帳本及有限「個股限額×0050限額」完整帳戶，拆清首次買入／強勢加碼、0050停泊與現金路徑的績效影響，交年度及全期比較、損益守恆橋、交互及殘差、可採或拒用結論。
 - **Roadmap 對應**：193進攻驗證與落地的配置／資金／風險及交易品質；前案5%與15%原門檻CAGR43.52%／70.08%，基準82.24%，現金43.44%／26.43%對21.73%。前案限額含0050、曝險對照不完全匹配，本單直接識別此已確認差距，不改研究階段／門檻或重掃比例。
@@ -80,3 +80,7 @@ reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。前
 ## 原 C2 受理
 
 原始對話 CODEX_THREAD_ID `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於 `2026-11-13T01:29:43+08:00` 接受使用者 DO；前案 COMPLETE 且 writer_stopped true，無相關 Python 研究在途，固定 INPUT blob `edafe45ad98781665b79f461e315c365e1a9e8d7` 已核。requested L3/SOL_HIGH，observed UNKNOWN。2017–2025／2026封存，正式帳本與排程不動。
+
+## 本機研究與驗收
+
+復用前案基準、5%／15%及M帳hash；新增四個個股／0050通道日線帳與兩個5% M帳。5%個股限額為21.80倍，0050限額單獨為220.57倍，兩者都開為25.76倍；15%個股單獨與兩者同為118.55倍。模型財務橋及逐年守恆最大殘差5.59e-8元，四組等價帳與四次診斷重播逐筆一致；六新帳獨立核時點、持股、費稅、現金、成交／M量能通過。2項通道測試、repo 570項及package PASS，來源CI待本提交。曝險對照不完全匹配，現金是中介，事後M選擇及模型限制見REPORT；正式帳、排程與2026封存不動。
