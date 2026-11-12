@@ -30,16 +30,20 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_CAPACITY_MATERIALITY_TO_EXECUTABLE_LEDGER
 
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-status: PUBLISHED_NOT_ADMITTED
-writer: null
-accepted_input_blob_sha: null
-native_thread_id: null
-native_turn_id: null
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_routing_status: ADMITTED
+status: RUNNING
+writer: C_AIStock_2
+accepted_input_blob_sha: 641e49e50a856609954ab792f8a43d7efc8ec90b
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_turn_id: 01a1ce5e-7347-7d93-bb69-66c74b32bd15
 research_executed: false
 completion_sha: null
 ci: NOT_RUN
 
 已發布，待原C2原生受理；前案完成且停止，本單尚未開始。既有紙上帳本及自動化沿原身份維護。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以本使用者回合 `01a1ce5e-7347-7d93-bb69-66c74b32bd15` 原生接手；固定 INPUT blob `641e49e50a856609954ab792f8a43d7efc8ec90b`。前案 blob 與已停止狀態核對一致；本單單Writer計算，紙上帳戶及排程不動。

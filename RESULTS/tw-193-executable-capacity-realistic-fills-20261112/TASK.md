@@ -30,7 +30,10 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_CAPACITY_MATERIALITY_TO_EXECUTABLE_LEDGER
 
-status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+status: RUNNING
+writer: C_AIStock_2
 
 - **預計交付**：193／E1／必要A2及0050的盤前可得流動性容量、現實成交與買力情境之完整帳戶比較；按初始與成長後資金拆解超量訂單、可成交性、損益及來源限制，交可執行研究規格、驗收證據及可採／不可採結論。
 - **Roadmap 對應**：003 C1 193進攻策略驗證與落地，直接處理前案已證容量材料性：229.82倍原模型在5%事後容量情境降至84.46倍，且5個股票日模型成交超全天量；同時保留勝率與中位報酬及真實費用的既定比較。
@@ -67,3 +70,7 @@ status: PUBLISHED_NOT_ADMITTED
 | 測試與交付 | 原C2 | 報告／來源／參數hash，來源CI及遠端讀回 |
 
 配置按CENTRAL/AI_RUNTIME_LEVELS.json：L3 SOL_HIGH；前案writer_stopped，宿主thread在本環境不可調用，待原生受理，requested與observed分開。單線共用資料與帳務，不新增Writer。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以本使用者回合 `01a1ce5e-7347-7d93-bb69-66c74b32bd15` 原生接手；固定 INPUT blob `641e49e50a856609954ab792f8a43d7efc8ec90b`。前案 blob 與已停止狀態核對一致；本單單Writer計算，紙上帳戶及排程不動。
