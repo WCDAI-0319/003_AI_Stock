@@ -68,3 +68,7 @@ ci: NOT_RUN
 ## 原生受理
 
 原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以使用者本回合 `01a1cedc-9dfd-7f63-a462-58f4eb517535` 受理，時間 `2026-11-12T16:26:34+08:00`；固定 INPUT blob `00f9e665879539fe057f349ddf10904cea190c73`。前案 STATE／TASK blob 與完成停止狀態符合，新單單一 Writer 依 A→B→C 執行。宿主未提供實際模型配置，observed 保持 UNKNOWN。
+
+## A／B 初步模型結果與後驗協定
+
+完成原日線與L/M/H各有／無15票連續帳戶，2017–2025；paired_summary.csv、yearly_distribution.csv及daily_distribution.csv.gz記錄目前關帳數與去重操作分布。原日線15票229.824倍／最高61檔，無票229.515倍／最高59檔；L／M／H無票最高93／80／68檔。同股去重每日最高分別10／15／14／10檔。票數差與持股累積不是同義。這些仍是合成權益／日線成交代理，並非實盤。C協定於觀察分布後固定在C_PROTOCOL.md，再跑有限上限比較；待逐事件、核帳及source CI，非完成。
