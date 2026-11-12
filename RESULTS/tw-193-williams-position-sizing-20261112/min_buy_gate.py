@@ -1,0 +1,7 @@
+"""Describe sizing targets below existing 2% NAV buy-error threshold."""
+from pathlib import Path
+import pandas as pd
+R=Path(__file__).resolve().parents[2];O=Path(__file__).resolve().parent;L=R/'DATA/local/tw-193-williams-position-sizing-20261112';rows=[];examples=[]
+for path in sorted(L.glob('williams_*_slots15_v2')):
+ t=pd.read_csv(path/'sizing_targets.csv.gz',dtype={'code':str});s=pd.read_csv(path/'sizing_daily.csv.gz');t=t[t.phase.eq('READY')];new=t[(t.qty<1)&(t.original_weight>0)].copy();new['target_below_2pct']=(new.sized_weight>0)&(new.sized_weight<.02);new['target_zero']=new.sized_weight.eq(0);new['definitely_below_buy_error']=((new.sized_weight-new.qty*new.mark/new.date.map(s.set_index('date').nav_preopen))<.02);b=new[new.definitely_below_buy_error];rows.append(dict(account=path.name,eligible_candidate_rows=len(new),positive_target_lt2pct=int(new.target_below_2pct.sum()),zero_target=int(new.target_zero.sum()),below_buy_error_rows=len(b),affected_days=b.date.nunique(),pct_candidate_rows_below_buy_error=len(b)/len(new) if len(new) else None));examples.extend(dict(account=path.name,date=x.date,code=x.code,qty=x.qty,original_weight=x.original_weight,sized_weight=x.sized_weight) for x in b.head(15).itertuples(index=False))
+pd.DataFrame(rows).to_csv(O/'min_buy_gate_diagnostics.csv',index=False,lineterminator='\n');pd.DataFrame(examples).to_csv(O/'min_buy_gate_examples.csv',index=False,lineterminator='\n');print(pd.DataFrame(rows).to_string(index=False))

@@ -1,0 +1,9 @@
+account,eligible_candidate_rows,positive_target_lt2pct,zero_target,below_buy_error_rows,affected_days,pct_candidate_rows_below_buy_error
+williams_r025_b10_plain_slots15_v2,14552,14462,0,14462,2010,0.9938152831225948
+williams_r025_b15_plain_slots15_v2,14870,14870,0,14870,2079,1.0
+williams_r050_b10_M_slots15_v2,13030,8499,0,8499,1188,0.6522640061396777
+williams_r050_b10_plain_slots15_v2,13663,13407,0,13407,1864,0.9812632657542267
+williams_r050_b15_plain_slots15_v2,14105,13955,0,13955,1921,0.989365473236441
+williams_r100_b10_M_slots15_v2,10930,8,0,8,8,0.0007319304666056725
+williams_r100_b10_plain_slots15_v2,4042,8,0,8,8,0.0019792182088075212
+williams_r100_b15_plain_slots15_v2,13641,13417,0,13417,1864,0.9835789165017228
