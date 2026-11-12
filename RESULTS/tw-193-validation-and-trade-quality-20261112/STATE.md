@@ -22,13 +22,13 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_USER_APPROVED_ROLE_AND_ACCEPTANCE_UPDATE
 
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-status: PUBLISHED_NOT_ADMITTED
-predecessor_check_required: true
-writer: null
-accepted_input_blob_sha: null
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_routing_status: ADMITTED
+status: RUNNING
+predecessor_check_required: false
+writer: C_AIStock_2
+accepted_input_blob_sha: 601260cd3b4eafbebcb8dc6e919215ccbaa9b9f6
 research_executed: false
 completion_sha: null
 ci: NOT_RUN
@@ -40,6 +40,10 @@ ci: NOT_RUN
 
 predecessor_dispatch_instruction: WITHDRAWN_SUPERSEDED
 predecessor_completion_required: false
-predecessor_native_stop_verified: UNKNOWN
+predecessor_native_stop_verified: NOT_STARTED_CONFIRMED_BY_ORIGINAL_WRITER
 
 前案未開始時不用執行；原Writer只須核真狀態並記取消，再接本單。已有在途工作則保存並停止，確認單Writer後接本單。本單仍未受理，不能以此文件視為已執行。
+
+## 原生接手與前案核查
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 使用者本回合 `01a1ce0c-0e2c-72d2-8a2d-236991f028fe` 接手，固定 INPUT blob `601260cd3b4eafbebcb8dc6e919215ccbaa9b9f6`。前案發布後原thread未受理、未執行，已由原 Writer 記 CANCELLED／writer_stopped；不先重做已撤回前案。營收、實股權益與滑價依資料可信程度限制結論。

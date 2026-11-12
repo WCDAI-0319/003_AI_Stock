@@ -22,7 +22,10 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_USER_APPROVED_ROLE_AND_ACCEPTANCE_UPDATE
 
-status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+status: RUNNING
+writer: C_AIStock_2
 
 - 預計交付：193真實成本身份與完整核帳、執行／權益／容量材料性、勝率及淨報酬中位數改良比較、固定規格與標準化績效匯出。
 - Roadmap 對應：003現行193進攻驗證與落地階段，直接交可比較帳戶、實質差距與採用建議；不只交資料／治理檢查。
@@ -64,3 +67,7 @@ status: PUBLISHED_NOT_ADMITTED
 使用者本回合：「之前有未受理派工？還需要嗎 roadmap都調整了」，接續前回合核准新分工並分別派工。協調端據此撤回已被取代的獨立待辦，避免重複研究。
 
 前案 tw-193-real-cost-winrate-median-two-track-20261112 的獨立派工指示已撤回並由本單取代。前案檢查只防止在途雙寫，不要求前案先完成回測。未開始則直接記取消並接本單；已執行則原Writer保存後停止並核實回執。成本／資料／帳戶的可用精確成果直接復用，以193驗證落地與交易品質為主。固定INPUT保留，本次較新使用者優先序留TASK；不重開Writer、不偽造原生停止。
+
+## 原生接手與前案核查
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 使用者本回合 `01a1ce0c-0e2c-72d2-8a2d-236991f028fe` 接手，固定 INPUT blob `601260cd3b4eafbebcb8dc6e919215ccbaa9b9f6`。前案發布後原thread未受理、未執行，已由原 Writer 記 CANCELLED／writer_stopped；不先重做已撤回前案。營收、實股權益與滑價依資料可信程度限制結論。

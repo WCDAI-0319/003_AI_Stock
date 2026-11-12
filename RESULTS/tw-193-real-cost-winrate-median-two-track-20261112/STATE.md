@@ -23,3 +23,15 @@ completion_sha: null
 ci: NOT_RUN
 
 已發布，待原 C2 原生受理；研究未開始。
+
+## 原 Writer 核查與撤回終態
+
+status: CANCELLED
+writer_stopped: true
+native_codex_started: false
+research_executed: false
+reason: WITHDRAWN_SUPERSEDED
+verified_by_original_thread: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+verification_turn: 01a1ce0c-0e2c-72d2-8a2d-236991f028fe
+
+原工單發布紀錄與當前原 thread 最近完成回合核對：前案未受理、未執行；本次原 Writer 確認撤回，不重跑。上方初始狀態為歷史發布快照。

@@ -54,3 +54,15 @@ B 較低風險：比較上案E1、其他合理風控／曝險組合以及 0050�
 ## 驗收與執行
 
 原C_AIStock_2唯一預定Writer，先核原thread及任務在途狀態；不並開研究Writer。依證據自主探索、完整重跑、處理例行問題、核帳、測試、推送及遠端讀回；任何方向失敗也列結論，不為通過目標強造結果。研究獨立RESULTS與必要新程式／測試；不修改紙上帳本、排程、正式交易策略，不自動升Champion/LIVE。單線共用台股資料，004只唯讀取得已驗成果；完整成本來源、證據、未知及限制留檔。
+
+## 原 Writer 核查與撤回終態
+
+status: CANCELLED
+writer_stopped: true
+native_codex_started: false
+research_executed: false
+reason: WITHDRAWN_SUPERSEDED
+verified_by_original_thread: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+verification_turn: 01a1ce0c-0e2c-72d2-8a2d-236991f028fe
+
+原工單發布紀錄與當前原 thread 最近完成回合核對：前案未受理、未執行；本次原 Writer 確認撤回，不重跑。上方初始狀態為歷史發布快照。
