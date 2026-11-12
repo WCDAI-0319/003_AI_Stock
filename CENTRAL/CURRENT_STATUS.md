@@ -1,5 +1,8 @@
 # 目前狀態
 
+2026-11-12｜**193盤前流動性與成交容量工單已發布，待原C2原生受理。** 前案完整核帳完成，事後容量壓力顯示策略排序可能改變；本單核原始單位、盤前可得流動性、部分成交和跨日交割買力，重跑完整可比帳戶。紙上維運與其中央INPUT／STATE保留原身分。[TASK](../RESULTS/tw-193-executable-capacity-realistic-fills-20261112/TASK.md) · [STATE](../RESULTS/tw-193-executable-capacity-realistic-fills-20261112/STATE.md)。
+
+
 2026-11-12｜**新工單為唯一待執行方向，舊獨立派工指示已撤回取代。** 舊案 `tw-193-real-cost-winrate-median-two-track-20261112` 不需先跑完；未啟動則原Writer記取消直接接新單，在途則保存並停止後再接。舊中央INPUT／STATE保留原身分，不能以其舊待辦文字再次啟動研究。本次新入口：[固定INPUT](../RESULTS/tw-193-validation-and-trade-quality-20261112/INPUT.md)／[STATE](../RESULTS/tw-193-validation-and-trade-quality-20261112/STATE.md)／[TASK](../RESULTS/tw-193-validation-and-trade-quality-20261112/TASK.md)。原生受理及停止仍待原Writer核實，協調端未啟動或停止原thread。
 
 

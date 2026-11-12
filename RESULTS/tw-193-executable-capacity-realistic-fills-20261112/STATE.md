@@ -1,0 +1,45 @@
+# 193 成交容量研究狀態
+
+task_id: tw-193-executable-capacity-realistic-fills-20261112
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: aa30bb1d696e355a18ca240312ba41867c848465
+predecessor_task_id: tw-193-validation-and-trade-quality-20261112
+predecessor_status: COMPLETE
+predecessor_writer_stopped: true
+predecessor_state_blob_sha: 208228fcf94b545928112b9172c348ec79452836
+predecessor_task_blob_sha: 17f1216f5ff4f2664a9a1483d6135bcdd29a0eee
+predecessor_research_sha: ac7f9ec3435e91d39b38536fb1cc5f5b1c1fe9cc
+predecessor_completion_sha: aa30bb1d696e355a18ca240312ba41867c848465
+predecessor_ci_run_id: 43157486957
+roadmap_reference_sha: 8fdef20ea614ce886df86ae7b01dd9349fa75f1b
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_RECEIPT
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+roadmap_alignment_publisher_review: PASS_CAPACITY_MATERIALITY_TO_EXECUTABLE_LEDGER
+
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_routing_status: BLOCKED_NATIVE
+status: PUBLISHED_NOT_ADMITTED
+writer: null
+accepted_input_blob_sha: null
+native_thread_id: null
+native_turn_id: null
+research_executed: false
+completion_sha: null
+ci: NOT_RUN
+
+已發布，待原C2原生受理；前案完成且停止，本單尚未開始。既有紙上帳本及自動化沿原身份維護。
