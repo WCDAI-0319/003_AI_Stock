@@ -1,0 +1,14 @@
+"""Pair tickets by date/code/side/venue without attributing different paths as causal."""
+from pathlib import Path
+import pickle
+import pandas as pd,numpy as np
+R=Path(__file__).resolve().parents[2];O=Path(__file__).resolve().parent;u=R/'DATA/local/tw-193-uncapped-actions-holdings-policy-20261112';base=R/'DATA/local/tw-193-validation-and-trade-quality-20261112';c=R/'DATA/local/tw-193-executable-capacity-realistic-fills-20261112'
+pairs={'plain':(base/'base_OHLC_fractional',u/'uncapped_plain_v2')}
+for s in 'LMH':pairs[s]=(c/f'base_{s}_1000000_preopen_v2',u/f'uncapped_{s}_v2')
+out=[]
+def data(path):
+ r=pickle.loads((path/'result.pkl').read_bytes());o=pd.DataFrame(r['orders']);f=pd.DataFrame(r['fills']);
+ o=o.sort_values(['date','code','side','venue','ticket_id']).copy();o['nth']=o.groupby(['date','code','side','venue']).cumcount();f=f.groupby(['date','ticket_id']).agg(filled_qty=('quantity','sum'),filled_notional=('notional','sum'),filled_fee=('fee','sum')).reset_index();o=o.merge(f,on=['date','ticket_id'],how='left');return o,r
+for scenario,(p,q) in pairs.items():
+ a,ra=data(p);b,rb=data(q);keys=['date','code','side','venue','nth'];fields=keys+['quantity','limit_price','status','filled_qty','filled_notional','filled_fee','ticket_id'];z=a[fields].merge(b[fields],on=keys,how='outer',suffixes=('_15','_unlimited'),indicator=True);z['presence']=z['_merge'].map({'left_only':'ONLY_15_ACCOUNT','right_only':'ONLY_UNLIMITED_ACCOUNT','both':'BOTH_ACCOUNTS'}).astype(str);z['change']=((z.presence!='BOTH_ACCOUNTS')|(~np.isclose(z.quantity_15.fillna(0),z.quantity_unlimited.fillna(0),rtol=1e-12,atol=1e-6))|(~np.isclose(z.limit_price_15.fillna(0),z.limit_price_unlimited.fillna(0)))|(z.status_15.fillna('')!=z.status_unlimited.fillna('')));z['causality']='UNKNOWN_OTHER_STATE_OR_PATH';z['counterfactual_fill']='UNKNOWN';z.sort_values(keys).to_csv(O/f'ticket_pair_{scenario}.csv.gz',index=False,compression={'method':'gzip','mtime':0},lineterminator='\n');different=z[z.change];out.append(dict(scenario=scenario,old_tickets=len(a),unlimited_tickets=len(b),paired_rows=len(z),old_only=int((z.presence=='ONLY_15_ACCOUNT').sum()),unlimited_only=int((z.presence=='ONLY_UNLIMITED_ACCOUNT').sum()),both=int((z.presence=='BOTH_ACCOUNTS').sum()),changed_rows=len(different),first_difference=different.date.min(),old_gross_notional=a.filled_notional.sum(),unlimited_gross_notional=b.filled_notional.sum(),old_fees=a.filled_fee.sum(),unlimited_fees=b.filled_fee.sum(),nav_difference=float(rb['nav'][-1]-ra['nav'][-1]),unlimited_only_filled_notional=z.loc[(z.presence=='ONLY_UNLIMITED_ACCOUNT'),'filled_notional_unlimited'].sum(),old_only_filled_notional=z.loc[(z.presence=='ONLY_15_ACCOUNT'),'filled_notional_15'].sum()))
+pd.DataFrame(out).to_csv(O/'ticket_difference_summary.csv',index=False,lineterminator='\n');print(pd.DataFrame(out).to_string(index=False))

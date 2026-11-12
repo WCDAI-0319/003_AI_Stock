@@ -1,0 +1,14 @@
+case,limit,date,pre,after_actions,peak,action_crossing
+plain,8,2020-08-27,8,9,9,True
+plain,8,2023-09-07,8,9,9,True
+plain,8,2023-09-08,9,9,9,False
+plain,8,2023-09-11,9,9,9,False
+plain,8,2024-08-29,8,9,9,True
+plain,12,2021-07-05,12,13,13,True
+plain,12,2021-07-06,13,13,13,False
+plain,15,2025-06-12,15,16,16,True
+plain,15,2025-07-14,15,16,16,True
+plain,15,2025-07-17,14,15,16,False
+plain,15,2025-07-18,16,16,16,False
+plain,15,2025-07-21,16,16,16,False
+plain,15,2025-07-22,16,16,16,False
