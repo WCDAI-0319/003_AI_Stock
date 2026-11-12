@@ -9,7 +9,7 @@ native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 source_head_sha: 0696e4ab847e8b9a3f72f1f831a28a5634b6cd1f
 predecessor_task_id: tw-193-executable-capacity-realistic-fills-20261112
 predecessor_status: COMPLETE
-predecessor_writer_stopped: false
+predecessor_writer_stopped: true
 predecessor_input_blob_sha: 641e49e50a856609954ab792f8a43d7efc8ec90b
 predecessor_state_blob_sha: 90533737b000a0c6846f58fc1154d60380acb878
 predecessor_task_blob_sha: 7bfc9163553a6009148b557efa8c97e7e29088e8
@@ -32,14 +32,14 @@ roadmap_alignment_publisher_review: PASS_193_EXECUTION_BOTTLENECK_AND_PORTFOLIO_
 
 publication_status: PUBLISHED_AND_ADMITTED
 native_codex_started: true
-status: RUNNING
+status: COMPLETE
 writer: C_AIStock_2
-writer_stopped: false
-writer_stopped_scope: CURRENT_WRITER_ACTIVE
+writer_stopped: true
+writer_stopped_scope: THIS_RESEARCH_TASK_COMPLETE
 accepted_input_blob_sha: 00f9e665879539fe057f349ddf10904cea190c73
 accepted_input_blob_sha: 00f9e665879539fe057f349ddf10904cea190c73
-completion_sha: null
-ci: NOT_RUN
+completion_sha: 6ad094e0eb2726c039c70686bd26bcb0ed50b697
+ci: PASS_SOURCE_43185721776
 
 - 預計交付：先交原193取消每日15票限制後的完整連續帳戶、逐年及全期同時持股與每日同股去重操作數分布、峰值日期與明細、殘留部位成因及材料性；再在同一工單內依統計提出並完成少量持股上限／必要操作限制比較，交可採／不可採與成本風險取捨。
 - Roadmap 對應：003 C1「193進攻策略驗證與落地」及 C1-LIVE.1/.4 的容量、退出及實際執行。原193指紋 max_holdings=61、前案M=78／L=107，已證持股累積但未證皆由15票造成；本單用配對完整帳戶直接辨識15票限制的影響，再研究持股管理，不以未確認根因當結論。
@@ -76,3 +76,7 @@ ci: NOT_RUN
 ## 原15票目標補追
 
 原牌告成本15票帳增加盤前目標追蹤，與舊帳2,194日NAV逐日完全相同。2025-10-17峰值61檔中55檔目標權重為零，其連續零目標仍持有的中位數531個交易日、最長2,000日；為合成模型單位，實際可交割／待交付仍未知。新增追蹤及表格後須核最後來源提交CI。
+
+## 完成與驗收
+
+A/B/C完整帳戶及有限上限比較已交付 [REPORT](REPORT.md)。來源提交 `6ad094e0eb2726c039c70686bd26bcb0ed50b697` 的 [GitHub CI PASS](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43185721776)；本機570項repo測試、package及3項帳戶驗證測試通過。原15票峰值61檔中55檔目標為零；真實權益、可售／待交付與券商成交仍UNKNOWN。研究沒有改紙上策略、帳本或排程。
