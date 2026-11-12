@@ -33,6 +33,9 @@ class Accounts(unittest.TestCase):
     total=fills.groupby(['date','code']).quantity.sum()
     for (day,code),q in total.items():self.assertLessEqual(q,panel['volume'][di[day],ci[code]]*rate+1e-5,case)
    print(case,'PASS',flush=True)
+ def test_baseline_trace_matches_every_daily_nav(self):
+  a=pickle.loads((L/'baseline15_trace/result.pkl').read_bytes());b=pickle.loads((R/'DATA/local/tw-193-validation-and-trade-quality-20261112/base_OHLC_fractional/result.pkl').read_bytes());np.testing.assert_array_equal(a['nav'],b['nav'])
+  snapshot=pd.read_csv(L/'baseline15_trace/preopen_state.csv.gz',dtype={'code':str});self.assertGreater(len(snapshot),0)
  def test_fixed_baseline_193(self):
   d=json.loads((R/'RESULTS/c1-target-research-20261026/HISTORICAL_RESULT_original_A_strong_recycle.json').read_bytes());self.assertAlmostEqual(d['metrics']['asset_multiple'],193.0909225697817)
 if __name__=='__main__':unittest.main()

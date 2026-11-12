@@ -43,7 +43,7 @@ M 的極高倍數只是壓力情境中因不同零股、價格路徑引發的模
 
 原15票帳 2025-10-17 最高61檔，其中48檔模型餘額不足1股；該日54檔各不足NAV的0.1%，合計約0.028% NAV。無上限帳同日59檔，其中48檔不足1股；52檔各不足NAV的0.1%，合計約0.0055% NAV。上述依模型正股數 > 1e-8 全數計入，**沒有藉刪除殘股讓上限通過**。不足1股是合成因子及整股取整後的模型餘額，不等同已證實台股券商帳上可交易碎股。
 
-M無上限峰值80檔、不足1股0檔，但當中67檔各不足NAV的0.1%，合計約1.22% NAV；這不是同一原因。最後一次賣出狀態可見零股未成交壓力，另有未觸價或未知原因；分類只是一項線索而非因果證明。峰值全代碼股數、金額、權重、最近入場及最後賣單見 [peak_residual_diagnostics.csv](peak_residual_diagnostics.csv)；無上限模型已保留峰值當日實際盤前目標，舊15票帳盤前目標標 UNKNOWN，真實可售股數／待交付一律 UNKNOWN。最近一次買入至峰值天數不是完整殘留持續天數；仍須補原始權益與逐日目標才能確切歸因。
+M無上限峰值80檔、不足1股0檔，但當中67檔各不足NAV的0.1%，合計約1.22% NAV；這不是同一原因。最後一次賣出狀態可見零股未成交壓力，另有未觸價或未知原因；分類只是一項線索而非因果證明。峰值全代碼股數、金額、權重、最近入場及最後賣單見 [peak_residual_diagnostics.csv](peak_residual_diagnostics.csv)；原15票帳另以同設定重跑並核對2,194日淨值完全一致，取得峰值當日盤前目標；61檔中55檔目標為零，這些零目標部位持續占位的中位數為531個交易日，最長2,000日。無上限帳有53檔目標為零。該持續期間是合成模型的逐日結果，不是實際權益或可售時點；真實可售股數／待交付仍為 UNKNOWN。最近一次買入至峰值天數另列，兩者不可混淆。
 
 逐日從前日股數、合成因子和模型成交事件重建盤前／盤中峰值／收盤，所有16帳收盤股數均與帳本一致（逐碼差0）；盤中峰值依模型事件排序、不是實際逐筆成交：[intraday_holdings_daily.csv.gz](intraday_holdings_daily.csv.gz)／[intraday_peak_detail.csv](intraday_peak_detail.csv)。每日最高操作數的代碼及股數見 [peak_actions.csv](peak_actions.csv)。
 
@@ -63,4 +63,4 @@ M無上限峰值80檔、不足1股0檔，但當中67檔各不足NAV的0.1%，合
 
 ## 重現與驗證
 
-固定INPUT blob `00f9e665879539fe057f349ddf10904cea190c73`；本機 `DATA/local/tw-193-uncapped-actions-holdings-policy-20261112` 保存12個v2完整帳戶、每日盤前目標／倉位、逐票、成交、現金與（適用時）被上限擋下的意向。初版與v2每日NAV逐日相等，v2補存明細；既有帳戶核心成交與淨值資料未覆寫。執行 `python .../test_uncapped.py`、`python .../verify_accounts.py`、`python .../audit_holdings.py`、`python .../audit_accounts.py`。核對每日買力非負、NAV＝現金＋持股、手續費／證交稅、整股拆票、限價／OHLC、事後成交量代理上限、盤前股數及未成交賣單仍占slot；16帳持倉期重建與逐碼損益核對。測試及來源 hash 詳見 [REPRODUCIBILITY.json](REPRODUCIBILITY.json)。研究沒有使用2026、沒有發券商訂單、沒有修改正式紙上帳本與排程。
+固定INPUT blob `00f9e665879539fe057f349ddf10904cea190c73`；本機 `DATA/local/tw-193-uncapped-actions-holdings-policy-20261112` 保存12個v2完整帳戶及原15票帳的盤前目標追蹤、每日盤前目標／倉位、逐票、成交、現金與（適用時）被上限擋下的意向。初版與v2每日NAV逐日相等，v2補存明細；既有帳戶核心成交與淨值資料未覆寫。執行 `python .../test_uncapped.py`、`python .../verify_accounts.py`、`python .../audit_holdings.py`、`python .../audit_accounts.py`。核對每日買力非負、NAV＝現金＋持股、手續費／證交稅、整股拆票、限價／OHLC、事後成交量代理上限、盤前股數及未成交賣單仍占slot；16帳持倉期重建與逐碼損益核對。測試及來源 hash 詳見 [REPRODUCIBILITY.json](REPRODUCIBILITY.json)。研究沒有使用2026、沒有發券商訂單、沒有修改正式紙上帳本與排程。
