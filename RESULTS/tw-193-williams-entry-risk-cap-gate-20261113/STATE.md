@@ -32,16 +32,16 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_STOPPED
 native_routing_status: ADMITTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
 accepted_input_blob_sha: 2a7503ef2025038dd2e4b09d3b1bb2b904013ffe
-completion_sha: null
-ci: SOURCE_PENDING
+completion_sha: 6cf36dc745c027adf5e60fb44701476c5d36bda9
+ci: PASS_SOURCE_43265756967
 research_executed: true
 
 ## 發布與接球
@@ -61,4 +61,8 @@ supplement_accepted_at: 2026-11-13T00:44:40+08:00
 
 ## 研究與本機驗證
 
-完成10個5%～15%×兩門檻完整帳戶、無上限取消2%對照、兩個近似曝險對照及兩個M壓力帳；另重跑原基準並驗逐筆一致。5%原門檻25.76倍／MDD -40.31%／平均現金43.44%；15%原門檻118.55倍／-52.78%／26.43%，原基準220.57倍／-52.50%／21.73%，取捨與限制見REPORT。原生帳戶費稅／時間／額度／現金與成交檢查通過；13組逐項診斷重播與原帳NAV、現金、委託、成交、持倉一致。新增3項邊界測試、repo 570項、package PASS；來源CI待本提交觸發。初版遺漏0050停泊，已拒用並留紀錄。產業歷史時點分類未驗，不宣稱產業集中度；2026封存及正式紙上帳、排程不動。
+完成10個5%～15%×兩門檻完整帳戶、無上限取消2%對照、兩個近似曝險對照及兩個M壓力帳；另重跑原基準並驗逐筆一致。5%原門檻25.76倍／MDD -40.31%／平均現金43.44%；15%原門檻118.55倍／-52.78%／26.43%，原基準220.57倍／-52.50%／21.73%，取捨與限制見REPORT。原生帳戶費稅／時間／額度／現金與成交檢查通過；13組逐項診斷重播與原帳NAV、現金、委託、成交、持倉一致。新增3項邊界測試、repo 570項、package PASS；來源提交 CI 已通過。初版遺漏0050停泊，已拒用並留紀錄。產業歷史時點分類未驗，不宣稱產業集中度；2026封存及正式紙上帳、排程不動。
+
+## 結案
+
+來源提交 `6cf36dc745c027adf5e60fb44701476c5d36bda9` 的 [GitHub CI #114](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43265756967) PASS；原C2完成並停止。13組診斷重播與原帳逐筆一致；各帳候選獨立核帳、費稅、PIT、額度、價格與M容量檢查通過，原2%／5%穩定門檻差異及曝險對照失配已明列。詳見 [REPORT](REPORT.md)。歷史產業分類缺少可驗證時點口徑，只限制產業集中分析；資料與成交均為研究模型，不改正式紙上帳、排程、2026封存或LIVE。
