@@ -38,7 +38,7 @@ writer: C_AIStock_2
 accepted_input_blob_sha: 641e49e50a856609954ab792f8a43d7efc8ec90b
 native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_turn_id: 01a1ce5e-7347-7d93-bb69-66c74b32bd15
-research_executed: false
+research_executed: true
 completion_sha: null
 ci: NOT_RUN
 
@@ -47,3 +47,7 @@ ci: NOT_RUN
 ## 原生受理
 
 原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以本使用者回合 `01a1ce5e-7347-7d93-bb69-66c74b32bd15` 原生接手；固定 INPUT blob `641e49e50a856609954ab792f8a43d7efc8ec90b`。前案 blob 與已停止狀態核對一致；本單單Writer計算，紙上帳戶及排程不動。
+
+## 本機研究與驗收
+
+證交所STOCK_DAY四份月資料對齊五個超量案例，原檔成交股數與OHLC全部相符；真實股數映射及零股／時段量未知。完成26個v2連續帳戶，盤前量均只讀前一日及更早，局部成交、三種價格／零股假設、資金規模和已交割／同日淨額買力分列；D1/D2為事後單因素定位，非選優。原版100萬M為568.74倍，但零股、價格及權益假設主導，不列實盤績效。高曝險2461／2543／6658股數與現金代理及來源限制另報；真實股利與券商接單仍未知。4項獨立驗證、570項repo測試及package PASS；待來源CI。
