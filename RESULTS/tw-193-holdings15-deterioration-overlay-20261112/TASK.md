@@ -30,12 +30,13 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_193_USER_SELECTED_BASELINE_AND_PORTFOLIO_CHANGE_RISK
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 writer: C_AIStock_2
+writer_stopped: true
 accepted_input_blob_sha: e805730ea78e8ef2b5c8e0b62a30e43fc3a70f92
-completion_sha: null
-ci: NOT_RUN
+completion_sha: 6b99859d274f459b86a7d076f0fbf944fbd7e2cb
+ci: PASS_SOURCE_43238946850
 
 - 預計交付：以使用者選定之193「無每日票數上限＋持股15檔＋不足1股不占位」為固定新研究基準，持倉集體變化／加速度與市場快速惡化警報的完整配對帳戶、收益風險與重入代價、穩健性及可採或負結論。
 - Roadmap 對應：193進攻策略驗證／風險與執行落地；前案plain_15完整帳220.566153倍、年化82.2430%、回撤-52.4960%、勝率42.8707%已完成。用新的基準直接驗證持倉自身惡化的防禦增量，不再重選8／12／15／20上限或回到不足1股考古。
@@ -96,3 +97,7 @@ Git發布不代表受理；本環境無原thread直接啟動工具，不另開�
 ## 本機結果與核對
 
 原C2精確復用15檔plain／M基準，完成9個候選完整連續帳，逐日依各自持股計算訊號；持股停買日線174.30倍／回撤50.58%，基準220.57倍／52.50%，兩者合用58.50倍。第一輪恢復死鎖已標REJECTED並以獨立recoveryv2身份重算，修正屬後驗。逐日持倉與訊號、限價／槽位／現金／費稅及9帳核驗通過，7邊界測試、repo 570及package PASS；待source CI。結果限模型，不改正式紙上帳戶／排程。
+
+## 完成與驗收
+
+原C2完成 [研究報告](REPORT.md)、9個自身持倉回授候選及同條件基準、歷史／壓力比較。持股警報日線174.30倍／最大回撤50.58%，原基準220.57倍／52.50%；本組規則不建議採用。來源提交 `6b99859d274f459b86a7d076f0fbf944fbd7e2cb` 的 [GitHub CI PASS](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43238946850)；本機570項repo、package、7項邊界及9帳逐日訊號／帳務核驗通過。樣本內、合成權益、實際零股及券商成交限制保留；紙上帳本及排程未改。

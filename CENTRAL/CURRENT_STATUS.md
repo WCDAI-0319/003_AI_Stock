@@ -4,7 +4,7 @@
 
 使用者已選193原訊號＋取消每日15票上限＋最多15個至少1股持倉為後續研究基準；不足1股合成餘額不占位，但數量與估值仍留帳，不代表清倉或已解決真實權益／成交。配置與來源指標見[研究基準決策](../MODEL/research_baselines/193_holdings15_20261112.json)，前案plain_15完整模型為220.566153倍／年化82.2430%／MDD -52.4960%。這是研究採用，尚未部署紙上runtime，不倒改舊Freeze／帳本。
 
-下一單[tw-193-holdings15-deterioration-overlay-20261112](../RESULTS/tw-193-holdings15-deterioration-overlay-20261112/TASK.md)已發布待原C2受理：以新基準比較自身持倉集體變化／加速度與市場快速惡化警報，少量交叉與恢復，候選各自完整連續重算。2026封存，不再重選持股上限。原紙上中央INPUT／STATE保留原身份，發布不等於啟動。
+下一單[tw-193-holdings15-deterioration-overlay-20261112](../RESULTS/tw-193-holdings15-deterioration-overlay-20261112/TASK.md)已由原C2完成：9個候選依自身持股連續重算，已測警報的回撤改善相對複利代價不足，暫不建議採用；詳見同單報告。2026封存，原紙上中央INPUT／STATE保留原身份。
 
 
 2026-11-12｜**tw-193-ignore-subshare-position-cap-20261112 已由原C2完成。** 不足1股合成餘額依使用者指示不占持股名額；不丟棄估值及股數，完整對照有／無15票及不同持股上限，交逐年績效及逐筆交易差異。紙上中央INPUT／STATE保持，2026封存。[INPUT](../RESULTS/tw-193-ignore-subshare-position-cap-20261112/INPUT.md) · [STATE](../RESULTS/tw-193-ignore-subshare-position-cap-20261112/STATE.md) · [TASK](../RESULTS/tw-193-ignore-subshare-position-cap-20261112/TASK.md)。成果與來源CI見該單STATE／TASK。
