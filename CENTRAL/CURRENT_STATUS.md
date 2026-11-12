@@ -1,5 +1,8 @@
 # 目前狀態
 
+2026-11-12｜**取消每日15票→統計實際持倉／同股操作→比較持股限制，已正式發布，待原C2受理。** 前案容量研究COMPLETE／writer_stopped=true；本單完整順序交原C2唯一Writer，首輪不加持股上限，2026封存。中央紙上INPUT／STATE維持原身分。[固定INPUT](../RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/INPUT.md) · [STATE](../RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/STATE.md) · [TASK](../RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/TASK.md)。原生啟動未發生；Git發布不是受理。下方待受理文字屬舊輪次記錄，以各案最新STATE／TASK為準。
+
+
 2026-11-12｜**193盤前流動性與成交容量工單已發布，待原C2原生受理。** 前案完整核帳完成，事後容量壓力顯示策略排序可能改變；本單核原始單位、盤前可得流動性、部分成交和跨日交割買力，重跑完整可比帳戶。紙上維運與其中央INPUT／STATE保留原身分。[TASK](../RESULTS/tw-193-executable-capacity-realistic-fills-20261112/TASK.md) · [STATE](../RESULTS/tw-193-executable-capacity-realistic-fills-20261112/STATE.md)。
 
 
