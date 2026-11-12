@@ -1,0 +1,28 @@
+{
+  "schema": "003.research_baseline_decision.v1",
+  "baseline_id": "193_holdings15_subshare_excluded_20261112",
+  "status": "USER_SELECTED_RESEARCH_BASELINE",
+  "strategy": "original_A_strong_recycle",
+  "max_daily_order_tickets": null,
+  "max_counted_holdings": 15,
+  "counted_holding_min_quantity": 1,
+  "subshare_nav_treatment": "RETAIN_ORIGINAL_QUANTITY_AND_VALUATION",
+  "daily_action_statistic": "UNIQUE_TRADE_DATE_AND_CODE_FEES_REMAIN_PER_TICKET",
+  "source_task": "tw-193-ignore-subshare-position-cap-20261112",
+  "source_account": "plain_15",
+  "source_commit": "c935548b0cfac21ca7d16c54f65c65b260aa0f0e",
+  "research_period": "2017-2025",
+  "cost_basis": "FUBON_PUBLIC_LISTED_FEES_HISTORICAL_SCENARIO",
+  "evidence_scope": "SYNTHETIC_RIGHTS_DAILY_PRICE_EXECUTION_PROXY",
+  "model_metrics": {
+    "multiple": 220.56615341985784,
+    "cagr": 0.8224302058430073,
+    "max_drawdown": -0.5249601856098983,
+    "winrate": 0.42870722433460073,
+    "median_closed_episode_return": -0.0102587781006807
+  },
+  "paper_runtime_deployed": false,
+  "freeze_or_live_certification": false,
+  "next_task": "tw-193-holdings15-deterioration-overlay-20261112",
+  "note": "Research adoption only. Existing paper runtime needs separate verified cutover; this manifest is a decision pointer, not executable runtime configuration."
+}
