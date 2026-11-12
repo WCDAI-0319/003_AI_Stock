@@ -31,16 +31,16 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_STOPPED
 native_routing_status: ADMITTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: edafe45ad98781665b79f461e315c365e1a9e8d7
 accepted_input_blob_sha: edafe45ad98781665b79f461e315c365e1a9e8d7
-completion_sha: null
-ci: SOURCE_PENDING
+completion_sha: 6a58bdad74613a99f440d31143f639dbc5707d22
+ci: PASS_SOURCE_43271887434
 research_executed: true
 
 ## 發布與接球
@@ -55,4 +55,8 @@ research_executed: true
 
 ## 本機研究與驗收
 
-復用前案基準、5%／15%及M帳hash；新增四個個股／0050通道日線帳與兩個5% M帳。5%個股限額為21.80倍，0050限額單獨為220.57倍，兩者都開為25.76倍；15%個股單獨與兩者同為118.55倍。模型財務橋及逐年守恆最大殘差5.59e-8元，四組等價帳與四次診斷重播逐筆一致；六新帳獨立核時點、持股、費稅、現金、成交／M量能通過。2項通道測試、repo 570項及package PASS，來源CI待本提交。曝險對照不完全匹配，現金是中介，事後M選擇及模型限制見REPORT；正式帳、排程與2026封存不動。
+復用前案基準、5%／15%及M帳hash；新增四個個股／0050通道日線帳與兩個5% M帳。5%個股限額為21.80倍，0050限額單獨為220.57倍，兩者都開為25.76倍；15%個股單獨與兩者同為118.55倍。模型財務橋及逐年守恆最大殘差5.59e-8元，四組等價帳與四次診斷重播逐筆一致；六新帳獨立核時點、持股、費稅、現金、成交／M量能通過。2項通道測試、repo 570項及package PASS，來源提交CI已通過。曝險對照不完全匹配，現金是中介，事後M選擇及模型限制見REPORT；正式帳、排程與2026封存不動。
+
+## 結案
+
+來源提交 `6a58bdad74613a99f440d31143f639dbc5707d22` 的 [GitHub CI #115](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43271887434) PASS；原C2完成並停止。四臂及M、估計池PIT、成交及額度、財務橋和逐年守恆均見 [REPORT](REPORT.md)／[RECONCILIATION](RECONCILIATION.md)；模型限制與已曝光歷史不變，未動2026封存、正式紙上帳與排程。
