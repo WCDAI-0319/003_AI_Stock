@@ -9,7 +9,7 @@ native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 source_head_sha: 0696e4ab847e8b9a3f72f1f831a28a5634b6cd1f
 predecessor_task_id: tw-193-executable-capacity-realistic-fills-20261112
 predecessor_status: COMPLETE
-predecessor_writer_stopped: true
+predecessor_writer_stopped: false
 predecessor_input_blob_sha: 641e49e50a856609954ab792f8a43d7efc8ec90b
 predecessor_state_blob_sha: 90533737b000a0c6846f58fc1154d60380acb878
 predecessor_task_blob_sha: 7bfc9163553a6009148b557efa8c97e7e29088e8
@@ -30,14 +30,14 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_193_EXECUTION_BOTTLENECK_AND_PORTFOLIO_POLICY
 
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: ORIGINAL_C2_REQUIRED_NO_NATIVE_TOOL
-status: PUBLISHED_NOT_ADMITTED
-writer: null
-writer_stopped: true
-writer_stopped_scope: NO_WRITER_ADMITTED_TO_THIS_TASK
-accepted_input_blob_sha: null
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_routing_status: ADMITTED
+status: RUNNING
+writer: C_AIStock_2
+writer_stopped: false
+writer_stopped_scope: CURRENT_WRITER_ACTIVE
+accepted_input_blob_sha: 00f9e665879539fe057f349ddf10904cea190c73
 completion_sha: null
 ci: NOT_RUN
 research_executed: false
@@ -45,3 +45,7 @@ research_executed: false
 固定INPUT：RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/INPUT.md
 唯一TASK：RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/TASK.md
 本回合僅正式發布，未收到原C2原生受理；不把GitHub發布當作啟動。前案停止按Git結果核實，宿主即時狀態UNKNOWN。原C2直接承接同單A→B→C，先同步受理，不改紙上中央INPUT／STATE。
+
+## 原生受理
+
+原 C_AIStock_2 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 以使用者本回合 `01a1cedc-9dfd-7f63-a462-58f4eb517535` 受理，時間 `2026-11-12T16:26:34+08:00`；固定 INPUT blob `00f9e665879539fe057f349ddf10904cea190c73`。前案 STATE／TASK blob 與完成停止狀態符合，新單單一 Writer 依 A→B→C 執行。宿主未提供實際模型配置，observed 保持 UNKNOWN。
