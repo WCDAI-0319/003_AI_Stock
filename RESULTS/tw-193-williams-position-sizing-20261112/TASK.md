@@ -29,17 +29,17 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_routing_status: ADMITTED
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_STOPPED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 7c6cdfd28afc4025ca218cee262883e22778c303
 input_blob_sha: 7c6cdfd28afc4025ca218cee262883e22778c303
-completion_sha: null
-ci: NOT_RUN_DISPATCH_ONLY
-research_executed: false
+completion_sha: 6bd1b4d496bd5fcb34fdd4cfbd8565db7d2de19e
+ci: PASS_SOURCE_43256550620
+research_executed: true
 
 - **預計交付**：193／15檔基準與Larry Williams歷史最大虧損部位管理的完整連續帳戶；交逐年／全期報酬、回撤、勝率、中位數、閒置現金及真實費稅／容量壓力，並交可採或負結論與重現證據。
 - **Roadmap 對應**：現行193進攻驗證與落地的配置／風險／交易品質；前案警報174.30倍對基準220.57倍、僅小幅改善回撤，證明需直接衡量減少曝險的收益代價。本單只改部位管理，直接回答Williams sizing能否改善此取捨，不重掃警報或持股上限。
@@ -81,4 +81,8 @@ research_executed: false
 
 ## 本機結果與核對
 
-原C2核原著與基準hash，依協定完成6個日線帳及後驗選定2個M壓力帳。每帳依自己過去完全結束持倉學習，20筆暖機；8帳逐日重建損失池、目標、成本、交易及資金通過，暖機NAV與原基準一致。日線1%／緩衝1.0為2.34倍／MDD12.86%／平均現金82.26%，基準220.57倍／52.50%／21.73%；低風險目標與原2%買入差額門檻交互而大量閒置。7個邊界測試、repo570與package PASS，待來源CI。結論限已曝光歷史與此適配，不改紙上帳／排程。
+原C2核原著與基準hash，依協定完成6個日線帳及後驗選定2個M壓力帳。每帳依自己過去完全結束持倉學習，20筆暖機；8帳逐日重建損失池、目標、成本、交易及資金通過，暖機NAV與原基準一致。日線1%／緩衝1.0為2.34倍／MDD12.86%／平均現金82.26%，基準220.57倍／52.50%／21.73%；低風險目標與原2%買入差額門檻交互而大量閒置。7個邊界測試、repo570與package PASS，來源CI已通過。結論限已曝光歷史與此適配，不改紙上帳／排程。
+
+## 結案驗收
+
+原C2完成並停止；2017–2025完整測試中，Williams 1%／緩衝1日線為2.34倍、最大回撤12.86%、平均現金82.26%，基準為220.57倍、52.50%、21.73%。此組設定回撤較小但複利代價顯著，不建議直接取代研究基準；結論限於本次已曝光歷史、資料與成交假設。8個候選帳戶獨立核帳、7項邊界測試、本機570項測試與package均通過；[研究來源提交 CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43256550620) PASS。未動正式紙上帳、排程或2026封存。詳見 [REPORT](REPORT.md)。
