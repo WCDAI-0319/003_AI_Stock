@@ -1,0 +1,36 @@
+# 接續工單狀態
+
+task_id: tw-193-validation-and-trade-quality-20261112
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: a780441a5ec7d0a38402a2073ef1ef65976d35d9
+predecessor_task_id: tw-193-real-cost-winrate-median-two-track-20261112
+predecessor_execution_status: UNKNOWN_NATIVE
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_PREDECESSOR_CHECK
+research_budget_twd: 0
+research_window: 2017-2025
+holdout: 2026_SEALED
+roadmap_alignment_publisher_review: PASS_USER_APPROVED_ROLE_AND_ACCEPTANCE_UPDATE
+
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_routing_status: BLOCKED_NATIVE
+status: PUBLISHED_NOT_ADMITTED
+predecessor_check_required: true
+writer: null
+accepted_input_blob_sha: null
+research_executed: false
+completion_sha: null
+ci: NOT_RUN
+
+新接續工單已發布；原生受理及前案執行狀態尚待原Writer核實。未覆寫舊INPUT／STATE，未啟動新研究。
