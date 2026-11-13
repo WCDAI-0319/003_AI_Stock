@@ -1,5 +1,10 @@
 # C1 完整專案 Roadmap
 
+## 2026-11-13 最新工單：交易勝率與進退出研究
+
+交低勝率交易的事前特徵與交叉歸因、進場／退出候選及完整連續帳戶，對照勝率、中位數、複利、大贏家、回撤及可成交壓力。 [TASK](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/TASK.md)／[INPUT](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/STATE.md)。原C_AIStock_2唯一Writer；前案停止，新單已發布待原生受理，宿主即時狀態UNKNOWN。2017–2025研究，2026封存；不改正式帳本／排程、不LIVE。
+
+
 ## 2026-11-13 接續工單已發布：Williams績效差距歸因
 
 Williams個股限額×0050限額歸因。固定5%／15%及原買入門檻，復用前案／基準，交有限完整帳戶、加碼／停泊／現金橋與交互；現金為中介，不重複歸因。原C2唯一Writer。 [TASK](../RESULTS/tw-193-williams-cap-channel-attribution-20261113/TASK.md)／[固定INPUT](../RESULTS/tw-193-williams-cap-channel-attribution-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-williams-cap-channel-attribution-20261113/STATE.md)。前案已交付並停止；本單PUBLISHED_NOT_ADMITTED，尚無原生受理／計算證據，本環境無原thread喚起工具。2017–2025／2026封存，不改正式帳本／排程、FREEZE／Champion，不付費、不LIVE。下方為各輪歷史敘述，當前生命週期以各TASK／STATE為準。
