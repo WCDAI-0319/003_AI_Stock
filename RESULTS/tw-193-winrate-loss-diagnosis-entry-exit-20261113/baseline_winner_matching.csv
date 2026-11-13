@@ -1,0 +1,10 @@
+account,baseline_group,baseline_closed_episodes,same_day_code_buy_matches,match_ratio,meaning
+tradequality_C_plain_slots15_v2,positive,451,303,0.6718403547671841,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_C_plain_slots15_v2,20pct,54,31,0.5740740740740741,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_C_plain_slots15_v2,100pct,1,1,1.0,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_E_plain_slots15_v2,positive,451,345,0.7649667405764967,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_E_plain_slots15_v2,20pct,54,36,0.6666666666666666,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_E_plain_slots15_v2,100pct,1,1,1.0,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_X_plain_slots15_v2,positive,451,367,0.8137472283813747,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_X_plain_slots15_v2,20pct,54,44,0.8148148148148148,"same day/code only, not proof of retained episode or causal lost profit"
+tradequality_X_plain_slots15_v2,100pct,1,1,1.0,"same day/code only, not proof of retained episode or causal lost profit"

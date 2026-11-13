@@ -37,7 +37,8 @@ writer_stopped: false
 input_blob_sha: 861a6dbe9dfaf5e96c4368e27b311ca5f8b04330
 accepted_input_blob_sha: 861a6dbe9dfaf5e96c4368e27b311ca5f8b04330
 completion_sha: null
-research_executed: false
+research_executed: true
+ci: SOURCE_PENDING
 
 ## 使用者授權與研究內容
 
@@ -59,3 +60,7 @@ Roadmap Alignment Gate: PASS；兩個必填欄各一次且位於首個二級標�
 ## 原 C2 受理
 
 原始對話 `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 在使用者 Do 回合於 `2026-11-13T14:50:05+08:00` 接受；核前案 COMPLETE／writer_stopped true、本機無相關Python研究在途及固定 INPUT blob `861a6dbe9dfaf5e96c4368e27b311ca5f8b04330`。observed model／effort UNKNOWN；2017–2025研究，2026封存，正式帳本與排程不動。
+
+## 本機研究與驗收
+
+復用原15檔帳hash；1,052已結束持倉診斷，829有完整盤前條件。探索E／X／C及E／X的M共5帳，並在主結果後補50bps同成本基準／E／X三帳，皆各自2017–2025連續重算。原牌告費稅原基準220.57倍／勝率42.87%；E213.67／42.21%、X120.29／40.02%、C135.23／40.68%，未同時改善。50bps同成本基準64.11倍、E82.95倍但回撤更深，樣本已曝光且前五年落後。8帳獨立訊號／現金／費稅／限價核對，M量能、完整持倉獨立重建、3項邊界測試、repo 570與package PASS；來源CI待本提交。原正式帳、排程與2026封存不動。
