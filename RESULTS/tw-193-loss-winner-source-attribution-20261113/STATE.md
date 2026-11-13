@@ -29,16 +29,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：193／15檔研究基準勝率42.87%，前案進退場E／X／C未同時改善勝率和終值；本單直接分析交易來源與贏家保留。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_STOPPED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 76da93ce301f51fb6dde2dac5d7e9adde8d9a426
 accepted_input_blob_sha: 76da93ce301f51fb6dde2dac5d7e9adde8d9a426
-completion_sha: null
+completion_sha: 4c787a49ef861635958439202e6431e2cb3bf007
 research_executed: true
-ci: SOURCE_PENDING
+ci: PASS_SOURCE_43406747148
 
 ## 接球
 前案已停止；原C_AIStock_2核宿主在途及固定INPUT後真受理。Git發布不是原生啟動，2026封存。
@@ -49,4 +49,8 @@ ci: SOURCE_PENDING
 
 ## 本機歸因與驗收
 
-原帳hash核對：1,052已結束、57未出清；3,302買票與1,109完整持倉逐票費用／損益守恆。第一筆買入可證強勢回收受益188筆79贏109輸，含4個>=20%贏家；其餘864筆372贏492輸，含50個>=20%贏家。前段強勢受益勝率32.93%對44.89%，後段49.06%對40.86%，方向相反；後來成為受益者屬事後存活條件，原始選股池來源UNKNOWN。沒有足夠穩定的事前機制，不新增帳戶；逐年5%分布、退出年淨損益、期末未實現及互斥曝險均已交。獨立驗證逐票／NAV／費稅／曝險／200個盤前樣本、570 repo測試與package PASS；source CI待本提交。2026封存及正式帳、排程不動。
+原帳hash核對：1,052已結束、57未出清；3,302買票與1,109完整持倉逐票費用／損益守恆。第一筆買入可證強勢回收受益188筆79贏109輸，含4個>=20%贏家；其餘864筆372贏492輸，含50個>=20%贏家。前段強勢受益勝率32.93%對44.89%，後段49.06%對40.86%，方向相反；後來成為受益者屬事後存活條件，原始選股池來源UNKNOWN。沒有足夠穩定的事前機制，不新增帳戶；逐年5%分布、退出年淨損益、期末未實現及互斥曝險均已交。獨立驗證逐票／NAV／費稅／曝險／200個盤前樣本、570 repo測試與package PASS；來源CI #117 通過。2026封存及正式帳、排程不動。
+
+## 正式結案
+
+來源提交 `4c787a49ef861635958439202e6431e2cb3bf007`；[來源CI #117](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43406747148) PASS。原Writer完成並停止；無穩健事前候選，因此未新增回測。2026封存，正式帳本與排程未改。
