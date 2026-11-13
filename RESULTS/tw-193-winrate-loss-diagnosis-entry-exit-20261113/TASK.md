@@ -28,14 +28,14 @@ research_budget_twd: 0
 - **預計交付**：交低勝率交易的事前特徵與交叉歸因、進場／退出候選及完整連續帳戶，對照勝率、中位數、複利、大贏家、回撤及可成交壓力。
 - **Roadmap 對應**：193進攻研究的交易品質與落地；前案15檔基準勝率42.87%、Williams限額未改善配置，舊A2過濾雖提高勝率但顯著犧牲複利；本單直接尋找可改善的交易特徵與可核完整結果。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 861a6dbe9dfaf5e96c4368e27b311ca5f8b04330
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 861a6dbe9dfaf5e96c4368e27b311ca5f8b04330
 completion_sha: null
 research_executed: false
 
@@ -55,3 +55,7 @@ research_executed: false
 ## 發布者檢查
 
 Roadmap Alignment Gate: PASS；兩個必填欄各一次且位於首個二級標題前，手工核對，未執行本機publication-check。前案同TASK與STATE已核停止，宿主即時狀態及完整配置UNKNOWN，原端再核。reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。本環境無原thread啟動工具，發布不等於受理／執行。L3／SOL_HIGH為請求，observed UNKNOWN，不自動升級。時間與tokens UNKNOWN。
+
+## 原 C2 受理
+
+原始對話 `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 在使用者 Do 回合於 `2026-11-13T14:50:05+08:00` 接受；核前案 COMPLETE／writer_stopped true、本機無相關Python研究在途及固定 INPUT blob `861a6dbe9dfaf5e96c4368e27b311ca5f8b04330`。observed model／effort UNKNOWN；2017–2025研究，2026封存，正式帳本與排程不動。
