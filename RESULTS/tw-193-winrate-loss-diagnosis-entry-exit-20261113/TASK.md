@@ -29,16 +29,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：193進攻研究的交易品質與落地；前案15檔基準勝率42.87%、Williams限額未改善配置，舊A2過濾雖提高勝率但顯著犧牲複利；本單直接尋找可改善的交易特徵與可核完整結果。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_STOPPED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 861a6dbe9dfaf5e96c4368e27b311ca5f8b04330
 accepted_input_blob_sha: 861a6dbe9dfaf5e96c4368e27b311ca5f8b04330
-completion_sha: null
+completion_sha: e353baf8a28dfec74005168c89961de077095d11
 research_executed: true
-ci: SOURCE_PENDING
+ci: PASS_SOURCE_43382641710
 
 ## 使用者授權與研究內容
 
@@ -63,4 +63,8 @@ Roadmap Alignment Gate: PASS；兩個必填欄各一次且位於首個二級標�
 
 ## 本機研究與驗收
 
-復用原15檔帳hash；1,052已結束持倉診斷，829有完整盤前條件。探索E／X／C及E／X的M共5帳，並在主結果後補50bps同成本基準／E／X三帳，皆各自2017–2025連續重算。原牌告費稅原基準220.57倍／勝率42.87%；E213.67／42.21%、X120.29／40.02%、C135.23／40.68%，未同時改善。50bps同成本基準64.11倍、E82.95倍但回撤更深，樣本已曝光且前五年落後。8帳獨立訊號／現金／費稅／限價核對，M量能、完整持倉獨立重建、3項邊界測試、repo 570與package PASS；來源CI待本提交。原正式帳、排程與2026封存不動。
+復用原15檔帳hash；1,052已結束持倉診斷，829有完整盤前條件。探索E／X／C及E／X的M共5帳，並在主結果後補50bps同成本基準／E／X三帳，皆各自2017–2025連續重算。原牌告費稅原基準220.57倍／勝率42.87%；E213.67／42.21%、X120.29／40.02%、C135.23／40.68%，未同時改善。50bps同成本基準64.11倍、E82.95倍但回撤更深，樣本已曝光且前五年落後。8帳獨立訊號／現金／費稅／限價核對，M量能、完整持倉獨立重建、3項邊界測試、repo 570與package PASS；來源CI已通過。原正式帳、排程與2026封存不動。
+
+## 結案
+
+來源提交 `e353baf8a28dfec74005168c89961de077095d11` 的 [GitHub CI #116](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43382641710) PASS；原C2完成並停止。原費稅E／X／C均未同時改善完整持倉勝率與終值；後驗全包每邊50bps下E終值較高但回撤更深且前期落後，不能跨成本口徑比較或視為OOS。8帳獨立核對、3項邊界測試、570 repo測試及package PASS；詳見 [REPORT](REPORT.md)。2026封存及正式紙上帳／排程不動。

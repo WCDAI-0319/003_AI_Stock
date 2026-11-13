@@ -2,7 +2,7 @@
 
 ## 2026-11-13 最新工單：交易勝率與進退出研究
 
-交低勝率交易的事前特徵與交叉歸因、進場／退出候選及完整連續帳戶，對照勝率、中位數、複利、大贏家、回撤及可成交壓力。 [TASK](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/TASK.md)／[INPUT](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/STATE.md)。原C_AIStock_2唯一Writer；前案停止，新單已發布待原生受理，宿主即時狀態UNKNOWN。2017–2025研究，2026封存；不改正式帳本／排程、不LIVE。
+交低勝率交易的事前特徵與交叉歸因、進場／退出候選及完整連續帳戶，對照勝率、中位數、複利、大贏家、回撤及可成交壓力。 [TASK](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/TASK.md)／[INPUT](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/STATE.md)。原C_AIStock_2已受理、完成並停止；原費稅下測試規則均未同時改善勝率及終值，全包50bps敏感度結果不同但回撤更深，詳見[報告](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/REPORT.md)；來源CI #116通過。2017–2025研究，2026封存；不改正式帳本／排程、不LIVE。
 
 
 ## 2026-11-13 接續工單已發布：Williams績效差距歸因
