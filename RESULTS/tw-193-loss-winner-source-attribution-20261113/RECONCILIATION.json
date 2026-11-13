@@ -1,0 +1,20 @@
+{
+  "episodes": 1109,
+  "closed": 1052,
+  "open": 57,
+  "buy_tickets": 3302,
+  "buy_days": 1853,
+  "unknown_buy_phase": 0,
+  "buy_fees": 13042029.5418755,
+  "sell_fees": 40781356.300113745,
+  "fill_fees": 53823385.84198924,
+  "closed_pnl": 163270265.8280121,
+  "open_marked_pnl": 56295887.591845736,
+  "net_nav_change": 219566153.41985783,
+  "residual": -2.9802322387695312e-08,
+  "baseline_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+  "large_winners": 54,
+  "extreme_winners": 1,
+  "strong_proven": 188,
+  "known_features": 829
+}

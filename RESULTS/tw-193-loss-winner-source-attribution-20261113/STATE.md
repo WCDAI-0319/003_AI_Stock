@@ -37,8 +37,8 @@ writer_stopped: false
 input_blob_sha: 76da93ce301f51fb6dde2dac5d7e9adde8d9a426
 accepted_input_blob_sha: 76da93ce301f51fb6dde2dac5d7e9adde8d9a426
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: SOURCE_PENDING
 
 ## 接球
 前案已停止；原C_AIStock_2核宿主在途及固定INPUT後真受理。Git發布不是原生啟動，2026封存。
@@ -46,3 +46,7 @@ ci: NOT_RUN_DISPATCH_ONLY
 ## 原 C2 受理
 
 原始對話 `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 在使用者 Do 回合於 `2026-11-13T18:00:25+08:00` 接受；核前案 COMPLETE／writer_stopped true、本機無相關Python研究在途及固定 INPUT blob `76da93ce301f51fb6dde2dac5d7e9adde8d9a426`。observed model／effort UNKNOWN；2017–2025研究，2026封存，正式帳本與排程不動。
+
+## 本機歸因與驗收
+
+原帳hash核對：1,052已結束、57未出清；3,302買票與1,109完整持倉逐票費用／損益守恆。第一筆買入可證強勢回收受益188筆79贏109輸，含4個>=20%贏家；其餘864筆372贏492輸，含50個>=20%贏家。前段強勢受益勝率32.93%對44.89%，後段49.06%對40.86%，方向相反；後來成為受益者屬事後存活條件，原始選股池來源UNKNOWN。沒有足夠穩定的事前機制，不新增帳戶；逐年5%分布、退出年淨損益、期末未實現及互斥曝險均已交。獨立驗證逐票／NAV／費稅／曝險／200個盤前樣本、570 repo測試與package PASS；source CI待本提交。2026封存及正式帳、排程不動。

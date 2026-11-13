@@ -1,0 +1,39 @@
+{
+  "task": "tw-193-loss-winner-source-attribution-20261113",
+  "fixed_input_blob": "76da93ce301f51fb6dde2dac5d7e9adde8d9a426",
+  "source_task": "e353baf8a28dfec74005168c89961de077095d11",
+  "period": "2017-2025",
+  "holdout": "2026_SEALED",
+  "source_sha256": {
+    "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2/result.pkl": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+    "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2/preopen_state.csv.gz": "a736d49c32fc7ad23ca56871d62bddf6c6180eca7578a0237332578c56278967",
+    "DATA/local/tw-193-williams-cap-channel-attribution-20261113/independent_episodes/baseline/position_episodes.csv.gz": "d3f2f7cd4c4aa3900d3384dfd22c2a66b9eb1694d195709f7f95d7d3bda5300b",
+    "DATA/local/tw-193-williams-cap-channel-attribution-20261113/independent_episodes/baseline/episode_buy_tickets.csv.gz": "8695f3ebc54109543524abbef831b2b3a9fbedb4ae1851e6699849b064f3c3b6",
+    "RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/baseline_episodes_features.csv.gz": "25c91d7f6ac01099fa222bba4e380fa9d2ddbe61f5d603a18a52dc42cb88f317",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/strong_recycle_20261026.py": "fca577e62f5178f68746594111dfdc232863dee2fd99b8f3606c0fd4ab293c55"
+  },
+  "output_sha256": {
+    "analyze.py": "ece322e9675a659bdb99097f2156eb425c697a7c77c6d8b85d5e97aaae5c82cc",
+    "buy_source_tickets.csv.gz": "37d2b018b7f424c5eca78aab64c29799a53901cb9f4ecf1607f7e7f599744340",
+    "entry_cross.csv": "682b9ca4721dfb1f9794b4920ccc925e67c7283ae10629ff0b06d42405735d3c",
+    "entry_known_comparison.csv": "7cd73ba631aac84217c626668577300e48b4c8970d18eb5e355fa4e8c746d352",
+    "episode_attribution.csv.gz": "9b05ce195d067f92aa533b91b45490db80a79c2d86c4aeac0b2a0f9e13fb6630",
+    "exposure_year.csv": "58f19af61f924b461e2ee6f74988bac8818d08a04f92c120e4292f069db8068f",
+    "market_cross.csv": "ba1f13b629307553e18a2d699580a2cc307969371e40684147cf3c83ba121d3a",
+    "outcome_add_overlap.csv": "92fb561f40e4375090bf0b8dade784664645e8c0cb5ef131c1286f6cf6a57cee",
+    "outcome_recycle_overlap.csv": "ff0cdc19a66037d8c46ddcee95b5e38f94a95a435e17a3f2b47093de299e5956",
+    "PRIOR_COVERAGE.md": "d774d04a6a35b9b50955fd6a3159566e68065bf1761801271d0c26818c283dc8",
+    "PROTOCOL.md": "2f12e42db6a683c736b9e1dfa72e67926bfab377453708cf3df1a4d4716b71f8",
+    "realized_year.csv": "e2aa6d6200c6493ba26ec90fdff91233f9ab2df225b114d717f2843068837f28",
+    "realized_year_denominators.csv": "c543856bee01e601ac0412dde117a93f3a622e1bfb1f67e944066f8515f70874",
+    "RECONCILIATION.json": "41bc6af3acedc38d2451cbdbfc72ceaab8407c8d20dfc5fd29b67ddfd7e36d7b",
+    "REPORT.md": "fb14196eec1ca7c4b6b5c20a6f319f9580ed3e0bc63d0b9adaeff3b9b7d69345",
+    "return_distribution_5pct.csv": "7313ac9f4aa1054bc81707ac210d49c60cec5895c2886a382a9941086d750153",
+    "verify.py": "27ece4bda62d371616536b17a2e96cdc3aea2a7bd4017a7a39746f9c68e10fc9"
+  },
+  "checks": "verify.py PASS: 3302 tickets, 1109 episodes, fees, NAV, exposure, 5pct bins, 200 prior-close feature samples; 570 repo tests PASS; verify_package PASS",
+  "new_accounts": 0,
+  "limitations": "historical synthetic corporate actions and OHLC model, original signal pool UNKNOWN, 2026 sealed; no real order"
+}
