@@ -1,5 +1,10 @@
 # C1 完整專案 Roadmap
 
+## 2026-11-13 新工單：虧損及大贏家來源
+
+拆解虧損與大贏家的買入來源／持倉週期，找出可以事前辨識的交集，交可核的勝率與複利取捨。 [TASK](../RESULTS/tw-193-loss-winner-source-attribution-20261113/TASK.md)／[INPUT](../RESULTS/tw-193-loss-winner-source-attribution-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-loss-winner-source-attribution-20261113/STATE.md)。原C_AIStock_2唯一Writer，新單已發布待原生受理，2017–2025，2026封存。
+
+
 ## 2026-11-13 最新工單：交易勝率與進退出研究
 
 交低勝率交易的事前特徵與交叉歸因、進場／退出候選及完整連續帳戶，對照勝率、中位數、複利、大贏家、回撤及可成交壓力。 [TASK](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/TASK.md)／[INPUT](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-winrate-loss-diagnosis-entry-exit-20261113/STATE.md)。原C_AIStock_2唯一Writer；前案停止，新單已發布待原生受理，宿主即時狀態UNKNOWN。2017–2025研究，2026封存；不改正式帳本／排程、不LIVE。
