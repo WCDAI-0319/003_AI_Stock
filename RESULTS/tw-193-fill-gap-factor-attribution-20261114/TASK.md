@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap「193進攻策略驗證與落地」成本／成交容量與交易品質；前案進退場REPORT已確認220.57對6.13差距，本單直接驗證其材料性與機制。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_STOPPED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
 accepted_input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
-completion_sha: null
+completion_sha: 2483f9355edb386de269ee9c72338e8ff442c661
 research_executed: true
-ci: SOURCE_PENDING
+ci: PASS_SOURCE_43573390796
 native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 任務範圍與已確認問題
@@ -74,4 +74,8 @@ Roadmap Alignment Gate: PASS。依上方原有階段與已確認限制核語意�
 
 ## 歸因與本機驗證
 
-2017–2025 三因子八設定，復用 000／111 並補六帳；另重跑 000 核實逐筆及逐日等同。零股不成交單因子 4.38 倍，原帳 220.57 倍；M 6.13 倍且 8,028 零股訂單模型狀態 UNKNOWN，平均現金 71.31%。不利價格模型有強烈非單調路徑，不可當實盤預測。八帳逐筆價格、費稅、量能、買力與 NAV，以及完整持倉重建通過；盤前歷史量獨立驗證，repo 570 測試及 package PASS，來源 CI 待推送。2026 封存，正式帳本／排程／Champion 不改。
+2017–2025 三因子八設定，復用 000／111 並補六帳；另重跑 000 核實逐筆及逐日等同。零股不成交單因子 4.38 倍，原帳 220.57 倍；M 6.13 倍且 8,028 零股訂單模型狀態 UNKNOWN，平均現金 71.31%。不利價格模型有強烈非單調路徑，不可當實盤預測。八帳逐筆價格、費稅、量能、買力與 NAV，以及完整持倉重建通過；盤前歷史量獨立驗證，repo 570 測試及 package PASS，來源 CI #118 通過。2026 封存，正式帳本／排程／Champion 不改。
+
+## 正式結案
+
+來源提交 `2483f9355edb386de269ee9c72338e8ff442c661`；[來源 CI #118](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43573390796) PASS。原 Writer 完成並停止。對真實零股成交仍需資料；不變更正式帳本、排程或策略。

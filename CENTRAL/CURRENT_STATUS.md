@@ -2,7 +2,7 @@
 
 ## 2026-11-14 已授權新工單：現行15檔成交假設落差
 
-定位現行193／15檔基準220.57倍與M成交壓力6.13倍的落差；復用既有帳戶、最小因素交互與逐年／股票路徑，交可核原因及修正或資料決策。 [TASK](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/TASK.md)／[INPUT](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/INPUT.md)／[STATE](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/STATE.md)。前案tw-193-loss-winner-source-attribution-20261113已核TASK／STATE完成並停止；新單PUBLISHED_NOT_ADMITTED，原C_AIStock_2唯一Writer，原生受理／執行UNKNOWN，本環境無原thread呼叫工具。2026封存；正式帳本／排程／Champion不切換。此為既有階段的具體交付，非升階；下方舊發布敘述以各單最新STATE／TASK為準。
+定位現行193／15檔基準220.57倍與M成交壓力6.13倍的落差；復用既有帳戶、最小因素交互與逐年／股票路徑，交可核原因及修正或資料決策。 [TASK](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/TASK.md)／[INPUT](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/INPUT.md)／[STATE](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/STATE.md)。原 C_AIStock_2 已受理、完成並停止；八組完整配對指出零股成交假設影響重大，價格假設有非單調路徑，真實零股成交需額外證據；[報告](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/REPORT.md)，來源 CI #118 通過。2026封存；正式帳本／排程／Champion不切換。此為既有階段的具體交付，非升階；下方舊發布敘述以各單最新STATE／TASK為準。
 
 
 ## 2026-11-13 新工單：虧損及大贏家來源
