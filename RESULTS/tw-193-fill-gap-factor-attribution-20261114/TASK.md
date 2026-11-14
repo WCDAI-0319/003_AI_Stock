@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：定位現行193／15檔220.57倍對M壓力6.13倍的設定與路徑落差，交最小因素交互、可核原因及修正／資料決策。
 - **Roadmap 對應**：現行Roadmap「193進攻策略驗證與落地」成本／成交容量與交易品質；前案進退場REPORT已確認220.57對6.13差距，本單直接驗證其材料性與機制。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 任務範圍與已確認問題
 使用者2026-11-14明示「派工零零三跟零零四」。本單只處理003現行193／最多15個至少1股持倉、取消每日15票、不足1股留帳不占位研究基準。原C2唯一Writer；復用100萬元起始、2017–2025完整連續帳戶、原模型費稅、T+2與買力。2026封存。
@@ -67,3 +67,7 @@ Roadmap Alignment Gate: PASS。依上方原有階段與已確認限制核語意�
 | 原生受理／前案停止後 | 原C_AIStock_2；本repo同單 | 核INPUT及宿主在途，同步受理 | L3/SOL_HIGH請求；未啟動，observed UNKNOWN |
 | 復用與必要差異／受理後 | 同一Writer與帳戶計算者 | 對齊兩端帳戶、因素配對及路徑歸因 | 單線共享來源，避免重讀／衝突；工時與tokens UNKNOWN |
 | 整合／上步完成 | 原Writer同單RESULTS | REPORT、明細、hash、相關檢查與CI／終態 | 完成全部交付再統一回報；不虛構外派 |
+
+## 原 C2 受理
+
+原 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於使用者 Do 回合受理；環境 thread 與 session 相符，前案已停止，無同研究 Python 在途，INPUT blob 已核。model／effort 未觀測，2026 封存。

@@ -30,18 +30,22 @@ research_budget_twd: 0
 - **預計交付**：定位現行193／15檔220.57倍對M壓力6.13倍的設定與路徑落差，交最小因素交互、可核原因及修正／資料決策。
 - **Roadmap 對應**：現行Roadmap「193進攻策略驗證與落地」成本／成交容量與交易品質；前案進退場REPORT已確認220.57對6.13差距，本單直接驗證其材料性與機制。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 接球
 前案已完成並停止；待原C_AIStock_2核宿主在途、固定INPUT後真受理。工單發布不代表原生啟動。
+
+## 原 C2 受理
+
+原 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於使用者 Do 回合受理；環境 thread 與 session 相符，前案已停止，無同研究 Python 在途，INPUT blob 已核。model／effort 未觀測，2026 封存。
