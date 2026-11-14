@@ -1,5 +1,10 @@
 # 目前狀態
 
+## 2026-11-14 已授權新工單：現行15檔成交假設落差
+
+定位現行193／15檔基準220.57倍與M成交壓力6.13倍的落差；復用既有帳戶、最小因素交互與逐年／股票路徑，交可核原因及修正或資料決策。 [TASK](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/TASK.md)／[INPUT](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/INPUT.md)／[STATE](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/STATE.md)。前案tw-193-loss-winner-source-attribution-20261113已核TASK／STATE完成並停止；新單PUBLISHED_NOT_ADMITTED，原C_AIStock_2唯一Writer，原生受理／執行UNKNOWN，本環境無原thread呼叫工具。2026封存；正式帳本／排程／Champion不切換。此為既有階段的具體交付，非升階；下方舊發布敘述以各單最新STATE／TASK為準。
+
+
 ## 2026-11-13 新工單：虧損及大贏家來源
 
 拆解虧損與大贏家的買入來源／持倉週期，找出可以事前辨識的交集，交可核的勝率與複利取捨。 [TASK](../RESULTS/tw-193-loss-winner-source-attribution-20261113/TASK.md)／[INPUT](../RESULTS/tw-193-loss-winner-source-attribution-20261113/INPUT.md)／[STATE](../RESULTS/tw-193-loss-winner-source-attribution-20261113/STATE.md)。原C_AIStock_2已受理、完成並停止；首次強勢回收受益與非受益的勝率差在前後時段方向相反，未發現穩健可用的新規則，原始選股池來源UNKNOWN；[報告](../RESULTS/tw-193-loss-winner-source-attribution-20261113/REPORT.md)，來源CI #117通過。2017–2025研究，2026封存，正式帳本及排程未改。
