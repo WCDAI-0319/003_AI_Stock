@@ -1,0 +1,45 @@
+{
+  "window": "2017-2025",
+  "holdout": "2026_SEALED",
+  "settings": "A=odd_no B=capacity C=10bps; eight factorial combinations",
+  "sources": {
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2/result.pkl": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+    "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_M_slots15_v2/result.pkl": "f51e2efe1ef1c3dd79f8b70ec32376c94e24346ce37c1d576d1c9deb085040f0",
+    "RESULTS/tw-193-executable-capacity-realistic-fills-20261112/replay_capacity.py": "f159afe8d43a3173e90b5749a7f1678190f87270572a415ae6710f05e03e7d15",
+    "RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/uncapped.py": "99068c6c0e4e7298802c04c16f123cb52e735aae104297706b9665969269f68e",
+    "RESULTS/tw-193-ignore-subshare-position-cap-20261112/subshare.py": "3e844debf3b4ebc6ecec422be2d5fdd4e5780f7fa9f2029fe9ac44650ff64f23",
+    "RESULTS/tw-193-validation-and-trade-quality-20261112/replay_cost.py": "66fa0e105ec9d273b01a8709e3aa0354183e3ca29a1fa78858c03695a735e648",
+    "RESULTS/preopen-us-risk-research-20261110/fubon_cost_netting_replay.py": "2ce4ddeaec475f9ea3b646f9eab6daeff0afbdb6adff4a1f2cb9d8f76b62fb4d",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71"
+  },
+  "outputs": {
+    "account_hashes.json": "982c7336c887be0516d63312862f94644b1880bd2450aca8c65f79ca47f51dad",
+    "analyze_factors.py": "5ba336a3a02dc7933c72fdd55bea4762286297f1faf6725d83970d8c358522e0",
+    "capacity_reason_year.csv": "f9f8867ae08e7a0615cfb3150a2f5dc49275447cfcf14fa33610ac2c7c50b646",
+    "factor_000_slots15_v2.json": "5798a3989ae62f6f9e31b480e300a56d07c1a69bd74f22a5d335ea352a91f788",
+    "factor_001_slots15_v2.json": "de617f1f0940006907de22f984290f37abda16291016b9a12002bb976e8fe52e",
+    "factor_010_slots15_v2.json": "5979438198b80422d76eed9bff63adbc346bd91da002d2d6d83b8c40cbf65e23",
+    "factor_011_slots15_v2.json": "6c74dd483dd247e579b8d6360525acf2ca2a049f2c2c7e4de825b9b9a8311a72",
+    "factor_100_slots15_v2.json": "1741a7dcb61d7d2f9f6bba88475f5c5b944e1009e42a5b15731d4a5c551fe3b3",
+    "factor_101_slots15_v2.json": "04649833e3011f32e0b6983b86b63bcddcd3f73daac139847c7f03cfb935af36",
+    "factor_110_slots15_v2.json": "e1eb96f2e1729c831b65298ad7b0884f4d139dbe2fd5e776cb7419cba7148953",
+    "factor_accounts.csv": "ba1ed2ac7505033a420c0552cd8d09b9dea9ed3e46f1972f465a5f9b98c031f6",
+    "factor_annual.csv": "56ab408034b2699d75a22df92202a5b48c1d20dbee4e7d26cc4d320f75ff11f5",
+    "factor_log_contrasts.csv": "b6c9b4ac8ba3d12d79f300af6c75cd0ff589152c7c7ab27c528958d7197c89fd",
+    "factor_order_status.csv": "7acc0d670e0beaaec9c91689d918c71e6d45b9ff003c3521085e5a9e31974c6f",
+    "factor_stock_side_venue.csv.gz": "f790318a1e8c187b5ac52632a277bf56814d821f5f887f31ec7b02836b965536",
+    "fills_year_stock_phase_scale.csv.gz": "9f0870bcbeaecdea0a5418357bc4f29e493e3e0edfdfd0c1a63d08a997fe15e0",
+    "first_fill_differences.csv": "46eeff47b5cf58f3ba1f1d84dca71aa1513a1fe812dd85305b55cddf6efd602a",
+    "path_details.py": "efdc91ede67a129e62e48601e38a1959813c340006d286d165936e8a6a2b0bc0",
+    "replay_factors.py": "9302369ede6dd901dce6e96a51fe495175b45e8e1cdf2afdf584b6dd9bb419ec",
+    "REPORT.md": "fee1ffd3b662014b61503795c85dc7876a9e7b21dd420d5e519d166afa9115ae",
+    "verify_preopen.py": "9cad177b0f5e40724eb409ad767409274477f92f96271d0c35853b245a7dbbd5",
+    "winner_episodes.csv": "cf352d6cb61c6f02a03a7ef78c65afc2e0b0c9361021a87b20a3327b85aa0312"
+  },
+  "reused_account_result_hashes": {
+    "000": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+    "111": "f51e2efe1ef1c3dd79f8b70ec32376c94e24346ce37c1d576d1c9deb085040f0"
+  },
+  "observations": "Local historical data and result.pkl are not in Git; reproduce requires identical source hashes. factorial 000 additional validation rerun is same settings, not a ninth factor setting. Execution metadata capacity_share null pertains separate legacy engine parameter; M and factors use CapPlanner and patched execution."
+}

@@ -1,0 +1,12 @@
+from pathlib import Path
+import pandas as pd,numpy as np,pickle
+R=Path(__file__).resolve().parents[2];O=Path(__file__).resolve().parent;L=R/'DATA/local/tw-193-fill-gap-factor-attribution-20261114';B=R/'DATA/local/tw-193-ignore-subshare-position-cap-20261112'
+paths={f'{i:03b}':L/f'factor_{i:03b}_slots15_v2' for i in range(8)};paths['000']=B/'subshare_plain_slots15_v2';paths['111']=B/'subshare_M_slots15_v2';groups=[];wins=[];cap=[]
+for key,p in paths.items():
+ f=pd.read_csv(p/'fills.csv.gz',dtype={'code':str});o=pd.read_csv(p/'orders.csv.gz',dtype={'code':str});snap=pd.read_csv(p/'preopen_state.csv.gz',dtype={'code':str});d=pd.read_csv(p/'daily_account.csv');prev=d[['date','nav']].copy();prev['prior_nav']=prev.nav.shift().fillna(1e6);f=f.merge(snap[['date','code','prior_units']],on=['date','code'],how='left',validate='many_to_one').merge(prev[['date','prior_nav']],on='date',how='left',validate='many_to_one');f['year']=f.date.str[:4];f['phase']=np.where(f.side.eq('SELL'),'SELL',np.where(f.prior_units.isna(),'UNKNOWN',np.where(f.prior_units<1e-10,'FIRST','ADD')));f['asset_scale']=pd.cut(f.prior_nav,[-np.inf,1e6,5e6,1e7,5e7,1e8,np.inf],labels=['<=1m','1-5m','5-10m','10-50m','50-100m','>100m']);g=f.groupby(['year','code','side','venue','phase','asset_scale'],observed=True,dropna=False).agg(tickets=('quantity','size'),units=('quantity','sum'),notional=('notional','sum'),fees=('fee','sum')).reset_index();g['case']=key;groups.append(g)
+ e=pd.read_csv(L/'episodes'/key/'position_episodes.csv.gz',dtype={'code':str});w=e[(e.status=='CLOSED')&(e.model_return>=.2)][['code','start_date','end_date','model_return','buy_cost','sell_proceeds']].copy();w['case']=key;wins.append(w)
+ cp=p/'preopen_capacity.csv.gz'
+ if cp.exists():
+  q=pd.read_csv(cp,dtype={'code':str});q['year']=q.date.str[:4];q['case']=key;v=q.groupby(['year','side','status'],dropna=False).agg(intents=('desired','size'),desired=('desired','sum'),submitted=('preopen_submitted','sum')).reset_index();v['case']=key;cap.append(v)
+pd.concat(groups).to_csv(O/'fills_year_stock_phase_scale.csv.gz',index=False,lineterminator='\n',compression={'method':'gzip','mtime':0});pd.concat(wins).to_csv(O/'winner_episodes.csv',index=False,lineterminator='\n');pd.concat(cap).to_csv(O/'capacity_reason_year.csv',index=False,lineterminator='\n')
+a=pd.read_csv(O/'winner_episodes.csv',dtype={'code':str});base=a[a.case.eq(0)][['code','start_date']];b=a[a.case.eq(111)][['code','start_date']];print('baseline winners',len(base),'stress matching start',len(base.merge(b,on=['code','start_date'])))

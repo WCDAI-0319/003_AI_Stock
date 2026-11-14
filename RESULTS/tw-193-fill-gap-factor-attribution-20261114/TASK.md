@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
 accepted_input_blob_sha: 511b2580df3f875cb9eff2982653056b85b494b6
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 任務範圍與已確認問題
@@ -71,3 +71,7 @@ Roadmap Alignment Gate: PASS。依上方原有階段與已確認限制核語意�
 ## 原 C2 受理
 
 原 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746` 於使用者 Do 回合受理；環境 thread 與 session 相符，前案已停止，無同研究 Python 在途，INPUT blob 已核。model／effort 未觀測，2026 封存。
+
+## 歸因與本機驗證
+
+2017–2025 三因子八設定，復用 000／111 並補六帳；另重跑 000 核實逐筆及逐日等同。零股不成交單因子 4.38 倍，原帳 220.57 倍；M 6.13 倍且 8,028 零股訂單模型狀態 UNKNOWN，平均現金 71.31%。不利價格模型有強烈非單調路徑，不可當實盤預測。八帳逐筆價格、費稅、量能、買力與 NAV，以及完整持倉重建通過；盤前歷史量獨立驗證，repo 570 測試及 package PASS，來源 CI 待推送。2026 封存，正式帳本／排程／Champion 不改。
