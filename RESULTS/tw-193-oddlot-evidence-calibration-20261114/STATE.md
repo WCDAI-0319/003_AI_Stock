@@ -30,18 +30,22 @@ research_budget_twd: 0
 - **預計交付**：對代表性零股訂單取得可核歷史市場證據，交按制度／股數／時段的成交模型校準與有限配對；來源不足時交實查證據、可支持界線及可執行替代。
 - **Roadmap 對應**：現行193進攻策略驗證與落地的真實成本／成交容量；前案八配對確認零股假設使220.57降至4.38倍，本單直接處理該重大可信度缺口。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 3db51db46921dd84a94fb9b95450c9737c5d4eb7
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 3db51db46921dd84a94fb9b95450c9737c5d4eb7
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 接球
 原C2核宿主與固定INPUT後受理；發布不代表啟動。
+
+## 原 C2 受理
+
+本回合的 CODEX_THREAD_ID 與 CODEX_SESSION_ID 均為原 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746`；前案 TASK／STATE 完成並停止，無同研究 Python 在途，固定 INPUT blob 已核。原 Writer 單線受理；實際模型與 effort UNKNOWN，2026 封存。

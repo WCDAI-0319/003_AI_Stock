@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：對代表性零股訂單取得可核歷史市場證據，交按制度／股數／時段的成交模型校準與有限配對；來源不足時交實查證據、可支持界線及可執行替代。
 - **Roadmap 對應**：現行193進攻策略驗證與落地的真實成本／成交容量；前案八配對確認零股假設使220.57降至4.38倍，本單直接處理該重大可信度缺口。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 3db51db46921dd84a94fb9b95450c9737c5d4eb7
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 3db51db46921dd84a94fb9b95450c9737c5d4eb7
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 原授權與固定比較
 使用者在讀回兩案缺口後明示「派工吧」。原C2單線接續，使用現行193／最多15個至少1股持倉、取消每日票數上限、不足1股合成餘額仍留帳不占位；100萬元連續2017–2025。原選股、費稅、交割與盤前買力保持，2026封存。前案三因子結果精確復用，不再重跑八組、不重新調Williams／勝率。真實證券股數、1–999股零股與不足1股合成單位必須分清。
@@ -65,3 +65,7 @@ Roadmap Alignment Gate: PASS；本單直接驗證前案已證明材料性的零�
 | 真受理／前案停止後 | 原C2；本repo | 核宿主在途、INPUT與來源 | L3/SOL_HIGH請求，observed UNKNOWN／未啟動 |
 | 樣本證據／受理後 | 同一Writer、共享資料一次 | 歷史零股時段／股數與成交界線 | 原資料復用；工時／tokens UNKNOWN |
 | 校準與驗證／證據足夠後 | 同Writer新研究版本 | 有限配對或實查負結論、報告與停止 | 不以零碎步驟拆Agent，避免共用帳衝突 |
+
+## 原 C2 受理
+
+本回合的 CODEX_THREAD_ID 與 CODEX_SESSION_ID 均為原 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746`；前案 TASK／STATE 完成並停止，無同研究 Python 在途，固定 INPUT blob 已核。原 Writer 單線受理；實際模型與 effort UNKNOWN，2026 封存。
