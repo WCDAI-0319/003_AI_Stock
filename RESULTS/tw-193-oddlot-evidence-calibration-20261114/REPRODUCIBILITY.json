@@ -1,0 +1,51 @@
+{
+  "window": "2017-2025",
+  "holdout": "2026_SEALED",
+  "frozen_sample_commit": "dbcb280",
+  "correction_hypothesis_commit": "fa56587",
+  "sources": {
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2/orders.csv.gz": "3a2a42230e76a9d3ff2316ebc504a15321e5be6bd4173e34a1d5c3784ee6b602",
+    "RESULTS/tw-193-executable-capacity-realistic-fills-20261112/replay_capacity.py": "f159afe8d43a3173e90b5749a7f1678190f87270572a415ae6710f05e03e7d15",
+    "RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/uncapped.py": "99068c6c0e4e7298802c04c16f123cb52e735aae104297706b9665969269f68e",
+    "RESULTS/tw-193-validation-and-trade-quality-20261112/replay_cost.py": "66fa0e105ec9d273b01a8709e3aa0354183e3ca29a1fa78858c03695a735e648",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71"
+  },
+  "official_raws": {
+    "TWSE_20170411.json": "49183d748fcf66884e45fc7506267019243ecb7a9f75b5714867bcfcd3fde7e5",
+    "TPEX_20170411.json": "eb029feb90277b4b6ae571fff8edd55107520d10ea182afdcebaa92feb951510",
+    "TWSE_20200102.json": "d4416e8770afd7a6156fd3e4fca8dad580c63f7f14af26280846fbcc12e95329",
+    "TPEX_20200102.json": "f0c3a788964cd0aaa99c6736584b73ec95e9a65e07a0191db2326058f67e2dbd",
+    "TWSE_20201023.json": "e14be27dd433a02e47d6c24c980ff1851966d7040293da2611f649847e87b425",
+    "TPEX_20201023.json": "ee7d070d0aa98b7d0857bd85b5dcd1a4bcc7e0e160891000999ac0a1ef69b274",
+    "TWSE_20201026.json": "8b79ebb0c8a62260dcfff8ef8d7474f2868ed532cbdc2bbd0a3d61f89b947b95",
+    "TPEX_20201026.json": "5a90d60718a859de4cf2e95153c9e3cb5ab605c099305ad96d382047906a9fd3",
+    "TWSE_20210104.json": "fe4d7054ce133720c9c147db19a2b982a3eae7207d3c1959fe3c6fd0189c2e12",
+    "TPEX_20210104.json": "9de048bb5dbe9258bbc8879ecb52bbeff5df033552fa0ac6226228d3a8974248",
+    "TWSE_20210105.json": "dbffbd95ef40014f569a4b21196e64fa6e1d4c1c965a80fe05f5dead220986a8",
+    "TPEX_20210105.json": "e219e6cde3c7aa0be604819cc8a3cdd61ade020070729218aaf36a62105e4c74"
+  },
+  "outputs": {
+    "capture_official.py": "3bb3383c1cf813c3324a3b49926eb409312ddb93544f57b0829c43d4632faf6c",
+    "corrected_001_annual.csv": "9fda0258e14a4a226a7b4eaa6788b6b6fa92d28b9152b6e9c104b8ef5bcae253",
+    "corrected_001_slots15_v2.json": "27cac2ccca54ccdf9d52d5009c91aecdd5d51173056daf5053248fbc825dff9b",
+    "corrected_111_annual.csv": "d59cc2f4f5917d8618773e0079f1544bd636547423df5ec49c0b56b7bac04e7b",
+    "corrected_111_slots15_v2.json": "ca6201b0d144f9dc410b8e8bbb9e179381df11f8573342deb7b2c9a8ca7cbb5d",
+    "corrected_account_metrics.csv": "a4f9cfba9f6473a2a5c2034aec40e58370511e561bc85d01618d165b13c7ffda",
+    "corrected_replay.py": "8306ba21d38cf45b34de2fecf7cb7b25a7633c47149142590caa24d581e66bc6",
+    "freeze_sample.py": "99f96919d02e5c76ab2f9f988d9234296c9cd2273cba1fefcbb4f17719a1ff7b",
+    "frozen_sample_orders.csv": "aa3c13ceaa5affe94ad6d174b8ec157f5e7168acbbdf3d5b70838bf97acc8f82",
+    "FUTURE_OBSERVATION_SPEC.md": "d58135afd1c591fb86bdbc08e92243e97c3e796546c0a2e88a822863453b52d0",
+    "match_evidence.py": "c33692e2df587c99b26ce56e706d2ef2091381c650fc62b37bd58dbc402d55f9",
+    "REPORT.md": "92de2f402d48d8d87ccd14bf79baed9e760f4d0465fcedfe4e2e4518b7e0c2fc",
+    "sample_official_evidence.csv": "e2d19042f8f55deee3c7ea4a48f32ef535b6e2b170e6413601f06c0091fa5b1a",
+    "SAMPLE_PROTOCOL.md": "51bc930ebcf7e2d60a7459885ae31240e362d0a61193f95bfde8860ac0097c12",
+    "source_receipts.json": "5d3f2ec8866acb3ea727d62b3efed74725adf40973dcd32ba27cf0ee7a836ea1",
+    "verify_corrected.py": "f8dc8ee21ace92fb91dda973db18a5fafbe53772cb725d4872ffa2922be4fae8"
+  },
+  "new_account_result_sha256": {
+    "001": "0e212a99a2baa9270cbeec045cc5d0c82d97a945e502672d609b6dcfc916e37e",
+    "111": "cbc7b4ec43243b488fd926700ef03635b8320643cd83bff43e54b390eb69d7d4"
+  },
+  "data_local_notice": "Raw official responses and result.pkl kept DATA/local, not committed. Reproduction requires original panel and source files with matching hashes. No 2026 calibration."
+}

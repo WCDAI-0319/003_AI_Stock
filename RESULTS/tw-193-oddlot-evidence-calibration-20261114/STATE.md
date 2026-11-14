@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: 3db51db46921dd84a94fb9b95450c9737c5d4eb7
 accepted_input_blob_sha: 3db51db46921dd84a94fb9b95450c9737c5d4eb7
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 接球
@@ -49,3 +49,7 @@ native_handoff_status: ORIGINAL_THREAD_ADMITTED
 ## 原 C2 受理
 
 本回合的 CODEX_THREAD_ID 與 CODEX_SESSION_ID 均為原 thread `01a15f28-0a1d-7ef2-9f40-6cbc374a5746`；前案 TASK／STATE 完成並停止，無同研究 Python 在途，固定 INPUT blob 已核。原 Writer 單線受理；實際模型與 effort UNKNOWN，2026 封存。
+
+## 研究與本機驗證
+
+事先固定六日24筆，取得 TWSE／TPEx 12份同日同時段原始零股資料、逐筆對上24筆並記hash；24標的均有市場成交，隊列與反事實成交未知。發現前案10bps執行時鐘漏掉滑價後交點：3437買與6426賣驗明，原受影響數字不再視為有效比較；獨立研究修正重跑001／111分別95.16／3.49倍，皆非實盤預測。兩帳逐票限價、費稅、NAV、資金、容量及完整持倉驗證；570 repo測試、三項相關測試與package PASS，source CI待推送。2026封存，正式帳本／排程／策略未變。

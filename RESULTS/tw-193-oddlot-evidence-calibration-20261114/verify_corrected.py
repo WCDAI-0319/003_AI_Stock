@@ -1,0 +1,19 @@
+from pathlib import Path
+import numpy as np,pandas as pd,pickle,importlib.util,hashlib,json
+R=Path(__file__).resolve().parents[2];O=Path(__file__).resolve().parent;L=R/'DATA/local/tw-193-oddlot-evidence-calibration-20261114';P=R/'DATA/local/c1-data-integrity-repair-20261021/panel.npz'
+with np.load(P,allow_pickle=False) as z:dates=z['dates'].astype(str);codes=z['codes'].astype(str);high=z['high'].copy();low=z['low'].copy();volume=z['volume'].copy()
+assert dates[-1]=='2025-12-31';di={x:i for i,x in enumerate(dates)};ci={x:i for i,x in enumerate(codes)};sp=importlib.util.spec_from_file_location('episodes',R/'RESULTS/tw-193-winner-loser-entry-features-20261112/position_episodes.py');ep=importlib.util.module_from_spec(sp);sp.loader.exec_module(ep);out=[]
+for k in ['001','111']:
+ p=L/f'corrected_{k}_slots15_v2';r=pickle.loads((p/'result.pkl').read_bytes());f=pd.DataFrame(r['fills']);h=pd.DataFrame(r['holdings']);o=pd.DataFrame(r['orders']);d=pd.read_csv(p/'daily_account.csv');ix=f.date.map(di).to_numpy();jx=f.code.map(ci).to_numpy();assert np.all(f.price<=high[ix,jx]+1e-7) and np.all(f.price>=low[ix,jx]-1e-7);assert (((f.side=='BUY')&(f.price<=f.limit_price+1e-7))|((f.side=='SELL')&(f.price>=f.limit_price-1e-7))).all();tax=np.where(f.side.eq('SELL'),f.notional*np.where(f.code.eq('0050'),.001,.003),0);np.testing.assert_allclose(f.fee,np.maximum(np.where(f.venue.eq('BOARD'),20.,1.),f.notional*.001425)+tax,rtol=1e-10,atol=1e-4);assert r['minimum_projected_balance'].min()>=-1e-5;assets=d.date.map(h.groupby('date').value.sum()).fillna(0);np.testing.assert_allclose(d.nav,d.cash+assets,rtol=1e-10,atol=1e-4)
+ if k=='111':
+  assert (f.venue=='BOARD').all()
+  for (day,code),qty in f.groupby(['date','code']).quantity.sum().items():assert qty<=volume[di[day],ci[code]]*.05+1e-6
+ ep.L=p;ep.O=L/'episodes'/k;ep.O.mkdir(parents=True,exist_ok=True);ep.main();e=pd.read_csv(ep.O/'position_episodes.csv.gz',dtype={'code':str});cl=e[e.status=='CLOSED'];np.testing.assert_allclose((e.sell_proceeds+e.end_mark_value-e.buy_cost).sum(),d.nav.iloc[-1]-1e6,rtol=1e-10,atol=1e-4)
+ m=r['metrics'];out.append({'case':k,'multiple':m['asset_multiple'],'cagr':m['cagr'],'mdd':m['max_drawdown'],'closed':len(cl),'win_rate':(cl.model_return>0).mean(),'median':cl.model_return.median(),'open':len(e)-len(cl),'winners20':int((cl.model_return>=.2).sum()),'mean_cash':(d.cash/d.nav).mean(),'fees':f.fee.sum(),'fills':len(f),'orders':len(o),'odd_orders':int(o.venue.str.startswith('ODD').sum()),'odd_filled':int(f.venue.str.startswith('ODD').sum()),'partial_orders':int(o.status.eq('PARTIAL').sum()),'unknown_odd_orders':int(o.status.eq('ODD_VOLUME_UNKNOWN').sum()),'mean_preopen_buying_power':float(d.confirmed_buying_power_preopen.mean()),'min_projected_buying_power':float(d.minimum_projected_balance.min()),'mean_preopen_buying_power_over_nav':float((d.confirmed_buying_power_preopen/d.nav).mean()),'result_sha256':hashlib.sha256((p/'result.pkl').read_bytes()).hexdigest()});print('VALID',k,out[-1],flush=True)
+ if k=='001':
+  row=f[(f.date=='2017-04-11')&(f.code=='3437')&(f.side=='BUY')&(f.venue=='BOARD')].iloc[0];threshold=1+(33.5-33.05/1.001)/(33.5-30.75);assert abs(row.event_time-threshold)<1e-9 and abs(row.price-33.05)<1e-8;print('3437 first adverse limit crossing PASS',row.event_time,flush=True)
+ if k=='111':
+  row=f[(f.date=='2017-04-12')&(f.code=='6426')&(f.side=='SELL')&(f.venue=='BOARD')].iloc[0];threshold=(169/.999-169)/(175.5-169);assert abs(row.event_time-threshold)<1e-9 and abs(row.price-169)<1e-8;print('6426 first adverse SELL limit crossing PASS',row.event_time,flush=True)
+ for y in range(2017,2026):assert str(y) in m['annual_returns']
+ pd.DataFrame([{'case':k,'year':y,'annual_return':v} for y,v in m['annual_returns'].items()]).to_csv(O/f'corrected_{k}_annual.csv',index=False,lineterminator='\n')
+pd.DataFrame(out).to_csv(O/'corrected_account_metrics.csv',index=False,lineterminator='\n')
