@@ -1,0 +1,15 @@
+[
+  {
+    "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20181004&selectType=ALL",
+    "utc": "2026-11-15T05:49:29.559455+00:00",
+    "error": "<HTTPError 403: 'Forbidden'>",
+    "seconds": 0.625
+  },
+  {
+    "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/odd?date=2018%2F10%2F04&type=Daily&response=json",
+    "utc": "2026-11-15T05:49:30.181753+00:00",
+    "http": 200,
+    "bytes": 57613,
+    "seconds": 0.4690000000409782
+  }
+]

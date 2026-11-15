@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: e9b6273163b25d00ffba87a0b5153cdb076b8cc9
 accepted_input_blob_sha: e9b6273163b25d00ffba87a0b5153cdb076b8cc9
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 已授權範圍
@@ -68,3 +68,7 @@ Roadmap Alignment Gate: PASS，直接修正前案有證據的重大缺陷並交�
 ## 原 Writer 受理
 
 原 thread 環境核符，前案停止，無相關研究在途，INPUT blob 已核；沿原 Writer 接手，observed model／effort UNKNOWN。
+
+## 本機成果
+
+已完成011／101修正帳66.9450／3.4946倍，其他精確復用成有效八因子表。獨立零股adapter與24票對照完成；349份原件hash核實，但TWSE官方端點HTTP403，基準行情覆蓋405/5961意圖（6.79%）、名義金額4.90%，缺5556股票日，不足以交完整市場校準帳；依原INPUT交可核受限替代，無新增市場帳。缺資料與實股／隊列UNKNOWN保持。兩新帳核限價／費稅／資金／NAV／持倉通過，570 repo、5個adapter測試及package PASS；來源CI待推送。

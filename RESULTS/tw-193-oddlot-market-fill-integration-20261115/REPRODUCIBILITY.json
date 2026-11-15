@@ -1,0 +1,46 @@
+{
+  "window": "2017-2025",
+  "holdout": "2026_SEALED",
+  "outputs": {
+    "account_hashes.json": "e28052f1b762bb010a8693ae4cfd04e3415ca0c4c995c514094f79359278bb0d",
+    "ACQUISITION_STOP.md": "39a0fe932f0d1063c073960a4b400fb47faeac7db7c5bd0955ead48b9f13c219",
+    "collect_needed.py": "346986436d3e908f9fde150b397143b1bbacfd87aa1947ffaf91c9b79c9b6d1a",
+    "corrected_011_annual.csv": "6ed6377e7801364602bfe5f6cec6d471318c428c3da74ab387996aca8d5e5a7c",
+    "corrected_011_slots15_v2.json": "49f831dddf383c1dc5dfc6a49f693c24d47d049ce1c96ac3a5bc5c07b498b7d7",
+    "corrected_101_annual.csv": "7c1cb197e6be4bff73350d981d2a904899000efb825fc5e63fa082a2e5f2d2c2",
+    "corrected_101_slots15_v2.json": "bee6b71564b390e032dae3dc45a2b7ea180f575b7135d0efd3103d6b1572a5f9",
+    "corrected_account_metrics.csv": "b7c722bd39dc4b2b6b00aa4e0f316acd0c09e68c6fada404c1d49933c6dfec88",
+    "corrected_replay.py": "f606564868bd1293cd6e457ce69858376a111e85bb8beb82408c40f141c669cc",
+    "coverage_year.csv": "e325f36beb4f385243afa536a660af5ab6cbca156154737fca2380a24fd32343",
+    "integrate.py": "a3f5f9b7e517e6679445a885268a9f78b14a0b1a2ea77aaa5cfc18abd3b42715",
+    "intent_market_coverage.csv.gz": "df20c2c7689ee4799e5c79a1733517ddf65c4c217e29f46e4ee6e298086fabd7",
+    "market_source_receipts.json": "965c3995312af8c349321b258138427e2b57b0b00a526a9279739081b57ee291",
+    "needed_orders.csv.gz": "8ab0fdc1d56f69c63617f3cc4f0d0a8007c89d23d966a03c5f75d181cf841f3d",
+    "network_probe.json": "ac3f1b97bd66b4378319f585c1c0f3a160d94d6193bee301d0421a3e617481a9",
+    "odd_market.py": "58d54e9cec97eae3e4df77a4b71bcc18e5f544f432f68474d310ed6e99dc53a4",
+    "REPORT.md": "c345e796ab8bd571a29e34984a33e18f84c176160f1b0618a06bb32d2de2348b",
+    "sample_adapter_decisions.csv": "2d8f4b4aceecbe88ea2bd4011e74bc106135f17c396993af128130c05c8f04e3",
+    "test_odd_market.py": "e52bc5e9830389daf2fab805d4a2ec973239656e2c6daf7881b183f2caf1d228",
+    "valid_factor_accounts.csv": "9f3391a2d732da948641e7e97ad4947680bc197b5019c844154b3c454b5960f4",
+    "valid_factor_annual.csv": "2aac0cc5e118819d1f5f6ef7da9919cdb1150a512498ca687aaffdc899517cfc",
+    "verify_corrected.py": "8ade2ccd33e7938ef910351f7f7249c5f8f7ac89281c85796b8460c52343fc73"
+  },
+  "account_hashes": {
+    "000": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+    "001": "0e212a99a2baa9270cbeec045cc5d0c82d97a945e502672d609b6dcfc916e37e",
+    "010": "25b42cd75045b6c26852fd78fb1c0371f36f616a472c4f353496bcf2331d4bd1",
+    "011": "a6fa2d4f48f3572a18ee773fd1558aacee9c01fcfe99d202cff1cba428b3f5bc",
+    "100": "8f147ac1ce37e36788179dd945835a63b8c3ebd4e19a5e3dc60baed8f73a358e",
+    "101": "cbea175522cc124dfc6d06244ac856889d5bf8bcfd7cda35a850f73c0fac5daf",
+    "110": "5e97c3c42fe092278155eeea2b0061b0f1a59b2c07afa7023e4599f99c6ff6af",
+    "111": "cbc7b4ec43243b488fd926700ef03635b8320643cd83bff43e54b390eb69d7d4"
+  },
+  "raw_receipts": "market_source_receipts.json",
+  "raw_files_kept_local": true,
+  "known_blocker": "TWSE HTTP403; network_probe.json",
+  "new_complete_accounts": [
+    "011",
+    "101"
+  ],
+  "market_complete_accounts": []
+}
