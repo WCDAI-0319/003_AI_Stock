@@ -2,7 +2,7 @@
 
 ## 2026-11-15 接續：零股行情接入與受影響比較修正
 
-原C2前案已完成並停止；發布獨立研究單，復用12份官方零股樣本、修正時鐘與95.16／3.49倍帳，補剩餘必要10bps情境及零股獨立行情配對，交有效研究比較與缺口材料性。[TASK](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/TASK.md)／[INPUT](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/INPUT.md)／[STATE](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/STATE.md)。PUBLISHED_NOT_ADMITTED，未有原生受理或新計算證據；原C2唯一Writer，本環境無原thread呼叫工具。2026封存，正式紙上中央INPUT／STATE、帳本／排程／Champion保持。
+原C2前案已完成並停止；發布獨立研究單，復用12份官方零股樣本、修正時鐘與95.16／3.49倍帳，補剩餘必要10bps情境及零股獨立行情配對，交有效研究比較與缺口材料性。[TASK](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/TASK.md)／[INPUT](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/INPUT.md)／[STATE](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/STATE.md)。原C2已受理並完成受限替代交付、停止；四個10bps修正比較齊備（95.16／66.95／3.49／3.49倍）。獨立行情adapter及349原件、覆蓋表完成；TWSE HTTP403，基準行情只覆蓋405/5961意圖，未產生完整市場校準帳。詳見[報告](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/REPORT.md)，來源CI #120通過。2026封存，正式紙上中央INPUT／STATE、帳本／排程／Champion保持。
 
 
 ## 2026-11-14 接續：代表性零股證據與成交校準
