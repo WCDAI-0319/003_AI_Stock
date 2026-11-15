@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：把官方零股獨立行情接入新研究成交判定，補齊舊10bps時鐘受影響必要帳戶，交有效比較與剩餘可識別限制。
 - **Roadmap 對應**：193進攻策略驗證與落地／成本和成交可信度；前案REPORT及CI #119已確認普通股代理零股限制與滑價時鐘缺陷，本單直接修正受影響研究比較。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: e9b6273163b25d00ffba87a0b5153cdb076b8cc9
-accepted_input_blob_sha: null
+accepted_input_blob_sha: e9b6273163b25d00ffba87a0b5153cdb076b8cc9
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 已授權範圍
 使用者讀回兩案後明示「Both go next」。原C2沿原thread單線接續。固定現行193、100萬元起始、2017–2025連續帳戶、最多15個至少1股持倉、無每日票上限、不足1股合成餘額留帳不占位、原費稅與T+2盤前買力；2026封存。原紙上帳本及排程不變。
@@ -64,3 +64,7 @@ Roadmap Alignment Gate: PASS，直接修正前案有證據的重大缺陷並交�
 | 受理後 | 原C2；時鐘修正必要帳戶 | 有效比較與撤回標記 | L3/SOL_HIGH請求；尚未啟動 |
 | 證據復用後 | 同Writer；零股adapter與按需來源 | 獨立行情、缺口及24筆對照 | 共享資料單線；工時／tokens UNKNOWN |
 | 規則與資料足夠後 | 同Writer；最多2個零股配對 | 完整帳戶或可核受限結論、來源及CI | 不重複派代理，統一交付 |
+
+## 原 Writer 受理
+
+原 thread 環境核符，前案停止，無相關研究在途，INPUT blob 已核；沿原 Writer 接手，observed model／effort UNKNOWN。
