@@ -1,5 +1,10 @@
 # 目前狀態
 
+## 2026-11-15 接續：零股行情接入與受影響比較修正
+
+原C2前案已完成並停止；發布獨立研究單，復用12份官方零股樣本、修正時鐘與95.16／3.49倍帳，補剩餘必要10bps情境及零股獨立行情配對，交有效研究比較與缺口材料性。[TASK](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/TASK.md)／[INPUT](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/INPUT.md)／[STATE](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/STATE.md)。PUBLISHED_NOT_ADMITTED，未有原生受理或新計算證據；原C2唯一Writer，本環境無原thread呼叫工具。2026封存，正式紙上中央INPUT／STATE、帳本／排程／Champion保持。
+
+
 ## 2026-11-14 接續：代表性零股證據與成交校準
 
 已授權原C2取得代表性歷史零股市場證據、核時段與真實股數，交成交模型校準／有限配對或有證據的受限替代。[TASK](../RESULTS/tw-193-oddlot-evidence-calibration-20261114/TASK.md)／[INPUT](../RESULTS/tw-193-oddlot-evidence-calibration-20261114/INPUT.md)／[STATE](../RESULTS/tw-193-oddlot-evidence-calibration-20261114/STATE.md)。原C2已完成並停止；24筆樣本對上官方市場行情，但實際排隊仍未知。發現前案10bps時鐘缺陷，2,091.21／6.13倍不可沿用；修正同條件研究帳95.16／3.49倍，其他舊10bps帳尚待修正重算。詳見[報告](../RESULTS/tw-193-oddlot-evidence-calibration-20261114/REPORT.md)，來源CI #119通過；正式紙上中央INPUT／STATE、帳本／排程保持，2026封存。沿193驗證與落地既有階段，不新增策略目標。
