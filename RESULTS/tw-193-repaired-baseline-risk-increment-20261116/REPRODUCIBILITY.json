@@ -1,0 +1,39 @@
+{
+  "protocol_commit": "99f8637",
+  "new_files": {
+    "analyse.py": "96f308f8d21034d4ccd31b7fa6ed9be4f6a9e63421b4c1be3ca34b10712574a9",
+    "diagnostics.py": "f136dc4af779aa4a4d470a0563b480b62cc372a3b7ed1408a79117a2c551193f",
+    "mechanisms.py": "ea67c4e33e41d4b3c4a34ba155c894401837743887b0e0c439dfd77289ec5635",
+    "run_increment.py": "d216e30b8d16512ce49ce2bb7588311d0d57471930c29d268966f4b4c6cbc459",
+    "test_mechanisms.py": "e11c6db40ba015f49106f225981202284c22c60fb8819287cdc8f3ed1771cf78"
+  },
+  "reused_source_sha256": {
+    "MODEL/research_baselines/193_holdings15_20261112.json": "67d0f03f785e4c6649e4626c0f2bfedb3e35b2a0533698720f8256e24f7b9af2",
+    "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+    "CODE/strong_recycle_20261026.py": "fca577e62f5178f68746594111dfdc232863dee2fd99b8f3606c0fd4ab293c55",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "RESULTS/tw-193-validation-and-trade-quality-20261112/replay_cost.py": "66fa0e105ec9d273b01a8709e3aa0354183e3ca29a1fa78858c03695a735e648",
+    "RESULTS/tw-193-executable-capacity-realistic-fills-20261112/replay_capacity.py": "f159afe8d43a3173e90b5749a7f1678190f87270572a415ae6710f05e03e7d15",
+    "RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/uncapped.py": "99068c6c0e4e7298802c04c16f123cb52e735aae104297706b9665969269f68e",
+    "RESULTS/tw-193-ignore-subshare-position-cap-20261112/subshare.py": "3e844debf3b4ebc6ecec422be2d5fdd4e5780f7fa9f2029fe9ac44650ff64f23",
+    "RESULTS/tw-193-oddlot-evidence-calibration-20261114/corrected_replay.py": "8306ba21d38cf45b34de2fecf7cb7b25a7633c47149142590caa24d581e66bc6",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/corrected_replay.py": "f606564868bd1293cd6e457ce69858376a111e85bb8beb82408c40f141c669cc",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/odd_market.py": "58d54e9cec97eae3e4df77a4b71bcc18e5f544f432f68474d310ed6e99dc53a4",
+    "RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/uncapped_entry.py": "6caf0c807ca020bd3456f9fd8e07a9d25827f6a145b6b3111972dd7c52b2e568",
+    "RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/study_instrumented.py": "f327ce84ad4e77ae49daad5b42172f3685855a0bce97adf3d65aa9b6992835ed",
+    "RESULTS/tw-193-winner-loser-entry-features-20261112/position_episodes.py": "cd29aa28ba7125a457a64a8629daf34ee4abe6b48a8f1bdf932619839fa2cde6"
+  },
+  "commands": [
+    "python run_increment.py <W|U|P|WU|WUP> <000|111>",
+    "python run_increment.py benchmark 111",
+    "python analyse.py",
+    "python diagnostics.py",
+    "python -m unittest discover -s tests -p test_incremental_risk_20261116.py -v",
+    "python tools/run_tests.py",
+    "python tools/verify_package.py"
+  ],
+  "new_accounts": 11,
+  "old_accounts_replayed": 0,
+  "sealed2026_price_values_decoded": 0,
+  "total_independent_audits": 14
+}

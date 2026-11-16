@@ -2,7 +2,7 @@
 
 ## 2026-11-16 接續發布：193修正版基準＋新增風控＋A/B整包
 前案整包驗證COMPLETE／原C2停止，裁決RESTRICTED_PROXY_ONLY保持。新[INPUT](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/INPUT.md)／[TASK](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/TASK.md)／[STATE](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/STATE.md)要求同包修可證規格／帳務差異、實算前夜美股／003職責／Williams共用風險增量及必要交互、交A/B前緣或未達標結論；不再只交驗證／設計。Plan A淨持倉週期勝率75%、Plan B CAGR>75%為目標，非成果。單筆5–15%只管新買／加碼，組合總額另登記研究設定。
-新研究PUBLISHED_NOT_ADMITTED，原C2唯一Writer，原thread實際新受理／執行UNKNOWN；無原thread喚起工具。中央紙上INPUT／STATE保持原bytes，研究接手從上述獨立INPUT；2026封存，正式帳本／排程／Champion不切換。舊帳結果／受理與FREEZE保持；此節為目前下一步，覆蓋下方歷史待受理敘述。
+新研究已由原thread C_AIStock_2受理並完成10個新策略帳＋1個0050公平壓力帳，14帳獨立核對；來源CI／終態讀回待最後完成。A全未達75%淨勝率，B只有樂觀代理達標，無合格A/B雙臂，不採用新機制。中央紙上INPUT／STATE保持原bytes，研究接手從上述獨立INPUT；2026封存，正式帳本／排程／Champion不切換。舊帳結果／受理與FREEZE保持；[本輪REPORT](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/REPORT.md)為目前結果，覆蓋下方歷史待受理敘述。
 
 
 ## 2026-11-16 最新方向：整包驗證 → Plan A／B與風控配置

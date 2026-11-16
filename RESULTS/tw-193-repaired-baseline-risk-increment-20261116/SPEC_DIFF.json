@@ -1,0 +1,86 @@
+{
+  "protocol_commit": "99f8637",
+  "input_blob": "f32cb3cf1cb831318867b48711fa897e475a942f",
+  "baseline": {
+    "schema": "003.consolidated_research_spec.v1",
+    "baseline_id": "193_holdings15_subshare_excluded_20261112",
+    "anchor_account": "000",
+    "period": "2017-2025",
+    "holdout": "2026_SEALED",
+    "initial_TWD": 1000000,
+    "signal_family": "original_A_strong_recycle",
+    "financial_vintage": "UNKNOWN_PIT_PROXY_UNCHANGED",
+    "preopen_information": "prior_completed_TW_session; historical financial first-vintage not certified",
+    "target_controller": "original probe/cash plus confirmed strong recycle; original natural drift and weak-buy filter",
+    "position_rule": "15 prior-preopen >=1 unit admission slots; unsold sells do not release slots; synthetic action crossings may exceed 15",
+    "subshare": "retain quantities and marked NAV, not evidence of real shares",
+    "fees": {
+      "buy_sell_commission": 0.001425,
+      "board_min_TWD": 20,
+      "odd_min_TWD": 1,
+      "stock_sell_tax": 0.003,
+      "etf_sell_tax": 0.001,
+      "rounding": "fractional currency research proxy",
+      "reservation_buffer_TWD": 300
+    },
+    "funding": "preopen T+2 net settlement projection; no inferred same-day unfilled sales",
+    "execution": "OHLC board and odd proxies, venue split at 2020-10-26; nonzero slippage uses corrected event thresholds; capacity ex-post only",
+    "corporate_actions": "SYNTHETIC_RETURN_UNITS_NOT_CERTIFIED; no actual cash-dividend/pending-shares ledger",
+    "data_sources": {
+      "historical_panel": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+      "historical_targets": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+      "calendar": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+      "original_drift_context": "d967d8c51f86988122b4c441b84cc5026b1b2d25f9a3eb4ac5ee64b9cbea6327",
+      "corrected_dependency": "49e2dcc67548ecc17740e077271c0d5a2f398d9eb1348073a42c5816bcba3030"
+    },
+    "account_identities_file": "account_identities.json",
+    "deployment": "NO_CUTOVER",
+    "verdict": "RESTRICTED_PROXY_ONLY",
+    "legacy_193": {
+      "summary_sha256": "80ed0154a3e9e0f7bf1b997c524821aef05ca2915fa6c5b8d2c3418e0a84c3ad",
+      "account_id": "c7c57a57e07f1034009d8d13",
+      "ticket_cap": 15,
+      "cost_bps_each_side": 35,
+      "multiple": 193.0909225697817,
+      "cagr": 0.7956632059354241,
+      "summary_only_reused": true
+    },
+    "code_spec_sha256": {
+      "MODEL/research_baselines/193_holdings15_20261112.json": "67d0f03f785e4c6649e4626c0f2bfedb3e35b2a0533698720f8256e24f7b9af2",
+      "CODE/target_research_20261026.py": "e270d1f9b506899e502cfc973f45fadb93cc4bf9ccfad4e6658d946fae7422c1",
+      "CODE/strong_recycle_20261026.py": "fca577e62f5178f68746594111dfdc232863dee2fd99b8f3606c0fd4ab293c55",
+      "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+      "RESULTS/tw-193-validation-and-trade-quality-20261112/replay_cost.py": "66fa0e105ec9d273b01a8709e3aa0354183e3ca29a1fa78858c03695a735e648",
+      "RESULTS/tw-193-executable-capacity-realistic-fills-20261112/replay_capacity.py": "f159afe8d43a3173e90b5749a7f1678190f87270572a415ae6710f05e03e7d15",
+      "RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/uncapped.py": "99068c6c0e4e7298802c04c16f123cb52e735aae104297706b9665969269f68e",
+      "RESULTS/tw-193-ignore-subshare-position-cap-20261112/subshare.py": "3e844debf3b4ebc6ecec422be2d5fdd4e5780f7fa9f2029fe9ac44650ff64f23",
+      "RESULTS/tw-193-oddlot-evidence-calibration-20261114/corrected_replay.py": "8306ba21d38cf45b34de2fecf7cb7b25a7633c47149142590caa24d581e66bc6",
+      "RESULTS/tw-193-oddlot-market-fill-integration-20261115/corrected_replay.py": "f606564868bd1293cd6e457ce69858376a111e85bb8beb82408c40f141c669cc",
+      "RESULTS/tw-193-oddlot-market-fill-integration-20261115/odd_market.py": "58d54e9cec97eae3e4df77a4b71bcc18e5f544f432f68474d310ed6e99dc53a4"
+    }
+  },
+  "repaired_accounting_changes": [],
+  "baseline_NAV_bridge": 0,
+  "slot_repair_status": "NOT_CERTIFIABLE_PREOPEN_RIGHTS_MISSING",
+  "mechanisms": {
+    "W": {
+      "portfolio_risk": 0.1,
+      "name_risk": 0.1,
+      "loss": "own maximum prior completed net loss",
+      "min_episodes": 20,
+      "warmup": "ORIGINAL_UNCAPPED_RISK_NOT_GUARANTEED"
+    },
+    "U": {
+      "SOX_lt": 0,
+      "SOX_minus_COMP_lte": -0.02,
+      "filter": "held >=1 AND prior relative r20<0; additions only"
+    },
+    "P": {
+      "recycle_recipient_consecutive_STRONG": 3
+    }
+  },
+  "principals": 10,
+  "mechanical_matched_benchmark": 1,
+  "allocation_accounts": 0,
+  "verdict": "RESTRICTED_PROXY_ONLY_NO_CUTOVER"
+}

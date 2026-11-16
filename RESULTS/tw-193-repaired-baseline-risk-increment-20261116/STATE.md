@@ -39,13 +39,16 @@ writer_stopped: false
 input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
 accepted_input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: LOCAL_570_EXISTING_PLUS_7_NEW_PASS_SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
-原C2前案已COMPLETE／停止；本單發布待原thread核宿主／本機／最新main並按固定INPUT受理。尚無原生新受理或開算證據。中央紙上維護INPUT／STATE不變；研究接受與完成回寫本單TASK／STATE。
+發布當時：原C2前案已COMPLETE／停止；當時本單尚無原生新受理或開算證據。現已由下方原生受理及完整交付紀錄接續。中央紙上維護INPUT／STATE不變；研究接受與完成回寫本單TASK／STATE。
 
 ## 原生受理證據
 accepted_at_utc: 2026-11-16T06:03:33.351151+00:00
 原 thread 環境 ID、固定 INPUT blob、main 121f322 及前案停止已核；無其他研究計算在途。沿用 C_AIStock_2，不派生新 Writer。研究尚未開算，先受理後固定機制。
+
+## 本輪完整交付已算完，等待source CI
+10個主要新帳＋1個0050公平壓力帳；獨立14帳核對PASS。A全未達75%勝率，B只樂觀代理達標；雙臂條件不成立故0配置帳。新策略不採用，slot／PIT／合成權益／隊列限制保留，細節REPORT及ELIGIBILITY。Writer仍在做來源CI與終態讀回，尚未停止。

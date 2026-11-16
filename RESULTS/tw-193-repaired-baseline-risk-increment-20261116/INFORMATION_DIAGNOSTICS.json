@@ -1,0 +1,144 @@
+{
+  "sources": [
+    {
+      "path": "DATA/local/preopen-us-risk-research-20261110/SOX.json",
+      "sha256": "08f5b86fc4e3c0e426ad7d7a07921b53afa06e56a00f16f035b1e5366c16b169",
+      "accepted_rows": 2775,
+      "excluded_post2025_dates": 214,
+      "first": "2015-01-01",
+      "last": "2025-12-31",
+      "publication_vintage": "UNKNOWN",
+      "price_values_after2025_decoded": false
+    },
+    {
+      "path": "DATA/local/preopen-us-risk-research-20261110/COMP.json",
+      "sha256": "242a6825fa9b6b2e4367149713df2adfd7ab9b4799a35f92cc8b58b5ccedb5e2",
+      "accepted_rows": 2775,
+      "excluded_post2025_dates": 214,
+      "first": "2015-01-01",
+      "last": "2025-12-31",
+      "publication_vintage": "UNKNOWN",
+      "price_values_after2025_decoded": false
+    }
+  ],
+  "calendar": {
+    "expected_rule_sessions": 2262,
+    "actual_source_sessions": 2262,
+    "missing_expected": [],
+    "unexpected": [],
+    "basis": "rule-based exchange closure reconciliation, not a licensed certified calendar",
+    "official_2025_calendar": "https://www.nasdaq.com/docs/2025/01/06/2025holidayandtradinghours.pdf",
+    "mourning_2025": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2025-1"
+  },
+  "clock_status": {
+    "NEW_CLOSED_PROXY": 2117,
+    "NO_NEW_SESSION": 77
+  },
+  "alert_days": 64,
+  "first_publication": "UNKNOWN_PROXY_ONLY",
+  "half_day_handling": "16:00 ET conservative clock after real early closes, never falsely earlier",
+  "U_redundancy": [
+    {
+      "profile": "000",
+      "alert_days": 64,
+      "held_ge1_rows": 772,
+      "held_relative_weak_rows": 244,
+      "weak_positive_raw_target_error": 5,
+      "blocked_intents": 0,
+      "raw_leads": [
+        {
+          "date": "2018-10-25",
+          "code": "9958",
+          "classification": "WEAK",
+          "target_error_nav": 0.017014191992244528
+        },
+        {
+          "date": "2019-04-26",
+          "code": "3535",
+          "classification": "WEAK",
+          "target_error_nav": 0.041120141666076235
+        },
+        {
+          "date": "2019-05-17",
+          "code": "3338",
+          "classification": "WEAK",
+          "target_error_nav": 0.07771757868475711
+        },
+        {
+          "date": "2022-12-23",
+          "code": "8478",
+          "classification": "WEAK",
+          "target_error_nav": 0.0011179841887918385
+        },
+        {
+          "date": "2024-11-12",
+          "code": "3167",
+          "classification": "WEAK",
+          "target_error_nav": 0.004071225701614218
+        }
+      ],
+      "all_daily_nav_fees_exact": true
+    },
+    {
+      "profile": "111",
+      "alert_days": 64,
+      "held_ge1_rows": 924,
+      "held_relative_weak_rows": 538,
+      "weak_positive_raw_target_error": 2,
+      "blocked_intents": 0,
+      "raw_leads": [
+        {
+          "date": "2018-10-25",
+          "code": "9958",
+          "classification": "WEAK",
+          "target_error_nav": 0.020313896004034646
+        },
+        {
+          "date": "2019-05-17",
+          "code": "3338",
+          "classification": "WEAK",
+          "target_error_nav": 0.07505262600802981
+        }
+      ],
+      "all_daily_nav_fees_exact": true
+    }
+  ],
+  "risk_estimators": [
+    {
+      "account": "W_000_v1",
+      "days_verified": 2193,
+      "first_ready": "2017-06-28",
+      "own_prior_completed_only": true
+    },
+    {
+      "account": "W_111_v1",
+      "days_verified": 2193,
+      "first_ready": "2017-07-06",
+      "own_prior_completed_only": true
+    },
+    {
+      "account": "WU_000_v1",
+      "days_verified": 2193,
+      "first_ready": "2017-06-28",
+      "own_prior_completed_only": true
+    },
+    {
+      "account": "WU_111_v1",
+      "days_verified": 2193,
+      "first_ready": "2017-07-06",
+      "own_prior_completed_only": true
+    },
+    {
+      "account": "WUP_000_v1",
+      "days_verified": 2193,
+      "first_ready": "2017-06-28",
+      "own_prior_completed_only": true
+    },
+    {
+      "account": "WUP_111_v1",
+      "days_verified": 2193,
+      "first_ready": "2017-07-06",
+      "own_prior_completed_only": true
+    }
+  ]
+}

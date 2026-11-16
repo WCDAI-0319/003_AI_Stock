@@ -93,3 +93,5 @@ Current160x nextstage DELIVERED: truecontinuous289.987522x/2026+80.873024% vscar
 大量舊試驗／快取與未搬入證據，按 [LOCAL_EVIDENCE_INDEX](../HISTORY/LOCAL_EVIDENCE_INDEX.json) 的名稱與身分回查，不整樹讀取。上述 HISTORY 連結指向既有封存原檔；新研究報告直接留 RESULTS，索引不複製檔案。
 
 新研究完成只加一列；結果不佳或淘汰同樣保留原報告。重新研究需在 TASK 指明相較已完成工作有哪些新輸入／規則／假設差異。
+
+- 2026-11-16：[193修正版共同基準與新增風控／A-B裁決](tw-193-repaired-baseline-risk-increment-20261116/REPORT.md)：10個新增策略帳＋1個0050壓力公平帳，A未達標、B僅樂觀代理達標，沒有合格雙臂；不採納新機制，RESTRICTED_PROXY_ONLY。

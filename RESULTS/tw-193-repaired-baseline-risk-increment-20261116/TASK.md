@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
 accepted_input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: LOCAL_570_EXISTING_PLUS_7_NEW_PASS_SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 範圍與可精確復用成果
@@ -82,7 +82,7 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 fix_priority: 必修
 fix_reason: 已證持倉規格落差及新增風控比較需共同可追溯基準
 governance_impact: local_research_only_fixed_old_admission_and_paper_preserved
-Roadmap Alignment Gate: PASS（手工語意核對：直接交下一階段風控及A/B研究，非另一輪只驗證）。兩必填欄非空且各一次；未跑本機publication-check，不冒稱工具PASS。純派工文件ci: NOT_RUN_DISPATCH_ONLY；發布不等於原生受理／開算。
+Roadmap Alignment Gate: PASS（手工語意核對：直接交下一階段風控及A/B研究，非另一輪只驗證）。兩必填欄非空且各一次；未跑本機publication-check，不冒稱工具PASS。純派工文件ci: LOCAL_570_EXISTING_PLUS_7_NEW_PASS_SOURCE_PENDING；發布不等於原生受理／開算。
 
 ## 原生受理證據
 accepted_at_utc: 2026-11-16T06:03:33.351151+00:00
@@ -104,3 +104,6 @@ accepted_at_utc: 2026-11-16T06:03:33.351151+00:00
 2. 新檔run_increment.py：重用既有成本／uncapped規格，隔離新planner、追蹤自己完整週期及每筆風險決策；新帳留DATA/local本單，不覆寫舊帳。
 3. 新檔analyse.py：獨立重建episodes、每日股數／NAV／費稅／限價／買力、逐年與2017–20/2021–25、勝率中位數／盈虧比／尾部／贏家／現金／換手、單因子／必要交互／容量壓力及PlanA/B前緣。分列代理達標與正式未認證。
 4. 驗相關測試、完整測試與package，報告限制與唯一下一步；正常source commit/push、精確CI、closure及遠端讀回。本單持續至整包完成，不因普通負結果請GO。
+
+## 本輪完整交付已算完，等待source CI
+10個主要新帳＋1個0050公平壓力帳；獨立14帳核對PASS。A全未達75%勝率，B只樂觀代理達標；雙臂條件不成立故0配置帳。新策略不採用，slot／PIT／合成權益／隊列限制保留，細節REPORT及ELIGIBILITY。Writer仍在做來源CI與終態讀回，尚未停止。
