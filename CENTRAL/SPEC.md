@@ -1,5 +1,12 @@
 # 研究目標與共同限制
 
+## 2026-11-16 最新方向：整包驗證 → Plan A／B與風控配置
+
+使用者11/16指定延續原003／193，先一包完成基準驗證與裁決，再研究Plan A穩健（完整持倉淨勝率75%，CAGR可取捨）、Plan B高收益（CAGR>75%，容許較低勝率），以固定或風控因子配置兩策略。這些是研究目標，不是既有達標績效或採納；A的可接受CAGR尚未指定，交前緣不擅定底線。前夜美股、003自身G/I/M與Williams只研究有別於已測方法的增量，先單因子再必要交互，再比較A/B與動態配置。美股市場指標由003獨立取合法來源，核台股盤前可得時點與假期／夏令時間，不載入004帳戶／資料或002模組。兩臂須核重疊曝險、共用總本金買力及切換費用，不能相加CAGR；2026封存，正式紙上策略不自動切換。
+
+[整包驗證TASK](../RESULTS/tw-193-baseline-validation-package-20261116/TASK.md)／[固定INPUT](../RESULTS/tw-193-baseline-validation-package-20261116/INPUT.md)／[STATE](../RESULTS/tw-193-baseline-validation-package-20261116/STATE.md)。本單PUBLISHED_NOT_ADMITTED，前案已核完成／停止；原C2唯一Writer，尚未原生受理或開算。先交整包裁決與後續設計，後續因子及A/B績效仍未計算，不能把目標寫成成果。本節優先於下方歷史任務／目標敘述，舊固定INPUT與結果保持原身份。
+
+
 ## 2026-11-14 已授權新工單：現行15檔成交假設落差
 
 定位現行193／15檔基準220.57倍與M成交壓力6.13倍的落差；復用既有帳戶、最小因素交互與逐年／股票路徑，交可核原因及修正或資料決策。 [TASK](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/TASK.md)／[INPUT](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/INPUT.md)／[STATE](../RESULTS/tw-193-fill-gap-factor-attribution-20261114/STATE.md)。前案tw-193-loss-winner-source-attribution-20261113已核TASK／STATE完成並停止；新單PUBLISHED_NOT_ADMITTED，原C_AIStock_2唯一Writer，原生受理／執行UNKNOWN，本環境無原thread呼叫工具。2026封存；正式帳本／排程／Champion不切換。此為既有階段的具體交付，非升階；下方舊發布敘述以各單最新STATE／TASK為準。

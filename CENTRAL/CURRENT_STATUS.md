@@ -1,5 +1,12 @@
 # 目前狀態
 
+## 2026-11-16 最新方向：整包驗證 → Plan A／B與風控配置
+
+使用者11/16指定延續原003／193，先一包完成基準驗證與裁決，再研究Plan A穩健（完整持倉淨勝率75%，CAGR可取捨）、Plan B高收益（CAGR>75%，容許較低勝率），以固定或風控因子配置兩策略。這些是研究目標，不是既有達標績效或採納；A的可接受CAGR尚未指定，交前緣不擅定底線。前夜美股、003自身G/I/M與Williams只研究有別於已測方法的增量，先單因子再必要交互，再比較A/B與動態配置。美股市場指標由003獨立取合法來源，核台股盤前可得時點與假期／夏令時間，不載入004帳戶／資料或002模組。兩臂須核重疊曝險、共用總本金買力及切換費用，不能相加CAGR；2026封存，正式紙上策略不自動切換。
+
+[整包驗證TASK](../RESULTS/tw-193-baseline-validation-package-20261116/TASK.md)／[固定INPUT](../RESULTS/tw-193-baseline-validation-package-20261116/INPUT.md)／[STATE](../RESULTS/tw-193-baseline-validation-package-20261116/STATE.md)。本單PUBLISHED_NOT_ADMITTED，前案已核完成／停止；原C2唯一Writer，尚未原生受理或開算。先交整包裁決與後續設計，後續因子及A/B績效仍未計算，不能把目標寫成成果。本節優先於下方歷史任務／目標敘述，舊固定INPUT與結果保持原身份。
+
+
 ## 2026-11-15 接續：零股行情接入與受影響比較修正
 
 原C2前案已完成並停止；發布獨立研究單，復用12份官方零股樣本、修正時鐘與95.16／3.49倍帳，補剩餘必要10bps情境及零股獨立行情配對，交有效研究比較與缺口材料性。[TASK](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/TASK.md)／[INPUT](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/INPUT.md)／[STATE](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/STATE.md)。原C2已受理並完成受限替代交付、停止；四個10bps修正比較齊備（95.16／66.95／3.49／3.49倍）。獨立行情adapter及349原件、覆蓋表完成；TWSE HTTP403，基準行情只覆蓋405/5961意圖，未產生完整市場校準帳。詳見[報告](../RESULTS/tw-193-oddlot-market-fill-integration-20261115/REPORT.md)，來源CI #120通過。2026封存，正式紙上中央INPUT／STATE、帳本／排程／Champion保持。
