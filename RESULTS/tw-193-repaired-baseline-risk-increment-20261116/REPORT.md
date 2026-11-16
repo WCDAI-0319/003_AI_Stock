@@ -99,3 +99,5 @@ B0樂觀252個自有合成事件、35個>=5%前NAV，最高42.55%；P247／35、
 - diagnostics.py：全期US規則日曆／DST、U冗餘、6個含W版本共13158個決策日風險估計只取此前自己已完結週期，PASS。
 - 原repo完整570項測試PASS（156.265秒）；新增7項在正式discover入口PASS，CI會合計577項。package PASS（726來源身份、17原計算檔、4封存profile；originals_checked=False、未重跑歷史研究）。
 - 精確source SHA與Actions結果由同TASK／STATE收尾記錄；完成前須讀回遠端，不以本報告代替CI。
+
+最終驗收：source **84db993b891160165af14f41daeb7f77d0b3cb6a** 的 [GitHub CI 43816924195](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43816924195) 已讀回 **success**；tests及package步驟success，CI_RECEIPT.json保存實際回執。完成收尾commit只更新驗收／停止紀錄，未重跑研究或另宣稱closure CI。

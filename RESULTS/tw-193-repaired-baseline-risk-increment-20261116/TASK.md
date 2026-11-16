@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：整包驗證已COMPLETE／writer_stopped=true，裁決RESTRICTED_PROXY_ONLY；接續11/16既定Plan A/B及風控研究，以可修規格／帳務差異與新增資訊比較推進，不重新驗一次193或全量補資料。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
 accepted_input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
-completion_sha: null
+completion_sha: 84db993b891160165af14f41daeb7f77d0b3cb6a
 research_executed: true
-ci: LOCAL_570_EXISTING_PLUS_7_NEW_PASS_SOURCE_PENDING
+ci: PASS_SOURCE_43816924195
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 範圍與可精確復用成果
@@ -82,7 +82,7 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 fix_priority: 必修
 fix_reason: 已證持倉規格落差及新增風控比較需共同可追溯基準
 governance_impact: local_research_only_fixed_old_admission_and_paper_preserved
-Roadmap Alignment Gate: PASS（手工語意核對：直接交下一階段風控及A/B研究，非另一輪只驗證）。兩必填欄非空且各一次；未跑本機publication-check，不冒稱工具PASS。純派工文件ci: LOCAL_570_EXISTING_PLUS_7_NEW_PASS_SOURCE_PENDING；發布不等於原生受理／開算。
+Roadmap Alignment Gate: PASS（手工語意核對：直接交下一階段風控及A/B研究，非另一輪只驗證）。兩必填欄非空且各一次；未跑本機publication-check，不冒稱工具PASS。純派工文件ci: PASS_SOURCE_43816924195；發布不等於原生受理／開算。
 
 ## 原生受理證據
 accepted_at_utc: 2026-11-16T06:03:33.351151+00:00
@@ -107,3 +107,9 @@ accepted_at_utc: 2026-11-16T06:03:33.351151+00:00
 
 ## 本輪完整交付已算完，等待source CI
 10個主要新帳＋1個0050公平壓力帳；獨立14帳核對PASS。A全未達75%勝率，B只樂觀代理達標；雙臂條件不成立故0配置帳。新策略不採用，slot／PIT／合成權益／隊列限制保留，細節REPORT及ELIGIBILITY。Writer仍在做來源CI與終態讀回，尚未停止。
+
+## 完成與停止
+completed_at_utc: 2026-11-16T06:32:17.883426+00:00
+source_sha: 84db993b891160165af14f41daeb7f77d0b3cb6a
+source_ci: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43816924195
+原source CI success已讀回，測試及package步驟均success。14帳獨立核帳、盤前准入、US及自己的先行風險週期核對PASS；本單研究交付COMPLETE，A/B目標未達／不採用新策略。所有新計算已結束，C_AIStock_2停止研究寫入；此純完成紀錄[skip ci]引用source CI，不稱closure自身另跑CI。財務PIT、權益／隊列、嚴格全天15例外仍未認證，不啟下一單或正式切換。
