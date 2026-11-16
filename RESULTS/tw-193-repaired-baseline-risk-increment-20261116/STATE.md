@@ -30,18 +30,22 @@ research_budget_twd: 0
 - **預計交付**：同一包交193修正版研究基準、前夜美股／003職責映射／Williams共用風險增量配對、必要交互與Plan A/B取捨表；有條件成立或未達標均須有完整帳與證據，不能只再交設計。
 - **Roadmap 對應**：整包驗證已COMPLETE／writer_stopped=true，裁決RESTRICTED_PROXY_ONLY；接續11/16既定Plan A/B及風控研究，以可修規格／帳務差異與新增資訊比較推進，不重新驗一次193或全量補資料。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
 原C2前案已COMPLETE／停止；本單發布待原thread核宿主／本機／最新main並按固定INPUT受理。尚無原生新受理或開算證據。中央紙上維護INPUT／STATE不變；研究接受與完成回寫本單TASK／STATE。
+
+## 原生受理證據
+accepted_at_utc: 2026-11-16T06:03:33.351151+00:00
+原 thread 環境 ID、固定 INPUT blob、main 121f322 及前案停止已核；無其他研究計算在途。沿用 C_AIStock_2，不派生新 Writer。研究尚未開算，先受理後固定機制。

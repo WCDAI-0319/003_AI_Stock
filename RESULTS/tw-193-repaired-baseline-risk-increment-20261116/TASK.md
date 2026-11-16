@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：同一包交193修正版研究基準、前夜美股／003職責映射／Williams共用風險增量配對、必要交互與Plan A/B取捨表；有條件成立或未達標均須有完整帳與證據，不能只再交設計。
 - **Roadmap 對應**：整包驗證已COMPLETE／writer_stopped=true，裁決RESTRICTED_PROXY_ONLY；接續11/16既定Plan A/B及風控研究，以可修規格／帳務差異與新增資訊比較推進，不重新驗一次193或全量補資料。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 範圍與可精確復用成果
 延續193 original_A_strong_recycle／193_holdings15_subshare_excluded_20261112，保留選股主幹、取消每日票數上限、使用者只管新買／加碼的單筆風險預算5–15%。先讀前案REPORT及NEXT_RESEARCH_DESIGN，復用九模型帳、有效八因素比較與0050；220.57倍／82.24%為受限研究模型，舊錯滑價帳不得沿用。不是重新選Champion或重新開資料專案。
@@ -76,10 +76,14 @@ C_AIStock_2原thread唯一Writer／共享計算者；接手先核宿主在途、
 | 定義與實算／依前項 | 同C2；共用資料只算一次 | 單機制、必要交互、完整帳與壓力 | 共享持倉／資料依賴，單線避免重讀衝突 |
 | 整合A/B／依前項 | 同C2；本單RESULTS | 前緣／共同本金或不合格結論、驗收推送 | 不另開Writer；工時／tokens UNKNOWN |
 
-reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK
+reuse_decision: ORIGINAL_WRITER_VERIFIED
 spawn_reason: NONE_SHARED_CALCULATION_DEPENDENCIES
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 fix_priority: 必修
 fix_reason: 已證持倉規格落差及新增風控比較需共同可追溯基準
 governance_impact: local_research_only_fixed_old_admission_and_paper_preserved
 Roadmap Alignment Gate: PASS（手工語意核對：直接交下一階段風控及A/B研究，非另一輪只驗證）。兩必填欄非空且各一次；未跑本機publication-check，不冒稱工具PASS。純派工文件ci: NOT_RUN_DISPATCH_ONLY；發布不等於原生受理／開算。
+
+## 原生受理證據
+accepted_at_utc: 2026-11-16T06:03:33.351151+00:00
+原 thread 環境 ID、固定 INPUT blob、main 121f322 及前案停止已核；無其他研究計算在途。沿用 C_AIStock_2，不派生新 Writer。研究尚未開算，先受理後固定機制。
