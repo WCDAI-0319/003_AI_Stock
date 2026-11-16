@@ -1,5 +1,10 @@
 # 目前狀態
 
+## 2026-11-16 接續發布：193修正版基準＋新增風控＋A/B整包
+前案整包驗證COMPLETE／原C2停止，裁決RESTRICTED_PROXY_ONLY保持。新[INPUT](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/INPUT.md)／[TASK](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/TASK.md)／[STATE](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/STATE.md)要求同包修可證規格／帳務差異、實算前夜美股／003職責／Williams共用風險增量及必要交互、交A/B前緣或未達標結論；不再只交驗證／設計。Plan A淨持倉週期勝率75%、Plan B CAGR>75%為目標，非成果。單筆5–15%只管新買／加碼，組合總額另登記研究設定。
+新研究PUBLISHED_NOT_ADMITTED，原C2唯一Writer，原thread實際新受理／執行UNKNOWN；無原thread喚起工具。中央紙上INPUT／STATE保持原bytes，研究接手從上述獨立INPUT；2026封存，正式帳本／排程／Champion不切換。舊帳結果／受理與FREEZE保持；此節為目前下一步，覆蓋下方歷史待受理敘述。
+
+
 ## 2026-11-16 最新方向：整包驗證 → Plan A／B與風控配置
 
 使用者11/16指定延續原003／193，先一包完成基準驗證與裁決，再研究Plan A穩健（完整持倉淨勝率75%，CAGR可取捨）、Plan B高收益（CAGR>75%，容許較低勝率），以固定或風控因子配置兩策略。這些是研究目標，不是既有達標績效或採納；A的可接受CAGR尚未指定，交前緣不擅定底線。前夜美股、003自身G/I/M與Williams只研究有別於已測方法的增量，先單因子再必要交互，再比較A/B與動態配置。美股市場指標由003獨立取合法來源，核台股盤前可得時點與假期／夏令時間，不載入004帳戶／資料或002模組。兩臂須核重疊曝險、共用總本金買力及切換費用，不能相加CAGR；2026封存，正式紙上策略不自動切換。

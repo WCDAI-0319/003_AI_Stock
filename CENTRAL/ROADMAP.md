@@ -1,5 +1,10 @@
 # C1 完整專案 Roadmap
 
+## 2026-11-16 接續發布：193修正版基準＋新增風控＋A/B整包
+前案整包驗證COMPLETE／原C2停止，裁決RESTRICTED_PROXY_ONLY保持。新[INPUT](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/INPUT.md)／[TASK](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/TASK.md)／[STATE](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/STATE.md)要求同包修可證規格／帳務差異、實算前夜美股／003職責／Williams共用風險增量及必要交互、交A/B前緣或未達標結論；不再只交驗證／設計。Plan A淨持倉週期勝率75%、Plan B CAGR>75%為目標，非成果。單筆5–15%只管新買／加碼，組合總額另登記研究設定。
+新研究PUBLISHED_NOT_ADMITTED，原C2唯一Writer，原thread實際新受理／執行UNKNOWN；無原thread喚起工具。中央紙上INPUT／STATE保持原bytes，研究接手從上述獨立INPUT；2026封存，正式帳本／排程／Champion不切換。舊帳結果／受理與FREEZE保持；此節為目前下一步，覆蓋下方歷史待受理敘述。
+
+
 ## 2026-11-16 最新方向：整包驗證 → Plan A／B與風控配置
 
 整包驗證交付及下一階段有限研究設計見[裁決](../RESULTS/tw-193-baseline-validation-package-20261116/REPORT.md)與[Plan A／B設計](../RESULTS/tw-193-baseline-validation-package-20261116/NEXT_RESEARCH_DESIGN.md)：目前僅受限代理；先來源時鐘／003職責映射與新增單機制，後必要交互、兩臂及共用資金配置；未計算新因子績效。

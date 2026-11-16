@@ -1,0 +1,47 @@
+# tw-193-repaired-baseline-risk-increment-20261116
+
+task_id: tw-193-repaired-baseline-risk-increment-20261116
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: 51a4f0225f81d2adb2aee94448aee29ca7fd220e
+predecessor_task_id: tw-193-baseline-validation-package-20261116
+predecessor_state_blob_sha: c5a698e79224bc2182c92f18363c68db620c4ad4
+predecessor_task_blob_sha: 83903104230d167f3ac8d250d282d80afd896498
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 273faf944eda4403ae9e62bb04c796e8e3d3a95c
+spec_reference_sha: 052b6a15fff120de0abf9c27797793a85e7578aa
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 37eb5975ec1f5b4172a030087b6d2d45a36f8c88
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：同一包交193修正版研究基準、前夜美股／003職責映射／Williams共用風險增量配對、必要交互與Plan A/B取捨表；有條件成立或未達標均須有完整帳與證據，不能只再交設計。
+- **Roadmap 對應**：整包驗證已COMPLETE／writer_stopped=true，裁決RESTRICTED_PROXY_ONLY；接續11/16既定Plan A/B及風控研究，以可修規格／帳務差異與新增資訊比較推進，不重新驗一次193或全量補資料。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+writer: null
+writer_stopped: true
+input_blob_sha: f32cb3cf1cb831318867b48711fa897e475a942f
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
+native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+
+## 接球
+原C2前案已COMPLETE／停止；本單發布待原thread核宿主／本機／最新main並按固定INPUT受理。尚無原生新受理或開算證據。中央紙上維護INPUT／STATE不變；研究接受與完成回寫本單TASK／STATE。
