@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
 accepted_input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: LOCAL_582_AND_PACKAGE_PASS_SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 結論與取捨：延續主幹，執行與策略交叉推進
@@ -87,7 +87,7 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 ## 保存與驗收
 本單RESULTS只留一份TASK／STATE執行紀錄、一份REPORT、必要協定／機器可讀結果與來源hash，巨量raw／快取／逐日帳在DATA/local，不將私人持倉／帳戶／key進Git。程式使用現有研究入口與新工作版本，不改歷史FREEZE／原始計算身份。先對新增錯誤行為寫能失敗的必要合成檢查，再最小修正並驗；跑影響到的核帳／測試／package及原CI，缺CI記NOT_RUN，不因空CI停止獨立研究。完成保存source SHA、真正CI結論與Writer停止，再讀回遠端；CI與策略達標分開。無新LIVE／正式策略／紙上帳本／排程／Champion切換、無付費／增權、2026封存。現有實際持倉及2026已曝光資訊不進研究輸入。
 
-Roadmap Alignment Gate: PASS_MANUAL。直接完成本repo已定研究階段及前案具體負結果所需的候選實算／對照；不是為過關改階段、只修CI或只交下單設計。兩必填欄各一次、非空且在首個二級標題前；未執行本機publication-check，手工核格式／語意與發布範圍，ci: NOT_RUN_DISPATCH_ONLY。
+Roadmap Alignment Gate: PASS_MANUAL。直接完成本repo已定研究階段及前案具體負結果所需的候選實算／對照；不是為過關改階段、只修CI或只交下單設計。兩必填欄各一次、非空且在首個二級標題前；未執行本機publication-check，手工核格式／語意與發布範圍，ci: LOCAL_582_AND_PACKAGE_PASS_SOURCE_PENDING。
 
 ## 一包工作分工與接續位置
 | 步驟／依賴 | 唯一負責／範圍 | 驗收 | 選路與實況 |
@@ -115,3 +115,6 @@ US第三家族沿原已證冗餘：現有64警報涉及的5/2個正買入誤差�
 
 ## 第二輪選路（只讀訓練段）
 E截至2021禁止加碼353意圖，X改正目標21個持倉日，均非冗餘。依1c9ec73已固定條件跑EX三情境完整2×2，不改任何參數；外層績效未用於本次選路。
+
+## 兩輪完整研究已計算及驗收，待source CI
+10個新策略＋2個公平0050機械帳，3個策略假說，18帳獨立核對PASS；319組矩陣／15188個固定20日估值。三個新假說不採用，A無合格臂、B僅X000代理達標但落後同條件B0；配置前提不成立。完整582測試與package PASS。Writer仍在做Git／source CI與終態讀回，不宣稱完成停止。

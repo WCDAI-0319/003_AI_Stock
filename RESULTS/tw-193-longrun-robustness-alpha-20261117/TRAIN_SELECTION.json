@@ -1,0 +1,11 @@
+{
+  "training_cutoff": "2021-12-31",
+  "criterion": "maximum_train_terminal_NAV_tie_order_E_X_EX",
+  "nav": {
+    "E": 3792941.339507823,
+    "X": 29317632.68482799,
+    "EX": 9892630.856967976
+  },
+  "selected": "X",
+  "outer_used": false
+}

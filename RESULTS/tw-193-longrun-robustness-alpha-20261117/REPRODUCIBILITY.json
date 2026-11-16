@@ -1,0 +1,35 @@
+{
+  "task": "tw-193-longrun-robustness-alpha-20261117",
+  "protocol_commit": "1c9ec73",
+  "round2_route_commit": "6e52f54",
+  "new_strategy_hypotheses": 3,
+  "new_strategy_accounts": 10,
+  "mechanical_benchmarks": 2,
+  "reused_accounts_audited": 6,
+  "total_accounts_audited": 18,
+  "raw2026_prices_decoded": 0,
+  "new_code_sha256": {
+    "analyse_longrun.py": "1cbe606ff79c23b6d6e25d095d87e2e42be24f5b040d5254e7589d51c7fd1536",
+    "diagnose_longrun.py": "cd3a3a6d7604019b5fdf702515490d2c5c9845644a22feb1ec505fe50cb5c125",
+    "policy.py": "05a8ddb1bbda376c6985d312967a875f0b83fb4c024507c8a1409ef1a78e9795",
+    "postprocess.py": "30e13518c1add9e02556603c7c117ca821648d57fae33c79d04fcfc77eb3088c",
+    "run_longrun.py": "7d2c76d4220ddbed944afe62f379e9abc5a574ba5349f1833ee185c8eac61ea8",
+    "test_policy.py": "fc8f0226ee370416bb5cf354bd18df6d9d79cea503f79060890815765bdb4212"
+  },
+  "reused_files_sha256": {
+    "RESULTS/tw-193-repaired-baseline-risk-increment-20261116/run_increment.py": "d216e30b8d16512ce49ce2bb7588311d0d57471930c29d268966f4b4c6cbc459",
+    "RESULTS/tw-193-repaired-baseline-risk-increment-20261116/mechanisms.py": "ea67c4e33e41d4b3c4a34ba155c894401837743887b0e0c439dfd77289ec5635",
+    "RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/uncapped_entry.py": "6caf0c807ca020bd3456f9fd8e07a9d25827f6a145b6b3111972dd7c52b2e568",
+    "RESULTS/tw-193-williams-entry-risk-cap-gate-20261113/study_instrumented.py": "f327ce84ad4e77ae49daad5b42172f3685855a0bce97adf3d65aa9b6992835ed",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/corrected_replay.py": "f606564868bd1293cd6e457ce69858376a111e85bb8beb82408c40f141c669cc",
+    "RESULTS/tw-193-winner-loser-entry-features-20261112/position_episodes.py": "cd29aa28ba7125a457a64a8629daf34ee4abe6b48a8f1bdf932619839fa2cde6"
+  },
+  "validation": {
+    "synthetic_unit_tests": 582,
+    "unit_seconds": 155.749,
+    "package": "PASS_originals_checked_false",
+    "audit": "PASS_18",
+    "matrix_groups": 319,
+    "fixed20_marks": 15188
+  }
+}

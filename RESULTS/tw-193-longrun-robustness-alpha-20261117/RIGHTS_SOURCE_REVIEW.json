@@ -1,0 +1,12 @@
+{
+  "scope": "targeted exact code/event source-ledger review",
+  "file": "RESULTS/c1-target-research-20261026/OWN_ACCOUNT_SOURCE_STATUS_29_20261105.csv",
+  "sha256": "19f4ca8f09f350669684572ba5003d0031598f81d82f4a73788bb0723b29b4c0",
+  "2543_2024_10_22": "cash compiled payment 2024-11-15; full event false; bonus/fraction rights still incomplete",
+  "6658_2025_05_22": "cash compiled payment 2025-06-19; full event false",
+  "6442_2025_07_17": "no exact event in this 29-event ledger; 2024 record must not be borrowed",
+  "2461_2019_06_27": "no exact record in this focused ledger; UNKNOWN",
+  "admission": "NO_NEW_ADMISSION",
+  "new_remote_attempts": 0,
+  "reason": "existing source ledgers contain no independently admitted full terms; previously denied paths not retried; cash date alone cannot certify synthetic units"
+}

@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
 accepted_input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: LOCAL_582_AND_PACKAGE_PASS_SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
@@ -49,3 +49,6 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 ## 原生受理
 accepted_at_utc: 2026-11-16T17:16:53.999197+00:00
 同原thread、固定INPUT、最新main65b682a已核；無相同scope Python在途。當前模型由宿主指示為gpt-6.1-sol，effort未提供仍UNKNOWN。前輪Terra未受理、未計算；本次原C2正式受理，不另派Writer。
+
+## 兩輪完整研究已計算及驗收，待source CI
+10個新策略＋2個公平0050機械帳，3個策略假說，18帳獨立核對PASS；319組矩陣／15188個固定20日估值。三個新假說不採用，A無合格臂、B僅X000代理達標但落後同條件B0；配置前提不成立。完整582測試與package PASS。Writer仍在做Git／source CI與終態讀回，不宣稱完成停止。
