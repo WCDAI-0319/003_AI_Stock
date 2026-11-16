@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
 accepted_input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 使用者最新方向與本單界線
@@ -65,3 +65,7 @@ Roadmap Alignment Gate: PASS；整包直接完成基準驗證與後續可研究�
 ## 原 Writer 受理
 
 本回合核原 thread、前案停止、本機無研究在途及固定 INPUT blob，原 C2 單線受理；observed model／effort UNKNOWN。整包驗證與後續設計，不啟動未授權因子掃描。
+
+## 整包裁決與本機核驗
+
+總裁決RESTRICTED_PROXY_ONLY。A研究身份PASS／嚴格全天15檔FAIL（3日16檔）；B選定9模型帳hash、費稅、日曆／訊號、價格與NAV內部驗證PASS，舊滑價缺陷帳FAIL；C真實PIT／權益／隊列UNKNOWN且未過認證；D模型內比較可用、實盤外推FAIL。349與原12零股原件hash核符，原405/5961覆蓋重核；合成權益252事件、35筆>=5%、最高42.55%。零新增帳戶，復用同成本0050，後續A/B設計已連Roadmap。570 repo、5個adapter測試及package PASS；source CI待推送。

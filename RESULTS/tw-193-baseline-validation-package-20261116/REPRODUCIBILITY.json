@@ -1,0 +1,27 @@
+{
+  "period": "2017-2025",
+  "holdout": "2026_SEALED",
+  "new_accounts": 0,
+  "verdict": "RESTRICTED_PROXY_ONLY",
+  "outputs": {
+    "account_identities.json": "459644a44bb2b006a72f4b6afb431d73e3496060dacc2035975b9284176f2515",
+    "annual_accounts.csv": "88c9bf0a67a6dba9b2990b058d765adb9b6edc356c8d7c84ca23ef716dc6983f",
+    "audit.py": "160d3642cd1929d9d91afc738e8d1dc9bb4067103119fe4414c6af413dc81d98",
+    "audited_accounts.csv": "d1b28c88d5f2a48d68c5335ed399832b88517bb8ebb14d978d3acd6550a4bbd4",
+    "invalidated_results.csv": "c2935e142631db3f1afdde18f7b01c84e2cfc24c0709e19231b1fa413ed2a42b",
+    "NEXT_RESEARCH_DESIGN.md": "bd5798be6869aa22dc2accac23f0de9c4570ba5f2d24fac56ef357a86acee949",
+    "performance_comparison.csv": "c75d4f9bee04686deef3076107ca8028e607db5f990d42736e045534e3dc4f14",
+    "position_exceptions.csv": "a010306817ff2ff675d7365f260ad3848b95263f7d1863aeecfeb630932f889a",
+    "REPORT.md": "8e75bd5f383e3c19f49a78c574d8460070de69fcfebfd05a7182faae9b4c6d65",
+    "RESEARCH_SPEC.json": "925ff9b4bd3e005d403582c6e658f3242c7b6fa282d66387b2c3104e735ad183",
+    "synthetic_rights_exposure.csv": "1774b6370f35ec0c1a49f141ee2dc5635607acc9530969884aae1c12adc0341d",
+    "VALIDATION.json": "e2a2faa56512a0a4a0612e225ef8612fea38e62a09128efd09a9e81555ee5528"
+  },
+  "upstream": {
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/market_source_receipts.json": "965c3995312af8c349321b258138427e2b57b0b00a526a9279739081b57ee291",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/network_probe.json": "ac3f1b97bd66b4378319f585c1c0f3a160d94d6193bee301d0421a3e617481a9",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/valid_factor_accounts.csv": "9f3391a2d732da948641e7e97ad4947680bc197b5019c844154b3c454b5960f4",
+    "RESULTS/tw-193-loss-winner-source-attribution-20261113/RECONCILIATION.json": "41bc6af3acedc38d2451cbdbfc72ceaab8407c8d20dfc5fd29b67ddfd7e36d7b",
+    "RESULTS/tw-193-ignore-subshare-position-cap-20261112/position_limit_exceptions.csv": "cbfa8b1428122e86ee3c28cd35887f6deb15a4390cf58b52f37bb424ad5ac3f1"
+  }
+}

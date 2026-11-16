@@ -1,0 +1,11 @@
+{
+  "raws_verified": 349,
+  "baseline_intents": 5961,
+  "known_market": 405,
+  "source_missing": 5556,
+  "intent_notional_coverage": 0.049036937401152614,
+  "panel_sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+  "financial_vintage": "UNKNOWN_PIT_PROXY_UNCHANGED",
+  "new_accounts": 0,
+  "original_12_verified": 12
+}
