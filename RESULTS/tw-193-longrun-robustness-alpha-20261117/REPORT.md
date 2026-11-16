@@ -68,3 +68,5 @@ Plan B CAGR>75%：X000模型內79.95%為受限代理數字PASS，但低於B0 82.
 新增5項合成測試先因缺實作FAIL，再通過；完整582測試PASS（155.749秒），package PASS（726來源／17計算檔／4凍結profile；originals_checked=False，非重跑歷史研究）。18帳獨立股數／每股損益、每日NAV=現金+持股、累積淨現金流、訊號時點、逐筆費稅／限價／OHLC、最低T+2投影與容量PASS。主幹與紙上INPUT／STATE／排程／FREEZE／Champion不改。
 
 重現順序：run_longrun E/X 各000/011/111；ROUND2_ROUTE訓練檢查後EX三情境；TRAIN_SELECTION固定規則選X，補X001與0050 001/011；analyse_longrun → diagnose_longrun → postprocess。帳戶不允許覆寫，重現需另工作目錄；巨量帳在DATA/local，本目錄保存hash與摘要。正式source SHA、CI及真正停止由同TASK／STATE收尾。
+
+最終驗收：source **bfb18e1fa3cdbf2335b27e4b3cba585c2d263394** 的 [CI 43919234078](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43919234078) 已讀回success，tests／package步驟success；實際回執CI_RECEIPT.json。完成commit只記錄驗收與原Writer停止，不另稱closure CI。

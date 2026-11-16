@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行193驗證及Plan A淨勝率75%／Plan B CAGR>75%主線；前案84db993已證US弱勢加碼訊號冗餘、W現金過高、P只樂觀有效，且真實成交／權益與15檔例外未解。本單直接分辨執行模型與策略增量，再研究有別於舊W/U/P的新資訊。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
 accepted_input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
-completion_sha: null
+completion_sha: bfb18e1fa3cdbf2335b27e4b3cba585c2d263394
 research_executed: true
-ci: LOCAL_582_AND_PACKAGE_PASS_SOURCE_PENDING
+ci: PASS_SOURCE_43919234078
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 結論與取捨：延續主幹，執行與策略交叉推進
@@ -87,7 +87,7 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 ## 保存與驗收
 本單RESULTS只留一份TASK／STATE執行紀錄、一份REPORT、必要協定／機器可讀結果與來源hash，巨量raw／快取／逐日帳在DATA/local，不將私人持倉／帳戶／key進Git。程式使用現有研究入口與新工作版本，不改歷史FREEZE／原始計算身份。先對新增錯誤行為寫能失敗的必要合成檢查，再最小修正並驗；跑影響到的核帳／測試／package及原CI，缺CI記NOT_RUN，不因空CI停止獨立研究。完成保存source SHA、真正CI結論與Writer停止，再讀回遠端；CI與策略達標分開。無新LIVE／正式策略／紙上帳本／排程／Champion切換、無付費／增權、2026封存。現有實際持倉及2026已曝光資訊不進研究輸入。
 
-Roadmap Alignment Gate: PASS_MANUAL。直接完成本repo已定研究階段及前案具體負結果所需的候選實算／對照；不是為過關改階段、只修CI或只交下單設計。兩必填欄各一次、非空且在首個二級標題前；未執行本機publication-check，手工核格式／語意與發布範圍，ci: LOCAL_582_AND_PACKAGE_PASS_SOURCE_PENDING。
+Roadmap Alignment Gate: PASS_MANUAL。直接完成本repo已定研究階段及前案具體負結果所需的候選實算／對照；不是為過關改階段、只修CI或只交下單設計。兩必填欄各一次、非空且在首個二級標題前；未執行本機publication-check，手工核格式／語意與發布範圍，ci: PASS_SOURCE_43919234078。
 
 ## 一包工作分工與接續位置
 | 步驟／依賴 | 唯一負責／範圍 | 驗收 | 選路與實況 |
@@ -118,3 +118,9 @@ E截至2021禁止加碼353意圖，X改正目標21個持倉日，均非冗餘。
 
 ## 兩輪完整研究已計算及驗收，待source CI
 10個新策略＋2個公平0050機械帳，3個策略假說，18帳獨立核對PASS；319組矩陣／15188個固定20日估值。三個新假說不採用，A無合格臂、B僅X000代理達標但落後同條件B0；配置前提不成立。完整582測試與package PASS。Writer仍在做Git／source CI與終態讀回，不宣稱完成停止。
+
+## 最終驗收與真正停止
+completed_at_utc: 2026-11-16T17:35:53.014738+00:00
+source_sha: bfb18e1fa3cdbf2335b27e4b3cba585c2d263394
+source_ci: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43919234078
+兩輪3假說、10新策略及2公平機械帳；18帳獨立核對、582測試／package及精確source CI均PASS。矩陣319組、固定20日估值15188筆；完整新假說均不採用，A未達標／B只X000代理達標卻落後B0，無合格雙臂。原C2計算全部結束，停止研究寫入；本單COMPLETE是研究交付完成，不是績效目標／實股認證通過。權益／PIT／隊列與全天15缺口保留；不發下一研究單。純敘事closure[skip ci]引用source CI，不冒稱closure另跑CI。

@@ -3,7 +3,7 @@
 ## 2026-11-17 連續研究工作包：193執行穩健性與新進出場
 使用者要求「不要一直停，直接跑長期研究」。新[INPUT](../RESULTS/tw-193-longrun-robustness-alpha-20261117/INPUT.md)／[TASK](../RESULTS/tw-193-longrun-robustness-alpha-20261117/TASK.md)／[STATE](../RESULTS/tw-193-longrun-robustness-alpha-20261117/STATE.md)由原C_AIStock_2沿原thread接手；受理後在同一包連續做兩輪有限研究及必要修錯、交互／時間與成本穩健性，最多12個不同策略假說，負結果轉預定分支，無需每個小checkpoint另等GO。到整包實算與採納／拒絕結論才結案，真正外部權限／合法來源阻塞只停受影響分支；不以無限掃參取代研究。
 延續193主幹，對成交／合成權益假設與新進出場交叉；前案W/U/P精確負結果復用，不重做整包驗證或重掃10%風險。Plan A淨持倉勝率75%、B CAGR>75%仍是研究目標，未達標不改門檻，無雙臂不硬配。中央紙上INPUT／STATE保持原身份，本研究以獨立RESULTS入口受理。
-前案TASK／STATE已交付且writer_stopped:true；原端再核宿主在途。原thread C2已受理並完成兩輪、3個新假說／10個策略帳＋2個0050公平帳，18帳核對及582測試／package PASS，等待source CI／終態讀回；[REPORT](../RESULTS/tw-193-longrun-robustness-alpha-20261117/REPORT.md)。E/X/EX均不採用，無合格A/B雙臂。2026封存、正式帳本／排程／FREEZE／Champion／LIVE不切換。此節是當前工作入口，下方舊待受理／停止為歷史；真實進度以新TASK／STATE為準。
+前案TASK／STATE已交付且writer_stopped:true；原端再核宿主在途。原thread C2已受理並完成兩輪、3個新假說／10個策略帳＋2個0050公平帳，18帳核對及582測試／package PASS，source bfb18e1的CI 43919234078 success已讀回，本單COMPLETE、原C2停止研究寫入；[REPORT](../RESULTS/tw-193-longrun-robustness-alpha-20261117/REPORT.md)。E/X/EX均不採用，無合格A/B雙臂。2026封存、正式帳本／排程／FREEZE／Champion／LIVE不切換。此節是當前工作入口，下方舊待受理／停止為歷史；真實進度以新TASK／STATE為準。
 
 
 ## 2026-11-16 接續發布：193修正版基準＋新增風控＋A/B整包
