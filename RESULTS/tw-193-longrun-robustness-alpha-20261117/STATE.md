@@ -21,7 +21,7 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -30,18 +30,22 @@ research_budget_twd: 0
 - **預計交付**：延續193，連續完成成交／合成權益敏感度、有限新進出場假說及必要交互、時間穩健性與Plan A/B前緣；交完整連續帳及可採用／拒絕／尚不可辨識的結論，不以資料盤點或單輪無效結案。
 - **Roadmap 對應**：現行193驗證及Plan A淨勝率75%／Plan B CAGR>75%主線；前案84db993已證US弱勢加碼訊號冗餘、W現金過高、P只樂觀有效，且真實成交／權益與15檔例外未解。本單直接分辨執行模型與策略增量，再研究有別於舊W/U/P的新資訊。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
 本單已授權兩輪連續研究，原C_AIStock_2核宿主與最新main後接手；目前無新原生受理／開算證據。不是前案重跑，也沒有背景常駐執行已啟動的宣稱。研究過程在同TASK／STATE接續，整包驗收再結案。
+
+## 原生受理
+accepted_at_utc: 2026-11-16T17:16:53.999197+00:00
+同原thread、固定INPUT、最新main65b682a已核；無相同scope Python在途。當前模型由宿主指示為gpt-6.1-sol，effort未提供仍UNKNOWN。前輪Terra未受理、未計算；本次原C2正式受理，不另派Writer。

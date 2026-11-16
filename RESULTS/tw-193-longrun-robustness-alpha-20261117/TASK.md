@@ -21,7 +21,7 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：延續193，連續完成成交／合成權益敏感度、有限新進出場假說及必要交互、時間穩健性與Plan A/B前緣；交完整連續帳及可採用／拒絕／尚不可辨識的結論，不以資料盤點或單輪無效結案。
 - **Roadmap 對應**：現行193驗證及Plan A淨勝率75%／Plan B CAGR>75%主線；前案84db993已證US弱勢加碼訊號冗餘、W現金過高、P只樂觀有效，且真實成交／權益與15檔例外未解。本單直接分辨執行模型與策略增量，再研究有別於舊W/U/P的新資訊。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 結論與取捨：延續主幹，執行與策略交叉推進
 沿original_A_strong_recycle與193_holdings15_subshare_excluded_20261112，不重新尋找193或重做已完成整包驗證。前案REPORT、AUDIT、kpi、INFORMATION_DIAGNOSTICS、rights_materiality、position_exceptions、REPRODUCIBILITY及mechanisms.py／run_increment.py是最小證據入口。B0／W／U／P／WU／WUP已有精確結果直接復用。選擇「執行敏感度與新假說共同配對」：只補歷史原件會再次停在資料；只疊風控又會受共同偏差影響。本單兩者交叉，但資料缺口不阻擋不相依的模型內研究，所有結果保留RESTRICTED標籤。不得把111零股完全不成交當實際績效估計或真實下界。
@@ -81,7 +81,7 @@ REPORT以「本輪新增了什麼／哪些成立／哪些否證／193是否需�
 沿原thread唯一Writer、共享面板及完整帳務由一位計算者；先核宿主在途／本機／最新main及固定INPUT，再按DISPATCH_CONTRACT於實質修改／長計算前同步接受blob、RUNNING和真實時間。前案TASK／STATE均已完成且writer_stopped:true；其中native_host_status只表示前輪最後宿主回覆尚待完成／舊觀測，不能偽造宿主已idle，原端接手仍須核。不得並開相同scope Writer。
 reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK
 spawn_reason: NONE_SHARED_INPUTS_AND_SEQUENTIAL_CALCULATION
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 本環境可發布及讀回，沒有原C2/C11 thread喚起工具；不以Git文件或本包授權冒稱原生已開始。請求L3/SOL_HIGH用於已界定的研究整合，不冒稱effective或自動升級；若真需不同配置，先按原映射具名記原因／範圍與實際宿主證據，不改舊快照。工時／tokens／實付費率UNKNOWN。
 
 ## 保存與驗收
@@ -98,3 +98,7 @@ Roadmap Alignment Gate: PASS_MANUAL。直接完成本repo已定研究階段及�
 | 整包裁決與推送／依前項 | 同Writer；本單RESULTS | REPORT、hash、必要CI／停止讀回 | 工時及tokens UNKNOWN，不宣稱已啟動 |
 
 首次受理時以原生回執填實際時間、模型觀測與目前可恢復命令。普通進度留此TASK，不另造registry／watcher／逐小單。fix_priority: 必修；fix_reason: 使用者明確要求主線長包連續研究；governance_impact: 既有流程內擴充本研究範圍，舊INPUT與正式運行邊界保持。
+
+## 原生受理
+accepted_at_utc: 2026-11-16T17:16:53.999197+00:00
+同原thread、固定INPUT、最新main65b682a已核；無相同scope Python在途。當前模型由宿主指示為gpt-6.1-sol，effort未提供仍UNKNOWN。前輪Terra未受理、未計算；本次原C2正式受理，不另派Writer。
