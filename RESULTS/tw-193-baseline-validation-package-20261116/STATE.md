@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行193進攻策略驗證與落地；使用者11/16指定先一包驗證，再延續003研究Plan A勝率75%與Plan B CAGR>75%及風控配置。本單先交基準驗收，不把未驗績效當達標。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_STOPPED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
 accepted_input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
-completion_sha: null
+completion_sha: 3b91e15633852b14be9488496f61cce6d8d4fe11
 research_executed: true
-ci: SOURCE_PENDING
+ci: PASS_SOURCE_43801674606
 native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 接球
@@ -52,4 +52,8 @@ native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 整包裁決與本機核驗
 
-總裁決RESTRICTED_PROXY_ONLY。A研究身份PASS／嚴格全天15檔FAIL（3日16檔）；B選定9模型帳hash、費稅、日曆／訊號、價格與NAV內部驗證PASS，舊滑價缺陷帳FAIL；C真實PIT／權益／隊列UNKNOWN且未過認證；D模型內比較可用、實盤外推FAIL。349與原12零股原件hash核符，原405/5961覆蓋重核；合成權益252事件、35筆>=5%、最高42.55%。零新增帳戶，復用同成本0050，後續A/B設計已連Roadmap。570 repo、5個adapter測試及package PASS；source CI待推送。
+總裁決RESTRICTED_PROXY_ONLY。A研究身份PASS／嚴格全天15檔FAIL（3日16檔）；B選定9模型帳hash、費稅、日曆／訊號、價格與NAV內部驗證PASS，舊滑價缺陷帳FAIL；C真實PIT／權益／隊列UNKNOWN且未過認證；D模型內比較可用、實盤外推FAIL。349與原12零股原件hash核符，原405/5961覆蓋重核；合成權益252事件、35筆>=5%、最高42.55%。零新增帳戶，復用同成本0050，後續A/B設計已連Roadmap。570 repo、5個adapter測試及package PASS；來源CI #121通過。
+
+## 正式結案
+
+來源提交 `3b91e15633852b14be9488496f61cce6d8d4fe11`；[來源CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43801674606)由GitHub API按head_sha核實completed／success。總裁決僅受限代理，並非全項PASS；Plan A/B只交設計。原Writer完成並停止，未新增帳戶，2026封存及正式紙上帳／排程不動。
