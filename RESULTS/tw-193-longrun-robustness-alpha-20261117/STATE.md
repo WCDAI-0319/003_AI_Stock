@@ -1,0 +1,47 @@
+# tw-193-longrun-robustness-alpha-20261117
+
+task_id: tw-193-longrun-robustness-alpha-20261117
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: be167c9fba442122ae02d15c70190bd9b4025253
+predecessor_task_id: tw-193-repaired-baseline-risk-increment-20261116
+predecessor_state_blob_sha: de25bedc311f8bd093a56be947140bc3d86e08c2
+predecessor_task_blob_sha: 6a07cba32cf218731cf4a3fba87b756a736df899
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: bf8c5806f884b752c9e013ee6ca8e80b114f2b03
+spec_reference_sha: 07daa1c9db91b60b5fa37f861427af55f154def5
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 37eb5975ec1f5b4172a030087b6d2d45a36f8c88
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：延續193，連續完成成交／合成權益敏感度、有限新進出場假說及必要交互、時間穩健性與Plan A/B前緣；交完整連續帳及可採用／拒絕／尚不可辨識的結論，不以資料盤點或單輪無效結案。
+- **Roadmap 對應**：現行193驗證及Plan A淨勝率75%／Plan B CAGR>75%主線；前案84db993已證US弱勢加碼訊號冗餘、W現金過高、P只樂觀有效，且真實成交／權益與15檔例外未解。本單直接分辨執行模型與策略增量，再研究有別於舊W/U/P的新資訊。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+writer: null
+writer_stopped: true
+input_blob_sha: 494cafb65d7746fe89df1c6d25cbc43e7dc1d369
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
+native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+
+## 接球
+本單已授權兩輪連續研究，原C_AIStock_2核宿主與最新main後接手；目前無新原生受理／開算證據。不是前案重跑，也沒有背景常駐執行已啟動的宣稱。研究過程在同TASK／STATE接續，整包驗收再結案。

@@ -1,5 +1,11 @@
 # 目前狀態
 
+## 2026-11-17 連續研究工作包：193執行穩健性與新進出場
+使用者要求「不要一直停，直接跑長期研究」。新[INPUT](../RESULTS/tw-193-longrun-robustness-alpha-20261117/INPUT.md)／[TASK](../RESULTS/tw-193-longrun-robustness-alpha-20261117/TASK.md)／[STATE](../RESULTS/tw-193-longrun-robustness-alpha-20261117/STATE.md)由原C_AIStock_2沿原thread接手；受理後在同一包連續做兩輪有限研究及必要修錯、交互／時間與成本穩健性，最多12個不同策略假說，負結果轉預定分支，無需每個小checkpoint另等GO。到整包實算與採納／拒絕結論才結案，真正外部權限／合法來源阻塞只停受影響分支；不以無限掃參取代研究。
+延續193主幹，對成交／合成權益假設與新進出場交叉；前案W/U/P精確負結果復用，不重做整包驗證或重掃10%風險。Plan A淨持倉勝率75%、B CAGR>75%仍是研究目標，未達標不改門檻，無雙臂不硬配。中央紙上INPUT／STATE保持原身份，本研究以獨立RESULTS入口受理。
+前案TASK／STATE已交付且writer_stopped:true；原端再核宿主在途。新單PUBLISHED_NOT_ADMITTED，原生受理／開算UNKNOWN；本環境無原C2／C11 thread喚起工具，不把發布當已開跑。2026封存、正式帳本／排程／FREEZE／Champion／LIVE不切換。此節是當前工作入口，下方舊待受理／停止為歷史；真實進度以新TASK／STATE為準。
+
+
 ## 2026-11-16 接續發布：193修正版基準＋新增風控＋A/B整包
 前案整包驗證COMPLETE／原C2停止，裁決RESTRICTED_PROXY_ONLY保持。新[INPUT](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/INPUT.md)／[TASK](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/TASK.md)／[STATE](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/STATE.md)要求同包修可證規格／帳務差異、實算前夜美股／003職責／Williams共用風險增量及必要交互、交A/B前緣或未達標結論；不再只交驗證／設計。Plan A淨持倉週期勝率75%、Plan B CAGR>75%為目標，非成果。單筆5–15%只管新買／加碼，組合總額另登記研究設定。
 新研究已由原thread C_AIStock_2受理並完成10個新策略帳＋1個0050公平壓力帳，14帳獨立核對；source 84db993的[CI 43816924195](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/43816924195) success已讀回，本單COMPLETE、原C2停止寫入。A全未達75%淨勝率，B只有樂觀代理達標，無合格A/B雙臂，不採用新機制。中央紙上INPUT／STATE保持原bytes，研究接手從上述獨立INPUT；2026封存，正式帳本／排程／Champion不切換。舊帳結果／受理與FREEZE保持；[本輪REPORT](../RESULTS/tw-193-repaired-baseline-risk-increment-20261116/REPORT.md)為目前結果，覆蓋下方歷史待受理敘述。
