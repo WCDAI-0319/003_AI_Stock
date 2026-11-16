@@ -1,0 +1,9 @@
+{
+  "training_only": true,
+  "cutoff": "2021-12-31",
+  "E_changed_intents": 353,
+  "X_positive_targets_removed": 21,
+  "round2": "EX_000_EX_011_EX_111",
+  "rule": "PREDECLARED_BOTH_ACTIVE",
+  "outer_outcomes_used": false
+}
