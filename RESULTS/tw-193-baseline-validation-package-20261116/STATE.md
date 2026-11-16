@@ -30,18 +30,22 @@ research_budget_twd: 0
 - **預計交付**：一次完成舊003／193基準的整包驗證與可信度裁決，交唯一研究規格、有效績效對照、重大缺口及可接雙策略研究的範圍，避免逐小項反覆結案。
 - **Roadmap 對應**：現行193進攻策略驗證與落地；使用者11/16指定先一包驗證，再延續003研究Plan A勝率75%與Plan B CAGR>75%及風控配置。本單先交基準驗收，不把未驗績效當達標。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 接球
 前案完成並停止；原C2核宿主與INPUT後真受理，本單尚未開算。
+
+## 原 Writer 受理
+
+本回合核原 thread、前案停止、本機無研究在途及固定 INPUT blob，原 C2 單線受理；observed model／effort UNKNOWN。整包驗證與後續設計，不啟動未授權因子掃描。

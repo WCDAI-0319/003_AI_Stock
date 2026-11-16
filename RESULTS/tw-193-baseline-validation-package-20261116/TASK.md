@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：一次完成舊003／193基準的整包驗證與可信度裁決，交唯一研究規格、有效績效對照、重大缺口及可接雙策略研究的範圍，避免逐小項反覆結案。
 - **Roadmap 對應**：現行193進攻策略驗證與落地；使用者11/16指定先一包驗證，再延續003研究Plan A勝率75%與Plan B CAGR>75%及風控配置。本單先交基準驗收，不把未驗績效當達標。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 684cfc8cc138e91141d8a94a8426d05992cf673f
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_ADMITTED
 
 ## 使用者最新方向與本單界線
 延續本repo及原C2，復用193原策略及現行取消每日票上限／最多15檔研究版，不重選策略、不重建專案。先一包完成驗證，然後加入尚未驗證的新元素：前一晚美股市場、003自身G／I／M風控、Williams新買／加碼風險上限，目標提高完整持倉淨勝率；後續Plan A勝率75%、CAGR可有取捨，Plan B CAGR>75%、容許較低勝率，最後研究固定／風控動態配置。本單不開始無上限新因子搜尋；後續範圍寫回Roadmap並交可直接接續方案，普通驗證問題同單自行修完。
@@ -61,3 +61,7 @@ native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
 原C2唯一Writer，前案TASK／STATE停止已核；真接手前核本機在途、main、固定INPUT及原模型，先同步受理SHA與RUNNING。reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。L3/SOL_HIGH請求、observed UNKNOWN；不自動升級。驗證各步依賴同帳，維持單線，工時／tokens UNKNOWN；報告及必要明細集中本單。
 Roadmap Alignment Gate: PASS；整包直接完成基準驗證與後續可研究範圍裁決，非單純資料覆蓋／CI小單。手工核兩必填欄各一次非空且在首個二級標題前；未執行本機publication-check。相關測試、獨立核帳及source CI據實分列，純派工ci: NOT_RUN_DISPATCH_ONLY。
 2026封存、原紙上中央INPUT／STATE、正式帳本／排程／FREEZE／Champion保持；不付費／下單。宿主即時狀態待原端核；本環境無原thread呼叫工具，native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER，發布不是原生受理／開算。完工同TASK／STATE同步裁決、成果與真停止。
+
+## 原 Writer 受理
+
+本回合核原 thread、前案停止、本機無研究在途及固定 INPUT blob，原 C2 單線受理；observed model／effort UNKNOWN。整包驗證與後續設計，不啟動未授權因子掃描。
