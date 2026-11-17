@@ -1,0 +1,47 @@
+# tw-high-winrate-architecture-parameter-study-20261117
+
+task_id: tw-high-winrate-architecture-parameter-study-20261117
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: 994ba1ac103427a79554843e3f8e89526cd92c99
+predecessor_task_id: tw-193-longrun-robustness-alpha-20261117
+predecessor_state_blob_sha: bc382e3d09f8f1c0893259540839f2b875d0b1a6
+predecessor_task_blob_sha: 399638c1005cfc6858dd1f88dc9eebc8eba8f721
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 71196c05720f7c4c21ee755291b069a0c2804c0b
+spec_reference_sha: fb7d55af984af054713cbe55ac188155c9770da9
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 37eb5975ec1f5b4172a030087b6d2d45a36f8c88
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：原193、193模組調參版及獨立高勝率決策核心的完整配對研究；完成美股／市場狀態／進退出／Williams參數面、觸發與交易增量、穩定區／必要交互及時間成本驗證，交淨勝率75%目標是否可達及代價，不以單點無效否定整類方法。
+- **Roadmap 對應**：既定003雙策略及前夜美股／GIM／Williams方向。前案bfb18e1只完成E/X/EX三假說；前輪US僅一條件且0新增攔單、共用W僅10%、退出僅20日/-10%，未證193是天花板。使用者本輪明示派工003，要求每類方法深入fine tune，允許足以改變結構的設計；直接完成此研究增量。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+writer: null
+writer_stopped: true
+input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
+native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+
+## 接球
+原C2核本機／宿主在途與最新main後按固定INPUT受理，實質工作前同步RUNNING。本單範圍已授權，不逐小步驟問GO；發布尚不代表開算。中央紙上維護INPUT／STATE不變。

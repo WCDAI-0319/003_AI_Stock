@@ -1,5 +1,10 @@
 # C1 完整專案 Roadmap
 
+## 2026-11-17 新研究：高勝率架構與完整參數面
+使用者指出單一US條件／組合10%／20日虧10%不足以否定整個方向，明示派工003。新[INPUT](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/INPUT.md)／[TASK](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/TASK.md)／[STATE](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/STATE.md)要求比較原193、模組調參及獨立高勝率核心：完成G／美股／進退出／Williams家族參數面、鄰域細調、觸發熱圖、必要交互及時間成本驗證。無新增交易的接法先排冗餘，不以多帳數冒充研究深度；不繼承前單兩輪／12假說的停止配額，以預定範圍及穩定區證據驗收。
+前案COMPLETE／Writer停止且舊負結果保留；193尚未證為天花板。高勝率臂75%與進攻臂CAGR>75%是研究目標，必須連同盈虧比／尾部／未平倉與CAGR前緣評估。新單PUBLISHED_NOT_ADMITTED，原C2同thread唯一Writer，實際受理／開算UNKNOWN；此處無原thread喚起工具。研究獨立RESULTS入口，中央紙上INPUT／STATE、正式帳本／排程／FREEZE／Champion／LIVE保持，2026封存。此節優先於下方舊待受理敘事。
+
+
 ## 2026-11-17 連續研究工作包：193執行穩健性與新進出場
 使用者要求「不要一直停，直接跑長期研究」。新[INPUT](../RESULTS/tw-193-longrun-robustness-alpha-20261117/INPUT.md)／[TASK](../RESULTS/tw-193-longrun-robustness-alpha-20261117/TASK.md)／[STATE](../RESULTS/tw-193-longrun-robustness-alpha-20261117/STATE.md)由原C_AIStock_2沿原thread接手；受理後在同一包連續做兩輪有限研究及必要修錯、交互／時間與成本穩健性，最多12個不同策略假說，負結果轉預定分支，無需每個小checkpoint另等GO。到整包實算與採納／拒絕結論才結案，真正外部權限／合法來源阻塞只停受影響分支；不以無限掃參取代研究。
 延續193主幹，對成交／合成權益假設與新進出場交叉；前案W/U/P精確負結果復用，不重做整包驗證或重掃10%風險。Plan A淨持倉勝率75%、B CAGR>75%仍是研究目標，未達標不改門檻，無雙臂不硬配。中央紙上INPUT／STATE保持原身份，本研究以獨立RESULTS入口受理。
