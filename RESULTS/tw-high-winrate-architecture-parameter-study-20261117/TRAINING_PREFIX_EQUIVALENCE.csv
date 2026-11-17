@@ -1,0 +1,12 @@
+case,parent_training,verified_training,full,NAV_FEES_EXACT
+ATR,ATR_3_base_train_v1,ATR_3_base_verify_train_v1,ATR_3_base_full_000_v1,True
+COREA,COREA_0.02_3_train_v1,COREA_0.02_3_verify_train_v1,COREA_0.02_3_full_000_v1,True
+COREB,COREB_0.01_0_train_v1,COREB_0.01_0_verify_train_v1,COREB_0.01_0_full_000_v1,True
+FIXED,fixed_d20_l05_train_v1,FIXED_20_5.0_verify_train_v1,FIXED_20_5.0_full_000_v1,True
+G,G_60_3_train_v1,G_60_3_verify_train_v1,G_60_3_full_000_v1,True
+PEAK,PEAK_0.1_base_train_v1,PEAK_0.1_base_verify_train_v1,PEAK_0.1_base_full_000_v1,True
+US,US_5_40_half_train_v1,US_5_40_half_verify_train_v1,US_5_40_half_full_000_v1,True
+WILLIAMS,COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_train_v1,COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_verify_train_v1,COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_full_000_v1,True
+COREB_NAME5,COREB_0.01_0_train_v1,COREB_0.01_0_nr0.05_trNone_g0.02_verify_train_v1,COREB_0.01_0_nr0.05_trNone_g0.02_full_000_v1,True
+COREB_G,,COREB_0.01_0_G60c3_verify_train_v1,COREB_0.01_0_G60c3_full_000_v1,True
+COREB_US,,COREB_0.01_0_US5q40_half_verify_train_v1,COREB_0.01_0_US5q40_half_full_000_v1,True

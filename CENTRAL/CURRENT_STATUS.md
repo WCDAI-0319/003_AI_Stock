@@ -2,7 +2,7 @@
 
 ## 2026-11-17 新研究：高勝率架構與完整參數面
 使用者指出單一US條件／組合10%／20日虧10%不足以否定整個方向，明示派工003。新[INPUT](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/INPUT.md)／[TASK](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/TASK.md)／[STATE](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/STATE.md)要求比較原193、模組調參及獨立高勝率核心：完成G／美股／進退出／Williams家族參數面、鄰域細調、觸發熱圖、必要交互及時間成本驗證。無新增交易的接法先排冗餘，不以多帳數冒充研究深度；不繼承前單兩輪／12假說的停止配額，以預定範圍及穩定區證據驗收。
-前案COMPLETE／Writer停止且舊負結果保留；193尚未證為天花板。高勝率臂75%與進攻臂CAGR>75%是研究目標，必須連同盈虧比／尾部／未平倉與CAGR前緣評估。新單PUBLISHED_NOT_ADMITTED，原C2同thread唯一Writer，實際受理／開算UNKNOWN；此處無原thread喚起工具。研究獨立RESULTS入口，中央紙上INPUT／STATE、正式帳本／排程／FREEZE／Champion／LIVE保持，2026封存。此節優先於下方舊待受理敘事。
+前案COMPLETE／Writer停止且舊負結果保留；193尚未證為天花板。高勝率臂75%與進攻臂CAGR>75%是研究目標，必須連同盈虧比／尾部／未平倉與CAGR前緣評估。原C2同thread已受理並完成79格訓練／62交易路徑、33全期成本帳、39帳核對及588測試；[REPORT](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/REPORT.md)。無75%高勝率臂，保留193研究錨但不稱天花板；等待最終source CI／停止讀回。研究獨立RESULTS入口，中央紙上INPUT／STATE、正式帳本／排程／FREEZE／Champion／LIVE保持，2026封存。此節優先於下方舊待受理敘事。
 
 
 ## 2026-11-17 連續研究工作包：193執行穩健性與新進出場

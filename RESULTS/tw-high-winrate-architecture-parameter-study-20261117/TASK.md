@@ -40,7 +40,7 @@ input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 accepted_input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 completion_sha: null
 research_executed: true
-ci: CHECKPOINT_LOCAL_586_AND_PACKAGE_PASS_FINAL_PENDING
+ci: LOCAL_588_PACKAGE_AND_39_ACCOUNT_PASS_SOURCE_PENDING
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 目標、對照與範圍
@@ -96,7 +96,7 @@ reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_CHECK
 spawn_reason: NONE_SHARED_PANEL_AND_SINGLE_WRITER
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 本環境沒有原C2 thread喚起工具；發布不是原生已受理／開始。不得另開相同Writer掩蓋接線缺口。
-Roadmap Alignment Gate: PASS_MANUAL。交付直接完成既定雙策略／新因子及使用者明示的深入調參需求，不只交設計或CI；兩必填欄各一次、非空且位於首個二級標題前。未跑本機publication-check，不冒稱工具PASS；純派工ci: CHECKPOINT_LOCAL_586_AND_PACKAGE_PASS_FINAL_PENDING。
+Roadmap Alignment Gate: PASS_MANUAL。交付直接完成既定雙策略／新因子及使用者明示的深入調參需求，不只交設計或CI；兩必填欄各一次、非空且位於首個二級標題前。未跑本機publication-check，不冒稱工具PASS；純派工ci: LOCAL_588_PACKAGE_AND_39_ACCOUNT_PASS_SOURCE_PENDING。
 
 ## 原生受理
 accepted_at_utc: 2026-11-17T01:37:30.193414+00:00
@@ -121,3 +121,9 @@ B0風險分布17%/35%/42%額度不是新核心的已校準風險。新核心自�
 
 ## 訓練粗掃／細調可恢復checkpoint（未完成整包）
 S1固定退出12、G6、US18、ATR3、峰值3、獨立核心A/B各9＝60粗掃；G/US各3單層細調；新核心Williams5名額×2門檻及3共用額度＝13配對，共79個完整訓練格點。相同交易/零作用不當有效新增資訊。586測試與package PASS（不是策略採用證明）。目前11候選/交互已在FROZEN_OUTER_REGISTRY固定，每組先驗新程式訓練前綴，再跑000/001/011全期；run_outer.py正執行，DATA/local本單outer.log／outer_progress.json為實際在途位置。outer尚未全算完，不COMPLETE。剩餘：外層33帳、跨期/成本/2×2、獨立核帳、最終REPORT/KPI/CI/停止讀回；不另等GO。
+
+## 核帳器參數修復
+39帳獨立核對至Williams時，舊驗證器硬編碼10%總額造成錯誤拒絕。候選實際額度為其EXECUTION.json的total_risk；無共用總額者為單股限額，不當成10%組合。只修驗證器讀自身額度，不改交易／績效帳。前次log與已核episode原件保留，僅復用明確PASS且相同固定result sha的已核項，其餘繼續驗；不全量重播帳戶。
+
+## 整包交付已齊，待最終source CI／停止讀回
+79訓練格點(62條不同交易路徑)、11組凍結候選/交互×3成本共33全期新帳，11個機械前綴重現不算新策略；含6控制帳核39帳PASS。79訓練帳及96617先行loss決策核對PASS；固定20日38545批次、39帳時間與機會覆蓋、588測試及package PASS。所有預定階段已交REPORT，無75%高勝率臂、不採用新版本，不稱193天花板。原Writer仍做CI／Git收尾，尚未停止。

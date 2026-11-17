@@ -1,0 +1,18 @@
+{
+  "plan_A_target_winrate": 0.75,
+  "plan_B_target_cagr_strict_gt": 0.75,
+  "A_proxy_candidates": [],
+  "B_proxy_candidates": [
+    {
+      "mechanism": "B0",
+      "profile": "000"
+    },
+    {
+      "mechanism": "ATR",
+      "profile": "000"
+    }
+  ],
+  "allocation_status": "NO_ELIGIBLE_DISTINCT_A_B_PAIR",
+  "formal_certification": "RESTRICTED_PROXY_ONLY",
+  "CAGR_floor_for_A": "USER_UNSPECIFIED"
+}

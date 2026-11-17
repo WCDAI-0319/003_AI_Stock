@@ -1,0 +1,9 @@
+{
+  "liquidity_training_median_volume": 335300.0,
+  "cutoff": "2021-12-31",
+  "minimum_labels": 30,
+  "probe_recycle_source": "UNKNOWN_not_unique_cash_provenance",
+  "fixed20": "actual buy plus future synthetic unit marks net proportional hypothetical sale fees/tax; NOT actual exit",
+  "labels_for_training": "only episodes fully exited by cutoff",
+  "holdout2026": false
+}

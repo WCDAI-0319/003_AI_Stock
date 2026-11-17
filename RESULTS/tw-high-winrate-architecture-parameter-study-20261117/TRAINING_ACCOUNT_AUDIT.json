@@ -1,0 +1,555 @@
+[
+  {
+    "account": "ATR_1_base_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "180aac71c7222ec7c57a157c249198fac4abd9ec22534c9a667304b6a4249b85"
+  },
+  {
+    "account": "ATR_2_base_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "82ffaf706a599ca024a29ef0a37d38c59848ff9d7db561218975be413cba048f"
+  },
+  {
+    "account": "ATR_3_base_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "da7fbfd0ecbbdcb2d044c87c0e8b42c9c0e37b35e662950401120355a0b4f98b"
+  },
+  {
+    "account": "COREA_0.02_0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "70ad0200a6c7daf66d5fb11d1ca7d53f6848a3e6f515817edefe02dc967784e1"
+  },
+  {
+    "account": "COREA_0.02_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "03de75ec458977e9f7fa08c4475c4d4e88c0a0a488172df1983f69d11c1d7ff3"
+  },
+  {
+    "account": "COREA_0.02_5_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "149009ca803d8a5d54f456a0b2c48e37c78d09afc2b82473e76b41994af95d09"
+  },
+  {
+    "account": "COREA_0.05_0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "723928f2667ef523a3ab2465871df7c2ec751916f74ede44ded7d508602fe034"
+  },
+  {
+    "account": "COREA_0.05_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "2bb79c5907918281c24136942db9cb70d3787dcce36615a2a6e2b9e29f6675ff"
+  },
+  {
+    "account": "COREA_0.05_5_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "3a3a38982d7c8b32ca42168a2e368c36f85e6746fc95c020600e25e3d9b1b6c7"
+  },
+  {
+    "account": "COREA_0.08_0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "f0479f24374d03e39ad982530a8a128feb9191b638b05e9bf0ef947590bccd02"
+  },
+  {
+    "account": "COREA_0.08_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "77e054c0ca0e910d1fa0cefbad6a481a05bf29d9d4370009a90e6c653af1af22"
+  },
+  {
+    "account": "COREA_0.08_5_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "3a71d5cee7504c3b5e7aaecc4bb03a5c5ee5c9373ed755d93621bcd88f2adb6f"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.05_trNone_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.05_trNone_g0.0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.075_trNone_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.075_trNone_g0.0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.125_trNone_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.125_trNone_g0.0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.15_trNone_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.15_trNone_g0.0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "252452d561ec3d307c13b7d3b124060386460e56015d2f8900e23238516dfaf0"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.1_tr0.35067357646039066_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.1_tr0.425440959013441_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.1_trNone_g0.02_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_nr0.1_trNone_g0.0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae"
+  },
+  {
+    "account": "COREB_0.01_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "92a622738c5d6855b33bca371a127ad056539888c67136815c5ed46b5e96beea"
+  },
+  {
+    "account": "COREB_0.01_5_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "a61c086e4e07859141100e5d6e448b786a765321b99be0a2a6b59a6e668fcd19"
+  },
+  {
+    "account": "COREB_0.02_0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "c257c7bdc9273e169e2e088ab326e3ce86fe2e89a9e5ef54a99ad6778b329287"
+  },
+  {
+    "account": "COREB_0.02_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "9c89455b868560c012b42ad1aaada3fa0b194137de6ca7c4c800fb944c8b4aa9"
+  },
+  {
+    "account": "COREB_0.02_5_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "d115e507f690c03a0d9bb2a17cd86208f44d2c6b357b3b296e440460332a8f2c"
+  },
+  {
+    "account": "COREB_0_0_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "d5e5bef6726375d25fd8bdeba682a6b31ef42cf3205b4ae39b3392c5c1f07828"
+  },
+  {
+    "account": "COREB_0_3_r2_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "14f1c6b27f140e8d548a27f11bf26119a17b38075bafb6d63b88cb933d19f0cb"
+  },
+  {
+    "account": "COREB_0_5_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "4d309aa8635cca5e7f160366f77017b101944f43100f9c866e3f6e54a3acdd7b"
+  },
+  {
+    "account": "fixed_d10_l05_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "f85dca441363f3f458c679ae4bd1a982850422342fcdbf32ac4701a9d5e96988"
+  },
+  {
+    "account": "fixed_d10_l10_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "a13fdfc4a324b3737178751d4677307153bb7d86abf602747795e9a178d4c937"
+  },
+  {
+    "account": "fixed_d10_l15_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "6fadf865ee0dafc6c0fce64037812172558e15959d7c0bca9542b6067448fc37"
+  },
+  {
+    "account": "fixed_d20_l05_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "ac9e3878a0511d4a50bad04cad4c677b8c28aa93b3625de03b2f794a4f6a63f9"
+  },
+  {
+    "account": "fixed_d20_l10_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "97df32c99a3d2c047fa12464503f2338765bbb6fc08cd2458244a170fef64216"
+  },
+  {
+    "account": "fixed_d20_l15_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "006f688df1897748c221d494835419b09cffd3dcaf17e7d89d974bf57d3d801c"
+  },
+  {
+    "account": "fixed_d40_l05_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "9a12df29c75c54e0b5c7d447221867c84eeebab5ee123504a0b585bfd6bfb234"
+  },
+  {
+    "account": "fixed_d40_l10_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "9825fe2264aafdf9831cc31cfadfff9d3bfb137e944b9e32fc552db7828f97fe"
+  },
+  {
+    "account": "fixed_d40_l15_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "9825fe2264aafdf9831cc31cfadfff9d3bfb137e944b9e32fc552db7828f97fe"
+  },
+  {
+    "account": "fixed_d5_l05_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "a53119d0ae199a3878ab95a0bfaed260d9693f097bf659b11ed9b2ac45a1225b"
+  },
+  {
+    "account": "fixed_d5_l10_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "986ef756f063c58db991d1582562cef49b5a480811508c8f6d0e5faac36f0f87"
+  },
+  {
+    "account": "fixed_d5_l15_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "77952491d2eaa85157b1bf09bd3f0a592bb3815e52f235068b351d3c6aaa0a16"
+  },
+  {
+    "account": "G_120_1_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "c088bf95c38d34c939cceba2c53fd998b53d9f9bf8a1fce69bb66c03f30ab6bc"
+  },
+  {
+    "account": "G_120_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "c98187c03185c08467c9d159eb09d1d9ad30901bfb81fb446ff4355031568661"
+  },
+  {
+    "account": "G_20_1_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "a548b010eaa510f99ddc9ba6dd4b623bb8e51fac9b30639584a7060db57d3989"
+  },
+  {
+    "account": "G_20_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "e0a532ff87af78c1aa150d71961902608bd1cd4d21d670a58e14f175b12c117b"
+  },
+  {
+    "account": "G_40_1_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "0d4979a432060fc38745fdf9221f63d7289c739f6fec5460378be2d0018cca6c"
+  },
+  {
+    "account": "G_60_1_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "85be90157d0e31408a20cf39260060938819348890abbb74b1c713a65f31507a"
+  },
+  {
+    "account": "G_60_2_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "720db8489a65805e0a7318fb04b632f5fed428ab8b1d1610062e387e072bb374"
+  },
+  {
+    "account": "G_60_3_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "caad35871d118d58ab1c76c390395bcfbd4407b67c4b944890dd97c0a7bb3a48"
+  },
+  {
+    "account": "G_90_1_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "c647a930e9b492832bcd2284ce65ef562bfa724290946071a5f861608f7faac9"
+  },
+  {
+    "account": "PEAK_0.05_base_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "410e08daac42a0939437c0ed71b44b7f3bcf62536fd02a6ca2f9e97b5d66a2a8"
+  },
+  {
+    "account": "PEAK_0.15_base_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "94bb0823e40da2b6928709c5328c88fbeed3f0b4eb023276d69598498206084a"
+  },
+  {
+    "account": "PEAK_0.1_base_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "0664bfbcff63a5695a1765fcfa74c15472ac75d5abd9d89f9aa21fae41021283"
+  },
+  {
+    "account": "US_1_20_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "8343bf93d83814af1953247a624e34a0e76979c1342ab518c18a54414a04a611"
+  },
+  {
+    "account": "US_1_20_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "2d3b0b8f5ac83475c5a89b53b2c88cd66c9e91c57f533d8b285c9ac5c7f05628"
+  },
+  {
+    "account": "US_1_40_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "965d4f6f89704335210e649cc6e4b5889f57eb1cfcc230b3faf1719354ac3335"
+  },
+  {
+    "account": "US_1_40_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "1c618bbf419d874496d06a3a55acc01f55a5c393f11c6504e34a631bd279a44c"
+  },
+  {
+    "account": "US_1_60_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "9947d444209cb7086aef95c46c0f470dcb1ae1ff932d024852e552474cd5e294"
+  },
+  {
+    "account": "US_1_60_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "dbbcb4a94633fd01582e2aac602a4b08c83739e7033a487d964c4d268e79a39a"
+  },
+  {
+    "account": "US_3_20_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "c8bae69c7dd38da6b69f882d55f71a9395a0d799d657fa1fc02f22f8f0ee404a"
+  },
+  {
+    "account": "US_3_20_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "01b07bf27c7338bf75018b46b1fa5faa061cd1d34b56ecb8fba698f0a8d4e61a"
+  },
+  {
+    "account": "US_3_40_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "cde6919849a6d8bd4e079f0b674934e8b2895d8a495844e335670f5647e92856"
+  },
+  {
+    "account": "US_3_40_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "6327a45216788c090950aca1ed5254b674e80b322f43a011c8f875a09898d5d7"
+  },
+  {
+    "account": "US_3_60_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "a108abb81b63c6023088a7811e65bf3618b334f3aa01a6def13433426a346556"
+  },
+  {
+    "account": "US_3_60_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "b88d641d5015f7b6bbdc7b01089925b357b841391a89c8ff0bb8c8d4b51463b3"
+  },
+  {
+    "account": "US_4_40_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "8ebea015adecd5a863c1af48a2437960f79b779559a44dc4c2f3298dd500b6cb"
+  },
+  {
+    "account": "US_5_20_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "ef5979e935058e8ab3f4077db6dd9c3c50aef48ea7710d80eb377dfbca01e010"
+  },
+  {
+    "account": "US_5_20_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "64c73b9e55bb8e4089607861e69290e6753ec9f108b5a5b5fc8fa07642b51938"
+  },
+  {
+    "account": "US_5_30_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "472198377ae214c0feac2bf2332314e5c9d6f381fa61f9e53df2d41fadca80b1"
+  },
+  {
+    "account": "US_5_40_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "882c073474bb090e7105c0a7d0b80f71f44c57864aea7703eb3210ce69c54ebd"
+  },
+  {
+    "account": "US_5_40_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "b20459ace96268504904fe63a95a5e6b430338b88f64b89ecb8cf5babac424c4"
+  },
+  {
+    "account": "US_5_50_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "1d54d6fd8e85a9bb013fb6968b5431360cead733b864d4d0f7775d42186c5ae4"
+  },
+  {
+    "account": "US_5_60_half_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "b5ad30d115454dc731d68a1c7146254cc0e1eeb506d275d2dc396ad170b4573c"
+  },
+  {
+    "account": "US_5_60_stop_train_v1",
+    "rows": 1224,
+    "NAV_FEES_CASH_SIGNAL_T2": true,
+    "own_prior_completed_loss_verified": true,
+    "result_sha256": "022af75d8632d4ce14107617e92c74158d9bcec6302e5a7504a640c85363c2b2"
+  }
+]

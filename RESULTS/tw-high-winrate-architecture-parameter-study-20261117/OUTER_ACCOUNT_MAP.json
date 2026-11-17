@@ -1,0 +1,584 @@
+{
+  "ATR_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/ATR_3_base_full_000_v1",
+    "result_sha256": "5f50f391c3a79c1e38cb22798c87cf86f67f8add25d9edf59915a9d4029adb9d",
+    "training_verify": "ATR_3_base_verify_train_v1",
+    "params": {
+      "label": "ATR",
+      "parent": "ATR_3_base_train_v1",
+      "family": "ATR",
+      "args": [
+        "3",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "ATR_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/ATR_3_base_full_001_v1",
+    "result_sha256": "d4ff8eb1780ac2d5500ba8abb6ad06de94c94aea1fd5164fc15d4c8e10a474ab",
+    "training_verify": "ATR_3_base_verify_train_v1",
+    "params": {
+      "label": "ATR",
+      "parent": "ATR_3_base_train_v1",
+      "family": "ATR",
+      "args": [
+        "3",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "ATR_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/ATR_3_base_full_011_v1",
+    "result_sha256": "359ab02af173a0c90ae58923a9c9ec05e5da3b8f109a784b3361668e67927812",
+    "training_verify": "ATR_3_base_verify_train_v1",
+    "params": {
+      "label": "ATR",
+      "parent": "ATR_3_base_train_v1",
+      "family": "ATR",
+      "args": [
+        "3",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "COREA_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREA_0.02_3_full_000_v1",
+    "result_sha256": "5472b7d3c764e8ac0754a4c6961d25ef895c256e3b0bf6c77bbcbe197e2543a4",
+    "training_verify": "COREA_0.02_3_verify_train_v1",
+    "params": {
+      "label": "COREA",
+      "parent": "COREA_0.02_3_train_v1",
+      "family": "COREA",
+      "args": [
+        "0.02",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "COREA_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREA_0.02_3_full_001_v1",
+    "result_sha256": "2f9a72f8656f3cf069aca3035de35a355e395bb689dfe30a2a23d68836bfdb92",
+    "training_verify": "COREA_0.02_3_verify_train_v1",
+    "params": {
+      "label": "COREA",
+      "parent": "COREA_0.02_3_train_v1",
+      "family": "COREA",
+      "args": [
+        "0.02",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "COREA_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREA_0.02_3_full_011_v1",
+    "result_sha256": "1381c8578dd001e0966fdee2c8c07fbfeeb9c623d3cce626cb5e119143b5ea58",
+    "training_verify": "COREA_0.02_3_verify_train_v1",
+    "params": {
+      "label": "COREA",
+      "parent": "COREA_0.02_3_train_v1",
+      "family": "COREA",
+      "args": [
+        "0.02",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "COREB_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_full_000_v1",
+    "result_sha256": "58294c9868fce1a379f059f2acdd4094fc08995693543d3aa0e261a121ce829c",
+    "training_verify": "COREB_0.01_0_verify_train_v1",
+    "params": {
+      "label": "COREB",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "COREB_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_full_001_v1",
+    "result_sha256": "050627bf6e66ed01812136cc3cce71131d201843514e7b82af80e02d1a279f06",
+    "training_verify": "COREB_0.01_0_verify_train_v1",
+    "params": {
+      "label": "COREB",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "COREB_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_full_011_v1",
+    "result_sha256": "d128f363b71bbd34b9780137b70d9c190fc2fc36df2d45d11241d0484870bd38",
+    "training_verify": "COREB_0.01_0_verify_train_v1",
+    "params": {
+      "label": "COREB",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "FIXED_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/FIXED_20_5.0_full_000_v1",
+    "result_sha256": "98edf12db52f04dac30bb8c2ac9251ad70a8b63bdfa11e73631206d671b0af12",
+    "training_verify": "FIXED_20_5.0_verify_train_v1",
+    "params": {
+      "label": "FIXED",
+      "parent": "fixed_d20_l05_train_v1",
+      "family": "FIXED",
+      "args": [
+        "20",
+        "5.0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "FIXED_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/FIXED_20_5.0_full_001_v1",
+    "result_sha256": "e4664942683c3f73ffbac5464ab21a96f7edd4135fff2faada689461e8f7b0be",
+    "training_verify": "FIXED_20_5.0_verify_train_v1",
+    "params": {
+      "label": "FIXED",
+      "parent": "fixed_d20_l05_train_v1",
+      "family": "FIXED",
+      "args": [
+        "20",
+        "5.0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "FIXED_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/FIXED_20_5.0_full_011_v1",
+    "result_sha256": "45ddd6191df3b438490fc0d01ec68e35da258069064173898724cdd3e443fc3d",
+    "training_verify": "FIXED_20_5.0_verify_train_v1",
+    "params": {
+      "label": "FIXED",
+      "parent": "fixed_d20_l05_train_v1",
+      "family": "FIXED",
+      "args": [
+        "20",
+        "5.0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "G_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/G_60_3_full_000_v1",
+    "result_sha256": "26a7e12e295c1977369d619f0149f38cae6ceb36643373ebcbff42ec9d083ab8",
+    "training_verify": "G_60_3_verify_train_v1",
+    "params": {
+      "label": "G",
+      "parent": "G_60_3_train_v1",
+      "family": "G",
+      "args": [
+        "60",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "G_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/G_60_3_full_001_v1",
+    "result_sha256": "216c238af2240487d40b03f63d5237b318a4f4dc4addce3337ef201051a92b19",
+    "training_verify": "G_60_3_verify_train_v1",
+    "params": {
+      "label": "G",
+      "parent": "G_60_3_train_v1",
+      "family": "G",
+      "args": [
+        "60",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "G_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/G_60_3_full_011_v1",
+    "result_sha256": "c279815cf0f6a7ff949c614bc03b137b68725b0e8b24868ed27ab020f81ca885",
+    "training_verify": "G_60_3_verify_train_v1",
+    "params": {
+      "label": "G",
+      "parent": "G_60_3_train_v1",
+      "family": "G",
+      "args": [
+        "60",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "PEAK_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/PEAK_0.1_base_full_000_v1",
+    "result_sha256": "31d4b882add72def267b234b30d43cf01de620acbcfdf0a487459d70d869a020",
+    "training_verify": "PEAK_0.1_base_verify_train_v1",
+    "params": {
+      "label": "PEAK",
+      "parent": "PEAK_0.1_base_train_v1",
+      "family": "PEAK",
+      "args": [
+        "0.1",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "PEAK_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/PEAK_0.1_base_full_001_v1",
+    "result_sha256": "0ff89306f23f591fdfcbf012fcc371e41c4af547010108a1e7a54b4198b5b6d0",
+    "training_verify": "PEAK_0.1_base_verify_train_v1",
+    "params": {
+      "label": "PEAK",
+      "parent": "PEAK_0.1_base_train_v1",
+      "family": "PEAK",
+      "args": [
+        "0.1",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "PEAK_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/PEAK_0.1_base_full_011_v1",
+    "result_sha256": "80745745cd35d935281adfc573bd295bac49cc54be7f0a2bc033fcbfb7d1d865",
+    "training_verify": "PEAK_0.1_base_verify_train_v1",
+    "params": {
+      "label": "PEAK",
+      "parent": "PEAK_0.1_base_train_v1",
+      "family": "PEAK",
+      "args": [
+        "0.1",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "US_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/US_5_40_half_full_000_v1",
+    "result_sha256": "b12bbed017ad505ffd1c259f4a098cc1261e5f11c1a63a56edebe25f08f425d5",
+    "training_verify": "US_5_40_half_verify_train_v1",
+    "params": {
+      "label": "US",
+      "parent": "US_5_40_half_train_v1",
+      "family": "US",
+      "args": [
+        "5",
+        "40_half"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "US_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/US_5_40_half_full_001_v1",
+    "result_sha256": "e67c842f07ee4b735b0807883f3e3cbf31979425c7d63f73284b8f25597c9572",
+    "training_verify": "US_5_40_half_verify_train_v1",
+    "params": {
+      "label": "US",
+      "parent": "US_5_40_half_train_v1",
+      "family": "US",
+      "args": [
+        "5",
+        "40_half"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "US_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/US_5_40_half_full_011_v1",
+    "result_sha256": "5acc867cf2e00ebb2eea064d736897f327afda572fab0c9a2bfccac42a07b03e",
+    "training_verify": "US_5_40_half_verify_train_v1",
+    "params": {
+      "label": "US",
+      "parent": "US_5_40_half_train_v1",
+      "family": "US",
+      "args": [
+        "5",
+        "40_half"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "WILLIAMS_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_full_000_v1",
+    "result_sha256": "a10c2d05d56ab584c0f56f5ac129c52282dbcde59d52ec08e34d7d8099261df0",
+    "training_verify": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_verify_train_v1",
+    "params": {
+      "label": "WILLIAMS",
+      "parent": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--buy-gate",
+        "0.02",
+        "--total-risk",
+        "0.17235103657023637"
+      ],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "WILLIAMS_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_full_001_v1",
+    "result_sha256": "a9508caf6871e7bc6db6b189a9b4fd47d4d44c639910cf29d7f06c418af2288f",
+    "training_verify": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_verify_train_v1",
+    "params": {
+      "label": "WILLIAMS",
+      "parent": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--buy-gate",
+        "0.02",
+        "--total-risk",
+        "0.17235103657023637"
+      ],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "WILLIAMS_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_full_011_v1",
+    "result_sha256": "70adcd2a9ea32377c422afea4f61320823156bb04e4f70389306563af034104f",
+    "training_verify": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_verify_train_v1",
+    "params": {
+      "label": "WILLIAMS",
+      "parent": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--buy-gate",
+        "0.02",
+        "--total-risk",
+        "0.17235103657023637"
+      ],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    }
+  },
+  "COREB_NAME5_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_nr0.05_trNone_g0.02_full_000_v1",
+    "result_sha256": "6a684330e9a42e95233f739d327fab1686ad605851a4b328e907be22d7b92310",
+    "training_verify": "COREB_0.01_0_nr0.05_trNone_g0.02_verify_train_v1",
+    "params": {
+      "label": "COREB_NAME5",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        ".05"
+      ],
+      "reason": "training nonbinding name5 cannot prove future nonbinding; extreme outer sensitivity; 0/2 gate structurally redundant for first6.67% targets"
+    }
+  },
+  "COREB_NAME5_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_nr0.05_trNone_g0.02_full_001_v1",
+    "result_sha256": "9057e9b76988022e8ebcfc9df2321880ee172652e517587e505f77e81c73d4f4",
+    "training_verify": "COREB_0.01_0_nr0.05_trNone_g0.02_verify_train_v1",
+    "params": {
+      "label": "COREB_NAME5",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        ".05"
+      ],
+      "reason": "training nonbinding name5 cannot prove future nonbinding; extreme outer sensitivity; 0/2 gate structurally redundant for first6.67% targets"
+    }
+  },
+  "COREB_NAME5_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_nr0.05_trNone_g0.02_full_011_v1",
+    "result_sha256": "d128f363b71bbd34b9780137b70d9c190fc2fc36df2d45d11241d0484870bd38",
+    "training_verify": "COREB_0.01_0_nr0.05_trNone_g0.02_verify_train_v1",
+    "params": {
+      "label": "COREB_NAME5",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        ".05"
+      ],
+      "reason": "training nonbinding name5 cannot prove future nonbinding; extreme outer sensitivity; 0/2 gate structurally redundant for first6.67% targets"
+    }
+  },
+  "COREB_G_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_G60c3_full_000_v1",
+    "result_sha256": "8f174e3dcf997a1863a53cb3715161e733b8a614616110a1384e9cefebe460c7",
+    "training_verify": "COREB_0.01_0_G60c3_verify_train_v1",
+    "params": {
+      "label": "COREB_G",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-g",
+        "60",
+        "3"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    }
+  },
+  "COREB_G_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_G60c3_full_001_v1",
+    "result_sha256": "9f8e04a94bae2fa96cfe69481596cd22cd35062f226ed35e2562f8957232a243",
+    "training_verify": "COREB_0.01_0_G60c3_verify_train_v1",
+    "params": {
+      "label": "COREB_G",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-g",
+        "60",
+        "3"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    }
+  },
+  "COREB_G_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_G60c3_full_011_v1",
+    "result_sha256": "d16573de2c28d1e90a5c99d3aec138a3313def5b986642f0028cfa2cb0b5e646",
+    "training_verify": "COREB_0.01_0_G60c3_verify_train_v1",
+    "params": {
+      "label": "COREB_G",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-g",
+        "60",
+        "3"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    }
+  },
+  "COREB_US_000": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_US5q40_half_full_000_v1",
+    "result_sha256": "b8c0e8bd6a442d45c305573789d539874ee230d2f56f050a744299f11e4d73da",
+    "training_verify": "COREB_0.01_0_US5q40_half_verify_train_v1",
+    "params": {
+      "label": "COREB_US",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    }
+  },
+  "COREB_US_001": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_US5q40_half_full_001_v1",
+    "result_sha256": "016e10d0bc03b6ca34384c6b4d22ed9caa4916e77c88abdb40dc1d4347b05fd4",
+    "training_verify": "COREB_0.01_0_US5q40_half_verify_train_v1",
+    "params": {
+      "label": "COREB_US",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    }
+  },
+  "COREB_US_011": {
+    "path": "DATA/local/tw-high-winrate-architecture-parameter-study-20261117/COREB_0.01_0_US5q40_half_full_011_v1",
+    "result_sha256": "d49b35720704f512780704c41efa92544be7119efa2c3b4a797923d5ec400830",
+    "training_verify": "COREB_0.01_0_US5q40_half_verify_train_v1",
+    "params": {
+      "label": "COREB_US",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    }
+  }
+}
