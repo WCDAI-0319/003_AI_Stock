@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 accepted_input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: CHECKPOINT_LOCAL_586_AND_PACKAGE_PASS_FINAL_PENDING
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 目標、對照與範圍
@@ -96,7 +96,7 @@ reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_CHECK
 spawn_reason: NONE_SHARED_PANEL_AND_SINGLE_WRITER
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 本環境沒有原C2 thread喚起工具；發布不是原生已受理／開始。不得另開相同Writer掩蓋接線缺口。
-Roadmap Alignment Gate: PASS_MANUAL。交付直接完成既定雙策略／新因子及使用者明示的深入調參需求，不只交設計或CI；兩必填欄各一次、非空且位於首個二級標題前。未跑本機publication-check，不冒稱工具PASS；純派工ci: NOT_RUN_DISPATCH_ONLY。
+Roadmap Alignment Gate: PASS_MANUAL。交付直接完成既定雙策略／新因子及使用者明示的深入調參需求，不只交設計或CI；兩必填欄各一次、非空且位於首個二級標題前。未跑本機publication-check，不冒稱工具PASS；純派工ci: CHECKPOINT_LOCAL_586_AND_PACKAGE_PASS_FINAL_PENDING。
 
 ## 原生受理
 accepted_at_utc: 2026-11-17T01:37:30.193414+00:00
@@ -112,3 +112,12 @@ S5新核心：股票資格沿原歷史eligible，候選不沿B0名單。A：指�
 S6 Williams：舊單股五級×2%門檻精確復用；新核心入圍後才配自己已退出週期估計的風險，至少20筆且有正虧損才READY。共用額度先由訓練B0每日曝險×先前maxloss分布的25/50/75百分位形成3級（不得引用未來週期），記設定而非使用者額度。存量先占額、跨票/同股共用，不預支未成交賣單、不強制削存量。
 fine tune只在各家族訓練穩定區相鄰尺度中點一層；每家族至多3區，無區即完整負邊界。必要交互為入圍入口/退出×入圍G/US的2×2，以及新核心×Williams/買入門檻；所有變更帳自身連續計算。尚未實作/未跑格點均保持PENDING，不因S1結束而結案。
 當前階段：S1 runner與訓練固定損失全表；之後S2→S3→S4→S5→S6→穩定區/交互→外層/成本→核帳/CI。中央紙上bytes不動。此同TASK接續，不另開研究單。
+
+## 可恢復錯誤記錄
+S1已完成12格並驗20/-10與前案訓練前綴精確相符。G6/US18/ATR3/峰值3訓練粗掃已完成。核心A9格與核心B首格完成。新增參數身份寫入隔離cost env漏傳FAMILY，B的0/3設定在保存摘要前失敗；其原result.pkl留原failed partial folder，不刪／不冒稱完整帳。修env後用相同參數r2新身份重算，記此為機械恢復而非新增假說。source hash逐帳舊批次未全部捕獲；最終入圍者須凍結程式後驗訓練前綴，再做外層，不能將舊source字段升格為完整新程式證明。
+
+## Williams觸發範圍核對
+B0風險分布17%/35%/42%額度不是新核心的已校準風險。新核心自身盤前存量×先前完結loss的訓練分布另存CORE_RISK_RANGE；若原3額度全部不bind，保留原格點並只補該核心25/50/75分位三點，修正無觸發範圍而非靠收益挑額度。沒有看外層；此後不再無界擴額度。單股5–15%及有/無2%目前重複帳不當新增資訊。
+
+## 訓練粗掃／細調可恢復checkpoint（未完成整包）
+S1固定退出12、G6、US18、ATR3、峰值3、獨立核心A/B各9＝60粗掃；G/US各3單層細調；新核心Williams5名額×2門檻及3共用額度＝13配對，共79個完整訓練格點。相同交易/零作用不當有效新增資訊。586測試與package PASS（不是策略採用證明）。目前11候選/交互已在FROZEN_OUTER_REGISTRY固定，每組先驗新程式訓練前綴，再跑000/001/011全期；run_outer.py正執行，DATA/local本單outer.log／outer_progress.json為實際在途位置。outer尚未全算完，不COMPLETE。剩餘：外層33帳、跨期/成本/2×2、獨立核帳、最終REPORT/KPI/CI/停止讀回；不另等GO。

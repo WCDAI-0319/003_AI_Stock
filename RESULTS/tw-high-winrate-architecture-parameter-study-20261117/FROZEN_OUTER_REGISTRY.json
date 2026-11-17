@@ -1,0 +1,165 @@
+{
+  "training_cutoff": "2021-12-31",
+  "outer_diagnostic": "2022-2023",
+  "outer_sensitivity": "2024-2025",
+  "no_outer_seen": true,
+  "selection": "only training; no re-selection after outer",
+  "cases": [
+    {
+      "label": "ATR",
+      "parent": "ATR_3_base_train_v1",
+      "family": "ATR",
+      "args": [
+        "3",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "COREA",
+      "parent": "COREA_0.02_3_train_v1",
+      "family": "COREA",
+      "args": [
+        "0.02",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "COREB",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "FIXED",
+      "parent": "fixed_d20_l05_train_v1",
+      "family": "FIXED",
+      "args": [
+        "20",
+        "5.0"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "G",
+      "parent": "G_60_3_train_v1",
+      "family": "G",
+      "args": [
+        "60",
+        "3"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "PEAK",
+      "parent": "PEAK_0.1_base_train_v1",
+      "family": "PEAK",
+      "args": [
+        "0.1",
+        "base"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "US",
+      "parent": "US_5_40_half_train_v1",
+      "family": "US",
+      "args": [
+        "5",
+        "40_half"
+      ],
+      "extras": [],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "WILLIAMS",
+      "parent": "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--buy-gate",
+        "0.02",
+        "--total-risk",
+        "0.17235103657023637"
+      ],
+      "reason": "training max win, then expectancy, then CAGR; diagnostic if no joint improvement"
+    },
+    {
+      "label": "COREB_NAME5",
+      "parent": "COREB_0.01_0_train_v1",
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        ".05"
+      ],
+      "reason": "training nonbinding name5 cannot prove future nonbinding; extreme outer sensitivity; 0/2 gate structurally redundant for first6.67% targets"
+    },
+    {
+      "label": "COREB_G",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-g",
+        "60",
+        "3"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    },
+    {
+      "label": "COREB_US",
+      "parent": null,
+      "family": "COREB",
+      "args": [
+        "0.01",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "reason": "preregistered entry-architecture x G/US 2x2 with B0 and module-only controls"
+    }
+  ],
+  "profiles": [
+    "000",
+    "001",
+    "011"
+  ],
+  "source_hashes": {
+    "freeze_outer.py": "4e1c5bda52dfb558a2a72b9696b21e9fc0ee3fdec65387353443b3aed32d64ea",
+    "independent_core.py": "db10120aa5b425b6659420fdd10586193430ec970d67718bd0a1711101feb4dd",
+    "policy.py": "6fc01d38d92875b957541c7b9cbe27b22f8c9f1dcef6556016e01917e053f635",
+    "run_selected.py": "a801afd689b5719f7d06e9d81b014e726903960893d2b68991fcc41fd7e76c5a",
+    "select_training.py": "e02bc2553421252d6be2690f4414dfa4bfb3765cf79c5a0c7ddddd8322eea4fb",
+    "summarize_training.py": "442cdd0178b93e2cfbd3711a98e9ec5d23b303ab69ffa0b95d46a69f23c6c245",
+    "test_core.py": "facba56362051b40fbdd6e11ebe070a1b52f4ba6af304720190971dccd570c21",
+    "test_training.py": "bea1b19ca39060462445a27f17d2cbeaae0c0d49e380684f08ccb69f6b7748cd",
+    "train_fixed.py": "ed61dce7a699b3d9a6b6155a46ce04666933101e14526ea15cb77bbd29a815c9",
+    "train_grid.py": "19904e6b128097454cd305d884f7761637b462e3274b7f582ed011cb2e5e29a4"
+  }
+}

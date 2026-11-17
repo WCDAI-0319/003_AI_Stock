@@ -1,0 +1,476 @@
+{
+  "ATR_1_base_train_v1": {
+    "result_sha256": "180aac71c7222ec7c57a157c249198fac4abd9ec22534c9a667304b6a4249b85",
+    "daily_sha256": "be8e9a27b119b34f36c794a258037e6159e4f0bfd09667a6da504d071a35127b",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "ATR_2_base_train_v1": {
+    "result_sha256": "82ffaf706a599ca024a29ef0a37d38c59848ff9d7db561218975be413cba048f",
+    "daily_sha256": "3c3ad1b09f789cb1c49a4bf94b928a536fba3907b3bec0e2fbf89cd6e9a5f87f",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "ATR_3_base_train_v1": {
+    "result_sha256": "da7fbfd0ecbbdcb2d044c87c0e8b42c9c0e37b35e662950401120355a0b4f98b",
+    "daily_sha256": "857e012489795bac153f9a04877f7508964ec89d5896367dbc823c32a8aa8b9b",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.02_0_train_v1": {
+    "result_sha256": "70ad0200a6c7daf66d5fb11d1ca7d53f6848a3e6f515817edefe02dc967784e1",
+    "daily_sha256": "1783ae0928fd2219fe2b6679bc3f7836950213a608ec06934fbcae52456a8008",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.02_3_train_v1": {
+    "result_sha256": "03de75ec458977e9f7fa08c4475c4d4e88c0a0a488172df1983f69d11c1d7ff3",
+    "daily_sha256": "c42109b8296ad2774a1437b071ff9ddccc7bc1688464867ae9f04c14d33e33f0",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.02_5_train_v1": {
+    "result_sha256": "149009ca803d8a5d54f456a0b2c48e37c78d09afc2b82473e76b41994af95d09",
+    "daily_sha256": "d147a56472d25e968c5af3fb6132af8e2598980beef6cefe3056c21f50c2dcda",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.05_0_train_v1": {
+    "result_sha256": "723928f2667ef523a3ab2465871df7c2ec751916f74ede44ded7d508602fe034",
+    "daily_sha256": "74d168afd63011c91a62c77af22d6880c93f41688a1234e80e5d0d95f7ad9eb0",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.05_3_train_v1": {
+    "result_sha256": "2bb79c5907918281c24136942db9cb70d3787dcce36615a2a6e2b9e29f6675ff",
+    "daily_sha256": "f83431306491481f3619857e71310ed8b671551be6a012be3972de9a616245ad",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.05_5_train_v1": {
+    "result_sha256": "3a3a38982d7c8b32ca42168a2e368c36f85e6746fc95c020600e25e3d9b1b6c7",
+    "daily_sha256": "8e84b1070a275702c771413d0c957880deac943d4def8b60d1cb9879a3483928",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.08_0_train_v1": {
+    "result_sha256": "f0479f24374d03e39ad982530a8a128feb9191b638b05e9bf0ef947590bccd02",
+    "daily_sha256": "7182ff4b56fe6281fd4d2f2b4445724eee7fd19a4e774c835560d9cea13cc620",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.08_3_train_v1": {
+    "result_sha256": "77e054c0ca0e910d1fa0cefbad6a481a05bf29d9d4370009a90e6c653af1af22",
+    "daily_sha256": "553fddf4706544fcddb2e5ce8246e88dae3ca53de53e764f9813c546829f5d56",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREA_0.08_5_train_v1": {
+    "result_sha256": "3a71d5cee7504c3b5e7aaecc4bb03a5c5ee5c9373ed755d93621bcd88f2adb6f",
+    "daily_sha256": "553fddf4706544fcddb2e5ce8246e88dae3ca53de53e764f9813c546829f5d56",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.05_trNone_g0.02_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.05_trNone_g0.0_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.075_trNone_g0.02_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.075_trNone_g0.0_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.125_trNone_g0.02_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.125_trNone_g0.0_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.15_trNone_g0.02_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.15_trNone_g0.0_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.1_tr0.17235103657023637_g0.02_train_v1": {
+    "result_sha256": "252452d561ec3d307c13b7d3b124060386460e56015d2f8900e23238516dfaf0",
+    "daily_sha256": "c38e5c7d6a10264b5db8017c3b07e423bf86fb3ecd829715a64aa1d0a7165d4f",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.1_tr0.35067357646039066_g0.02_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.1_tr0.425440959013441_g0.02_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.1_trNone_g0.02_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_nr0.1_trNone_g0.0_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_0_train_v1": {
+    "result_sha256": "e92a2a7dec8fdc38cbfa93e24df29b7b38a4593f00b4afdb6e4fff1b5905b2ae",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_3_train_v1": {
+    "result_sha256": "92a622738c5d6855b33bca371a127ad056539888c67136815c5ed46b5e96beea",
+    "daily_sha256": "6f964296e36cf65e9b0499ee46164634de4f1276c8f71b4f8ba39026b752a69a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.01_5_train_v1": {
+    "result_sha256": "a61c086e4e07859141100e5d6e448b786a765321b99be0a2a6b59a6e668fcd19",
+    "daily_sha256": "ebc6f4d745c65f8e7bd98f9e506c6b4e0016abaf9e73d4a771d91df4a2b798ae",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.02_0_train_v1": {
+    "result_sha256": "c257c7bdc9273e169e2e088ab326e3ce86fe2e89a9e5ef54a99ad6778b329287",
+    "daily_sha256": "bcb9b197ac3a9e8b079c1b179c056b372e578fdd9cd93ebd545af483177e4234",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.02_3_train_v1": {
+    "result_sha256": "9c89455b868560c012b42ad1aaada3fa0b194137de6ca7c4c800fb944c8b4aa9",
+    "daily_sha256": "bcb9b197ac3a9e8b079c1b179c056b372e578fdd9cd93ebd545af483177e4234",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0.02_5_train_v1": {
+    "result_sha256": "d115e507f690c03a0d9bb2a17cd86208f44d2c6b357b3b296e440460332a8f2c",
+    "daily_sha256": "07adbd87cae2e648ef15ee2d5472225bc3b657e41d599defba39281626767d6a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0_0_train_v1": {
+    "result_sha256": "d5e5bef6726375d25fd8bdeba682a6b31ef42cf3205b4ae39b3392c5c1f07828",
+    "daily_sha256": "ca08f8faacfd4990506d53037f1294408d94a106c16c02a8b06d9e12ccdeb834",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0_3_r2_train_v1": {
+    "result_sha256": "14f1c6b27f140e8d548a27f11bf26119a17b38075bafb6d63b88cb933d19f0cb",
+    "daily_sha256": "ca08f8faacfd4990506d53037f1294408d94a106c16c02a8b06d9e12ccdeb834",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "COREB_0_5_train_v1": {
+    "result_sha256": "4d309aa8635cca5e7f160366f77017b101944f43100f9c866e3f6e54a3acdd7b",
+    "daily_sha256": "8a0ea72aa62328369781f3318bb77c8044fefdd3d6cf1fbefc76032a26127dc6",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d10_l05_train_v1": {
+    "result_sha256": "f85dca441363f3f458c679ae4bd1a982850422342fcdbf32ac4701a9d5e96988",
+    "daily_sha256": "960c6d0ca00b41c347002e4377cda57e78f0b56c14fa2972af8def7d746d1b1c",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d10_l10_train_v1": {
+    "result_sha256": "a13fdfc4a324b3737178751d4677307153bb7d86abf602747795e9a178d4c937",
+    "daily_sha256": "f43b54cb805997b4592af4cb8f77373ee0194eb78badd4b9b818527d68d77902",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d10_l15_train_v1": {
+    "result_sha256": "6fadf865ee0dafc6c0fce64037812172558e15959d7c0bca9542b6067448fc37",
+    "daily_sha256": "fe92dc6f59bdda7e26278f7b9897967f23bfbb9a01ead1cff397d513523b5810",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d20_l05_train_v1": {
+    "result_sha256": "ac9e3878a0511d4a50bad04cad4c677b8c28aa93b3625de03b2f794a4f6a63f9",
+    "daily_sha256": "68135c07a171afa19e8a25779a068c4e963b064d4f9e9c18a0255bd120f05302",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d20_l10_train_v1": {
+    "result_sha256": "97df32c99a3d2c047fa12464503f2338765bbb6fc08cd2458244a170fef64216",
+    "daily_sha256": "a13a1ff2f1c2c0a7d5b51d0a8b13abea0284ac3630f82d90cb797a088f34bbce",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d20_l15_train_v1": {
+    "result_sha256": "006f688df1897748c221d494835419b09cffd3dcaf17e7d89d974bf57d3d801c",
+    "daily_sha256": "819cb588293268ea53933e2da9504671e1e40191b659a347228fc027890786aa",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d40_l05_train_v1": {
+    "result_sha256": "9a12df29c75c54e0b5c7d447221867c84eeebab5ee123504a0b585bfd6bfb234",
+    "daily_sha256": "2eb6fa44bf0b1e4cf08953554e503467c4272c4a4385b7c9631cc25663f8f7ac",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d40_l10_train_v1": {
+    "result_sha256": "9825fe2264aafdf9831cc31cfadfff9d3bfb137e944b9e32fc552db7828f97fe",
+    "daily_sha256": "351c5ba83dd2222e6549208def1dc2c8040b0887ca4ccd69e8c770cce1293ba3",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d40_l15_train_v1": {
+    "result_sha256": "9825fe2264aafdf9831cc31cfadfff9d3bfb137e944b9e32fc552db7828f97fe",
+    "daily_sha256": "351c5ba83dd2222e6549208def1dc2c8040b0887ca4ccd69e8c770cce1293ba3",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d5_l05_train_v1": {
+    "result_sha256": "a53119d0ae199a3878ab95a0bfaed260d9693f097bf659b11ed9b2ac45a1225b",
+    "daily_sha256": "b117067342616958325898c61ffa92d09f11001ee019a32d0d6bdc83dd9d8bdd",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d5_l10_train_v1": {
+    "result_sha256": "986ef756f063c58db991d1582562cef49b5a480811508c8f6d0e5faac36f0f87",
+    "daily_sha256": "edde6e26048821e913c01009d37ca5221584bb8188ea04dc222949e7995c94f3",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "fixed_d5_l15_train_v1": {
+    "result_sha256": "77952491d2eaa85157b1bf09bd3f0a592bb3815e52f235068b351d3c6aaa0a16",
+    "daily_sha256": "5fe0a0de42d33f7a3e36ba145670d26f0eac7e48d1820feb8a3653ca47d3f258",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_120_1_train_v1": {
+    "result_sha256": "c088bf95c38d34c939cceba2c53fd998b53d9f9bf8a1fce69bb66c03f30ab6bc",
+    "daily_sha256": "1e2af3c036b9160d82752cd866cf75d3eac4eb73baf39db0d94819195d3db2f9",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_120_3_train_v1": {
+    "result_sha256": "c98187c03185c08467c9d159eb09d1d9ad30901bfb81fb446ff4355031568661",
+    "daily_sha256": "ac97139b49e53532c9794f137e653c325506cb57d3f4e3c8cc6cceeb712f9a6a",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_20_1_train_v1": {
+    "result_sha256": "a548b010eaa510f99ddc9ba6dd4b623bb8e51fac9b30639584a7060db57d3989",
+    "daily_sha256": "75ff8100614e5519be65686064e571d3d2223939f1f983b47cc6173b413cfe94",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_20_3_train_v1": {
+    "result_sha256": "e0a532ff87af78c1aa150d71961902608bd1cd4d21d670a58e14f175b12c117b",
+    "daily_sha256": "ada827ff05a6c8ce206a643216aebcbbe273964cf834cc484b737ccafdeb6ed1",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_40_1_train_v1": {
+    "result_sha256": "0d4979a432060fc38745fdf9221f63d7289c739f6fec5460378be2d0018cca6c",
+    "daily_sha256": "6521c11fe61a118898d0133622b4316b900e4ba2725e2dfa3e0285c1fa2f45a1",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_60_1_train_v1": {
+    "result_sha256": "85be90157d0e31408a20cf39260060938819348890abbb74b1c713a65f31507a",
+    "daily_sha256": "ea2f6a75e05cbaacfbc236e331b4bbee3d7125a1821b0d0c8035e91b3c3538e2",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_60_2_train_v1": {
+    "result_sha256": "720db8489a65805e0a7318fb04b632f5fed428ab8b1d1610062e387e072bb374",
+    "daily_sha256": "713d40034debb4de67dc9011ee57305f5760505d0d8819aad26057e6a77fe1ad",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_60_3_train_v1": {
+    "result_sha256": "caad35871d118d58ab1c76c390395bcfbd4407b67c4b944890dd97c0a7bb3a48",
+    "daily_sha256": "eb01034a7aa1cc2ab85de67525ad4b1fa77e2339611974bce2d48124487243c6",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "G_90_1_train_v1": {
+    "result_sha256": "c647a930e9b492832bcd2284ce65ef562bfa724290946071a5f861608f7faac9",
+    "daily_sha256": "eeabac730eda79426d4c7596be9e0aedeb3bb003f5712c8f8eda14b2f944da9c",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "PEAK_0.05_base_train_v1": {
+    "result_sha256": "410e08daac42a0939437c0ed71b44b7f3bcf62536fd02a6ca2f9e97b5d66a2a8",
+    "daily_sha256": "12ed2a1b7fd8d0682bef019c5a36d4a917a182a46393128d57745dac18a6ea0e",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "PEAK_0.15_base_train_v1": {
+    "result_sha256": "94bb0823e40da2b6928709c5328c88fbeed3f0b4eb023276d69598498206084a",
+    "daily_sha256": "2e59e846bbf9ef1ed8e3e28de33918bb2d0e7554c378ed9702a4d94a860b8c45",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "PEAK_0.1_base_train_v1": {
+    "result_sha256": "0664bfbcff63a5695a1765fcfa74c15472ac75d5abd9d89f9aa21fae41021283",
+    "daily_sha256": "4b81f5a329f726b1b03553108a6020367450d2e1951bbdd2496add956f3dba71",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_1_20_half_train_v1": {
+    "result_sha256": "8343bf93d83814af1953247a624e34a0e76979c1342ab518c18a54414a04a611",
+    "daily_sha256": "cbf51c76bce8e524fb848b94af80fcb36188f1eef47c85f6b375d4d8d2ec62a7",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_1_20_stop_train_v1": {
+    "result_sha256": "2d3b0b8f5ac83475c5a89b53b2c88cd66c9e91c57f533d8b285c9ac5c7f05628",
+    "daily_sha256": "efeb9fd450c3cacc5a10133a4372aac5ffdf96ba11e03742e23beadf7578b5ab",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_1_40_half_train_v1": {
+    "result_sha256": "965d4f6f89704335210e649cc6e4b5889f57eb1cfcc230b3faf1719354ac3335",
+    "daily_sha256": "6b1d0368aeb6ce4287b0bf5b8cf36eeef044af4850ca59a20a03df1daa417e19",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_1_40_stop_train_v1": {
+    "result_sha256": "1c618bbf419d874496d06a3a55acc01f55a5c393f11c6504e34a631bd279a44c",
+    "daily_sha256": "0b4eb492f5981868e7519f4834cdd01953ae60a51ddfc411a57a22af48e40bf3",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_1_60_half_train_v1": {
+    "result_sha256": "9947d444209cb7086aef95c46c0f470dcb1ae1ff932d024852e552474cd5e294",
+    "daily_sha256": "3f8b7154a995a878956505d1756775b4d5802ce2f6a5d6b79a1b7de5394e4b92",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_1_60_stop_train_v1": {
+    "result_sha256": "dbbcb4a94633fd01582e2aac602a4b08c83739e7033a487d964c4d268e79a39a",
+    "daily_sha256": "050254b8792021f0ee204bb3bd288548fe64ca2dfffa41bd2ac6f9b7c4627c85",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_3_20_half_train_v1": {
+    "result_sha256": "c8bae69c7dd38da6b69f882d55f71a9395a0d799d657fa1fc02f22f8f0ee404a",
+    "daily_sha256": "3edbc7683957e53a8b8ff876b69ff86c8ca1c14e09e41ed32073945f0522d51d",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_3_20_stop_train_v1": {
+    "result_sha256": "01b07bf27c7338bf75018b46b1fa5faa061cd1d34b56ecb8fba698f0a8d4e61a",
+    "daily_sha256": "51f792cd57a17a0e1bc4594761ee8bceef14bc9a91bd47078b2edf7f5f98d56e",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_3_40_half_train_v1": {
+    "result_sha256": "cde6919849a6d8bd4e079f0b674934e8b2895d8a495844e335670f5647e92856",
+    "daily_sha256": "9251f770343750b75f7bef887e93859e47318e3190052a1771ea7baf179b60ac",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_3_40_stop_train_v1": {
+    "result_sha256": "6327a45216788c090950aca1ed5254b674e80b322f43a011c8f875a09898d5d7",
+    "daily_sha256": "e1f3d8ec6876041df7f1fa4f620d933e53c4a81f778d9df33c707936b0a44c62",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_3_60_half_train_v1": {
+    "result_sha256": "a108abb81b63c6023088a7811e65bf3618b334f3aa01a6def13433426a346556",
+    "daily_sha256": "e20866ea09f4e3f0081629f9e0e9a67b5ff60766b6924fa74d6d65102c76d2d6",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_3_60_stop_train_v1": {
+    "result_sha256": "b88d641d5015f7b6bbdc7b01089925b357b841391a89c8ff0bb8c8d4b51463b3",
+    "daily_sha256": "1a7d1468854b5beeee91d74f0adea227e0eaa76da297ed318562f903580d2735",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_4_40_half_train_v1": {
+    "result_sha256": "8ebea015adecd5a863c1af48a2437960f79b779559a44dc4c2f3298dd500b6cb",
+    "daily_sha256": "a03c942b767479277026440deb2cd4a944e3b29f79a9facf31c907f22ead76eb",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_20_half_train_v1": {
+    "result_sha256": "ef5979e935058e8ab3f4077db6dd9c3c50aef48ea7710d80eb377dfbca01e010",
+    "daily_sha256": "cd802a1903136f5ab08f8803e4494c5ab7141f78118b0bb4f4616f8c6079f845",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_20_stop_train_v1": {
+    "result_sha256": "64c73b9e55bb8e4089607861e69290e6753ec9f108b5a5b5fc8fa07642b51938",
+    "daily_sha256": "482a788aae1859b92c18b14377a03fe8e2362059dfc5a46f0cd01a54bd4fde2b",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_30_half_train_v1": {
+    "result_sha256": "472198377ae214c0feac2bf2332314e5c9d6f381fa61f9e53df2d41fadca80b1",
+    "daily_sha256": "bb8ab9b23f413ff8468d692e8a46583a5bb3da79297730fab6e4439736cb2e76",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_40_half_train_v1": {
+    "result_sha256": "882c073474bb090e7105c0a7d0b80f71f44c57864aea7703eb3210ce69c54ebd",
+    "daily_sha256": "9b2ae533d4bde61cbc7d6cc6a4412ff2b3875222d4162b347bbb09b2b26df7ec",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_40_stop_train_v1": {
+    "result_sha256": "b20459ace96268504904fe63a95a5e6b430338b88f64b89ecb8cf5babac424c4",
+    "daily_sha256": "48436fb949855be0e293aec24a621b2a2c229c57f83529ac28f57f61a9059c0e",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_50_half_train_v1": {
+    "result_sha256": "1d54d6fd8e85a9bb013fb6968b5431360cead733b864d4d0f7775d42186c5ae4",
+    "daily_sha256": "7b0e4faec29eb213a0cd3056ed593ef1aa59f08209f9619aa7b63b99b8e0d48b",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_60_half_train_v1": {
+    "result_sha256": "b5ad30d115454dc731d68a1c7146254cc0e1eeb506d275d2dc396ad170b4573c",
+    "daily_sha256": "6f26291480bbb5fbbda725accbdefdf61bebf3554a28f4c9c5db01aca40dcae8",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  },
+  "US_5_60_stop_train_v1": {
+    "result_sha256": "022af75d8632d4ce14107617e92c74158d9bcec6302e5a7504a640c85363c2b2",
+    "daily_sha256": "c54b45199fc3da405188ab2b203313488b3d39de7733292e48c244c0b4c542fb",
+    "rows": 1224,
+    "last_date": "2021-12-30"
+  }
+}

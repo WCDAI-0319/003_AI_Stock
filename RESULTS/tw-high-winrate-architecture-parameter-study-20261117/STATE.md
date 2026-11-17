@@ -39,8 +39,8 @@ writer_stopped: false
 input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 accepted_input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: CHECKPOINT_LOCAL_586_AND_PACKAGE_PASS_FINAL_PENDING
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
@@ -49,3 +49,6 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 ## 原生受理
 accepted_at_utc: 2026-11-17T01:37:30.195523+00:00
 同原thread、最新main a3d7e5e、固定INPUT已核，無同scope計算在途；沿C2唯一Writer。宿主提供模型gpt-6.1-sol，effort仍UNKNOWN。前單負結果只限制已測定義，不否定整個家族，更未證193是天花板。
+
+## 訓練粗掃／細調可恢復checkpoint（未完成整包）
+S1固定退出12、G6、US18、ATR3、峰值3、獨立核心A/B各9＝60粗掃；G/US各3單層細調；新核心Williams5名額×2門檻及3共用額度＝13配對，共79個完整訓練格點。相同交易/零作用不當有效新增資訊。586測試與package PASS（不是策略採用證明）。目前11候選/交互已在FROZEN_OUTER_REGISTRY固定，每組先驗新程式訓練前綴，再跑000/001/011全期；run_outer.py正執行，DATA/local本單outer.log／outer_progress.json為實際在途位置。outer尚未全算完，不COMPLETE。剩餘：外層33帳、跨期/成本/2×2、獨立核帳、最終REPORT/KPI/CI/停止讀回；不另等GO。

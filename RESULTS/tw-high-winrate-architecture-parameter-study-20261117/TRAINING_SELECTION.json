@@ -1,0 +1,91 @@
+{
+  "training_only": true,
+  "cutoff": "2021-12-31",
+  "base_win": 0.4267399267399267,
+  "base_cagr": 0.9976853346973868,
+  "rule": "adjacent pair; each >=30 closed; each positive expectancy; each win>=B0 train; CAGR deltas agree in sign; at most3 pairs per family; single midpoint layer",
+  "limitations": "rule clarifies direction wording after seeing training but before any outer outcomes; not preregistered fresh OOS",
+  "fine": [
+    {
+      "family": "G",
+      "args": [
+        "60",
+        "2"
+      ],
+      "parents": [
+        "G_60_1_train_v1",
+        "G_60_3_train_v1"
+      ],
+      "layer": 1
+    },
+    {
+      "family": "G",
+      "args": [
+        "40",
+        "1"
+      ],
+      "parents": [
+        "G_20_1_train_v1",
+        "G_60_1_train_v1"
+      ],
+      "layer": 1
+    },
+    {
+      "family": "G",
+      "args": [
+        "90",
+        "1"
+      ],
+      "parents": [
+        "G_120_1_train_v1",
+        "G_60_1_train_v1"
+      ],
+      "layer": 1
+    },
+    {
+      "family": "US",
+      "args": [
+        "5",
+        "50_half"
+      ],
+      "parents": [
+        "US_5_40_half_train_v1",
+        "US_5_60_half_train_v1"
+      ],
+      "layer": 1
+    },
+    {
+      "family": "US",
+      "args": [
+        "4",
+        "40_half"
+      ],
+      "parents": [
+        "US_3_40_half_train_v1",
+        "US_5_40_half_train_v1"
+      ],
+      "layer": 1
+    },
+    {
+      "family": "US",
+      "args": [
+        "5",
+        "30_half"
+      ],
+      "parents": [
+        "US_5_20_half_train_v1",
+        "US_5_40_half_train_v1"
+      ],
+      "layer": 1
+    }
+  ],
+  "williams_core": {
+    "account": "COREB_0.01_0_train_v1",
+    "family": "COREB",
+    "args": [
+      "0.01",
+      "0"
+    ]
+  },
+  "no_outer_results_used": true
+}

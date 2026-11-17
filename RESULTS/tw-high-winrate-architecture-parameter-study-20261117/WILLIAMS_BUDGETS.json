@@ -1,0 +1,28 @@
+{
+  "training_only": true,
+  "cutoff": "2021-12-31",
+  "formula": "B0 preceding-day exposure * worst net loss of episodes closed before current day",
+  "quantiles": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "budgets": [
+    0.17235103657023637,
+    0.35067357646039066,
+    0.425440959013441
+  ],
+  "samples": 1109,
+  "name_grid": [
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15
+  ],
+  "gate_grid": [
+    0.0,
+    0.02
+  ],
+  "no_user_total_risk_claim": true
+}
