@@ -124,3 +124,5 @@ EXECUTION_AND_OPPORTUNITY列空手／近空手日、再次開週期、冷卻／�
 主要交付：PARAMETER_SURFACE、TRIGGER_AUDIT、STABILITY_NEIGHBORHOODS、TRADING_EQUIVALENCE、ARCHITECTURE_COMPARISON、INTERACTIONS、TIME_VALIDATION、KPI及account_identities。PARAMETER_HEATMAP.html可切勝率／CAGR／觸發數；灰格沒有計算、沒有插值。TRAINING_PREFIX_EQUIVALENCE與凍結hash記11組訓練重現及33個全期帳；11份機械重現帳不算新假說，failed partial原件保留，不冒稱有效格點。
 
 巨量逐日帳、委託、成交、持股、狀態、原始檢查log留DATA/local。586初期完整測試PASS；驗證器修復後588完整測試PASS，package PASS（726來源、17原計算檔、4凍結profile；originals_checked=False，沒有重跑舊研究）。source SHA與真正CI／停止在同TASK／STATE收尾，CI不是策略達標證明。本單不因配額、首個負點或等下單而結案；預定範圍已交完整實算及邊界，不自動擴第二層細調或發布下一單。
+
+最終驗收：source **246bbd4d1f790f27c3b6387839b9f9c96f2a4eb2** 的 [CI 44005471685](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44005471685) 已讀回success，tests／package步驟success；實際回執CI_RECEIPT.json。原C2停止研究寫入，收尾commit只記錄驗收／停止，引用source CI，不另稱closure CI。

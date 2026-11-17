@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：既定003雙策略及前夜美股／GIM／Williams方向。前案bfb18e1只完成E/X/EX三假說；前輪US僅一條件且0新增攔單、共用W僅10%、退出僅20日/-10%，未證193是天花板。使用者本輪明示派工003，要求每類方法深入fine tune，允許足以改變結構的設計；直接完成此研究增量。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 accepted_input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
-completion_sha: null
+completion_sha: 246bbd4d1f790f27c3b6387839b9f9c96f2a4eb2
 research_executed: true
-ci: LOCAL_588_PACKAGE_AND_39_ACCOUNT_PASS_SOURCE_PENDING
+ci: PASS_SOURCE_44005471685
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
@@ -55,3 +55,9 @@ S1固定退出12、G6、US18、ATR3、峰值3、獨立核心A/B各9＝60粗掃�
 
 ## 整包交付已齊，待最終source CI／停止讀回
 79訓練格點(62條不同交易路徑)、11組凍結候選/交互×3成本共33全期新帳，11個機械前綴重現不算新策略；含6控制帳核39帳PASS。79訓練帳及96617先行loss決策核對PASS；固定20日38545批次、39帳時間與機會覆蓋、588測試及package PASS。所有預定階段已交REPORT，無75%高勝率臂、不採用新版本，不稱193天花板。原Writer仍做CI／Git收尾，尚未停止。
+
+## 最終驗收與停止
+completed_at_utc: 2026-11-17T02:51:02.026508+00:00
+source_sha: 246bbd4d1f790f27c3b6387839b9f9c96f2a4eb2
+source_ci: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44005471685
+精確source CI success及tests/package步驟已讀回。79訓練格／62經濟路徑、11前綴核對、33新全期成本帳及39帳獨立驗證、588測試／package全部交付。G/US單層細調、新核心A/B及Williams、必要2×2、時間與成本、固定20日及來源限制已交；本單研究COMPLETE，不是75%／實股認證通過。C2全部計算已結束，真正停止研究寫入；不切紙上／LIVE、不發下一單，2026封存。此純敘事closure[skip ci]引用source CI，不宣稱closure另跑CI。
