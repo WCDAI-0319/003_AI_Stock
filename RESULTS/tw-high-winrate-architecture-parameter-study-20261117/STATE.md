@@ -21,7 +21,7 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -30,18 +30,22 @@ research_budget_twd: 0
 - **預計交付**：原193、193模組調參版及獨立高勝率決策核心的完整配對研究；完成美股／市場狀態／進退出／Williams參數面、觸發與交易增量、穩定區／必要交互及時間成本驗證，交淨勝率75%目標是否可達及代價，不以單點無效否定整類方法。
 - **Roadmap 對應**：既定003雙策略及前夜美股／GIM／Williams方向。前案bfb18e1只完成E/X/EX三假說；前輪US僅一條件且0新增攔單、共用W僅10%、退出僅20日/-10%，未證193是天花板。使用者本輪明示派工003，要求每類方法深入fine tune，允許足以改變結構的設計；直接完成此研究增量。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
-accepted_input_blob_sha: null
+accepted_input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
 原C2核本機／宿主在途與最新main後按固定INPUT受理，實質工作前同步RUNNING。本單範圍已授權，不逐小步驟問GO；發布尚不代表開算。中央紙上維護INPUT／STATE不變。
+
+## 原生受理
+accepted_at_utc: 2026-11-17T01:37:30.195523+00:00
+同原thread、最新main a3d7e5e、固定INPUT已核，無同scope計算在途；沿C2唯一Writer。宿主提供模型gpt-6.1-sol，effort仍UNKNOWN。前單負結果只限制已測定義，不否定整個家族，更未證193是天花板。

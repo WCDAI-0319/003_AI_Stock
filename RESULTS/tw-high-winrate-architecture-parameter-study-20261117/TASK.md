@@ -21,7 +21,7 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：原193、193模組調參版及獨立高勝率決策核心的完整配對研究；完成美股／市場狀態／進退出／Williams參數面、觸發與交易增量、穩定區／必要交互及時間成本驗證，交淨勝率75%目標是否可達及代價，不以單點無效否定整類方法。
 - **Roadmap 對應**：既定003雙策略及前夜美股／GIM／Williams方向。前案bfb18e1只完成E/X/EX三假說；前輪US僅一條件且0新增攔單、共用W僅10%、退出僅20日/-10%，未證193是天花板。使用者本輪明示派工003，要求每類方法深入fine tune，允許足以改變結構的設計；直接完成此研究增量。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
-accepted_input_blob_sha: null
+accepted_input_blob_sha: b2dc6c90017304d6a8b803841cb06e50fcdbea99
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 目標、對照與範圍
 名稱用「193進攻基準」及「高勝率臂」，避免最近口語A/B對調；淨完整持倉週期勝率>=75%及高收益臂CAGR>75%仍為研究目標，非達標保證。高勝率臂CAGR底線未由使用者指定，交前緣，不自改門檻。保留B0、193系譜、有效成本／成交矩陣及前案權益／PIT／名額限制；舊E/X/EX、W/U/P以及已完成單股5–15%×買入門檻結果精確復用，失效滑價舊帳不得復用為有效結果。
@@ -94,6 +94,10 @@ scope: 003研究工作副本及本單RESULTS；不寫004／002、不帶跨repo�
 work_class_reason: 已界定模組、參數網格與三結構之資料／模型／帳務整合，L3/SOL_HIGH請求；原main不因本單暗升級，observed未核記UNKNOWN。
 reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_CHECK
 spawn_reason: NONE_SHARED_PANEL_AND_SINGLE_WRITER
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 本環境沒有原C2 thread喚起工具；發布不是原生已受理／開始。不得另開相同Writer掩蓋接線缺口。
 Roadmap Alignment Gate: PASS_MANUAL。交付直接完成既定雙策略／新因子及使用者明示的深入調參需求，不只交設計或CI；兩必填欄各一次、非空且位於首個二級標題前。未跑本機publication-check，不冒稱工具PASS；純派工ci: NOT_RUN_DISPATCH_ONLY。
+
+## 原生受理
+accepted_at_utc: 2026-11-17T01:37:30.193414+00:00
+同原thread、最新main a3d7e5e、固定INPUT已核，無同scope計算在途；沿C2唯一Writer。宿主提供模型gpt-6.1-sol，effort仍UNKNOWN。前單負結果只限制已測定義，不否定整個家族，更未證193是天花板。
