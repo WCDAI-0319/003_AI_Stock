@@ -1,0 +1,704 @@
+{
+  "R_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_full_000_v2",
+    "result_sha256": "2ceb1a8e6ea0e14d3260d590bc9895a4773d579c00d9f019051363050a3da0c0",
+    "params": {
+      "label": "R",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [],
+      "parent": "R_0.8_1_train_v2",
+      "training_result_sha256": "ecba63c2e1e58420e8b7f624cbf890386414ca2c43f3a43ff3e553c74fc71a67"
+    }
+  },
+  "R_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_full_001_v2",
+    "result_sha256": "0c9d33b0fe78c59cc89ed8bc301ba9836a1b37967e2eb12115d1c2e7d93d15e8",
+    "params": {
+      "label": "R",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [],
+      "parent": "R_0.8_1_train_v2",
+      "training_result_sha256": "ecba63c2e1e58420e8b7f624cbf890386414ca2c43f3a43ff3e553c74fc71a67"
+    }
+  },
+  "R_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_full_011_v2",
+    "result_sha256": "ce2ad83bc35d55bb18a00936942f19ceac9ad88fc7d05d3176d27859aa3889fb",
+    "params": {
+      "label": "R",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [],
+      "parent": "R_0.8_1_train_v2",
+      "training_result_sha256": "ecba63c2e1e58420e8b7f624cbf890386414ca2c43f3a43ff3e553c74fc71a67"
+    }
+  },
+  "R_EXIT_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_exitnew_full_000_v2",
+    "result_sha256": "67d819d040e8d967544c3ad2a287a7bc67157d5ddf480e06b2fc0843b98c8485",
+    "params": {
+      "label": "R_EXIT",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "R_0.8_1_exitnew_train_v2",
+      "training_result_sha256": "7421967e3ecf9380c0e24d6c79a44728ee0eef49cd7a3136bd23b86ee46af8ca"
+    }
+  },
+  "R_EXIT_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_exitnew_full_001_v2",
+    "result_sha256": "7ddc440d811bdd96c86184602c666b207b54fa0dee570fb8e9e342a1b21ae0ca",
+    "params": {
+      "label": "R_EXIT",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "R_0.8_1_exitnew_train_v2",
+      "training_result_sha256": "7421967e3ecf9380c0e24d6c79a44728ee0eef49cd7a3136bd23b86ee46af8ca"
+    }
+  },
+  "R_EXIT_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_exitnew_full_011_v2",
+    "result_sha256": "a1603de077464feabec62c3d62d371d12ee843eb5d59438939798c2b91b43881",
+    "params": {
+      "label": "R_EXIT",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "R_0.8_1_exitnew_train_v2",
+      "training_result_sha256": "7421967e3ecf9380c0e24d6c79a44728ee0eef49cd7a3136bd23b86ee46af8ca"
+    }
+  },
+  "R_SIMPLE_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_simple_full_000_v2",
+    "result_sha256": "2fa26a3762d4cbe1124285ae2fe3ea2fc633d821f622d5b556a7102d94093e24",
+    "params": {
+      "label": "R_SIMPLE",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "R_0.8_1_train_v2",
+      "training_result_sha256": "ecba63c2e1e58420e8b7f624cbf890386414ca2c43f3a43ff3e553c74fc71a67"
+    }
+  },
+  "R_SIMPLE_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_simple_full_001_v2",
+    "result_sha256": "f54c5669ae008b5beba5301d491db7a35c848dd6f2a8023317794b69cd90faf3",
+    "params": {
+      "label": "R_SIMPLE",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "R_0.8_1_train_v2",
+      "training_result_sha256": "ecba63c2e1e58420e8b7f624cbf890386414ca2c43f3a43ff3e553c74fc71a67"
+    }
+  },
+  "R_SIMPLE_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_simple_full_011_v2",
+    "result_sha256": "6d7ee37da358b197daff51e03c7b67f1f6b3a91f587fc8ea486e563a4183b950",
+    "params": {
+      "label": "R_SIMPLE",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "R_0.8_1_train_v2",
+      "training_result_sha256": "ecba63c2e1e58420e8b7f624cbf890386414ca2c43f3a43ff3e553c74fc71a67"
+    }
+  },
+  "R_T0_M1_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_switch1_full_000_v2",
+    "result_sha256": "694a769cfd22e3f788b61052dcc642d1edfc084754943427c101d4a05caeb699",
+    "params": {
+      "label": "R_T0_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.8_1_switch1_train_v2",
+      "training_result_sha256": "ce0f400686f1dbfc32761af5024a7d08d0a4da6c30d1c99113931085249b65c7"
+    }
+  },
+  "R_T0_M1_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_switch1_full_001_v2",
+    "result_sha256": "1427e9db033a62d72061a0d8cf18b24fe87acee37256358f8a7e0ef736dba352",
+    "params": {
+      "label": "R_T0_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.8_1_switch1_train_v2",
+      "training_result_sha256": "ce0f400686f1dbfc32761af5024a7d08d0a4da6c30d1c99113931085249b65c7"
+    }
+  },
+  "R_T0_M1_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_switch1_full_011_v2",
+    "result_sha256": "dd3c155a37a9f33163f9b01ecc9ddd1aea6c7e0dbda2861c8222aa93a944a299",
+    "params": {
+      "label": "R_T0_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.8_1_switch1_train_v2",
+      "training_result_sha256": "ce0f400686f1dbfc32761af5024a7d08d0a4da6c30d1c99113931085249b65c7"
+    }
+  },
+  "R_T1_M0_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_immediate_switch0_full_000_v2",
+    "result_sha256": "e21e0ecadbac78d26f1b97d20b3923b3e6498f0fdc486101ccf0634b35056bd6",
+    "params": {
+      "label": "R_T1_M0",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "0"
+      ],
+      "parent": "R_0.8_1_immediate_switch0_train_v2",
+      "training_result_sha256": "aad1ec0bcbe78eb3c40c453e5c4e0772cc681114d97fde16c7437ae95bc5865e"
+    }
+  },
+  "R_T1_M0_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_immediate_switch0_full_001_v2",
+    "result_sha256": "b22e31b497aa9e403a66538cedea76ec86e427d8bce49e05b4c0705b1a5d92fb",
+    "params": {
+      "label": "R_T1_M0",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "0"
+      ],
+      "parent": "R_0.8_1_immediate_switch0_train_v2",
+      "training_result_sha256": "aad1ec0bcbe78eb3c40c453e5c4e0772cc681114d97fde16c7437ae95bc5865e"
+    }
+  },
+  "R_T1_M0_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_immediate_switch0_full_011_v2",
+    "result_sha256": "c6586b685acf97d011d174af8c0006a853fd8f676c5c4add5035af6055248123",
+    "params": {
+      "label": "R_T1_M0",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "0"
+      ],
+      "parent": "R_0.8_1_immediate_switch0_train_v2",
+      "training_result_sha256": "aad1ec0bcbe78eb3c40c453e5c4e0772cc681114d97fde16c7437ae95bc5865e"
+    }
+  },
+  "R_T1_M1_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_immediate_switch1_full_000_v2",
+    "result_sha256": "e130c8471112601267f6fd8d9c2eaab31b40a664eee9a102549e5b613d4eb5c3",
+    "params": {
+      "label": "R_T1_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.8_1_immediate_switch1_train_v2",
+      "training_result_sha256": "23a63d936e5a1bd63450b4601e8e8689d8d5c6e114dc42725c5002a5c75fa8ef"
+    }
+  },
+  "R_T1_M1_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_immediate_switch1_full_001_v2",
+    "result_sha256": "2cecb1e33682b0f1ab3e90f34f41968c858b9f519cfbea4864c023720ed9bd48",
+    "params": {
+      "label": "R_T1_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.8_1_immediate_switch1_train_v2",
+      "training_result_sha256": "23a63d936e5a1bd63450b4601e8e8689d8d5c6e114dc42725c5002a5c75fa8ef"
+    }
+  },
+  "R_T1_M1_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_immediate_switch1_full_011_v2",
+    "result_sha256": "48daacfc653bce572973056ca11cb1969db33d915ea46c9dcb78a43dc43ffe26",
+    "params": {
+      "label": "R_T1_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.8_1_immediate_switch1_train_v2",
+      "training_result_sha256": "23a63d936e5a1bd63450b4601e8e8689d8d5c6e114dc42725c5002a5c75fa8ef"
+    }
+  },
+  "R_US_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_US5q40_half_full_000_v2",
+    "result_sha256": "f497f349a0a735432a02ea8e46ecd2307b24c16873ec884a4b77ad51f4db5bdb",
+    "params": {
+      "label": "R_US",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "R_0.8_1_US5q40_half_train_v2",
+      "training_result_sha256": "a9f034d3105276033e8f94930009044490594c03b87d5ad00131be9b4168a05f"
+    }
+  },
+  "R_US_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_US5q40_half_full_001_v2",
+    "result_sha256": "cd7b58b365a6c976fbb52fe16a78fd69fb68a246c0ae0b12e513377a418ed7e6",
+    "params": {
+      "label": "R_US",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "R_0.8_1_US5q40_half_train_v2",
+      "training_result_sha256": "a9f034d3105276033e8f94930009044490594c03b87d5ad00131be9b4168a05f"
+    }
+  },
+  "R_US_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_US5q40_half_full_011_v2",
+    "result_sha256": "3aa236cc0240eaec2e0fb09ef8ad1f324fd3b21a1cf4ff91189ff9f0ceb53514",
+    "params": {
+      "label": "R_US",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "R_0.8_1_US5q40_half_train_v2",
+      "training_result_sha256": "a9f034d3105276033e8f94930009044490594c03b87d5ad00131be9b4168a05f"
+    }
+  },
+  "R_W_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_full_000_v2",
+    "result_sha256": "8edbc687d0965fb7b5c08d0f1985313f047f8439cdc80be578e9bfd17c7c2c08",
+    "params": {
+      "label": "R_W",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.27763008436594516"
+      ],
+      "parent": "R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_train_v2",
+      "training_result_sha256": "43f00ae68bdb2ffbdb391522a506394fed8283ca60e20878d228be79b1e5cef8"
+    }
+  },
+  "R_W_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_full_001_v2",
+    "result_sha256": "cb7d649ab2e523081d4037afb40b2401d8c04bc941d7d1f8d41ec0e5d830424b",
+    "params": {
+      "label": "R_W",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.27763008436594516"
+      ],
+      "parent": "R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_train_v2",
+      "training_result_sha256": "43f00ae68bdb2ffbdb391522a506394fed8283ca60e20878d228be79b1e5cef8"
+    }
+  },
+  "R_W_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_full_011_v2",
+    "result_sha256": "95087591c0ec34fc2546f31442decb2db1a1417b2fb5452bacd0a0c0515eced1",
+    "params": {
+      "label": "R_W",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.27763008436594516"
+      ],
+      "parent": "R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_train_v2",
+      "training_result_sha256": "43f00ae68bdb2ffbdb391522a506394fed8283ca60e20878d228be79b1e5cef8"
+    }
+  },
+  "S_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_full_000_v2",
+    "result_sha256": "999bde4b03c575e0025b9864d9f358c5e10217189f2587f5731a27eb51747088",
+    "params": {
+      "label": "S",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [],
+      "parent": "S_0.95_0_train_v2",
+      "training_result_sha256": "7cfec4f71e93e6d60198a3c5c3fbb25cab349738d9bd9ce1712d2eef1e87bd9a"
+    }
+  },
+  "S_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_full_001_v2",
+    "result_sha256": "8948ba4eec9e78395ec68c22f214d7e464284fc9b2108398f7ce3a303ad110d5",
+    "params": {
+      "label": "S",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [],
+      "parent": "S_0.95_0_train_v2",
+      "training_result_sha256": "7cfec4f71e93e6d60198a3c5c3fbb25cab349738d9bd9ce1712d2eef1e87bd9a"
+    }
+  },
+  "S_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_full_011_v2",
+    "result_sha256": "20c19a9b444874ea7eb1f39729d0f74580b9b62a3c5d85f8f1e12e8928853e7f",
+    "params": {
+      "label": "S",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [],
+      "parent": "S_0.95_0_train_v2",
+      "training_result_sha256": "7cfec4f71e93e6d60198a3c5c3fbb25cab349738d9bd9ce1712d2eef1e87bd9a"
+    }
+  },
+  "S_EXIT_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_exitnew_full_000_v2",
+    "result_sha256": "79893ac73fcc3cacc10fa392b7fcb1d8a8be78e96540fbfb103cd6ef7d3b2e2f",
+    "params": {
+      "label": "S_EXIT",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "S_0.95_0_exitnew_train_v2",
+      "training_result_sha256": "64339b76b165d0a70b81c1b71f7d87976f43a4d6942fcfc347ba9364ab4926ed"
+    }
+  },
+  "S_EXIT_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_exitnew_full_001_v2",
+    "result_sha256": "ef992980844debe8c5eb1bec9178feb386cc0fc42874f76f1752eb352ea3c6a3",
+    "params": {
+      "label": "S_EXIT",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "S_0.95_0_exitnew_train_v2",
+      "training_result_sha256": "64339b76b165d0a70b81c1b71f7d87976f43a4d6942fcfc347ba9364ab4926ed"
+    }
+  },
+  "S_EXIT_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_exitnew_full_011_v2",
+    "result_sha256": "54ec72632de04fbc7650ac2f8f92a1610fe95ebab2649a3ad0afdc98cbd35340",
+    "params": {
+      "label": "S_EXIT",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "S_0.95_0_exitnew_train_v2",
+      "training_result_sha256": "64339b76b165d0a70b81c1b71f7d87976f43a4d6942fcfc347ba9364ab4926ed"
+    }
+  },
+  "S_SIMPLE_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_simple_full_000_v2",
+    "result_sha256": "ad0bd30c893f433a1beaf3120481d22bf4334a5e239028d702e47f46454a4790",
+    "params": {
+      "label": "S_SIMPLE",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "S_0.95_0_train_v2",
+      "training_result_sha256": "7cfec4f71e93e6d60198a3c5c3fbb25cab349738d9bd9ce1712d2eef1e87bd9a"
+    }
+  },
+  "S_SIMPLE_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_simple_full_001_v2",
+    "result_sha256": "9ca42c62b0a18f4444157a3d3185eedeeb1d7c6398ec18a136f172533d61f6a6",
+    "params": {
+      "label": "S_SIMPLE",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "S_0.95_0_train_v2",
+      "training_result_sha256": "7cfec4f71e93e6d60198a3c5c3fbb25cab349738d9bd9ce1712d2eef1e87bd9a"
+    }
+  },
+  "S_SIMPLE_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_simple_full_011_v2",
+    "result_sha256": "ce574aeb008f5aa5b398f7a851e3ab25ada2c62648e548edb35af5b4e74e9faf",
+    "params": {
+      "label": "S_SIMPLE",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "S_0.95_0_train_v2",
+      "training_result_sha256": "7cfec4f71e93e6d60198a3c5c3fbb25cab349738d9bd9ce1712d2eef1e87bd9a"
+    }
+  },
+  "S_US_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_US5q40_half_full_000_v2",
+    "result_sha256": "da4f9893d688d2a8a4fc2b1a3e118ee5dae1daadd94ce561962097b2fe2de6d5",
+    "params": {
+      "label": "S_US",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "S_0.95_0_US5q40_half_train_v2",
+      "training_result_sha256": "26d375145e823e2ca2ce5f50067a0df624b3540acafde27c77fdd1ef9abac6be"
+    }
+  },
+  "S_US_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_US5q40_half_full_001_v2",
+    "result_sha256": "7a2f872dd46dd8851c81ba52c56b734619106c429dc3374b4d353adcb20dd712",
+    "params": {
+      "label": "S_US",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "S_0.95_0_US5q40_half_train_v2",
+      "training_result_sha256": "26d375145e823e2ca2ce5f50067a0df624b3540acafde27c77fdd1ef9abac6be"
+    }
+  },
+  "S_US_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_US5q40_half_full_011_v2",
+    "result_sha256": "609c0a1764c9e44ada5872a0a1e82b998a410f2bd729d96d803e3c97550556e6",
+    "params": {
+      "label": "S_US",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "S_0.95_0_US5q40_half_train_v2",
+      "training_result_sha256": "26d375145e823e2ca2ce5f50067a0df624b3540acafde27c77fdd1ef9abac6be"
+    }
+  },
+  "S_W_000": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_full_000_v2",
+    "result_sha256": "274e1a0bd9fe4faf32fa622134191ff93729ff6b3aa5f60888bae817424b03cf",
+    "params": {
+      "label": "S_W",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.09803044395568672"
+      ],
+      "parent": "S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_train_v2",
+      "training_result_sha256": "90b26830c43468356153c828c1caaf98ce1847b371e9875a85acb6bb69d4c9bd"
+    }
+  },
+  "S_W_001": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_full_001_v2",
+    "result_sha256": "fb61c62bc131381de64abbabda13c42fe4b149568b4247d8f6cbc7a5a41b427a",
+    "params": {
+      "label": "S_W",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.09803044395568672"
+      ],
+      "parent": "S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_train_v2",
+      "training_result_sha256": "90b26830c43468356153c828c1caaf98ce1847b371e9875a85acb6bb69d4c9bd"
+    }
+  },
+  "S_W_011": {
+    "path": "DATA/local/tw-entry-selection-market-longrun-20261117/S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_full_011_v2",
+    "result_sha256": "facff4e6b82a2487d3db2334f5adc80e1c19311fdfba13847919cae17cab5bdb",
+    "params": {
+      "label": "S_W",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.09803044395568672"
+      ],
+      "parent": "S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_train_v2",
+      "training_result_sha256": "90b26830c43468356153c828c1caaf98ce1847b371e9875a85acb6bb69d4c9bd"
+    }
+  }
+}

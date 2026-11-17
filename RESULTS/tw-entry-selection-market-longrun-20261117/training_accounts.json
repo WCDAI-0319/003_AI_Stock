@@ -1,0 +1,314 @@
+{
+  "R_0.85_2_train_v2": {
+    "result_sha256": "aa552e22593424d8afd455dec70aff09726ac2d8df68b94eebc34dad16c04550",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_1_exitnew_train_v2": {
+    "result_sha256": "7421967e3ecf9380c0e24d6c79a44728ee0eef49cd7a3136bd23b86ee46af8ca",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_1_immediate_switch0_train_v2": {
+    "result_sha256": "aad1ec0bcbe78eb3c40c453e5c4e0772cc681114d97fde16c7437ae95bc5865e",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_1_immediate_switch1_train_v2": {
+    "result_sha256": "23a63d936e5a1bd63450b4601e8e8689d8d5c6e114dc42725c5002a5c75fa8ef",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_train_v2": {
+    "result_sha256": "43f00ae68bdb2ffbdb391522a506394fed8283ca60e20878d228be79b1e5cef8",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_1_switch1_train_v2": {
+    "result_sha256": "ce0f400686f1dbfc32761af5024a7d08d0a4da6c30d1c99113931085249b65c7",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_1_train_v2": {
+    "result_sha256": "ecba63c2e1e58420e8b7f624cbf890386414ca2c43f3a43ff3e553c74fc71a67",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_1_US5q40_half_train_v2": {
+    "result_sha256": "a9f034d3105276033e8f94930009044490594c03b87d5ad00131be9b4168a05f",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.8_2_train_v2": {
+    "result_sha256": "6c5506da7a1749a448d2d3acc713759bee1c4578c1814614219ca8658d438bfd",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.925_1_train_v2": {
+    "result_sha256": "ea33c506ec1d21eebc0c3fac3db4c0b2e55c7ab4fc31d01afeabf83206252df7",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.925_2_train_v2": {
+    "result_sha256": "541364eae8306dff4e6fb3e1c4f81de59c973ac170d4eec4fcef5a53b8888e1b",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.95_1_train_v2": {
+    "result_sha256": "837bafff65764ec3c2ac7a1a39818e073bcd58a81e671cce6e0f75611aa34d4e",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.95_2_train_v2": {
+    "result_sha256": "1fc9f9229621dbd41b21dfd3699e1f82efff1f653a568390cac9cf9136b53b48",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.9_1_train_v2": {
+    "result_sha256": "91639ad485d60ed9f7487365ccc352c0e9628b07c6dce997e197a6581a8ae9fe",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "R_0.9_2_train_v2": {
+    "result_sha256": "ee2786667dbad3374ab6a308821d6ced6694b1457824d5071b9449dcacadb93b",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.8_0_train_v2": {
+    "result_sha256": "29633d076d0b362e46b4a98aae038fefa8ce422bc47c0f14f0cf965278e85905",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.8_3_train_v2": {
+    "result_sha256": "ce0f400686f1dbfc32761af5024a7d08d0a4da6c30d1c99113931085249b65c7",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.95_0_exitnew_train_v2": {
+    "result_sha256": "64339b76b165d0a70b81c1b71f7d87976f43a4d6942fcfc347ba9364ab4926ed",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_train_v2": {
+    "result_sha256": "90b26830c43468356153c828c1caaf98ce1847b371e9875a85acb6bb69d4c9bd",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.95_0_train_v2": {
+    "result_sha256": "7cfec4f71e93e6d60198a3c5c3fbb25cab349738d9bd9ce1712d2eef1e87bd9a",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.95_0_US5q40_half_train_v2": {
+    "result_sha256": "26d375145e823e2ca2ce5f50067a0df624b3540acafde27c77fdd1ef9abac6be",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.95_3_train_v2": {
+    "result_sha256": "d51dd490fe02c542e44cf82b47388caebeca0b58c2117545353ad6e142657237",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.9_0_train_v2": {
+    "result_sha256": "9b221b9363b3d8481fef0331a1395f41e5dc4c4a02764f4cf4d8caaf68e71394",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  },
+  "S_0.9_3_train_v2": {
+    "result_sha256": "15a96213b9f954f00b42de77c77e063b40dc17a2858d4f8129a92aafe32f27fa",
+    "last_date": "2021-12-30",
+    "rows": 1224,
+    "model_inputs": {
+      "causal_multi_score.npy": "f71512619ee521cc7c0e4dd1b4d60ada5d58cc80abe6788079e63b3a17059739",
+      "fallback_score.npy": "c8b1e1938ea0af49ca7cc8fa97bb18d4464303b1e1ad113c5604f8c406e0f4f9",
+      "market.npy": "b563b93f37a34748fdb5d8b29e11afadb08c4392db4be699d030dc21ea0723b1",
+      "breadth.npy": "e77ab62e4a3f9d4089ae741e56ea4af35fbc4965ee0d3ce805c12129eb89d498",
+      "market_vol.npy": "81e636af6e1b8c8aaadee7d16f5b0bf4ab9c709483ed03408a1aa107a1a4f940",
+      "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb"
+    }
+  }
+}

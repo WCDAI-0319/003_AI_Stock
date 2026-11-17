@@ -40,8 +40,8 @@ writer_stopped: false
 input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 accepted_input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: PENDING_SOURCE_VALIDATION
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 

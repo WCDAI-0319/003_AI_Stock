@@ -1,0 +1,127 @@
+[
+  {
+    "feature": "rs20",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "rs60",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "rs20_change5",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "rs20_acceleration5",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "trend20",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "trend60",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "pullback20",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "breakout20",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "volume5_20",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "turnover20_60",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "log_liquidity20",
+    "source": "003_historical_price_volume",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "historical close proxy",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "revenue_yoy_proxy",
+    "source": "003_revenue_asof_proxy",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "UNKNOWN_PIT_PROXY",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "revenue_change_proxy",
+    "source": "003_revenue_asof_proxy",
+    "available": "signal close before next TW session",
+    "missing": "NaN_not_zero",
+    "publication": "UNKNOWN_PIT_PROXY",
+    "cross_section": "eligible known same-date percentile"
+  },
+  {
+    "feature": "market_MA60_r20",
+    "source": "003_index_or_eligible_breadth",
+    "available": "signal close",
+    "missing": "UNKNOWN",
+    "publication": "historical proxy"
+  },
+  {
+    "feature": "market_vol20",
+    "source": "003_index_or_eligible_breadth",
+    "available": "signal close",
+    "missing": "UNKNOWN",
+    "publication": "historical proxy"
+  },
+  {
+    "feature": "eligible_breadth_MA20",
+    "source": "003_index_or_eligible_breadth",
+    "available": "signal close",
+    "missing": "UNKNOWN",
+    "publication": "historical proxy"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "task_id": "tw-entry-selection-market-longrun-20261117",
+  "subtask_id": "selection_final_review",
+  "native_admitted": true,
+  "agent_id": "/root/selection_final_review",
+  "native_tool": "collaboration.spawn_agent",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "835f0927cc8b6c733ad40aa1d02fc8f4e008b96e0f7d465a939c81e138ab897d",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "report": "Two consequential source findings:\n\n1. **P2 — subshare HOLD can exceed the target budget and halt.** `selection_core.py:19,26–34` gives every positive-quantity HOLD position `budget/15`, while `:53–56` reserves slots only for quantities `>=1`. Fourteen whole-share HOLD positions, one subshare HOLD and one confirmed candidate therefore produce `16/15` at full budget, triggering the assertion at `:57`. TASK permits retained corporate-action subshares (`TASK.md:70,118`). Downstream slot filtering runs too late to prevent this assertion.\n\n2. **P2 — exit confirmation leaks into the next episode.** `selection_core.py:5,22–28` never resets `bad` on complete exit, cooldown or reentry. After exiting with `bad>=2`, R can reenter while below MA60 (`:48–52`); its first bad HOLD observation then immediately exits, rather than establishing two consecutive observations for the new holding.\n\nNo additional consequential clock/activation finding: decisions use `t-1`, learned-score activation follows the next decision date, and label maturity enforces the common 60-session boundary.\n\n**Evidence limits:** fees, funding and shared Williams enforcement delegate to imported modules outside the permitted files (`run_selection.py:98,116–124,182–189,208–226`); their correctness remains **UNKNOWN** in this review.\n\n**Observed runtime:** read-only PowerShell source reads succeeded. No writes, tests, simulations, replays or additional agents. Actual model/effort/configuration certification: **UNKNOWN**; no native runtime certificate was supplied.",
+  "integration_decision": "ACCEPT_TWO_IMPORTANT_FINDINGS_FIXED_RED_GREEN; v1 outcomes superseded; entire finite corrected scope v2 rerun; no re-review per one-pass skill",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "verification_logs": {
+    "selection-state-fix-red-20261117.log": "f961ebe8439b0718ef4c2a86bd0f4f225e1a3e633465fb83cff8433d65a575da",
+    "selection-state-fix-green-20261117.log": "9a6fe6d48bdf1316b9b324cf3e0d2b707f88d03039b94712187ad14908bbb62a"
+  }
+}

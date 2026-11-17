@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "corrected_accounts": 39,
+  "independent_audited_accounts": 45,
+  "exact_training_prefixes": 13,
+  "distinct_full_paths": 39,
+  "all_core_runner_array_hashes_exact": true,
+  "first_hold_exit_counter_leaks": 0,
+  "source_critical_hashes": {
+    "selection_core.py": "06d64b17211be7ab62d130b2a833966c0083b9c6909f07def1c84d66aa408ddb",
+    "run_selection.py": "4e4970e7b3a08410f3dd614f47237a11db00bad9849e1b711802611d76814a12",
+    "policy.py": "6fc01d38d92875b957541c7b9cbe27b22f8c9f1dcef6556016e01917e053f635",
+    "panel_rules.py": "58af8458968730636e27a600c97d01cedc9b7f8df3bb4ee30bd9903f949e418c"
+  },
+  "v1_results_superseded": true,
+  "v1_outer_previously_seen": true,
+  "formal_certification": "RESTRICTED_PROXY_ONLY",
+  "not_changed": [
+    "2026 seal",
+    "paper ledger",
+    "paper schedules",
+    "LIVE",
+    "Champion",
+    "central paper INPUT/STATE"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "selection": "corrected training only; complete win primary then mean net return and CAGR; negative results retained; fixed coarse and original one-layer fine scope, no outer tuning",
+  "base_cases": [
+    {
+      "label": "R",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [],
+      "parent": "R_0.8_1_train_v2"
+    },
+    {
+      "label": "S",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [],
+      "parent": "S_0.95_0_train_v2"
+    }
+  ],
+  "cases": [
+    {
+      "label": "R_EXIT",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": null
+    },
+    {
+      "label": "R_US",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": null
+    },
+    {
+      "label": "R_W",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.27763008436594516"
+      ],
+      "parent": null
+    },
+    {
+      "label": "R_T0_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--market-switch",
+        "1"
+      ],
+      "parent": null
+    },
+    {
+      "label": "R_T1_M0",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "0"
+      ],
+      "parent": null
+    },
+    {
+      "label": "R_T1_M1",
+      "family": "R",
+      "args": [
+        "0.8",
+        "1"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "1"
+      ],
+      "parent": null
+    },
+    {
+      "label": "S_EXIT",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": null
+    },
+    {
+      "label": "S_US",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": null
+    },
+    {
+      "label": "S_W",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.09803044395568672"
+      ],
+      "parent": null
+    }
+  ],
+  "preflight": [
+    {
+      "family": "R",
+      "parent": "R_0.8_1_train_v2",
+      "US_5d_q40_buy_intents": 400,
+      "name_risk_max": 0.03272688367648955,
+      "single_name_5_to_15_nonbinding_in_observed_training": true,
+      "total_risk_median": 0.27763008436594516,
+      "potential_total_bind_intents": 397,
+      "unknown_warmup": 77,
+      "risk_scope": "known prior inventory; own closed loss; intended increment; total threshold from TRAIN only"
+    },
+    {
+      "family": "S",
+      "parent": "S_0.95_0_train_v2",
+      "US_5d_q40_buy_intents": 355,
+      "name_risk_max": 0.028759715346708948,
+      "single_name_5_to_15_nonbinding_in_observed_training": true,
+      "total_risk_median": 0.09803044395568672,
+      "potential_total_bind_intents": 761,
+      "unknown_warmup": 101,
+      "risk_scope": "known prior inventory; own closed loss; intended increment; total threshold from TRAIN only"
+    }
+  ]
+}

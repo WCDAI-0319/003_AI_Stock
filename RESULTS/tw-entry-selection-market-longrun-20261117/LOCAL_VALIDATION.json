@@ -1,0 +1,20 @@
+{
+  "local_status": "PASS",
+  "synthetic_tests": 597,
+  "independent_accounts": 45,
+  "corrected_full_accounts": 39,
+  "corrected_training_settings": 24,
+  "training_unique_paths": 19,
+  "full_unique_paths": 39,
+  "exact_training_prefixes": 13,
+  "review": "two important findings fixed; RED to GREEN; complete corrected scope rerun; no deferred findings",
+  "package": "PASS; originals_checked=False; identity only, not new strategy certification",
+  "model_certification": "RESTRICTED_PROXY_ONLY",
+  "source_ci": "PENDING_EXACT_SOURCE_SHA",
+  "logs": {
+    "selection-full-tests-v2-20261117.log": "53e6dbe0564b633afb7eac280f250d8b74c222cdcf35dc785a21b47328eb575b",
+    "selection-package-v2-20261117.log": "41ce024b806386ed9028f9bbfd293dd514c01cefa1a8d8210eca8762ea4a264f",
+    "selection-full-audit-v2-20261117.log": "da040f0b2f5b8bda89032e0eff777bb8bd264a28c41cc506130b32cc5ece50c4",
+    "selection-final-diagnostics-v2-20261117.log": "879f7aaa03ca343f69324d7c4d4fd973002da3913ce86985378e86f5ffcfb070"
+  }
+}

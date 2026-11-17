@@ -1,0 +1,14 @@
+case,parent_training,full,NAV_FEES_EXACT
+R,R_0.8_1_train_v2,R_0.8_1_full_000_v2,True
+R_SIMPLE,R_0.8_1_train_v2,R_0.8_1_simple_full_000_v2,True
+S,S_0.95_0_train_v2,S_0.95_0_full_000_v2,True
+S_SIMPLE,S_0.95_0_train_v2,S_0.95_0_simple_full_000_v2,True
+R_EXIT,R_0.8_1_exitnew_train_v2,R_0.8_1_exitnew_full_000_v2,True
+R_US,R_0.8_1_US5q40_half_train_v2,R_0.8_1_US5q40_half_full_000_v2,True
+R_W,R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_train_v2,R_0.8_1_nr0.1_tr0.27763008436594516_g0.02_full_000_v2,True
+R_T0_M1,R_0.8_1_switch1_train_v2,R_0.8_1_switch1_full_000_v2,True
+R_T1_M0,R_0.8_1_immediate_switch0_train_v2,R_0.8_1_immediate_switch0_full_000_v2,True
+R_T1_M1,R_0.8_1_immediate_switch1_train_v2,R_0.8_1_immediate_switch1_full_000_v2,True
+S_EXIT,S_0.95_0_exitnew_train_v2,S_0.95_0_exitnew_full_000_v2,True
+S_US,S_0.95_0_US5q40_half_train_v2,S_0.95_0_US5q40_half_full_000_v2,True
+S_W,S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_train_v2,S_0.95_0_nr0.1_tr0.09803044395568672_g0.02_full_000_v2,True

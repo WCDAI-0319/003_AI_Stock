@@ -1,0 +1,215 @@
+{
+  "training_cutoff": "2021-12-31",
+  "diagnostic": "2022-2023",
+  "sensitivity": "2024-2025",
+  "no_outer_seen": true,
+  "selection": "fixed training win-led R/S; required overlays retained regardless of training sign; no re-selection after outer",
+  "profiles": [
+    "000",
+    "001",
+    "011"
+  ],
+  "cases": [
+    {
+      "label": "R",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [],
+      "parent": "R_0.95_2_train_v1",
+      "training_result_sha256": "752cb3500f05b9ac9ecb4fbd0123d4276c845391becdd1c25a126e2961b7e37a"
+    },
+    {
+      "label": "R_SIMPLE",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "R_0.95_2_train_v1",
+      "training_result_sha256": "752cb3500f05b9ac9ecb4fbd0123d4276c845391becdd1c25a126e2961b7e37a"
+    },
+    {
+      "label": "S",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [],
+      "parent": "S_0.95_0_train_v1",
+      "training_result_sha256": "02d78d40f8fed43ace5ce764b450242b43ba4ee7b7dbce829f475caceb5a8cf7"
+    },
+    {
+      "label": "S_SIMPLE",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--score-kind",
+        "simple"
+      ],
+      "parent": "S_0.95_0_train_v1",
+      "training_result_sha256": "02d78d40f8fed43ace5ce764b450242b43ba4ee7b7dbce829f475caceb5a8cf7"
+    },
+    {
+      "label": "R_EXIT",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "R_0.95_2_exitnew_train_v1",
+      "training_result_sha256": "cc60cb993d5a0cade28cd7db2577c0cc796f001544e9f74e45d3c7d621648831"
+    },
+    {
+      "label": "R_US",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "R_0.95_2_US5q40_half_train_v1",
+      "training_result_sha256": "15baf9682dd03430a682c35071235714f7b39c334746e0e946e36c8ab6076533"
+    },
+    {
+      "label": "R_W",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.25840415477292955"
+      ],
+      "parent": "R_0.95_2_nr0.1_tr0.25840415477292955_g0.02_train_v1",
+      "training_result_sha256": "734c06572adcaea1b4d3780ed9a766570cfa1d6176a5eaede262cd5430d79ea1"
+    },
+    {
+      "label": "R_T0_M1",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.95_2_switch1_train_v1",
+      "training_result_sha256": "617e8c65ae9073bf0b999ea84056690d2be02d0e27658bfd3d51f866e8c37915"
+    },
+    {
+      "label": "R_T1_M0",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "0"
+      ],
+      "parent": "R_0.95_2_immediate_switch0_train_v1",
+      "training_result_sha256": "f2f9eb5996f6fba3d7ebf744bec2e0de91c5d4091291410e2cb3922519c76723"
+    },
+    {
+      "label": "R_T1_M1",
+      "family": "R",
+      "args": [
+        "0.95",
+        "2"
+      ],
+      "extras": [
+        "--immediate",
+        "--market-switch",
+        "1"
+      ],
+      "parent": "R_0.95_2_immediate_switch1_train_v1",
+      "training_result_sha256": "6b8a05dd9eb0ddc672fc14ad7af30b48b2087ad62bb4a659e643e5580643bce8"
+    },
+    {
+      "label": "S_EXIT",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--exit-new"
+      ],
+      "parent": "S_0.95_0_exitnew_train_v1",
+      "training_result_sha256": "e5c743a578f3627aef143125aedfe125a2dbabab9f640fdc78e0cc682dd4b8d5"
+    },
+    {
+      "label": "S_US",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--extra-us",
+        "5",
+        "40_half"
+      ],
+      "parent": "S_0.95_0_US5q40_half_train_v1",
+      "training_result_sha256": "d1bfc6387a7d920f849994552ac65702187b473f98a9c1c7b1eadea391a53c3d"
+    },
+    {
+      "label": "S_W",
+      "family": "S",
+      "args": [
+        "0.95",
+        "0"
+      ],
+      "extras": [
+        "--name-risk",
+        "0.1",
+        "--total-risk",
+        "0.09786867742209164"
+      ],
+      "parent": "S_0.95_0_nr0.1_tr0.09786867742209164_g0.02_train_v1",
+      "training_result_sha256": "a1f7f45638698878c64af0b6767efa6a8201ab79320f1dfc49980546c4aa2468"
+    }
+  ],
+  "source_hashes": {
+    "activate_score.py": "cabe01e5290318e00817cb3d45eacfb65429d8b4246994c64981e440db211a4f",
+    "build_opportunities.py": "dbef428c68dbbb60d12aa6dbeac5e40d3b2ea2ac4d68ae1c26655ebfdb09df19",
+    "build_us.py": "7485929069fb85260f88f2b85d9d1772bb7de6a54c70eccf1d93768970284236",
+    "case_utils.py": "169410274f0d14b868d880fc97172199e58ad96061acfc8a04c2e961cfadfaac",
+    "diagnose_panel.py": "862c201a55e09792738e7157e9aa8233270d03e26904c82bcc769e245188313a",
+    "freeze_outer.py": "571adb376b9b1a021ac40b643d2998c64c46e43405d884b1d580dd4d46811709",
+    "panel_rules.py": "58af8458968730636e27a600c97d01cedc9b7f8df3bb4ee30bd9903f949e418c",
+    "policy.py": "6fc01d38d92875b957541c7b9cbe27b22f8c9f1dcef6556016e01917e053f635",
+    "prepare_interactions.py": "02b51cf1800b9f9f7bcf80808f518ffb08471360b2a512369ce8eb015f84c98b",
+    "run_outer.py": "280b77efc4208c1c2b889d6e9553029f97d097efb6f6368bbf2869fb495a2cfb",
+    "run_selection.py": "401099e35166a6f1813033d1b9a26d37b19b032b2aedfff4d567bf4c3ace198b",
+    "selection_core.py": "48a90d2d3c6a3b577d58f93905f440639f608a31809ce1b54bea56d683c5f316",
+    "summarize_candidates.py": "48aaefa7cc0daf0673ad107d4a39b96d528b43c5d5e557669b017c4497b1b73e",
+    "supplement_diagnostics.py": "46d65445ad18dc9b41f84672e95046d6f64108f01a0cd770f3c26061c2c6b2dc",
+    "test_panel.py": "60194e5badea0ad9c2a6968cbdda271a5d5b7e80847f0ffdedf7f28d347f0eb2",
+    "test_selection.py": "8261652c560d4f93ec91089e126c39196a9e61a070353709cdea06ad659e110d"
+  },
+  "training_reuse": "exact source/model hashes checked; SIMPLE prefix proved identical before 2022; full000 prefix independently compared to saved training NAV and fees"
+}

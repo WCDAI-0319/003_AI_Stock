@@ -1,0 +1,45 @@
+{
+  "training_only": true,
+  "rule": "positive completed expectancy and >=30 episodes; adjacent threshold path has matching win/CAGR direction; equivalent endpoints are not extra evidence",
+  "fine": [
+    {
+      "family": "R",
+      "threshold": 0.85,
+      "parameter": 2,
+      "parents": [
+        "R_0.8_2_train_v1",
+        "R_0.9_2_train_v1"
+      ]
+    },
+    {
+      "family": "R",
+      "threshold": 0.925,
+      "parameter": 2,
+      "parents": [
+        "R_0.9_2_train_v1",
+        "R_0.95_2_train_v1"
+      ]
+    },
+    {
+      "family": "R",
+      "threshold": 0.925,
+      "parameter": 1,
+      "parents": [
+        "R_0.9_1_train_v1",
+        "R_0.95_1_train_v1"
+      ]
+    }
+  ],
+  "S_fine": "NONE_NEGATIVE_COMPLETED_EXPECTANCY; full counterexample still required",
+  "equivalent_points": [
+    [
+      "R_.8_1_train_v1",
+      "R_0.9_1_train_v1"
+    ],
+    [
+      "S_0.95_0_train_v1",
+      "S_0.95_3_train_v1"
+    ]
+  ],
+  "outer_not_seen": true
+}

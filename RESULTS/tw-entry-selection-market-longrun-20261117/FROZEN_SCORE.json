@@ -1,0 +1,27 @@
+{
+  "training_only": true,
+  "cutoff": "2021-12-31",
+  "purge": 60,
+  "embargo": 60,
+  "features": {
+    "rs20": 1,
+    "rs60": 1,
+    "trend20": 1,
+    "trend60": 1
+  },
+  "fallback_simple_price_RS": false,
+  "weights": "equal ranks over known chosen fields, at least half required",
+  "financials_enter_main_score": false,
+  "outer_labels_used": false,
+  "selection_scale": "same-date eligible percentile of the mean-rank score",
+  "files": [
+    "multi_score.npy",
+    "multi_score_percentile.npy",
+    "fallback_score.npy",
+    "causal_multi_score.npy"
+  ],
+  "causal_activation": "feature support fitted only from matured 2017-2021 labels; applies from first 2022 decision; earlier decisions use preregistered RS20+MA20 fallback",
+  "strategy_feature_file": "causal_multi_score.npy",
+  "fallback_feature_file": "fallback_score.npy",
+  "fallback_definition": "within-date percentile of average RS20 and trend20 ranks; both required"
+}

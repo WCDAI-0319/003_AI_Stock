@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,numpy as np,pandas as pd
+from panel_rules import activate_model
+O=Path(__file__).resolve().parent;L=O.parents[1]/'DATA/local'/O.name;dates=np.load(L/'dates.npy');a=np.load(L/'rs20_rank.npy');b=np.load(L/'trend20_rank.npy');fallback=pd.DataFrame((a+b)/2).rank(axis=1,pct=True).to_numpy(dtype='float32');np.save(L/'fallback_score.npy',fallback);multi=pd.DataFrame(np.load(L/'multi_score.npy')).rank(axis=1,pct=True).to_numpy(dtype='float32');np.save(L/'multi_score_percentile.npy',multi);decision=np.r_[dates[1:],np.array(['2026-01-01'],dtype=dates.dtype)];score=activate_model(fallback,multi,decision,'2021-12-31');np.save(L/'causal_multi_score.npy',score)
+
+meta=json.loads((O/'FROZEN_SCORE.json').read_text(encoding='utf-8'));meta.update(selection_scale='same-date eligible percentile of mean rank',causal_activation='supported fields fitted with matured/purged 2017-2021 labels; first 2022 decision onwards only; prior decisions fixed RS20+MA20',strategy_feature_file='causal_multi_score.npy',fallback_feature_file='fallback_score.npy',fallback_definition='within-date percentile of average known RS20 and trend20 percentile; both required',files=['multi_score.npy','multi_score_percentile.npy','fallback_score.npy','causal_multi_score.npy']);(O/'FROZEN_SCORE.json').write_text(json.dumps(meta,indent=2)+'\n',encoding='utf-8',newline='\n')

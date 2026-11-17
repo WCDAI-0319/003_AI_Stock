@@ -40,8 +40,8 @@ writer_stopped: false
 input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 accepted_input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: PENDING_SOURCE_VALIDATION
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 目標與已完成證據
@@ -90,7 +90,7 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 fix_priority: 必修
 fix_reason: 完成使用者已授權之高勝率長線研究增量
 governance_impact: boundary
-Roadmap Alignment Gate: PASS_MANUAL。直接交既定雙策略的候選完整帳與75%目標／代價；前案失敗證據、受理與停止、中央兩blob條件已核。必填兩欄各一次在首個二級標題前。手工發布未執行本機publication-check；ci: NOT_RUN_DISPATCH_ONLY。
+Roadmap Alignment Gate: PASS_MANUAL。直接交既定雙策略的候選完整帳與75%目標／代價；前案失敗證據、受理與停止、中央兩blob條件已核。必填兩欄各一次在首個二級標題前。手工發布未執行本機publication-check；ci: PENDING_SOURCE_VALIDATION。
 
 ## 原生受理
 accepted_at_utc: 2026-11-17T08:32:07.599206+00:00
@@ -107,3 +107,36 @@ S2兩個獨立核心：R用被訓練支持的價格/相對/量能百分位等權
 S3必要交互：入圍排序R或切換S的相同選股配相同進場(確認/立即)×市場(切換/不切換)2×2；共有退出與新退出有/無配對；US沿前案有效絕對5日q40半額，但先核新增真觸發再做有/無；Williams沿訓練單筆5–15中間10%，另共用額度只以入圍核心自身訓練盤前風險分布中位數固定，先核bind、只在有作用時比較，不重跑等價額度網格。
 S4只在訓練選擇後凍結候選（高勝率主排序，樣本不足不入圍；同分正期望值/CAGR/MDD），2022–23時間診斷、2024–25固定敏感度，不改參數。入圍及必要互動以000/001/011、同1百萬/費稅/最低費/T+2/15盤前准入/無票數上限與B0/0050配對。完整週期勝率75%未達則交最強可信候選及邊界，193不稱天花板，不開第二層/新家族。
 當前順序：S1建面板/漏斗/訓練交叉→凍結支持特徵→兩核心訓練/單層細調→必要交互/時窗成本→固定標記/完整週期核帳→CI與停止讀回。同TASK自主續作，尚未跑者PENDING，不冒稱完成。
+
+## S1時鐘修正（尚未看交叉結果）
+原先標記以訊號收盤為起價，卻擬納入下一盤前US資訊，時間不一致。為避免使用US資訊後回頭假設前收盤已買到，所有共同標記統一改為下一TW session開盤參考價，持有第20/60個完整session收盤估值；扣公開比例費稅，不假稱真的買到開盤。US特徵對應下一TW決策08:25。此修正先於特徵交叉/選擇，原close標記不使用。20/60窗口要求有效量價、合成因子，UNKNOWN保留；60-session purge/embargo不變。
+
+## S1支持方向補充（交叉尚未計算）
+高/低分位差允許正或負兩個事前方向；至少4/5年份及60%時間塊同符號才支持，負方向以百分位反向，不從外層選方向。財務代理永遠分報，不因支持變成正式PIT。固定20/60下一開盤標記已修且相同母體最後無下一session的2025-12-31排除，對齊舊可核1876661股票日；非今天股票名單倒推。
+
+## 核心精確恢復規則（S1支持已凍結、尚無新核心結果）
+價格主score=rs20/rs60/trend20/trend60同日已知百分位等權，再對平均score作同日eligible百分位，80/90/95指此選擇百分位，不混成raw平均0.8。量能、加速度、財務未達支持規則則不硬加權，分組照交。R市場已知才准入，不要求GUP。S的UP=0050MA60/r20皆正、breadth>=.5、20日波動不高於此前252觀測中位數(至少60已知)；其它有效為恢復/回落狀態，新權重半額；未知不新增，存量沿最後已知預算。UP突破此前20高收盤；其它有效在MA20的-5%至+2%且相對r20>=0、距20高至少回落2%形成候選，下一觀測回升才確認。實際帳追蹤持股/殘股；冷卻從完全退出起算。
+兩個新核心stable buy error均明定2%（B0仍原5%），避免市場半額恢復至全額的單股差額3.33%被原5%門檻吞掉。這是新策略定義，不改費稅/現金/T+2/成交；兩核心及2x2均同一新門檻，不將相對B0的全部差異歸因排序。
+
+## 特徵支持的因果啟用（新核心尚未計算）
+不能把2021末才得到的支持特徵假稱2017交易時已知。故策略在2017–21決策使用事前固定RS20+MA20基線；以已成熟且60日purge的完整訓練標籤選得四特徵，只從第一個2022決策啟用後固定不重訓。causal_multi_score依決策日而非訊號日期切換（2022首日可使用2021最後收盤價及已成熟訓練模型）。訓練參數格在此因果基線上形成，不能稱四因子在2017已可實施。2022–23不回頭改特徵，2024–25同規則；此方法與純price/RS基線作對照。
+
+## 訓練鄰域選路
+R在確認2的q0.8→0.9→0.95，勝率/CAGR同向增加且淨已完結期望值正，固定q0.85/0.925中點；確認1的0.9→0.95同向降低，固定中點0.925。僅一層共3區，不超出原域。R0.8/0.9確認1交易完全相同，不把它當兩份資訊；S已完結平均淨報酬全負，無正期望穩定區，仍須原預定完整反證帳。FINE_TRAINING_PLAN不使用外層，後續照預定交互，不因12格結束等GO。
+
+## S1–S3 已完成，S4 在途
+共同面板1876661股票日、20/60固定標記、財務代理/US分報及可核B0漏斗完成。四個相關價格特徵支持，財務兩欄支持但PIT未證不進主核心；成交量/加速度未過事前支持。因果啟用與殘股/恢復等7項檢查通過。
+12粗格+3單層中點+9必要交互共24訓練設定已保存，經濟等價路徑合併。R以完整週期勝率選q.95確認2；S以q.95冷卻0作最高勝率但負均值之必要反證。R/S自身單筆5–15風險在已觀察訓練均未bind，組合自身存量中位數25.8404%/9.78687%有新增作用，故各跑一設定，不重掃等價額度。US 5日q40半額真買意圖交集R352/S371。
+FROZEN_OUTER_REGISTRY凍結13候選（兩核心、純基線對照、退出/US/W配對、R進場×市場2×2），各000/001/011共39連續帳。主C2在兩個獨立子程序同時計算不同帳戶；不新增Agent/Writer，不共寫同帳。沿舊訓練source與array hash精確復用，full000前綴NAV/費用逐值等於原訓練才PASS；SIMPLE在訓練期score逐值相同，外層用以辨四訊號增量。不看外層後選參數。當前RUNNING，尚未全帳核對/報告/CI/停止。
+接續命令：觀察DATA/local/selection-outer-20261117.log與原session；run_outer完成39帳後audit_full.py→postprocess_full.py→architecture_diagnostics.py→opportunity_diagnostics.py及本單新增診斷；再全測/package/source CI/closure。不得覆寫partial帳或再跑前案79/33。
+
+## 來源審查／修正一輪
+按requesting-code-review技能補一個read-only reviewer。即時Agent清單僅root，舊環境名稱不是可用target；新selection_final_review不是Writer、不計算面板/帳戶。L3/SOL_HIGH原生spawn已完成，觀測配置UNKNOWN，收到FINAL_ANSWER兩個P2：跨episode bad退出計數未歸零、HOLD殘股恢復未先保留未來slot。親核採納；新增兩項測試均先FAIL，再修正為PASS（共9項）。費稅/交割外部模組不在該reviewer讀取範圍，該審查不替代父Agent完整45帳核對。
+審查準備曾遇獨立的module path/無效kind/class-impact設定錯誤，分別以已核tools路徑、validate合法kind、PIT/帳務boundary L3修正，未原生重送、未改研究權限。call/packet/runtime與原生回執存同TASK DATA/local。
+STATE_FIX_MATERIALITY以39個v1帳逐觀測查：多帳存在首次HOLD直接EXITING；所有帳未見HOLD殘股恢復歷史觸發。v1不得沿用為修正版績效，wallet/metadata原樣保留；原始Core/runner與選擇registry已保存。
+唯一修正輪：重跑同12粗格+原固定3中點訓練為v2，按原勝率優先規則重選（不以外層績效選）；再按原有限US/W/退出/2x2及3成本重算。V1外層已見事實保留，v2不稱fresh unseen OOS。不改特徵、費稅、資料、退出門檻、交易模型或新增家族；2026未開。全數v2完成後才取代本單工作表與結論，v1 registry/map/surface明標SUPERSEDED。
+
+## 修正版 S1–S4 完整交付／source 待CI
+v2同有限24訓練設定、19經濟路徑；R改選q0.8確認1，S仍q0.95冷卻0。US有效意圖R400/S355；自身組合風險中位數27.7630%/9.80304%。13凍結候選×三成本39完整帳，另B0/0050六帳，45帳獨立PASS；13訓練前綴NAV/費用逐值相同，v2首次HOLD退出計數洩漏0。
+共同面板、交叉/股票/時間塊/支持相關性、原及新漏斗、已知/UNKNOWN排除、原與新策略完整週期及固定20/60、獨立候選來源、贏家保留/漏失、費用/現金/換手/回復、逐年5pct分布、成本/時間前緣與必要交互均已交REPORT及機器表。最高新完整淨勝率R_W/011=41.2178%（427筆），75%未達。R000 CAGR20.3562%，001/011為16.1274%/14.9196%，後兩者弱於同成本0050；不採納新臂、不作雙臂配置，不稱193天花板。
+597全測、既有package PASS（不是策略證明），兩審查問題已修並全範圍重算；無deferred minor或Ruling。OBSERVED reviewer配置仍UNKNOWN，完整原生完成digest見REVIEW。來源與本地驗收齊備，待同一source精確SHA CI及遠端讀回，仍RUNNING/writer_stopped:false。中央紙上兩blob及本單固定INPUT未改，2026封存、紙上/排程/Champion/LIVE不變。

@@ -3,7 +3,7 @@
 ## 2026-11-17 長線研究接續：選股×進場×市場狀態
 使用者明示「派工003 4 長線研究」。新[INPUT](../RESULTS/tw-entry-selection-market-longrun-20261117/INPUT.md)／[TASK](../RESULTS/tw-entry-selection-market-longrun-20261117/TASK.md)／[STATE](../RESULTS/tw-entry-selection-market-longrun-20261117/STATE.md)由原C_AIStock_2同thread接手。可重現的事前選股×進場×市場狀態交叉研究、獨立高勝率完整候選帳戶及必要退出／US／Williams交互；交75%淨持倉勝率目標的達成與代價、跨期成本前緣及未達標的具體邊界。
 精確復用79格研究與11/13特徵負例，獨立新核心及必要US／Williams／退出交互，75%指完整持倉淨勝率；193保留，不將年度上漲率當目標。中央紙上INPUT／STATE保持原bytes。
-前案已實際交付並停止寫入。新單PUBLISHED_NOT_ADMITTED，native_codex_started:false；原thread宿主即時狀態與新受理／開算UNKNOWN，本環境沒有喚起工具。研究受理後普通checkpoint在同TASK持續，不因首個負值／單輪完成等GO，不繼承兩輪／12假說停止配額。2026封存、不付費／增權、不自動切正式帳本／排程／Champion／LIVE。此節為最新入口，下方舊待受理敘事以各TASK最新STATE為準。
+原C2已受理，完成修正版24訓練設定／19路徑、39完整成本帳及含B0/0050的45帳獨立核對、597測試與package。兩個狀態審查問題已修且同有限範圍重算，v1明標SUPERSEDED。最高新淨持倉勝率41.22%未達75%；R樂觀CAGR20.36%，價格/容量壓力16.13%/14.92%，不支持切換。見[REPORT](../RESULTS/tw-entry-selection-market-longrun-20261117/REPORT.md)。source精確CI與終態讀回待完成，仍RUNNING。2026封存、不付費／增權，不自動切正式帳本／排程／Champion／LIVE。
 
 
 ## 2026-11-17 新研究：高勝率架構與完整參數面
