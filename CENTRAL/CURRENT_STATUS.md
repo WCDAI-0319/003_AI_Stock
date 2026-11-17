@@ -1,5 +1,11 @@
 # 目前狀態
 
+## 2026-11-17 長線研究接續：選股×進場×市場狀態
+使用者明示「派工003 4 長線研究」。新[INPUT](../RESULTS/tw-entry-selection-market-longrun-20261117/INPUT.md)／[TASK](../RESULTS/tw-entry-selection-market-longrun-20261117/TASK.md)／[STATE](../RESULTS/tw-entry-selection-market-longrun-20261117/STATE.md)由原C_AIStock_2同thread接手。可重現的事前選股×進場×市場狀態交叉研究、獨立高勝率完整候選帳戶及必要退出／US／Williams交互；交75%淨持倉勝率目標的達成與代價、跨期成本前緣及未達標的具體邊界。
+精確復用79格研究與11/13特徵負例，獨立新核心及必要US／Williams／退出交互，75%指完整持倉淨勝率；193保留，不將年度上漲率當目標。中央紙上INPUT／STATE保持原bytes。
+前案已實際交付並停止寫入。新單PUBLISHED_NOT_ADMITTED，native_codex_started:false；原thread宿主即時狀態與新受理／開算UNKNOWN，本環境沒有喚起工具。研究受理後普通checkpoint在同TASK持續，不因首個負值／單輪完成等GO，不繼承兩輪／12假說停止配額。2026封存、不付費／增權、不自動切正式帳本／排程／Champion／LIVE。此節為最新入口，下方舊待受理敘事以各TASK最新STATE為準。
+
+
 ## 2026-11-17 新研究：高勝率架構與完整參數面
 使用者指出單一US條件／組合10%／20日虧10%不足以否定整個方向，明示派工003。新[INPUT](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/INPUT.md)／[TASK](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/TASK.md)／[STATE](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/STATE.md)要求比較原193、模組調參及獨立高勝率核心：完成G／美股／進退出／Williams家族參數面、鄰域細調、觸發熱圖、必要交互及時間成本驗證。無新增交易的接法先排冗餘，不以多帳數冒充研究深度；不繼承前單兩輪／12假說的停止配額，以預定範圍及穩定區證據驗收。
 前案COMPLETE／Writer停止且舊負結果保留；193尚未證為天花板。高勝率臂75%與進攻臂CAGR>75%是研究目標，必須連同盈虧比／尾部／未平倉與CAGR前緣評估。原C2同thread已受理並完成79格訓練／62交易路徑、33全期成本帳、39帳核對及588測試；[REPORT](../RESULTS/tw-high-winrate-architecture-parameter-study-20261117/REPORT.md)。無75%高勝率臂，保留193研究錨但不稱天花板；source 246bbd4的CI 44005471685 success已讀回；本單COMPLETE、原C2停止研究寫入。研究獨立RESULTS入口，中央紙上INPUT／STATE、正式帳本／排程／FREEZE／Champion／LIVE保持，2026封存。此節優先於下方舊待受理敘事。
