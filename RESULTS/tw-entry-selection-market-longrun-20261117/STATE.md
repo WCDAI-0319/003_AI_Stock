@@ -22,7 +22,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -31,18 +31,18 @@ research_budget_twd: 0
 - **預計交付**：可重現的事前選股×進場×市場狀態交叉研究、獨立高勝率完整候選帳戶及必要退出／US／Williams交互；交75%淨持倉勝率目標的達成與代價、跨期成本前緣及未達標的具體邊界。
 - **Roadmap 對應**：003既定193進攻基準＋高勝率臂；前案79格／62路徑未找到75%，COREB風控改善但仍弱於0050。11/13兩案只完成窄特徵／單點過濾，不能直接重派；本單承接既有數據，將可用事前特徵及漏失機會落成完整策略，直接完成現行選股與交易品質研究。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN_NOT_OBSERVED
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
-accepted_input_blob_sha: null
+accepted_input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 
 ## 接手與真實狀態
@@ -50,3 +50,7 @@ native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
 input_path: RESULTS/tw-entry-selection-market-longrun-20261117/INPUT.md
 task_path: RESULTS/tw-entry-selection-market-longrun-20261117/TASK.md
 report_path: RESULTS/tw-entry-selection-market-longrun-20261117/REPORT.md
+
+## 原生受理
+accepted_at_utc: 2026-11-17T08:32:07.599206+00:00
+同原thread、main41955c1、固定INPUT及前案停止已核，無同scope計算在途。唯一Writer/面板計算者沿C2；宿主提供gpt-6.1-sol，effort未提供仍UNKNOWN。先推接受再算；不重跑79格，不開2026。

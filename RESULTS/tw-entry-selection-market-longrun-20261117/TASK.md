@@ -22,7 +22,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -31,18 +31,18 @@ research_budget_twd: 0
 - **預計交付**：可重現的事前選股×進場×市場狀態交叉研究、獨立高勝率完整候選帳戶及必要退出／US／Williams交互；交75%淨持倉勝率目標的達成與代價、跨期成本前緣及未達標的具體邊界。
 - **Roadmap 對應**：003既定193進攻基準＋高勝率臂；前案79格／62路徑未找到75%，COREB風控改善但仍弱於0050。11/13兩案只完成窄特徵／單點過濾，不能直接重派；本單承接既有數據，將可用事前特徵及漏失機會落成完整策略，直接完成現行選股與交易品質研究。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN_NOT_OBSERVED
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
-accepted_input_blob_sha: null
+accepted_input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 目標與已完成證據
 使用者2026-11-17明示「派工003 4 長線研究」，接續原003；ETF年度上漲比例不作本研究75%目標。目標是扣成本完整持倉週期淨勝率>=75%的獨立高勝率臂，同列CAGR／盈虧比／尾部／MDD；沒有使用者指定的高勝率臂CAGR最低線，不自行發明。193進攻基準保留對照，CAGR>75%為進攻目標而非已認證成果。無合格雙臂前不做比例配置。
@@ -85,9 +85,13 @@ S4 時間、成本及完整帳。特徵定義、標準化／分箱／門檻／�
 reuse_decision: ORIGINAL_C2_ONLY_PENDING_NATIVE_CHECK
 spawn_reason: NONE_SHARED_PANEL_AND_SINGLE_WRITER
 work_class_reason: 已界定家族、因果時鐘與同帳務整合，L3/SOL_HIGH；不暗升既有主模型，原端核請求快照，實際配置無證據UNKNOWN。
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 本發布環境沒有原C2 thread喚起／狀態工具，發布不等於原生受理或開跑；不另開重複Writer。原端do job讀CURRENT_STATUS最新研究入口並受理。
 fix_priority: 必修
 fix_reason: 完成使用者已授權之高勝率長線研究增量
 governance_impact: boundary
 Roadmap Alignment Gate: PASS_MANUAL。直接交既定雙策略的候選完整帳與75%目標／代價；前案失敗證據、受理與停止、中央兩blob條件已核。必填兩欄各一次在首個二級標題前。手工發布未執行本機publication-check；ci: NOT_RUN_DISPATCH_ONLY。
+
+## 原生受理
+accepted_at_utc: 2026-11-17T08:32:07.599206+00:00
+同原thread、main41955c1、固定INPUT及前案停止已核，無同scope計算在途。唯一Writer/面板計算者沿C2；宿主提供gpt-6.1-sol，effort未提供仍UNKNOWN。先推接受再算；不重跑79格，不開2026。
