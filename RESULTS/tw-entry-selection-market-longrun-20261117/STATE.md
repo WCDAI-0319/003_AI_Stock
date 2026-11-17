@@ -32,16 +32,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：003既定193進攻基準＋高勝率臂；前案79格／62路徑未找到75%，COREB風控改善但仍弱於0050。11/13兩案只完成窄特徵／單點過濾，不能直接重派；本單承接既有數據，將可用事前特徵及漏失機會落成完整策略，直接完成現行選股與交易品質研究。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 accepted_input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
-completion_sha: null
+completion_sha: 4a9d2b1a08e29933a0f755517e128f2cbdb01be5
 research_executed: true
-ci: PENDING_SOURCE_VALIDATION
+ci: PASS_SOURCE_4a9d2b1a08e29933a0f755517e128f2cbdb01be5
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 
@@ -54,3 +54,15 @@ report_path: RESULTS/tw-entry-selection-market-longrun-20261117/REPORT.md
 ## 原生受理
 accepted_at_utc: 2026-11-17T08:32:07.599206+00:00
 同原thread、main41955c1、固定INPUT及前案停止已核，無同scope計算在途。唯一Writer/面板計算者沿C2；宿主提供gpt-6.1-sol，effort未提供仍UNKNOWN。先推接受再算；不重跑79格，不開2026。
+
+## 完成驗收與停止
+completed_at_utc: 2026-11-17T09:59:55.759874+00:00
+status: COMPLETE
+writer_stopped: true
+completion_sha: 4a9d2b1a08e29933a0f755517e128f2cbdb01be5
+source_ci_run: 44060108965
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44060108965
+source_ci_conclusion: success
+source_ci_receipt_sha256: e233edb158a2d30c32a975467d2edd02d0575adf333608b083e2cd7d462b4604
+
+597全測／package在精確source的verify job兩步皆success；24修正版訓練、39全期成本帳、45帳獨立核對及13前綴均PASS。S1–S4、兩審查修正與全部必要交付完成；來源程式／模型／帳戶證據在上述source，本次只保存終態及CI敘事，closure不另稱自身CI PASS。沒有待完成計算或仍在途Writer，未新增研究工單。75%目標未達是已完成研究結論，正式實股／PIT／排隊認證仍受限；不修改2026封存、紙上／排程／Champion／LIVE。原單INPUT與中央兩blob保持原bytes。

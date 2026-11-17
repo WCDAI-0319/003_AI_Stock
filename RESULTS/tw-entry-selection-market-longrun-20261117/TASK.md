@@ -32,16 +32,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：003既定193進攻基準＋高勝率臂；前案79格／62路徑未找到75%，COREB風控改善但仍弱於0050。11/13兩案只完成窄特徵／單點過濾，不能直接重派；本單承接既有數據，將可用事前特徵及漏失機會落成完整策略，直接完成現行選股與交易品質研究。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
 accepted_input_blob_sha: c4eb3a861daf3bb43665b94c4b9ef6ebca918f66
-completion_sha: null
+completion_sha: 4a9d2b1a08e29933a0f755517e128f2cbdb01be5
 research_executed: true
-ci: PENDING_SOURCE_VALIDATION
+ci: PASS_SOURCE_4a9d2b1a08e29933a0f755517e128f2cbdb01be5
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 目標與已完成證據
@@ -140,3 +140,15 @@ STATE_FIX_MATERIALITY以39個v1帳逐觀測查：多帳存在首次HOLD直接EXI
 v2同有限24訓練設定、19經濟路徑；R改選q0.8確認1，S仍q0.95冷卻0。US有效意圖R400/S355；自身組合風險中位數27.7630%/9.80304%。13凍結候選×三成本39完整帳，另B0/0050六帳，45帳獨立PASS；13訓練前綴NAV/費用逐值相同，v2首次HOLD退出計數洩漏0。
 共同面板、交叉/股票/時間塊/支持相關性、原及新漏斗、已知/UNKNOWN排除、原與新策略完整週期及固定20/60、獨立候選來源、贏家保留/漏失、費用/現金/換手/回復、逐年5pct分布、成本/時間前緣與必要交互均已交REPORT及機器表。最高新完整淨勝率R_W/011=41.2178%（427筆），75%未達。R000 CAGR20.3562%，001/011為16.1274%/14.9196%，後兩者弱於同成本0050；不採納新臂、不作雙臂配置，不稱193天花板。
 597全測、既有package PASS（不是策略證明），兩審查問題已修並全範圍重算；無deferred minor或Ruling。OBSERVED reviewer配置仍UNKNOWN，完整原生完成digest見REVIEW。來源與本地驗收齊備，待同一source精確SHA CI及遠端讀回，仍RUNNING/writer_stopped:false。中央紙上兩blob及本單固定INPUT未改，2026封存、紙上/排程/Champion/LIVE不變。
+
+## 完成驗收與停止
+completed_at_utc: 2026-11-17T09:59:55.759874+00:00
+status: COMPLETE
+writer_stopped: true
+completion_sha: 4a9d2b1a08e29933a0f755517e128f2cbdb01be5
+source_ci_run: 44060108965
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44060108965
+source_ci_conclusion: success
+source_ci_receipt_sha256: e233edb158a2d30c32a975467d2edd02d0575adf333608b083e2cd7d462b4604
+
+597全測／package在精確source的verify job兩步皆success；24修正版訓練、39全期成本帳、45帳獨立核對及13前綴均PASS。S1–S4、兩審查修正與全部必要交付完成；來源程式／模型／帳戶證據在上述source，本次只保存終態及CI敘事，closure不另稱自身CI PASS。沒有待完成計算或仍在途Writer，未新增研究工單。75%目標未達是已完成研究結論，正式實股／PIT／排隊認證仍受限；不修改2026封存、紙上／排程／Champion／LIVE。原單INPUT與中央兩blob保持原bytes。

@@ -88,3 +88,5 @@ R確認/立即×市場適應/不適應2×2、R/S共用/新退出、US及Williams
 運行順序：build_opportunities.py→build_us.py→diagnose_panel.py→supplement_diagnostics.py→activate_score.py；固定母體與標記身份見PANEL_IDENTITY.json/US_SOURCE_IDENTITY.json。修正版重現由rerun_corrected.py執行既定粗格/細調/交互/凍結/三成本；為避免覆寫，它拒絕既有帳，已有完成結果依hash復用。再audit_full.py→postprocess_full.py→architecture_diagnostics.py→opportunity_diagnostics.py→compare_results.py→complete_diagnostics.py→write_report.py。巨量面板、原始快取、逐日帳與日誌在忽略的DATA/local/tw-entry-selection-market-longrun-20261117；Git保存程式、摘要、來源hash與結論，不把GitHub上的metadata當原始帳本檔案已雲端備份。
 
 597項全測及既有package身分檢查、精確source CI與遠端讀回依TASK/STATE的最終驗收紀錄；package不替代本單帳務審查或策略證明。中央紙上INPUT／STATE及已接受本單INPUT blob固定，沒有跨Repo寫入。下一個研究家族／採納策略不屬本單自動發布範圍。
+
+最終驗收：成果source `4a9d2b1a08e29933a0f755517e128f2cbdb01be5` 的 [CI 44060108965](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44060108965) 已success；597項測試與package步驟皆通過。本單COMPLETE、原Writer停止；敘事closure引用source CI，不冒稱closure另跑驗證。LOCAL_VALIDATION.json的CI待驗值是source提交時快照，最終以此處與TASK/STATE回執為準。
