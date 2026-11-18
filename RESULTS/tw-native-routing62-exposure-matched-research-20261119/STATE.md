@@ -22,7 +22,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.2-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **預計交付**：先實裝並驗證 6.2 路由，再交 193／0050／R／清理退出殘留候選的同口徑完整帳與曝險配對，逐年驗收並說明取捨。
 - **Roadmap 對應**：承接 193 進攻基準與高勝率臂的長線研究；11/18 已找到補位卡住的原因，本單拆清報酬改善有多少來自提高曝險、多少來自資金部署，檢驗可減回撤的版本。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: UNKNOWN
-accepted_input_blob_sha: null
+writer_stopped: false
+accepted_input_blob_sha: 3f6e35e3dddb573b261750bd4980fbd2edc63606
 completion_sha: null
 routing_deployment: PENDING
 observed_research_model: UNKNOWN
@@ -52,3 +52,8 @@ report_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/REPO
 ## 接球
 
 路由先於計算。發布完成後，由原執行緒確認待接工單、固定 INPUT 與實際模型回執。
+
+## 原執行緒受理
+accepted_at_utc: 2026-11-18T16:20:25.803477+00:00
+published_mapping_digest: 080bd27f2742f34fa579e0b53e9393fdb3c953594051dc7a0c09eb393de2a5c8
+原thread ID已核，遠端前案完整且停止；未見本單在途 Python。主模型由本回合宿主指令標明為 gpt-6.2-sol，推理強度仍 UNKNOWN，研究先等同回合驗收。固定 INPUT 發布時的主模型請求為 6.2 high，現行全域 L3 映射仍是 6.1。
