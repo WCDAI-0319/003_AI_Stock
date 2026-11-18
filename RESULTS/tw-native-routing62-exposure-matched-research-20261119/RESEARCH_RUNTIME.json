@@ -1,0 +1,48 @@
+{
+  "root": {
+    "source": "codex_host_rollout_turn_context",
+    "thread_id": "01a15f28-0a1d-7ef2-9f40-6cbc374a5746",
+    "turn_id": "01a1ef74-9ac9-7a31-b60e-b226c17d1cef",
+    "root_turn_id": "01a1ef74-9ac9-7a31-b60e-b226c17d1cef",
+    "agent_path": null,
+    "completed_at": null,
+    "rollout": "rollout-2026-11-10T23-04-23-01a15f28-0a1d-7ef2-9f40-6cbc374a5746_01a1c5fd-2220-70e1-b42a-d71da38079e6.jsonl",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "observed_at": "2026-11-18T16:19:19.552Z",
+    "record_line": 14232,
+    "record_sha256": "5f9955bfcd9dc4f6fd00bd9e9e86417dfda2f883d4d76beb19e45cd55642cd06"
+  },
+  "participant": {
+    "source": "codex_host_rollout_turn_context",
+    "thread_id": "01a1ee66-3187-71e1-a79b-43d509a2208d",
+    "turn_id": "01a1ef7e-dcb4-7b21-9097-c9204ce06d0d",
+    "root_turn_id": "01a1ef74-9ac9-7a31-b60e-b226c17d1cef",
+    "agent_path": "/root/routing_probe_62",
+    "completed_at": "2026-11-18T16:30:54.789Z",
+    "rollout": "rollout-2026-11-18T19-23-57-01a1ee66-3187-71e1-a79b-43d509a2208d.jsonl",
+    "host_call_id": "call_75b3189363f54ce7bbcf940943d02dc0",
+    "opaque_message_sha256": "a514b7655dd93e1a03d0a17d0d405659f5511f8b15e3fd42aea637c7d4f1252d",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "observed_at": "2026-11-18T16:30:31.158Z",
+    "record_line": 35,
+    "record_sha256": "e2a6c54a1984afcaa381a2961557cfec2539b7226f626a7e6626c507ec53a141"
+  },
+  "role": "read-only prior benchmark provenance; original Writer ran every new ledger",
+  "requested_configuration": {
+    "profile": "SOL62_HIGH",
+    "model": "gpt-6.2-sol",
+    "reasoning": "high"
+  },
+  "completion_event_sha256": "273c0ade6397b4d161cfb3b5d3d3e37a0a35854b17d07d244d9929847510cc68",
+  "native_task_complete_line_sha256": "7e716d8a1f7e8083b56ff9c270dd618d1e7fdc4cf8ff34fb5ee6b9817046138b",
+  "findings": {
+    "X_2024_25_011": 1.3115191117750944,
+    "R_2024_25_011": 1.0362335563413256,
+    "ETF_2024_25_011": 2.0338892574198346,
+    "X_covered": 45,
+    "R_covered": 31,
+    "B0_winners": 50
+  }
+}

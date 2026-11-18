@@ -43,8 +43,8 @@ completion_sha: null
 routing_deployment: L3_NATIVE_PASS
 observed_research_model: gpt-6.2-sol
 observed_research_effort: high
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/INPUT.md
 task_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/TASK.md
 report_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/REPORT.md
@@ -66,3 +66,6 @@ published_mapping_digest: 080bd27f2742f34fa579e0b53e9393fdb3c953594051dc7a0c09eb
 
 ## 同回合路由驗收
 路由來源 68b113a，正式 dispatch.py 由固定受理 INPUT 生成 scoped 唯讀 probe。宿主以 parent call ID、child root_turn_id、同一份 opaque 訊息 SHA-256 對上，從主／子各自 turn_context 核實 6.2 Sol high。原生完成及算例均通過；全域 L3 現可啟用。L4／L5 新 profile 僅靜態核對；L6 不呼叫。證據見 ROUTING_EVIDENCE.json。研究計算門檻在此通過。
+
+## 研究與本機驗收
+18 新帳、12 舊帳原身分核對、6 訓練前綴、599 測試及套件通過。比例式目標遇原 2% 門檻，完成平滑組及一組保留單檔目標、僅限總買力的診斷。011 近似配對後清理版 2.22 倍、原退出版 2.81 倍。主及唯一研究子 Agent 的同回合 host model/effort 已讀回，研究中的原始帳務由原 Writer 計算。路由 CI 44347726226 success，待成果精確 source CI。

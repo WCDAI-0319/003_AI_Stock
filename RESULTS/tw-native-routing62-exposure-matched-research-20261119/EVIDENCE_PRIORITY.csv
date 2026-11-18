@@ -1,0 +1,23 @@
+left,right,segment,delta_000,delta_001,delta_011,comparison_flips,next_evidence
+R,X,full,0.4170547630765187,1.8694603572390962,2.0506547055269984,False,no sign flip across tested execution assumptions; rights certification remains separate
+R,X,2024-25,0.22304893170347584,0.029175292476448345,0.27528555543376876,False,no sign flip across tested execution assumptions; rights certification remains separate
+RC,XC,full,-1.2017417459973667,-0.8190464688291885,-0.21584214767937437,False,no sign flip across tested execution assumptions; rights certification remains separate
+RC,XC,2024-25,-0.1954499554266047,-0.15583974467735673,-0.10905807199552187,False,no sign flip across tested execution assumptions; rights certification remains separate
+RC20,XC20,full,-0.03432393480996421,-0.47970453684295755,-1.1081910841785503,False,no sign flip across tested execution assumptions; rights certification remains separate
+RC20,XC20,2024-25,-0.15566296625793963,-0.12016637746068537,-0.1396025838793271,False,no sign flip across tested execution assumptions; rights certification remains separate
+RF,XF,full,0.6286566656041193,-0.6521931421203528,-0.5909395629115775,True,order-level price and capacity differences; isolate corporate actions at shared tail events only
+RF,XF,2024-25,-0.05989031377869258,-0.09264198141400048,0.004195112149905311,True,order-level price and capacity differences; isolate corporate actions at shared tail events only
+0050,X,full,0.8405413922231499,0.847479152394147,0.7517386988193246,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,X,2024-25,-0.49102429960414584,-0.6144119788081503,-0.7223701456447402,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,RC,full,-1.334701435888351,-1.8226586492108856,-2.62319971712836,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,RC,2024-25,-0.728795926465795,-0.7329035037853939,-0.9249140073845366,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,XC,full,-2.536443181885718,-2.641705118040074,-2.8390418648077342,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,XC,2024-25,-0.9242458818923998,-0.8887432484627507,-1.0339720793800584,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,RC20,full,-2.035906339620129,-1.7694970898850833,-1.7563373781814855,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,RC20,2024-25,-0.7796709896291254,-0.66156575713861,-0.8942367335223806,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,XC20,full,-2.0702302744300933,-2.249201626728041,-2.8645284623600356,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,XC20,2024-25,-0.935333955887065,-0.7817321345992954,-1.0338393174017078,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,RF,full,-2.4546635232904417,-1.5373076685295248,-1.975572438923026,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,RF,2024-25,-0.793793617635816,-0.7194213382434,-0.9939746223928594,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,XF,full,-1.8260068576863224,-2.1895008106498777,-2.5665120018346035,False,no sign flip across tested execution assumptions; rights certification remains separate
+0050,XF,2024-25,-0.8536839314145086,-0.8120633196574005,-0.9897795102429541,False,no sign flip across tested execution assumptions; rights certification remains separate

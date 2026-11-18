@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "new_full_accounts": 18,
+  "reused_immutable_accounts": 12,
+  "training_prefixes": 6,
+  "tests": 599,
+  "package": "PASS",
+  "research_host": "exact turn Sol 6.2 high on original Writer and read-only participant",
+  "exact_source_ci": "PENDING",
+  "evidence_digests": {
+    "exposure-audit-final-20261119.log": "92e02b755dac22c91a81d4db66613a59009f378219ee8c840cbd34c31a35bc1c",
+    "exposure-tests-20261119.log": "9fd3b745af98fa970e626da143c05ece03104c07c30ac6fa9794fe335891c6a9",
+    "exposure-match-replay-20261119.log": "961045eee0a03d07bd8519a8de9ff4a56ac31f526625b34177357020acab9e27",
+    "exposure-match-smoother-20261119.log": "0098552c65bf4c1737f578e37a290c53acf46438c802bb9f34adc8b2b2867133",
+    "exposure-match-funding-20261119.log": "3e6fa38de0ad09e1e5c507ff60c2edd7868b6f8363b9095b399cbba87b373855"
+  }
+}

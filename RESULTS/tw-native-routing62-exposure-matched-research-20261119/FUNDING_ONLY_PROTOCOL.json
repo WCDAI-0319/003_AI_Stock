@@ -1,0 +1,7 @@
+{
+  "registered_at": "2026-11-18T16:38:36.545323+00:00",
+  "observation": "XC and XC20 011 2024–25 produced zero buy orders and zero closed episodes. Positive targets for stocks with <1 prior share: 7271 and 7272. Max diluted target weights 1.65245% and 1.49574%; original buy_min_error is 2%. Mechanism is common target dilution, not a valid pure capital-per-deployment inference.",
+  "rule": "One diagnostic pair RF/XF. Retain the lag-one causal exposure ceiling on confirmed BUY funding net of existing mark, existing fees, 2% minimum buy error, rank and per-name target. Do not scale individual weights. No same-day credit. Keep existing exits; only X clears exit residue. Three fixed profiles; 011 independently replayed for the training prefix. No threshold tuning.",
+  "comparison": "Explicit narrow mechanism repair driven by observable planner threshold. Out-of-sample claim withheld; 2024–25 trigger already examined. Report residual daily exposure errors, compare to original and 0050.",
+  "no_later_tuning": true
+}

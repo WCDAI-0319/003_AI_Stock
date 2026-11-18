@@ -1,0 +1,74 @@
+{
+  "RC_000": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RC_full_000",
+    "result_sha256": "1d139443a38bd20e3c9e44bf635c82f2935b5aae8db8ddd90bd9e999168a171b"
+  },
+  "RC_001": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RC_full_001",
+    "result_sha256": "eef927d8fa17dd19a37707163aa5188a7c38a66f3c511a03f975006edf56b1f3"
+  },
+  "RC_011": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RC_full_011",
+    "result_sha256": "7786a144b69b118eb4d5d8f521700de8627a214bfdf182ce3e10b64e331389c6"
+  },
+  "XC_000": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XC_full_000",
+    "result_sha256": "352ac447869b60befa55647671502862ade527df7e73fa535571b53b8910a38c"
+  },
+  "XC_001": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XC_full_001",
+    "result_sha256": "8ba178f12a5e1678e56c443ea37b4d8b62e5c7e87f14dac51c444b93ce38d115"
+  },
+  "XC_011": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XC_full_011",
+    "result_sha256": "161ce2c92314dd33a25cf468e83729177c5241af49136b8b37d77a64603ab1f1"
+  },
+  "RC20_000": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RC20_full_000",
+    "result_sha256": "147edff57710917a632bbbf5da73da7ce3865a2408b5178345797ed47f22a4b0"
+  },
+  "RC20_001": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RC20_full_001",
+    "result_sha256": "aa05ab46cfbbabeb59475a601fdb8df7acb9be8ccbcebf03e6b239b91987898e"
+  },
+  "RC20_011": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RC20_full_011",
+    "result_sha256": "60c23fd70af4921df282aaf59b8ebc4df3f1fb764954b28fe60a6e53ccbbe42d"
+  },
+  "XC20_000": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XC20_full_000",
+    "result_sha256": "5bf8b6c37c018bbb864b19a99724a8341005585648fbaf8e6492d9d713af76fd"
+  },
+  "XC20_001": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XC20_full_001",
+    "result_sha256": "045cbcea701f7fb6756cf15affdb09c2c1b6e99c20d1f4a6ce5940800631cf1f"
+  },
+  "XC20_011": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XC20_full_011",
+    "result_sha256": "9a9a1856cd04c5076f74db7562fab71c181dea64e99128d55679e2d92f23a7ff"
+  },
+  "RF_000": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RF_full_000",
+    "result_sha256": "9adb714d548c2f869d23ee1670ce5b25a0706f9b47d9d8831aafc6cf37c41186"
+  },
+  "RF_001": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RF_full_001",
+    "result_sha256": "06fdd7a23f011012a523b60dfc2beba0f1d1f382e8243778cd9939c41645a074"
+  },
+  "RF_011": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/RF_full_011",
+    "result_sha256": "6c5f0f4ff917bf53d84538171872f98ccb1f7ad275548d91e76550f1e6e5d131"
+  },
+  "XF_000": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XF_full_000",
+    "result_sha256": "9abea29811d97d848872e92a02eb50f9b1e8e3291287a92686c203b82014f830"
+  },
+  "XF_001": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XF_full_001",
+    "result_sha256": "c8b065bb043fa034c50ffce3125c7290cc4404d97021167cfd613f171712f524"
+  },
+  "XF_011": {
+    "path": "DATA/local/tw-native-routing62-exposure-matched-research-20261119/XF_full_011",
+    "result_sha256": "34fe3c98a048f392a680d13fabad476de80b57748e96c6a5d9843232fe3c0761"
+  }
+}

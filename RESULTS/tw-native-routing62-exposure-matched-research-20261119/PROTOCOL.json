@@ -1,0 +1,21 @@
+{
+  "registered_at": "2026-11-18T16:29:42.852224+00:00",
+  "routing_commit": "4c222c347e1974b4e4cb33014cd1faeefeab5f10",
+  "design": {
+    "R": "saved original",
+    "X": "saved clean exit residue",
+    "RC": "original exits plus shared preopen ceiling",
+    "XC": "clean exits plus same ceiling"
+  },
+  "profiles": [
+    "000",
+    "001",
+    "011"
+  ],
+  "calendar": "2017-2025 only",
+  "common_ceiling": "At date t use validated same-profile R economic exposure from t-1 only. Zero on first date. No current-day high/low, fills or valuations. Apply ceiling to total target and preopen buy funds net of existing marked holdings. No credit for same-day sales. Zero ceiling stops fresh buys and does not override exit signals.",
+  "equivalence": "Report mean signed realized exposure gap and absolute paired daily gap. A <=5pp mean difference alone is insufficient for perfect matching; chronology, tails and fee differences also matter. Label residual non-causal.",
+  "secondary": "If 011 absolute paired daily gap >5pp or ceiling leaves severe churn, run at most one smoother variant, mean of up to 20 prior R observations, for both exits and the same three profiles. No parameter tuning on outer performance.",
+  "check": "Run 011 train prefix separately. Reuse all audited controls. Report identical preopen clock, fills, fee, T+2, and 15-slot rule. Source and observed runs kept independent.",
+  "write_scope": "Original sole Writer compiles and runs accounts; same-model read-only agent corroborates prior benchmark and 2024–25 identity."
+}
