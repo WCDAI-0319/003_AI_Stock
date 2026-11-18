@@ -1,0 +1,50 @@
+# tw-193-paper-forward-observation-20261119｜193 紙上前瞻觀察與 0050 同期核對
+
+task_id: tw-193-paper-forward-observation-20261119
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: c677564f4dbc79fe66b0a32d623372fe8fa8d853
+predecessor_task_id: tw-native-routing62-exposure-matched-research-20261119
+predecessor_state_blob_sha: a78d49054d2d704b0f7cc6f564ddc407b5f3d4f4
+predecessor_task_blob_sha: 1d491418e068ebb7a2c0bd167cec9ac9360b44c0
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 67b886b32e67db10d6ce2364e9b27fa4ad593813
+spec_reference_sha: 6c43702882c9b71ac5492ada31d1107a716a9362
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 4ba816e60ddad3e61afe53be882f85d8c1e387da
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: LIVE_FORWARD_PAPER_OBSERVATION_ONLY
+holdout: 2026_HISTORICAL_RESEARCH_SEALED
+research_budget_twd: 0
+
+- **預計交付**：凍結 193 紙上觀察口徑及樣本清冊，核一份歷史樣本作流程診斷。若已有凍結後、盤前可驗的計畫及收市資料，交逐筆判定、紙上 NAV、同期 0050 與差異歸因。
+- **Roadmap 對應**：承接 CENTRAL/ROADMAP.md C1-FORWARD.2–.5 的資料綁定、同帳延續、同期 0050 與真前瞻樣本累積。先用既有紙上日誌完成可核資料橋；封存回測及已看資料保持原分類。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD
+writer: C_AIStock_2
+writer_stopped: UNKNOWN
+accepted_input_blob_sha: UNKNOWN
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/tw-193-paper-forward-observation-20261119/INPUT.md
+task_path: RESULTS/tw-193-paper-forward-observation-20261119/TASK.md
+report_path: RESULTS/tw-193-paper-forward-observation-20261119/REPORT.md
+
+## 接球
+
+原 C_AIStock_2 待確認受理。前案已完成並釋放，原生回執與本案實際模型尚待確認。

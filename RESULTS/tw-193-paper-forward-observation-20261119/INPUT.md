@@ -1,0 +1,48 @@
+# tw-193-paper-forward-observation-20261119｜193 紙上前瞻觀察與 0050 同期核對
+
+task_id: tw-193-paper-forward-observation-20261119
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: c677564f4dbc79fe66b0a32d623372fe8fa8d853
+predecessor_task_id: tw-native-routing62-exposure-matched-research-20261119
+predecessor_state_blob_sha: a78d49054d2d704b0f7cc6f564ddc407b5f3d4f4
+predecessor_task_blob_sha: 1d491418e068ebb7a2c0bd167cec9ac9360b44c0
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 67b886b32e67db10d6ce2364e9b27fa4ad593813
+spec_reference_sha: 6c43702882c9b71ac5492ada31d1107a716a9362
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 4ba816e60ddad3e61afe53be882f85d8c1e387da
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: LIVE_FORWARD_PAPER_OBSERVATION_ONLY
+holdout: 2026_HISTORICAL_RESEARCH_SEALED
+research_budget_twd: 0
+
+- **預計交付**：凍結 193 紙上觀察口徑及樣本清冊，核一份歷史樣本作流程診斷。若已有凍結後、盤前可驗的計畫及收市資料，交逐筆判定、紙上 NAV、同期 0050 與差異歸因。
+- **Roadmap 對應**：承接 CENTRAL/ROADMAP.md C1-FORWARD.2–.5 的資料綁定、同帳延續、同期 0050 與真前瞻樣本累積。先用既有紙上日誌完成可核資料橋；封存回測及已看資料保持原分類。
+
+## 接單
+
+原執行緒核對本單的固定 INPUT、發布提交及前案已停止，保存原生 thread／turn ID、受理時間及 INPUT blob。Work class 用 L3，先以同一回合可核的宿主證據確認實際 gpt-6.2-sol／high，再做實質研究。來源記到 REPORT 與 STATE；發布、宿主受理、模型觀測、計算與 CI 分列。任務完成時記成果提交、實際驗收與 Writer 釋放。缺資料保留 UNKNOWN。研究預算 0 元，無券商／實盤／自動採納。
+
+## 研究範圍
+
+沿既有唯一 21:00 紙上排程的 193 原版 `original_A_strong_recycle`、富邦既有費用口徑、每日 15 票。按原排程的真實 INPUT／回執核成本、股數與能力限制，不移植 B0 或 R／X。唯讀原紙上計畫、結算、checkpoint 與資料來源。研究輸出僅寫本工單目錄及其研究索引；中央紙上 INPUT／STATE、正式帳本、排程、策略、歷史封存皆維持原設定。
+
+1. 先鎖觀察起點、決策及行情的時區與時間門檻、前一日 NAV／持倉／現金與未交割身份、計畫證據位置與雜湊、官方價量／權息及 0050 比較口徑。事前固定方法及基準；凍結前已發生的紀錄僅用一份作流程診斷，另標既看樣本。
+2. 對凍結後、可證盤前已有同一計畫版本且已結算的日子，依現有紙上回執區分模擬成交、未成交與無法佐證；日線碰價不能推認委託成交。逐日沿同帳核 NAV、現金、未交割、成本及權息，與同基準起點、相同收盤日的 0050 報酬比較。可核範圍拆持股相對表現、現金與成交／費用，互動殘差單列；無法量化或疑似有缺價時明列來源與影響。
+3. 一次完成首個證據 checkpoint。已有合格交易日便交首批表；目前沒有便交固定觀察協議、歷史診斷和 0 個合格樣本的可核清冊，列下一筆可驗計畫／結算的條件，勿等待多日才交，也不重送排程。累積觀察數與未平倉情形；短期表現不推定長期勝率或據此改規則。
+
+## 成果驗收
+
+交 REPORT.md 與可核日期／資料／計畫版本清冊及帳務對照。必須核明診斷和前瞻的樣本數、可證起點、UNKNOWN、是否已有完整的同期帳。2026 封存歷史研究區間排除於重跑、選參與模型驗證。此單只觀察鎖定後既有排程自然產生的紙上行為。
