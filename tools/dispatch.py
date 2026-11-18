@@ -63,6 +63,37 @@ def resolve_runtime_plan(task_id, work_classes, *, previous=None, accepted_snaps
     return dict(plan, plan_digest=_digest(plan), resolution_reused=False)
 
 
+def resolve_published_runtime_probe(task_id, *, root=ROOT):
+    """Resolve one staged native validation explicitly authorized by an accepted input."""
+    mapping, _ = _policies()
+    grant = mapping.get('staged_native_probes', {}).get(task_id)
+    if not grant or not re.fullmatch(r'[a-z][a-z0-9_-]{1,63}', task_id):
+        raise ValueError('STAGED_PROBE_NOT_LISTED')
+    folder = Path(root) / 'RESULTS' / task_id
+    source = folder / 'INPUT.md'
+    if not source.is_file() or git_blob_sha(source) != grant['input_blob_sha']:
+        raise ValueError('STAGED_PROBE_INPUT_MISMATCH')
+    state = _header(folder / 'STATE.md')
+    if (state.get('task_id') != task_id or state.get('status') != 'RUNNING'
+            or state.get('routing_deployment') != 'PENDING'
+            or state.get('accepted_input_blob_sha') != grant['input_blob_sha']):
+        raise ValueError('STAGED_PROBE_ADMISSION_REQUIRED')
+    config = _header(source)
+    level, profile = grant['work_class'], grant['profile']
+    candidate = mapping['profiles'][profile]
+    if (level == 'L6' or candidate.get('automatic') or candidate.get('legacy')
+            or (config.get('task_id'), config.get('work_class'), config.get('requested_main_profile'),
+                config.get('requested_main_model'), config.get('requested_main_effort'))
+            != (task_id, level, profile, candidate['model'], candidate['reasoning'])):
+        raise ValueError('STAGED_PROBE_CONFIGURATION_MISMATCH')
+    snapshot = copy.deepcopy(mapping)
+    snapshot['work_classes'][level]['profile'] = profile
+    plan = resolve_runtime_plan(task_id, [level], accepted_snapshot=snapshot)
+    plan['published_probe'] = dict(grant)
+    plan['plan_digest'] = _digest({k:v for k,v in plan.items() if k not in ('plan_digest','resolution_reused')})
+    return plan
+
+
 def _class_profile(work_class, runtimes, reason=None):
     if not isinstance(work_class, str) or work_class not in runtimes['work_classes']:
         raise ValueError('EXPLICIT_UNIQUE_WORK_CLASS_REQUIRED')
@@ -92,6 +123,10 @@ def route_task(kind, *, work_class=None, main_work_class=None, main_reason=None,
         runtimes = runtime_plan['runtime_snapshot']
     elif accepted_mapping_digest is not None:
         raise ValueError('ACCEPTED_RUNTIME_PLAN_REQUIRED')
+    probe = runtime_plan.get('published_probe') if runtime_plan else None
+    if probe and (kind != 'validate' or work_class != probe['work_class']
+                  or not accepted_mapping_digest or profile is not None):
+        raise ValueError('STAGED_PROBE_VALIDATE_ONLY')
     if kind not in policy['tasks']:
         raise ValueError('unknown task kind')
     task = policy['tasks'][kind]
@@ -180,14 +215,16 @@ def route_task(kind, *, work_class=None, main_work_class=None, main_reason=None,
             'skills': list(task['skills']), 'automatic': automatic,
             'work_class': work_class, 'eligible_profiles': eligible, **main,
             'fix_priority': fix_priority, 'fix_reason': fix_reason, 'governance_impact': governance_impact,
-            'requires_user_decision': not automatic,
-            'execution_allowed': automatic, 'authorization_changed': False,
+            'requires_user_decision': not (automatic or probe),
+            'execution_allowed': bool(automatic or probe), 'authorization_changed': False,
             'task_id': task_id, 'mapping_digest': _digest(runtimes),
             'runtime_plan_digest': runtime_plan['plan_digest'] if runtime_plan is not None else None,
             'configuration_source': 'accepted_snapshot' if accepted_mapping_digest else 'current_mapping',
             'resolution_reused': runtime_plan.get('resolution_reused', False) if runtime_plan is not None else False,
             'native_work_started': False, 'observed_runtime': None, 'jev': advice, 'jev_triggers': triggers,
             'note': 'Runtime request only; task scope and actual host admission remain separate.'}
+    if probe:
+        result['published_probe'] = probe
     if adapter is not None:
         adapter.check_sensitive({'objective': objective, 'reason': reason,
                                  'inputs': sensitive_inputs, 'route': result})
@@ -330,6 +367,13 @@ def prepare_subtask(spec, route, *, root=ROOT):
             raise ValueError('INVALID_SUBTASK_ID')
     if spec['role'] not in ['read_only_reviewer', 'writer']:
         raise ValueError('EXPLICIT_ROLE_REQUIRED')
+    if route.get('published_probe') and spec['role'] != 'read_only_reviewer':
+        raise ValueError('STAGED_PROBE_READ_ONLY')
+    if route.get('published_probe'):
+        live_probe = resolve_published_runtime_probe(spec['task_id'], root=root)
+        if (live_probe['plan_digest'] != route.get('runtime_plan_digest')
+                or live_probe['published_probe'] != route['published_probe']):
+            raise ValueError('STAGED_PROBE_PLAN_MISMATCH')
     if not route.get('execution_allowed'):
         raise ValueError('RUNTIME_USER_DECISION_REQUIRED')
     _check_route_identity(route, spec['task_id'])
@@ -672,6 +716,7 @@ def main():
                         help='Already-integrated completion digest from this same TASK; repeat for each event')
     parser.add_argument('--runtime-plan', type=Path)
     parser.add_argument('--accepted-mapping-digest')
+    parser.add_argument('--published-runtime-probe', action='store_true', help='Resolve a staged read-only probe from its admitted INPUT')
     args = parser.parse_args()
     try:
         if args.publication_check:
@@ -686,9 +731,15 @@ def main():
             raise ValueError('kind or publication-check required')
         spec = json.loads(args.subtask_spec.read_text(encoding='utf-8')) if args.subtask_spec else None
         plan = json.loads(args.runtime_plan.read_text(encoding='utf-8')) if args.runtime_plan else None
+        accepted_mapping_digest = args.accepted_mapping_digest
+        if args.published_runtime_probe:
+            if plan or accepted_mapping_digest or not spec or args.task_id:
+                raise ValueError('STAGED_PROBE_REQUIRES_EXISTING_SUBTASK')
+            plan = resolve_published_runtime_probe(spec['task_id'])
+            accepted_mapping_digest = plan['mapping_digest']
         route = route_task(args.kind, work_class=args.work_class, main_work_class=args.main_work_class,
                            runtime_plan=plan, task_id=args.task_id or (spec['task_id'] if spec else None),
-                           accepted_mapping_digest=args.accepted_mapping_digest,
+                           accepted_mapping_digest=accepted_mapping_digest,
                            main_reason=args.main_reason, fix_priority=args.fix_priority, fix_reason=args.fix_reason,
                            governance_impact=args.governance_impact, deep=args.deep, reason=args.reason, profile=args.profile,
                            objective=args.objective, request_jev=args.jev,

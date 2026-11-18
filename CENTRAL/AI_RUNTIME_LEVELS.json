@@ -97,6 +97,13 @@
     }
   },
   "rule": "Each explicit work class maps to one profile; task kind selects Skills only. User-approved current mapping: L1 Luna medium, L2 Terra medium, L3 Sol high, L4 Sol xhigh, L5 Sol max. L4/L5 need specific reasons. L6 Astra 6.2 xhigh stays sealed pending concrete scope and direct user approval. SOL_MAX is eligible only through L5; other legacy/Pro profiles retain model/effort meanings and remain nonautomatic. Accepted runtime snapshots resume unchanged; the current mapping applies only to newly resolved work. Runtime eligibility and advertised host availability are not execution or observed configuration evidence. Sol 6.2 profiles are staged with automatic=false while host-effective configuration remains unverified. L3-L5 continue using the existing automatic Sol 6.1 profiles.",
+  "staged_native_probes": {
+    "tw-native-routing62-exposure-matched-research-20261119": {
+      "input_blob_sha": "3f6e35e3dddb573b261750bd4980fbd2edc63606",
+      "work_class": "L3",
+      "profile": "SOL62_HIGH"
+    }
+  },
   "work_classes": {
     "L1": {
       "profile": "LUNA_MEDIUM",

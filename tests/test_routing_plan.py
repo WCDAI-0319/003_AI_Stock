@@ -177,6 +177,36 @@ class NativeCallTests(unittest.TestCase):
         return dict(native_tool=tool,evidence_ref='SYNTHETIC_TEST_SCHEMA',parameters=dict(type='object',properties=fields,required=list(fields),additionalProperties=False))
     def packet(self,**spec):
         return d.prepare_subtask(self.spec(**spec),self.route(work_class='L1'))
+
+    def test_published_staged_runtime_probe_is_bound_and_read_only(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            task='routing-task'
+            work=root/'RESULTS'/task
+            work.mkdir(parents=True)
+            source=work/'INPUT.md'
+            source.write_text('task_id: routing-task\nwork_class: L3\nrequested_main_profile: SOL62_HIGH\nrequested_main_model: gpt-6.2-sol\nrequested_main_effort: high\n',encoding='utf-8')
+            blob=d.git_blob_sha(source)
+            state=work/'STATE.md'
+            state.write_text(f'task_id: {task}\nstatus: RUNNING\nrouting_deployment: PENDING\naccepted_input_blob_sha: {blob}\n',encoding='utf-8')
+            mapping,skills=d._policies()
+            mapping['staged_native_probes']={task:dict(input_blob_sha=blob,work_class='L3',profile='SOL62_HIGH')}
+            mapping['profiles']['SOL62_HIGH']['automatic']=False
+            with patch('dispatch._policies',return_value=(mapping,skills)):
+                plan=d.resolve_published_runtime_probe(task,root=root)
+                route=d.route_task('validate',work_class='L3',main_work_class='L3',main_reason='fixed input',
+                                   task_id=task,runtime_plan=plan,accepted_mapping_digest=plan['mapping_digest'])
+                self.assertEqual((route['profile'],route['requested_model'],route['requested_reasoning']),('SOL62_HIGH','gpt-6.2-sol','high'))
+                self.assertFalse(route['automatic'])
+                self.assertTrue(route['execution_allowed'])
+                scope=self.spec(parallel_independent=True,read_scopes=['RESULTS/routing-task/INPUT.md'])
+                self.assertTrue(d.prepare_subtask(scope,route,root=root)['ready_to_dispatch'])
+                with self.assertRaisesRegex(ValueError,'PROBE_READ_ONLY'):
+                    d.prepare_subtask(dict(scope,role='writer',write_scopes=['RESULTS/routing-task']),route,root=root)
+                source.write_text('changed',encoding='utf-8')
+                with self.assertRaisesRegex(ValueError,'PROBE_INPUT'):
+                    d.resolve_published_runtime_probe(task,root=root)
     def test_native_spawn_translates_pinned_model_and_effort_without_changing_packet(self):
         p=self.packet();before=copy.deepcopy(p)
         call=d.prepare_native_call(p,self.schema())
