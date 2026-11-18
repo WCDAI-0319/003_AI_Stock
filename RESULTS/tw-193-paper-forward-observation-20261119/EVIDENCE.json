@@ -1,0 +1,75 @@
+{
+  "observation_time_taipei": "2026-11-19T02:34:36.094795+08:00",
+  "protocol_sha256": "89326aa8811172b3f2f252f8116c18f054e2e43fa7f145f27cb18f40f36f0b23",
+  "protocol_commit": "1165d28aed70c26475bac409b2c71e437564ce99",
+  "diagnostic_classification": "ALREADY_SEEN_RETROSPECTIVE_MIGRATION",
+  "diagnostic_sample_count": 1,
+  "eligible_forward_count": 0,
+  "diagnostic": {
+    "closing_date": "2026-11-10",
+    "opening_date": "2026-11-09",
+    "archive_library_id": "libfile_8d6bbf909d648191a431665d2dfdc07e",
+    "archive_sha256": "933187b16aba0fe6889bb2c4c76f46f9ae9c2f8520dddd2b228e969aee50649d",
+    "archive_file_count": 31,
+    "checkpoint193_sha256": "756a2f4a781442920c9e52daf3bc67a0c7afefe8fc27f7be575f35ebdbe0dded",
+    "settlement_sha256": "77cb3a928d42959b456b72a25f96735733a8e13ede260857c351615119ab3ecb",
+    "account_sha256": "39eaf269886a4781d1667a4cad1393fb330e13ef1da548cf8325c2382d421f9c",
+    "next_plan_decision_json_sha256": "be3ebb31ba4b4eab64ade8d87f68d026ab6568a81149d077b0cfea1cb52c7470",
+    "next_state_json_sha256": "473bd7edb40dff8236bfdc87a7dfdec25cabfdb3845d0931ee82fc80384081da",
+    "next_plan_trade_date": "2026-11-11",
+    "prior_plan_projection_path": "DATA/local/strategy193_workbook/replay_20261110/replay.json#plans[date=2026-11-10]",
+    "prior_plan_canonical_sha256": "f7537f9f1694fc70694c542f62475b6671d08e6cb4bf502e874c3155ec32e81f",
+    "prior_plan_created_at": "UNKNOWN",
+    "replay_json_sha256": "3fe20d407d75e433284f081cdafbf540f75e96220ca7615a111d65d769e3f029",
+    "workbook_library_id": "libfile_ea05c6b0c0748191aaa68599e3f8ceff",
+    "workbook_version": 10,
+    "workbook_sha256": "80646faa799693c4b98171c358481d65de775ada1d12aa7d56717aa7a65fc07b",
+    "workbook_readback_json_sha256": "ba4e432faa69aa0bb2a137135d2f82f20bd9676d4eabd73781eecfbd153507d7",
+    "saved_schedule_instruction_sha256": "3d4cd54ab54a29e6ab1bc2f4cb08510b39413640ff3efc953918a2528443b5a2",
+    "sources": [
+      {
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261109&type=ALLBUT0999&response=json",
+        "captured_utc": "2026-11-09T15:30:08.168895+00:00",
+        "sha256": "32c8f48d418241eb1afc47fdbdc8f0a0d9202c29e33a93bafa4388f9518356ca",
+        "receipt_sha256": "20ef444abc834ab95385a58a668dc468a7db36ace821959a1a70d8b651bfbe05",
+        "trade_date": "2026-11-09"
+      },
+      {
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261110&type=ALLBUT0999&response=json",
+        "captured_utc": "2026-11-10T15:13:23.264142+00:00",
+        "sha256": "e5cdb5fd66f44853a2dd674891f6c96feafb38e0b164bc73eeb1a885c0aea560",
+        "receipt_sha256": "6cda91c9ff9c4cbcb2ad975dcbaa825e94f69dad00f98ac503fc832404a6f069",
+        "trade_date": "2026-11-10"
+      },
+      {
+        "url": "https://www.twse.com.tw/rwd/en/exRight/TWT49U?response=json&startDate=20261110&endDate=20261110",
+        "captured_utc": "2026-11-10T15:13:23.614974+00:00",
+        "sha256": "a1dacd7e62ba6a9c40583f8eac3dd0af3981e6d01625ce00873a52c966c953b1",
+        "receipt_sha256": "9caadda0db27492f1be759bcc9c355050e2b8ee2cc08e21d0a706fb1a24b7063",
+        "trade_date": "2026-11-10"
+      },
+      {
+        "url": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
+        "captured_utc": "2026-11-10T15:13:23.092290+00:00",
+        "sha256": "7644c1a8af784c09f54670fd7413f536b13eb76c54d658058e8873d1aee32117",
+        "receipt_sha256": "a213d5896e9a20971f41f9dca5c81ee9a86aa7079029006a112e17eed24b42e0",
+        "used_for": "2026-11-10"
+      }
+    ],
+    "broker_fills": "UNKNOWN"
+  },
+  "forward": {
+    "first_eligible_checkpoint": "UNKNOWN",
+    "closed_matched_0050_account_available": false,
+    "existing_scheduler_id": "Automation_e7b4c9887db881919f7bd8e5d1c0b1b0",
+    "scheduler_time_taipei": "21:00",
+    "earliest_candidate_plan_run": "2026-11-19T21:00:00+08:00",
+    "earliest_candidate_trade_date": "2026-11-20",
+    "earliest_candidate_regular_t_plus_2": "2026-11-24",
+    "natural_run_receipt": "UNKNOWN",
+    "latest_library_version": "UNKNOWN",
+    "last_hosted_message_record": "ed429454-b9cd-5b65-90b9-14ba7d8354f9",
+    "last_hosted_message_reported_cutover": "v12_to_v13_after_2026-11-13_close_retrospective",
+    "hosted_record_independently_verified_archive": false
+  }
+}

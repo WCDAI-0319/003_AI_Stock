@@ -1,0 +1,36 @@
+classification,date,section,metric,value,unit,evidence
+DIAGNOSTIC,2026-11-09,OPENING,bank_cash,1000000.0,TWD,v10 snapshot row 12
+DIAGNOSTIC,2026-11-09,OPENING,trade_receivable,0,TWD,v10 snapshot row 12
+DIAGNOSTIC,2026-11-09,OPENING,trade_payable_due_2026-11-10,858507.08176625,TWD,v10 snapshot row 12; migration replay
+DIAGNOSTIC,2026-11-09,OPENING,stock_value_including_undelivered,989471.80,TWD,DIAGNOSTIC_HOLDINGS.csv; v10 snapshot row 12
+DIAGNOSTIC,2026-11-09,OPENING,nav,1130964.71823375,TWD,v10 snapshot row 12
+DIAGNOSTIC,2026-11-10,EXECUTION,preopen_buying_power,141492.91823375004,TWD,saved plan projection
+DIAGNOSTIC,2026-11-10,EXECUTION,reserved_buy_cash,141313.5853125,TWD,saved plan projection
+DIAGNOSTIC,2026-11-10,EXECUTION,costs,1427.21055375,TWD,DIAGNOSTIC_TICKETS.csv
+DIAGNOSTIC,2026-11-10,CLOSING,bank_cash,141492.91823375004,TWD,v10 snapshot row 13; archive
+DIAGNOSTIC,2026-11-10,CLOSING,trade_receivable_due_2026-11-12,275864.32475875,TWD,v10 snapshot row 13; archive
+DIAGNOSTIC,2026-11-10,CLOSING,trade_payable_due_2026-11-12,141313.58531249998,TWD,v10 snapshot row 13; archive
+DIAGNOSTIC,2026-11-10,CLOSING,dividend_receivable,0,TWD,v10 snapshot row 13; archive
+DIAGNOSTIC,2026-11-10,CLOSING,tradable_stock_value,783880.70000,TWD,v10 snapshot row 13
+DIAGNOSTIC,2026-11-10,CLOSING,undelivered_stock_value,145882.50000,TWD,v10 snapshot row 13
+DIAGNOSTIC,2026-11-10,CLOSING,open_position_count,5,tickers,archive
+DIAGNOSTIC,2026-11-10,CLOSING,nav,1205806.85768000006,TWD,v10 snapshot row 13; archive
+DIAGNOSTIC,2026-11-10,CLOSING,daily_pnl,74842.13944625006,TWD,NAV bridge
+DIAGNOSTIC,2026-11-10,CLOSING,daily_return,0.06617548561827155092271324504,ratio,NAV bridge
+DIAGNOSTIC,2026-11-10,CLOSING,cumulative_return_from_11-05,0.20580685768000006,ratio,v10; migration anchor
+DIAGNOSTIC,2026-11-10,0050,anchor_close,97.45,TWD_per_share,TWSE 2026-11-09
+DIAGNOSTIC,2026-11-10,0050,end_close,99.70,TWD_per_share,TWSE 2026-11-10
+DIAGNOSTIC,2026-11-10,0050,quantity,11589,shares,frozen benchmark formula
+DIAGNOSTIC,2026-11-10,0050,entry_commission,1609.32097125,TWD,frozen benchmark formula
+DIAGNOSTIC,2026-11-10,0050,remaining_cash,7.34726250,TWD,frozen benchmark formula
+DIAGNOSTIC,2026-11-10,0050,ending_nav,1155430.64726250,TWD,frozen benchmark formula
+DIAGNOSTIC,2026-11-10,0050,net_daily_return,0.02163279599646479328617425055,ratio,frozen benchmark formula
+DIAGNOSTIC,2026-11-10,ATTRIBUTION,holdings_vs_0050,50278.32662536855921072163746,TWD,matched opening stock weight
+DIAGNOSTIC,2026-11-10,ATTRIBUTION,cash_vs_0050,-3262.226625368559210721637458,TWD,matched opening non-stock net value
+DIAGNOSTIC,2026-11-10,ATTRIBUTION,fills_to_close,3178.00,TWD,DIAGNOSTIC_TICKETS.csv
+DIAGNOSTIC,2026-11-10,ATTRIBUTION,strategy_friction,-1427.21055375,TWD,DIAGNOSTIC_TICKETS.csv
+DIAGNOSTIC,2026-11-10,ATTRIBUTION,benchmark_entry_commission,1609.32097125,TWD,0050 shadow-account cost
+DIAGNOSTIC,2026-11-10,ATTRIBUTION,residual,0,TWD,checked abs < 1e-8 TWD
+DIAGNOSTIC,2026-11-10,ATTRIBUTION,strategy_minus_0050,0.04454268962180675763653899449,ratio,same starting NAV and end date
+FORWARD,UNKNOWN,ANCHOR,nav_positions_cash_net_obligations,UNKNOWN,n/a,requires first eligible predecessor
+FORWARD,UNKNOWN,CLOSING,complete_matched_account,NO,n/a,0 eligible sessions

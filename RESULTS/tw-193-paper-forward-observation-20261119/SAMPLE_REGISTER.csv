@@ -1,0 +1,3 @@
+sample_id,classification,signal_date,trade_date,source_or_plan_location,plan_sha256,plan_saved_taipei,closing_evidence,eligible_forward,reason
+D-001,ALREADY_SEEN_DIAGNOSTIC,2026-11-09,2026-11-10,DATA/local/strategy193_workbook/replay_20261110/replay.json#plans[date=2026-11-10],f7537f9f1694fc70694c542f62475b6671d08e6cb4bf502e874c3155ec32e81f,UNKNOWN,Library v10 and 31-file checkpoint,NO,Both session and migration predating freeze; archived plan projection
+F-000,NO_ELIGIBLE_SAMPLE_AS_OF_CHECKPOINT,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NO,Checkpoint before first post-freeze 21:00 natural run
