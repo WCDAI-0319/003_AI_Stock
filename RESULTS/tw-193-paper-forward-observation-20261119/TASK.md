@@ -22,8 +22,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: LIVE_FORWARD_PAPER_OBSERVATION_ONLY
 holdout: 2026_HISTORICAL_RESEARCH_SEALED
 research_budget_twd: 0
@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **預計交付**：凍結 193 紙上觀察口徑及樣本清冊，核一份歷史樣本作流程診斷。若已有凍結後、盤前可驗的計畫及收市資料，交逐筆判定、紙上 NAV、同期 0050 與差異歸因。
 - **Roadmap 對應**：承接 CENTRAL/ROADMAP.md C1-FORWARD.2–.5 的資料綁定、同帳延續、同期 0050 與真前瞻樣本累積。先用既有紙上日誌完成可核資料橋；封存回測及已看資料保持原分類。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: UNKNOWN
-accepted_input_blob_sha: UNKNOWN
+writer_stopped: false
+accepted_input_blob_sha: 75016e6fcecfef1783649684932e13f9d54af56a
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-193-paper-forward-observation-20261119/INPUT.md
@@ -64,3 +64,13 @@ Roadmap Alignment PASS。本單交付與上列階段一致。核對前案 [TASK]
 ## 成果驗收
 
 交 REPORT.md 與可核日期／資料／計畫版本清冊及帳務對照。必須核明診斷和前瞻的樣本數、可證起點、UNKNOWN、是否已有完整的同期帳。2026 封存歷史研究區間排除於重跑、選參與模型驗證。此單只觀察鎖定後既有排程自然產生的紙上行為。
+
+## Native admission
+
+published_sha: 2e1a4268fe4c238ec26e7396b843229c0dc1f685
+accepted_at_utc: 2026-11-18T18:27:40.036131+00:00
+accepted_at_taipei: 2026-11-19T02:27:40.036131+08:00
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_root_turn_id: 01a1efe7-ad9f-7750-8d07-75b5958bb0f1
+host_evidence_source: codex_host_rollout_turn_context
+host_evidence_record_sha256: b96a9d9b9e4043edb9592d4b90cc92e61207f8077f1f68d1033eb31d56e40dd7
