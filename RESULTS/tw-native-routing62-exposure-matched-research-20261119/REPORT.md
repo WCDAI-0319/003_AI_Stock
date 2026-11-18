@@ -50,3 +50,5 @@ R 與 X 的 011 最大回撤都在 2020/03/19 觸底，R 在 2020/07/03 恢復�
 ## 核對與資料界線
 
 `replay.py` 從前案的可重播程式增加盤前上限。用它跑 `RC`、`XC`、`RC20`、`XC20`，用 `replay_funding_only.py` 跑 `RF`、`XF`。六組各跑 011 的獨立訓練及 000／001／011 的全期帳，再執行 `research_results.py`。所有 011 訓練前綴的淨值、現金與費用和完整帳逐日一致。逐日資金驗證使用買入已預留金額、當時可用買力及每筆成交，並獨立核對最低費、稅、價格、容量、15 檔盤前規則、現金與部位。合成權益造成的盤中檔數例外另列，零股成交沿用前案的價格和容量假設，實際交易所排隊與配股付款仍未逐筆認證。[獨立帳務稽核](AUDIT.json) · [股數例外](position_exceptions.csv) · [權益材料性](rights_materiality.csv)
+
+來源提交 02f206b3e757391442ba33efc88f3547b8505f40 的 [GitHub CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44350693082) 已通過全測與套件驗證，工單已完成，原 Writer 停止。LOCAL_VALIDATION.json 的 CI 待驗值是上傳當時的本機快照。

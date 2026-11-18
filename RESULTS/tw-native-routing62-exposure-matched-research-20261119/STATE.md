@@ -32,19 +32,19 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接 193 進攻基準與高勝率臂的長線研究；11/18 已找到補位卡住的原因，本單拆清報酬改善有多少來自提高曝險、多少來自資金部署，檢驗可減回撤的版本。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 3f6e35e3dddb573b261750bd4980fbd2edc63606
-completion_sha: null
+completion_sha: 02f206b3e757391442ba33efc88f3547b8505f40
 routing_deployment: L3_NATIVE_PASS
 observed_research_model: gpt-6.2-sol
 observed_research_effort: high
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_02f206b3e757391442ba33efc88f3547b8505f40
 input_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/INPUT.md
 task_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/TASK.md
 report_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/REPORT.md
@@ -63,3 +63,12 @@ published_mapping_digest: 080bd27f2742f34fa579e0b53e9393fdb3c953594051dc7a0c09eb
 
 ## 研究與本機驗收
 18 新帳、12 舊帳原身分核對、6 訓練前綴、599 測試及套件通過。比例式目標遇原 2% 門檻，完成平滑組及一組保留單檔目標、僅限總買力的診斷。011 近似配對後清理版 2.22 倍、原退出版 2.81 倍。主及唯一研究子 Agent 的同回合 host model/effort 已讀回，研究中的原始帳務由原 Writer 計算。路由 CI 44347726226 success，待成果精確 source CI。
+
+## Acceptance and stop
+completed_at_utc: 2026-11-18T16:48:16.590599+00:00
+source_ci_run: 44350693082
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44350693082
+source_ci_conclusion: success
+source_ci_receipt_sha256: 313d7e1c47c145ef6ec90fd76eb9effe916cfcce9c9a4f5630f46e8719cd0f24
+
+All deliverables verified on the exact source. 18 full new wallets, 12 immutable controls, 6 matching 011 prefixes and 599 tests. Original Writer and the sole research participant both have same-root-turn host runtime evidence for gpt-6.2-sol / high. L3 was deployed before research. L4/L5 6.2 efforts have static mapping evidence only. The original Writer is stopped. The closing commit records the exact source CI result only.
