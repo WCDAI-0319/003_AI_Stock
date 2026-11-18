@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-18 AI Routing、資金閒置與成交改善
+新 [INPUT](../RESULTS/tw-routing-cash-execution-attribution-20261118/INPUT.md)／[TASK](../RESULTS/tw-routing-cash-execution-attribution-20261118/TASK.md)／[STATE](../RESULTS/tw-routing-cash-execution-attribution-20261118/STATE.md)。第一項先驗證並修正 6.2 AI Routing，舊受理快照保持；第二項歸因 R 的高現金並驗證進場×成交／補位。原 C_AIStock_2 單線接續，前案已結案且停止寫入。已發布待原生受理，以本單最新 STATE 為準。
+
+
 ## 2026-11-17 長線研究接續：選股×進場×市場狀態
 使用者明示「派工003 4 長線研究」。新[INPUT](../RESULTS/tw-entry-selection-market-longrun-20261117/INPUT.md)／[TASK](../RESULTS/tw-entry-selection-market-longrun-20261117/TASK.md)／[STATE](../RESULTS/tw-entry-selection-market-longrun-20261117/STATE.md)由原C_AIStock_2同thread接手。可重現的事前選股×進場×市場狀態交叉研究、獨立高勝率完整候選帳戶及必要退出／US／Williams交互；交75%淨持倉勝率目標的達成與代價、跨期成本前緣及未達標的具體邊界。
 精確復用79格研究與11/13特徵負例，獨立新核心及必要US／Williams／退出交互，75%指完整持倉淨勝率；193保留，不將年度上漲率當目標。中央紙上INPUT／STATE保持原bytes。
