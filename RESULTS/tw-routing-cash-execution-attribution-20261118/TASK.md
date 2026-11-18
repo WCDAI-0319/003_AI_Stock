@@ -22,7 +22,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.2-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -31,18 +31,18 @@ research_budget_twd: 0
 - **預計交付**：驗收 6.2 routing 映射，交資金閒置金額橋、同排序 2×2 完整帳及相對 193／0050 的選擇。
 - **Roadmap 對應**：承接既有 193 進攻基準／獨立高勝率臂。前案 R 的現金與成交差距已量化，本單辨識成因並完整驗證可行改法，保留 75% 勝率目標。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN_NOT_OBSERVED
-writer: null
-writer_stopped: true
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+writer: C_AIStock_2
+writer_stopped: false
 input_blob_sha: 6c3de5f18c938b4b96caa7844ef2a6209d138024
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 6c3de5f18c938b4b96caa7844ef2a6209d138024
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 第 1 項｜AI Routing 修正（接單後優先）
 
@@ -68,3 +68,9 @@ fix_reason: 使用者明示先修 routing，再接續已討論的長線研究
 governance_impact: boundary
 work_class_reason: 模型路由相容性與簿帳／研究整合屬 L3；後續子工作按實際需要分級，不隱性升級
 Roadmap Alignment Gate: PASS_MANUAL。已核對前案結案、現行研究階段與待驗缺口，交付可直接驗證本階段問題；固定 INPUT 與 TASK 一致。僅發布文件，未跑素材計算或研究 CI。
+
+## Original Writer admission
+accepted_at_utc: 2026-11-18T11:22:39.921454+00:00
+accepted_mapping_digest: 96355a9de108e376f73a2e6347df85e677c124195e28b847f96b1b0c4b55db5b
+accepted_runtime_plan_digest: ae1ee4655b9cddce3df63f9014653bd1ee0a15b5a812b5e5668e74e46a2f4712
+Original CODEX_THREAD_ID matched; predecessor is COMPLETE and stopped. No matching Python process was found. Requested startup configuration is retained from publication. The host presented gpt-6.2-sol for this turn; observed effort is UNKNOWN.
