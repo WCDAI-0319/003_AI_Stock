@@ -20,7 +20,7 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(route_task('organize',work_class='L1')['profile'], 'LUNA_MEDIUM')
         result = route_task('research')
         self.assertEqual((result['requested_model'], result['requested_reasoning']),
-                         ('gpt-6.1-sol', 'high'))
+                         ('gpt-6.2-sol', 'high'))
         self.assertEqual(result['skills'], ['research'])
         self.assertFalse(result['native_work_started'])
 
@@ -51,7 +51,7 @@ class DispatchTests(unittest.TestCase):
     def test_explicit_profile_is_fixed_without_adviser_call(self):
         calls = []
         result = route_task('research', work_class='L4', reason='specific technical problem', profile='SOL_XHIGH', adviser=lambda *args: (
-            calls.append(args) or {'status': 'success', 'choice': 'SOL_HIGH'}))
+            calls.append(args) or {'status': 'success', 'choice': 'SOL62_HIGH'}))
         self.assertEqual(result['profile'], 'SOL_XHIGH')
         self.assertEqual(result['jev']['reason'], 'EXPLICIT_PROFILE')
         self.assertEqual(calls, [])
@@ -77,26 +77,26 @@ class DispatchTests(unittest.TestCase):
             result = route_task('research', adviser=lambda *args: {
                 'status': 'success', 'choice': 'SOL_XHIGH', 'confidence': 'FAKE_SECONDARY_PRIVATE'})
             self.assertNotIn('FAKE_SECONDARY_PRIVATE', json.dumps(result))
-            self.assertEqual(result['profile'], 'SOL_HIGH')
+            self.assertEqual(result['profile'], 'SOL62_HIGH')
 
     def test_adviser_can_choose_only_eligible_profile(self):
         result = route_task('research', adviser=lambda *args: {
             'status': 'success', 'choice': 'SOL_XHIGH', 'confidence': .8})
-        self.assertEqual(result['profile'], 'SOL_HIGH')
+        self.assertEqual(result['profile'], 'SOL62_HIGH')
         self.assertEqual(result['jev']['reason'], 'UNIQUE_ROUTE')
         self.assertTrue(result['execution_allowed'])
         forbidden = route_task('research', adviser=lambda *args: {
             'status': 'success', 'choice': 'ASTRA_HIGH'})
-        self.assertEqual(forbidden['profile'], 'SOL_HIGH')
+        self.assertEqual(forbidden['profile'], 'SOL62_HIGH')
 
     def test_unavailable_and_throwing_adviser_keep_default_without_secret(self):
         result = route_task('code', adviser=lambda *args: {
             'status': 'unavailable', 'reason': 'CREDENTIALS_UNAVAILABLE'})
-        self.assertEqual(result['profile'], 'SOL_HIGH')
+        self.assertEqual(result['profile'], 'SOL62_HIGH')
         def broken(*args):
             raise RuntimeError('fake-secret-value')
         result = route_task('code', adviser=broken)
-        self.assertEqual(result['profile'], 'SOL_HIGH')
+        self.assertEqual(result['profile'], 'SOL62_HIGH')
         self.assertNotIn('fake-secret-value', json.dumps(result))
 
     def test_prepare_one_record_without_claiming_admission_or_overwriting(self):
@@ -109,7 +109,7 @@ class DispatchTests(unittest.TestCase):
             self.assertEqual(record, root / 'RESULTS/new-study/TASK.md')
             content = record.read_text(encoding='utf-8')
             self.assertIn('待派工', content)
-            self.assertIn('gpt-6.1-sol', content)
+            self.assertIn('gpt-6.2-sol', content)
             self.assertIn('RESULTS/RESEARCH_INDEX.md', content)
             self.assertIn('- 預計交付：comparison report', content)
             self.assertIn('- Roadmap 對應：C1-LIVE.1 / real-share benchmark', content)

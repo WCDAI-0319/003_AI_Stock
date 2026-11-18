@@ -23,7 +23,7 @@ requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
 observed_main_model: gpt-6.2-sol
-observed_main_effort: UNKNOWN
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -40,9 +40,9 @@ writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: 3f6e35e3dddb573b261750bd4980fbd2edc63606
 completion_sha: null
-routing_deployment: PENDING
-observed_research_model: UNKNOWN
-observed_research_effort: UNKNOWN
+routing_deployment: L3_NATIVE_PASS
+observed_research_model: gpt-6.2-sol
+observed_research_effort: high
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/INPUT.md
@@ -57,3 +57,6 @@ report_path: RESULTS/tw-native-routing62-exposure-matched-research-20261119/REPO
 accepted_at_utc: 2026-11-18T16:20:25.803477+00:00
 published_mapping_digest: 080bd27f2742f34fa579e0b53e9393fdb3c953594051dc7a0c09eb393de2a5c8
 原thread ID已核，遠端前案完整且停止；未見本單在途 Python。主模型由本回合宿主指令標明為 gpt-6.2-sol，推理強度仍 UNKNOWN，研究先等同回合驗收。固定 INPUT 發布時的主模型請求為 6.2 high，現行全域 L3 映射仍是 6.1。
+
+## 同回合路由驗收
+路由來源 68b113a，正式 dispatch.py 由固定受理 INPUT 生成 scoped 唯讀 probe。宿主以 parent call ID、child root_turn_id、同一份 opaque 訊息 SHA-256 對上，從主／子各自 turn_context 核實 6.2 Sol high。原生完成及算例均通過；全域 L3 現可啟用。L4／L5 新 profile 僅靜態核對；L6 不呼叫。證據見 ROUTING_EVIDENCE.json。研究計算門檻在此通過。

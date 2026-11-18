@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "probe_route_commit": "68b113a0fe7f43bd866b20489a6f338f22fcb949",
+  "requested": {
+    "profile": "SOL62_HIGH",
+    "model": "gpt-6.2-sol",
+    "reasoning": "high"
+  },
+  "root": {
+    "source": "codex_host_rollout_turn_context",
+    "thread_id": "01a15f28-0a1d-7ef2-9f40-6cbc374a5746",
+    "turn_id": "01a1ef74-9ac9-7a31-b60e-b226c17d1cef",
+    "root_turn_id": "01a1ef74-9ac9-7a31-b60e-b226c17d1cef",
+    "agent_path": null,
+    "completed_at": null,
+    "rollout": "rollout-2026-11-10T23-04-23-01a15f28-0a1d-7ef2-9f40-6cbc374a5746_01a1c5fd-2220-70e1-b42a-d71da38079e6.jsonl",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "observed_at": "2026-11-18T16:19:19.552Z",
+    "record_line": 14232,
+    "record_sha256": "5f9955bfcd9dc4f6fd00bd9e9e86417dfda2f883d4d76beb19e45cd55642cd06"
+  },
+  "child_probe": {
+    "source": "codex_host_rollout_turn_context",
+    "thread_id": "01a1ee66-3187-71e1-a79b-43d509a2208d",
+    "turn_id": "01a1ef7a-1a1f-7ef3-9a77-cb53fbdc9d19",
+    "root_turn_id": "01a1ef74-9ac9-7a31-b60e-b226c17d1cef",
+    "agent_path": "/root/routing_probe_62",
+    "completed_at": "2026-11-18T16:25:23.739Z",
+    "rollout": "rollout-2026-11-18T19-23-57-01a1ee66-3187-71e1-a79b-43d509a2208d.jsonl",
+    "host_call_id": "call_64b2b1962c5143588e0f98adeb741886",
+    "opaque_message_sha256": "fb5ca5de47013e942220c5107f52a939301c5f6cfc5627b5ebb7329f24eafce2",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "observed_at": "2026-11-18T16:25:19.247Z",
+    "record_line": 24,
+    "record_sha256": "1225b45855e722b73f4bef0e36e9b1e0f5fcd3af7e559b9d72f8f9c6d93eef11"
+  },
+  "native_integration": {
+    "task_id": "tw-native-routing62-exposure-matched-research-20261119",
+    "subtask_id": "routing62_native_probe",
+    "native_admitted": true,
+    "agent_id": "/root/routing_probe_62",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "fb266e07df1ac27e4bf3cfc40de005155ebfe6362d57f5a69aa9a69602246745",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "gpt-6.2-sol",
+    "observed_effort": "high",
+    "report": "- New BUY reserve: **60,085.500**\n- Remaining confirmed buying power: **42,914.500**\n\nHost-observed actual model, reasoning effort, and runtime configuration certification: **UNKNOWN**.",
+    "integration_decision": "PENDING_PARENT_REVIEW",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization"
+  },
+  "fixture": "PASS 60085.5 / 42914.5",
+  "before": {
+    "L1": {
+      "profile": "LUNA_MEDIUM",
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L2": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L3": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "automatic": true
+    },
+    "L4": {
+      "profile": "SOL_XHIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "xhigh",
+      "automatic": true
+    },
+    "L5": {
+      "profile": "SOL_MAX",
+      "model": "gpt-6.1-sol",
+      "reasoning": "max",
+      "automatic": true
+    },
+    "L6": {
+      "profile": "ASTRA62_XHIGH",
+      "model": "gpt-6.2-astra",
+      "reasoning": "xhigh",
+      "automatic": false
+    }
+  },
+  "after": {
+    "L1": {
+      "profile": "LUNA_MEDIUM",
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L2": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L3": {
+      "profile": "SOL62_HIGH",
+      "model": "gpt-6.2-sol",
+      "reasoning": "high",
+      "automatic": true
+    },
+    "L4": {
+      "profile": "SOL_XHIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "xhigh",
+      "automatic": true
+    },
+    "L5": {
+      "profile": "SOL_MAX",
+      "model": "gpt-6.1-sol",
+      "reasoning": "max",
+      "automatic": true
+    },
+    "L6": {
+      "profile": "ASTRA62_XHIGH",
+      "model": "gpt-6.2-astra",
+      "reasoning": "xhigh",
+      "automatic": false
+    }
+  },
+  "historical_snapshot_check": "PASS_ALL_SIX",
+  "l4_l5_new_profiles": "STATIC_ONLY_NOT_ACTIVATED",
+  "l6_calls": 0
+}

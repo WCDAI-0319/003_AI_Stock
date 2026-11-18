@@ -16,7 +16,7 @@ class AutoJevTests(unittest.TestCase):
         a=self.adapter()
         with patch('dispatch.JevAdapter',return_value=a):
             r=route_task('optimize',objective='Integrate RISK and CAPITAL accounting interfaces')
-        self.assertEqual(r['profile'],'SOL_HIGH');a.choose.assert_not_called()
+        self.assertEqual(r['profile'],'SOL62_HIGH');a.choose.assert_not_called()
         self.assertEqual(r['jev']['reason'],'UNIQUE_ROUTE')
         self.assertIn('material_interface_or_accounting_change',r['jev_triggers'])
         self.assertFalse(r['authorization_changed']);self.assertFalse(r['native_work_started'])
@@ -27,14 +27,14 @@ class AutoJevTests(unittest.TestCase):
             factory.assert_not_called()
     def test_explicit_and_unique_skip(self):
         with patch('dispatch.JevAdapter') as factory:
-            a=route_task('research',profile='SOL_HIGH',objective='Modify accounting interface')
+            a=route_task('research',profile='SOL62_HIGH',objective='Modify accounting interface')
             b=route_task('validate',work_class='L4',deep=True,reason='cash interaction',objective='Modify accounting')
             self.assertEqual(a['jev']['reason'],'EXPLICIT_PROFILE');self.assertEqual(b['jev']['reason'],'UNIQUE_ROUTE');factory.assert_not_called()
     def test_failure_and_ineligible_no_retry(self):
         for response in [{'status':'success','choice':'ASTRA_HIGH'},{'status':'unavailable','reason':'HTTP_503'}]:
             a=self.adapter();a.choose.return_value=response
             with patch('dispatch.JevAdapter',return_value=a):r=route_task('code',material_change=True)
-            self.assertEqual(r['profile'],'SOL_HIGH');a.choose.assert_not_called()
+            self.assertEqual(r['profile'],'SOL62_HIGH');a.choose.assert_not_called()
     def test_unique_route_does_not_load_private_configuration(self):
         with patch('dispatch.JevAdapter') as factory:
             route_task('research',material_change=True,sensitive_inputs={'deliverable':'local'})

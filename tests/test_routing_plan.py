@@ -10,10 +10,10 @@ class RoutingPlanTests(unittest.TestCase):
         self.assertIn('work_class',inspect.signature(d.route_task).parameters,'explicit class API missing')
         return d.route_task(kind,work_class=work_class,main_work_class='L3',main_reason='parent owns authorization integration',**kwargs)
     def spec(self,**extra):
-        value=dict(task_id='routing-task',subtask_id='reference-inventory',role='read_only_reviewer',objective='Locate references',read_scopes=['AGENTS.md','README.md','AGENTS.md'],write_scopes=[],dependencies=[],completed_dependencies=[],parallel_independent=False,current_main_profile='SOL_HIGH',current_main_configuration=dict(profile='SOL_HIGH',model='gpt-6.1-sol',reasoning='high'),deliverable='exact matching lines',completion_criteria=['Return matching lines only'],decomposition_reason='different requested class',reuse='checked existing agent',expected_tokens='UNKNOWN',expected_wall_seconds=120)
+        value=dict(task_id='routing-task',subtask_id='reference-inventory',role='read_only_reviewer',objective='Locate references',read_scopes=['AGENTS.md','README.md','AGENTS.md'],write_scopes=[],dependencies=[],completed_dependencies=[],parallel_independent=False,current_main_profile='SOL62_HIGH',current_main_configuration=dict(profile='SOL62_HIGH',model='gpt-6.2-sol',reasoning='high'),deliverable='exact matching lines',completion_criteria=['Return matching lines only'],decomposition_reason='different requested class',reuse='checked existing agent',expected_tokens='UNKNOWN',expected_wall_seconds=120)
         value.update(extra);return value
     def test_each_class_has_exactly_one_runtime_and_kind_only_selects_skills(self):
-        expected={'L1':('LUNA_MEDIUM','gpt-6-luna','medium',True),'L2':('TERRA_MEDIUM','gpt-6.1-terra','medium',True),'L3':('SOL_HIGH','gpt-6.1-sol','high',True),'L4':('SOL_XHIGH','gpt-6.1-sol','xhigh',True),'L5':('SOL_MAX','gpt-6.1-sol','max',True),'L6':('ASTRA62_XHIGH','gpt-6.2-astra','xhigh',False)}
+        expected={'L1':('LUNA_MEDIUM','gpt-6-luna','medium',True),'L2':('TERRA_MEDIUM','gpt-6.1-terra','medium',True),'L3':('SOL62_HIGH','gpt-6.2-sol','high',True),'L4':('SOL_XHIGH','gpt-6.1-sol','xhigh',True),'L5':('SOL_MAX','gpt-6.1-sol','max',True),'L6':('ASTRA62_XHIGH','gpt-6.2-astra','xhigh',False)}
         for cls,want in expected.items():
             with self.subTest(cls=cls):
                 route=self.route(work_class=cls,reason='specific located complexity or design tradeoff')
@@ -34,10 +34,10 @@ class RoutingPlanTests(unittest.TestCase):
         with self.assertRaises(ValueError):self.route(work_class='L1',fix_priority='必修',fix_reason='auth rule in AGENTS.md',governance_impact='boundary')
         with self.assertRaises(ValueError):self.route(work_class='L3',governance_impact='boundary')
         boundary=self.route(work_class='L3',reason='auth rule changed in markdown',fix_priority='必修',fix_reason='user requested permission boundary',governance_impact='boundary')
-        self.assertEqual(boundary['profile'],'SOL_HIGH')
+        self.assertEqual(boundary['profile'],'SOL62_HIGH')
     def test_main_recommendation_and_subtask_target_are_independent(self):
         route=self.route(work_class='L1')
-        self.assertEqual(route['recommended_main_profile'],'SOL_HIGH')
+        self.assertEqual(route['recommended_main_profile'],'SOL62_HIGH')
         self.assertEqual(route['profile'],'LUNA_MEDIUM')
         self.assertIsNone(route['observed_runtime'])
         self.assertFalse(route['native_work_started'])
@@ -49,7 +49,7 @@ class RoutingPlanTests(unittest.TestCase):
 
     def test_staged_sol_62_is_not_dispatchable_and_old_l6_snapshot_stays_sealed(self):
         current,_=d._policies()
-        for level,profile in [('L3','SOL62_HIGH'),('L4','SOL62_XHIGH'),('L5','SOL62_MAX')]:
+        for level,profile in [('L4','SOL62_XHIGH'),('L5','SOL62_MAX')]:
             with self.subTest(level=level):
                 self.assertFalse(current['profiles'][profile]['automatic'])
                 with self.assertRaisesRegex(ValueError,'PROFILE_CLASS_CONFLICT'):
@@ -83,7 +83,7 @@ class RoutingPlanTests(unittest.TestCase):
         packet=d.prepare_subtask(conflict,self.route(work_class='L2'))
         self.assertTrue(packet['dispatch_required']);self.assertFalse(packet['ready_to_dispatch']);self.assertEqual(packet['schedule'],'blocked_scope_conflict')
     def test_reuse_profile_mismatch_is_explicit_and_read_batch_is_deduplicated(self):
-        agent=dict(agent_id='/root/old',status='completed',saved=True,context_fit=True,requested_profile='SOL_HIGH',requested_configuration=dict(profile='SOL_HIGH',model='gpt-6.1-sol',reasoning='high'),can_reconfigure=False)
+        agent=dict(agent_id='/root/old',status='completed',saved=True,context_fit=True,requested_profile='SOL62_HIGH',requested_configuration=dict(profile='SOL62_HIGH',model='gpt-6.2-sol',reasoning='high'),can_reconfigure=False)
         packet=d.prepare_subtask(self.spec(existing_agent=agent),self.route(work_class='L1'))
         self.assertEqual(packet['reuse_decision'],'new_agent_required')
         self.assertEqual(packet['read_scopes'],['AGENTS.md','README.md'])
@@ -96,7 +96,7 @@ class RoutingPlanTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             result=d.prepare_task('future-task','new task','report','/root', ['tools/new.py'],route,
                                   roadmap_alignment='C1-LIVE.1 / evidence acceptance',root=Path(temp))
-            self.assertIn('recommended_main_profile: SOL_HIGH',result.read_text(encoding='utf-8'))
+            self.assertIn('recommended_main_profile: SOL62_HIGH',result.read_text(encoding='utf-8'))
     def test_historical_packet_receipt_keeps_original_model_semantics(self):
         folder=ROOT/'RESULTS/governance-routing-handoff-20261016'
         packet=json.loads((folder/'HELPER_ROUTE.json').read_text(encoding='utf-8'))['subtask']
@@ -107,7 +107,7 @@ class RoutingPlanTests(unittest.TestCase):
 
     def test_prechange_accepted_mapping_preserves_all_three_replaced_runtime_choices(self):
         current,policy=d._policies();old=copy.deepcopy(current)
-        prior={'L1':('LUNA_HIGH','gpt-6-luna','high'),'L2':('SOL_MEDIUM','gpt-6.1-sol','medium'),'L5':('ASTRA_MEDIUM','gpt-6-astra','medium')}
+        prior={'L1':('LUNA_HIGH','gpt-6-luna','high'),'L2':('SOL_MEDIUM','gpt-6.1-sol','medium'),'L3':('SOL_HIGH','gpt-6.1-sol','high'),'L5':('ASTRA_MEDIUM','gpt-6-astra','medium')}
         for cls,(profile,model,effort) in prior.items():
             old['work_classes'][cls]['profile']=profile
             old['profiles'][profile]=dict(model=model,reasoning=effort,automatic=True)
@@ -137,7 +137,7 @@ class RoutingPlanTests(unittest.TestCase):
             self.assertNotEqual(new['mapping_digest'],old['mapping_digest']);self.assertFalse(new['resolution_reused'])
             with self.assertRaisesRegex(ValueError,'STALE_RUNTIME_PLAN'):self.route(work_class='L3',runtime_plan=old,task_id='mapping-job')
             resumed=self.route(work_class='L3',runtime_plan=old,task_id='mapping-job',accepted_mapping_digest=old['mapping_digest'])
-            self.assertEqual(resumed['requested_model'],'gpt-6.1-sol')
+            self.assertEqual(resumed['requested_model'],'gpt-6.2-sol')
         self.assertEqual(old,before)
     def test_same_task_and_fingerprint_reuse_but_not_another_task_or_changed_payload(self):
         plan=self.make_plan();same=self.make_plan(previous=plan)
@@ -160,8 +160,8 @@ class RoutingPlanTests(unittest.TestCase):
         manual=self.route(work_class='L3',profile='ASTRA_HIGH');self.assertFalse(manual['execution_allowed'])
     def test_same_class_and_profile_cannot_reuse_agent_with_old_resolved_configuration(self):
         old=self.make_plan();runtimes,policy=d._policies();changed=copy.deepcopy(runtimes)
-        changed['profiles']['SOL_HIGH']['model']='gpt-6-luna'
-        agent=dict(agent_id='/root/old',status='completed',saved=True,context_fit=True,requested_profile='SOL_HIGH',requested_configuration=dict(profile='SOL_HIGH',model='gpt-6.1-sol',reasoning='high'),mapping_digest=old['mapping_digest'],can_reconfigure=False)
+        changed['profiles']['SOL62_HIGH']['model']='gpt-6-luna'
+        agent=dict(agent_id='/root/old',status='completed',saved=True,context_fit=True,requested_profile='SOL62_HIGH',requested_configuration=dict(profile='SOL62_HIGH',model='gpt-6.2-sol',reasoning='high'),mapping_digest=old['mapping_digest'],can_reconfigure=False)
         with patch('dispatch._policies',return_value=(changed,policy)):
             plan=self.make_plan(previous=old);route=self.route(work_class='L3',runtime_plan=plan,task_id='mapping-job')
             packet=d.prepare_subtask(self.spec(task_id='mapping-job',existing_agent=agent),route)
@@ -173,7 +173,7 @@ class NativeCallTests(unittest.TestCase):
     route = RoutingPlanTests.route
     spec = RoutingPlanTests.spec
     def schema(self,tool='collaboration.spawn_agent'):
-        fields = (dict(task_name={'type':'string'}, message={'type':'string'}, fork_turns={'type':'string','enum':['none']}, model={'type':'string','enum':['gpt-6-luna','gpt-6.1-terra','gpt-6.1-sol','gpt-6-astra']}, reasoning_effort={'type':'string','enum':['medium','high','xhigh','max']}) if tool.endswith('spawn_agent') else dict(target={'type':'string'}, message={'type':'string'}))
+        fields = (dict(task_name={'type':'string'}, message={'type':'string'}, fork_turns={'type':'string','enum':['none']}, model={'type':'string','enum':['gpt-6-luna','gpt-6.1-terra','gpt-6.1-sol','gpt-6.2-sol','gpt-6-astra']}, reasoning_effort={'type':'string','enum':['medium','high','xhigh','max']}) if tool.endswith('spawn_agent') else dict(target={'type':'string'}, message={'type':'string'}))
         return dict(native_tool=tool,evidence_ref='SYNTHETIC_TEST_SCHEMA',parameters=dict(type='object',properties=fields,required=list(fields),additionalProperties=False))
     def packet(self,**spec):
         return d.prepare_subtask(self.spec(**spec),self.route(work_class='L1'))
