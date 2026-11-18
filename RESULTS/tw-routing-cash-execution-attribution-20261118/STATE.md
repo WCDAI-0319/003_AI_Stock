@@ -32,16 +32,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接既有 193 進攻基準／獨立高勝率臂。前案 R 的現金與成交差距已量化，本單辨識成因並完整驗證可行改法，保留 75% 勝率目標。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 6c3de5f18c938b4b96caa7844ef2a6209d138024
 accepted_input_blob_sha: 6c3de5f18c938b4b96caa7844ef2a6209d138024
-completion_sha: null
+completion_sha: a7baa783c7a24f5a49ec3cce2d2a0fc82bfa97c1
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_a7baa783c7a24f5a49ec3cce2d2a0fc82bfa97c1
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
@@ -58,3 +58,12 @@ accepted_runtime_plan_digest: ae1ee4655b9cddce3df63f9014653bd1ee0a15b5a812b5e566
 Original CODEX_THREAD_ID matched; predecessor is COMPLETE and stopped. No matching Python process was found. Requested startup configuration is retained from publication. The host presented gpt-6.2-sol for this turn; observed effort is UNKNOWN.
 
 Local acceptance PASS: 4,388 exact cash rows, 12 new independent full-account checks, 12 reused control hashes, four matching train prefixes, 598 tests and package. X retained for research with full comparison. L3-L5 production routing remains on verified historical defaults under the input fallback. See REPORT.md.
+
+## Acceptance and stop
+completed_at_utc: 2026-11-18T11:42:19.757310+00:00
+source_ci_run: 44296635872
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44296635872
+source_ci_conclusion: success
+source_ci_receipt_sha256: be8b3c5088af63f2991e64724a75c1f9c2c12c3d71f55df74a152b35e8256825
+
+All deliverables verified on the exact source. 12 full new wallets, 12 immutable controls, 4 matching 011 prefixes, 4,388 daily cash lines and 598 tests. The native L3 fixtures completed; no host-effective model or effort telemetry arrived, so L3-L5 stay on the existing mappings per INPUT fallback. The original Writer is stopped. The closing commit records the exact source CI result only.

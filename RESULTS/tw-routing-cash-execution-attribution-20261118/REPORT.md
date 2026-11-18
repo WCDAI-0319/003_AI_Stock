@@ -43,3 +43,5 @@ R 有 17,888 筆「已判定退出、仍持至少一股、盤前市值不到前�
 同一個唯讀案例要求計算預留、部分成交實扣、剩餘確認買力與經濟現金。6.1 Sol high 復用原 Agent，6.2 Sol high 只建立一位相符的 Agent。兩個原生完成事件均已綁定呼叫，四項結果一致，分別為 40,057.000、24,534.913、35,465.088、75,465.088 元。宿主回傳沒有實際模型、推理強度、耗時、Token 用量欄位，這四項保留 UNKNOWN，無速度或成本排名。[路由證據及前後映射](ROUTING_VALIDATION.json)
 
 單一設定檔已加入 6.2 Sol 的 high、xhigh、max 候選，三者均未開放自動派工。子 Agent 的實際生效配置待宿主提供，因此現行 L3–L5 繼續解析既有 6.1 Sol。新版 L6 解析到 6.2 Astra xhigh，仍處於封印，沒有原生呼叫。六層已核現行解析與舊快照重播，舊任務維持發布時請求的模型與推理強度。本輪主執行緒觀察到 6.2 Sol，推理強度仍 UNKNOWN。
+
+來源提交 a7baa783c7a24f5a49ec3cce2d2a0fc82bfa97c1 的 [GitHub CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44296635872) 已通過全測與套件驗證，工單已完成，原 Writer 停止。LOCAL_VALIDATION.json 的 CI 待驗值是上傳當時的本機快照。
