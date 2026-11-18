@@ -13,7 +13,7 @@ class RoutingPlanTests(unittest.TestCase):
         value=dict(task_id='routing-task',subtask_id='reference-inventory',role='read_only_reviewer',objective='Locate references',read_scopes=['AGENTS.md','README.md','AGENTS.md'],write_scopes=[],dependencies=[],completed_dependencies=[],parallel_independent=False,current_main_profile='SOL_HIGH',current_main_configuration=dict(profile='SOL_HIGH',model='gpt-6.1-sol',reasoning='high'),deliverable='exact matching lines',completion_criteria=['Return matching lines only'],decomposition_reason='different requested class',reuse='checked existing agent',expected_tokens='UNKNOWN',expected_wall_seconds=120)
         value.update(extra);return value
     def test_each_class_has_exactly_one_runtime_and_kind_only_selects_skills(self):
-        expected={'L1':('LUNA_MEDIUM','gpt-6-luna','medium',True),'L2':('TERRA_MEDIUM','gpt-6.1-terra','medium',True),'L3':('SOL_HIGH','gpt-6.1-sol','high',True),'L4':('SOL_XHIGH','gpt-6.1-sol','xhigh',True),'L5':('SOL_MAX','gpt-6.1-sol','max',True),'L6':('ASTRA_XHIGH','gpt-6-astra','xhigh',False)}
+        expected={'L1':('LUNA_MEDIUM','gpt-6-luna','medium',True),'L2':('TERRA_MEDIUM','gpt-6.1-terra','medium',True),'L3':('SOL_HIGH','gpt-6.1-sol','high',True),'L4':('SOL_XHIGH','gpt-6.1-sol','xhigh',True),'L5':('SOL_MAX','gpt-6.1-sol','max',True),'L6':('ASTRA62_XHIGH','gpt-6.2-astra','xhigh',False)}
         for cls,want in expected.items():
             with self.subTest(cls=cls):
                 route=self.route(work_class=cls,reason='specific located complexity or design tradeoff')
@@ -46,6 +46,21 @@ class RoutingPlanTests(unittest.TestCase):
         route=self.route(work_class='L6',reason='cross-layer problem still unresolved',request_jev=True)
         self.assertTrue(route['requires_user_decision']);self.assertFalse(route['execution_allowed'])
         with self.assertRaises(ValueError):d.prepare_subtask(self.spec(),route)
+
+    def test_staged_sol_62_is_not_dispatchable_and_old_l6_snapshot_stays_sealed(self):
+        current,_=d._policies()
+        for level,profile in [('L3','SOL62_HIGH'),('L4','SOL62_XHIGH'),('L5','SOL62_MAX')]:
+            with self.subTest(level=level):
+                self.assertFalse(current['profiles'][profile]['automatic'])
+                with self.assertRaisesRegex(ValueError,'PROFILE_CLASS_CONFLICT'):
+                    self.route(work_class=level,profile=profile,reason='probe configuration')
+        old=copy.deepcopy(current)
+        old['work_classes']['L6']['profile']='ASTRA_XHIGH'
+        plan=self.make_plan(levels=['L3','L6'],accepted_snapshot=old)
+        route=self.route(work_class='L6',reason='bound historical request',runtime_plan=plan,
+                         task_id='mapping-job',accepted_mapping_digest=plan['mapping_digest'])
+        self.assertEqual((route['profile'],route['requested_model']),('ASTRA_XHIGH','gpt-6-astra'))
+        self.assertFalse(route['execution_allowed'])
     def test_unique_route_never_constructs_jev_even_for_material_change(self):
         with patch('dispatch.JevAdapter') as factory:
             for cls in ['L1','L2','L3','L4','L5']:

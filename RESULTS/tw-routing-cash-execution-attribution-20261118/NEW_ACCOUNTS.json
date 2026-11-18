@@ -1,0 +1,50 @@
+{
+  "L_000": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/L_full_000",
+    "result_sha256": "879f05384edc2cebd96884895ec17b9443c90787810777ca9afaa1cc2fdccc6a"
+  },
+  "L_001": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/L_full_001",
+    "result_sha256": "43d555be3edba9a67036a64594c5a349d95300620668a1e9f09be4c4af24aa32"
+  },
+  "L_011": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/L_full_011",
+    "result_sha256": "f1fd668816e3ed444de1ee76eedd13922682c520ef7f59666e63a228851b959c"
+  },
+  "X_000": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/X_full_000",
+    "result_sha256": "5b0bc2f08321c823c5d4f16d62298cd4c111baa00b1fd0ee95fd838ca4481c7f"
+  },
+  "X_001": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/X_full_001",
+    "result_sha256": "e15692102c047bb429a2c0ed9347ac13d83afd6a87256db35583d0db100f8cf8"
+  },
+  "X_011": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/X_full_011",
+    "result_sha256": "f91af8e48fe9ede3eb9a56189d7ce74cf469705661c8fa9ec97930078ac8aaae"
+  },
+  "LX_000": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/LX_full_000",
+    "result_sha256": "d8c8b57142cf24e46e55584daf124bfc068c225d4ad85e004b75eab55abbc27c"
+  },
+  "LX_001": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/LX_full_001",
+    "result_sha256": "418704064d59e8011606b661dcba027cbf5d77f3f1b4d6d6ffb9205f1c2c99b7"
+  },
+  "LX_011": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/LX_full_011",
+    "result_sha256": "dce0f27a1302405502b6b89a0cb4b40b51d181d9ac82c3838bc1d5ddb54e28dd"
+  },
+  "ILX_000": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/ILX_full_000",
+    "result_sha256": "e5d7d7c7279b35d18d1e005eb25966c5f93b316cc9cc1f477f528c70b0a250f5"
+  },
+  "ILX_001": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/ILX_full_001",
+    "result_sha256": "6a91b14e29717e18b2746b4277eaa5d39c2c5d87547de8792cb9ba8e29e6693e"
+  },
+  "ILX_011": {
+    "path": "DATA/local/tw-routing-cash-execution-attribution-20261118/ILX_full_011",
+    "result_sha256": "89e4c5715c8b393cdbf03523f79fe0a897c2c379f5f7e744dc10605bb9eec356"
+  }
+}

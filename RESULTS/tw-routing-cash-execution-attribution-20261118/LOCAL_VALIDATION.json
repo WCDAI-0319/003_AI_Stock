@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "tests": 598,
+  "package": "PASS",
+  "daily_account_rows": 4388,
+  "new_full_accounts": 12,
+  "reused_controls": 12,
+  "matched_011_training_prefixes": 4,
+  "preopen_cash_not_borrowed_from_same_day_sales": true,
+  "native_probe_completed": 2,
+  "actual_probe_config": "UNKNOWN",
+  "formal_data_certification": "RESTRICTED_PROXY_ONLY",
+  "exact_commit_ci": "PENDING",
+  "logs": {
+    "routing-cash-audit-20261118.log": "de1e0635aa51dd5a386bdb3b149246b833f4ea6809018804468f5fe7bf1d79fa",
+    "routing-cash-tests-final-20261118.log": "3dccb7da3515159520f2e436a765763a4c1d3a231d910d8a470704420397c1da",
+    "routing-cash-replay-20261118.log": "b89e9d74446c2686d4fe43f00e01055d2eade6e37e03217fe325dbc7001ae563"
+  }
+}

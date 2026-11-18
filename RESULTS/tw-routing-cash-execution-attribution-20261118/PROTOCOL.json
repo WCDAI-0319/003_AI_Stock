@@ -1,0 +1,28 @@
+{
+  "selection_scope": "Fixed 2017-2021 and existing 011 limitations only; no new outer variant returns viewed",
+  "same_score": "Exact frozen R corrected v2; q0.8; prior-session observations, score and rank unchanged",
+  "factor_entry": {
+    "R": "one subsequent confirmation",
+    "I": "immediate R_T1_M0 previously audited and reused"
+  },
+  "execution": {
+    "L": "previous close x 1.00 instead of x0.99, ordinary tick rounding, original actual modeled market limits, same execution engine and confirmed funding",
+    "X": "for existing zero-weight exits use zero minimum target error, existing sell band and fees; next session may replace only slots actually freed",
+    "LX": "compose L and X after both single training comparisons",
+    "ILX": "immediate with identical L and X"
+  },
+  "profiles": [
+    "000",
+    "001",
+    "011"
+  ],
+  "fixed_slots": 15,
+  "slot_rule": "T+2 unchanged: held shares remain counted until actual liquidation; no advance same-day credit for planned or unfilled sales",
+  "materiality": {
+    "known_limit_not_touched_training_days": 249,
+    "known_limit_not_touched_notional_training_TWD": 24706614.07,
+    "exit_slot_small_position_days_counted_by_symbol": 6447,
+    "threshold_scope": "<= 0.2% of 2017-21 daily NAV descriptive; actual baseline threshold from policy"
+  },
+  "ranking": "Compare all cells. No variants will be rebuilt from outer results. Stability assessed against baseline, 0050 and 193 B0. 2026 sealed."
+}

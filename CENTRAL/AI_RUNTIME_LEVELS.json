@@ -74,9 +74,29 @@
       "model": "gpt-6.1-terra",
       "reasoning": "medium",
       "automatic": true
+    },
+    "SOL62_HIGH": {
+      "model": "gpt-6.2-sol",
+      "reasoning": "high",
+      "automatic": false
+    },
+    "SOL62_XHIGH": {
+      "model": "gpt-6.2-sol",
+      "reasoning": "xhigh",
+      "automatic": false
+    },
+    "SOL62_MAX": {
+      "model": "gpt-6.2-sol",
+      "reasoning": "max",
+      "automatic": false
+    },
+    "ASTRA62_XHIGH": {
+      "model": "gpt-6.2-astra",
+      "reasoning": "xhigh",
+      "automatic": false
     }
   },
-  "rule": "Each explicit work class maps to one profile; task kind selects Skills only. User-approved current mapping: L1 Luna medium, L2 Terra medium, L3 Sol high, L4 Sol xhigh, L5 Sol max. L4/L5 need specific reasons. L6 Astra xhigh stays sealed pending concrete scope and direct user approval. SOL_MAX is eligible only through L5; other legacy/Pro profiles retain model/effort meanings and remain nonautomatic. Accepted runtime snapshots resume unchanged; the current mapping applies only to newly resolved work. Runtime eligibility and advertised host availability are not execution or observed configuration evidence.",
+  "rule": "Each explicit work class maps to one profile; task kind selects Skills only. User-approved current mapping: L1 Luna medium, L2 Terra medium, L3 Sol high, L4 Sol xhigh, L5 Sol max. L4/L5 need specific reasons. L6 Astra 6.2 xhigh stays sealed pending concrete scope and direct user approval. SOL_MAX is eligible only through L5; other legacy/Pro profiles retain model/effort meanings and remain nonautomatic. Accepted runtime snapshots resume unchanged; the current mapping applies only to newly resolved work. Runtime eligibility and advertised host availability are not execution or observed configuration evidence. Sol 6.2 profiles are staged with automatic=false while host-effective configuration remains unverified. L3-L5 continue using the existing automatic Sol 6.1 profiles.",
   "work_classes": {
     "L1": {
       "profile": "LUNA_MEDIUM",
@@ -101,7 +121,7 @@
       "reason_required": true
     },
     "L6": {
-      "profile": "ASTRA_XHIGH",
+      "profile": "ASTRA62_XHIGH",
       "description": "Hardest cross-layer problem; concrete Codex recommendation and direct user scope approval required",
       "reason_required": true
     }

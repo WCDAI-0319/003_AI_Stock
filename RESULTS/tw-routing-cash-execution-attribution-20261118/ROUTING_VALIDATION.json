@@ -1,0 +1,157 @@
+{
+  "before": {
+    "L1": {
+      "profile": "LUNA_MEDIUM",
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L2": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L3": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "automatic": true
+    },
+    "L4": {
+      "profile": "SOL_XHIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "xhigh",
+      "automatic": true
+    },
+    "L5": {
+      "profile": "SOL_MAX",
+      "model": "gpt-6.1-sol",
+      "reasoning": "max",
+      "automatic": true
+    },
+    "L6": {
+      "profile": "ASTRA_XHIGH",
+      "model": "gpt-6-astra",
+      "reasoning": "xhigh",
+      "automatic": false
+    }
+  },
+  "after": {
+    "L1": {
+      "profile": "LUNA_MEDIUM",
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L2": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium",
+      "automatic": true
+    },
+    "L3": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "automatic": true
+    },
+    "L4": {
+      "profile": "SOL_XHIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "xhigh",
+      "automatic": true
+    },
+    "L5": {
+      "profile": "SOL_MAX",
+      "model": "gpt-6.1-sol",
+      "reasoning": "max",
+      "automatic": true
+    },
+    "L6": {
+      "profile": "ASTRA62_XHIGH",
+      "model": "gpt-6.2-astra",
+      "reasoning": "xhigh",
+      "automatic": false
+    }
+  },
+  "before_digest": "96355a9de108e376f73a2e6347df85e677c124195e28b847f96b1b0c4b55db5b",
+  "after_digest": "080bd27f2742f34fa579e0b53e9393fdb3c953594051dc7a0c09eb393de2a5c8",
+  "probes": {
+    "61": {
+      "task_id": "tw-routing-cash-execution-attribution-20261118",
+      "subtask_id": "routing_probe_61",
+      "native_admitted": true,
+      "agent_id": "/root/selection_final_review",
+      "native_tool": "collaboration.followup_task",
+      "native_work_started": true,
+      "completed": true,
+      "completion_verified": true,
+      "completion_event_sha256": "b4520bcd67f1bfc68358eeb51d5d816afab37266221d9b90ae2eef2f8206a01f",
+      "evidence_mode": "CALL_BOUND",
+      "observed_model": "UNKNOWN",
+      "observed_effort": "UNKNOWN",
+      "report": "- Reserved amount: **40,057.000**\n- Filled debit: **24,534.913**\n- Confirmed buying power after releasing the remainder: **35,465.088**\n- Total economic cash after execution: **75,465.088**\n\nThe unfilled SELL contributes zero proceeds.\n\nNative actual model: **UNKNOWN**. Native actual effort: **UNKNOWN**.",
+      "integration_decision": "PENDING_PARENT_REVIEW",
+      "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+      "requested_configuration": {
+        "profile": "SOL_HIGH",
+        "model": "gpt-6.1-sol",
+        "reasoning": "high"
+      },
+      "fixture_correct": true,
+      "native_elapsed_seconds": "UNKNOWN",
+      "native_token_usage": "UNKNOWN"
+    },
+    "62": {
+      "task_id": "tw-routing-cash-execution-attribution-20261118",
+      "subtask_id": "routing_probe_62",
+      "native_admitted": true,
+      "agent_id": "/root/routing_probe_62",
+      "native_tool": "collaboration.spawn_agent",
+      "native_work_started": true,
+      "completed": true,
+      "completion_verified": true,
+      "completion_event_sha256": "82680bfce717a8325ab27583ac1f06b4de617df82730c92111e77b11fe250c4c",
+      "evidence_mode": "CALL_BOUND",
+      "observed_model": "UNKNOWN",
+      "observed_effort": "UNKNOWN",
+      "report": "- Reserved BUY amount: **40,057.000**\n- Filled BUY debit: **24,534.913**\n- Confirmed buying power after releasing the remaining reservation: **35,465.088**\n- Total economic cash after execution: **75,465.088**\n\nAmounts use half-up rounding to three decimals after calculation. The unfilled SELL contributed zero proceeds.\n\nHost-observed actual model and effort: **UNKNOWN**.",
+      "integration_decision": "PENDING_PARENT_REVIEW",
+      "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+      "requested_configuration": {
+        "profile": "SOL62_HIGH",
+        "model": "gpt-6.2-sol",
+        "reasoning": "high"
+      },
+      "fixture_correct": true,
+      "native_elapsed_seconds": "UNKNOWN",
+      "native_token_usage": "UNKNOWN"
+    }
+  },
+  "staged_profiles": {
+    "SOL62_HIGH": {
+      "model": "gpt-6.2-sol",
+      "reasoning": "high",
+      "automatic": false
+    },
+    "SOL62_XHIGH": {
+      "model": "gpt-6.2-sol",
+      "reasoning": "xhigh",
+      "automatic": false
+    },
+    "SOL62_MAX": {
+      "model": "gpt-6.2-sol",
+      "reasoning": "max",
+      "automatic": false
+    },
+    "ASTRA62_XHIGH": {
+      "model": "gpt-6.2-astra",
+      "reasoning": "xhigh",
+      "automatic": false
+    }
+  },
+  "effective_sol62": "UNKNOWN: native completion does not certify effective model or effort",
+  "l6_native_calls": 0,
+  "old_snapshot_resume": "PASS_ALL_SIX_LEVELS"
+}

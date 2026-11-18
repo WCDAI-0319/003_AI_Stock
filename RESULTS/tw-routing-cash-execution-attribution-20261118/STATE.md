@@ -40,8 +40,8 @@ writer_stopped: false
 input_blob_sha: 6c3de5f18c938b4b96caa7844ef2a6209d138024
 accepted_input_blob_sha: 6c3de5f18c938b4b96caa7844ef2a6209d138024
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 
 ## 接球
@@ -56,3 +56,5 @@ accepted_at_utc: 2026-11-18T11:22:39.921454+00:00
 accepted_mapping_digest: 96355a9de108e376f73a2e6347df85e677c124195e28b847f96b1b0c4b55db5b
 accepted_runtime_plan_digest: ae1ee4655b9cddce3df63f9014653bd1ee0a15b5a812b5e5668e74e46a2f4712
 Original CODEX_THREAD_ID matched; predecessor is COMPLETE and stopped. No matching Python process was found. Requested startup configuration is retained from publication. The host presented gpt-6.2-sol for this turn; observed effort is UNKNOWN.
+
+Local acceptance PASS: 4,388 exact cash rows, 12 new independent full-account checks, 12 reused control hashes, four matching train prefixes, 598 tests and package. X retained for research with full comparison. L3-L5 production routing remains on verified historical defaults under the input fallback. See REPORT.md.
