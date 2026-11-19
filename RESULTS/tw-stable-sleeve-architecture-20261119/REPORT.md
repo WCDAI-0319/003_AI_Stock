@@ -44,3 +44,5 @@ B0／011 有 50 筆完整持倉淨報酬至少 20%，四臂在原持有區間內
 兩池研究的接續條件是先有通過同費稅與容量壓力驗收的獨立穩定曲線，再與固定 B0 的同日期曲線驗重疊、總資金、交割與換池成本。本輪保留 Plan A 的 75% 目標，沒有設定 CAGR 底線，也沒有找到勝率和回撤同時跨情境改善的穩定臂。
 
 重現時從 Repo 根目錄以原歷史來源及六個對照存檔執行 `run_stable.py <arm> 011 --train` 的四個獨立前綴，再以 `run_stable.py <arm> <profile>` 跑 C／L／P／LP × 000／001／011。最後執行 `audit_stable.py`。兩支程式均在本工單目錄，原始資料與完整執行帳在 Git 忽略的 `DATA/local`。已完成同名帳程式會拒絕覆寫。
+
+本機 599 項測試及套件驗證通過。來源提交 `065c88fb85c984777972e91eb4beff47db7ba5a8` 已通過 [GitHub CI 44487355345](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44487355345)。工單 COMPLETE，原 Writer 停止。

@@ -2,7 +2,7 @@
 
 ## 2026-11-19 穩定版獨立研究與 193 B0 進攻池
 
-依使用者決定，193 B0 保留為進攻池，先交獨立穩定候選的同口徑完整帳戶。兩池權重排在穩定版驗收後。 原 C_AIStock_2 接球，受理與開算以 [STATE](../RESULTS/tw-stable-sleeve-architecture-20261119/STATE.md) 為準。[固定 INPUT](../RESULTS/tw-stable-sleeve-architecture-20261119/INPUT.md) · [TASK](../RESULTS/tw-stable-sleeve-architecture-20261119/TASK.md)
+依使用者決定，193 B0 保留為進攻池，先交獨立穩定候選的同口徑完整帳戶。兩池權重排在穩定版驗收後。 原 C_AIStock_2 已完成且停止寫入。12 個新全期帳及六個固定對照已核；最高完整持倉費後勝率 36.60%，未達 75%，保留 B0，兩池權重待合格穩定曲線。[研究報告](../RESULTS/tw-stable-sleeve-architecture-20261119/REPORT.md) · 來源 065c88f [CI 44487355345](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44487355345) 通過。終態以 [STATE](../RESULTS/tw-stable-sleeve-architecture-20261119/STATE.md) 為準。[固定 INPUT](../RESULTS/tw-stable-sleeve-architecture-20261119/INPUT.md) · [TASK](../RESULTS/tw-stable-sleeve-architecture-20261119/TASK.md)
 
 ## 2026-11-19 193 急漲轉弱後的首次買進與勝率
 

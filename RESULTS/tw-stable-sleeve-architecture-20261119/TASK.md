@@ -32,15 +32,15 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 穩健／進攻雙策略及獨立高勝率核心。前案延後進場僅微幅提高勝率並拖累複利，本單以獨立穩定核心驗收，193 B0 進攻池作固定對照。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 88c532166355bcab3d2c75a1bf877283d233463d
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_065c88fb85c984777972e91eb4beff47db7ba5a8
 input_path: RESULTS/tw-stable-sleeve-architecture-20261119/INPUT.md
 task_path: RESULTS/tw-stable-sleeve-architecture-20261119/TASK.md
 report_path: RESULTS/tw-stable-sleeve-architecture-20261119/REPORT.md
@@ -73,3 +73,19 @@ host_evidence_record_sha256: 945f00d2bcab5e68c24edc56b29be798aa5663b0d71780ec2de
 | B0、0050、紙上部署與舊機制覆蓋 | 復用原生同配置子 Agent 做唯讀稽核，未分出共同帳務寫入 | DELEGATION.json。完成已核，宿主實際子回合配置 UNKNOWN。 |
 | 凍結規則、16 個訓練與全期執行 | 原 C_AIStock_2 唯一計算者，2017–2025，按正本復用六個對照 | PROTOCOL.md、獨立帳戶收據與 AUDIT.json |
 | 獨立帳務、媒合與結果 | 原 C_AIStock_2 驗 18 全帳、四個訓練前綴與三情境，保留原 193 B0，沒有合格穩定臂 | REPORT.md、KPI.csv、DAILY_NAV.csv.gz |
+
+## 驗收與終態
+
+completion_sha: 065c88fb85c984777972e91eb4beff47db7ba5a8
+completed_at_taipei: 2026-11-19T16:27:18.670844+08:00
+source_ci_run: 44487355345
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44487355345
+source_ci_conclusion: success
+source_ci_receipt_sha256: e22a07a8c4c16dac666c74cce41055f8fd667def1c3f780eb01204a86d8e5c2b
+full_accounts_computed: 12
+full_controls_reused: 6
+independent_training_prefixes: 4
+research_holdout_2026: SEALED
+acceptance: PASS_STUDY_NO_QUALIFYING_STABLE_SLEEVE
+
+原 C_AIStock_2 已交付完整帳與 2×2／時間／市場／容量對照。Plan A 75% 未達，B0 進攻池保持既有研究身分，兩池權重以先有合格穩定曲線為前提。本機 599 測試及 CI 通過，原 Writer 停止本工單寫入。
