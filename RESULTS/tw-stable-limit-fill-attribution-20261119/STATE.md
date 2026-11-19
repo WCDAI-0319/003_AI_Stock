@@ -22,8 +22,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **預計交付**：交付去重後的進場機會帳、同一訊號的未成交收益診斷、同一 011 假設的有限限價反事實，以及偏重選股品質或委託價的判定；負結果可驗收。
 - **Roadmap 對應**：承接穩定版獨立研究與 Plan A/B。前案 C／011 有 3,839 個空手送單股日，其中至少 3,397 個未觸原限價；本單直接驗收穩定核心低複利是否主要來自入場執行，已保存 B0 保持固定。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d29c1ee16a3d398f266d89bad6f57ddc6d395044
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-stable-limit-fill-attribution-20261119/INPUT.md
@@ -48,3 +48,13 @@ report_path: RESULTS/tw-stable-limit-fill-attribution-20261119/REPORT.md
 ## 接球
 
 待原 C_AIStock_2 受理，發布時沒有本回合回執。
+
+## 原生受理
+
+publication_sha: 8ead6eb98bb3bf778d064cdb4633e00a58bcba92
+accepted_at_utc: 2026-11-19T12:11:28.780144+00:00
+accepted_at_taipei: 2026-11-19T20:11:28.780144+08:00
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_root_turn_id: 01a1f3b7-272e-7dd1-87bb-a69b95c40474
+host_evidence_source: codex_host_rollout_turn_context
+host_evidence_record_sha256: 4e92b9f61ce6d5a04cd7df630c5b7a61cc25a7b207608843ad556cedafeab5b3

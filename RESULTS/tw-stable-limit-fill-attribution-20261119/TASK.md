@@ -22,8 +22,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **預計交付**：交付去重後的進場機會帳、同一訊號的未成交收益診斷、同一 011 假設的有限限價反事實，以及偏重選股品質或委託價的判定；負結果可驗收。
 - **Roadmap 對應**：承接穩定版獨立研究與 Plan A/B。前案 C／011 有 3,839 個空手送單股日，其中至少 3,397 個未觸原限價；本單直接驗收穩定核心低複利是否主要來自入場執行，已保存 B0 保持固定。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d29c1ee16a3d398f266d89bad6f57ddc6d395044
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-stable-limit-fill-attribution-20261119/INPUT.md
@@ -55,3 +55,13 @@ Roadmap Alignment PASS。由使用者在 2026-11-19 明示派工 all next。已�
 2. 先看同年、市況、排名區間及流動性下，首次成交／未觸價／有觸未成等組的 5／10／20 日可核收益、勝率、尾端及缺失；全部使用相同事前起算和同口徑價，事件日僅作診斷，價路跨未核權益事件留未知。另以同步同類 0050 比較，避免把普漲當成選股優勢。固定早段 2017–2021 查覆蓋及確認規則，2022–2025 保留作後段檢驗，2026 封存。
 3. 針對 C／011 跑小型配對實驗：原限價與原限價提高一個合法跳動單位（只改首次買進限價，仍維持既有盤前防追價規則與可交易上限）；若整合允許，另做事前設上限的開盤成交敏感度，明標代理及用途。固定同一 10 bps、兩道 5% 容量、費稅、T+2、買力、出場與選股。價格未觸仍不算成交，留買力排擠及換手。交配對的新增成交數、成交後費後完整持倉勝率、CAGR、MDD、曝險及 0050 差距；把僅選股樣本的事後診斷和完整帳的交易反事實分清楚。若新成交沒有提升後段淨效益，回到穩定核心訊號。若有用，留研究候選及可觀測限制。
 4. 未授權買賣，不改紙上或主線 193/B0、資料封存、正式帳本／排程、FREEZE／Champion／LIVE。不重掃成交量 1%／5%／10% 或用本次負結果重跑所有原案。等有可驗證的獨立穩定曲線才進兩池配權。
+
+## 原生受理
+
+publication_sha: 8ead6eb98bb3bf778d064cdb4633e00a58bcba92
+accepted_at_utc: 2026-11-19T12:11:28.780144+00:00
+accepted_at_taipei: 2026-11-19T20:11:28.780144+08:00
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_root_turn_id: 01a1f3b7-272e-7dd1-87bb-a69b95c40474
+host_evidence_source: codex_host_rollout_turn_context
+host_evidence_record_sha256: 4e92b9f61ce6d5a04cd7df630c5b7a61cc25a7b207608843ad556cedafeab5b3
