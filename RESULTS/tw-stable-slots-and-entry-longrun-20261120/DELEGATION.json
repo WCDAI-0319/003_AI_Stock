@@ -1,0 +1,106 @@
+{
+  "task_id": "tw-stable-slots-and-entry-longrun-20261120",
+  "root_turn_id": "01a1f5ce-775f-7dc2-a547-10712311cd64",
+  "lanes": {
+    "slot_attribution": {
+      "task_id": "tw-stable-slots-and-entry-longrun-20261120",
+      "subtask_id": "slot_attribution",
+      "native_admitted": true,
+      "agent_id": "/root/baseline_entry_funnel",
+      "native_tool": "collaboration.followup_task",
+      "native_work_started": true,
+      "completed": true,
+      "completion_verified": true,
+      "completion_event_sha256": "8eaba84b33eb79e1a414fe647d7a5d18b7a2ff448aabf7dd06043742c6ab21d0",
+      "evidence_mode": "CALL_BOUND",
+      "observed_model": "gpt-6.2-sol",
+      "observed_effort": "high",
+      "report": "已完成 C／011 滿額歸因。2022–2025 年，原價帳 **352 日**滿額（327 日恰好 15 檔、25 日超額），加一檔帳 **646 日**滿額（273 日恰好 15 檔、373 日超額）。逐日持倉股數與原帳完全一致。[每日名額明細](<C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/RESULTS/tw-stable-slots-and-entry-longrun-20261120/SLOT_DAILY.csv.gz>)\n\n滿額時的 1–99 股佔位分別為 **3,471／8,673 個持股日**。其中 **3,340／5,443** 可追溯至合成權益使持股跨過一股，**0／69** 可單獨追溯至原帳賣出後的餘股，其餘同時有賣出與權益紀錄。[佔位明細](<C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/RESULTS/tw-stable-slots-and-entry-longrun-20261120/SLOT_RESIDUES.csv.gz>)\n\n要求前日模型賣出後低於一股、次日原排序確有名額，且原限價、既有買力與兩道容量均通過時，原價帳 **0 段**，加一檔帳有 **5 段**曾通過。後者 20 日診斷有 4 段已知、1 段未知，正收益約 **NT$34**、負收益約 **NT$11,788**。金額使用單筆模擬價格，實際排隊成交與權益可售性維持 `UNKNOWN`。[機會與損益摘要](<C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/RESULTS/tw-stable-slots-and-entry-longrun-20261120/SLOT_SUMMARY.csv>)\n\n焦點測試通過。獨立程序重跑後，四份表與稽核檔逐位元一致。[稽核與雜湊](<C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/RESULTS/tw-stable-slots-and-entry-longrun-20261120/SLOT_AUDIT.json>)\n\n**原生執行**　子任務已實際執行，實際模型、推理強度與 token 用量維持 `UNKNOWN`。",
+      "integration_decision": "PENDING_PARENT_REVIEW",
+      "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+      "packet_sha256": "80b60a2c7bb00cb73a0682ea862f165cfed52021dc30da4d8fba0c94f5c4fcbc",
+      "prepared_call_sha256": "022caea939ed29a4ce9cfbd39dc6c8960fd45b71112bac4be117336170483919",
+      "actual_host_call_ref": {
+        "id": "call_e99f024d8fa64902961b46532e5111df",
+        "line": 16384,
+        "sha256": "ad7687bbb24af16cac666da2ef34b58a7105fe3be083bfaf1e43469b55b8c811",
+        "response_line": 16387,
+        "response_sha256": "b466ee4c7688b2c65629f0a3c39c0a1e6d6b00cc80315ac3c9ede91aedac1475"
+      },
+      "same_turn_host_evidence": {
+        "source": "codex_host_rollout_turn_context",
+        "thread_id": "01a1f272-6889-7732-8203-9fa2742a2246",
+        "turn_id": "01a1f5d2-8c21-7d11-922b-c192c580a8c0",
+        "root_turn_id": "01a1f5ce-775f-7dc2-a547-10712311cd64",
+        "agent_path": "/root/baseline_entry_funnel",
+        "completed_at": "2026-11-19T22:13:25.590Z",
+        "rollout": "rollout-2026-11-19T14-15-46-01a1f272-6889-7732-8203-9fa2742a2246.jsonl",
+        "host_call_id": "call_e99f024d8fa64902961b46532e5111df",
+        "opaque_message_sha256": "ce520347079855961161fecf5af4f7742ad39a59fbf1db5065d21ebbf3c9805e",
+        "model": "gpt-6.2-sol",
+        "effort": "high",
+        "observed_at": "2026-11-19T21:59:38.855Z",
+        "record_line": 354,
+        "record_sha256": "f357160922b3adad538efcf5cc393f994e5c87e2c89b4ea14f1f7dfeb9c86f7e"
+      },
+      "actual_host_completion_ref": {
+        "line": 623,
+        "sha256": "d64e7858f163e20aabc1be0bb31a605cc7cfb9f3bf7af3a93ee49d88325d5a11"
+      },
+      "token_usage": "UNKNOWN",
+      "host_scope_certification": "UNKNOWN",
+      "argument_equivalence": "MATCHED_VISIBLE_TOOL_CALL",
+      "disposition": "ACCEPTED_AFTER_INDEPENDENT_REPRODUCTION"
+    },
+    "early_signal": {
+      "task_id": "tw-stable-slots-and-entry-longrun-20261120",
+      "subtask_id": "early_signal",
+      "native_admitted": false,
+      "agent_id": "/root/early_signal",
+      "native_tool": "collaboration.spawn_agent",
+      "native_work_started": true,
+      "completed": true,
+      "completion_verified": false,
+      "completion_event_sha256": null,
+      "evidence_mode": "LEGACY_UNBOUND",
+      "observed_model": "gpt-6.2-sol",
+      "observed_effort": "high",
+      "report": "已實作固定 E 選股訊號。`active`、`trigger`、`score` 對齊已完成交易日，盤前讀取 `T-1`。下行波動百分位每日以原合格普通股計算，平手取平均。觸發套用至少 0.15 的排名改善、最優 45%、相對 0050 轉強確認、MA60 與近 10 日漲幅上限。每次觸發保留含當日最多五個交易日，任一保留條件失效即終止。 [early_signal.py](/C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/RESULTS/tw-stable-slots-and-entry-longrun-20261120/early_signal.py)\n\n本機聚焦測試 8/8 通過。以原 C 的 `price_features` 接續合成資料，完整輸入與截短輸入的四個輸出陣列在共同 159 日逐值相同。原生工具記錄為 `82c6a4`、`91fde1`。實際模型、推理強度、token 使用量及宿主沙箱認證均為 `UNKNOWN`。 [test_early_signal.py](/C:/Users/User/Desktop/OPEN_AI/AI選股/research_output/003_AI_Stock/RESULTS/tw-stable-slots-and-entry-longrun-20261120/test_early_signal.py)\n\n",
+      "integration_decision": "PENDING_PARENT_REVIEW",
+      "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+      "packet_sha256": "efba42ad511646cc060ab0ceb94238a63c5c0931200900924e623241f19e3871",
+      "prepared_call_sha256": "23ed616dfef579d0c6b776e16c15041ed249517fd7a30308532dbdb9436349ce",
+      "actual_host_call_ref": {
+        "id": "call_9e2f6a99cdba4aa5b6a9b3f6433e8769",
+        "line": 16389,
+        "sha256": "ed70169b85dcf16af3a08779bc084c5ce193eb0130485325564e0060f1975aa3",
+        "response_line": 16392,
+        "response_sha256": "06be997f27f90a39c7d9e46ecc84f6d31030478f47875c1b1fd4f6f1754629bf"
+      },
+      "same_turn_host_evidence": {
+        "source": "codex_host_rollout_spawn_parent_and_child_turn_context",
+        "thread_id": "01a1f5d2-e9d6-76b1-9bd7-2e2456f79095",
+        "root_turn_id": "01a1f5ce-775f-7dc2-a547-10712311cd64",
+        "turn_id": "01a1f5d2-eb91-7ff3-ad41-c93333dcd808",
+        "agent_path": "/root/early_signal",
+        "host_call_id": "call_9e2f6a99cdba4aa5b6a9b3f6433e8769",
+        "opaque_message_sha256": "2c0ab45ccca4886b74082b1d977249c7330901b41a36efa27d7fc4774a7b2490",
+        "record_line": 10,
+        "record_sha256": "e273dbcb46c14a968e8221a961514af7ae7fce499f80eacbc5c5c86552ee9a78",
+        "observed_at": "2026-11-19T22:00:04.226Z",
+        "model": "gpt-6.2-sol",
+        "effort": "high",
+        "completed_at": "2026-11-19T22:04:17.333Z"
+      },
+      "actual_host_completion_ref": {
+        "line": 133,
+        "sha256": "a1e52afe87a1ca25ed727857d11c3433da2b766b1eeee4af032fe7c11cc51cd7"
+      },
+      "token_usage": "UNKNOWN",
+      "host_scope_certification": "UNKNOWN",
+      "argument_equivalence": "PREPARED_PACKET_TEXT_DIFFERS",
+      "disposition": "ACCEPTED_AFTER_INDEPENDENT_REPRODUCTION",
+      "result_note": "The actual spawn message repeats an equivalent Jev status and includes a redundant nested Jev trigger list. Objective, scope and model fields are unchanged. It is not a byte-exact prepared-call receipt. The host execution and completion are verified separately."
+    }
+  }
+}

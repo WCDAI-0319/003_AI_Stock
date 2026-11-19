@@ -1,0 +1,82 @@
+{
+  "status": "PASS_FROZEN_011_SLOT_ATTRIBUTION_NO_ACCOUNT_REPLAY",
+  "holdout_2026": "SEALED",
+  "source_sha256": {
+    "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+    "MODEL/c1_execution_activation_20261014/strategies.json": "dfac469a000327eba2c9a8fbe882c2c52c0b9ad458af2c2eb212654189a63b02",
+    "RESULTS/tw-stable-sleeve-architecture-20261119/run_stable.py": "92d5df7f51af3b2aabede86de4761278727440de5f3cedc0b3326193e39bcbd7",
+    "RESULTS/tw-stable-slots-and-entry-longrun-20261120/PROTOCOL.md": "508b08ef66c91660b9ce82c09dc1de3b707295b434b28611e7849fbede0195c0",
+    "RESULTS/tw-stable-slots-and-entry-longrun-20261120/INPUT.md": "9c833f5bfbcc6f47f717c4ab7b906943bb1766cd9ccd9b8c217eea402d88bce0",
+    "RESULTS/tw-stable-limit-fill-attribution-20261119/EXECUTION_AUDIT.json": "783a5106431dc0f024ff9a70b548f6e37ca50c2f8d6b38346de6ce6c59e68683",
+    "RESULTS/tw-stable-limit-fill-attribution-20261119/FUNDING_AND_ORDER_BRIDGE.csv": "24a924eeb874445a4a41377f31e9a21c412073ec518348379aae5aeb8aaa2e94",
+    "RESULTS/tw-stable-slots-and-entry-longrun-20261120/diagnose_slots.py": "76bdda989afeb922f39df6ba2e0ba25bc6cfba612847d27785ee945d1e019254",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "RESULTS/tw-193-executable-capacity-realistic-fills-20261112/replay_capacity.py": "f159afe8d43a3173e90b5749a7f1678190f87270572a415ae6710f05e03e7d15",
+    "RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/uncapped.py": "99068c6c0e4e7298802c04c16f123cb52e735aae104297706b9665969269f68e",
+    "RESULTS/tw-193-ignore-subshare-position-cap-20261112/subshare.py": "3e844debf3b4ebc6ecec422be2d5fdd4e5780f7fa9f2029fe9ac44650ff64f23",
+    "RESULTS/tw-193-validation-and-trade-quality-20261112/replay_cost.py": "66fa0e105ec9d273b01a8709e3aa0354183e3ca29a1fa78858c03695a735e648",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/corrected_replay.py": "f606564868bd1293cd6e457ce69858376a111e85bb8beb82408c40f141c669cc",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/PRICE_RECEIPT.json": "92ffdd0c40d07badef16b8f819858d478ee11e61d7f867fec296e5d78687f104",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/STABLE_RECEIPT.json": "fd233ceade9ff66726d0aefc8260010d2312daf95eb5de23a5d1dd8a737610fb",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/result.pkl": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/stable_state.csv": "76cb534db07529e52d8f97332ebeba942fd7acaf3c6896a1eb72d939f67a1d57",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/stable_targets.csv": "d129abfb5c23a36d2bb42e7ea68e81ad0c0e784d41102e1bc3cfeeb6c820d165",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/daily_account.csv": "c97badd07bc4e746a666db42183c35835a743296ee45bd36710e0dae6df7d4ae",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/holdings.csv.gz": "5b000ef03e7f5e365ff90876d233149e2d0af91107975e2ba0582a369606f834",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/fills.csv.gz": "91c027a3f646a5464879bc9507e28aa4f834b08e522a3b9d04ae645406b11098",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/orders.csv.gz": "ced955c14cae4b1f22604fa66da69ac5cf52a38219faa7bc0f9f7098d69dd096",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/original/C_011_v2/preopen_capacity.csv": "6084b183f241c9522a04b47e54c727aabfe4684868b754bc6c6199d9ab15bc8d",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/PRICE_RECEIPT.json": "ca200e20fc466948084d67fd73390b3e2b82b5a76c7b0e4ffd9747d7936e676d",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/STABLE_RECEIPT.json": "b2a6caa1b059013477c3825dedf660cae24cd204b6171b1fff75ae9b3f495334",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/result.pkl": "6927d6280875ef997e16894a4c6f349b9987e953c0d80941fb82dc9061a2eb17",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/stable_state.csv": "52b660bbdef28470ee23d70ee6fe20e8024fa4eedd3a6302f59f94a885a8395f",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/stable_targets.csv": "ea7e352b3700111aac23d728c9ce46520bb3cd53b7b6596d5beda5c9fcd6bb24",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/daily_account.csv": "d71cddeb67674936fd53b6c7a21dae74267e7daef9eb1006ae8c33d617a5fb17",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/holdings.csv.gz": "8b8ed39105c3a9ebecaff64a89119c4447db70ef1dcbf27893372838255a9e9e",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/fills.csv.gz": "6c89c9a16326742013d4d60c1825e185bde48624c76e4124ef5f0c2f5a5e5f8a",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/orders.csv.gz": "5730a108ab648f2c4d42bb53359ba4f86f7ca16ccdf063b1a2684013f51630e2",
+    "DATA/local/tw-stable-limit-fill-attribution-20261119/one_tick/C_011_v2/preopen_capacity.csv": "d86f8ce3b77435d7156be02d170578ea71449158f6d58e78ac73abc65386b9d4"
+  },
+  "output_sha256": {
+    "SLOT_DAILY.csv.gz": "bc946d173c0a6875838b0803d696950984cb7a28b5c297d35db007d15c6b4475",
+    "SLOT_RESIDUES.csv.gz": "d52edef4d0c3d4350755e0d063f98b36e6fa8333b7b65cb604e92d0129839d6f",
+    "SLOT_OPPORTUNITIES.csv.gz": "ff012867aaf500cb01d6b09e07b5983c84c7d7d80f041333716bf82aed6d20d3",
+    "SLOT_SUMMARY.csv": "cadcd9c1b04a84e5e07055360c570bdeef649738eb538a9c6088ae159f9ca7a9"
+  },
+  "accounts": {
+    "original": {
+      "max_position_unit_error": 0.0,
+      "full_2022_2025": 352,
+      "source_result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+      "full_window_origin_counts": {
+        "NORMAL_SIZE": 3201,
+        "PROVEN_TRADING_RESIDUE": 9,
+        "ACTION_CROSSING_SLOT": 3622,
+        "SMALL_MIXED_ACTION_AND_SELL": 212
+      }
+    },
+    "one_tick": {
+      "max_position_unit_error": 0.0,
+      "full_2022_2025": 646,
+      "source_result_sha256": "6927d6280875ef997e16894a4c6f349b9987e953c0d80941fb82dc9061a2eb17",
+      "full_window_origin_counts": {
+        "NORMAL_SIZE": 3627,
+        "PROVEN_TRADING_RESIDUE": 267,
+        "ACTION_CROSSING_SLOT": 6001,
+        "SMALL_MIXED_ACTION_AND_SELL": 3690,
+        "SMALL_UNRESOLVED": 1
+      }
+    }
+  },
+  "definitions": {
+    "slots": "Use previous closing shares before today's synthetic action or execution. Reconstruct original candidate ranking, first eligibility, active exit age and NAV against both saved source ledgers.",
+    "provenance": "Proven trade depletion is a saved sell fill that takes at least 100 shares down to the 1 to under 100 range, followed by no new buy nor any synthetic action in that open holding. A crossing is a synthetic action taking a previous subshare above one without a same-day buy. This certifies model inventory timing only. Mixed and unresolved positions stay separate.",
+    "cleanup": "Three active exit sessions, ordinary stock, 1 to under 100 shares, 0.25 percent NAV or less, fresh prior mark and positive prior volume, and no original sell intent. The isolated corrected 011 fill must take position units below one. The conservative next-session envelope excludes holdings with synthetic action history.",
+    "buy_scope": "Take the top excluded ordinary C candidate from proven original ranks on each full day. A single freed slot can reach that candidate only with exactly 15 previously occupied slots and no retained fractional position entitled to use the freed slot first. Use the common original limit for both ledgers. Reserve the source planner's NT$300 cash buffer and original booked reservations against actual confirmed buying power. Retain the native quality veto and both 011 limits without same-day credit.",
+    "opportunity": "Deduplicate arm, code and first eligibility signal. Keep first full-day anchor and first potential next-session anchor. Later feasible days stay separately timestamped. Each period summary takes the first anchors within that period. Never infer actual market execution.",
+    "returns": "For each candidate and simultaneous 0050, start at the execution-day opening price and take ordinal T+5/10/20 closes, with proportional commission and sales tax. Exclude invalid, truncated or rights-affected windows. Isolated TWD diagnostic uses potential buy quote and fees, ending close and proportional hypothetical selling costs. Never add diagnostics to account P&L.",
+    "caveats": "The isolated model retains 011 crossing times, adverse rounding, funding and capacity. A full batch can add event times from other stocks. Real execution, legal ownership rights and counterfactual causal displacement stay UNKNOWN."
+  }
+}

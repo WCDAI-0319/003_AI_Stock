@@ -39,8 +39,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: 3c3e6367d8d949364a0cafe8c581c6494edb3df0
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-slots-and-entry-longrun-20261120/INPUT.md
 task_path: RESULTS/tw-stable-slots-and-entry-longrun-20261120/TASK.md
 report_path: RESULTS/tw-stable-slots-and-entry-longrun-20261120/REPORT.md
@@ -70,3 +70,15 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f5ce-775f-7dc2-a547-10712311cd64
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: 38faac50fcefb4ff6c20282d4142a671380a9b75d1cd415cd88af73f9997406e
+
+## 已交付待來源 CI
+
+計算與獨立核帳完成，已核對原價／加一檔 352／646 日、1,224 日共同前綴及 2017–25 全帳。S 的非合成權益清理全期 2 筆成交，後段 +20.56%；ES 後段 +39.94%、費後勝率 21.90%。
+
+| 子工作 | 執行與驗收 |
+| --- | --- |
+| 原價／加一檔名額歸因 | 復用原 agent，宿主同一回合確認 Sol 6.2 high。逐筆持倉、原排序、孤立 011 價路及供重用的占位機會已驗。 |
+| 固定早訊實作 | 另開隔離子工作，宿主確認 Sol 6.2 high。聚焦 8 項通過。實際呼叫文字額外帶路由欄位，準備封包完整比對與宿主證據分列。 |
+| 2×2 連續帳與決策 | 原 C_AIStock_2 開發段／全帳分開執行。原 C、B0、0050 檔案身分凍結，研究裁定保留 B0。 |
+
+[研究報告](REPORT.md) · [分工證據](DELEGATION.json) · [原價和加一檔歸因](SLOT_AUDIT.json) · [完整帳戶稽核](ACCOUNT_AUDIT.json)
