@@ -22,8 +22,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **預計交付**：費後完整帳戶、跨期與成本穩健性對照、可保留的穩定版候選或可核的未達標結論，以及兩池權重研究的接續條件。
 - **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 穩健／進攻雙策略及獨立高勝率核心。前案延後進場僅微幅提高勝率並拖累複利，本單以獨立穩定核心驗收，193 B0 進攻池作固定對照。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 88c532166355bcab3d2c75a1bf877283d233463d
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-stable-sleeve-architecture-20261119/INPUT.md
@@ -55,3 +55,13 @@ Roadmap Alignment PASS。已驗前案 [TASK](../tw-193-late-entry-winrate-202611
 2. 先用既有資料與失敗證據定義可執行的穩定核心，避免再掃同一進場閾值。優先比較「下單前可知的流動性／價差與盤整後風險收斂」及「市場壓力時的持倉風險預算」，做足以辨別各自與交互貢獻的對照。若機制已由舊案測過，重用結果並以當時合格、非追價的起漲確認或組合風險上限等有新證據的不同機制替補。先固定規則與切分，當時選股母體、滑價、費用、交易容量與 0050 對照一致。首訊號至首次成交漏斗只用來區隔等待、排隊、買力與追價效果。
 3. 交 2017–2025 完整組合 NAV、CAGR、期末倍率、MDD、各年相對 0050、費後持倉勝率與交易數、持倉淨利中位數、盈虧比、Top 贏家、有效曝險及換手。以順序切分或 walk-forward、成本／容量壓力及不同市場狀態衡量可信度。沿既有 Plan A 75% 費後勝率研究目標列前緣與實際差距，沒有另設 CAGR 最低線。選出勝率及回撤經驗證改善的候選或交未達標與證據，停在可比較的完整帳戶而非篩選清單。
 4. 先完成穩定版驗收；下一單才以兩條已定義的曲線比較固定權重、再平衡與動態權重。這一單不調 193 B0、不進行兩池權重調參。2026 封存；無排程、紙上正式帳本、中央紙上 INPUT／STATE、Freeze、Champion、LIVE 或交易變更。
+
+## 原生受理
+
+publication_sha: b63d8ddd9efd9243e23bf999bc411d3b5edd207c
+accepted_at_utc: 2026-11-19T08:10:30.166459+00:00
+accepted_at_taipei: 2026-11-19T16:10:30.166459+08:00
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_root_turn_id: 01a1f2da-8434-7cc3-b744-1e6564da3f34
+host_evidence_source: codex_host_rollout_turn_context
+host_evidence_record_sha256: 945f00d2bcab5e68c24edc56b29be798aa5663b0d71780ec2dedd98369dfcbe1
