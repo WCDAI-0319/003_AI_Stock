@@ -39,8 +39,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: d29c1ee16a3d398f266d89bad6f57ddc6d395044
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-limit-fill-attribution-20261119/INPUT.md
 task_path: RESULTS/tw-stable-limit-fill-attribution-20261119/TASK.md
 report_path: RESULTS/tw-stable-limit-fill-attribution-20261119/REPORT.md
@@ -65,3 +65,11 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f3b7-272e-7dd1-87bb-a69b95c40474
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: 4e92b9f61ce6d5a04cd7df630c5b7a61cc25a7b207608843ad556cedafeab5b3
+
+## 實際分工與驗證
+
+| 執行 | 工作 | 證據 |
+|---|---|---|
+| 原生復用 baseline_entry_funnel | 獨立生成 C／011 去重機會及配對診斷，限本工單分配檔案 | OPPORTUNITY_AUDIT.json、DELEGATION.json，宿主證實同回合 6.2-sol/high |
+| 原 C_AIStock_2 | 鎖定診斷口徑、重現原限價、上移下一合法 tick、舊 B0／0050 只讀復用，唯一執行新連續帳 | EXECUTION_AUDIT.json、ACCOUNT_COMPARISON.csv、逐票及配對 |
+| 原 C_AIStock_2 | 獨立勾稽名額、價格、資金、T+2、費稅、容量、現金及 NAV，整合成果 | REPORT.md。後段未支持採加價，回到選股與訊號。 |

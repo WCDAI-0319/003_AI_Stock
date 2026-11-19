@@ -1,0 +1,47 @@
+{
+  "task_id": "tw-stable-limit-fill-attribution-20261119",
+  "subtask_id": "stable_opportunity_diagnostics",
+  "native_admitted": true,
+  "agent_id": "/root/baseline_entry_funnel",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "3ca9987239fe37270c73259cd7bf92fb57338e0a3da3b8feb2481b341941ea5e",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "gpt-6.2-sol",
+  "observed_effort": "high",
+  "integration_decision": "ADOPTED_PARENT_VERIFIED",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "requested_configuration": {
+    "profile": "SOL62_HIGH",
+    "model": "gpt-6.2-sol",
+    "reasoning": "high"
+  },
+  "packet_sha256": "6d1fda022c052ffa62b25899706f0411a4d735018ea9ba93d6f090af14d08985",
+  "native_call_sha256": "59f2b3379286a73a718ceed3b8dea59f2e5fedb73e3662990cfde3cda20a44bf",
+  "same_turn_host_evidence": {
+    "source": "codex_host_rollout_turn_context",
+    "thread_id": "01a1f272-6889-7732-8203-9fa2742a2246",
+    "turn_id": "01a1f3b9-dcf8-7fb1-9b7a-c15a9d685436",
+    "root_turn_id": "01a1f3b7-272e-7dd1-87bb-a69b95c40474",
+    "agent_path": "/root/baseline_entry_funnel",
+    "completed_at": "2026-11-19T12:20:00.355Z",
+    "rollout": "rollout-2026-11-19T14-15-46-01a1f272-6889-7732-8203-9fa2742a2246.jsonl",
+    "host_call_id": "call_eafc6c233c2f422089c16c63978ef0bd",
+    "opaque_message_sha256": "3ec580ad3d485cadb1cf83c30488729709d094baaee060b9ca35d89b0337e66a",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "observed_at": "2026-11-19T12:13:26.699Z",
+    "record_line": 236,
+    "record_sha256": "8ee06dd75d22e093386d6246e68242570ab8e7f8f40f6a4b15e648ee440f4e35"
+  },
+  "published_outputs": {
+    "OPPORTUNITIES.csv.gz": "d6ed48d81c105235488dceb60ab0db6f3cdc087a64e6193f11a2e37ea793fa7a",
+    "OPPORTUNITY_STRATA.csv": "0374fc7157aa971e916674cb872534589b392b1caec7d98ce7172b29962f67df",
+    "OPPORTUNITY_COMPARISON.csv": "71b7c3519ee4188eaed2fb73c8dce912abd385d6a4389fbbfe1571d8a2a94439"
+  },
+  "child_source_sha256": "cfb2da2b6633aadfb73f1d6f3d8f599f818e3fb1cdea3acbb52642b2f9d35e18",
+  "parent_integrated_source_sha256": "6cdb244af293399edc01e36f4d8e7b44b5cbc1cef83673276b0806cd92d95f1a",
+  "integration_file_adjustment": "Normalize the final newline; AST unchanged."
+}

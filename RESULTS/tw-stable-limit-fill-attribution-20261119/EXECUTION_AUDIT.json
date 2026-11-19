@@ -1,0 +1,81 @@
+{
+  "baseline_exact_source_reused": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+  "both_variant_identity": {
+    "original": {
+      "variant": "original",
+      "stage": "full",
+      "stable_receipt_sha256": "fd233ceade9ff66726d0aefc8260010d2312daf95eb5de23a5d1dd8a737610fb",
+      "base_result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+      "price_intents_sha256": "1d41bd649772f586588d02bda4e785f5862ea5ee9bd193046df30e57a23b7add",
+      "result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+      "protocol_sha256": "52f040011aac40794ca999eee4ca9e00d0519a0e7a2e8ac8f1275f3ec2cd32ba",
+      "adapter_sha256": "09f243df2b0f21a2e31f90038ee9db15a18abf249b572aa70e545296640542ac",
+      "populated_price_intents": 0
+    },
+    "one_tick": {
+      "variant": "one_tick",
+      "stage": "full",
+      "stable_receipt_sha256": "b2a6caa1b059013477c3825dedf660cae24cd204b6171b1fff75ae9b3f495334",
+      "base_result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+      "price_intents_sha256": "98343d9834d15f766b44fc34b43c8c1a904a2f45f870f040aeac25318763b0da",
+      "result_sha256": "6927d6280875ef997e16894a4c6f349b9987e953c0d80941fb82dc9061a2eb17",
+      "protocol_sha256": "52f040011aac40794ca999eee4ca9e00d0519a0e7a2e8ac8f1275f3ec2cd32ba",
+      "adapter_sha256": "09f243df2b0f21a2e31f90038ee9db15a18abf249b572aa70e545296640542ac",
+      "populated_price_intents": 2712
+    }
+  },
+  "holdout_2026": "SEALED",
+  "matched_unchanged_controls": {
+    "B0_000": {
+      "path": "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2",
+      "result_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+      "ledger_sha256": "c6d582ea3daffecaa641146405b9f9b31d5c09243bf7e174fd364ac8b84e69bd",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "B0_001": {
+      "path": "DATA/local/tw-193-oddlot-evidence-calibration-20261114/corrected_001_slots15_v2",
+      "result_sha256": "0e212a99a2baa9270cbeec045cc5d0c82d97a945e502672d609b6dcfc916e37e",
+      "ledger_sha256": "505ce841175e5f865969856511ba74f452b70ce209c24d6e4c474d27c1eb699d",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "B0_011": {
+      "path": "DATA/local/tw-193-oddlot-market-fill-integration-20261115/corrected_011_slots15_v2",
+      "result_sha256": "a6fa2d4f48f3572a18ee773fd1558aacee9c01fcfe99d202cff1cba428b3f5bc",
+      "ledger_sha256": "e163d3b79b9f2f84edc67ee7bc6328c3224afafb44ed360f35d2c363c3bf7158",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "0050_000": {
+      "path": "DATA/local/tw-193-validation-and-trade-quality-20261112/benchmark_OHLC_fractional",
+      "result_sha256": "046103e2e5606001f7be565ba000a072e278ff3729e9e3cbd8e38f2eac6e94a9",
+      "ledger_sha256": "748aa75bf2565c46cf989e208cea832c31f3b584f92dbd615cd97a11e17a24d5",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "0050_001": {
+      "path": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_001_v1",
+      "result_sha256": "fc2d58d8f416fd0fdf17288e39dab63055550a56d754ce2d7414001bf1b3f5df",
+      "ledger_sha256": "be42992d5b2b1ccd3932fd5e0a7b9cf91171623be7fb8f6593704a90d4877a7e",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "0050_011": {
+      "path": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_011_v1",
+      "result_sha256": "346329d4a10ddfa37651d51c951562754a1aa5b964ddea2acde33db8acd28fd3",
+      "ledger_sha256": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    }
+  },
+  "protocol_sha256": "52f040011aac40794ca999eee4ca9e00d0519a0e7a2e8ac8f1275f3ec2cd32ba",
+  "panel_sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+  "historical_calendar_sha256": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+  "training_prefix_rows": 1224,
+  "any_hist_price_after_2025": false,
+  "validated_flat_price_revisions": 2712,
+  "actual_raised_model_tickets": 4781,
+  "raised_tickets_filled_or_partial": 378,
+  "closure_uses_assumptions": "corrected frozen 011; actual order book UNKNOWN"
+}

@@ -39,8 +39,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: d29c1ee16a3d398f266d89bad6f57ddc6d395044
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-limit-fill-attribution-20261119/INPUT.md
 task_path: RESULTS/tw-stable-limit-fill-attribution-20261119/TASK.md
 report_path: RESULTS/tw-stable-limit-fill-attribution-20261119/REPORT.md
@@ -58,3 +58,7 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f3b7-272e-7dd1-87bb-a69b95c40474
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: 4e92b9f61ce6d5a04cd7df630c5b7a61cc25a7b207608843ad556cedafeab5b3
+
+## 研究成果
+
+644 段機會及 011 固定限價對照核對完成。加價臂在 2022–2025 未改善淨效益，下一增量依工單回到選股品質及訊號。成果待精確來源 CI。

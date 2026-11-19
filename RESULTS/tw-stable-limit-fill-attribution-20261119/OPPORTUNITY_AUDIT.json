@@ -1,0 +1,105 @@
+{
+  "status": "PASS_SAVED_OPPORTUNITY_DIAGNOSTIC_NOT_ACCOUNT_REPLAY",
+  "prior_C_011_result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+  "source_sha256": {
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\stable_targets.csv": "d129abfb5c23a36d2bb42e7ea68e81ad0c0e784d41102e1bc3cfeeb6c820d165",
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\stable_state.csv": "76cb534db07529e52d8f97332ebeba942fd7acaf3c6896a1eb72d939f67a1d57",
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\orders.csv.gz": "836cb400999a393bf2af4a111839339e4f78eebce1c90f842d563f6e4522bec3",
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\fills.csv.gz": "66bc953230196820aa8275720be02a58d11e4b18154790c623d20c51f97ae370",
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\preopen_capacity.csv": "6084b183f241c9522a04b47e54c727aabfe4684868b754bc6c6199d9ab15bc8d",
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\daily_account.csv": "c97badd07bc4e746a666db42183c35835a743296ee45bd36710e0dae6df7d4ae",
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\EXECUTION.json": "b5fbdce971da59145994a0abe1d05a2880d01a3e489ed9e06800afe546d858ef",
+    "RESULTS\\tw-stable-sleeve-architecture-20261119\\PROTOCOL.md": "1c99674c187503cd469843eb6cab77c7fc16775fe7defeea519881ab98f7e424",
+    "RESULTS\\tw-stable-sleeve-architecture-20261119\\REPORT.md": "ed1fef09bdf18f4fa1604cf411f0fd7ca4bfe96732ae037346122b204c522cee",
+    "RESULTS\\tw-stable-sleeve-architecture-20261119\\ENTRY_TARGETS.csv.gz": "f6d29295d0b50d1ea9c90eedc8c3ed5cf8ea2cacf22b81ff7d897f16d2c68335",
+    "RESULTS\\tw-stable-sleeve-architecture-20261119\\ENTRY_SPELLS.csv.gz": "777c868cea21186936e980687248b61276b352998146218cdfa29681cc852ccf",
+    "DATA\\local\\tw-stable-sleeve-architecture-20261119\\C_011_v2\\STABLE_RECEIPT.json": "f5f0924d8eb90d52887b8632e9303e7c8bf55c937ff780d77c2f1d9d60231302",
+    "RESULTS\\tw-stable-limit-fill-attribution-20261119\\INPUT.md": "81fcb24cb940b6511a2da2511ef5db707b557683de2bdce9bfe9692cb8026ab4",
+    "RESULTS\\tw-stable-limit-fill-attribution-20261119\\PROTOCOL.md": "52f040011aac40794ca999eee4ca9e00d0519a0e7a2e8ac8f1275f3ec2cd32ba",
+    "RESULTS\\tw-stable-limit-fill-attribution-20261119\\diagnose_opportunities.py": "6cdb244af293399edc01e36f4d8e7b44b5cbc1cef83673276b0806cd92d95f1a",
+    "DATA\\local\\c1-data-integrity-repair-20261021\\panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08"
+  },
+  "output_sha256": {
+    "OPPORTUNITIES.csv.gz": "d6ed48d81c105235488dceb60ab0db6f3cdc087a64e6193f11a2e37ea793fa7a",
+    "OPPORTUNITY_STRATA.csv": "0374fc7157aa971e916674cb872534589b392b1caec7d98ce7172b29962f67df",
+    "OPPORTUNITY_COMPARISON.csv": "71b7c3519ee4188eaed2fb73c8dce912abd385d6a4389fbbfe1571d8a2a94439"
+  },
+  "calendar": {
+    "first": "2017-01-03",
+    "last": "2025-12-31",
+    "sessions": 2194
+  },
+  "holdout_2026": "SEALED",
+  "counts": {
+    "selection_stock_days": 4291,
+    "issued_stock_days": 3839,
+    "model_filled_stock_days": 253,
+    "prior_rule_daily_low_no_touch_stock_days": 3397,
+    "deduplicated_spells": 644,
+    "day_class_counts": {
+      "NO_TICKET": 452,
+      "MODEL_FILL": 253,
+      "RAW_NO_TOUCH": 3397,
+      "RAW_TOUCH_SLIPPED_NO_TOUCH": 126,
+      "SLIPPED_TOUCH_UNFILLED": 61,
+      "UNKNOWN": 2
+    },
+    "first_day_class_counts": {
+      "NO_TICKET": 72,
+      "MODEL_FILL": 81,
+      "RAW_NO_TOUCH": 444,
+      "RAW_TOUCH_SLIPPED_NO_TOUCH": 34,
+      "SLIPPED_TOUCH_UNFILLED": 13
+    },
+    "spells_later_filled": 172,
+    "spells_any_fill": 253,
+    "source_prior_target_and_spell_tables_exact": true
+  },
+  "missing_and_known": {
+    "5": {
+      "stock": {
+        "KNOWN": 623,
+        "RIGHTS_ACTION_OR_UNKNOWN": 17,
+        "INVALID_PRICE_OR_VOLUME": 4
+      },
+      "benchmark": {
+        "KNOWN": 617,
+        "RIGHTS_ACTION_OR_UNKNOWN": 27
+      }
+    },
+    "10": {
+      "stock": {
+        "KNOWN": 600,
+        "RIGHTS_ACTION_OR_UNKNOWN": 38,
+        "INVALID_PRICE_OR_VOLUME": 6
+      },
+      "benchmark": {
+        "KNOWN": 592,
+        "RIGHTS_ACTION_OR_UNKNOWN": 52
+      }
+    },
+    "20": {
+      "stock": {
+        "KNOWN": 571,
+        "RIGHTS_ACTION_OR_UNKNOWN": 62,
+        "INVALID_PRICE_OR_VOLUME": 11
+      },
+      "benchmark": {
+        "KNOWN": 549,
+        "RIGHTS_ACTION_OR_UNKNOWN": 95
+      }
+    }
+  },
+  "diagnostic_rules": {
+    "opportunity": "Group saved zero-holding selections by code and first_signal_date. Count later fills only on linked selected dates in that original spell.",
+    "timing": "All groups and 0050 start at the first selected session open. H is the Hth subsequent trading-session close. The modeled fill price does not set the anchor.",
+    "eligibility": "Source C/011 first model eligibility and rank. Full-listing PIT admission and stale or missing stock-specific funding, slot and suspension reasons stay UNKNOWN.",
+    "validity": "Require coherent positive OHLC and positive volume throughout the inclusive window. Any model action factor change or unknown factor disqualifies the inclusive window, including time T. Invalid windows and end truncation stay UNKNOWN.",
+    "touch": "For each issued ticket compare whole-day raw daily low and raw low times 1.001 with the absolute limit. A missed lower bound rules out the given quote proxy. A touch cannot establish time-of-day access or queue execution. Native model fills are explicit records.",
+    "capacity": "Preopen truncation uses saved per-code capacity status and quantities. Post-placement rejection and partial volume use native ticket states. UNKNOWN_PRIOR_VOLUME records missing evidence.",
+    "liquidity": "Median prior 20 completed session raw close times share volume, excluding windows with any unusable price/volume or model rights change, consistent with predecessor C/L price-feature source.",
+    "fees": "Both sides use proportional commission 0.1425 percent, with sales tax 0.30 percent stocks or 0.10 percent 0050. These are diagnostic returns without minimum ticket fees, slippage, capacity, or allocation.",
+    "matching": "Common known year/market/rank/liquidity strata require both stock and simultaneous 0050 labels known for the given horizon. Each cohort receives equal total weight min(known cohort N, known model-filled N) within each stratum. Weighted median and 5 percent use inverse empirical CDF. Missingness is counted before exclusions. Comparisons including the UNKNOWN classification are descriptive.",
+    "interpretation": "Selected stock price paths and retrospective fill classes are descriptive. Account NAV and causal strategy comparisons require the independent continuous accounts."
+  }
+}
