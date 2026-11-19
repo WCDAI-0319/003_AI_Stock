@@ -1,0 +1,67 @@
+# tw-193-late-entry-winrate-20261119｜193 急漲轉弱後的首次買進與勝率
+
+task_id: tw-193-late-entry-winrate-20261119
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: 6df9e708a9f3ecda9e80481a1a86f5af2c5788df
+predecessor_task_id: tw-193-paper-forward-observation-20261119
+predecessor_state_blob_sha: 119cb735948cff42de85a4c3d57883363c3d0e9c
+predecessor_task_blob_sha: a6baa29eea2f6549827b594e7ac99814c206166d
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 67b886b32e67db10d6ce2364e9b27fa4ad593813
+spec_reference_sha: 6c43702882c9b71ac5492ada31d1107a716a9362
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 4ba816e60ddad3e61afe53be882f85d8c1e387da
+research_reference_blob_sha: 531dad27388d2b9e0a176254c06062aafe5ac69f
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：拆解訊號、買力／限價與成交延遲，以同一 193 歷史基準比較延後買或首筆縮小，交費後持倉勝率、複利、大贏家與交易漏斗。
+- **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 高勝率架構與長線進出場研究，直接驗收新進場機制是否改善完整持倉費後勝率並保留大贏家。11/13 的弱市近高點暫緩是歷史對照，11/18 紙上樣本僅提示急漲已轉弱及首次部位的新增量。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD
+writer: C_AIStock_2
+writer_stopped: UNKNOWN
+accepted_input_blob_sha: UNKNOWN
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md
+task_path: RESULTS/tw-193-late-entry-winrate-20261119/TASK.md
+report_path: RESULTS/tw-193-late-entry-winrate-20261119/REPORT.md
+
+## 發布者核對
+
+Roadmap Alignment PASS。已核 [前案 TASK](../tw-193-paper-forward-observation-20261119/TASK.md)／[STATE](../tw-193-paper-forward-observation-20261119/STATE.md) 終態且停寫，直接復用 [既有研究](../tw-193-winrate-loss-diagnosis-entry-exit-20261113/REPORT.md)。研究走獨立入口，原 21:00 紙上任務維持。
+
+## 接單與執行
+
+原 C_AIStock_2 核前案已停、同案固定 INPUT／TASK／STATE 及最新 main。以既有 L3 配置接手，先保存真實原生受理、同回合 gpt-6.2-sol／high 的宿主證據與固定 INPUT blob。受理、模型觀察、研究成果和來源 CI 分開記；單一 Writer，不開額外任務。結案交可重現結果、來源提交、必要 CI 與停止寫入回執。無付費、券商、正式採納或實盤操作。
+
+## 研究問題
+
+原 21:00 紙上 193 僅作唯讀例子，沿原版 `original_A_strong_recycle`、富邦費用及 15 票的實際身份。11/18 的麗臺、資通、競國只用來定位假說，2026 全段維持既有分類與封存，這三檔／該週結果不作選參或回測績效證據。本單不續修紙上帳，不改中央紙上 INPUT／STATE、排程、正式帳本、LIVE、Champion、B0 或既有 Freeze。
+
+1. **先拆買晚的原因。** 復用 193 決策／目標／委託／模擬成交明細與既有大贏家留存資料。區別首次訊號、首次在當時母體達到進場資格、首次委託及首次成交，記各時間距離及當時原因：排名、資金／名額、票位、限價未成交或證據不足。缺當時排名時保留 UNKNOWN；未成交列入機會漏斗。先證實紙上 193 身份和可重現歷史基準相同到哪一層；若只能完整復用研究帳，清楚標示身份與差異，絕不把 B0 冒作現行紙上策略。
+2. **量化急漲與轉弱是否要一起處理。** 以盤前已知資料，事前定義「先有急漲」與「急漲後確認轉弱」，做急漲有無 × 轉弱有無 × 必要的市場狀態或買入延遲分層。保留相同候選母體與交易窗口，分報樣本數、持倉週期費後淨勝率、中位數、平均淨利／盈虧比、買後 5／10／20 日回吐與上行、尾部及大贏家貢獻。重用已測的「弱市近前高暫緩」及 RSI／量價交叉資料做對照，避免重試同一條規則。門檻和對照先用 2017–2021 區段定義並落盤，2022–2025 依固定設定做時間分段與至少一個既有成本／成交壓力比較，已看歷史不得稱全新樣本外。
+3. **一次交策略對照。** 用同一底層訊號、退出、費率、可用買力、交割和限價準則，比較原入場、急漲轉弱時延後至強度恢復再買、同條件下首筆縮小三臂。凍結一個可解釋的延後期限與風險比例，說明縮小後閒置資金如何處理，不掃參數。先做可配對機會分解，再跑至少基準與兩候選的完整連續帳以捕捉現金／持倉／漏單交互。若鎖定資料有缺口，照常先交可核診斷、壓力範圍及能完成的配對，精確指出無法重現處和其可能影響。
+
+## 成果及判定
+
+交 `REPORT.md`、首次訊號到成交的配對清冊、分年分組表和可重現的連續帳指標。研究決策同時看費後完整出清勝率（未出清另列）、淨報酬中位數、盈虧比、CAGR、回撤、0050 同期、大贏家損失及現金變化。區分延後買改善勝率與縮倉僅改變虧損金額，無穩健增益就保留原版、給負結論。原 C2 在同一單推進到上述比較，不為中間分表另開工單。

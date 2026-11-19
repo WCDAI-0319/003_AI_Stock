@@ -1,8 +1,12 @@
 # 目前狀態
 
+## 2026-11-19 193 急漲轉弱後的首次買進與勝率
+
+拆解訊號、買力／限價與成交延遲，以同一 193 歷史基準比較延後買或首筆縮小，交費後持倉勝率、複利、大贏家與交易漏斗。 原 C_AIStock_2 接球，已發布待受理。[固定 INPUT](../RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md) · [TASK](../RESULTS/tw-193-late-entry-winrate-20261119/TASK.md) · [STATE](../RESULTS/tw-193-late-entry-winrate-20261119/STATE.md)
+
 ## 2026-11-19 193 紙上前瞻觀察與 0050 同期核對
 
-沿唯一 21:00 紙上排程的 193 原版唯讀觀察。先固定可驗前瞻計畫，再確認模擬成交並比較同期間 0050。 [固定 INPUT](../RESULTS/tw-193-paper-forward-observation-20261119/INPUT.md)／[TASK](../RESULTS/tw-193-paper-forward-observation-20261119/TASK.md)／[STATE](../RESULTS/tw-193-paper-forward-observation-20261119/STATE.md)。原 C_AIStock_2 接球，已發布待受理。
+沿唯一 21:00 紙上排程的 193 原版唯讀觀察。先固定可驗前瞻計畫，再確認模擬成交並比較同期間 0050。 [固定 INPUT](../RESULTS/tw-193-paper-forward-observation-20261119/INPUT.md)／[TASK](../RESULTS/tw-193-paper-forward-observation-20261119/TASK.md)／[STATE](../RESULTS/tw-193-paper-forward-observation-20261119/STATE.md)。原 C_AIStock_2 已完成首個核對點並停止寫入。合格前瞻樣本 0 日，另核一筆既看樣本。
 
 ## 2026-11-19 6.2 路由先行｜退出補位風險拆解
 
