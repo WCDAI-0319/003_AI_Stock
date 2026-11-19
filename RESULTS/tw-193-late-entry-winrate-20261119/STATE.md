@@ -33,15 +33,15 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 高勝率架構與長線進出場研究，直接驗收新進場機制是否改善完整持倉費後勝率並保留大贏家。11/13 的弱市近高點暫緩是歷史對照，11/18 紙上樣本僅提示急漲已轉弱及首次部位的新增量。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 6dd2553023d6f9da228774ccb3e0711b31125a0f
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_667be03ee9ca69746f72da8675145fbf78b8d88a
 input_path: RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md
 task_path: RESULTS/tw-193-late-entry-winrate-20261119/TASK.md
 report_path: RESULTS/tw-193-late-entry-winrate-20261119/REPORT.md
@@ -63,3 +63,19 @@ host_evidence_record_sha256: 7d724331fc16381ba188e7f49ec9ad0ef139cb0dd8fef643ece
 ## 研究成果
 
 完整研究帳及漏斗已交付。待精確來源提交 CI，詳見 REPORT.md 與 VERIFICATION.json。
+
+## 驗收與終態
+
+completion_sha: 667be03ee9ca69746f72da8675145fbf78b8d88a
+completed_at_taipei: 2026-11-19T14:33:02.713042+08:00
+source_ci_run: 44472583028
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44472583028
+source_ci_conclusion: success
+source_ci_receipt_sha256: cece7af4ff8efa94ebdfb997aaae2063dcec5cc73b2a42a2ff7ce157ce04c91e
+research_accounts_computed: 7
+research_accounts_reused: 1
+sampled_full_window_trading_sessions: 2194
+research_holdout_2026: SEALED
+acceptance: PASS_RETAIN_ORIGINAL
+
+原 C_AIStock_2 已交付三臂配對、完整帳、成交壓力、逐年和大贏家核對。本機 599 項測試及套件通過，成果來源 SHA 的 CI 通過。原 Writer 停止本工單寫入。

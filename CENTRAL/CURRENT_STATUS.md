@@ -2,7 +2,7 @@
 
 ## 2026-11-19 193 急漲轉弱後的首次買進與勝率
 
-拆解訊號、買力／限價與成交延遲，以同一 193 歷史基準比較延後買或首筆縮小，交費後持倉勝率、複利、大贏家與交易漏斗。 原 C_AIStock_2 接球，已發布待受理。[固定 INPUT](../RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md) · [TASK](../RESULTS/tw-193-late-entry-winrate-20261119/TASK.md) · [STATE](../RESULTS/tw-193-late-entry-winrate-20261119/STATE.md)
+拆解訊號、買力／限價與成交延遲，以同一 193 歷史基準比較延後買或首筆縮小，交費後持倉勝率、複利、大贏家與交易漏斗。 原 C_AIStock_2 已完工並停止寫入。完成 1,271 段進場漏斗及八帳核對，保留原 193。延後勝率微升、複利下降，首筆減半只在 5% 容量壓力下領先。[研究報告](../RESULTS/tw-193-late-entry-winrate-20261119/REPORT.md) · 來源 667be03 [CI 44472583028](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44472583028) 已通過。[固定 INPUT](../RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md) · [TASK](../RESULTS/tw-193-late-entry-winrate-20261119/TASK.md) · [STATE](../RESULTS/tw-193-late-entry-winrate-20261119/STATE.md)
 
 ## 2026-11-19 193 紙上前瞻觀察與 0050 同期核對
 
