@@ -32,15 +32,15 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接穩定版獨立研究與 Plan A/B。前案 C／011 有 3,839 個空手送單股日，其中至少 3,397 個未觸原限價；本單直接驗收穩定核心低複利是否主要來自入場執行，已保存 B0 保持固定。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: d29c1ee16a3d398f266d89bad6f57ddc6d395044
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_7db8e127c20c5fc0591f9bc89c556ecbe7ca56a7
 input_path: RESULTS/tw-stable-limit-fill-attribution-20261119/INPUT.md
 task_path: RESULTS/tw-stable-limit-fill-attribution-20261119/TASK.md
 report_path: RESULTS/tw-stable-limit-fill-attribution-20261119/REPORT.md
@@ -62,3 +62,16 @@ host_evidence_record_sha256: 4e92b9f61ce6d5a04cd7df630c5b7a61cc25a7b207608843ad5
 ## 研究成果
 
 644 段機會及 011 固定限價對照核對完成。加價臂在 2022–2025 未改善淨效益，下一增量依工單回到選股品質及訊號。成果待精確來源 CI。
+
+## 驗收與終態
+
+completion_sha: 7db8e127c20c5fc0591f9bc89c556ecbe7ca56a7
+completed_at_taipei: 2026-11-19T20:25:35.046699+08:00
+source_ci_run: 44523230105
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44523230105
+source_ci_conclusion: success
+source_ci_receipt_sha256: 7e031c797bc405fbf49e08e77047d676d38b285c15eadfc0543ced9d09af077a
+research_holdout_2026: SEALED
+acceptance: PASS_STUDY_RETAIN_ORIGINAL_LIMIT_AND_RETURN_TO_SIGNALS
+
+原 C_AIStock_2 已交付 644 段機會、配對價路與同一 011 的原限價和加一 tick 完整帳。加價未改善後段淨效益，B0 保持固定。599 項本機測試與成果來源 CI 通過，原 Writer 停止本工單寫入。

@@ -2,7 +2,7 @@
 
 ## 2026-11-19 穩定池未觸限價的機會與可成交性驗證
 
-交付去重後的進場機會帳、同一訊號的未成交收益診斷、同一 011 假設的有限限價反事實，以及偏重選股品質或委託價的判定；負結果可驗收。 原 C_AIStock_2 接球，原生受理與開算以 [STATE](../RESULTS/tw-stable-limit-fill-attribution-20261119/STATE.md) 為準。[固定 INPUT](../RESULTS/tw-stable-limit-fill-attribution-20261119/INPUT.md) · [TASK](../RESULTS/tw-stable-limit-fill-attribution-20261119/TASK.md)
+交付去重後的進場機會帳、同一訊號的未成交收益診斷、同一 011 假設的有限限價反事實，以及偏重選股品質或委託價的判定；負結果可驗收。 原 C_AIStock_2 已結案且停止寫入。644 段去重機會；加一 tick 的 2022–25 淨報酬由 18.47% 降至 12.22%，裁定回到選股與訊號。[研究報告](../RESULTS/tw-stable-limit-fill-attribution-20261119/REPORT.md) · 來源 7db8e12 [CI 44523230105](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44523230105) 通過。終態以 [STATE](../RESULTS/tw-stable-limit-fill-attribution-20261119/STATE.md) 為準。[固定 INPUT](../RESULTS/tw-stable-limit-fill-attribution-20261119/INPUT.md) · [TASK](../RESULTS/tw-stable-limit-fill-attribution-20261119/TASK.md)
 
 ## 2026-11-19 穩定版獨立研究與 193 B0 進攻池
 
