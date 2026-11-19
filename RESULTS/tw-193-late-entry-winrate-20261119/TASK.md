@@ -40,8 +40,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: 6dd2553023d6f9da228774ccb3e0711b31125a0f
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md
 task_path: RESULTS/tw-193-late-entry-winrate-20261119/TASK.md
 report_path: RESULTS/tw-193-late-entry-winrate-20261119/REPORT.md
@@ -75,3 +75,11 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f26e-f6dc-73a1-9a1c-1c07803b4d5c
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: 7d724331fc16381ba188e7f49ec9ad0ef139cb0dd8fef643ece6398f9eb69db8
+
+## 研究執行與分工
+
+| 階段 | 角色與範圍 | 證據 |
+|---|---|---|
+| 鎖定規則、配對及完整帳 | 原 C_AIStock_2 L3，唯一全期帳戶計算者。既有歷史來源只讀，結果限同工單。 | PROTOCOL.md、TRAIN_TRIGGER_COUNTS.csv、VERIFICATION.json |
+| 基準進場漏斗程式 | 原生子工作 baseline_entry_funnel，獨立寫入 entry_funnel.py，無另一組歷史帳戶重算。既有可見閒置子 Agent 的請求是 6.1/high，6.2/high 子 Agent 當輪清單不可用。 | DELEGATION.json。請求 6.2-sol/high，完成回傳及交付已核對，實際配置 UNKNOWN。 |
+| 獨立帳務核驗與回收 | 原 C_AIStock_2 重跑漏斗並比對已存原帳、持倉期與逐票數據，核對再併入報告。 | REPORT.md、帳務及配對清冊 |

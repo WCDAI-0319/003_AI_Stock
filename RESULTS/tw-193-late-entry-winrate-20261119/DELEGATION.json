@@ -1,0 +1,27 @@
+{
+  "task_id": "tw-193-late-entry-winrate-20261119",
+  "subtask_id": "baseline_entry_funnel",
+  "native_admitted": true,
+  "agent_id": "/root/baseline_entry_funnel",
+  "native_tool": "collaboration.spawn_agent",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "f882d291a7e7a6afc049a28c7b6bbcea490863d5b4fda486bdb68d02773cd452",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPTED_PARENT_REPRODUCED",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "requested_configuration": {
+    "profile": "SOL62_HIGH",
+    "model": "gpt-6.2-sol",
+    "reasoning": "high"
+  },
+  "packet_sha256": "37b75f8616f1d498451a5b315f3bc16e7520b8aad0484dfb9fbe357d7e373df3",
+  "native_call_sha256": "9ab1c22214111cb318477268f073380291b3c5b65adbbedcc79677470958cb7b",
+  "implementation_sha256": "19c7c592d0461b60393a8b1e0729d1f9baea670a38465d5b3c26c44c4d385687",
+  "parent_review": "Verified source file and reproduced candidate-independent baseline opportunity counts with own ledger and episodes.",
+  "parent_integrated_sha256": "c00b84c409ce7f8b28657e42429eabe47d7cbadf67fa06c1c1d40bc91a4f0c79",
+  "integration_file_adjustment": "Remove trailing blank line for Git whitespace check; Python AST unchanged."
+}

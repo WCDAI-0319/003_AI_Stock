@@ -40,8 +40,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: 6dd2553023d6f9da228774ccb3e0711b31125a0f
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md
 task_path: RESULTS/tw-193-late-entry-winrate-20261119/TASK.md
 report_path: RESULTS/tw-193-late-entry-winrate-20261119/REPORT.md
@@ -59,3 +59,7 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f26e-f6dc-73a1-9a1c-1c07803b4d5c
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: 7d724331fc16381ba188e7f49ec9ad0ef139cb0dd8fef643ece6398f9eb69db8
+
+## 研究成果
+
+完整研究帳及漏斗已交付。待精確來源提交 CI，詳見 REPORT.md 與 VERIFICATION.json。
