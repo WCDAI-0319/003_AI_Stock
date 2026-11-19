@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-19 穩定版獨立研究與 193 B0 進攻池
+
+依使用者決定，193 B0 保留為進攻池，先交獨立穩定候選的同口徑完整帳戶。兩池權重排在穩定版驗收後。 原 C_AIStock_2 接球，受理與開算以 [STATE](../RESULTS/tw-stable-sleeve-architecture-20261119/STATE.md) 為準。[固定 INPUT](../RESULTS/tw-stable-sleeve-architecture-20261119/INPUT.md) · [TASK](../RESULTS/tw-stable-sleeve-architecture-20261119/TASK.md)
+
 ## 2026-11-19 193 急漲轉弱後的首次買進與勝率
 
 拆解訊號、買力／限價與成交延遲，以同一 193 歷史基準比較延後買或首筆縮小，交費後持倉勝率、複利、大贏家與交易漏斗。 原 C_AIStock_2 已完工並停止寫入。完成 1,271 段進場漏斗及八帳核對，保留原 193。延後勝率微升、複利下降，首筆減半只在 5% 容量壓力下領先。[研究報告](../RESULTS/tw-193-late-entry-winrate-20261119/REPORT.md) · 來源 667be03 [CI 44472583028](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44472583028) 已通過。[固定 INPUT](../RESULTS/tw-193-late-entry-winrate-20261119/INPUT.md) · [TASK](../RESULTS/tw-193-late-entry-winrate-20261119/TASK.md) · [STATE](../RESULTS/tw-193-late-entry-winrate-20261119/STATE.md)
