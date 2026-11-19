@@ -32,15 +32,15 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接 Plan A 的獨立穩定池。前案在後段出現滿額 352→646 日、平均曝險 27.53%→15.51%，且提高限價無助勝率。本單直接驗名額及選股品質各能改善多少，再決定是否已有可供配權的第二條曲線。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 3c3e6367d8d949364a0cafe8c581c6494edb3df0
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_1070cdae746f96ba922e6dc1b86e788c7c9fce45
 input_path: RESULTS/tw-stable-slots-and-entry-longrun-20261120/INPUT.md
 task_path: RESULTS/tw-stable-slots-and-entry-longrun-20261120/TASK.md
 report_path: RESULTS/tw-stable-slots-and-entry-longrun-20261120/REPORT.md
@@ -82,3 +82,16 @@ host_evidence_record_sha256: 38faac50fcefb4ff6c20282d4142a671380a9b75d1cd415cd88
 | 2×2 連續帳與決策 | 原 C_AIStock_2 開發段／全帳分開執行。原 C、B0、0050 檔案身分凍結，研究裁定保留 B0。 |
 
 [研究報告](REPORT.md) · [分工證據](DELEGATION.json) · [原價和加一檔歸因](SLOT_AUDIT.json) · [完整帳戶稽核](ACCOUNT_AUDIT.json)
+
+## 驗收與終態
+
+completion_sha: 1070cdae746f96ba922e6dc1b86e788c7c9fce45
+completed_at_taipei: 2026-11-20T06:18:53.665644+08:00
+source_ci_run: 44627042081
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44627042081
+source_ci_conclusion: success
+source_ci_receipt_sha256: df8d8a8cb049011d0808159478f371d6a89b4a90f34d1528fb6e1f81bbcfa960
+research_holdout_2026: SEALED
+acceptance: PASS_STUDY_RETAIN_B0_NO_STABLE_SLEEVE_SELECTED
+
+名額歸因、原價與加一檔核對、C/S/E/ES 完整費後帳及現金與等曝險對照已交付。清理餘股略增後段報酬和曝險，但全期報酬下降，後段勝率與回撤轉差。較早訊號沒有通過穩定池驗收。原 Writer 停止本工單寫入。
