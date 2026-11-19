@@ -1,0 +1,24 @@
+{
+  "task_id": "tw-stable-sleeve-architecture-20261119",
+  "subtask_id": "stable_prior_audit",
+  "native_admitted": true,
+  "agent_id": "/root/baseline_entry_funnel",
+  "native_tool": "collaboration.followup_task",
+  "native_work_started": true,
+  "completed": true,
+  "completion_verified": true,
+  "completion_event_sha256": "e5395c76195302cb483365e6000d9b547cebd9fb3245a711e221a42841dcb958",
+  "evidence_mode": "CALL_BOUND",
+  "observed_model": "UNKNOWN",
+  "observed_effort": "UNKNOWN",
+  "integration_decision": "ADOPTED_BASELINE_IDENTITY_AND_METRIC_CONTROLS",
+  "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+  "requested_configuration": {
+    "profile": "SOL62_HIGH",
+    "model": "gpt-6.2-sol",
+    "reasoning": "high"
+  },
+  "design_choice": "Used independent downside-volatility ranking rather than re-running R/R_SIMPLE. Same four-way test; references retained.",
+  "packet_sha256": "54a4b94ea03223a6de6c392d92ea0d428cb6d18925a53f536cb94dc6ff0c372c",
+  "native_call_sha256": "5ec1a7ab701a75f6e6ace672dc3f687f667f263fc906fd7b07d395343a3f7d1c"
+}

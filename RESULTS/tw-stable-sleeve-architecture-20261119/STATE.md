@@ -39,8 +39,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: 88c532166355bcab3d2c75a1bf877283d233463d
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-sleeve-architecture-20261119/INPUT.md
 task_path: RESULTS/tw-stable-sleeve-architecture-20261119/TASK.md
 report_path: RESULTS/tw-stable-sleeve-architecture-20261119/REPORT.md
@@ -58,3 +58,7 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f2da-8434-7cc3-b744-1e6564da3f34
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: 945f00d2bcab5e68c24edc56b29be798aa5663b0d71780ec2dedd98369dfcbe1
+
+## 研究成果
+
+已核定 12 新全期帳、四個訓練前綴與六個固定對照。75% 目標未達，原 B0 保留。成果待精確來源 CI。

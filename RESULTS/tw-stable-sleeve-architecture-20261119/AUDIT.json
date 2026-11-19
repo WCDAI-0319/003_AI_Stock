@@ -1,0 +1,262 @@
+{
+  "holdout_2026": "SEALED",
+  "panel_sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+  "calendar_sha256": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+  "protocol_sha256": "1c99674c187503cd469843eb6cab77c7fc16775fe7defeea519881ab98f7e424",
+  "historical_controls": {
+    "B0_000": {
+      "path": "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2",
+      "result_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+      "ledger_sha256": "c6d582ea3daffecaa641146405b9f9b31d5c09243bf7e174fd364ac8b84e69bd",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "B0_001": {
+      "path": "DATA/local/tw-193-oddlot-evidence-calibration-20261114/corrected_001_slots15_v2",
+      "result_sha256": "0e212a99a2baa9270cbeec045cc5d0c82d97a945e502672d609b6dcfc916e37e",
+      "ledger_sha256": "505ce841175e5f865969856511ba74f452b70ce209c24d6e4c474d27c1eb699d",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "B0_011": {
+      "path": "DATA/local/tw-193-oddlot-market-fill-integration-20261115/corrected_011_slots15_v2",
+      "result_sha256": "a6fa2d4f48f3572a18ee773fd1558aacee9c01fcfe99d202cff1cba428b3f5bc",
+      "ledger_sha256": "e163d3b79b9f2f84edc67ee7bc6328c3224afafb44ed360f35d2c363c3bf7158",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "0050_000": {
+      "path": "DATA/local/tw-193-validation-and-trade-quality-20261112/benchmark_OHLC_fractional",
+      "result_sha256": "046103e2e5606001f7be565ba000a072e278ff3729e9e3cbd8e38f2eac6e94a9",
+      "ledger_sha256": "748aa75bf2565c46cf989e208cea832c31f3b584f92dbd615cd97a11e17a24d5",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "0050_001": {
+      "path": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_001_v1",
+      "result_sha256": "fc2d58d8f416fd0fdf17288e39dab63055550a56d754ce2d7414001bf1b3f5df",
+      "ledger_sha256": "be42992d5b2b1ccd3932fd5e0a7b9cf91171623be7fb8f6593704a90d4877a7e",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    },
+    "0050_011": {
+      "path": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_011_v1",
+      "result_sha256": "346329d4a10ddfa37651d51c951562754a1aa5b964ddea2acde33db8acd28fd3",
+      "ledger_sha256": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+      "regime_source": "same historical 003 panel",
+      "same_in_three_historical_reports": true
+    }
+  },
+  "deployed_paper_identity": {
+    "environment": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "python": "3.12.14"
+    },
+    "note": "Retrospective 11/06 bootstrap; future source guard unchanged",
+    "schema": "strategy193.portable-runtime.v1",
+    "strategy": "original_A_strong_recycle",
+    "runtime_library_id": "libfile_7dce892d4cc88191a6d9393e7ac49175",
+    "runtime_zip_sha256": "46fc4cbbebae45a68b22951035a28bad50c7d1381fbdc482cf1b4ed282b8d751",
+    "dependency_manifest_sha256": "f564dd94597f1a0a933dff27191ac46dc8d07e03611ddabeb1229bd07874203b",
+    "program_files": {
+      "daily193.py": "d7eb4932fcea096cf32c77f15e36eb5b9b149ea9860fa0ba4e4f25ee1d269332",
+      "final193.py": "1be3e4007037a403fb1874953c5bab8b64f9bc28d37c1191b8993a6455c80261",
+      "planner193.py": "1e2a3fbd5a4d2b61dc2df9377d8ae685ccf54bd587a73267ed3fa22fbb3bfcea",
+      "read_final193.py": "382193fb01689cbafdadd2b1c8cf0fb2ecb13fe33d013fdec0c65263ec991360",
+      "transaction193.py": "7292c0a4b68c581c6f5fbc4fa984b5013f536767068ee20ccfb3448ea29cf542"
+    }
+  },
+  "accounts": {
+    "B0_000": {
+      "result_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+      "daily_sha256": "c6d582ea3daffecaa641146405b9f9b31d5c09243bf7e174fd364ac8b84e69bd",
+      "episode_sha256": "d3f2f7cd4c4aa3900d3384dfd22c2a66b9eb1694d195709f7f95d7d3bda5300b",
+      "accounts_rows": 2194,
+      "saved_control_reused": true
+    },
+    "0050_000": {
+      "result_sha256": "046103e2e5606001f7be565ba000a072e278ff3729e9e3cbd8e38f2eac6e94a9",
+      "daily_sha256": "748aa75bf2565c46cf989e208cea832c31f3b584f92dbd615cd97a11e17a24d5",
+      "episode_sha256": "3a676d0f205fc24aac32f88a072b9bbef1608544a07df52acf68309192fb6824",
+      "accounts_rows": 2194,
+      "saved_control_reused": true
+    },
+    "C_000": {
+      "result_sha256": "70a0146fc3fa2781547a139f82523dc7e3ae844ab12eb54795229a7de4acb106",
+      "daily_sha256": "079d9236b477cd03ac2d9f50a9e9e541c03cb4693a032bbcea3e176cfda80c49",
+      "episode_sha256": "b23879966c3eab89cff80566ed8499f368682c17e29c9ac45f38aa7c33ae4ab4",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 2477,
+      "pressure_days": 0,
+      "risk_budget_binds": 0,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 54
+    },
+    "L_000": {
+      "result_sha256": "12112afe9095c00058d4fe076b6da950797c86f6c4167dd80afe8bafaca90f9c",
+      "daily_sha256": "fc6b2ef9a555dc36ec58e088c48e5225e4c37c7b23a58ba3b9e492fc08f9a04d",
+      "episode_sha256": "68f32c853ecb1140adac95ac33b0d7b840f062539be38d818ea7f7fd3e02e10d",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 1474,
+      "pressure_days": 0,
+      "risk_budget_binds": 0,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 54
+    },
+    "P_000": {
+      "result_sha256": "c0a73eacc4651dcbd4b9ccf53885b0736eef2eccbefbca9861b2cdb3da3cddab",
+      "daily_sha256": "0d5d87168fada45a458679ee002a43647a120e971c46ab26220d685d617e1d41",
+      "episode_sha256": "cf3c1fa3f436ac2c8462c472c5521278dc797f0c3a08adffd218f294b4e519d4",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 3040,
+      "pressure_days": 363,
+      "risk_budget_binds": 363,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 54
+    },
+    "LP_000": {
+      "result_sha256": "72e9f235ff44c4ca0e0402c72cbba229c40e955681860526fc7486ff781decd9",
+      "daily_sha256": "66c60646c4ad0492c7f467d8242824acf8899ad03e07bf33ac143bc9b938fd09",
+      "episode_sha256": "8e15e322b3f17b746036ae04661a8a7700e5452c523050ee0d6778ab97918591",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 1712,
+      "pressure_days": 363,
+      "risk_budget_binds": 363,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 54
+    },
+    "B0_001": {
+      "result_sha256": "0e212a99a2baa9270cbeec045cc5d0c82d97a945e502672d609b6dcfc916e37e",
+      "daily_sha256": "505ce841175e5f865969856511ba74f452b70ce209c24d6e4c474d27c1eb699d",
+      "episode_sha256": "da63a9cf45767d1b24069b6cc557750ea08eded8f8107d5950e9d0a3a74e3819",
+      "accounts_rows": 2194,
+      "saved_control_reused": true
+    },
+    "0050_001": {
+      "result_sha256": "fc2d58d8f416fd0fdf17288e39dab63055550a56d754ce2d7414001bf1b3f5df",
+      "daily_sha256": "be42992d5b2b1ccd3932fd5e0a7b9cf91171623be7fb8f6593704a90d4877a7e",
+      "episode_sha256": "7d2e4ae1dd82393872c061218884fa115a75d02df0c47673f4a8539800096641",
+      "accounts_rows": 2194,
+      "saved_control_reused": true
+    },
+    "C_001": {
+      "result_sha256": "f5cf8b8462b487875158c5894475cfccb7292a5a36c436f74a51351602688461",
+      "daily_sha256": "19240e0fe4a881ab7f3cf482ca07915d3ec315e49d91d1e7b2d99f15ac00aeab",
+      "episode_sha256": "0735bc390bdc04169bbecae2c596e972fed2311c3b10c9f876435ed71780850c",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 3854,
+      "pressure_days": 0,
+      "risk_budget_binds": 0,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 52
+    },
+    "L_001": {
+      "result_sha256": "dc324a7689bbc79cc4cccbfd27b480f42a443eae105a1536ed86b60c52cd7edf",
+      "daily_sha256": "4a96a6811652cd85004eef57ea4782b64fb255f168b083ee55913d4cb3d122b5",
+      "episode_sha256": "f3c9abd636ce06b246acc5546986a444d8edc386370cf7525fb6679ed5d5b7ee",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 2113,
+      "pressure_days": 0,
+      "risk_budget_binds": 0,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 52
+    },
+    "P_001": {
+      "result_sha256": "e225c844c1c47023bb0337b00cfa68b7412f37143d3a1caf658d07a306af3c1f",
+      "daily_sha256": "ee240dcffd6368b25f8bf559322fe479d1bd4222ea26f9506dcd3b02b3aaf000",
+      "episode_sha256": "07b0f86aceb88234d791cf0c3dc149c5df17044b2a831c4e2c4e70ac3fa7fef1",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 3592,
+      "pressure_days": 363,
+      "risk_budget_binds": 363,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 52
+    },
+    "LP_001": {
+      "result_sha256": "50139cd694359ea532a4938dd02c58ef97fcc64ea5b2c5f1d1bf47febc556125",
+      "daily_sha256": "7a90b6724cbb055d586c19fd0df784a6caed9db301bcf3194ac1dec500b70413",
+      "episode_sha256": "51373bf548870661ae5e853726d9f5735a2723f3bdd1d3de799e8314eb7a1fe0",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 2594,
+      "pressure_days": 363,
+      "risk_budget_binds": 363,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 52
+    },
+    "B0_011": {
+      "result_sha256": "a6fa2d4f48f3572a18ee773fd1558aacee9c01fcfe99d202cff1cba428b3f5bc",
+      "daily_sha256": "e163d3b79b9f2f84edc67ee7bc6328c3224afafb44ed360f35d2c363c3bf7158",
+      "episode_sha256": "0e77cc392218270916feecca17fdae3087839097f01ad5db84a9289afb1a7687",
+      "accounts_rows": 2194,
+      "saved_control_reused": true
+    },
+    "0050_011": {
+      "result_sha256": "346329d4a10ddfa37651d51c951562754a1aa5b964ddea2acde33db8acd28fd3",
+      "daily_sha256": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+      "episode_sha256": "f4a6a4f45941bf38fb2f6dea5b20961fb7959119707a8f2397c468357941fd40",
+      "accounts_rows": 2194,
+      "saved_control_reused": true
+    },
+    "C_011": {
+      "result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+      "daily_sha256": "c97badd07bc4e746a666db42183c35835a743296ee45bd36710e0dae6df7d4ae",
+      "episode_sha256": "bb3be5cb9e438183f68e7c2be9591c9110aca33f84508e22fa4ba6f55fd3b032",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 4291,
+      "pressure_days": 0,
+      "risk_budget_binds": 0,
+      "training_prefix_rows_equal": 1224,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 50
+    },
+    "L_011": {
+      "result_sha256": "dc324a7689bbc79cc4cccbfd27b480f42a443eae105a1536ed86b60c52cd7edf",
+      "daily_sha256": "4a96a6811652cd85004eef57ea4782b64fb255f168b083ee55913d4cb3d122b5",
+      "episode_sha256": "f3c9abd636ce06b246acc5546986a444d8edc386370cf7525fb6679ed5d5b7ee",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 2113,
+      "pressure_days": 0,
+      "risk_budget_binds": 0,
+      "training_prefix_rows_equal": 1224,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 50
+    },
+    "P_011": {
+      "result_sha256": "da0336fb3e60504fb3ccb3143584ed3a6b3ebfd21562f32b0617c701070e4613",
+      "daily_sha256": "8a0313f77907219588969f2c15cc14ad45d0f6ff7849e0aeb2ca30e908dd7cca",
+      "episode_sha256": "90bda044a46f99586ba70e82e976bec808c75ec966c7bdd6ed9108ffdf435b12",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 4285,
+      "pressure_days": 363,
+      "risk_budget_binds": 363,
+      "training_prefix_rows_equal": 1224,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 50
+    },
+    "LP_011": {
+      "result_sha256": "124536b77fbe503f56522ff9a0db9ef7a7043834a2fd959d09f10a83fefc199b",
+      "daily_sha256": "8e6040794764ca009c2ade69b883eee6727c7f96708d13888c740e6da90fb1b6",
+      "episode_sha256": "b15c940b12f7df32601a2ede94b5186f7ef7639a67a37449d7031f4a9c9b9971",
+      "accounts_rows": 2194,
+      "saved_control_reused": false,
+      "target_days": 2629,
+      "pressure_days": 363,
+      "risk_budget_binds": 363,
+      "training_prefix_rows_equal": 1224,
+      "B0_ge20_winners_with_one_share_day": 0,
+      "B0_ge20_winners_eligible_to_match": 50
+    }
+  }
+}
