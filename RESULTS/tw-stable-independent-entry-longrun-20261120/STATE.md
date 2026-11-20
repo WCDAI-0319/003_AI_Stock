@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：以當時可得資料裁定兩條有不同經濟成因的穩定池買點；有跨期費後效果者完成 011 連續帳，否則交無效、樣本不足或與舊法等價的量化證據。
 - **Roadmap 對應**：003 Plan A 要求完整平倉費後勝率 75%、交易中位數與足夠樣本。前案產業名單歷史不足，且事後強產業回檔沒有優勢；轉向無須產業標籤的獨立機會，保留進攻基準 193 B0。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
 input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
 research_executed: false
 ci: NOT_RUN
@@ -51,3 +51,12 @@ report_path: RESULTS/tw-stable-independent-entry-longrun-20261120/REPORT.md
 ## 發布與接手
 
 原 C_AIStock_2 接至本案研究檢查點。Roadmap Alignment PASS，依據見[前案](../tw-stable-sector-pullback-20261120/TASK.md)。核對固定 INPUT、STATE、TASK 及原生回合，按既有程序受理。
+
+## 原生受理
+
+publication_sha: 3528434a0ba1cfb12d04c1f5bd99ceb821ff1f0d
+accepted_at_utc: 2026-11-20T11:41:12.581757+00:00
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_root_turn_id: 01a1f8c1-cf5e-7840-b3f6-958026dde9ce
+host_evidence_source: codex_host_rollout_turn_context
+host_evidence_record_sha256: f21942802b06b5d7ea8805096d9a431251be2088b983975fcd5ff86d3bba20e1

@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：以當時可得資料裁定兩條有不同經濟成因的穩定池買點；有跨期費後效果者完成 011 連續帳，否則交無效、樣本不足或與舊法等價的量化證據。
 - **Roadmap 對應**：003 Plan A 要求完整平倉費後勝率 75%、交易中位數與足夠樣本。前案產業名單歷史不足，且事後強產業回檔沒有優勢；轉向無須產業標籤的獨立機會，保留進攻基準 193 B0。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
 input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
 research_executed: false
 ci: NOT_RUN
@@ -61,3 +61,12 @@ report_path: RESULTS/tw-stable-independent-entry-longrun-20261120/REPORT.md
 若首條等價、無分辨力或不足以達 Plan A，立刻改測另一成因：在市場與同風險同流動性組沒有同步下跌時，個股短期異常下跌後首次量價回穩，對照同等跌幅尚未回穩及同市況無異常者，檢驗個股短線超跌修復能否覆蓋來回成本。先排除公司行動、缺價、不可交易與舊 C／E 等價。兩路均無可用邊際，交負結果或資料覆蓋上限；任何一路有效，直接完成同本金、原成交／費用／容量、持股上限與盤前買力的 011 長帳，和原 C、193 B0／011、0050 分別比較；若第一路完整帳仍未達門檻且第二路可做，跑完第二路才交付。完整平倉勝率、交易中位數、樣本、CAGR、MDD、終值與跨年份穩定度一併揭露。不動中央紙上入口或 21:00 帳本；有合格穩定池後才能另議兩池配權。
 
 只用合法免費資料及既有研究權限。2017–2025 回測，2026 封存。僅原執行緒為本案主要 Writer，沿同單處理可回復錯誤及預定分支；正式策略、帳戶、排程、交易與付費均不在範圍。可寫本單研究程式、必要測試、報告與原程序的研究狀態。成果列可核來源 SHA、對應 CI、原生模型與停止證據。到達有數字可決定去留的檢查點，交與現行 spec 的差距及一個建議。
+
+## 原生受理
+
+publication_sha: 3528434a0ba1cfb12d04c1f5bd99ceb821ff1f0d
+accepted_at_utc: 2026-11-20T11:41:12.581757+00:00
+native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+native_root_turn_id: 01a1f8c1-cf5e-7840-b3f6-958026dde9ce
+host_evidence_source: codex_host_rollout_turn_context
+host_evidence_record_sha256: f21942802b06b5d7ea8805096d9a431251be2088b983975fcd5ff86d3bba20e1
