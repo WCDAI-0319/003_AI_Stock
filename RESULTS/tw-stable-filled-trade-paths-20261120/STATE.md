@@ -34,12 +34,12 @@ research_budget_twd: 0
 - **Roadmap 對應**：003 Plan A 的完整平倉費後勝率目標 75%。C 為 71/195 勝、36.41%，前兩條新買點跨期支持不足。先用原成交判斷損益來自進場或出場，再決定穩定池改善空間。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 3c906c1055ed4bb286dfbe443c6650bd38079d55
 input_blob_sha: 3c906c1055ed4bb286dfbe443c6650bd38079d55
 accepted_at: 2026-11-20T21:39:48+08:00
@@ -47,7 +47,7 @@ publication_sha: 9ad1220202679bb08fdc5398c4ffada72f0f708e
 native_root_turn_id: 01a1f92d-5a1b-72f1-a2ad-4be9465b4129
 host_runtime_record_sha256: 8302f9582aad9641df4a4350d9ed5f87f5acf080e8e2c0e8d79231f1d229d33d
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_0caccc06aa865e8c3023bd3136dabb7ec7369ed6
 input_path: RESULTS/tw-stable-filled-trade-paths-20261120/INPUT.md
 task_path: RESULTS/tw-stable-filled-trade-paths-20261120/TASK.md
 report_path: RESULTS/tw-stable-filled-trade-paths-20261120/REPORT.md
@@ -67,3 +67,16 @@ historical_research_holdout_2026: SEALED
 runtime_plan_digest: d3941023c7ff14202274ce551e3ffe4a8b93d87f06041bd110776ceb39a96cfd
 runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
 review_completion_digest: ade1766c6f85aa81154438b4f6c5b5a7b5f5792a2213cfc8e93148653018e4d3
+
+## 驗收與終態
+
+completion_sha: 0caccc06aa865e8c3023bd3136dabb7ec7369ed6
+completed_at_taipei: 2026-11-20T21:57:28.571253+08:00
+source_ci_run: 44748491086
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44748491086
+source_ci_conclusion: success
+source_ci_receipt_sha256: 0758b9f4d26869173f6b4da184d0c0cdd5275c7d4b62f724713287d19dfa707d
+research_holdout_2026: SEALED
+acceptance: PASS_RECONCILED_253_SPELLS_REJECT_BOTH_OVERLAYS
+
+核回 195 筆平倉、71 筆獲利及 58 筆未平倉。兩條固定規則均未達跨段驗收門檻。保留原 C 與 193 B0。原 Writer 停止本工單寫入。

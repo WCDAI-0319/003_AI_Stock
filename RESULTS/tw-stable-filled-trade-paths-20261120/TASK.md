@@ -34,12 +34,12 @@ research_budget_twd: 0
 - **Roadmap 對應**：003 Plan A 的完整平倉費後勝率目標 75%。C 為 71/195 勝、36.41%，前兩條新買點跨期支持不足。先用原成交判斷損益來自進場或出場，再決定穩定池改善空間。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 3c906c1055ed4bb286dfbe443c6650bd38079d55
 input_blob_sha: 3c906c1055ed4bb286dfbe443c6650bd38079d55
 accepted_at: 2026-11-20T21:39:48+08:00
@@ -47,7 +47,7 @@ publication_sha: 9ad1220202679bb08fdc5398c4ffada72f0f708e
 native_root_turn_id: 01a1f92d-5a1b-72f1-a2ad-4be9465b4129
 host_runtime_record_sha256: 8302f9582aad9641df4a4350d9ed5f87f5acf080e8e2c0e8d79231f1d229d33d
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_0caccc06aa865e8c3023bd3136dabb7ec7369ed6
 input_path: RESULTS/tw-stable-filled-trade-paths-20261120/INPUT.md
 task_path: RESULTS/tw-stable-filled-trade-paths-20261120/TASK.md
 report_path: RESULTS/tw-stable-filled-trade-paths-20261120/REPORT.md
@@ -77,3 +77,16 @@ runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a3
 review_completion_digest: ade1766c6f85aa81154438b4f6c5b5a7b5f5792a2213cfc8e93148653018e4d3
 
 完整盈虧路徑、分期識別、費稅與期末庫存見[報告](REPORT.md)及[核帳驗證](AUDIT.json)。只拆出一包獨立唯讀的交易時鐘與舊規則重疊查核，主 Writer 單獨重建各帳務路徑，避免重算及寫入衝突。現行宿主沒有可接續的既有子 Agent，由原 Writer 以 L3 派出，實測主／子均為 GPT-6.2 Sol high，採納機制核對並由主 Writer 直接回查兩個包裝來源。[原生完成證據](DELEGATION.json)。實算開發段後固定重現並核 2022–25，保護退出與 10 日已漲 >5% 的配對都未通過固定門檻。本機 599 項與套件身分、8 項逐筆回歸通過，等待確切成果 SHA 的 CI。
+
+## 驗收與終態
+
+completion_sha: 0caccc06aa865e8c3023bd3136dabb7ec7369ed6
+completed_at_taipei: 2026-11-20T21:57:28.571253+08:00
+source_ci_run: 44748491086
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44748491086
+source_ci_conclusion: success
+source_ci_receipt_sha256: 0758b9f4d26869173f6b4da184d0c0cdd5275c7d4b62f724713287d19dfa707d
+research_holdout_2026: SEALED
+acceptance: PASS_RECONCILED_253_SPELLS_REJECT_BOTH_OVERLAYS
+
+核回 195 筆平倉、71 筆獲利及 58 筆未平倉。兩條固定規則均未達跨段驗收門檻。保留原 C 與 193 B0。原 Writer 停止本工單寫入。
