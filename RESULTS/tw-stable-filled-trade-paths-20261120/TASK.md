@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,15 +33,19 @@ research_budget_twd: 0
 - **預計交付**：核回 C 池 195 筆完整平倉與期末未平持倉，量出進場後即虧、曾賺後吐回及成本影響。若有跨期可執行的改進，直接交 011 完整帳，否則交排除依據。
 - **Roadmap 對應**：003 Plan A 的完整平倉費後勝率目標 75%。C 為 71/195 勝、36.41%，前兩條新買點跨期支持不足。先用原成交判斷損益來自進場或出場，再決定穩定池改善空間。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 3c906c1055ed4bb286dfbe443c6650bd38079d55
 input_blob_sha: 3c906c1055ed4bb286dfbe443c6650bd38079d55
+accepted_at: 2026-11-20T21:39:48+08:00
+publication_sha: 9ad1220202679bb08fdc5398c4ffada72f0f708e
+native_root_turn_id: 01a1f92d-5a1b-72f1-a2ad-4be9465b4129
+host_runtime_record_sha256: 8302f9582aad9641df4a4350d9ed5f87f5acf080e8e2c0e8d79231f1d229d33d
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-stable-filled-trade-paths-20261120/INPUT.md
