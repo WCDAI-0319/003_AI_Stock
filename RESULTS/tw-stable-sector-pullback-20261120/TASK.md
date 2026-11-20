@@ -39,8 +39,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: 185eba38f786532d18d5c00481f5e5fa9759ea94
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-sector-pullback-20261120/INPUT.md
 task_path: RESULTS/tw-stable-sector-pullback-20261120/TASK.md
 report_path: RESULTS/tw-stable-sector-pullback-20261120/REPORT.md
@@ -68,3 +68,14 @@ host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: 3abb69a14fe48f85c3a64a5991443a4d6ca9bd4cd4fb1f5545ee6cdf39eeade5
 
 工單請求 Sol 6.2 high，原執行緒宿主實際顯示 Sol 6.2 xhigh。兩者各依原證據記錄。
+
+## 交付驗證及待精確來源 CI
+
+已核九份官方公告的 155 筆改類。原 C 有 1,331 個可證股日，最多同時具 3 個合格產業參照，沒有可組成的官方四格。事後快照提供 7,398 組完整 T+10 價格診斷。強產業回檔的後段日期等權配對差 −0.13 個百分點，區塊重抽區間跨零。
+
+| 分工 | 證據 |
+| --- | --- |
+| 產業來源／改類 | 復用原 /root/baseline_entry_funnel，宿主同回合驗證 Sol 6.2 high，已核動態分類反例與官方事件。 |
+| 配對與裁定 | 原 C_AIStock_2 唯一 Writer，原請求 Sol 6.2 high，宿主觀察 Sol 6.2 xhigh。凍結配對、價格成本及資料時鐘，已重現。 |
+
+[研究報告](REPORT.md) · [來源查核](SECTOR_SOURCE_NOTES.md) · [研究稽核](STUDY_AUDIT.json) · [分工回執](DELEGATION.json)
