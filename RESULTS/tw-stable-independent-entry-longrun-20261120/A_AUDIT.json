@@ -1,0 +1,18 @@
+{
+  "lane": "A",
+  "run_011": false,
+  "holdout_2026": "SEALED",
+  "prices_sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+  "features_sha256": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+  "protocol_sha256": "34975c660e3f945f9c3f2dca3c2eefb36a545d8dbe9e51093894717a9feb5f3b",
+  "runner_sha256": "b0fcafb8011494827741cfcfa4256dbb2471f5c86db9f6f65fdac4892ae40038",
+  "diagnostic_price_engine_sha256": "30b17fc95c2e899d5f0d242af91f7c85a1e1769967f605605433c64cd8819873",
+  "fallback_signal_sha256": null,
+  "files": {
+    "A_FUNNEL.csv": "196e51bec7010cb25f4a52cf20fba07e27b02ea4a64fe7c98c20f946b7f3fb68",
+    "A_OVERLAP.csv": "985d2a005a3038608f753ebe767d907858b37663d630712c1ce872fc02f4fc93",
+    "A_MATCHED.csv.gz": "2ed255391c63aee6a5ac8b486e5d60f57eef8acd8d9dad1b12ad9c1cf5bb6d4c",
+    "A_EFFECTS.csv": "3cfaf992bd12c2203e8b32453c2608b7b00e665b96c977bfe8f5f7a4551a1293",
+    "BREADTH_DAILY.csv": "26d69ca7903a8965d87cc7b95843fdc80fe57b030f189633ff4cccd2aea38561"
+  }
+}

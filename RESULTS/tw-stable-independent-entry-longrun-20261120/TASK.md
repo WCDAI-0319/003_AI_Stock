@@ -42,8 +42,8 @@ writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
 input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-independent-entry-longrun-20261120/INPUT.md
 task_path: RESULTS/tw-stable-independent-entry-longrun-20261120/TASK.md
 report_path: RESULTS/tw-stable-independent-entry-longrun-20261120/REPORT.md
@@ -70,3 +70,11 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f8c1-cf5e-7840-b3f6-958026dde9ce
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: f21942802b06b5d7ea8805096d9a431251be2088b983975fcd5ff86d3bba20e1
+
+## 交付及待來源 CI
+
+兩條固定買點的費後診斷均未達連續 011 帳門檻。A 的後段同日配對 20 組全在同一天。B 的同等超跌對照後段 54 組、47 天，候選費後中位 −0.83%，尚未修復對照 +0.63%。原 C 與 193 B0 保留。
+
+主 Writer 計算 A 及兩條比較。B 訊號由復用原 Sol 6.2 high 子 Agent 實作，同回合宿主執行與回執已核。
+
+[研究報告](REPORT.md) · [A 稽核](A_AUDIT.json) · [B 稽核](B_AUDIT.json) · [原生分工](DELEGATION.json)

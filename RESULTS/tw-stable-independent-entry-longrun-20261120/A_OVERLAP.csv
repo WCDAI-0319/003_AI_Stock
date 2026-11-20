@@ -1,0 +1,5 @@
+candidate,reference,reference_mode,candidates,reference_pairs,exact_overlap,jaccard,reference_sha256
+A,C,all,90,4291,0,0.0,d129abfb5c23a36d2bb42e7ea68e81ad0c0e784d41102e1bc3cfeeb6c820d165
+A,C,first,90,644,0,0.0,d129abfb5c23a36d2bb42e7ea68e81ad0c0e784d41102e1bc3cfeeb6c820d165
+A,E,all,90,1023,1,0.0008992805755395684,00172067e104cff1331b7d6e0a042ee740d6936d87fa3fa65b6785ac0dc50770
+A,E,first,90,473,0,0.0,00172067e104cff1331b7d6e0a042ee740d6936d87fa3fa65b6785ac0dc50770
