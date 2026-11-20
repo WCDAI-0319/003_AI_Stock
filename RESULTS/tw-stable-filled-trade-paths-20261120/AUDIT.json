@@ -1,0 +1,92 @@
+{
+  "archived_fills": 963,
+  "holdings_reconciled": 84544,
+  "max_position_qty_error": 0.0,
+  "max_stock_pnl_error_twd": 1.2369127944111824e-10,
+  "final_nav_twd": 1573945.9717420873,
+  "sources": {
+    "C": {
+      "result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+      "daily_sha256": "c97badd07bc4e746a666db42183c35835a743296ee45bd36710e0dae6df7d4ae",
+      "episode_sha256": "bb3be5cb9e438183f68e7c2be9591c9110aca33f84508e22fa4ba6f55fd3b032"
+    },
+    "S": {
+      "result_sha256": "d086e882148c81a689fec95362b5f5a44b7f8068bc732b2e46c17ab515bcff67",
+      "daily_sha256": "760fadf0a88f88c88ac5be80c4a1a50658f6f686c5117d8291309895c29eb8d6",
+      "episode_sha256": "e47773d5c829b8062e0bb3b35717de04a9bc11822f26ab8ddcfa054f687c0575"
+    },
+    "E": {
+      "result_sha256": "9de6d2d04c5d2551ce535617dc05460ed28552f6f4ef99cdede438dbde3bbb44",
+      "daily_sha256": "b76076cc15c9e44559b6f826f78f7659193af7bdcf3cb17149e01abe85cbb339",
+      "episode_sha256": "35200e365c9afa19bc7c07508e04adabf47d92f61104288094d37b53b9930af2"
+    },
+    "ES": {
+      "result_sha256": "5b654f5658419a22a68fa2c6879cb40dd57a64459836e68472ad20f839e2ee61",
+      "daily_sha256": "8ca8822ff6fcbcb99ae0f6d5e9579ce88c5b08d593ca3fc0932f9f5a3f4c4134",
+      "episode_sha256": "0fbf4855ba66ea293ff11e4ba6bb45c9a6ab7ab34c425ed470c530b9e1d0258f"
+    },
+    "B0": {
+      "result_sha256": "a6fa2d4f48f3572a18ee773fd1558aacee9c01fcfe99d202cff1cba428b3f5bc",
+      "daily_sha256": "e163d3b79b9f2f84edc67ee7bc6328c3224afafb44ed360f35d2c363c3bf7158",
+      "episode_sha256": "0e77cc392218270916feecca17fdae3087839097f01ad5db84a9289afb1a7687"
+    },
+    "0050": {
+      "result_sha256": "346329d4a10ddfa37651d51c951562754a1aa5b964ddea2acde33db8acd28fd3",
+      "daily_sha256": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+      "episode_sha256": "f4a6a4f45941bf38fb2f6dea5b20961fb7959119707a8f2397c468357941fd40"
+    }
+  },
+  "checked_source_files": {
+    "DATA/local/c1-data-integrity-repair-20261021/controller_features.npz": "22299f2e0e4a86526f1e9ed552363184e744359e0b3fc4506932b5df65d88135",
+    "MODEL/c1_execution_activation_20261014/strategies.json": "dfac469a000327eba2c9a8fbe882c2c52c0b9ad458af2c2eb212654189a63b02",
+    "RESULTS/tw-stable-sleeve-architecture-20261119/run_stable.py": "92d5df7f51af3b2aabede86de4761278727440de5f3cedc0b3326193e39bcbd7",
+    "RESULTS/tw-stable-slots-and-entry-longrun-20261120/PROTOCOL.md": "508b08ef66c91660b9ce82c09dc1de3b707295b434b28611e7849fbede0195c0",
+    "RESULTS/tw-stable-slots-and-entry-longrun-20261120/INPUT.md": "9c833f5bfbcc6f47f717c4ab7b906943bb1766cd9ccd9b8c217eea402d88bce0",
+    "RESULTS/tw-stable-limit-fill-attribution-20261119/EXECUTION_AUDIT.json": "783a5106431dc0f024ff9a70b548f6e37ca50c2f8d6b38346de6ce6c59e68683",
+    "RESULTS/tw-stable-limit-fill-attribution-20261119/FUNDING_AND_ORDER_BRIDGE.csv": "24a924eeb874445a4a41377f31e9a21c412073ec518348379aae5aeb8aaa2e94",
+    "RESULTS/tw-stable-slots-and-entry-longrun-20261120/diagnose_slots.py": "76bdda989afeb922f39df6ba2e0ba25bc6cfba612847d27785ee945d1e019254",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "RESULTS/tw-193-executable-capacity-realistic-fills-20261112/replay_capacity.py": "f159afe8d43a3173e90b5749a7f1678190f87270572a415ae6710f05e03e7d15",
+    "RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/uncapped.py": "99068c6c0e4e7298802c04c16f123cb52e735aae104297706b9665969269f68e",
+    "RESULTS/tw-193-ignore-subshare-position-cap-20261112/subshare.py": "3e844debf3b4ebc6ecec422be2d5fdd4e5780f7fa9f2029fe9ac44650ff64f23",
+    "RESULTS/tw-193-validation-and-trade-quality-20261112/replay_cost.py": "66fa0e105ec9d273b01a8709e3aa0354183e3ca29a1fa78858c03695a735e648",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/corrected_replay.py": "f606564868bd1293cd6e457ce69858376a111e85bb8beb82408c40f141c669cc",
+    "CODE/state_entry_exit_20261017/state_execution.py": "83642691874f20afac9f8a6aefe6ac5a8e84e944af0a902cc708bb96689d316f",
+    "CODE/c1_execution_activation_20261014/engine_activation.py": "f8183134af5a772c648a931deb85a4072ec5ecb02b69f290f6e63ac2efc84b71"
+  },
+  "development": {
+    "protocol_sha256": "129acf6cb6c1515705a003926b2562cb8f9574afcd4c89224a98302d76da5719",
+    "study_sha256": "607b39b3fdaea6cfe87539aa520987ce05ff4bb7327900008593e1297e25704e",
+    "paths_sha256": "d7f69670e58e47f4843f79fbd7e47328116bd75e46b8b77a9ff5e67afbe740f7",
+    "period_end": "2021-12-30",
+    "closed_observed": 137,
+    "results_csv": "mechanism,period,cases,usable,unique_dates,unique_codes,positive,median_net_difference,date_mean_difference,block95_low,block95_high,n_blocks,passes_threshold\nEXIT,2017-2021,13,9,9,9,6,0.00437422854592787,-0.02542702170128107,-0.09478298501328913,0.03633797499285738,8,False\nENTRY,2017-2021,17,17,17,16,8,-0.012983432137160552,-0.0026978789497460543,-0.08383475734300114,0.07171133209719416,15,False\n"
+  },
+  "holdout_2026": "SEALED",
+  "new_accounts": 0,
+  "development_rows_reproduced": true,
+  "stage_counts": {
+    "closed": 195,
+    "wins": 71,
+    "open": 58
+  },
+  "next_session_only": true,
+  "passed": {
+    "ENTRY": false,
+    "EXIT": false
+  },
+  "files": {
+    "EPISODES.csv": "3ea6bcabaef55798c84cb7587d98b1138c3c3f81c4dbbbf1de0b76777fa4e283",
+    "PATH_DAILY.csv.gz": "0238e8f8746a891b4937ac85758c7d8f867ef6b29aaec4e6ca9a1f28b02782b6",
+    "HORIZONS.csv.gz": "1b041051bdf3afeb81fc96decae14efede4e7ced0304db5d13c6e25c0c1b2b9c",
+    "PATH_SUMMARY.csv": "4a5241af587331f20a678db5a02edbbf16436efe13fb7f8ba928ec6f9d3c73ad",
+    "HORIZON_COVERAGE.csv": "41ffdc85122d5cbf23a52d852a70c2d231686577369bb255bb5eca9121d6fe6b",
+    "RUNUP_CROSSTAB.csv": "cab423f0534de53fde151cf53af11c842eb0b40664b980a82717a993403f75dc",
+    "DURATION_CROSSTAB.csv": "847abb977c5e90c9d5491066d0fef67326d395932b05b75c22ffc2edc67bfa44",
+    "EXIT_SIGNALS.csv": "9b7b65aaec084b1d6afafd0a6926ee38450224e2331767f58b41b2cca6b1a673",
+    "ENTRY_MATCHES.csv": "1f3223559e55798222c571df167fca9c09ed59676141e2de1cc2310c0c20d5f2",
+    "CANDIDATE_GATE.csv": "bbc97cf90548381b3f74e77a5dd2ff3fd13283c4e6c780c30f8af2fafb66b91a",
+    "BOUND_AND_COVERAGE.csv": "f19581fcf88a393ba9cbee3075f6c1ac93f23707acd83e33a98370e42864802a",
+    "BASELINE_COMPARISON.csv": "e74ef7ad2da39bb37d7787de96b55c9f2034bc9eb7f02d0eb11d2a9871e26baf"
+  }
+}

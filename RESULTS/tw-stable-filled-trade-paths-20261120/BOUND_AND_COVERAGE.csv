@@ -1,0 +1,6 @@
+period,losers,oracle_observed_positive_losers,oracle_upper_bound_known_wins,oracle_upper_bound_known_win_rate,oracle_difference_twd,oracle_avoidable_original_losses_twd,exit_triggers,exit_rescued_losses,exit_available_dates,exit_original_winners_selected,exit_original_winners_at_least_20pct,exit_winner_pnl_cut_twd,exit_sum_fixed_path_twd,entry_denominator,entry_known,entry_treated,entry_treated_losers,entry_treated_winners,entry_treated_20pct_winners,entry_e_active,entry_above_e_ceiling,entry_treated_wait_median,entry_ordinary_wait_median,entry_original_winner_twd,entry_original_losses_twd
+2017-2025,124,47,118,0.605128205128,168555.333565,72154.6162287,24,5,16,18,4,42345.9363863,-18325.0503825,195,183,29,15,14,2,1,9,14,7,91628.439535,74076.99282
+2017-2021,87,29,79,0.576642335766,83520.6266075,36967.1127412,13,3,9,10,3,29994.086255,-18367.56229,137,132,22,11,11,2,1,7,10.5,8.5,71978.9342287,52086.9585275
+2022-2025,37,18,39,0.672413793103,85034.7069575,35187.5034875,10,2,6,7,1,1133.71103125,11260.6510075,58,51,7,4,3,0,0,2,37,5,19649.5053062,21990.0342925
+2022-2023,19,10,26,0.742857142857,36462.0383575,14058.9237625,7,0,4,6,1,1133.71103125,599.0383325,35,31,5,2,3,0,0,1,39,8.5,19649.5053062,10643.97515
+2024-2025,18,8,13,0.565217391304,48572.6686,21128.579725,2,2,2,0,0,-0,10661.612675,23,20,2,2,0,0,0,1,15.5,2,0,11346.0591425

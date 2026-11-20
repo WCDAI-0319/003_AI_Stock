@@ -46,8 +46,8 @@ accepted_at: 2026-11-20T21:39:48+08:00
 publication_sha: 9ad1220202679bb08fdc5398c4ffada72f0f708e
 native_root_turn_id: 01a1f92d-5a1b-72f1-a2ad-4be9465b4129
 host_runtime_record_sha256: 8302f9582aad9641df4a4350d9ed5f87f5acf080e8e2c0e8d79231f1d229d33d
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-filled-trade-paths-20261120/INPUT.md
 task_path: RESULTS/tw-stable-filled-trade-paths-20261120/TASK.md
 report_path: RESULTS/tw-stable-filled-trade-paths-20261120/REPORT.md
@@ -55,3 +55,15 @@ report_path: RESULTS/tw-stable-filled-trade-paths-20261120/REPORT.md
 ## 發布與接手
 
 Roadmap Alignment PASS。前案[結案紀錄](../tw-stable-independent-entry-longrun-20261120/TASK.md)及原執行緒均已結束。由原 C_AIStock_2 核對固定 INPUT、STATE 與本 TASK 後受理。
+
+## 成果來源候驗收
+
+research_result: RECONCILED_PATHS_BOTH_MECHANISMS_REJECTED
+observed_closed_positions: 195
+observed_model_wins: 71
+open_at_cutoff: 58
+new_011_accounts: 0
+historical_research_holdout_2026: SEALED
+runtime_plan_digest: d3941023c7ff14202274ce551e3ffe4a8b93d87f06041bd110776ceb39a96cfd
+runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
+review_completion_digest: ade1766c6f85aa81154438b4f6c5b5a7b5f5792a2213cfc8e93148653018e4d3

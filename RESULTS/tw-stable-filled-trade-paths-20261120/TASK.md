@@ -46,8 +46,8 @@ accepted_at: 2026-11-20T21:39:48+08:00
 publication_sha: 9ad1220202679bb08fdc5398c4ffada72f0f708e
 native_root_turn_id: 01a1f92d-5a1b-72f1-a2ad-4be9465b4129
 host_runtime_record_sha256: 8302f9582aad9641df4a4350d9ed5f87f5acf080e8e2c0e8d79231f1d229d33d
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-filled-trade-paths-20261120/INPUT.md
 task_path: RESULTS/tw-stable-filled-trade-paths-20261120/TASK.md
 report_path: RESULTS/tw-stable-filled-trade-paths-20261120/REPORT.md
@@ -63,3 +63,17 @@ Roadmap Alignment PASS。前案[結案紀錄](../tw-stable-independent-entry-lon
 按早期已虧且未恢復／曾有可執行費後盈利後回吐／持續獲利等路徑，與入場前已漲幅及持有天數交叉，揭露未分類或缺價數。量出筆數、金額、區段、股票／日期集中及大贏家的貢獻；比較原 193 B0 及曝險差對回撤的影響。先在 2017–2021 固定可執行的判斷、最小可辨識差與對照，再用已分析過的 2022–2025 分段檢查。若回吐有足夠分散且可事前辨識，固定進場測一條保護退出；若虧損多從進場即開始，核使用事前「入場前已漲」能否區分輸贏，匹配同期同類機會並核和既有等待條件的重疊。兩條皆無法分辨便用涵蓋率、可救回上限及被犧牲贏家數交負結果。若機制成立，當單直接完成原 011 連續帳，報費後完整持倉勝率、中位數、樣本、曝險、CAGR、終值、MDD、分期及 75% 差距。193 B0 為進攻對照，兩池配重留待穩定池成立。
 
 研究期 2017–2025，2026 封存，僅用已有或免費合法資料。原執行緒單一 Writer 依同工單處理可回復錯誤、可行替代與負結果至上述檢查點。寫入限本 repo 本單研究程式、必要測試、研究產物與依原程序的狀態。禁止正式帳戶、排程、下單、付費或自動升階。交來源 SHA、實際測試、對應 CI、原生受理／實際模型／停止回執。
+
+## 成果來源候驗收
+
+research_result: RECONCILED_PATHS_BOTH_MECHANISMS_REJECTED
+observed_closed_positions: 195
+observed_model_wins: 71
+open_at_cutoff: 58
+new_011_accounts: 0
+historical_research_holdout_2026: SEALED
+runtime_plan_digest: d3941023c7ff14202274ce551e3ffe4a8b93d87f06041bd110776ceb39a96cfd
+runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
+review_completion_digest: ade1766c6f85aa81154438b4f6c5b5a7b5f5792a2213cfc8e93148653018e4d3
+
+完整盈虧路徑、分期識別、費稅與期末庫存見[報告](REPORT.md)及[核帳驗證](AUDIT.json)。只拆出一包獨立唯讀的交易時鐘與舊規則重疊查核，主 Writer 單獨重建各帳務路徑，避免重算及寫入衝突。現行宿主沒有可接續的既有子 Agent，由原 Writer 以 L3 派出，實測主／子均為 GPT-6.2 Sol high，採納機制核對並由主 Writer 直接回查兩個包裝來源。[原生完成證據](DELEGATION.json)。實算開發段後固定重現並核 2022–25，保護退出與 10 日已漲 >5% 的配對都未通過固定門檻。本機 599 項與套件身分、8 項逐筆回歸通過，等待確切成果 SHA 的 CI。
