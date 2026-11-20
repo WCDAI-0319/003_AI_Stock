@@ -34,16 +34,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：003 Plan A 要求完整平倉費後勝率 75%、交易中位數與足夠樣本。前案產業名單歷史不足，且事後強產業回檔沒有優勢；轉向無須產業標籤的獨立機會，保留進攻基準 193 B0。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
 input_blob_sha: f9cc52dd677ede0928542ae17528a74ae0f5a4e9
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_93c19ad94b3cd99fbc40fc6f7c26be09a5e2f10c
 input_path: RESULTS/tw-stable-independent-entry-longrun-20261120/INPUT.md
 task_path: RESULTS/tw-stable-independent-entry-longrun-20261120/TASK.md
 report_path: RESULTS/tw-stable-independent-entry-longrun-20261120/REPORT.md
@@ -78,3 +78,16 @@ host_evidence_record_sha256: f21942802b06b5d7ea8805096d9a431251be2088b983975fcd5
 主 Writer 計算 A 及兩條比較。B 訊號由復用原 Sol 6.2 high 子 Agent 實作，同回合宿主執行與回執已核。
 
 [研究報告](REPORT.md) · [A 稽核](A_AUDIT.json) · [B 稽核](B_AUDIT.json) · [原生分工](DELEGATION.json)
+
+## 驗收與終態
+
+completion_sha: 93c19ad94b3cd99fbc40fc6f7c26be09a5e2f10c
+completed_at_taipei: 2026-11-20T19:52:51.242046+08:00
+source_ci_run: 44730787228
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44730787228
+source_ci_conclusion: success
+source_ci_receipt_sha256: 75e3e5d37f38709a09bfe3058f40741ee7b404a3bae00825f33293f13dea079e
+research_holdout_2026: SEALED
+acceptance: PASS_TWO_FIXED_ENTRY_STUDIES_RETAIN_BASELINE
+
+交付市場廣度回穩與個股獨立超跌修復的同日及同股比較。兩條固定規則均未觸發新的 011 連續帳。保留原 C 與 193 B0。原 Writer 停止本工單寫入。

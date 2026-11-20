@@ -2,7 +2,7 @@
 
 ## 2026-11-20 穩定池的市場回穩買點與獨立替代
 
-已發布給原 C_AIStock_2，受理與執行看同單紀錄。以當時可得資料裁定兩條有不同經濟成因的穩定池買點；有跨期費後效果者完成 011 連續帳，否則交無效、樣本不足或與舊法等價的量化證據。 [固定 INPUT](../RESULTS/tw-stable-independent-entry-longrun-20261120/INPUT.md) · [STATE](../RESULTS/tw-stable-independent-entry-longrun-20261120/STATE.md) · [TASK](../RESULTS/tw-stable-independent-entry-longrun-20261120/TASK.md)
+原 C_AIStock_2 已結案並停止寫入。市場廣度回穩後段只覆蓋一日，個股修復未優於同等超跌對照。保留原 C 與 193 B0。 [研究報告](../RESULTS/tw-stable-independent-entry-longrun-20261120/REPORT.md) · [TASK](../RESULTS/tw-stable-independent-entry-longrun-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-independent-entry-longrun-20261120/STATE.md) · 來源 93c19ad [CI 44730787228](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44730787228) 通過。
 
 ## 2026-11-20 強產業內的回檔與上漲買點
 
