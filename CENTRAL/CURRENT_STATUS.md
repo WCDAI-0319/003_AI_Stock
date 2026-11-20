@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 強產業內的回檔與上漲買點
+
+已發布給 C_AIStock_2。交可交易歷史產業身份的覆蓋、四組同日比較、費後效果及樣本穩定性；符合條件則完成 011 連續帳與保留／淘汰建議。 [固定 INPUT](../RESULTS/tw-stable-sector-pullback-20261120/INPUT.md) · [STATE](../RESULTS/tw-stable-sector-pullback-20261120/STATE.md) · [TASK](../RESULTS/tw-stable-sector-pullback-20261120/TASK.md)
+
 ## 2026-11-20 穩定池歷史月營收研究
 
 原 C_AIStock_2 已結案並停止寫入。官方時點覆蓋原 C 4／644 段首次入選、後段 1／222，完整持倉無可比樣本。保留價格基準及 193 B0。 [研究報告](../RESULTS/tw-stable-revenue-availability-20261120/REPORT.md) · [TASK](../RESULTS/tw-stable-revenue-availability-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-revenue-availability-20261120/STATE.md) · 來源 f7693b4 [CI 44702563473](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44702563473) 通過。
