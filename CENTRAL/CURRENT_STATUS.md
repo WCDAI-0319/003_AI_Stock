@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 穩定池歷史月營收研究
+
+原 C_AIStock_2 待受理。檢驗實際首發時點的月營收可否在 011 同帳提高交易勝率。[固定 INPUT](../RESULTS/tw-stable-revenue-availability-20261120/INPUT.md) · [TASK](../RESULTS/tw-stable-revenue-availability-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-revenue-availability-20261120/STATE.md)
+
 ## 2026-11-20 穩定池持倉名額與較早進場
 
 原 C_AIStock_2 已結案並停止寫入。2017–25 與 2022–25 的完整帳顯示可確認的餘股清理僅小幅提高曝險，較早訊號無勝率改善。Plan A 保留 B0，未選出可供配權的穩定池。 [研究報告](../RESULTS/tw-stable-slots-and-entry-longrun-20261120/REPORT.md) · 來源 1070cda [CI 44627042081](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44627042081) 通過。 [固定 INPUT](../RESULTS/tw-stable-slots-and-entry-longrun-20261120/INPUT.md) · [TASK](../RESULTS/tw-stable-slots-and-entry-longrun-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-slots-and-entry-longrun-20261120/STATE.md)
