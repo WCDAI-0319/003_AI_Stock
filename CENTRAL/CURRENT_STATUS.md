@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 從穩定池實際成交找出虧損發生時點
+
+已發布給原 C_AIStock_2。核回 C 池 195 筆完整平倉與期末未平持倉，量出進場後即虧、曾賺後吐回及成本影響。若有跨期可執行的改進，直接交 011 完整帳，否則交排除依據。 [固定 INPUT](../RESULTS/tw-stable-filled-trade-paths-20261120/INPUT.md) · [STATE](../RESULTS/tw-stable-filled-trade-paths-20261120/STATE.md) · [TASK](../RESULTS/tw-stable-filled-trade-paths-20261120/TASK.md)
+
 ## 2026-11-20 穩定池的市場回穩買點與獨立替代
 
 原 C_AIStock_2 已結案並停止寫入。市場廣度回穩後段只覆蓋一日，個股修復未優於同等超跌對照。保留原 C 與 193 B0。 [研究報告](../RESULTS/tw-stable-independent-entry-longrun-20261120/REPORT.md) · [TASK](../RESULTS/tw-stable-independent-entry-longrun-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-independent-entry-longrun-20261120/STATE.md) · 來源 93c19ad [CI 44730787228](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44730787228) 通過。
