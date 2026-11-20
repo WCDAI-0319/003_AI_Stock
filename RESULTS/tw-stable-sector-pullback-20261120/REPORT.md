@@ -51,3 +51,5 @@
 **單一下一步**是取得含當時發布憑據、初始名冊以及完整改類、上市櫃轉進和轉出日期的歷史產業名單，再用本單已固定的四格重驗。這是能改變目前資料裁定的來源。
 
 以專案根目錄執行 `python -B RESULTS/tw-stable-sector-pullback-20261120/study_pullback.py` 可重建覆蓋、配對、費後比較和區塊重抽。凍結行情、控制器以及 63 份月報以既有保存身分讀回。 [重現程式](study_pullback.py) · [來源時鐘程式](sector_data.py)
+
+599 項本機專案測試、6 項產業時點與配對測試及套件驗證通過。來源 e0a1dc0 的 [GitHub CI 44709989692](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44709989692) 已通過。原 Writer 停止寫入。 [原生分工證據](DELEGATION.json)

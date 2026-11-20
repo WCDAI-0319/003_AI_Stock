@@ -32,15 +32,15 @@ research_budget_twd: 0
 - **Roadmap 對應**：Plan A 獨立穩定池的 75% 完整持倉費後勝率及交易中位數。此前早進場、名額修正未達標，月營收只覆蓋 4／644 次；用當時可得產業及價格測新的買點。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 185eba38f786532d18d5c00481f5e5fa9759ea94
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_e0a1dc0263141b776933b0a3aa60bb499a8c645d
 input_path: RESULTS/tw-stable-sector-pullback-20261120/INPUT.md
 task_path: RESULTS/tw-stable-sector-pullback-20261120/TASK.md
 report_path: RESULTS/tw-stable-sector-pullback-20261120/REPORT.md
@@ -79,3 +79,16 @@ host_evidence_record_sha256: 3abb69a14fe48f85c3a64a5991443a4d6ca9bd4cd4fb1f5545e
 | 配對與裁定 | 原 C_AIStock_2 唯一 Writer，原請求 Sol 6.2 high，宿主觀察 Sol 6.2 xhigh。凍結配對、價格成本及資料時鐘，已重現。 |
 
 [研究報告](REPORT.md) · [來源查核](SECTOR_SOURCE_NOTES.md) · [研究稽核](STUDY_AUDIT.json) · [分工回執](DELEGATION.json)
+
+## 驗收與終態
+
+completion_sha: e0a1dc0263141b776933b0a3aa60bb499a8c645d
+completed_at_taipei: 2026-11-20T17:25:01.003801+08:00
+source_ci_run: 44709989692
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44709989692
+source_ci_conclusion: success
+source_ci_receipt_sha256: cca019ba6b6720c1c3647d91494c1b05a3fdcb58bce29c7e68574b188e5d5171
+research_holdout_2026: SEALED
+acceptance: PASS_DATED_MEMBERSHIP_AUDIT_AND_NEGATIVE_PROXY_CHECKPOINT
+
+交付 155 筆官方有效分類事件、兩種身份逐年覆蓋及四格事後價格比較。原 C 有 1,331 個官方可證股日，無完整四格。事後樣本後段第 10 日回檔差 −0.13 點，未觸發新連續帳。保留原 C 與 193 B0。原 Writer 停止本工單寫入。
