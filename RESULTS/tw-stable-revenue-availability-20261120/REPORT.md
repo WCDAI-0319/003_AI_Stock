@@ -53,3 +53,5 @@ MOPS 歷史重大訊息的發言日期、時間可以綁定當時公開的內容
 維持研究基準。原 C 的既有完整 011 帳以富邦成本算得 2017–2025 已結清持倉勝率 36.41%、CAGR 5.17%、回撤 −8.40%。這次固定的 35 bps 價格診斷能核到的候選不足以推進到連續費後帳，原 C／B0／0050 的既有富邦帳保留原口徑。2022–2025 是已觀察的後段，2026 維持封存。 [歷史基準](../tw-stable-slots-and-entry-longrun-20261120/REPORT.md) · [凍結規則](PROTOCOL.md) · [覆蓋與來源身分](COVERAGE_AUDIT.json)
 
 在 003 專案根目錄用 `capture_sources.py market` 和 `capture_sources.py sector` 捕捉固定抽樣，再用 `audit_notices.py --capture` 捕捉指定公司的限定期間及相關公告。原回應與下載回執保留於本機忽略目錄。重新讀取已保存來源時移除 `--capture`。執行 `compare_coverage.py` 重建彙總，所需凍結價格、持倉和產業原件皆由來源表或稽核檔辨識。 [市場與產業擷取](capture_sources.py) · [公告查核](audit_notices.py) · [覆蓋與價格診斷](compare_coverage.py)
+
+599 項本機專案測試、6 項時點測試及套件驗證通過。來源 f7693b4 的 [GitHub CI 44702563473](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44702563473) 已通過。原 Writer 停止寫入。 [原生分工證據](DELEGATION.json)

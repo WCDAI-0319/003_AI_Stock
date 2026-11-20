@@ -2,7 +2,7 @@
 
 ## 2026-11-20 穩定池歷史月營收研究
 
-原 C_AIStock_2 待受理。檢驗實際首發時點的月營收可否在 011 同帳提高交易勝率。[固定 INPUT](../RESULTS/tw-stable-revenue-availability-20261120/INPUT.md) · [TASK](../RESULTS/tw-stable-revenue-availability-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-revenue-availability-20261120/STATE.md)
+原 C_AIStock_2 已結案並停止寫入。官方時點覆蓋原 C 4／644 段首次入選、後段 1／222，完整持倉無可比樣本。保留價格基準及 193 B0。 [研究報告](../RESULTS/tw-stable-revenue-availability-20261120/REPORT.md) · [TASK](../RESULTS/tw-stable-revenue-availability-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-revenue-availability-20261120/STATE.md) · 來源 f7693b4 [CI 44702563473](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44702563473) 通過。
 
 ## 2026-11-20 穩定池持倉名額與較早進場
 

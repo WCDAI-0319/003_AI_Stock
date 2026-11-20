@@ -32,15 +32,15 @@ research_budget_twd: 0
 - **Roadmap 對應**：Plan A 獨立穩定池的勝率與交易中位數驗收。上一輪價格較早進場沒有改善勝率，直接檢驗當時可得的基本面訊號有無增量，193 B0 留在 Plan B。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 693eb21153bf40f762cd48c088314c5afb5e51b2
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_f7693b4d21cc0106e5bd17e884afd0bb33cd6891
 input_path: RESULTS/tw-stable-revenue-availability-20261120/INPUT.md
 task_path: RESULTS/tw-stable-revenue-availability-20261120/TASK.md
 report_path: RESULTS/tw-stable-revenue-availability-20261120/REPORT.md
@@ -69,3 +69,16 @@ host_evidence_record_sha256: a6774a71275ee76ac80002032f8b71e0721e6c0fae0454f4886
 | 母體覆蓋與同樣本 | 原 C_AIStock_2 維持單一 Writer，捕捉 19 日／18 組限期公告，整合官方例證與 63 份產業截面；固定規則的歷史資料及比較輸出已重現。 |
 
 [研究報告](REPORT.md) · [官方來源](OFFICIAL_SOURCE_NOTES.md) · [覆蓋稽核](COVERAGE_AUDIT.json) · [原生分工](DELEGATION.json)
+
+## 驗收與終態
+
+completion_sha: f7693b4d21cc0106e5bd17e884afd0bb33cd6891
+completed_at_taipei: 2026-11-20T16:30:01.775661+08:00
+source_ci_run: 44702563473
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44702563473
+source_ci_conclusion: success
+source_ci_receipt_sha256: c124bfc8c33604da32c67e111b546e69090abc07898c3809aa3066c4fb2e3e96
+research_holdout_2026: SEALED
+acceptance: PASS_COVERAGE_AUDIT_INSUFFICIENT_FOR_PAIRED_PORTFOLIO
+
+交付官方版本／更正證據、逐年與產業覆蓋、原價格與固定營收閘門的同樣本比較。已知原候選 4／644 段、後段 1／222 段，結清持倉沒有可比樣本，裁定保留原 C 與 193 B0。原 Writer 停止本工單寫入。
