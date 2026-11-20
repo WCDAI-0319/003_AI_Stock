@@ -39,8 +39,8 @@ native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
 writer_stopped: false
 accepted_input_blob_sha: 693eb21153bf40f762cd48c088314c5afb5e51b2
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-stable-revenue-availability-20261120/INPUT.md
 task_path: RESULTS/tw-stable-revenue-availability-20261120/TASK.md
 report_path: RESULTS/tw-stable-revenue-availability-20261120/REPORT.md
@@ -58,3 +58,14 @@ native_thread_id: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
 native_root_turn_id: 01a1f7fb-cad4-7122-a2ce-412c59db23ef
 host_evidence_source: codex_host_rollout_turn_context
 host_evidence_record_sha256: a6774a71275ee76ac80002032f8b71e0721e6c0fae0454f48863b3dd40458c8a
+
+## 研究成果與待驗來源 CI
+
+驗收為可重現的覆蓋負結論。當時可證的月營收年增資料只覆蓋原 C 644 段首次入選中的 4 段，後段 222 段中的 1 段。可辨識的結清完整持倉為零，完整新帳驗收門檻未觸發。舊 C、193 B0 與 0050 費後帳身分保留。
+
+| 工作 | 執行、分配與驗收 |
+| --- | --- |
+| 公布版本與更正 | 復用原 /root/baseline_entry_funnel 的同一原生配置。完成官方 11 項探針，宿主觀測 Sol 6.2 high，主 Writer 驗收。 |
+| 母體覆蓋與同樣本 | 原 C_AIStock_2 維持單一 Writer，捕捉 19 日／18 組限期公告，整合官方例證與 63 份產業截面；固定規則的歷史資料及比較輸出已重現。 |
+
+[研究報告](REPORT.md) · [官方來源](OFFICIAL_SOURCE_NOTES.md) · [覆蓋稽核](COVERAGE_AUDIT.json) · [原生分工](DELEGATION.json)

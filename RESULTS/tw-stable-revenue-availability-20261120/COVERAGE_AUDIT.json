@@ -1,0 +1,34 @@
+{
+  "holdout_2026": "SEALED",
+  "protocol_sha256": "f8fba3f418b1a57b4e7740529c6938834797994908f5c44665fd3ee4869d6123",
+  "panel_sha256": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+  "original_C": {
+    "result_sha256": "fd3b61cb8118212a0bc3e61eaeec0cc79b98532afc4ef70f65a580cbbf451cc0",
+    "daily_sha256": "c97badd07bc4e746a666db42183c35835a743296ee45bd36710e0dae6df7d4ae",
+    "episode_sha256": "bb3be5cb9e438183f68e7c2be9591c9110aca33f84508e22fa4ba6f55fd3b032"
+  },
+  "legacy_proxy_sha256": "35b6dcf7f65ad611c33a16b05716d84fe208a81c94b5a1c6eb8d9b35a51ae16d",
+  "snapshot_population": "Previous completed session C eligible, ordinary, close and volume valid",
+  "eligible_stock_days": 1876661,
+  "dated_yoy_stock_days": 253,
+  "legacy_proxy_stock_days": 1872894,
+  "c_targets": 644,
+  "c_codes": 193,
+  "documented_candidates": 4,
+  "documented_late_candidates": 1,
+  "validated_whole_market_first_release_clock": false,
+  "flat35_price_proxy_fee_per_side": 0.0035,
+  "published_evidence_sha256": "a4845b06a8e59813f42394a595473ab02d935fc23972dc85e594a6f599840584",
+  "relevant_6277_source": {
+    "url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01?step=2&firstin=true&off=1&seq_no=1&spoke_time=141756&spoke_date=20240110&co_id=6277&TYPEK=sii",
+    "sha256": "5b92bc6c4931f390835367766a9794ff8f2ffea1bc590131dfb14a80d36dd640"
+  },
+  "outputs": {
+    "VERSION_TIMELINE.csv": "3df2f760f31b750fd666b96e74902d7d0ad8d76b6c3b2d82b2ec5716211f796b",
+    "INDUSTRY_SOURCE_RECEIPTS.csv": "736bc2e98e8483fe5422f10eab87163dbce066282ea0a8f7636f47872ba471e7",
+    "INDUSTRY_COVERAGE.csv": "8b975150a6a46619953176c15b2fba76526e62915037d13dd4191aaa12fa64c9",
+    "YEAR_COVERAGE.csv": "36f8cbd0eaf56e28726b04bc3da1b3794ca341f68a9cf64c1c9dabbc9457fbfc",
+    "MATCHED_C_CANDIDATES.csv": "5b2b429fc98ed19b20f8a8a4642a2a44b4d1b837277d461d1d9054c3b5010f60",
+    "MATCHED_C_SUMMARY.csv": "f3cf8f9c9522755fd17c98af03697d1fe86c33e5e4fb55d6a954d1741c46fb62"
+  }
+}
