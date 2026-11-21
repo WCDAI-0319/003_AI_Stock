@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-21 核實 B0 進攻帳與下一個報酬來源
+
+已發布予原 C_AIStock_2，原生受理狀態以本單 [STATE](../RESULTS/tw-b0-return-verification-and-improvement-20261121/STATE.md) 與 [TASK](../RESULTS/tw-b0-return-verification-and-improvement-20261121/TASK.md) 為準。[固定 INPUT](../RESULTS/tw-b0-return-verification-and-improvement-20261121/INPUT.md)。
+
 ## 2026-11-20 從穩定池實際成交找出虧損發生時點
 
 原 C_AIStock_2 已結案並停止寫入。核回 C 池平倉 195、獲利 71、未平倉 58。保護退出與避開短期已漲都未達跨段驗收門檻。保留原 C 與 193 B0。 [研究報告](../RESULTS/tw-stable-filled-trade-paths-20261120/REPORT.md) · [TASK](../RESULTS/tw-stable-filled-trade-paths-20261120/TASK.md) · [STATE](../RESULTS/tw-stable-filled-trade-paths-20261120/STATE.md) · 來源 0caccc0 [CI 44748491086](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44748491086) 通過。
