@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,15 +33,19 @@ research_budget_twd: 0
 - 預計交付：一張工單完成 ADD 與新舊股換股、賣出順序及分配方式的交叉連續回測；優先核對足以翻轉年勝負的零股。按 9/9 優先、複利次之，交一個勝出候選或保留原 ADD 的裁定。
 - Roadmap 對應：003 Plan B 高投報研究，以 2017–2025 逐年勝 0050 優先、費後複利次之，保留 75% CAGR 的研究差距。ADD 是唯一已選高投報候選，在 001 與 011 皆為 9/9。本單判斷全帳換股／買力分配能否在相同成交情境提高策略表現。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 6c8261c8986456482a463c33604c6dd734036e24
 input_blob_sha: 6c8261c8986456482a463c33604c6dd734036e24
+accepted_at: 2026-11-21T22:34:49+08:00
+publication_sha: 79bb38066653513bdfdf029faff7d42c86e4e3d7
+native_root_turn_id: 01a1fe87-3b68-76a3-a752-62d5c22de1fe
+host_runtime_record_sha256: 86209f19945da97342cdf279ef1f22d779767e9893f4180890780fa04750b57a
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/INPUT.md
