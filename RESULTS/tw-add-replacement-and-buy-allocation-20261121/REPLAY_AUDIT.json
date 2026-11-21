@@ -1,0 +1,627 @@
+{
+  "holdout_2026": "SEALED",
+  "dev": {
+    "full_arms": [
+      "ADD",
+      "PROP",
+      "SW_ADD",
+      "SW_PROP",
+      "PIT_ADD"
+    ],
+    "development": [
+      {
+        "arm": "ADD",
+        "multiple": 21.213060147852488,
+        "cagr": 0.8447586357829848,
+        "mdd": -0.5110440095051882,
+        "wins": 5,
+        "switches": 0,
+        "model_fills": 3348,
+        "distinct_fills_vs_add": false,
+        "allocation_changed_days": 0,
+        "compared_pairs": 0,
+        "max_net_edge": null
+      },
+      {
+        "arm": "PROP",
+        "multiple": 8.563386946730072,
+        "cagr": 0.5380278933564324,
+        "mdd": -0.49638147361692986,
+        "wins": 5,
+        "switches": 0,
+        "model_fills": 2426,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 558,
+        "compared_pairs": 0,
+        "max_net_edge": null
+      },
+      {
+        "arm": "SW_ADD",
+        "multiple": 21.213060147852488,
+        "cagr": 0.8447586357829848,
+        "mdd": -0.5110440095051882,
+        "wins": 5,
+        "switches": 0,
+        "model_fills": 3348,
+        "distinct_fills_vs_add": false,
+        "allocation_changed_days": 0,
+        "compared_pairs": 771,
+        "max_net_edge": -0.002384792152519969
+      },
+      {
+        "arm": "SW_PROP",
+        "multiple": 8.563386946730072,
+        "cagr": 0.5380278933564324,
+        "mdd": -0.49638147361692986,
+        "wins": 5,
+        "switches": 0,
+        "model_fills": 2426,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 558,
+        "compared_pairs": 952,
+        "max_net_edge": -0.002384792152519969
+      },
+      {
+        "arm": "LOSS",
+        "multiple": 21.213060147852488,
+        "cagr": 0.8447586357829848,
+        "mdd": -0.5110440095051882,
+        "wins": 5,
+        "switches": 0,
+        "model_fills": 3348,
+        "distinct_fills_vs_add": false,
+        "allocation_changed_days": 0,
+        "compared_pairs": 771,
+        "max_net_edge": -0.002384792152519969
+      },
+      {
+        "arm": "GAIN",
+        "multiple": 21.213060147852488,
+        "cagr": 0.8447586357829848,
+        "mdd": -0.5110440095051882,
+        "wins": 5,
+        "switches": 0,
+        "model_fills": 3348,
+        "distinct_fills_vs_add": false,
+        "allocation_changed_days": 0,
+        "compared_pairs": 771,
+        "max_net_edge": -0.002384792152519969
+      },
+      {
+        "arm": "MEAN",
+        "multiple": 21.213060147852488,
+        "cagr": 0.8447586357829848,
+        "mdd": -0.5110440095051882,
+        "wins": 5,
+        "switches": 0,
+        "model_fills": 3348,
+        "distinct_fills_vs_add": false,
+        "allocation_changed_days": 0,
+        "compared_pairs": 771,
+        "max_net_edge": -0.002384792152519969
+      },
+      {
+        "arm": "EQUAL",
+        "multiple": 9.389098703479256,
+        "cagr": 0.5666736163533033,
+        "mdd": -0.5267975019025861,
+        "wins": 4,
+        "switches": 0,
+        "model_fills": 3131,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 576,
+        "compared_pairs": 0,
+        "max_net_edge": null
+      },
+      {
+        "arm": "WEIGHT",
+        "multiple": 11.142378700367061,
+        "cagr": 0.621377042517191,
+        "mdd": -0.5373810515491333,
+        "wins": 4,
+        "switches": 0,
+        "model_fills": 3461,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 555,
+        "compared_pairs": 0,
+        "max_net_edge": null
+      },
+      {
+        "arm": "PIT_ADD",
+        "multiple": 18.807841256539085,
+        "cagr": 0.800786785663365,
+        "mdd": -0.5200657172637171,
+        "wins": 5,
+        "switches": 20,
+        "model_fills": 3062,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 0,
+        "compared_pairs": 715,
+        "max_net_edge": 0.036506828442497266
+      },
+      {
+        "arm": "PIT_PROP",
+        "multiple": 12.708207907004972,
+        "cagr": 0.6646845161243962,
+        "mdd": -0.52210749994941,
+        "wins": 4,
+        "switches": 32,
+        "model_fills": 2840,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 552,
+        "compared_pairs": 908,
+        "max_net_edge": 0.036506828442497266
+      },
+      {
+        "arm": "PIT_LOSS",
+        "multiple": 19.289430360627705,
+        "cagr": 0.8099372077352174,
+        "mdd": -0.5278485216606548,
+        "wins": 4,
+        "switches": 21,
+        "model_fills": 3258,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 0,
+        "compared_pairs": 678,
+        "max_net_edge": 0.03650033384668229
+      },
+      {
+        "arm": "PIT_GAIN",
+        "multiple": 18.899475180018342,
+        "cagr": 0.8025421903081518,
+        "mdd": -0.519507628287627,
+        "wins": 4,
+        "switches": 22,
+        "model_fills": 2953,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 0,
+        "compared_pairs": 807,
+        "max_net_edge": 0.036506828442497266
+      },
+      {
+        "arm": "PIT_MEAN",
+        "multiple": 21.812020658682183,
+        "cagr": 0.8550845519660277,
+        "mdd": -0.519507628287627,
+        "wins": 4,
+        "switches": 22,
+        "model_fills": 3175,
+        "distinct_fills_vs_add": true,
+        "allocation_changed_days": 0,
+        "compared_pairs": 777,
+        "max_net_edge": 0.036506828442497266
+      }
+    ],
+    "extra": [
+      {
+        "family": "allocation",
+        "arm": "EQUAL",
+        "reference": "PROP",
+        "distinct_fills": true,
+        "same_fills_as_pit_signal": null,
+        "wins": 4,
+        "cagr": 0.5666736163533033,
+        "selected": false
+      },
+      {
+        "family": "allocation",
+        "arm": "WEIGHT",
+        "reference": "PROP",
+        "distinct_fills": true,
+        "same_fills_as_pit_signal": null,
+        "wins": 4,
+        "cagr": 0.621377042517191,
+        "selected": false
+      },
+      {
+        "family": "sell_ranking",
+        "arm": "LOSS",
+        "reference": "SW_ADD",
+        "distinct_fills": false,
+        "same_fills_as_pit_signal": null,
+        "wins": 5,
+        "cagr": 0.8447586357829848,
+        "selected": false
+      },
+      {
+        "family": "sell_ranking",
+        "arm": "GAIN",
+        "reference": "SW_ADD",
+        "distinct_fills": false,
+        "same_fills_as_pit_signal": null,
+        "wins": 5,
+        "cagr": 0.8447586357829848,
+        "selected": false
+      },
+      {
+        "family": "sell_ranking",
+        "arm": "MEAN",
+        "reference": "SW_ADD",
+        "distinct_fills": false,
+        "same_fills_as_pit_signal": null,
+        "wins": 5,
+        "cagr": 0.8447586357829848,
+        "selected": false
+      },
+      {
+        "family": "pit",
+        "arm": "PIT_ADD",
+        "reference": "ADD",
+        "distinct_fills": true,
+        "same_fills_as_pit_signal": true,
+        "wins": 5,
+        "cagr": 0.800786785663365,
+        "selected": true
+      },
+      {
+        "family": "pit",
+        "arm": "PIT_PROP",
+        "reference": "ADD",
+        "distinct_fills": true,
+        "same_fills_as_pit_signal": false,
+        "wins": 4,
+        "cagr": 0.6646845161243962,
+        "selected": false
+      },
+      {
+        "family": "pit",
+        "arm": "PIT_LOSS",
+        "reference": "ADD",
+        "distinct_fills": true,
+        "same_fills_as_pit_signal": false,
+        "wins": 4,
+        "cagr": 0.8099372077352174,
+        "selected": false
+      },
+      {
+        "family": "pit",
+        "arm": "PIT_GAIN",
+        "reference": "ADD",
+        "distinct_fills": true,
+        "same_fills_as_pit_signal": false,
+        "wins": 4,
+        "cagr": 0.8025421903081518,
+        "selected": false
+      },
+      {
+        "family": "pit",
+        "arm": "PIT_MEAN",
+        "reference": "ADD",
+        "distinct_fills": true,
+        "same_fills_as_pit_signal": false,
+        "wins": 4,
+        "cagr": 0.8550845519660277,
+        "selected": false
+      }
+    ],
+    "train_receipts": {
+      "ADD": "aa0f6294eab71800e39c7e0dcfa9ddcee007e7f84b5941fa8372d3b349319edf",
+      "PROP": "773de50ea3c5a241d3612b341d3bc5828ea02daa43b07c89722bb9e121743daa",
+      "SW_ADD": "a4d0ec8240b1e1c2308954932464d1e436457db04dc0739436fcfd51665218ba",
+      "SW_PROP": "e2b3e6f883ae15d1a21a599b2c53996313d1c7612ff836fb5b133b30c266af46",
+      "LOSS": "1139c7573175ee84da5d8dab4ff40bec3b67c50d1ef83c45517a802a7e4c6c7e",
+      "GAIN": "40931740e7233105ec182bcfdfbe82c33133f25a907f2f981da62e7936fe3a03",
+      "MEAN": "1abf72aec15fc401518189e8efc365703a01e1dda21d79dd36a8cf74e0835604",
+      "EQUAL": "0ec9a1aa3ba06f8b1dca20026c7752390af92e46ec3261c5e70c5f911b8aabb4",
+      "WEIGHT": "919e792edcbaa42d5c3abd300b63931c78baa84761e2bae0a50b3b42f18e23a1",
+      "PIT_ADD": "51b9635fc1a4c55cd5f281a2ceb648ee0ee506c264f797112f40b2db3312f141",
+      "PIT_PROP": "c23d11900c11ab5c72411b4a0dd10c845450369a0c9a5184e98e7cdfa4ee6b5d",
+      "PIT_LOSS": "2551bc9a937adea72e3431716feb56a5369bead80539f04aa25472c0a636639f",
+      "PIT_GAIN": "fbe68fd25fe8e29a340a7b4fb865923219974757f042053678d20d0a8677a5e4",
+      "PIT_MEAN": "77509bb712797dfddc8d779ef72ed4b6423ba7e10982f5fe056d186006944701"
+    },
+    "fixed_files": {
+      "PROTOCOL.md": "e1b8ce95b8589dab5254d459f546248a69ce04b1af8d0bbf14c17b65069b1fc9",
+      "ESTIMATOR_ADDENDUM.md": "159fa87de11b2afab02b1e98e9539c9e9d30aff933faf061bcbd222dfa650dde",
+      "allocation.py": "13147b12e72cd4114cdeb09646a7227f11a36b5b231034b72d208d4f3ab09442",
+      "replacement.py": "14ad268f3969bda53c9a4d37941f37b127b0c79c7c5437ac4f2116ec4a002c64",
+      "pit_estimator.py": "05b5478a9282dc1d411139a99621802d80d601aa4fca332d5ef26bb32d7dbde7",
+      "replay.py": "4a830c5363ef21da27deb7b81270bed0c04abf7ef5ecac624a61a374448d485a"
+    }
+  },
+  "selection": {
+    "winner": "ADD",
+    "stress_arm": "PIT_ADD",
+    "gate": [
+      {
+        "arm": "SW_ADD",
+        "min_wins": 9,
+        "min_full_cagr_delta": 0.0,
+        "min_late_cagr_delta": 0.0,
+        "worst_mdd_delta": 0.0,
+        "pars_equal_add": true,
+        "passes": false
+      },
+      {
+        "arm": "PIT_ADD",
+        "min_wins": 9,
+        "min_full_cagr_delta": -0.017445171553800876,
+        "min_late_cagr_delta": 0.0007857451580952635,
+        "worst_mdd_delta": -0.03873277183702095,
+        "pars_equal_add": false,
+        "passes": false
+      },
+      {
+        "arm": "PROP",
+        "min_wins": 7,
+        "min_full_cagr_delta": -0.211481005016106,
+        "min_late_cagr_delta": -0.11295070747651792,
+        "worst_mdd_delta": -0.006940679772866498,
+        "pars_equal_add": false,
+        "passes": false
+      },
+      {
+        "arm": "SW_PROP",
+        "min_wins": 7,
+        "min_full_cagr_delta": -0.211481005016106,
+        "min_late_cagr_delta": -0.11295070747651792,
+        "worst_mdd_delta": -0.006940679772866498,
+        "pars_equal_add": false,
+        "passes": false
+      }
+    ],
+    "matched": [
+      {
+        "arm": "ADD",
+        "profile": "001",
+        "full_multiple": 81.8768119285404,
+        "annual_wins": 9,
+        "full_cagr": 0.632239218479429,
+        "full_cagr_delta": 0.0,
+        "full_mdd_delta": 0.0,
+        "late_cagr": 0.4203679702030303,
+        "late_cagr_delta": 0.0,
+        "late_mdd_delta": 0.0,
+        "parity_with_add": true
+      },
+      {
+        "arm": "PROP",
+        "profile": "001",
+        "full_multiple": 26.02517929177702,
+        "annual_wins": 7,
+        "full_cagr": 0.4368836655860695,
+        "full_cagr_delta": -0.19535555289335949,
+        "full_mdd_delta": 0.014662535888258388,
+        "late_cagr": 0.343362849911359,
+        "late_cagr_delta": -0.07700512029167128,
+        "late_mdd_delta": 0.11478837089533023,
+        "parity_with_add": false
+      },
+      {
+        "arm": "SW_ADD",
+        "profile": "001",
+        "full_multiple": 81.8768119285404,
+        "annual_wins": 9,
+        "full_cagr": 0.632239218479429,
+        "full_cagr_delta": 0.0,
+        "full_mdd_delta": 0.0,
+        "late_cagr": 0.4203679702030303,
+        "late_cagr_delta": 0.0,
+        "late_mdd_delta": 0.0,
+        "parity_with_add": true
+      },
+      {
+        "arm": "SW_PROP",
+        "profile": "001",
+        "full_multiple": 26.02517929177702,
+        "annual_wins": 7,
+        "full_cagr": 0.4368836655860695,
+        "full_cagr_delta": -0.19535555289335949,
+        "full_mdd_delta": 0.014662535888258388,
+        "late_cagr": 0.343362849911359,
+        "late_cagr_delta": -0.07700512029167128,
+        "late_mdd_delta": 0.11478837089533023,
+        "parity_with_add": false
+      },
+      {
+        "arm": "PIT_ADD",
+        "profile": "001",
+        "full_multiple": 76.54370378159737,
+        "annual_wins": 9,
+        "full_cagr": 0.6200575068390572,
+        "full_cagr_delta": -0.01218171164037174,
+        "full_mdd_delta": -0.00902170775852884,
+        "late_cagr": 0.42115371536112556,
+        "late_cagr_delta": 0.0007857451580952635,
+        "late_mdd_delta": 0.004514355131127745,
+        "parity_with_add": false
+      },
+      {
+        "arm": "ADD",
+        "profile": "011",
+        "full_multiple": 87.57266662721996,
+        "annual_wins": 9,
+        "full_cagr": 0.6444940814663433,
+        "full_cagr_delta": 0.0,
+        "full_mdd_delta": 0.0,
+        "late_cagr": 0.42506940985061004,
+        "late_cagr_delta": 0.0,
+        "late_mdd_delta": 0.0,
+        "parity_with_add": true
+      },
+      {
+        "arm": "PROP",
+        "profile": "011",
+        "full_multiple": 25.401599510200214,
+        "annual_wins": 7,
+        "full_cagr": 0.43301307645023734,
+        "full_cagr_delta": -0.211481005016106,
+        "full_mdd_delta": 0.014662535888258388,
+        "late_cagr": 0.3121187023740921,
+        "late_cagr_delta": -0.11295070747651792,
+        "late_mdd_delta": -0.006940679772866498,
+        "parity_with_add": false
+      },
+      {
+        "arm": "SW_ADD",
+        "profile": "011",
+        "full_multiple": 87.57266662721996,
+        "annual_wins": 9,
+        "full_cagr": 0.6444940814663433,
+        "full_cagr_delta": 0.0,
+        "full_mdd_delta": 0.0,
+        "late_cagr": 0.42506940985061004,
+        "late_cagr_delta": 0.0,
+        "late_mdd_delta": 0.0,
+        "parity_with_add": true
+      },
+      {
+        "arm": "SW_PROP",
+        "profile": "011",
+        "full_multiple": 25.401599510200214,
+        "annual_wins": 7,
+        "full_cagr": 0.43301307645023734,
+        "full_cagr_delta": -0.211481005016106,
+        "full_mdd_delta": 0.014662535888258388,
+        "late_cagr": 0.3121187023740921,
+        "late_cagr_delta": -0.11295070747651792,
+        "late_mdd_delta": -0.006940679772866498,
+        "parity_with_add": false
+      },
+      {
+        "arm": "PIT_ADD",
+        "profile": "011",
+        "full_multiple": 79.56543260221605,
+        "annual_wins": 9,
+        "full_cagr": 0.6270489099125425,
+        "full_cagr_delta": -0.017445171553800876,
+        "full_mdd_delta": -0.00902170775852884,
+        "late_cagr": 0.4338022527458645,
+        "late_cagr_delta": 0.008732842895254445,
+        "late_mdd_delta": -0.03873277183702095,
+        "parity_with_add": false
+      }
+    ],
+    "full_arms": [
+      "ADD",
+      "PROP",
+      "SW_ADD",
+      "SW_PROP",
+      "PIT_ADD"
+    ]
+  },
+  "accounts": {
+    "B0_001": {
+      "daily_sha256": "505ce841175e5f865969856511ba74f452b70ce209c24d6e4c474d27c1eb699d",
+      "position_reconciliation_sha256": "d5df31e64373493431ffbdf83149334b14c157dfe4168b57a07ab5afcc9942b2",
+      "open_positions": 52,
+      "receipt_sha256": "0e212a99a2baa9270cbeec045cc5d0c82d97a945e502672d609b6dcfc916e37e"
+    },
+    "0050_001": {
+      "daily_sha256": "be42992d5b2b1ccd3932fd5e0a7b9cf91171623be7fb8f6593704a90d4877a7e",
+      "position_reconciliation_sha256": "0d59d85ffb84d7a9608fa3eb01cb9555b057bfb9d0dd0c8a886ee6c2585661ab",
+      "open_positions": 1,
+      "receipt_sha256": "fc2d58d8f416fd0fdf17288e39dab63055550a56d754ce2d7414001bf1b3f5df"
+    },
+    "ADD_001": {
+      "daily_sha256": "1c819bb4a0bb892667c1ff15246fdde218883717c092b7f45d5c3da752aee7a6",
+      "position_reconciliation_sha256": "fe9ccb042a40d6819f09324dd9a3ee92d05a38d56f2dab62d3fa269515d6b02d",
+      "open_positions": 56,
+      "receipt_sha256": "46d2fc284628a251c7d8c89bce13c0aaa9c04bbe3ce49fdc233815d355db04a4"
+    },
+    "PROP_001": {
+      "daily_sha256": "d07bd87da08c6f5581d09fa36d61c1512478a2faa2b16258b9d199d5aa9821fb",
+      "position_reconciliation_sha256": "47baa91a54f6fff850e55a563bb09c89bdad565117193fa93c2d72c565adba82",
+      "open_positions": 40,
+      "receipt_sha256": "3cc7d001857512c92c823413d976a8f9de095c2bb16c2ee31dd93aecdc524ce7"
+    },
+    "SW_ADD_001": {
+      "daily_sha256": "1c819bb4a0bb892667c1ff15246fdde218883717c092b7f45d5c3da752aee7a6",
+      "position_reconciliation_sha256": "fe9ccb042a40d6819f09324dd9a3ee92d05a38d56f2dab62d3fa269515d6b02d",
+      "open_positions": 56,
+      "receipt_sha256": "3224888a856569aa627e8a43fb8458e9084d682081fe50030ac71eed412721d8"
+    },
+    "SW_PROP_001": {
+      "daily_sha256": "d07bd87da08c6f5581d09fa36d61c1512478a2faa2b16258b9d199d5aa9821fb",
+      "position_reconciliation_sha256": "47baa91a54f6fff850e55a563bb09c89bdad565117193fa93c2d72c565adba82",
+      "open_positions": 40,
+      "receipt_sha256": "a1739c8805d0de6a897c3200be0b07c2f743474d52b510b8ff1c3f99fc369fb6"
+    },
+    "PIT_ADD_001": {
+      "daily_sha256": "48da71fc71d6590b9825033e735b016d5815d09238ef2bcf13ea68497c0d03b0",
+      "position_reconciliation_sha256": "ab644adfec498921f25d774461cdb4b73ca80511f2674ea45ba5207abd295bc9",
+      "open_positions": 53,
+      "receipt_sha256": "ad3eebca6b98fef27e364f764422eccda3286b4ee34a57b9a82a5106f798e1c4"
+    },
+    "B0_011": {
+      "daily_sha256": "e163d3b79b9f2f84edc67ee7bc6328c3224afafb44ed360f35d2c363c3bf7158",
+      "position_reconciliation_sha256": "88e7fd813d14cfbdb2fafca184a948bdfcdc5a4f4970db678a0e6f0d5d122081",
+      "open_positions": 50,
+      "receipt_sha256": "a6fa2d4f48f3572a18ee773fd1558aacee9c01fcfe99d202cff1cba428b3f5bc"
+    },
+    "0050_011": {
+      "daily_sha256": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+      "position_reconciliation_sha256": "f3c16ac627b0cafd4696389a09c928f51c2bfe05399dd7ce09c2ad26f8c25c96",
+      "open_positions": 1,
+      "receipt_sha256": "346329d4a10ddfa37651d51c951562754a1aa5b964ddea2acde33db8acd28fd3"
+    },
+    "ADD_011": {
+      "daily_sha256": "ff65d9b8dfc50b1654cd033345a83d8028b5be3f5a849c480a38b00a12def7f8",
+      "position_reconciliation_sha256": "7599312b45cf434fabc3ee7368e1f25325ef87a54009a0271a3c564afb65ed55",
+      "open_positions": 54,
+      "receipt_sha256": "299a4cdd97a76ec9dc81a9633ed04813f8efa324c714fad1c7536faaa5b6bf7d"
+    },
+    "PROP_011": {
+      "daily_sha256": "8e0eae48ca422f9aa37064c69cd818e9e8a13a1f15f693ea19b54b5c852edc3e",
+      "position_reconciliation_sha256": "ed70e8e0f816ae90e747ff391d690deb0e03d56b88de234bab14f4f61aba0440",
+      "open_positions": 40,
+      "receipt_sha256": "47e6eafad36a273d211b7ef3e950c06ed1db4f16809845ea534e334dc5223f51"
+    },
+    "SW_ADD_011": {
+      "daily_sha256": "ff65d9b8dfc50b1654cd033345a83d8028b5be3f5a849c480a38b00a12def7f8",
+      "position_reconciliation_sha256": "7599312b45cf434fabc3ee7368e1f25325ef87a54009a0271a3c564afb65ed55",
+      "open_positions": 54,
+      "receipt_sha256": "7244136938185d962d4e8dc7ce9378c58b4fbe2f73ac887d70f87b7ccc7a00bf"
+    },
+    "SW_PROP_011": {
+      "daily_sha256": "8e0eae48ca422f9aa37064c69cd818e9e8a13a1f15f693ea19b54b5c852edc3e",
+      "position_reconciliation_sha256": "ed70e8e0f816ae90e747ff391d690deb0e03d56b88de234bab14f4f61aba0440",
+      "open_positions": 40,
+      "receipt_sha256": "57168e56e59f866e0e52209ee5bce27ad46130d9628c7c0230feabc65e75f534"
+    },
+    "PIT_ADD_011": {
+      "daily_sha256": "ada1363565a440bfc6852787de1f7103176b4cbfffd0e73533c8cf53311420f1",
+      "position_reconciliation_sha256": "d2c945921cbe184b95ea26dfb8d0d9761dcd93f1072be5e33ee2ff62afebf635",
+      "open_positions": 56,
+      "receipt_sha256": "4e735b1c25e1705cd5dc983662d15a91ddd3334c29cebc0a77ac7365924e3733"
+    },
+    "B0_111": {
+      "daily_sha256": "3766d4df552b778c731dc436b7da038df640a287db62eafc7283b8a8504cb558",
+      "position_reconciliation_sha256": "e04765cc1f51a9e7b4e24a25ed8c4a1edc0976abc3b2d439d3abcc3d2b2bc16c",
+      "open_positions": 15,
+      "receipt_sha256": "cbc7b4ec43243b488fd926700ef03635b8320643cd83bff43e54b390eb69d7d4"
+    },
+    "0050_111": {
+      "daily_sha256": "38bcbcc54fbc407c317127f5ff83f8195d8b2905a6287112dde15fab25efce67",
+      "position_reconciliation_sha256": "10b5a4bf2e4152a6828d34088d5b028e9d50d38c1593a7f1c327f935ac807427",
+      "open_positions": 1,
+      "receipt_sha256": "f8b867f0a4bba71a6ead86fd0ab35449b9a2d1e4b4057a0e0c08fd5602551363"
+    },
+    "ADD_111": {
+      "daily_sha256": "189845e933587935904d813a1ad8771b2794fd94c42a06346aac2695f596c4f9",
+      "position_reconciliation_sha256": "9b1d45bf10ad285ecf92c83c51d01855618232faea7de0880f6192a8138a4f6d",
+      "open_positions": 15,
+      "receipt_sha256": "511479599c85695d854e702f9967dba74d35ada43da8209c47daebb4648948a9"
+    },
+    "PIT_ADD_111": {
+      "daily_sha256": "2f5b116fcad2bff260e5dabc76dd20c127335b06602e3be8ff0e54e923d1a9fc",
+      "position_reconciliation_sha256": "10258823cc7a4dffb04a10b59c1259bdc8787f80c6808edf02db257f9022932c",
+      "open_positions": 15,
+      "receipt_sha256": "92b5fb72409b3776d710a95956e7e6bff8b2b71ca538a1eaf6c8d521fc22f156"
+    }
+  },
+  "files": {
+    "PERIODS.csv": "55ab71720c7d585fe32109959d16ccf369dcdb5a3c009584d202b97b71a6224b",
+    "DECISION_TABLE.csv": "e80a085118f37e07bd2b7ad99ca2af23fbe9dc1cd66570fa21081813ab8cd00a",
+    "DEVELOPMENT.csv": "64cf16c34ed44d7e3d3719ed4f8d6fa6a4b3e80f14cd83918422f74646887802",
+    "DEVELOPMENT_SELECTION.csv": "094502d8b4420cf82fff1fc59413ed81ef3f693899d77ba7cc0673432d628652",
+    "CANDIDATE_GATE.csv": "7012fb0f3bf80a23c9118c2b23c13a139801f43b54d3d9fb624edb6ffd65670b",
+    "SWITCH_COUNTS.csv": "0739d0c3ec71199430fcaa2b0058e32c8be8e0f8fcbcf044d306c50c9b24ff35",
+    "DONOR_AUDIT.csv": "3f5c112954fdd8bc3b33936128cca174954e44b9a23c889e6cd818d0aee1c716",
+    "SWITCH_EVENTS.csv.gz": "c632fe6f9277487c4a0ce6327ab62795c4bfbabf488c2691e33a71f63e0bc3ad",
+    "SWITCH_PAIRS.csv.gz": "1550d929002c811125f0cf003cfdfd972b0b75ab2746a42b62a965df24a05eb3",
+    "FUNDING_COUNTS.csv": "7a3cc4fb5cbb7b81f1a5e41d1fcde1908796749afbc11e0f2c216f78aa662f89"
+  },
+  "original_add_111_reproduced": true,
+  "train_prefix_identical": true
+}

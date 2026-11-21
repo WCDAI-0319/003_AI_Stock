@@ -1,0 +1,11 @@
+family,arm,reference,distinct_fills,same_fills_as_pit_signal,wins,cagr,selected
+allocation,EQUAL,PROP,True,,4,0.566673616353,False
+allocation,WEIGHT,PROP,True,,4,0.621377042517,False
+sell_ranking,LOSS,SW_ADD,False,,5,0.844758635783,False
+sell_ranking,GAIN,SW_ADD,False,,5,0.844758635783,False
+sell_ranking,MEAN,SW_ADD,False,,5,0.844758635783,False
+pit,PIT_ADD,ADD,True,True,5,0.800786785663,True
+pit,PIT_PROP,ADD,True,False,4,0.664684516124,False
+pit,PIT_LOSS,ADD,True,False,4,0.809937207735,False
+pit,PIT_GAIN,ADD,True,False,4,0.802542190308,False
+pit,PIT_MEAN,ADD,True,False,4,0.855084551966,False

@@ -46,8 +46,8 @@ accepted_at: 2026-11-21T22:34:49+08:00
 publication_sha: 79bb38066653513bdfdf029faff7d42c86e4e3d7
 native_root_turn_id: 01a1fe87-3b68-76a3-a752-62d5c22de1fe
 host_runtime_record_sha256: 86209f19945da97342cdf279ef1f22d779767e9893f4180890780fa04750b57a
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/INPUT.md
 task_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md
 report_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/REPORT.md
@@ -68,3 +68,18 @@ Roadmap Alignment PASS。原 [結案工單](../tw-b0-return-verification-and-imp
 交一張以策略規則為列、成交情境為欄的決策表，附逐年贏 0050 幅度、年化與末值、回撤、費後完整平倉勝率與樣本、換手／費稅、買力閒置與曝險、配對數及卡在成交／資金時點的數量。以同情境 ADD 為主對照，9/9 優先，次看費後複利，補兩窗和回撤驗收。若無跨情境可重驗的優勢，交保留 ADD 及差距；若有則只交一套策略候選。
 
 沿原指定執行緒、原 Writer 和本單固定 INPUT 執行。依既有開發紀錄及 roadmap 自主解決可回復錯誤；第一組沒有勝出可沿本單明列替代路徑繼續，做到有明確候選，或交足以決定下一步的量化負結果。2017–2025 歷史研究，2026 封存。僅使用已有及合法免費資料。權限限本案研究、必要測試、成果與原單狀態，正式策略、正式帳本、排程、券商、交易與付費均不屬本案。交來源／結果 SHA、適用 CI、實際原生受理、模型配置及停止回執。
+
+## 成果來源候驗收
+
+research_result: RETAIN_ADD_AFTER_REPLACEMENT_ALLOCATION_AND_ODD_RANGE_STRESS
+development_accounts: 14
+full_same_profile_variant_accounts: 9
+additional_odd_limit_only_stress_accounts: 1
+add_111_exact_reproduction: true
+holdout_2026: SEALED
+runtime_plan_digest: 35bd5c3c6ed51d7e23da202de320bd0dce83d43b7f0f52698dbd61e645da12da
+runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
+
+[完整對照與裁定](REPORT.md)及[驗帳](REPLAY_AUDIT.json)已完成。001、011、111 各用同情境 ADD 與 0050；2022–2025 後段承接既有資產。保留原 ADD，高投報案例 001／011 9/9，2023 官方限價不足再做全期連續帳仍 9/9。資料缺口依[官方零股明細](ODD_LOTS.md)保存。
+
+分工使用現成已完成的原 Sol62 high Agent 接續查零股，另開同級獨立配置函數工作，與主 Writer 的逐日帳戶、換股時序、整合分開。原生派發、完成與實際配置均已核對，[回執](DELEGATION.json)。本機 599 項、17 項聚焦測試與套件核對均通過。

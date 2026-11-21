@@ -1,0 +1,2783 @@
+{
+  "historical_window": "2017-2025",
+  "holdout_2026": "SEALED",
+  "actual_queue_fill": "UNKNOWN",
+  "source_pins": {
+    "RESULTS/tw-b0-return-verification-and-improvement-20261121/CANDIDATE_AUDIT.json": "8efacd1461e4c58a4a0e5f85cabb76310c7cd93f4e69e14bef348c249080b79a",
+    "RESULTS/tw-193-longrun-robustness-alpha-20261117/account_identities.json": "06ad9cdd0d715570aff61f7bdce85ded37991d8c4177b94deb506b2ab85a15f8",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/market_source_receipts.json": "965c3995312af8c349321b258138427e2b57b0b00a526a9279739081b57ee291"
+  },
+  "account_archives": {
+    "ADD_001": {
+      "folder": "DATA/local/tw-b0-return-verification-and-improvement-20261121/ADD_001_full",
+      "complete_sha256": "f3fab5b91b1d2deb86d72ee594c9c03298d57121b888f8bdaf9476ea8546f182",
+      "verified_sha256": "46d2fc284628a251c7d8c89bce13c0aaa9c04bbe3ce49fdc233815d355db04a4",
+      "verified_files": {
+        "annual_returns.json": "c6dbcd64cb882b390b784b370a024b8876c880dae72ddb673aaf9067c22127c8",
+        "assumptions.json": "ffc36a6b69e86a654d1b538863632c6a7b3d6f84c3eab9fd96a62a7e5f9d707f",
+        "blocked_slots.csv": "7e500c6c8fda385d718ca0c2e0594053ec356f37150374a142e7406c556259f6",
+        "COMPLETE.json": "f3fab5b91b1d2deb86d72ee594c9c03298d57121b888f8bdaf9476ea8546f182",
+        "daily_account.csv": "1c819bb4a0bb892667c1ff15246fdde218883717c092b7f45d5c3da752aee7a6",
+        "drawdown_episodes.json": "1d34891e9efc3148a9fb10d400af6c99fbe4080f5b8704ab0edbe1535ddd9510",
+        "EXECUTION.json": "746fe433c0b949f82e3efaefde60c9e8a2530718b49260b7cfdab74b08181455",
+        "fills.csv.gz": "9241e0ef4f587df82dd0a3a2eb9d0b0a3f7fc0d7cd7ee5f6531abff0c5d3693a",
+        "holdings.csv.gz": "84e32d1b5a0d8afc15cdd725dfb9903955a5e1d5c53b1105f14a404bddc8a0b8",
+        "metrics.json": "576a21d67c29c585170ea230d1f1b310c967e3970375bca51c5ce3fd81c96e67",
+        "orders.csv.gz": "2852b709bc44d0181701df11e6af2b93d91dc21fd2716c4fe5011bfb68fb9ddc",
+        "pending_obligations.json": "c5d3e00432729cba86dd1baa23db648a547626cd1227f9dc112e44a72d463f32",
+        "preopen_state.csv.gz": "dd8397d5b6f3f4c2f8fc0dea6d11580427db7f0fe05309d7ee275f284fbf7885",
+        "reservation.csv": "2633a922442dd261286bc41299ece16446fef5f8d574dc43b9e5beac7791f621",
+        "result.pkl": "2e3fda95e525e67b9f3b43c13b5b767d299c8afd549b46c8f1b48176f6dfac37",
+        "risk_daily.csv": "df46733049c709dd6686935870bb77fd368adb46d0e7086e8219204d6d375180",
+        "settlements.csv": "e4945da9d2ce7b8cf151d1ba405fd5143edbdcdd383d5722b97f7a81ef333978",
+        "state.npz": "e47f2484bb0ac7ab2fc67d92436bcd2235dcc821d38c74f2db0fb2e4915759e4",
+        "stock_attribution.csv": "21ed1ee42daf90e4a6a7598018592812be2c2903139b02683d89e8dc3359b498",
+        "stock_weight_distribution.csv": "c0b843d74b95759c255dc12332e11d2f5ab5233e87aea5081e37b29b480a8efa"
+      }
+    },
+    "0050_001": {
+      "folder": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_001_v1",
+      "verified_files": {
+        "annual_returns.json": "857ceba62974c02a82773cabe30302759ba08c7ef47760409414be9ce807a405",
+        "assumptions.json": "207bf391f40d4c318c484de0d27fead5d6c1e521d2b944624a727f3e8151c860",
+        "COMPLETE.json": "d9583a6f0228916f64896ef366cf576f1cd67a13f443fd97df368b00c739861d",
+        "daily_account.csv": "be42992d5b2b1ccd3932fd5e0a7b9cf91171623be7fb8f6593704a90d4877a7e",
+        "drawdown_episodes.json": "92ae87667d23ee6a43e8006c9a09df7a7f84478124ff3646f4169cf044e1d303",
+        "EXECUTION.json": "9bae87b0f474eea750bf6231e6655c24b70c2fa5eb6f625908baf513c747576c",
+        "fills.csv.gz": "5b838227875d9f561f7a8a7500b4f45187b6caeddc7f1656119117935079159a",
+        "holdings.csv.gz": "e82745726b25fbf4a57feeb355b92f7bcb91ce675425cc00e7e866a3590043f5",
+        "metrics.json": "787328ed08a0b3aa800542855bdbcdeca7dc482c9277e397bc600664927cd425",
+        "orders.csv.gz": "d1d09a8d757eb529c69381311a223ae9a0d21793a21ee93fa436617586549388",
+        "own_completed_episodes.csv.gz": "9cc86d16d4313f265c47bea21293f49c229e5dbbaef54598cbe2549c04ac73bf",
+        "pending_obligations.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "risk_daily.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+        "settlements.csv": "4dfa25295647f965d998d48d33482d6ae1868713e0fe62e9dbc60fc53175e7db",
+        "state.npz": "58ed75f69cf1df0ec81415e1414b2bd15daef367590727a67a4e012479955c3d",
+        "stock_attribution.csv": "0f01c8df58611f2492fbc781cd7ec4afbb49dd2737817a8d9f63964a032115cf",
+        "stock_weight_distribution.csv": "76d038d012b9b9ca5f9ce3c12cf169c1b8c6b942b4d55c10d2f98ff5812f5562",
+        "us_clock.csv.gz": "aa19895f9a94988d628131679d08f9e36f66b8d5ee6fbef659bc8a4915b3fb86",
+        "us_source_receipts.json": "553261a5a336c60e59d085e7c330d4fc3cdce6fbf237fd22e8e19486890a552c"
+      },
+      "result_sha256": "fc2d58d8f416fd0fdf17288e39dab63055550a56d754ce2d7414001bf1b3f5df"
+    },
+    "ADD_011": {
+      "folder": "DATA/local/tw-b0-return-verification-and-improvement-20261121/ADD_011_full",
+      "complete_sha256": "4257a36611b8bf074d39a0ccbcc55af4c1ff7db7b876b94996b8485bf39aa023",
+      "verified_sha256": "299a4cdd97a76ec9dc81a9633ed04813f8efa324c714fad1c7536faaa5b6bf7d",
+      "verified_files": {
+        "annual_returns.json": "8ed06f49d22f924fc2aba127fab844644edd08358fd361813d8974d8c7aa781e",
+        "assumptions.json": "ffc36a6b69e86a654d1b538863632c6a7b3d6f84c3eab9fd96a62a7e5f9d707f",
+        "blocked_slots.csv": "cc5fcd2ca64c292a744f54a0e264509d0c7771123de7b4c5bf8f12f8a05db704",
+        "capacity.csv.gz": "3bf97fac87c5b22144e543de3cf703095fb744dfbf01c6a704cb7fd7c9a6cc9e",
+        "COMPLETE.json": "4257a36611b8bf074d39a0ccbcc55af4c1ff7db7b876b94996b8485bf39aa023",
+        "daily_account.csv": "ff65d9b8dfc50b1654cd033345a83d8028b5be3f5a849c480a38b00a12def7f8",
+        "drawdown_episodes.json": "0ea6b2f6785c6bc004c437ec5a4eecb95e6a23e08ea5ab1d5d255e923fcbbc22",
+        "EXECUTION.json": "cc095c06b7a0bdd040571d5b16ae0716d753359a515bd9c3befe7e591bd86968",
+        "fills.csv.gz": "f0460b7b47c3646616a6976a253f3356266ff224e45738e37e5dee3119b71083",
+        "holdings.csv.gz": "43186b662bcced70a73da5669281038c29ba9eaab1e690204cb477b4a36c08af",
+        "metrics.json": "cc129ff5e661bf84ccb1d3c576eac96dbedcb5a18ffd895c5ecbd1df79720b6f",
+        "orders.csv.gz": "55faecac4b3f94f4f504b23ece4016fc897a2a0be7d84997eaa9ed93c3598c89",
+        "pending_obligations.json": "ed658875aa11d4afb96c4bdaab0e8e86831d7a37642ce0d7c079a392ebc9465f",
+        "preopen_state.csv.gz": "af6e70b8c73362dedd540d1d2c5169353bfc1363b3cebc5d95efbe63a5ac6842",
+        "reservation.csv": "561d641e00c98be8ea978ce919bc31c55b7facc6c0547e0c665bc4d23ad120d4",
+        "result.pkl": "02f181e00e378398b440368be811cc8132b5d143e437998d60684c004d46e4dc",
+        "risk_daily.csv": "df46733049c709dd6686935870bb77fd368adb46d0e7086e8219204d6d375180",
+        "settlements.csv": "23c358eec6f32002de848e13630d24370b0122a9fbda0b6651a048dc1a148999",
+        "state.npz": "71a76d4844e781ebe5ce91c77ac9c6fe0553aa6dc7a9875911ba0f27410826af",
+        "stock_attribution.csv": "0efe41639ab829c2c70fcc11fd9916005f1f02f40dda274ec35af66fc3db4104",
+        "stock_weight_distribution.csv": "194680706a9c08805a74d2b2d7978e3aaa331fefdbcce1dd28cfcbee7ea15337"
+      }
+    },
+    "0050_011": {
+      "folder": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_011_v1",
+      "verified_files": {
+        "annual_returns.json": "301c9d318874d198c948da21259677a115c987886ed9dc895e2ce13f7d2e0730",
+        "assumptions.json": "207bf391f40d4c318c484de0d27fead5d6c1e521d2b944624a727f3e8151c860",
+        "COMPLETE.json": "0292235befbdabe099f1a28b9f0561284af1bf6a5b4f91d9870b8294994cefba",
+        "daily_account.csv": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+        "drawdown_episodes.json": "6d71acd60f3439d8caf3517e209021be0115b2d6f2963d3d8e538f64f740be5c",
+        "EXECUTION.json": "f5b78c3fa0b5fab155e435aafeb6677df8b91d5081390feb918b369974573a38",
+        "fills.csv.gz": "d64197f8a5bac9ee0269d974d247fb6d368a5aacb3e1ad76eb6f170a3942a864",
+        "holdings.csv.gz": "6805310d70de8aed378421bf2334641571c7aca2ba01ae392cebaa08dbb712dc",
+        "metrics.json": "48a9d541ed8f6c76dfcc299d123bf3ea71a5638a2d3dc0da394fd4569ecb66b6",
+        "orders.csv.gz": "da88d572f9add90c18d480ca728eb18ce6d4adab5ef1ebd2ccf9048eee32871f",
+        "own_completed_episodes.csv.gz": "9cc86d16d4313f265c47bea21293f49c229e5dbbaef54598cbe2549c04ac73bf",
+        "pending_obligations.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "preopen_capacity.csv.gz": "124b8c53b260c60a44693f0573bac262657834fe35f2f002c23b47421a415f28",
+        "risk_daily.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+        "settlements.csv": "896f07c5e2e95d67648eac7ad427a4ea2f2fcfa544d699d00da74c4f7e118d1c",
+        "state.npz": "8dd4cc1a0063cfce381364537b3bf67646107a0688c0de6a57b7208494115368",
+        "stock_attribution.csv": "81363003509b64c4218bcc0ed8079efcb5153136a29981647322983fb62363bf",
+        "stock_weight_distribution.csv": "ed028126bf7010130ed7bad6d4a12f5f1b469c76033b10f4848cdbea3ec87fd4",
+        "us_clock.csv.gz": "aa19895f9a94988d628131679d08f9e36f66b8d5ee6fbef659bc8a4915b3fb86",
+        "us_source_receipts.json": "553261a5a336c60e59d085e7c330d4fc3cdce6fbf237fd22e8e19486890a552c"
+      },
+      "result_sha256": "346329d4a10ddfa37651d51c951562754a1aa5b964ddea2acde33db8acd28fd3"
+    },
+    "ADD_111": {
+      "folder": "DATA/local/tw-b0-return-verification-and-improvement-20261121/ADD_111_full",
+      "complete_sha256": "b4fac034d407e2719658fae78d565285788d9af443c2e437b8884686c3f7bd68",
+      "verified_sha256": "3162f72be56560725884dc16839d4b25e0641abef6884e83415a1d2d77fede89",
+      "verified_files": {
+        "annual_returns.json": "dd7fa312b1a72145373132bef99fb3a73aeadf2c396ae4b4c1a8d93a8f478b82",
+        "assumptions.json": "ffc36a6b69e86a654d1b538863632c6a7b3d6f84c3eab9fd96a62a7e5f9d707f",
+        "blocked_slots.csv": "8bc4c73c249ffd73574bc904877b631f46d09cf6aa73e1900baadd8027ec47c5",
+        "capacity.csv.gz": "e446eba5108159feb3e728cb70fcb7e47ec66ddd75aee899f47f6fa0d8a6ce2b",
+        "COMPLETE.json": "b4fac034d407e2719658fae78d565285788d9af443c2e437b8884686c3f7bd68",
+        "daily_account.csv": "189845e933587935904d813a1ad8771b2794fd94c42a06346aac2695f596c4f9",
+        "drawdown_episodes.json": "b8cf9f59736db3d63a45fce13a57ee8e02f7c14b94838b2811950257795f3c68",
+        "EXECUTION.json": "bb24ee3d386c085538723ad52b0ed4dd6c3a2b42bc8af470233b1cc9dac347af",
+        "fills.csv.gz": "b078c70314e6d1c52bcc0479653e96267671c2b229f4e8d408fbd2bfe3b68b43",
+        "holdings.csv.gz": "19ed76803d4e3483b6c98560706da3b09139a440ec15bfd250fa4dc46e824a8c",
+        "metrics.json": "92bd384a4939d535823f1cbbcb3d3d429b96bac7d2a4cb0bd9dc528ebf3c0f48",
+        "orders.csv.gz": "0b418e98f9495b275e049a5dd7ee7e8aa6b81b39a0c2eff949e65c1de45bcbec",
+        "pending_obligations.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "preopen_state.csv.gz": "9a8a34d7288c36b1a6d6762707dda06c8d081f29675d24f4331d667d2d9dc904",
+        "reservation.csv": "950c075429761bc0b7cf02f1f005a58d2e89b0e8f055ee38c826240fbd69a8da",
+        "result.pkl": "7e56c8da2fdfd39d8128da3cad779b59e8224ad7375f0dd79832657bdb609d2d",
+        "risk_daily.csv": "df46733049c709dd6686935870bb77fd368adb46d0e7086e8219204d6d375180",
+        "settlements.csv": "c365e1327dc20d3fa1039a63980bec5683c3398075e10055eeaa48bb0914ec7f",
+        "state.npz": "6929e684c210c0ee97a54090a1d4780a14ec3e2fe1d738c0a04cfbf0f48adf42",
+        "stock_attribution.csv": "970944834566b36da423c4667c912c8378e761bdb5de0f0eb17da7672b029610",
+        "stock_weight_distribution.csv": "4bfd8c671ffe316df83453b92d3fb3ede105d34cb7bd881374a5623a12c17c4d"
+      }
+    },
+    "0050_111": {
+      "folder": "DATA/local/tw-193-repaired-baseline-risk-increment-20261116/benchmark_111_v1",
+      "verified_files": {
+        "annual_returns.json": "75043019f350d6d45b1a82e3ba031fbbcf4cf7d2b43c8cde3db7e7c4b55abbf7",
+        "assumptions.json": "207bf391f40d4c318c484de0d27fead5d6c1e521d2b944624a727f3e8151c860",
+        "COMPLETE.json": "be3abc2a1d85533b4e1dee6fa60390df4d55804195b69e46d75d32fc984a23c1",
+        "daily_account.csv": "38bcbcc54fbc407c317127f5ff83f8195d8b2905a6287112dde15fab25efce67",
+        "drawdown_episodes.json": "6d71acd60f3439d8caf3517e209021be0115b2d6f2963d3d8e538f64f740be5c",
+        "EXECUTION.json": "3c2b95ac7ccb047464b4b3121982408e71e1bd3975c1bbfcf40b7866cef476cb",
+        "fills.csv.gz": "2463ea84be9ef1198270f3f66995cf151069d99ff686e00b5b305f7d925bc914",
+        "holdings.csv.gz": "6bc94c89f27da8454a959c2ca8d73f5db9c280734dd4a4dd63a1bd82a5159692",
+        "metrics.json": "79cc437d4cf9a1cdf09d5e8b4badd31246a28bbc0da66562dfc6a9f230e41b55",
+        "orders.csv.gz": "13fb2963dd827d3a981f7a8595cf25cdeda267f663a9926dd2e6ae0c319e7f4c",
+        "own_completed_episodes.csv.gz": "9cc86d16d4313f265c47bea21293f49c229e5dbbaef54598cbe2549c04ac73bf",
+        "pending_obligations.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "preopen_capacity.csv.gz": "d7342100f4464d1ac26e5c3d56c656de349841d5ce2c79586da3ff3e6b620048",
+        "risk_daily.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+        "settlements.csv": "7dd8e0f0e8427c7a7e336ec1c465b8c6b6108255c64c67b266c714812f539350",
+        "state.npz": "6ba9b56c30ccfa1a6e69a153417ad1352007c04668ba31389044c11b7a03f311",
+        "stock_attribution.csv": "9b6c1937390398361e43be46140f2a07b422fd67ba479d04f5027ef8f109c6c0",
+        "stock_weight_distribution.csv": "40e1d57e0d0ed72a8f5295eb0db8eb62e8c486a671dd376fdf24340f6b413f7e",
+        "us_clock.csv.gz": "aa19895f9a94988d628131679d08f9e36f66b8d5ee6fbef659bc8a4915b3fb86",
+        "us_source_receipts.json": "553261a5a336c60e59d085e7c330d4fc3cdce6fbf237fd22e8e19486890a552c"
+      },
+      "result_sha256": "f8b867f0a4bba71a6ead86fd0ab35449b9a2d1e4b4057a0e0c08fd5602551363"
+    }
+  },
+  "inspected_official_archive_files": 349,
+  "selected_rule": "ADD 2023 six largest filled odd tickets per side plus 2019 two per side by saved model notional, and all three 0050_011 odd entry orders",
+  "historical_exchange_primary_sources": {
+    "6472": "https://www.tpex.org.tw/storage/eb_data/11212/11203028681.html",
+    "8454": "https://www.twse.com.tw/company/newlisting?response=html&yy=",
+    "8478": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0002000155.pdf",
+    "3406": "https://www.twse.com.tw/downloads/zh/about/company/annual_94.pdf"
+  },
+  "official_fresh_queries": [
+    {
+      "exchange": "TWSE",
+      "date": "2023-01-06",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.twse.com.tw/exchangeReport/TWTC7U?response=json&date=20230106&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:26.886673+00:00",
+      "http_status": 200,
+      "sha256": "466cd133b6f8e2e7025919687e4b7bf68ab6d245aed754564384c5cfb42508ed",
+      "bytes": 117066,
+      "title": "112年01月06日 盤中零股交易行情單",
+      "table_rows": 1161,
+      "quotes": [
+        {
+          "code": "1342",
+          "volume": 5241.0,
+          "last": 121.0,
+          "high": 124.0,
+          "low": 120.5,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "8341",
+          "volume": 10051.0,
+          "last": 169.0,
+          "high": 170.0,
+          "low": 166.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "8454",
+          "volume": 19859.0,
+          "last": 713.0,
+          "high": 727.0,
+          "low": 710.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "8996",
+          "volume": 6124.0,
+          "last": 185.5,
+          "high": 186.0,
+          "low": 183.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2023-01-12",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.twse.com.tw/exchangeReport/TWTC7U?response=json&date=20230112&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:27.378631+00:00",
+      "http_status": 200,
+      "sha256": "8915608b0dc45a4ceffeea6989eb56be3a181931778aac62f1802aa33b38f879",
+      "bytes": 118022,
+      "title": "112年01月12日 盤中零股交易行情單",
+      "table_rows": 1161,
+      "quotes": [
+        {
+          "code": "2404",
+          "volume": 45343.0,
+          "last": 199.0,
+          "high": 200.0,
+          "low": 196.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3704",
+          "volume": 31947.0,
+          "last": 36.7,
+          "high": 36.7,
+          "low": 36.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "8454",
+          "volume": 38128.0,
+          "last": 786.0,
+          "high": 798.0,
+          "low": 771.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "8996",
+          "volume": 12160.0,
+          "last": 182.5,
+          "high": 188.5,
+          "low": 182.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2023-02-01",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.twse.com.tw/exchangeReport/TWTC7U?response=json&date=20230201&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:27.719361+00:00",
+      "http_status": 200,
+      "sha256": "6b96001eae9e48dc14399c8d5d86b767af5239a8785b47e2cd4e46090473178f",
+      "bytes": 118767,
+      "title": "112年02月01日 盤中零股交易行情單",
+      "table_rows": 1162,
+      "quotes": [
+        {
+          "code": "8454",
+          "volume": 16905.0,
+          "last": 796.0,
+          "high": 800.0,
+          "low": 784.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-02-13",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F02%2F13&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:28.142959+00:00",
+      "http_status": 200,
+      "sha256": "11fec4b1ef3f7fa21a87c95e8e1777c248b3568198a29f9bcb14eda0169bd222",
+      "bytes": 96131,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 897,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 45421.0,
+          "last": 540.0,
+          "high": 545.0,
+          "low": 519.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-02-15",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F02%2F15&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:28.632878+00:00",
+      "http_status": 200,
+      "sha256": "d0a2dde1a0ca4da66b05dba022530b0b478ac0680410977863049ea9a0248aac",
+      "bytes": 95852,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 897,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 43182.0,
+          "last": 473.5,
+          "high": 476.5,
+          "low": 458.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-02-20",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F02%2F20&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:29.069860+00:00",
+      "http_status": 200,
+      "sha256": "6a5a7d3ea54f9134050c81d7ef60e214241808a60ee873e3e687dfc4b11f0576",
+      "bytes": 96223,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 893,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 22053.0,
+          "last": 495.0,
+          "high": 501.0,
+          "low": 494.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-03-16",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F03%2F16&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:29.504416+00:00",
+      "http_status": 200,
+      "sha256": "f4f7e6c189f3fd64b5f0a4efcd27b1ae9d13341936aa71658c84b9a527e80387",
+      "bytes": 96842,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 896,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 32947.0,
+          "last": 563.0,
+          "high": 579.0,
+          "low": 562.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-03-24",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F03%2F24&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:29.948394+00:00",
+      "http_status": 200,
+      "sha256": "53193ce86695c8eb06bda6dccd2ce4d48a6bf5b1451ef3f7f374dc7f28f1ad4f",
+      "bytes": 96920,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 896,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 52231.0,
+          "last": 698.0,
+          "high": 698.0,
+          "low": 658.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2023-04-10",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.twse.com.tw/exchangeReport/TWTC7U?response=json&date=20230410&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:30.411885+00:00",
+      "http_status": 200,
+      "sha256": "0be58f3bb4d1175080ad968c46de969377149b8c5e3c378a0f66f97c0feb78b5",
+      "bytes": 120410,
+      "title": "112年04月10日 盤中零股交易行情單",
+      "table_rows": 1167,
+      "quotes": [
+        {
+          "code": "2482",
+          "volume": 13997.0,
+          "last": 65.9,
+          "high": 66.9,
+          "low": 65.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "8478",
+          "volume": 4204.0,
+          "last": 527.0,
+          "high": 527.0,
+          "low": 513.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-04-12",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F04%2F12&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:30.852340+00:00",
+      "http_status": 200,
+      "sha256": "818f801cfffc74fb549071617b40d75d8e4ac3deb07ecfbe52da133edf81c041",
+      "bytes": 97036,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 895,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 33341.0,
+          "last": 799.0,
+          "high": 814.0,
+          "low": 790.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-04-18",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F04%2F18&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:31.373990+00:00",
+      "http_status": 200,
+      "sha256": "17e15d00ffa3c6e8fb3858407345f91146c1ea969461e5149b465e1d569f35ce",
+      "bytes": 97290,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 895,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 20081.0,
+          "last": 798.0,
+          "high": 808.0,
+          "low": 788.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TPEX",
+      "date": "2023-04-26",
+      "venue": "ODD_INTRADAY",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/oddQuote?date=2023%2F04%2F26&type=Daily&response=json",
+      "retrieved_utc": "2026-11-21T14:41:31.826718+00:00",
+      "http_status": 200,
+      "sha256": "386b89f46736904a418722041587d75b98cc08d4e46925fafdd916efce864b8f",
+      "bytes": 96151,
+      "title": "盤中零股每日收盤行情",
+      "table_rows": 895,
+      "quotes": [
+        {
+          "code": "6472",
+          "volume": 29293.0,
+          "last": 719.0,
+          "high": 720.0,
+          "low": 693.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2019-06-25",
+      "venue": "ODD_AFTERHOURS",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20190625&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:32.304777+00:00",
+      "http_status": 200,
+      "sha256": "1f7e7ec4b6017d9d4f62719e05ff387f5c48d82498605a088f463d4759abef1d",
+      "bytes": 84043,
+      "title": "108年06月25日 盤後零股交易行情單",
+      "table_rows": 1090,
+      "quotes": [
+        {
+          "code": "2461",
+          "volume": 5350.0,
+          "last": 19.0,
+          "high": 19.0,
+          "low": 19.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3035",
+          "volume": 2060.0,
+          "last": 48.35,
+          "high": 48.35,
+          "low": 48.35,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3406",
+          "volume": 3310.0,
+          "last": 375.5,
+          "high": 375.5,
+          "low": 375.5,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2019-06-26",
+      "venue": "ODD_AFTERHOURS",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20190626&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:32.693735+00:00",
+      "http_status": 200,
+      "sha256": "a5753196345349c509b65be8234631e8cca39cc88d2cf80ed2b4b8a1726bf539",
+      "bytes": 84216,
+      "title": "108年06月26日 盤後零股交易行情單",
+      "table_rows": 1089,
+      "quotes": [
+        {
+          "code": "1730",
+          "volume": 868.0,
+          "last": 91.0,
+          "high": 91.0,
+          "low": 91.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "2461",
+          "volume": 2820.0,
+          "last": 19.05,
+          "high": 19.05,
+          "low": 19.05,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3035",
+          "volume": 1935.0,
+          "last": 48.45,
+          "high": 48.45,
+          "low": 48.45,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3037",
+          "volume": 3214.0,
+          "last": 34.35,
+          "high": 34.35,
+          "low": 34.35,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3406",
+          "volume": 1276.0,
+          "last": 384.5,
+          "high": 384.5,
+          "low": 384.5,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2019-07-02",
+      "venue": "ODD_AFTERHOURS",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20190702&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:33.087956+00:00",
+      "http_status": 200,
+      "sha256": "04992f70c55b9015dc00ffb890d810630915b56633303f71d07a464703306d76",
+      "bytes": 85193,
+      "title": "108年07月02日 盤後零股交易行情單",
+      "table_rows": 1090,
+      "quotes": [
+        {
+          "code": "2379",
+          "volume": 7464.0,
+          "last": 244.0,
+          "high": 244.0,
+          "low": 244.0,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3406",
+          "volume": 3493.0,
+          "last": 439.0,
+          "high": 439.0,
+          "low": 439.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2019-07-05",
+      "venue": "ODD_AFTERHOURS",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20190705&selectType=ALL",
+      "retrieved_utc": "2026-11-21T14:41:33.484117+00:00",
+      "http_status": 200,
+      "sha256": "4a9f21fa966a247602d5a4249543b219b4458c0adaf136ff3b1c83b298641ffb",
+      "bytes": 84968,
+      "title": "108年07月05日 盤後零股交易行情單",
+      "table_rows": 1090,
+      "quotes": [
+        {
+          "code": "1762",
+          "volume": 2160.0,
+          "last": 35.5,
+          "high": 35.5,
+          "low": 35.5,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3017",
+          "volume": 4362.0,
+          "last": 40.65,
+          "high": 40.65,
+          "low": 40.65,
+          "status": "QUOTE_AVAILABLE"
+        },
+        {
+          "code": "3406",
+          "volume": 1397.0,
+          "last": 436.5,
+          "high": 436.5,
+          "low": 436.5,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2017-01-24",
+      "venue": "ODD_AFTERHOURS",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20170124&selectType=ALL",
+      "considered_utc": "2026-11-21T14:42:22.774511+00:00",
+      "http_status": 200,
+      "sha256": "6dd543d30e2be44f6d7c7b4c08e08a2244d7b6c8717e014bdf90467d6e7b0c6b",
+      "bytes": 76450,
+      "title": "106年01月24日 盤後零股交易行情單",
+      "table_rows": 989,
+      "quotes": [
+        {
+          "code": "0050",
+          "volume": 10104.0,
+          "last": 73.3,
+          "high": 73.3,
+          "low": 73.3,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK",
+      "retrieved_utc": "2026-11-21T14:42:22.981146+00:00"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2017-02-02",
+      "venue": "ODD_AFTERHOURS",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20170202&selectType=ALL",
+      "considered_utc": "2026-11-21T14:42:23.235497+00:00",
+      "http_status": 200,
+      "sha256": "2619218a4bf145b0ee2141266dc3090bda12fc37654f90fdb65efd8b71233345",
+      "bytes": 76725,
+      "title": "106年02月02日 盤後零股交易行情單",
+      "table_rows": 988,
+      "quotes": [
+        {
+          "code": "0050",
+          "volume": 15147.0,
+          "last": 73.1,
+          "high": 73.1,
+          "low": 73.1,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK",
+      "retrieved_utc": "2026-11-21T14:42:23.366994+00:00"
+    },
+    {
+      "exchange": "TWSE",
+      "date": "2017-02-03",
+      "venue": "ODD_AFTERHOURS",
+      "url": "https://www.twse.com.tw/exchangeReport/TWT53U?response=json&date=20170203&selectType=ALL",
+      "considered_utc": "2026-11-21T14:42:23.619947+00:00",
+      "http_status": 200,
+      "sha256": "39549dcc555ed03b6b72be41d864f36f0ca5fe22e614f31ddc6b9cd4b0962037",
+      "bytes": 76800,
+      "title": "106年02月03日 盤後零股交易行情單",
+      "table_rows": 988,
+      "quotes": [
+        {
+          "code": "0050",
+          "volume": 10194.0,
+          "last": 73.0,
+          "high": 73.0,
+          "low": 73.0,
+          "status": "QUOTE_AVAILABLE"
+        }
+      ],
+      "status": "OK",
+      "retrieved_utc": "2026-11-21T14:42:23.767937+00:00"
+    }
+  ],
+  "official_archive_only_coverage": {
+    "ADD_011": {
+      "all": {
+        "orders": 5510,
+        "fills": 3340,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 5100,
+          "QUOTE_AVAILABLE": 399,
+          "NO_MARKET_TRADE": 11
+        },
+        "known_orders": 410,
+        "known_fills": 171,
+        "unknown_fills": 3169,
+        "filled_gross_twd": 191512210.1,
+        "covered_filled_gross_twd": 6409441.01,
+        "intent_gross_twd": 300262772.53,
+        "covered_intent_gross_twd": 15130106.04,
+        "model_price_outside_range": 152,
+        "quoted_fills_limit_range_excluded": 10,
+        "quoted_fills_last_price_excluded": 12,
+        "filled_rows_full_market_volume_short": 23,
+        "filled_rows_5pct_short": 135
+      },
+      "BUY": {
+        "orders": 2617,
+        "fills": 1390,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 2421,
+          "QUOTE_AVAILABLE": 194,
+          "NO_MARKET_TRADE": 2
+        },
+        "known_orders": 196,
+        "known_fills": 72,
+        "unknown_fills": 1318,
+        "filled_gross_twd": 79134336.69999999,
+        "covered_filled_gross_twd": 2561043.26,
+        "intent_gross_twd": 143998466.66,
+        "covered_intent_gross_twd": 8050480.619999999,
+        "model_price_outside_range": 67,
+        "quoted_fills_limit_range_excluded": 3,
+        "quoted_fills_last_price_excluded": 4,
+        "filled_rows_full_market_volume_short": 11,
+        "filled_rows_5pct_short": 54
+      },
+      "SELL": {
+        "orders": 2893,
+        "fills": 1950,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 2679,
+          "QUOTE_AVAILABLE": 205,
+          "NO_MARKET_TRADE": 9
+        },
+        "known_orders": 214,
+        "known_fills": 99,
+        "unknown_fills": 1851,
+        "filled_gross_twd": 112377873.4,
+        "covered_filled_gross_twd": 3848397.7500000005,
+        "intent_gross_twd": 156264305.87,
+        "covered_intent_gross_twd": 7079625.42,
+        "model_price_outside_range": 85,
+        "quoted_fills_limit_range_excluded": 7,
+        "quoted_fills_last_price_excluded": 8,
+        "filled_rows_full_market_volume_short": 12,
+        "filled_rows_5pct_short": 81
+      },
+      "pivotal": {
+        "orders": 16,
+        "fills": 16,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 16
+        },
+        "known_orders": 0,
+        "known_fills": 0,
+        "unknown_fills": 16,
+        "filled_gross_twd": 6991697.5,
+        "covered_filled_gross_twd": 0.0,
+        "intent_gross_twd": 6954521.0,
+        "covered_intent_gross_twd": 0.0,
+        "model_price_outside_range": 0,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      }
+    },
+    "0050_011": {
+      "all": {
+        "orders": 3,
+        "fills": 2,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 3
+        },
+        "known_orders": 0,
+        "known_fills": 0,
+        "unknown_fills": 2,
+        "filled_gross_twd": 46786.2,
+        "covered_filled_gross_twd": 0.0,
+        "intent_gross_twd": 89843.4,
+        "covered_intent_gross_twd": 0.0,
+        "model_price_outside_range": 0,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      },
+      "BUY": {
+        "orders": 3,
+        "fills": 2,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 3
+        },
+        "known_orders": 0,
+        "known_fills": 0,
+        "unknown_fills": 2,
+        "filled_gross_twd": 46786.2,
+        "covered_filled_gross_twd": 0.0,
+        "intent_gross_twd": 89843.4,
+        "covered_intent_gross_twd": 0.0,
+        "model_price_outside_range": 0,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      },
+      "SELL": {
+        "orders": 0,
+        "fills": 0,
+        "order_source_status": {},
+        "known_orders": 0,
+        "known_fills": 0,
+        "unknown_fills": 0,
+        "filled_gross_twd": 0.0,
+        "covered_filled_gross_twd": 0.0,
+        "intent_gross_twd": 0.0,
+        "covered_intent_gross_twd": 0.0,
+        "model_price_outside_range": 0,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      },
+      "pivotal": {
+        "orders": 0,
+        "fills": 0,
+        "order_source_status": {},
+        "known_orders": 0,
+        "known_fills": 0,
+        "unknown_fills": 0,
+        "filled_gross_twd": 0.0,
+        "covered_filled_gross_twd": 0.0,
+        "intent_gross_twd": 0.0,
+        "covered_intent_gross_twd": 0.0,
+        "model_price_outside_range": 0,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      }
+    }
+  },
+  "coverage": {
+    "ADD_011": {
+      "all": {
+        "orders": 5510,
+        "fills": 3340,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 5068,
+          "QUOTE_AVAILABLE": 431,
+          "NO_MARKET_TRADE": 11
+        },
+        "known_orders": 442,
+        "known_fills": 196,
+        "unknown_fills": 3144,
+        "filled_gross_twd": 191512210.1,
+        "covered_filled_gross_twd": 13944609.459999999,
+        "intent_gross_twd": 300262772.53,
+        "covered_intent_gross_twd": 22882127.240000002,
+        "model_price_outside_range": 162,
+        "quoted_fills_limit_range_excluded": 11,
+        "quoted_fills_last_price_excluded": 18,
+        "filled_rows_full_market_volume_short": 23,
+        "filled_rows_5pct_short": 147
+      },
+      "BUY": {
+        "orders": 2617,
+        "fills": 1390,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 2406,
+          "QUOTE_AVAILABLE": 209,
+          "NO_MARKET_TRADE": 2
+        },
+        "known_orders": 211,
+        "known_fills": 82,
+        "unknown_fills": 1308,
+        "filled_gross_twd": 79134336.69999999,
+        "covered_filled_gross_twd": 5838790.56,
+        "intent_gross_twd": 143998466.66,
+        "covered_intent_gross_twd": 11533391.57,
+        "model_price_outside_range": 72,
+        "quoted_fills_limit_range_excluded": 3,
+        "quoted_fills_last_price_excluded": 7,
+        "filled_rows_full_market_volume_short": 11,
+        "filled_rows_5pct_short": 58
+      },
+      "SELL": {
+        "orders": 2893,
+        "fills": 1950,
+        "order_source_status": {
+          "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 2662,
+          "QUOTE_AVAILABLE": 222,
+          "NO_MARKET_TRADE": 9
+        },
+        "known_orders": 231,
+        "known_fills": 114,
+        "unknown_fills": 1836,
+        "filled_gross_twd": 112377873.4,
+        "covered_filled_gross_twd": 8105818.899999999,
+        "intent_gross_twd": 156264305.87,
+        "covered_intent_gross_twd": 11348735.670000002,
+        "model_price_outside_range": 90,
+        "quoted_fills_limit_range_excluded": 8,
+        "quoted_fills_last_price_excluded": 11,
+        "filled_rows_full_market_volume_short": 12,
+        "filled_rows_5pct_short": 89
+      },
+      "pivotal": {
+        "orders": 16,
+        "fills": 16,
+        "order_source_status": {
+          "QUOTE_AVAILABLE": 16
+        },
+        "known_orders": 16,
+        "known_fills": 16,
+        "unknown_fills": 0,
+        "filled_gross_twd": 6991697.5,
+        "covered_filled_gross_twd": 6991697.5,
+        "intent_gross_twd": 6954521.0,
+        "covered_intent_gross_twd": 6954521.0,
+        "model_price_outside_range": 6,
+        "quoted_fills_limit_range_excluded": 1,
+        "quoted_fills_last_price_excluded": 5,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 5
+      }
+    },
+    "0050_011": {
+      "all": {
+        "orders": 3,
+        "fills": 2,
+        "order_source_status": {
+          "QUOTE_AVAILABLE": 3
+        },
+        "known_orders": 3,
+        "known_fills": 2,
+        "unknown_fills": 0,
+        "filled_gross_twd": 46786.2,
+        "covered_filled_gross_twd": 46786.2,
+        "intent_gross_twd": 89843.4,
+        "covered_intent_gross_twd": 89843.4,
+        "model_price_outside_range": 2,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      },
+      "BUY": {
+        "orders": 3,
+        "fills": 2,
+        "order_source_status": {
+          "QUOTE_AVAILABLE": 3
+        },
+        "known_orders": 3,
+        "known_fills": 2,
+        "unknown_fills": 0,
+        "filled_gross_twd": 46786.2,
+        "covered_filled_gross_twd": 46786.2,
+        "intent_gross_twd": 89843.4,
+        "covered_intent_gross_twd": 89843.4,
+        "model_price_outside_range": 2,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      },
+      "SELL": {
+        "orders": 0,
+        "fills": 0,
+        "order_source_status": {},
+        "known_orders": 0,
+        "known_fills": 0,
+        "unknown_fills": 0,
+        "filled_gross_twd": 0.0,
+        "covered_filled_gross_twd": 0.0,
+        "intent_gross_twd": 0.0,
+        "covered_intent_gross_twd": 0.0,
+        "model_price_outside_range": 0,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      },
+      "pivotal": {
+        "orders": 0,
+        "fills": 0,
+        "order_source_status": {},
+        "known_orders": 0,
+        "known_fills": 0,
+        "unknown_fills": 0,
+        "filled_gross_twd": 0.0,
+        "covered_filled_gross_twd": 0.0,
+        "intent_gross_twd": 0.0,
+        "covered_intent_gross_twd": 0.0,
+        "model_price_outside_range": 0,
+        "quoted_fills_limit_range_excluded": 0,
+        "quoted_fills_last_price_excluded": 0,
+        "filled_rows_full_market_volume_short": 0,
+        "filled_rows_5pct_short": 0
+      }
+    }
+  },
+  "by_year": {
+    "ADD_011": {
+      "2017": {
+        "all": {
+          "orders": 575,
+          "fills": 225,
+          "order_source_status": {
+            "QUOTE_AVAILABLE": 360,
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 204,
+            "NO_MARKET_TRADE": 11
+          },
+          "known_orders": 371,
+          "known_fills": 146,
+          "unknown_fills": 79,
+          "filled_gross_twd": 7759688.359999999,
+          "covered_filled_gross_twd": 5126127.81,
+          "intent_gross_twd": 19634772.240000002,
+          "covered_intent_gross_twd": 12541188.44,
+          "model_price_outside_range": 133,
+          "quoted_fills_limit_range_excluded": 8,
+          "quoted_fills_last_price_excluded": 8,
+          "filled_rows_full_market_volume_short": 18,
+          "filled_rows_5pct_short": 117
+        },
+        "BUY": {
+          "orders": 289,
+          "fills": 99,
+          "order_source_status": {
+            "QUOTE_AVAILABLE": 180,
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 107,
+            "NO_MARKET_TRADE": 2
+          },
+          "known_orders": 182,
+          "known_fills": 65,
+          "unknown_fills": 34,
+          "filled_gross_twd": 3320201.06,
+          "covered_filled_gross_twd": 2201820.61,
+          "intent_gross_twd": 10758922.370000001,
+          "covered_intent_gross_twd": 6689272.069999999,
+          "model_price_outside_range": 61,
+          "quoted_fills_limit_range_excluded": 2,
+          "quoted_fills_last_price_excluded": 2,
+          "filled_rows_full_market_volume_short": 8,
+          "filled_rows_5pct_short": 48
+        },
+        "SELL": {
+          "orders": 286,
+          "fills": 126,
+          "order_source_status": {
+            "QUOTE_AVAILABLE": 180,
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 97,
+            "NO_MARKET_TRADE": 9
+          },
+          "known_orders": 189,
+          "known_fills": 81,
+          "unknown_fills": 45,
+          "filled_gross_twd": 4439487.300000001,
+          "covered_filled_gross_twd": 2924307.2,
+          "intent_gross_twd": 8875849.870000001,
+          "covered_intent_gross_twd": 5851916.37,
+          "model_price_outside_range": 72,
+          "quoted_fills_limit_range_excluded": 6,
+          "quoted_fills_last_price_excluded": 6,
+          "filled_rows_full_market_volume_short": 10,
+          "filled_rows_5pct_short": 69
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2018": {
+        "all": {
+          "orders": 709,
+          "fills": 305,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 685,
+            "QUOTE_AVAILABLE": 24
+          },
+          "known_orders": 24,
+          "known_fills": 13,
+          "unknown_fills": 292,
+          "filled_gross_twd": 13958419.879999999,
+          "covered_filled_gross_twd": 938063.4,
+          "intent_gross_twd": 33190219.55,
+          "covered_intent_gross_twd": 2199190.9,
+          "model_price_outside_range": 13,
+          "quoted_fills_limit_range_excluded": 1,
+          "quoted_fills_last_price_excluded": 1,
+          "filled_rows_full_market_volume_short": 4,
+          "filled_rows_5pct_short": 13
+        },
+        "BUY": {
+          "orders": 338,
+          "fills": 125,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 328,
+            "QUOTE_AVAILABLE": 10
+          },
+          "known_orders": 10,
+          "known_fills": 5,
+          "unknown_fills": 120,
+          "filled_gross_twd": 5648122.28,
+          "covered_filled_gross_twd": 313180.9,
+          "intent_gross_twd": 17312298.35,
+          "covered_intent_gross_twd": 1273320.2,
+          "model_price_outside_range": 5,
+          "quoted_fills_limit_range_excluded": 1,
+          "quoted_fills_last_price_excluded": 1,
+          "filled_rows_full_market_volume_short": 3,
+          "filled_rows_5pct_short": 5
+        },
+        "SELL": {
+          "orders": 371,
+          "fills": 180,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 357,
+            "QUOTE_AVAILABLE": 14
+          },
+          "known_orders": 14,
+          "known_fills": 8,
+          "unknown_fills": 172,
+          "filled_gross_twd": 8310297.6,
+          "covered_filled_gross_twd": 624882.5,
+          "intent_gross_twd": 15877921.199999997,
+          "covered_intent_gross_twd": 925870.7000000001,
+          "model_price_outside_range": 8,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 1,
+          "filled_rows_5pct_short": 8
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2019": {
+        "all": {
+          "orders": 755,
+          "fills": 289,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 742,
+            "QUOTE_AVAILABLE": 13
+          },
+          "known_orders": 13,
+          "known_fills": 7,
+          "unknown_fills": 282,
+          "filled_gross_twd": 13474840.5,
+          "covered_filled_gross_twd": 1260820.6,
+          "intent_gross_twd": 33970228.0,
+          "covered_intent_gross_twd": 1499262.75,
+          "model_price_outside_range": 7,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 7
+        },
+        "BUY": {
+          "orders": 368,
+          "fills": 118,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 360,
+            "QUOTE_AVAILABLE": 8
+          },
+          "known_orders": 8,
+          "known_fills": 4,
+          "unknown_fills": 114,
+          "filled_gross_twd": 5665740.9,
+          "covered_filled_gross_twd": 653798.8,
+          "intent_gross_twd": 16809909.450000003,
+          "covered_intent_gross_twd": 828912.95,
+          "model_price_outside_range": 4,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 4
+        },
+        "SELL": {
+          "orders": 387,
+          "fills": 171,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 382,
+            "QUOTE_AVAILABLE": 5
+          },
+          "known_orders": 5,
+          "known_fills": 3,
+          "unknown_fills": 168,
+          "filled_gross_twd": 7809099.6,
+          "covered_filled_gross_twd": 607021.8,
+          "intent_gross_twd": 17160318.55,
+          "covered_intent_gross_twd": 670349.8,
+          "model_price_outside_range": 3,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 3
+        },
+        "pivotal": {
+          "orders": 4,
+          "fills": 4,
+          "order_source_status": {
+            "QUOTE_AVAILABLE": 4
+          },
+          "known_orders": 4,
+          "known_fills": 4,
+          "unknown_fills": 0,
+          "filled_gross_twd": 1148814.0,
+          "covered_filled_gross_twd": 1148814.0,
+          "intent_gross_twd": 1149948.0,
+          "covered_intent_gross_twd": 1149948.0,
+          "model_price_outside_range": 4,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 4
+        }
+      },
+      "2020": {
+        "all": {
+          "orders": 522,
+          "fills": 267,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 511,
+            "QUOTE_AVAILABLE": 11
+          },
+          "known_orders": 11,
+          "known_fills": 8,
+          "unknown_fills": 259,
+          "filled_gross_twd": 11934306.15,
+          "covered_filled_gross_twd": 179194.30000000002,
+          "intent_gross_twd": 23779944.95,
+          "covered_intent_gross_twd": 231900.05000000002,
+          "model_price_outside_range": 5,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 1,
+          "filled_rows_full_market_volume_short": 1,
+          "filled_rows_5pct_short": 5
+        },
+        "BUY": {
+          "orders": 228,
+          "fills": 102,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 225,
+            "QUOTE_AVAILABLE": 3
+          },
+          "known_orders": 3,
+          "known_fills": 1,
+          "unknown_fills": 101,
+          "filled_gross_twd": 4776509.6,
+          "covered_filled_gross_twd": 33324.299999999996,
+          "intent_gross_twd": 10913381.850000001,
+          "covered_intent_gross_twd": 75170.9,
+          "model_price_outside_range": 1,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 1
+        },
+        "SELL": {
+          "orders": 294,
+          "fills": 165,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 286,
+            "QUOTE_AVAILABLE": 8
+          },
+          "known_orders": 8,
+          "known_fills": 7,
+          "unknown_fills": 158,
+          "filled_gross_twd": 7157796.549999999,
+          "covered_filled_gross_twd": 145870.0,
+          "intent_gross_twd": 12866563.1,
+          "covered_intent_gross_twd": 156729.15,
+          "model_price_outside_range": 4,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 1,
+          "filled_rows_full_market_volume_short": 1,
+          "filled_rows_5pct_short": 4
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2021": {
+        "all": {
+          "orders": 665,
+          "fills": 517,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 661,
+            "QUOTE_AVAILABLE": 4
+          },
+          "known_orders": 4,
+          "known_fills": 4,
+          "unknown_fills": 513,
+          "filled_gross_twd": 28181498.010000005,
+          "covered_filled_gross_twd": 166055.50000000003,
+          "intent_gross_twd": 33565647.43,
+          "covered_intent_gross_twd": 157826.65,
+          "model_price_outside_range": 1,
+          "quoted_fills_limit_range_excluded": 1,
+          "quoted_fills_last_price_excluded": 2,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 320,
+          "fills": 230,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 319,
+            "QUOTE_AVAILABLE": 1
+          },
+          "known_orders": 1,
+          "known_fills": 1,
+          "unknown_fills": 229,
+          "filled_gross_twd": 11994856.360000001,
+          "covered_filled_gross_twd": 12717.45,
+          "intent_gross_twd": 15851395.940000001,
+          "covered_intent_gross_twd": 12717.45,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 1,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 345,
+          "fills": 287,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 342,
+            "QUOTE_AVAILABLE": 3
+          },
+          "known_orders": 3,
+          "known_fills": 3,
+          "unknown_fills": 284,
+          "filled_gross_twd": 16186641.65,
+          "covered_filled_gross_twd": 153338.05000000002,
+          "intent_gross_twd": 17714251.490000002,
+          "covered_intent_gross_twd": 145109.19999999998,
+          "model_price_outside_range": 1,
+          "quoted_fills_limit_range_excluded": 1,
+          "quoted_fills_last_price_excluded": 1,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2022": {
+        "all": {
+          "orders": 697,
+          "fills": 538,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 697
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 538,
+          "filled_gross_twd": 20549917.66,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 27187522.96,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 340,
+          "fills": 237,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 340
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 237,
+          "filled_gross_twd": 9853577.25,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 14270325.6,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 357,
+          "fills": 301,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 357
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 301,
+          "filled_gross_twd": 10696340.41,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 12917197.36,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2023": {
+        "all": {
+          "orders": 620,
+          "fills": 455,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 601,
+            "QUOTE_AVAILABLE": 19
+          },
+          "known_orders": 19,
+          "known_fills": 18,
+          "unknown_fills": 437,
+          "filled_gross_twd": 26111428.14,
+          "covered_filled_gross_twd": 6274347.85,
+          "intent_gross_twd": 34915483.650000006,
+          "covered_intent_gross_twd": 6252758.45,
+          "model_price_outside_range": 3,
+          "quoted_fills_limit_range_excluded": 1,
+          "quoted_fills_last_price_excluded": 6,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 5
+        },
+        "BUY": {
+          "orders": 303,
+          "fills": 185,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 296,
+            "QUOTE_AVAILABLE": 7
+          },
+          "known_orders": 7,
+          "known_fills": 6,
+          "unknown_fills": 179,
+          "filled_gross_twd": 9681189.149999999,
+          "covered_filled_gross_twd": 2623948.5,
+          "intent_gross_twd": 15930169.7,
+          "covered_intent_gross_twd": 2653998.0,
+          "model_price_outside_range": 1,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 3,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 317,
+          "fills": 270,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 305,
+            "QUOTE_AVAILABLE": 12
+          },
+          "known_orders": 12,
+          "known_fills": 12,
+          "unknown_fills": 258,
+          "filled_gross_twd": 16430238.99,
+          "covered_filled_gross_twd": 3650399.35,
+          "intent_gross_twd": 18985313.95,
+          "covered_intent_gross_twd": 3598760.45,
+          "model_price_outside_range": 2,
+          "quoted_fills_limit_range_excluded": 1,
+          "quoted_fills_last_price_excluded": 3,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 5
+        },
+        "pivotal": {
+          "orders": 12,
+          "fills": 12,
+          "order_source_status": {
+            "QUOTE_AVAILABLE": 12
+          },
+          "known_orders": 12,
+          "known_fills": 12,
+          "unknown_fills": 0,
+          "filled_gross_twd": 5842883.5,
+          "covered_filled_gross_twd": 5842883.5,
+          "intent_gross_twd": 5804573.0,
+          "covered_intent_gross_twd": 5804573.0,
+          "model_price_outside_range": 2,
+          "quoted_fills_limit_range_excluded": 1,
+          "quoted_fills_last_price_excluded": 5,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 1
+        }
+      },
+      "2024": {
+        "all": {
+          "orders": 463,
+          "fills": 357,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 463
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 357,
+          "filled_gross_twd": 28168565.65,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 36132558.1,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 201,
+          "fills": 134,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 201
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 134,
+          "filled_gross_twd": 11242153.05,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 15828385.8,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 262,
+          "fills": 223,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 262
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 223,
+          "filled_gross_twd": 16926412.6,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 20304172.3,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2025": {
+        "all": {
+          "orders": 504,
+          "fills": 387,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 504
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 387,
+          "filled_gross_twd": 41373545.75,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 57886395.65,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 230,
+          "fills": 160,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 230
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 160,
+          "filled_gross_twd": 16951987.050000004,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 26323677.6,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 274,
+          "fills": 227,
+          "order_source_status": {
+            "UNKNOWN_NO_EXACT_OFFICIAL_ROW": 274
+          },
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 227,
+          "filled_gross_twd": 24421558.7,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 31562718.05,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      }
+    },
+    "0050_011": {
+      "2017": {
+        "all": {
+          "orders": 3,
+          "fills": 2,
+          "order_source_status": {
+            "QUOTE_AVAILABLE": 3
+          },
+          "known_orders": 3,
+          "known_fills": 2,
+          "unknown_fills": 0,
+          "filled_gross_twd": 46786.2,
+          "covered_filled_gross_twd": 46786.2,
+          "intent_gross_twd": 89843.4,
+          "covered_intent_gross_twd": 89843.4,
+          "model_price_outside_range": 2,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 3,
+          "fills": 2,
+          "order_source_status": {
+            "QUOTE_AVAILABLE": 3
+          },
+          "known_orders": 3,
+          "known_fills": 2,
+          "unknown_fills": 0,
+          "filled_gross_twd": 46786.2,
+          "covered_filled_gross_twd": 46786.2,
+          "intent_gross_twd": 89843.4,
+          "covered_intent_gross_twd": 89843.4,
+          "model_price_outside_range": 2,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2018": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2019": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2020": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2021": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2022": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2023": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2024": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      },
+      "2025": {
+        "all": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "BUY": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "SELL": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        },
+        "pivotal": {
+          "orders": 0,
+          "fills": 0,
+          "order_source_status": {},
+          "known_orders": 0,
+          "known_fills": 0,
+          "unknown_fills": 0,
+          "filled_gross_twd": 0.0,
+          "covered_filled_gross_twd": 0.0,
+          "intent_gross_twd": 0.0,
+          "covered_intent_gross_twd": 0.0,
+          "model_price_outside_range": 0,
+          "quoted_fills_limit_range_excluded": 0,
+          "quoted_fills_last_price_excluded": 0,
+          "filled_rows_full_market_volume_short": 0,
+          "filled_rows_5pct_short": 0
+        }
+      }
+    }
+  },
+  "annual_same_profile": {
+    "001": {
+      "2017": {
+        "add_start_nav": 1000000.0,
+        "add_end_nav": 1270087.33316255,
+        "add_return": 0.2700873331625502,
+        "benchmark_start_nav": 1000000.0,
+        "benchmark_end_nav": 1174670.63159269,
+        "benchmark_return": 0.17467063159269003,
+        "excess_pp": 9.541670156986015,
+        "add_end_nav_margin_twd": 95416.7015698601
+      },
+      "2018": {
+        "add_start_nav": 1270087.33316255,
+        "add_end_nav": 1444664.0494362786,
+        "add_return": 0.1374525292201978,
+        "benchmark_start_nav": 1174670.63159269,
+        "benchmark_end_nav": 1116732.322162345,
+        "benchmark_return": -0.04932302542695621,
+        "excess_pp": 18.6775554647154,
+        "add_end_nav_margin_twd": 237221.2661017601
+      },
+      "2019": {
+        "add_start_nav": 1444664.0494362786,
+        "add_end_nav": 1946736.0057162596,
+        "add_return": 0.34753544014325977,
+        "benchmark_start_nav": 1116732.322162345,
+        "benchmark_end_nav": 1490579.7263847305,
+        "benchmark_return": 0.33476903713013284,
+        "excess_pp": 1.2766403013126926,
+        "add_end_nav_margin_twd": 18443.16347367922
+      },
+      "2020": {
+        "add_start_nav": 1946736.0057162596,
+        "add_end_nav": 6616880.941581516,
+        "add_return": 2.398961606582592,
+        "benchmark_start_nav": 1490579.7263847305,
+        "benchmark_end_nav": 1954272.9471489822,
+        "benchmark_return": 0.3110824684895579,
+        "excess_pp": 208.7879138093034,
+        "add_end_nav_margin_twd": 4064549.49370954
+      },
+      "2021": {
+        "add_start_nav": 6616880.941581516,
+        "add_end_nav": 20097414.613683637,
+        "add_return": 2.037294276732159,
+        "benchmark_start_nav": 1954272.9471489822,
+        "benchmark_end_nav": 2382390.1838717633,
+        "benchmark_return": 0.21906726864706672,
+        "excess_pp": 181.82270080850924,
+        "add_end_nav_margin_twd": 12030991.637267027
+      },
+      "2022": {
+        "add_start_nav": 20097414.613683637,
+        "add_end_nav": 23969888.33395148,
+        "add_return": 0.1926851684510309,
+        "benchmark_start_nav": 2382390.1838717633,
+        "benchmark_end_nav": 1873477.1413010505,
+        "benchmark_return": -0.2136144809594741,
+        "excess_pp": 40.6299649410505,
+        "add_end_nav_margin_twd": 8165572.511597224
+      },
+      "2023": {
+        "add_start_nav": 23969888.33395148,
+        "add_end_nav": 33443197.153655045,
+        "add_return": 0.39521706099420406,
+        "benchmark_start_nav": 1873477.1413010505,
+        "benchmark_end_nav": 2388562.619665899,
+        "benchmark_return": 0.2749355553957511,
+        "excess_pp": 12.028150559845297,
+        "add_end_nav_margin_twd": 2883134.257834479
+      },
+      "2024": {
+        "add_start_nav": 33443197.153655045,
+        "add_end_nav": 55602758.31109999,
+        "add_return": 0.6626029519735408,
+        "benchmark_start_nav": 2388562.619665899,
+        "benchmark_end_nav": 3549737.9450451247,
+        "benchmark_return": 0.48613978792887824,
+        "excess_pp": 17.646316404466255,
+        "add_end_nav_margin_twd": 5901492.385503419
+      },
+      "2025": {
+        "add_start_nav": 55602758.31109999,
+        "add_end_nav": 81876811.92854041,
+        "add_return": 0.4725314789319601,
+        "benchmark_start_nav": 3549737.9450451247,
+        "benchmark_end_nav": 4857588.184068562,
+        "benchmark_return": 0.36843571533188557,
+        "excess_pp": 10.409576360007456,
+        "add_end_nav_margin_twd": 5788011.584664345
+      }
+    },
+    "011": {
+      "2017": {
+        "add_start_nav": 1000000.0,
+        "add_end_nav": 1270087.33316255,
+        "add_return": 0.2700873331625502,
+        "benchmark_start_nav": 1000000.0,
+        "benchmark_end_nav": 1158072.4910152361,
+        "benchmark_return": 0.15807249101523602,
+        "excess_pp": 11.201484214731416,
+        "add_end_nav_margin_twd": 112014.84214731399
+      },
+      "2018": {
+        "add_start_nav": 1270087.33316255,
+        "add_end_nav": 1444664.0494362786,
+        "add_return": 0.1374525292201978,
+        "benchmark_start_nav": 1158072.4910152361,
+        "benchmark_end_nav": 1100930.0950251173,
+        "benchmark_return": -0.04934267624302546,
+        "excess_pp": 18.679520546322326,
+        "add_end_nav_margin_twd": 237246.2243543358
+      },
+      "2019": {
+        "add_start_nav": 1444664.0494362786,
+        "add_end_nav": 1946218.0847462595,
+        "add_return": 0.3471769339769284,
+        "benchmark_start_nav": 1100930.0950251173,
+        "benchmark_end_nav": 1469641.8614192721,
+        "benchmark_return": 0.3349093353522532,
+        "excess_pp": 1.2267598624675191,
+        "add_end_nav_margin_twd": 17722.558705982054
+      },
+      "2020": {
+        "add_start_nav": 1946218.0847462595,
+        "add_end_nav": 6733103.828168758,
+        "add_return": 2.4595834253829754,
+        "benchmark_start_nav": 1469641.8614192721,
+        "benchmark_end_nav": 1926965.2092932626,
+        "benchmark_return": 0.31118013162223157,
+        "excess_pp": 214.84032937607438,
+        "add_end_nav_margin_twd": 4181261.3436455904
+      },
+      "2021": {
+        "add_start_nav": 6733103.828168758,
+        "add_end_nav": 21213060.147852488,
+        "add_return": 2.1505618640700406,
+        "benchmark_start_nav": 1926965.2092932626,
+        "benchmark_end_nav": 2349201.289557557,
+        "benchmark_return": 0.21911972163688143,
+        "excess_pp": 193.1442142433159,
+        "add_end_nav_margin_twd": 13004600.483103171
+      },
+      "2022": {
+        "add_start_nav": 21213060.147852488,
+        "add_end_nav": 24740962.721521355,
+        "add_return": 0.16630804556626,
+        "benchmark_start_nav": 2349201.289557557,
+        "benchmark_end_nav": 1847279.316185632,
+        "benchmark_return": -0.21365643531825906,
+        "excess_pp": 37.996448088451906,
+        "add_end_nav_margin_twd": 8060209.387050852
+      },
+      "2023": {
+        "add_start_nav": 24740962.721521355,
+        "add_end_nav": 31722137.82208287,
+        "add_return": 0.28217071336875743,
+        "benchmark_start_nav": 1847279.316185632,
+        "benchmark_end_nav": 2355288.9330155714,
+        "benchmark_return": 0.2750042250670066,
+        "excess_pp": 0.7166488301750817,
+        "add_end_nav_margin_twd": 177305.8199178353
+      },
+      "2024": {
+        "add_start_nav": 31722137.82208287,
+        "add_end_nav": 57722037.544024505,
+        "add_return": 0.8196137305677491,
+        "benchmark_start_nav": 2355288.9330155714,
+        "benchmark_end_nav": 3500512.8946595606,
+        "benchmark_return": 0.4862350200821064,
+        "excess_pp": 33.337871048564274,
+        "add_end_nav_margin_twd": 10575485.400973827
+      },
+      "2025": {
+        "add_start_nav": 57722037.544024505,
+        "add_end_nav": 87572666.62721996,
+        "add_return": 0.5171444105802472,
+        "benchmark_start_nav": 3500512.8946595606,
+        "benchmark_end_nav": 4790396.858980196,
+        "benchmark_return": 0.3684842773436152,
+        "excess_pp": 14.866013323663196,
+        "add_end_nav_margin_twd": 8580965.791984558
+      }
+    },
+    "111": {
+      "2017": {
+        "add_start_nav": 1000000.0,
+        "add_end_nav": 1261440.6305560626,
+        "add_return": 0.2614406305560626,
+        "benchmark_start_nav": 1000000.0,
+        "benchmark_end_nav": 1150553.3621481615,
+        "benchmark_return": 0.15055336214816162,
+        "excess_pp": 11.088726840790098,
+        "add_end_nav_margin_twd": 110887.26840790105
+      },
+      "2018": {
+        "add_start_nav": 1261440.6305560626,
+        "add_end_nav": 1338005.7760049938,
+        "add_return": 0.06069659054440013,
+        "benchmark_start_nav": 1150553.3621481615,
+        "benchmark_end_nav": 1096096.1267642789,
+        "benchmark_return": -0.04733134261778804,
+        "excess_pp": 10.802793316218818,
+        "add_end_nav_margin_twd": 136270.82412577886
+      },
+      "2019": {
+        "add_start_nav": 1338005.7760049938,
+        "add_end_nav": 1765330.6532458407,
+        "add_return": 0.31937446377604584,
+        "benchmark_start_nav": 1096096.1267642789,
+        "benchmark_end_nav": 1447481.8729063517,
+        "benchmark_return": 0.320579315592856,
+        "excess_pp": -0.12048518168101818,
+        "add_end_nav_margin_twd": -1612.098690122366
+      },
+      "2020": {
+        "add_start_nav": 1765330.6532458407,
+        "add_end_nav": 3924828.3377979365,
+        "add_return": 1.223282267591919,
+        "benchmark_start_nav": 1447481.8729063517,
+        "benchmark_end_nav": 1883315.281187407,
+        "benchmark_return": 0.30109766238796465,
+        "excess_pp": 92.21846052039544,
+        "add_end_nav_margin_twd": 1627960.7515179547
+      },
+      "2021": {
+        "add_start_nav": 3924828.3377979365,
+        "add_end_nav": 3655065.5673251506,
+        "add_return": -0.06873237432446255,
+        "benchmark_start_nav": 1883315.281187407,
+        "benchmark_end_nav": 2285710.1967680696,
+        "benchmark_return": 0.2136630651278726,
+        "excess_pp": -28.239543945233514,
+        "add_end_nav_margin_twd": -1108353.6232274268
+      },
+      "2022": {
+        "add_start_nav": 3655065.5673251506,
+        "add_end_nav": 3612110.123861062,
+        "add_return": -0.011752304486161158,
+        "benchmark_start_nav": 2285710.1967680696,
+        "benchmark_end_nav": 1807373.883166793,
+        "benchmark_return": -0.20927251157107796,
+        "excess_pp": 19.75202070849168,
+        "add_end_nav_margin_twd": 721949.3077670126
+      },
+      "2023": {
+        "add_start_nav": 3612110.123861062,
+        "add_end_nav": 3858534.6786936913,
+        "add_return": 0.0682217724218277,
+        "benchmark_start_nav": 1807373.883166793,
+        "benchmark_end_nav": 2291511.7776605403,
+        "benchmark_return": 0.26786814781536195,
+        "excess_pp": -19.964637539353426,
+        "add_end_nav_margin_twd": -721144.6937511507
+      },
+      "2024": {
+        "add_start_nav": 3858534.6786936913,
+        "add_end_nav": 3942447.606122046,
+        "add_return": 0.021747356034328424,
+        "benchmark_start_nav": 2291511.7776605403,
+        "benchmark_end_nav": 3382920.875334602,
+        "benchmark_return": 0.4762834336327555,
+        "excess_pp": -45.453607759842704,
+        "add_end_nav_margin_twd": -1753843.2181309378
+      },
+      "2025": {
+        "add_start_nav": 3942447.606122046,
+        "add_end_nav": 3972124.5024502147,
+        "add_return": 0.007527530938416183,
+        "benchmark_start_nav": 3382920.875334602,
+        "benchmark_end_nav": 4612192.302368417,
+        "benchmark_return": 0.36337575495679575,
+        "excess_pp": -35.584822401837954,
+        "add_end_nav_margin_twd": -1402912.9789240416
+      }
+    }
+  },
+  "fixed_path_sensitivity": {
+    "2019": {
+      "fixed_path_break_even_additional_adverse_bps": 13.178230743791097,
+      "gross_odd_fills_twd": 13474840.5,
+      "saved_market_last_repricing": {
+        "eligible_fills": 7,
+        "net_delta_twd": 2691.872812500096,
+        "adjusted_margin_pp": 1.4130919590923614,
+        "eligible_at_5pct": 0,
+        "net_delta_at_5pct_twd": 0.0
+      },
+      "uniform_adverse_price": [
+        {
+          "bps": 10,
+          "net_delta_twd": -13448.359685406793,
+          "resulting_excess_pp": 0.2958611050259812
+        },
+        {
+          "bps": 25,
+          "net_delta_twd": -33620.899213518125,
+          "resulting_excess_pp": -1.1004870311363915
+        },
+        {
+          "bps": 50,
+          "net_delta_twd": -67241.79842703683,
+          "resulting_excess_pp": -3.427733924740333
+        },
+        {
+          "bps": 75,
+          "net_delta_twd": -100862.69764055633,
+          "resulting_excess_pp": -5.75498081834433
+        },
+        {
+          "bps": 100,
+          "net_delta_twd": -134483.5968540751,
+          "resulting_excess_pp": -8.082227711948274
+        }
+      ],
+      "archived_001_excess_pp": 1.2766403013126926,
+      "archived_111_excess_pp": -0.12048518168101818
+    },
+    "2023": {
+      "fixed_path_break_even_additional_adverse_bps": 68.05707187523157,
+      "gross_odd_fills_twd": 26111428.14,
+      "saved_market_last_repricing": {
+        "eligible_fills": 12,
+        "net_delta_twd": 31358.29264625011,
+        "adjusted_margin_pp": 0.8433952830080266,
+        "eligible_at_5pct": 7,
+        "net_delta_at_5pct_twd": 19039.844056250073
+      },
+      "uniform_adverse_price": [
+        {
+          "bps": 10,
+          "net_delta_twd": -26052.519603383298,
+          "resulting_excess_pp": 0.6113476747729049
+        },
+        {
+          "bps": 25,
+          "net_delta_twd": -65131.299008458795,
+          "resulting_excess_pp": 0.45339594166964065
+        },
+        {
+          "bps": 50,
+          "net_delta_twd": -130262.59801691913,
+          "resulting_excess_pp": 0.1901430531641956
+        },
+        {
+          "bps": 75,
+          "net_delta_twd": -195393.89702538,
+          "resulting_excess_pp": -0.07310983534125158
+        },
+        {
+          "bps": 100,
+          "net_delta_twd": -260525.1960338406,
+          "resulting_excess_pp": -0.3363627238466977
+        }
+      ],
+      "archived_001_excess_pp": 12.028150559845297,
+      "archived_111_excess_pp": -19.964637539353426
+    }
+  },
+  "output_sha256": {
+    "ODD_LOT_EVIDENCE.csv": "37fb5807f89dea9f1428d5188de8b1ab415c56722e48a693336d2738e7c83969",
+    "audit_odd_lots.py": "65d1edeb527b73e01187fe0e6d0c359bfa04b2d8ed7977b2a7dbc592be46d131"
+  }
+}

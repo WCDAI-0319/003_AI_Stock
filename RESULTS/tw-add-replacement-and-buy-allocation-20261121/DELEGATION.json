@@ -1,0 +1,98 @@
+[
+  {
+    "task_id": "tw-add-replacement-and-buy-allocation-20261121",
+    "subtask_id": "audit_odd_lots",
+    "native_admitted": true,
+    "agent_id": "/root/baseline_b0_audit",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "ce3eac0183f9daa198d57f93a4ff16605d7d03a4993f1bd9ab94a82ee13dbc37",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "gpt-6.2-sol",
+    "observed_effort": "high",
+    "integration_decision": "PENDING_PARENT_REVIEW",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+    "parent_turn": "01a1fe87-3b68-76a3-a752-62d5c22de1fe",
+    "call_id": "call_b1afd975a035496c9a5b01205120a60f",
+    "host_turn": {
+      "source": "codex_host_rollout_turn_context",
+      "thread_id": "01a1fdcf-e35c-7952-a74d-fb0094271d05",
+      "turn_id": "01a1fe88-f68b-7af2-92b3-e34b424c4c5e",
+      "root_turn_id": "01a1fe87-3b68-76a3-a752-62d5c22de1fe",
+      "agent_path": "/root/baseline_b0_audit",
+      "completed_at": "2026-11-21T14:44:11.045Z",
+      "host_call_id": "call_b1afd975a035496c9a5b01205120a60f",
+      "opaque_message_sha256": "c01e50fde1952abff71ff3b5bc3cfbea19cb8741298e9ca47662c0c752ce6695",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "observed_at": "2026-11-21T14:35:51.483Z",
+      "record_line": 234,
+      "record_sha256": "e3746e56884ad7ff052a0042c258fecb2f9f996cfb058b7cdd8f6a49672c26e3"
+    },
+    "requested_configuration": {
+      "profile": "SOL62_HIGH",
+      "model": "gpt-6.2-sol",
+      "reasoning": "high"
+    },
+    "packet_sha256": "589d6b93698e863de0569fef943bdd89bdd5c678d78d16d7024c3569746da26d",
+    "native_call_sha256": "b232f8ed8f7d44f9d13828e9a0c44d25268770b1fa7a8a9f751319dfc22753a4",
+    "original_completion_sha256": "a5544abe3ab64fb17f914a1e4ddb062355dc749fec12831ae2e839bebc270f77",
+    "returned_files": {
+      "ODD_LOTS.md": "a84faefe1b271284aa71a7b346d55a5b37c1ba0ac4f3dedf0747e93e3f325d42",
+      "ODD_LOT_AUDIT.json": "161f528fe58765aa9355b749086d21998cbd4afed7b260c6c0012fddfa54a103",
+      "ODD_LOT_EVIDENCE.csv": "37fb5807f89dea9f1428d5188de8b1ab415c56722e48a693336d2738e7c83969",
+      "audit_odd_lots.py": "65d1edeb527b73e01187fe0e6d0c359bfa04b2d8ed7977b2a7dbc592be46d131"
+    },
+    "token_usage": "UNKNOWN",
+    "disposition": "ADOPTED_AFTER_PARENT_DIGEST_AND_SCOPE_CHECK"
+  },
+  {
+    "task_id": "tw-add-replacement-and-buy-allocation-20261121",
+    "subtask_id": "buy_allocation",
+    "native_admitted": true,
+    "agent_id": "/root/buy_allocation",
+    "native_tool": "collaboration.spawn_agent",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "cb944f8e62edb0c3d5f15077aebadd82b37ca05d1b4c4189a766abc75d360d03",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "gpt-6.2-sol",
+    "observed_effort": "high",
+    "integration_decision": "PENDING_PARENT_REVIEW",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+    "parent_turn": "01a1fe87-3b68-76a3-a752-62d5c22de1fe",
+    "call_id": "call_929754ce44e04188a2108281e486bcb5",
+    "host_turn": {
+      "source": "codex_host_rollout_turn_context",
+      "thread_id": "01a1fe89-d6ab-75c3-b755-d4b021f1b858",
+      "turn_id": "01a1fe89-d6ce-7950-8f13-a94e36cfb80c",
+      "root_turn_id": "01a1fe89-d6ce-7950-8f13-a94e36cfb80c",
+      "agent_path": null,
+      "completed_at": "2026-11-21T14:43:05.115Z",
+      "host_call_id": null,
+      "opaque_message_sha256": null,
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "observed_at": "2026-11-21T14:36:49.996Z",
+      "record_line": 10,
+      "record_sha256": "5446512acf0d90f0007e84bff91ef49d3baaa8c7e85aede5c040c561baf8f35e"
+    },
+    "requested_configuration": {
+      "profile": "SOL62_HIGH",
+      "model": "gpt-6.2-sol",
+      "reasoning": "high"
+    },
+    "packet_sha256": "0c985bec024b436762851544d030909ed22dc84e4deb0f93d946de0637151cb5",
+    "native_call_sha256": "e52a1394bea5a9454bcb4808ac9f23288d237b37132ef8a7a0f702ffe0c2a098",
+    "original_completion_sha256": "0b3160dd9db89b46839e4f066b456bab30f32769fa8c93dd0edea545f386f39f",
+    "returned_files": {
+      "allocation.py": "13147b12e72cd4114cdeb09646a7227f11a36b5b231034b72d208d4f3ab09442",
+      "test_allocation.py": "313b08d81755439f1482146d23c4339e9e8317694d050e73868d5ddef9e41ad9"
+    },
+    "token_usage": "UNKNOWN",
+    "disposition": "ADOPTED_AFTER_PARENT_DIGEST_AND_SCOPE_CHECK"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "year_checked": "2023",
+  "market_snapshots": 19,
+  "scan_scope": "Verified exact session/code/date with official quote",
+  "whole_path_before_2023_exact": true,
+  "blocks": [
+    {
+      "date": "2023-01-12",
+      "code": "2404",
+      "venue": "ODD_INTRADAY",
+      "side": "BUY",
+      "limit": 195.0,
+      "market_low": 196.0,
+      "market_high": 200.0,
+      "order_qty": 94
+    },
+    {
+      "date": "2023-02-20",
+      "code": "6472",
+      "venue": "ODD_INTRADAY",
+      "side": "SELL",
+      "limit": 502.0,
+      "market_low": 494.0,
+      "market_high": 501.0,
+      "order_qty": 875
+    }
+  ],
+  "scope_unknown": "uncovered dates, queue, price-level share allocation, in-range pricing",
+  "original_annual_wins": 9,
+  "revised_annual_wins": 9,
+  "market_evidence_sha256": "37fb5807f89dea9f1428d5188de8b1ab415c56722e48a693336d2738e7c83969",
+  "result_csv_sha256": "79d67c72ff3874622ccedfe3c83056dfe41b2d81abfa0e6c875be30170311dd6",
+  "output_receipt_sha256": "ba04d517b179757d5fa3814eb018bba21a061888b569b92a9c1aa09534ba71e9"
+}

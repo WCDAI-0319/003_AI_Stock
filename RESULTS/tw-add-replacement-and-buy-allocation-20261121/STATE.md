@@ -46,8 +46,8 @@ accepted_at: 2026-11-21T22:34:49+08:00
 publication_sha: 79bb38066653513bdfdf029faff7d42c86e4e3d7
 native_root_turn_id: 01a1fe87-3b68-76a3-a752-62d5c22de1fe
 host_runtime_record_sha256: 86209f19945da97342cdf279ef1f22d779767e9893f4180890780fa04750b57a
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/INPUT.md
 task_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md
 report_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/REPORT.md
@@ -55,3 +55,14 @@ report_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/REPORT.md
 ## 發布與接手
 
 Roadmap Alignment PASS。原 [結案工單](../tw-b0-return-verification-and-improvement-20261121/TASK.md) 已停止，已核對原生結束回執。原 C_AIStock_2 核對固定 INPUT／STATE／TASK 後受理。本單為獨立研究，中央紙上維護指標維持原用途。
+
+## 成果來源候驗收
+
+research_result: RETAIN_ADD_AFTER_REPLACEMENT_ALLOCATION_AND_ODD_RANGE_STRESS
+development_accounts: 14
+full_same_profile_variant_accounts: 9
+additional_odd_limit_only_stress_accounts: 1
+add_111_exact_reproduction: true
+holdout_2026: SEALED
+runtime_plan_digest: 35bd5c3c6ed51d7e23da202de320bd0dce83d43b7f0f52698dbd61e645da12da
+runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e

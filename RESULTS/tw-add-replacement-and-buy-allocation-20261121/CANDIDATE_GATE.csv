@@ -1,0 +1,5 @@
+arm,min_wins,min_full_cagr_delta,min_late_cagr_delta,worst_mdd_delta,pars_equal_add,passes
+SW_ADD,9,0,0,0,True,False
+PIT_ADD,9,-0.0174451715538,0.000785745158095,-0.038732771837,False,False
+PROP,7,-0.211481005016,-0.112950707477,-0.00694067977287,False,False
+SW_PROP,7,-0.211481005016,-0.112950707477,-0.00694067977287,False,False
