@@ -46,8 +46,8 @@ accepted_at: 2026-11-21T19:12:40+08:00
 publication_sha: 5b725e928349a5bd233b00ea5f2a5b6c5ee04391
 native_root_turn_id: 01a1fdce-435c-7d20-a2c1-cfd8377a210a
 host_runtime_record_sha256: f8ccb58f9814ec476fe6b6069bff7dc0829db7ac86d1a8f177eabbb143d13e1c
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/INPUT.md
 task_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/TASK.md
 report_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/REPORT.md
@@ -55,3 +55,14 @@ report_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/REPORT.m
 ## 發布與接手
 
 Roadmap Alignment PASS。前案[結案工單](../tw-stable-filled-trade-paths-20261120/TASK.md)與原執行緒均已停止。原 C_AIStock_2 核對本單固定 INPUT、STATE、TASK，依原程序受理。本單採研究目錄的 INPUT／STATE；中央紙上維護指標沿用原用途。
+
+## 成果來源候驗收
+
+research_result: TWO_011_CANDIDATE_IMPROVEMENTS_EXECUTION_SENSITIVE
+baseline_accounts_rebuilt_from_ledgers: 9
+same_engine_controls_reproduced: 3
+fresh_research_variants_full: 7
+holdout_2026: SEALED
+runtime_plan_digest: ec0a278d6a1b36894fa51ad54b5879f8404e7e125c3acac85302288b189d7124
+runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
+baseline_native_completion_digest: 57452c24ac52046102e78382c4996f0509075b46b74bc12fc451233da3c372f7

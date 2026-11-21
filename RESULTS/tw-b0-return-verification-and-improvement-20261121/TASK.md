@@ -46,8 +46,8 @@ accepted_at: 2026-11-21T19:12:40+08:00
 publication_sha: 5b725e928349a5bd233b00ea5f2a5b6c5ee04391
 native_root_turn_id: 01a1fdce-435c-7d20-a2c1-cfd8377a210a
 host_runtime_record_sha256: f8ccb58f9814ec476fe6b6069bff7dc0829db7ac86d1a8f177eabbb143d13e1c
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
 input_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/INPUT.md
 task_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/TASK.md
 report_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/REPORT.md
@@ -65,3 +65,18 @@ Roadmap Alignment PASS。前案[結案工單](../tw-stable-filled-trade-paths-20
 用 011 同本金、可用現金、成本、T+2、原限價／容量、整零股與持倉準入逐日回播；同規則檢查較寬鬆成交與零股無成交壓力並列原因。全期、2017–21、2022–25（另拆 2022–23／2024–25），列淨 CAGR、終值、MDD、勝率分母、大贏家保留、0050 年度勝數與超額，明列 >75% CAGR 及 9/9 的差距。事前定實質增量與風險判準。要稱候選勝出，至少全期及承接後段 011 均提高費後 CAGR，解釋回撤、成交假設及集中度；同曝險或壓力下反轉須明報。若各候選均未勝，指出 B0 於已測範圍仍領先，以及限制高報酬最具材料性的可量化來源。紙上 21:00、正式 193 及 002 合併帳均不屬本單。
 
 使用 2017–2025 免費既有或合法資料，2026 封存。原指定執行緒一位 Writer 與一份固定 INPUT。研究期間對可回復錯誤、方法無差、負結果或資料局部不足，由原執行者核對開發紀錄、現行 Roadmap 與相同因果時鐘，自主選擇仍在本題範圍、確實改變決策的替代並執行。不得在第一輪無效、一般 checkpoint 或單一局部缺值時停工。篩選定義、候選及判準在看該輪績效前封存；2022 以後是已見歷史，避免事後調整門檻。結案為有可複核增量的明確勝出者，或足以改變下一個研發決策的量化 checkpoint，交差距、已排除路徑與唯一下一步。需改授權、付費、調整正式策略或解封才停報。限本案研究程式、必要測試、工單成果及原程序的狀態；正式帳戶、排程、券商、下單、擴股與自動升階均在範圍外。核實來源／成果 SHA、同帳資料窗、必要測試與對應 CI；分開保存發布、原生受理、實際模型／effort、執行及原 Writer 停止回執，無證據記 UNKNOWN。
+
+## 成果來源候驗收
+
+research_result: TWO_011_CANDIDATE_IMPROVEMENTS_EXECUTION_SENSITIVE
+baseline_accounts_rebuilt_from_ledgers: 9
+same_engine_controls_reproduced: 3
+fresh_research_variants_full: 7
+holdout_2026: SEALED
+runtime_plan_digest: ec0a278d6a1b36894fa51ad54b5879f8404e7e125c3acac85302288b189d7124
+runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
+baseline_native_completion_digest: 57452c24ac52046102e78382c4996f0509075b46b74bc12fc451233da3c372f7
+
+[原始 B0 帳本核對](BASELINE.md)、[完整研究](REPORT.md)及[情境比較](CANDIDATE_PERIODS.csv)已保存。另以 4 個連續五年帳戶確認開發段，驗證 011 四個全期帳的前綴完全一致。011 優先加碼完成 9/9，提前釋出 CAGR 最高；兩者在取消量限時反轉。
+
+分工限基準舊帳核對，獨立子工作製作基準交付，主 Writer 保留候選重放與整合。當前宿主只列原 Writer，故依 L3 新建一個對應子工作，宿主實際觀測主與子均為 GPT-6.2 Sol high。[原生回執](DELEGATION.json)。本機 599 項與套件身分、8 項資金與名額回歸測試通過，等待成果對應 CI。

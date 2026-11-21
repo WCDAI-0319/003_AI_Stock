@@ -1,0 +1,1242 @@
+{
+  "holdout": "2026_SEALED",
+  "historical_prices_end": "2025-12-31",
+  "settlement_calendar_tail_only": [
+    "2026-01-02",
+    "2026-01-05"
+  ],
+  "new_strategy_or_benchmark_accounts": 0,
+  "source_sha256": {
+    "RESULTS/tw-193-longrun-robustness-alpha-20261117/account_identities.json": "06ad9cdd0d715570aff61f7bdce85ded37991d8c4177b94deb506b2ab85a15f8",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "DATA/local/c1-data-integrity-repair-20261021/targets.npz": "9fd9ed282f52721c0fa1fb7e7d030147824b0ffb5b78642aa0a02abdb02dbd95",
+    "DATA/calendars/historical.json": "5cd197edaeaaa230af356a2cd93a5ba1f561cbcec90bfbc23dba83286e9ecb9f",
+    "RESULTS/c1-target-research-20261026/ledgers/c7c57a57e07f1034009d8d13/COMPLETE.json": "e7b8214bdb295396993dcd6640105ae27ff647a8a3d5f2e391a0cce7e2023cab",
+    "RESULTS/c1-target-research-20261026/HISTORICAL_RESULT_original_A_strong_recycle.json": "80ed0154a3e9e0f7bf1b997c524821aef05ca2915fa6c5b8d2c3418e0a84c3ad",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/intent_market_coverage.csv.gz": "df20c2c7689ee4799e5c79a1733517ddf65c4c217e29f46e4ee6e298086fabd7"
+  },
+  "accounts": {
+    "B0_000": {
+      "path": "DATA/local/tw-193-ignore-subshare-position-cap-20261112/subshare_plain_slots15_v2",
+      "result_sha256": "20431bee13b4226783455fbea310512c01e36487631b6eae58014f8e043bd94c",
+      "ledger_files_verified": 19,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 2.9802322387695312e-08,
+        "confirmed_buying_power_preopen": 1.4901161193847656e-08,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 1.4901161193847656e-08,
+        "nav": 5.960464477539063e-08,
+        "cash": 2.9802322387695312e-08,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 1.4901161193847656e-08,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 1.4901161193847656e-08,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 2.220446049250313e-16,
+        "holding_count": 0.0,
+        "exposure": 4.440892098500626e-16,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 1.4901161193847656e-07,
+        "nav_from_symbol_pnl": 2.5331974029541016e-07,
+        "code_pnl_from_episodes": 8.009374141693115e-08,
+        "code_pnl_vs_archive": 1.4901161193847656e-08
+      },
+      "orders": 11049,
+      "fills": 7755,
+      "commission_twd": 26175027.503839247,
+      "sale_tax_twd": 27648358.338150002,
+      "max_abs_fee_error": 2.9103830456733704e-11,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 300.49290624991545,
+      "min_projected_cash": 327.1557107735425,
+      "ending_bank": 286503.8171157744,
+      "ending_economic_cash": 11015233.94801078,
+      "ending_receivable": 52295498.489395,
+      "ending_payable": 41566768.3585,
+      "ending_position_value": 209550919.47184712,
+      "ending_subshare_codes": 44,
+      "ending_1_to_999_share_codes": 7,
+      "ending_codes_ge_1": 13,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 252,
+      "synthetic_held_action_ge_5pct": 35,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2024-10-22",
+          "code": "2543",
+          "prior_value": 53264333.41140025,
+          "prior_nav_share": 0.42550539463543435,
+          "factor": 1.2739942150933474
+        },
+        {
+          "date": "2019-06-27",
+          "code": "2461",
+          "prior_value": 622325.4,
+          "prior_nav_share": 0.42360030275555616,
+          "factor": 1.0219957081545064
+        },
+        {
+          "date": "2025-05-22",
+          "code": "6658",
+          "prior_value": 41095642.5,
+          "prior_nav_share": 0.3424284613198928,
+          "factor": 1.01338901854809
+        },
+        {
+          "date": "2018-07-26",
+          "code": "3583",
+          "prior_value": 722400.0,
+          "prior_nav_share": 0.3347210314914544,
+          "factor": 1.024390243902439
+        },
+        {
+          "date": "2023-06-19",
+          "code": "3583",
+          "prior_value": 22539565.17651249,
+          "prior_nav_share": 0.32743452186504163,
+          "factor": 1.0227992400253325
+        }
+      ],
+      "above_15_intraday_modelled": [
+        {
+          "date": "2025-06-12",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 13
+        },
+        {
+          "date": "2025-07-14",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 12
+        },
+        {
+          "date": "2025-07-17",
+          "after_actions": 15,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2025-07-18",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2025-07-21",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2025-07-22",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 15
+        }
+      ],
+      "longest_underwater_sessions": [
+        453,
+        "2018-06-20",
+        "2020-04-28"
+      ],
+      "sensitivity": {
+        "strongest_year": {
+          "year": "2020",
+          "return_in_year": 2.9081822072460444,
+          "net_pnl_twd": 6613064.879796268,
+          "log_growth_share": 0.2525986707271185,
+          "neutral_end_nav": 56437018.98312537,
+          "same_window_cagr": 0.5660687836175444,
+          "elapsed_less_one_calendar_year_cagr": 0.6567067403708475
+        },
+        "top_codes_pnl_removed": {
+          "1": {
+            "codes": [
+              "1519"
+            ],
+            "removed_twd": 42029623.64635,
+            "share_of_gain": 0.19142123224238616,
+            "adjusted_end_nav": 178536529.77350783,
+            "same_window_cagr": 0.7800799166780685
+          },
+          "3": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344"
+            ],
+            "removed_twd": 101231704.28030875,
+            "share_of_gain": 0.46105332130463617,
+            "adjusted_end_nav": 119334449.13954908,
+            "same_window_cagr": 0.7020806007418663
+          },
+          "5": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344",
+              "2543",
+              "2485"
+            ],
+            "removed_twd": 140796955.5309794,
+            "share_of_gain": 0.6412507271179692,
+            "adjusted_end_nav": 79769197.88887843,
+            "same_window_cagr": 0.6275118232699401
+          }
+        }
+      },
+      "annual_wins_vs_paired_0050": 9
+    },
+    "0050_000": {
+      "path": "DATA/local/tw-193-validation-and-trade-quality-20261112/benchmark_OHLC_fractional",
+      "result_sha256": "046103e2e5606001f7be565ba000a072e278ff3729e9e3cbd8e38f2eac6e94a9",
+      "ledger_files_verified": 25,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 0.0,
+        "confirmed_buying_power_preopen": 0.0,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 0.0,
+        "nav": 0.0,
+        "cash": 0.0,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 0.0,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 0.0,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 0.0,
+        "holding_count": 0.0,
+        "exposure": 0.0,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 4.3655745685100555e-11,
+        "nav_from_symbol_pnl": 4.656612873077393e-10,
+        "code_pnl_from_episodes": 0.0,
+        "code_pnl_vs_archive": 0.0
+      },
+      "orders": 5,
+      "fills": 5,
+      "commission_twd": 1421.8776825,
+      "sale_tax_twd": 0.0,
+      "max_abs_fee_error": 7.105427357601002e-15,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 51.10044999999809,
+      "min_projected_cash": 769.2223174999972,
+      "ending_bank": 769.2223174999972,
+      "ending_economic_cash": 769.2223174999972,
+      "ending_receivable": 0.0,
+      "ending_payable": 0.0,
+      "ending_position_value": 4866296.314325095,
+      "ending_subshare_codes": 0,
+      "ending_1_to_999_share_codes": 0,
+      "ending_codes_ge_1": 1,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 19,
+      "synthetic_held_action_ge_5pct": 19,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2025-07-21",
+          "code": "0050",
+          "prior_value": 3789924.9801656883,
+          "prior_nav_share": 0.9997970761352905,
+          "factor": 1.0070463887257781
+        },
+        {
+          "date": "2025-01-17",
+          "code": "0050",
+          "prior_value": 3597482.2394332713,
+          "prior_nav_share": 0.9997862233016017,
+          "factor": 1.0138213463015102
+        },
+        {
+          "date": "2024-07-16",
+          "code": "0050",
+          "prior_value": 3554795.6286649383,
+          "prior_nav_share": 0.9997836567887975,
+          "factor": 1.005109862033725
+        },
+        {
+          "date": "2025-06-18",
+          "code": "0050",
+          "prior_value": 3474097.8984852144,
+          "prior_nav_share": 0.9997786325949286,
+          "factor": 4.0
+        },
+        {
+          "date": "2022-01-21",
+          "code": "0050",
+          "prior_value": 2444941.2563037123,
+          "prior_nav_share": 0.9996854810394672,
+          "factor": 1.021932830705963
+        }
+      ],
+      "above_15_intraday_modelled": [],
+      "longest_underwater_sessions": [
+        499,
+        "2022-01-18",
+        "2024-02-05"
+      ],
+      "sensitivity": {}
+    },
+    "B0_001": {
+      "path": "DATA/local/tw-193-oddlot-evidence-calibration-20261114/corrected_001_slots15_v2",
+      "result_sha256": "0e212a99a2baa9270cbeec045cc5d0c82d97a945e502672d609b6dcfc916e37e",
+      "ledger_files_verified": 18,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 1.4901161193847656e-08,
+        "confirmed_buying_power_preopen": 7.450580596923828e-09,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 7.450580596923828e-09,
+        "nav": 1.4901161193847656e-08,
+        "cash": 1.4901161193847656e-08,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 7.450580596923828e-09,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 3.725290298461914e-09,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 2.220446049250313e-16,
+        "holding_count": 0.0,
+        "exposure": 4.440892098500626e-16,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 3.725290298461914e-08,
+        "nav_from_symbol_pnl": 8.940696716308594e-08,
+        "code_pnl_from_episodes": 2.0954757928848267e-08,
+        "code_pnl_vs_archive": 1.862645149230957e-08
+      },
+      "orders": 11065,
+      "fills": 7341,
+      "commission_twd": 13589450.45287925,
+      "sale_tax_twd": 14352157.23735,
+      "max_abs_fee_error": 2.9103830456733704e-11,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 304.20315325008187,
+      "min_projected_cash": 356.66432750011336,
+      "ending_bank": 121532.79049825296,
+      "ending_economic_cash": 4751126.349770755,
+      "ending_receivable": 22561460.1080225,
+      "ending_payable": 17931866.54875,
+      "ending_position_value": 90409451.6555869,
+      "ending_subshare_codes": 38,
+      "ending_1_to_999_share_codes": 8,
+      "ending_codes_ge_1": 14,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 247,
+      "synthetic_held_action_ge_5pct": 33,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2019-06-27",
+          "code": "2461",
+          "prior_value": 520446.0,
+          "prior_nav_share": 0.4307293238438976,
+          "factor": 1.0219957081545064
+        },
+        {
+          "date": "2024-10-22",
+          "code": "2543",
+          "prior_value": 25102966.592565056,
+          "prior_nav_share": 0.4028384664558067,
+          "factor": 1.2739942150933474
+        },
+        {
+          "date": "2020-07-06",
+          "code": "2417",
+          "prior_value": 1071150.0,
+          "prior_nav_share": 0.3474701095579494,
+          "factor": 1.0038141470180304
+        },
+        {
+          "date": "2025-05-22",
+          "code": "6658",
+          "prior_value": 19137442.5,
+          "prior_nav_share": 0.3424263993585745,
+          "factor": 1.01338901854809
+        },
+        {
+          "date": "2018-07-26",
+          "code": "3583",
+          "prior_value": 649236.0,
+          "prior_nav_share": 0.3350897925586341,
+          "factor": 1.024390243902439
+        }
+      ],
+      "above_15_intraday_modelled": [
+        {
+          "date": "2022-07-18",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 15
+        }
+      ],
+      "longest_underwater_sessions": [
+        484,
+        "2018-06-20",
+        "2020-06-11"
+      ],
+      "sensitivity": {
+        "strongest_year": {
+          "year": "2020",
+          "return_in_year": 2.9572903364278083,
+          "net_pnl_twd": 5271812.947560009,
+          "log_growth_share": 0.30195141618194266,
+          "neutral_end_nav": 24046903.288692687,
+          "same_window_cagr": 0.424304609224071,
+          "elapsed_less_one_calendar_year_cagr": 0.48891203171552644
+        },
+        "top_codes_pnl_removed": {
+          "1": {
+            "codes": [
+              "1519"
+            ],
+            "removed_twd": 22154064.86077,
+            "share_of_gain": 0.23527961839305458,
+            "adjusted_end_nav": 73006513.14458765,
+            "same_window_cagr": 0.6115547893346629
+          },
+          "3": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344"
+            ],
+            "removed_twd": 48018682.21102999,
+            "share_of_gain": 0.5099658819882963,
+            "adjusted_end_nav": 47141895.79432766,
+            "same_window_cagr": 0.5350344446013093
+          },
+          "5": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344",
+              "2543",
+              "6117"
+            ],
+            "removed_twd": 64509445.449715495,
+            "share_of_gain": 0.6851003553317713,
+            "adjusted_end_nav": 30651132.555642158,
+            "same_window_cagr": 0.4632690132974915
+          }
+        }
+      },
+      "annual_wins_vs_paired_0050": 8
+    },
+    "0050_001": {
+      "path": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_001_v1",
+      "result_sha256": "fc2d58d8f416fd0fdf17288e39dab63055550a56d754ce2d7414001bf1b3f5df",
+      "ledger_files_verified": 19,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 0.0,
+        "confirmed_buying_power_preopen": 0.0,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 0.0,
+        "nav": 0.0,
+        "cash": 0.0,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 0.0,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 0.0,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 0.0,
+        "holding_count": 0.0,
+        "exposure": 0.0,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 9.094947017729282e-11,
+        "nav_from_symbol_pnl": 4.656612873077393e-10,
+        "code_pnl_from_episodes": 0.0,
+        "code_pnl_vs_archive": 0.0
+      },
+      "orders": 5,
+      "fills": 4,
+      "commission_twd": 1420.8749812499998,
+      "sale_tax_twd": 0.0,
+      "max_abs_fee_error": 1.4210854715202004e-14,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 29.820168750109588,
+      "min_projected_cash": 1473.87501875011,
+      "ending_bank": 1473.87501875011,
+      "ending_economic_cash": 1473.87501875011,
+      "ending_receivable": 0.0,
+      "ending_payable": 0.0,
+      "ending_position_value": 4856114.309049812,
+      "ending_subshare_codes": 0,
+      "ending_1_to_999_share_codes": 0,
+      "ending_codes_ge_1": 1,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 19,
+      "synthetic_held_action_ge_5pct": 19,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2025-07-21",
+          "code": "0050",
+          "prior_value": 3781995.1227035816,
+          "prior_nav_share": 0.9996104434793472,
+          "factor": 1.0070463887257781
+        },
+        {
+          "date": "2025-01-17",
+          "code": "0050",
+          "prior_value": 3589955.039942393,
+          "prior_nav_share": 0.9995896132003029,
+          "factor": 1.0138213463015102
+        },
+        {
+          "date": "2024-07-16",
+          "code": "0050",
+          "prior_value": 3547357.744593417,
+          "prior_nav_share": 0.9995846872501346,
+          "factor": 1.005109862033725
+        },
+        {
+          "date": "2025-06-18",
+          "code": "0050",
+          "prior_value": 3466828.862478283,
+          "prior_nav_share": 0.9995750442996756,
+          "factor": 4.0
+        },
+        {
+          "date": "2022-01-21",
+          "code": "0050",
+          "prior_value": 2439825.578350407,
+          "prior_nav_share": 0.9993962743830068,
+          "factor": 1.021932830705963
+        }
+      ],
+      "above_15_intraday_modelled": [],
+      "longest_underwater_sessions": [
+        499,
+        "2022-01-18",
+        "2024-02-05"
+      ],
+      "sensitivity": {}
+    },
+    "B0_011": {
+      "path": "DATA/local/tw-193-oddlot-market-fill-integration-20261115/corrected_011_slots15_v2",
+      "result_sha256": "a6fa2d4f48f3572a18ee773fd1558aacee9c01fcfe99d202cff1cba428b3f5bc",
+      "ledger_files_verified": 19,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 7.450580596923828e-09,
+        "confirmed_buying_power_preopen": 7.450580596923828e-09,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 7.450580596923828e-09,
+        "nav": 7.450580596923828e-09,
+        "cash": 7.450580596923828e-09,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 7.450580596923828e-09,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 7.450580596923828e-09,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 2.220446049250313e-16,
+        "holding_count": 0.0,
+        "exposure": 4.440892098500626e-16,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 5.960464477539063e-08,
+        "nav_from_symbol_pnl": 5.960464477539063e-08,
+        "code_pnl_from_episodes": 1.210719347000122e-08,
+        "code_pnl_vs_archive": 2.0954757928848267e-09
+      },
+      "orders": 9940,
+      "fills": 6512,
+      "commission_twd": 9012750.49573775,
+      "sale_tax_twd": 9546295.877700001,
+      "max_abs_fee_error": 1.4551915228366852e-11,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 302.4757725034946,
+      "min_projected_cash": 356.66432750011336,
+      "ending_bank": 10490796.695269722,
+      "ending_economic_cash": 21942455.77656222,
+      "ending_receivable": 11451659.0812925,
+      "ending_payable": 0.0,
+      "ending_position_value": 45002566.071090974,
+      "ending_subshare_codes": 35,
+      "ending_1_to_999_share_codes": 10,
+      "ending_codes_ge_1": 15,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 237,
+      "synthetic_held_action_ge_5pct": 32,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2019-06-27",
+          "code": "2461",
+          "prior_value": 520446.0,
+          "prior_nav_share": 0.4307293238438976,
+          "factor": 1.0219957081545064
+        },
+        {
+          "date": "2024-10-22",
+          "code": "2543",
+          "prior_value": 18947676.34733581,
+          "prior_nav_share": 0.4061766437649014,
+          "factor": 1.2739942150933474
+        },
+        {
+          "date": "2020-07-06",
+          "code": "2417",
+          "prior_value": 1071150.0,
+          "prior_nav_share": 0.3474701095579494,
+          "factor": 1.0038141470180304
+        },
+        {
+          "date": "2018-07-26",
+          "code": "3583",
+          "prior_value": 649236.0,
+          "prior_nav_share": 0.3350897925586341,
+          "factor": 1.024390243902439
+        },
+        {
+          "date": "2023-06-19",
+          "code": "3583",
+          "prior_value": 11991793.29699233,
+          "prior_nav_share": 0.3281441897916967,
+          "factor": 1.0227992400253325
+        }
+      ],
+      "above_15_intraday_modelled": [
+        {
+          "date": "2022-06-23",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2022-06-24",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2022-06-27",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2022-06-28",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 15
+        },
+        {
+          "date": "2022-07-18",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2022-07-19",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 16
+        },
+        {
+          "date": "2022-07-20",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 15
+        },
+        {
+          "date": "2025-09-02",
+          "after_actions": 16,
+          "peak": 16,
+          "close": 14
+        }
+      ],
+      "longest_underwater_sessions": [
+        484,
+        "2018-06-20",
+        "2020-06-11"
+      ],
+      "sensitivity": {
+        "strongest_year": {
+          "year": "2020",
+          "return_in_year": 2.945285689878436,
+          "net_pnl_twd": 5250412.867111258,
+          "log_growth_share": 0.32648983212745825,
+          "neutral_end_nav": 16968358.46879214,
+          "same_window_cagr": 0.37013026600184507,
+          "elapsed_less_one_calendar_year_cagr": 0.42533082612651496
+        },
+        "top_codes_pnl_removed": {
+          "1": {
+            "codes": [
+              "1519"
+            ],
+            "removed_twd": 15201323.316155,
+            "share_of_gain": 0.23051510015832943,
+            "adjusted_end_nav": 51743698.531498194,
+            "same_window_cagr": 0.5510188094635133
+          },
+          "3": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344"
+            ],
+            "removed_twd": 31914296.99716375,
+            "share_of_gain": 0.4839530885423384,
+            "adjusted_end_nav": 35030724.850489445,
+            "same_window_cagr": 0.48516698709416084
+          },
+          "5": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344",
+              "2543",
+              "6446"
+            ],
+            "removed_twd": 43530010.37717317,
+            "share_of_gain": 0.6600954728279051,
+            "adjusted_end_nav": 23415011.470480025,
+            "same_window_cagr": 0.42009249513721714
+          }
+        }
+      },
+      "annual_wins_vs_paired_0050": 7
+    },
+    "0050_011": {
+      "path": "DATA/local/tw-193-longrun-robustness-alpha-20261117/benchmark_011_v1",
+      "result_sha256": "346329d4a10ddfa37651d51c951562754a1aa5b964ddea2acde33db8acd28fd3",
+      "ledger_files_verified": 20,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 0.0,
+        "confirmed_buying_power_preopen": 0.0,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 0.0,
+        "nav": 0.0,
+        "cash": 0.0,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 0.0,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 0.0,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 0.0,
+        "holding_count": 0.0,
+        "exposure": 0.0,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 1.4551915228366852e-11,
+        "nav_from_symbol_pnl": 9.313225746154785e-10,
+        "code_pnl_from_episodes": 0.0,
+        "code_pnl_vs_archive": 0.0
+      },
+      "orders": 5,
+      "fills": 4,
+      "commission_twd": 1421.5603350000001,
+      "sale_tax_twd": 0.0,
+      "max_abs_fee_error": 2.2737367544323206e-13,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 11.644305000108943,
+      "min_projected_cash": 992.2396650001083,
+      "ending_bank": 992.2396650001083,
+      "ending_economic_cash": 992.2396650001083,
+      "ending_receivable": 0.0,
+      "ending_payable": 0.0,
+      "ending_position_value": 4789404.619315196,
+      "ending_subshare_codes": 0,
+      "ending_1_to_999_share_codes": 0,
+      "ending_codes_ge_1": 1,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 19,
+      "synthetic_held_action_ge_5pct": 19,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2025-07-21",
+          "code": "0050",
+          "prior_value": 3730040.8841587408,
+          "prior_nav_share": 0.9997340576639042,
+          "factor": 1.0070463887257781
+        },
+        {
+          "date": "2025-01-17",
+          "code": "0050",
+          "prior_value": 3540638.9053469873,
+          "prior_nav_share": 0.9997198354022842,
+          "factor": 1.0138213463015102
+        },
+        {
+          "date": "2024-07-16",
+          "code": "0050",
+          "prior_value": 3498626.7799868984,
+          "prior_nav_share": 0.9997164720904109,
+          "factor": 1.005109862033725
+        },
+        {
+          "date": "2025-06-18",
+          "code": "0050",
+          "prior_value": 3419204.143812179,
+          "prior_nav_share": 0.9997098881018079,
+          "factor": 4.0
+        },
+        {
+          "date": "2022-01-21",
+          "code": "0050",
+          "prior_value": 2406309.067621857,
+          "prior_nav_share": 0.9995878207426728,
+          "factor": 1.021932830705963
+        }
+      ],
+      "above_15_intraday_modelled": [],
+      "longest_underwater_sessions": [
+        499,
+        "2022-01-18",
+        "2024-02-05"
+      ],
+      "sensitivity": {}
+    },
+    "B0_111": {
+      "path": "DATA/local/tw-193-oddlot-evidence-calibration-20261114/corrected_111_slots15_v2",
+      "result_sha256": "cbc7b4ec43243b488fd926700ef03635b8320643cd83bff43e54b390eb69d7d4",
+      "ledger_files_verified": 19,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 4.656612873077393e-10,
+        "confirmed_buying_power_preopen": 4.656612873077393e-10,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 4.656612873077393e-10,
+        "nav": 9.313225746154785e-10,
+        "cash": 4.656612873077393e-10,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 4.656612873077393e-10,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 2.3283064365386963e-10,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 2.220446049250313e-16,
+        "holding_count": 0.0,
+        "exposure": 4.440892098500626e-16,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 2.3283064365386963e-09,
+        "nav_from_symbol_pnl": 5.587935447692871e-09,
+        "code_pnl_from_episodes": 3.2014213502407074e-10,
+        "code_pnl_vs_archive": 6.693881005048752e-10
+      },
+      "orders": 17343,
+      "fills": 1008,
+      "commission_twd": 242414.18175000002,
+      "sale_tax_twd": 259210.08000000002,
+      "max_abs_fee_error": 2.2737367544323206e-13,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 306.69369249918964,
+      "min_projected_cash": 684.0369999995601,
+      "ending_bank": 3195985.7382499976,
+      "ending_economic_cash": 3195985.7382499976,
+      "ending_receivable": 0.0,
+      "ending_payable": 0.0,
+      "ending_position_value": 298613.8744403757,
+      "ending_subshare_codes": 0,
+      "ending_1_to_999_share_codes": 15,
+      "ending_codes_ge_1": 15,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 121,
+      "synthetic_held_action_ge_5pct": 14,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2019-06-27",
+          "code": "2461",
+          "prior_value": 571500.0,
+          "prior_nav_share": 0.4679515195003208,
+          "factor": 1.0219957081545064
+        },
+        {
+          "date": "2020-07-06",
+          "code": "2417",
+          "prior_value": 897450.0,
+          "prior_nav_share": 0.3476498037926277,
+          "factor": 1.0038141470180304
+        },
+        {
+          "date": "2018-07-26",
+          "code": "3583",
+          "prior_value": 588000.0,
+          "prior_nav_share": 0.33451986189432714,
+          "factor": 1.024390243902439
+        },
+        {
+          "date": "2023-06-19",
+          "code": "3583",
+          "prior_value": 1000765.6641107184,
+          "prior_nav_share": 0.302009544452535,
+          "factor": 1.0227992400253325
+        },
+        {
+          "date": "2018-07-04",
+          "code": "6155",
+          "prior_value": 573300.0,
+          "prior_nav_share": 0.27945940614499615,
+          "factor": 1.0103092783505154
+        }
+      ],
+      "above_15_intraday_modelled": [],
+      "longest_underwater_sessions": [
+        468,
+        "2018-06-20",
+        "2020-05-20"
+      ],
+      "sensitivity": {
+        "strongest_year": {
+          "year": "2020",
+          "return_in_year": 1.019171129766462,
+          "net_pnl_twd": 1568872.8686096712,
+          "log_growth_share": 0.5616020877397064,
+          "neutral_end_nav": 1730709.9735991964,
+          "same_window_cagr": 0.06290772049785343,
+          "elapsed_less_one_calendar_year_cagr": 0.07107247036653841
+        },
+        "top_codes_pnl_removed": {
+          "1": {
+            "codes": [
+              "1325"
+            ],
+            "removed_twd": 922767.02875,
+            "share_of_gain": 0.3699058654766707,
+            "adjusted_end_nav": 2571832.5839403733,
+            "same_window_cagr": 0.11077892749466445
+          },
+          "3": {
+            "codes": [
+              "1325",
+              "2417",
+              "2492"
+            ],
+            "removed_twd": 1971723.9853340674,
+            "share_of_gain": 0.7903969740489154,
+            "adjusted_end_nav": 1522875.627356306,
+            "same_window_cagr": 0.04789105795752002
+          },
+          "5": {
+            "codes": [
+              "1325",
+              "2417",
+              "2492",
+              "2349",
+              "2387"
+            ],
+            "removed_twd": 2495587.5272456305,
+            "share_of_gain": 1.0003960212894412,
+            "adjusted_end_nav": 999012.0854447428,
+            "same_window_cagr": -0.00010992518380392724
+          }
+        }
+      },
+      "annual_wins_vs_paired_0050": 4
+    },
+    "0050_111": {
+      "path": "DATA/local/tw-193-repaired-baseline-risk-increment-20261116/benchmark_111_v1",
+      "result_sha256": "f8b867f0a4bba71a6ead86fd0ab35449b9a2d1e4b4057a0e0c08fd5602551363",
+      "ledger_files_verified": 20,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 0.0,
+        "confirmed_buying_power_preopen": 0.0,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 0.0,
+        "nav": 0.0,
+        "cash": 0.0,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 0.0,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 0.0,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 0.0,
+        "holding_count": 0.0,
+        "exposure": 0.0,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 0.0,
+        "nav_from_symbol_pnl": 4.656612873077393e-10,
+        "code_pnl_from_episodes": 0.0,
+        "code_pnl_vs_archive": 0.0
+      },
+      "orders": 2176,
+      "fills": 2,
+      "commission_twd": 1354.89,
+      "sale_tax_twd": 0.0,
+      "max_abs_fee_error": 2.2737367544323206e-13,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 0.17798875010339543,
+      "min_projected_cash": 47845.1100000001,
+      "ending_bank": 47845.1100000001,
+      "ending_economic_cash": 47845.1100000001,
+      "ending_receivable": 0.0,
+      "ending_payable": 0.0,
+      "ending_position_value": 4564347.192368417,
+      "ending_subshare_codes": 0,
+      "ending_1_to_999_share_codes": 0,
+      "ending_codes_ge_1": 1,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 19,
+      "synthetic_held_action_ge_5pct": 19,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2025-07-21",
+          "code": "0050",
+          "prior_value": 3554763.6899100984,
+          "prior_nav_share": 0.9867193157355321,
+          "factor": 1.0070463887257781
+        },
+        {
+          "date": "2025-01-17",
+          "code": "0050",
+          "prior_value": 3374261.840738278,
+          "prior_nav_share": 0.9860188151075528,
+          "factor": 1.0138213463015102
+        },
+        {
+          "date": "2024-07-16",
+          "code": "0050",
+          "prior_value": 3334223.8941301736,
+          "prior_nav_share": 0.985853301650093,
+          "factor": 1.005109862033725
+        },
+        {
+          "date": "2025-06-18",
+          "code": "0050",
+          "prior_value": 3258533.38241759,
+          "prior_nav_share": 0.9855294516009823,
+          "factor": 4.0
+        },
+        {
+          "date": "2022-01-21",
+          "code": "0050",
+          "prior_value": 2293234.944585012,
+          "prior_nav_share": 0.9795628048232289,
+          "factor": 1.021932830705963
+        }
+      ],
+      "above_15_intraday_modelled": [],
+      "longest_underwater_sessions": [
+        499,
+        "2022-01-18",
+        "2024-02-05"
+      ],
+      "sensitivity": {}
+    },
+    "193_original": {
+      "path": "RESULTS/c1-target-research-20261026/ledgers/c7c57a57e07f1034009d8d13",
+      "result_sha256": null,
+      "ledger_files_verified": 15,
+      "max_abs_daily_errors": {
+        "bank_cash_preopen": 0.0,
+        "receivables_preopen": 0.0,
+        "payables_preopen": 0.0,
+        "prior_net_cash": 1.4901161193847656e-08,
+        "confirmed_buying_power_preopen": 1.4901161193847656e-08,
+        "planned_buy_commitment": 0.0,
+        "unreserved_buying_power_preopen": 1.4901161193847656e-08,
+        "nav": 2.9802322387695312e-08,
+        "cash": 1.4901161193847656e-08,
+        "bank_cash": 0.0,
+        "receivables": 0.0,
+        "payables": 0.0,
+        "pending_net": 0.0,
+        "available_commitment": 1.4901161193847656e-08,
+        "strict_settled_available": 0.0,
+        "minimum_projected_balance": 7.450580596923828e-09,
+        "fill_count": 0.0,
+        "order_count": 0.0,
+        "fees": 0.0,
+        "turnover": 2.220446049250313e-16,
+        "holding_count": 0.0,
+        "exposure": 4.440892098500626e-16,
+        "quantity": 0.0,
+        "mark": 0.0,
+        "cash_from_trade_flows": 7.636845111846924e-08,
+        "nav_from_symbol_pnl": 1.1920928955078125e-07,
+        "code_pnl_from_episodes": 2.0489096641540527e-08,
+        "code_pnl_vs_archive": 2.60770320892334e-08
+      },
+      "orders": 11487,
+      "fills": 8014,
+      "commission_twd": 59656512.696235,
+      "sale_tax_twd": 0.0,
+      "max_abs_fee_error": 0.0,
+      "max_abs_event_price_error": 1.4210854715202004e-14,
+      "min_preopen_unreserved": 2.4253200001023743,
+      "min_projected_cash": 2.624790072441101,
+      "ending_bank": 9287.84886505641,
+      "ending_economic_cash": 9673198.753765054,
+      "ending_receivable": 45780641.07365,
+      "ending_payable": 36116730.16875,
+      "ending_position_value": 183417723.8160166,
+      "ending_subshare_codes": 44,
+      "ending_1_to_999_share_codes": 8,
+      "ending_codes_ge_1": 16,
+      "actual_fill": "UNKNOWN",
+      "synthetic_held_action_count": 254,
+      "synthetic_held_action_ge_5pct": 35,
+      "top_five_synthetic_held_actions": [
+        {
+          "date": "2019-06-27",
+          "code": "2461",
+          "prior_value": 603123.0,
+          "prior_nav_share": 0.4314469973197462,
+          "factor": 1.0219957081545064
+        },
+        {
+          "date": "2024-10-22",
+          "code": "2543",
+          "prior_value": 45799559.90061958,
+          "prior_nav_share": 0.4029043631024701,
+          "factor": 1.2739942150933474
+        },
+        {
+          "date": "2025-05-22",
+          "code": "6658",
+          "prior_value": 36340590.0,
+          "prior_nav_share": 0.34265823982579885,
+          "factor": 1.01338901854809
+        },
+        {
+          "date": "2018-07-26",
+          "code": "3583",
+          "prior_value": 709296.0,
+          "prior_nav_share": 0.3347153747889516,
+          "factor": 1.024390243902439
+        },
+        {
+          "date": "2023-06-19",
+          "code": "3583",
+          "prior_value": 21726766.674609564,
+          "prior_nav_share": 0.32808062574925123,
+          "factor": 1.0227992400253325
+        }
+      ],
+      "above_15_intraday_modelled": [],
+      "longest_underwater_sessions": [
+        455,
+        "2018-06-20",
+        "2020-04-30"
+      ],
+      "sensitivity": {
+        "strongest_year": {
+          "year": "2020",
+          "return_in_year": 3.2934692655034024,
+          "net_pnl_twd": 6970646.742233135,
+          "log_growth_share": 0.27684789484277933,
+          "neutral_end_nav": 44973169.86084028,
+          "same_window_cagr": 0.5270148478620722,
+          "elapsed_less_one_calendar_year_cagr": 0.610283791003879
+        },
+        "top_codes_pnl_removed": {
+          "1": {
+            "codes": [
+              "1519"
+            ],
+            "removed_twd": 38398518.164799996,
+            "share_of_gain": 0.19989761958090863,
+            "adjusted_end_nav": 154692404.4049817,
+            "same_window_cagr": 0.7519232968554568
+          },
+          "3": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344"
+            ],
+            "removed_twd": 90269168.4104,
+            "share_of_gain": 0.4699293813720299,
+            "adjusted_end_nav": 102821754.15938169,
+            "same_window_cagr": 0.674118714773227
+          },
+          "5": {
+            "codes": [
+              "1519",
+              "2408",
+              "2344",
+              "2543",
+              "2485"
+            ],
+            "removed_twd": 125115791.48984078,
+            "share_of_gain": 0.6513363037464169,
+            "adjusted_end_nav": 67975131.07994092,
+            "same_window_cagr": 0.5988066169775783
+          }
+        }
+      }
+    }
+  },
+  "prior_odd_market_coverage": {
+    "account": "B0_000",
+    "all_intents": 5961,
+    "statuses": {
+      "SOURCE_MISSING": 5556,
+      "QUOTE_AVAILABLE": 401,
+      "NO_MARKET_TRADE": 4
+    },
+    "no_source": 5556,
+    "known_notional_share": 0.049036937401152614,
+    "actual_order_fill": "UNKNOWN"
+  },
+  "outputs_sha256": {
+    "BASELINE_PERIODS.csv": "5178aac3dac99fad053111c2e8d4613fdaf3a6fbac5ab8a9266ecf308280bdf2",
+    "BASELINE_EXECUTION.csv": "f1be57db1d5300a69d57c5d646a4d4441a79577f843797e23ec935482db54a26",
+    "BASELINE_ATTRIBUTION.csv": "3af27f177be37f2c381f56c81792c8c7fd4b0c86f1a00d94e58580cef2b2ee10",
+    "verify_b0.py": "16228670679b71e28ccf55cd73e76573840befbe056211262f50b70612e150aa"
+  }
+}

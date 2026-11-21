@@ -1,0 +1,100 @@
+{
+  "holdout_2026": "SEALED",
+  "input_identity_sha256": "06ad9cdd0d715570aff61f7bdce85ded37991d8c4177b94deb506b2ab85a15f8",
+  "development": {
+    "development": {
+      "control": {
+        "receipt_sha256": "51601316bfa324e3b4d4f3a1e305afd3103253ac56dff2179b426055e63e6d1b",
+        "date": "2021-12-30",
+        "terminal_nav": 21407045.120344497,
+        "changed_days": 0
+      },
+      "ADD": {
+        "receipt_sha256": "9ebd667744d78848a506dd0e4f586b4cb5db69ac3c47ddbb1be06e4e5bc7f8ae",
+        "date": "2021-12-30",
+        "terminal_nav": 21213060.147852488,
+        "changed_days": 221
+      },
+      "NEW": {
+        "receipt_sha256": "086c6d16d3455d8d3f3584eeb8582e53a511adc391612d2061b3207fa536e322",
+        "date": "2021-12-30",
+        "terminal_nav": 20134267.981662873,
+        "changed_days": 123
+      },
+      "RECLAIM": {
+        "receipt_sha256": "55c078bdc7de97a56b1db070ba7038767b6e95e39bf450eac3827b25a26cda7e",
+        "date": "2021-12-30",
+        "terminal_nav": 21452282.030674726,
+        "changed_days": 99
+      }
+    },
+    "priority_sha256": "b113e12f03f5b1ba09b54ca18a1e73ea7327c413484a28ccd882c0363fc79b27",
+    "protocol_sha256": "9bbbd3c4aee66a3aa9ccec3e9a1183168596a6e90823eb2409f021c92221143b",
+    "validation_order": "same completed 011 development accounts before late results; no rules retuned"
+  },
+  "stress_arms": [
+    "RECLAIM",
+    "ADD"
+  ],
+  "candidate_full_011_prefix_exact": true,
+  "accounts": {
+    "control_011": {
+      "daily_sha256": "e163d3b79b9f2f84edc67ee7bc6328c3224afafb44ed360f35d2c363c3bf7158",
+      "episode_sha256": "0e77cc392218270916feecca17fdae3087839097f01ad5db84a9289afb1a7687",
+      "receipt_sha256": "e028cb8bac3147077ac3e1c1593d902029f313d326255af787cc3c9d0e4326a7"
+    },
+    "ADD_011": {
+      "daily_sha256": "ff65d9b8dfc50b1654cd033345a83d8028b5be3f5a849c480a38b00a12def7f8",
+      "episode_sha256": "d2176c78a661be09056d9b3ddb76e9a75e0d402ed3f38df7fd24fffeb9ee6846",
+      "receipt_sha256": "299a4cdd97a76ec9dc81a9633ed04813f8efa324c714fad1c7536faaa5b6bf7d"
+    },
+    "NEW_011": {
+      "daily_sha256": "8ada3d9bb1244f5bf89fc7cd464538a440d51fe0a95ec5da84fee84d14f4655b",
+      "episode_sha256": "3c692a49bf9bae6249e9b45369a633bcccfc279f94db61d15d02643eab0e7d69",
+      "receipt_sha256": "324359cb7b422458a1af3d650082e20e25c7980b9a4397a966ca00ee728ed7ef"
+    },
+    "RECLAIM_011": {
+      "daily_sha256": "539f3c0ea533e1b1c209b8e772d81a3a705f76dca073319b235c04042e6beff0",
+      "episode_sha256": "4ec06326f04cdb51f324b4acc7385cec59fe80398ae68d0f5de0bcecd8e89ee5",
+      "receipt_sha256": "97f9b6e5e43b2ab67fd2a95a3e8248017a1b61f0bda7a2631b1c5de7e4624039"
+    },
+    "control_001": {
+      "daily_sha256": "505ce841175e5f865969856511ba74f452b70ce209c24d6e4c474d27c1eb699d",
+      "episode_sha256": "da63a9cf45767d1b24069b6cc557750ea08eded8f8107d5950e9d0a3a74e3819",
+      "receipt_sha256": "7c8b92fd3689808cd7199cc9c9124046b35ca23073bc676b3e5212f5a0449270"
+    },
+    "RECLAIM_001": {
+      "daily_sha256": "2ebd37fc62443a4c4f248da514c49e0a48d959e0119028d50a82dd9112f3ca4d",
+      "episode_sha256": "f8caa6aa87769eb56d271c8f125cd98ed3e0662a4b6724ae22ce87c2f79e7998",
+      "receipt_sha256": "74fdc9d7797f17d67e662a0690003cb29a241a9f19df57aea191d9b649726471"
+    },
+    "ADD_001": {
+      "daily_sha256": "1c819bb4a0bb892667c1ff15246fdde218883717c092b7f45d5c3da752aee7a6",
+      "episode_sha256": "b4a638298aeb3d4709343ea34f9b87bc2f3e2ddd376e601a8750a2b17271d038",
+      "receipt_sha256": "46d2fc284628a251c7d8c89bce13c0aaa9c04bbe3ce49fdc233815d355db04a4"
+    },
+    "control_111": {
+      "daily_sha256": "3766d4df552b778c731dc436b7da038df640a287db62eafc7283b8a8504cb558",
+      "episode_sha256": "9f521820f7a5ec0e64e7a4bda0d91674bc1b4a034be3445c2df2ee21b18925fc",
+      "receipt_sha256": "ff4152de7c613b484e77a2dbe7b6c46ceaf0b703e284b3d5820d69bbfb74eddb"
+    },
+    "RECLAIM_111": {
+      "daily_sha256": "013872c8623544c5068e63aa6c2b5e575af8c206a74a89a704b82d65a6f0e3cb",
+      "episode_sha256": "b34cde9676fce6f9f59644683046bcfb94cf05f5ba7e51906acec941e0728cf2",
+      "receipt_sha256": "5a6f03ec897f891c98e92309f53105b2b402a83c4d00efea301e651017186a86"
+    },
+    "ADD_111": {
+      "daily_sha256": "189845e933587935904d813a1ad8771b2794fd94c42a06346aac2695f596c4f9",
+      "episode_sha256": "a65d392fc1b24466bc55cac38016f68f120e390fc2c8864feaaed43633131acc",
+      "receipt_sha256": "3162f72be56560725884dc16839d4b25e0641abef6884e83415a1d2d77fede89"
+    }
+  },
+  "files": {
+    "CANDIDATE_GATE.csv": "806ff7c46097e43d05d37a6e4ec26b536719ae237b17c264a7377b559e3d7ea4",
+    "CANDIDATE_PERIODS.csv": "dfa20542eea268a839770b536f78a789ac5fcb1d6988750e8c525981cafd210e",
+    "CANDIDATE_EXPOSURE.csv": "3b2e56a010ae595a716395e9b7526f77a745c9f527000ebb30d6893f9416e758",
+    "CANDIDATE_WINNERS.csv": "6b74f7968102c8b6b85c51612023abf5fabc11a180404669837b5a0f3da959b6",
+    "CANDIDATE_FUNDING.csv": "08115dcf2494972e310220f2507f028cb2eef9d31e9575069d1f7145d8e2f10d",
+    "CANDIDATE_ANNUAL_WINS.csv": "3266ee01fa6a3ee8de07fe0700fce6b503eead6adcbe570b96788d13f92666f5"
+  }
+}

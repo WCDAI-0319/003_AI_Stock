@@ -1,0 +1,11 @@
+arm,profile,years_beating_0050
+control,011,7
+ADD,011,9
+NEW,011,8
+RECLAIM,011,8
+control,001,8
+RECLAIM,001,8
+ADD,001,9
+control,111,4
+RECLAIM,111,4
+ADD,111,4
