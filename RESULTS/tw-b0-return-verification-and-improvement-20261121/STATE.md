@@ -34,12 +34,12 @@ research_budget_twd: 0
 - **Roadmap 對應**：003 進攻臂 Plan B，CAGR >75% 及逐年對 0050 的既定目標。B0／011 全期 59.61%、66.945 倍、MDD −56.41%，2022–25 CAGR 32.96%。本單直接釐清這項績效在不同成交條件的可信範圍，以及能否在原成本與容量下提高複利。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 902f28f16df6dcffb854b367dec463482b0d7702
 input_blob_sha: 902f28f16df6dcffb854b367dec463482b0d7702
 accepted_at: 2026-11-21T19:12:40+08:00
@@ -47,7 +47,7 @@ publication_sha: 5b725e928349a5bd233b00ea5f2a5b6c5ee04391
 native_root_turn_id: 01a1fdce-435c-7d20-a2c1-cfd8377a210a
 host_runtime_record_sha256: f8ccb58f9814ec476fe6b6069bff7dc0829db7ac86d1a8f177eabbb143d13e1c
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_c73fafe43738f9dc1fd859c47a167838fc04648e
 input_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/INPUT.md
 task_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/TASK.md
 report_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/REPORT.md
@@ -66,3 +66,16 @@ holdout_2026: SEALED
 runtime_plan_digest: ec0a278d6a1b36894fa51ad54b5879f8404e7e125c3acac85302288b189d7124
 runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
 baseline_native_completion_digest: 57452c24ac52046102e78382c4996f0509075b46b74bc12fc451233da3c372f7
+
+## 驗收與終態
+
+completion_sha: c73fafe43738f9dc1fd859c47a167838fc04648e
+completed_at_taipei: 2026-11-21T19:30:37.365460+08:00
+source_ci_run: 44899141720
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44899141720
+source_ci_conclusion: success
+source_ci_receipt_sha256: 3ecabad465b95be0953afdf914799c7f8d15cd9811ed59475319b63cb6241694
+research_holdout_2026: SEALED
+acceptance: PASS_B0_RECONCILED_TWO_011_IMPROVEMENTS_EXECUTION_SENSITIVE
+
+從原帳核回 B0／011 66.945 倍及 857 筆完整平倉。兩個候選通過 011 門檻，001 均反轉，B0 續作基準。原 Writer 停止本工單寫入。
