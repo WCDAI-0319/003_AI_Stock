@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,15 +33,19 @@ research_budget_twd: 0
 - **預計交付**：由原成交與日帳核回 B0 的費後高報酬，交成交情境、時段及贏家集中度，再以同帳可成交對照驗證至少一項有新增交易機制的改進，交勝出者或可量化的改善上限。
 - **Roadmap 對應**：003 進攻臂 Plan B，CAGR >75% 及逐年對 0050 的既定目標。B0／011 全期 59.61%、66.945 倍、MDD −56.41%，2022–25 CAGR 32.96%。本單直接釐清這項績效在不同成交條件的可信範圍，以及能否在原成本與容量下提高複利。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 902f28f16df6dcffb854b367dec463482b0d7702
 input_blob_sha: 902f28f16df6dcffb854b367dec463482b0d7702
+accepted_at: 2026-11-21T19:12:40+08:00
+publication_sha: 5b725e928349a5bd233b00ea5f2a5b6c5ee04391
+native_root_turn_id: 01a1fdce-435c-7d20-a2c1-cfd8377a210a
+host_runtime_record_sha256: f8ccb58f9814ec476fe6b6069bff7dc0829db7ac86d1a8f177eabbb143d13e1c
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-b0-return-verification-and-improvement-20261121/INPUT.md
