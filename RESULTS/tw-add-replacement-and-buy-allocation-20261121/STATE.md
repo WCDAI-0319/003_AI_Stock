@@ -1,0 +1,53 @@
+# tw-add-replacement-and-buy-allocation-20261121
+
+003 高投報版整體換股和買力分配
+
+task_id: tw-add-replacement-and-buy-allocation-20261121
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: d7ceb60336421251721d6c8bd5c15808740e4068
+predecessor_task_id: tw-b0-return-verification-and-improvement-20261121
+predecessor_state_blob_sha: 6d4e4bdfa1e6123eb53880150b2c0ed2e9c53f38
+predecessor_task_blob_sha: 9e9da86b02b3dc0858eece2a08c251abfa0f8783
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 67b886b32e67db10d6ce2364e9b27fa4ad593813
+spec_reference_sha: 6c43702882c9b71ac5492ada31d1107a716a9362
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 4ba816e60ddad3e61afe53be882f85d8c1e387da
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- 預計交付：一張工單完成 ADD 與新舊股換股、賣出順序及分配方式的交叉連續回測；優先核對足以翻轉年勝負的零股。按 9/9 優先、複利次之，交一個勝出候選或保留原 ADD 的裁定。
+- Roadmap 對應：003 Plan B 高投報研究，以 2017–2025 逐年勝 0050 優先、費後複利次之，保留 75% CAGR 的研究差距。ADD 是唯一已選高投報候選，在 001 與 011 皆為 9/9。本單判斷全帳換股／買力分配能否在相同成交情境提高策略表現。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+input_blob_sha: 6c8261c8986456482a463c33604c6dd734036e24
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/INPUT.md
+task_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md
+report_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/REPORT.md
+
+## 發布與接手
+
+Roadmap Alignment PASS。原 [結案工單](../tw-b0-return-verification-and-improvement-20261121/TASK.md) 已停止，已核對原生結束回執。原 C_AIStock_2 核對固定 INPUT／STATE／TASK 後受理。本單為獨立研究，中央紙上維護指標維持原用途。

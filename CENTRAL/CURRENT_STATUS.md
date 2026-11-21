@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-21 003 高投報版整體換股和買力分配
+
+已發布予原 C_AIStock_2，以本單 [STATE](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/STATE.md) 與 [TASK](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md) 確認受理。 [固定 INPUT](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/INPUT.md)
+
 ## 2026-11-21 核實 B0 進攻帳與下一個報酬來源
 
 原 C_AIStock_2 已結案並停止寫入。B0／011 核回 66.945 倍。011 優先加碼為 87.573 倍、勝 0050 9/9，提前釋出為 88.044 倍。001 兩者均反轉，保留 B0。 [研究報告](../RESULTS/tw-b0-return-verification-and-improvement-20261121/REPORT.md) · [TASK](../RESULTS/tw-b0-return-verification-and-improvement-20261121/TASK.md) · [STATE](../RESULTS/tw-b0-return-verification-and-improvement-20261121/STATE.md) · 來源 c73fafe [CI 44899141720](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44899141720) 通過。
