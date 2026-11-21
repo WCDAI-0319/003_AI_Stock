@@ -2,7 +2,7 @@
 
 ## 2026-11-21 003 高投報版整體換股和買力分配
 
-已發布予原 C_AIStock_2，以本單 [STATE](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/STATE.md) 與 [TASK](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md) 確認受理。 [固定 INPUT](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/INPUT.md)
+原 C_AIStock_2 已結案並停止寫入。保留原 ADD，001／011 均為 9/9。比例配置兩情境均降至 7/9；可執行換股未提高全期 CAGR。2023 官方可核限價壓力仍保年勝。 [研究報告](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/REPORT.md) · [TASK](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md) · [STATE](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/STATE.md) · 來源 36c582b [CI 44916457895](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44916457895) 通過。
 
 ## 2026-11-21 核實 B0 進攻帳與下一個報酬來源
 

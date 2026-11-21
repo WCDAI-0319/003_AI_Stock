@@ -34,12 +34,12 @@ research_budget_twd: 0
 - Roadmap 對應：003 Plan B 高投報研究，以 2017–2025 逐年勝 0050 優先、費後複利次之，保留 75% CAGR 的研究差距。ADD 是唯一已選高投報候選，在 001 與 011 皆為 9/9。本單判斷全帳換股／買力分配能否在相同成交情境提高策略表現。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 6c8261c8986456482a463c33604c6dd734036e24
 input_blob_sha: 6c8261c8986456482a463c33604c6dd734036e24
 accepted_at: 2026-11-21T22:34:49+08:00
@@ -47,7 +47,7 @@ publication_sha: 79bb38066653513bdfdf029faff7d42c86e4e3d7
 native_root_turn_id: 01a1fe87-3b68-76a3-a752-62d5c22de1fe
 host_runtime_record_sha256: 86209f19945da97342cdf279ef1f22d779767e9893f4180890780fa04750b57a
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_36c582b22c2cc58c4f3f36585dc741619cf36841
 input_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/INPUT.md
 task_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md
 report_path: RESULTS/tw-add-replacement-and-buy-allocation-20261121/REPORT.md
@@ -66,3 +66,16 @@ add_111_exact_reproduction: true
 holdout_2026: SEALED
 runtime_plan_digest: 35bd5c3c6ed51d7e23da202de320bd0dce83d43b7f0f52698dbd61e645da12da
 runtime_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
+
+## 驗收與終態
+
+completion_sha: 36c582b22c2cc58c4f3f36585dc741619cf36841
+completed_at_taipei: 2026-11-21T23:00:31.469810+08:00
+source_ci_run: 44916457895
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44916457895
+source_ci_conclusion: success
+source_ci_receipt_sha256: 834c01abf6795b92f5f094b99e720c104eedabe908095da14c6fae5e707ba876
+research_holdout_2026: SEALED
+acceptance: PASS_REPLAY_AND_VERIFIED_ODD_RANGE_RETAIN_ADD
+
+原 ADD 在 001、011 均為 9/9；換股不增加全期複利，比例配置掉到 7/9。2023 官方零股範圍敏感度仍為 9/9，保留 ADD 高投報研究候選。原 Writer 停止本工單寫入。
