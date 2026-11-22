@@ -1,0 +1,51 @@
+[
+  {
+    "task_id": "tw-add-native-sale-refill-20261122",
+    "subtask_id": "archive_screen",
+    "native_admitted": true,
+    "agent_id": "/root/baseline_b0_audit",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "21b59ba1407d26746dfdccf28615c15580ab0b31774fd3adaab74d44f5b89303",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "gpt-6.2-sol",
+    "observed_effort": "high",
+    "integration_decision": "PENDING_PARENT_REVIEW",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+    "parent_turn": "01a20133-6604-7d32-8500-cc8dabb18e8f",
+    "call_id": "call_1fbd17d559cf466d971ada2d98399c77",
+    "host_turn": {
+      "source": "codex_host_rollout_turn_context",
+      "thread_id": "01a1fdcf-e35c-7952-a74d-fb0094271d05",
+      "turn_id": "01a20135-1652-7243-869a-d81bae62b024",
+      "root_turn_id": "01a20133-6604-7d32-8500-cc8dabb18e8f",
+      "agent_path": "/root/baseline_b0_audit",
+      "completed_at": "2026-11-22T03:08:30.260Z",
+      "host_call_id": "call_1fbd17d559cf466d971ada2d98399c77",
+      "opaque_message_sha256": "83dd0f3c086ffd3e931deb062bccf8766a1befa2d42e286c9cf4b9bc10a240e0",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "observed_at": "2026-11-22T03:03:06.184Z",
+      "record_line": 407,
+      "record_sha256": "9311e21b58f35198160c321c76b537dfe0c50ea05fa908d1d539a766b31cba4f"
+    },
+    "requested_configuration": {
+      "profile": "SOL62_HIGH",
+      "model": "gpt-6.2-sol",
+      "reasoning": "high"
+    },
+    "packet_sha256": "812c6ec8f277e75d85b812d9bac3a1dfb82bdbd2fcb2d19e730cacaed3788c05",
+    "native_call_sha256": "c8d1667bc252ca6c3204741b717b7231d6f2f6a989d6160b69c9ab8e4ef93525",
+    "original_completion_sha256": "2e87d181c8117ee0763a67434ce41ec9f52058a89739d88700cf2dd551ef6b26",
+    "returned_files": {
+      "ARCHIVE_SCREEN.md": "be020fbfd945a89fc2a7fff8226a218cc7eddbe3e5aa102918852ee171981674",
+      "ARCHIVE_SCREEN.csv": "e3232c0c02834ecb512515364ed9487413b34bda0809eacdaf6c348074083faa",
+      "ARCHIVE_SCREEN.json": "25478ac258477deb5bc4338b78e4f4ae244635e34ac239f99ed69378583ec632",
+      "verify_screen.py": "68c74f156dba451bab51220979975ba4710bf374455528d4332904c6a6724c9b"
+    },
+    "token_usage": "UNKNOWN",
+    "disposition": "ADOPTED_AFTER_PARENT_DIGEST_AND_SCOPE_CHECK"
+  }
+]

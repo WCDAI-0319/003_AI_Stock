@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "holdout_2026": "SEALED",
+  "accounts": {
+    "ADD_OHLC": {
+      "receipt": "bd2980ea2d3f1cd902eb30be1e31c8b594f377ffa6daa079014f79830ca9fdd2",
+      "daily": "ff65d9b8dfc50b1654cd033345a83d8028b5be3f5a849c480a38b00a12def7f8",
+      "fills": "8a13839b3daccc584a406f6fb6d58f918d6ee35d67d472229bdb03ecaf26507b",
+      "orders": "74ce6f57c7251e389cd72c6ee8fd6920338dd7a9956c4974ebcb5cd5412e06a9",
+      "archive_parity": true
+    },
+    "REFILL_OHLC": {
+      "receipt": "a3c1589a9cb23a80cd6616b06a407a3290949a712bb3b62dc0163991964e9782",
+      "daily": "80079619bf624968d503608a72e9777f791f8a666cfd43188a4ad18d14ce1bd4",
+      "fills": "a58aef910249c905b670edd3bae535256f172c530b14348c10ed3b3cf377ed23",
+      "orders": "d0303438060a2ccb745f06c7af9c2a3f7ab63a5dba7428d45c2d1b5d26eb618f",
+      "archive_parity": false
+    },
+    "BENCH_OHLC": {
+      "receipt": "dfc4a27f2088da1d077c0bdc65f5a595fe2d27f00aff4e48674db6fb4d7bec28",
+      "daily": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+      "fills": "0b405377cf8580e4c4015a357258580342a04ae2e64d27608caac1a19815bf7b",
+      "orders": "cc98678ff284700a9ddace3cf3d817d82fd80174de569a39c2c6badf75358868",
+      "archive_parity": true
+    },
+    "ADD_OLHC": {
+      "receipt": "ec9e053c5c0c323b061b84b20c384ca1cd102423ebd314f1930d05e421585823",
+      "daily": "78ba50792141f9e19d60f497a03633880dc0c2841521564d38fdc84c887585ba",
+      "fills": "b89511daffe1c815c6ab2574c3004358400522159fce48921993274d16a198e9",
+      "orders": "52cc6841bf02f3c027ff99ea6be91c122342915668680cb0265a385f87eaf90d",
+      "archive_parity": false
+    },
+    "REFILL_OLHC": {
+      "receipt": "0e21eac931d73dbd4ade1e664eaa720337a80c07db3e2abcb4e9db925e95f81b",
+      "daily": "5dcbbf91e2cbf793f8d3f22f1575c97a46e847672c025c81fea2b2abcf54725d",
+      "fills": "7726dbef3e68c2dbfe07313d032b380f679cea618cb1d04b8041324fbc4ae7e1",
+      "orders": "59e9e349304874494b3edd1692b14d3c7ca6e9577f0df63ee5c297350abcfbec",
+      "archive_parity": false
+    },
+    "BENCH_OLHC": {
+      "receipt": "106397a8316a83747479c26b39d2f5e22a46ce2dc66f41f61700c1a211070c79",
+      "daily": "11d954f607f906c776077a22207ae495139b4433c9248a70f5886e8985654d1a",
+      "fills": "0b405377cf8580e4c4015a357258580342a04ae2e64d27608caac1a19815bf7b",
+      "orders": "cc98678ff284700a9ddace3cf3d817d82fd80174de569a39c2c6badf75358868",
+      "archive_parity": false
+    }
+  },
+  "comparison": [
+    {
+      "path": "OHLC",
+      "base_cagr": 0.6444940814663433,
+      "refill_cagr": 0.5215498794712052,
+      "delta_cagr": -0.12294420199513811,
+      "base_multiple": 87.57266662721996,
+      "refill_multiple": 43.54655070213765,
+      "base_annual_wins": 9,
+      "refill_annual_wins": 6,
+      "base_mdd": -0.5110440095051882,
+      "refill_mdd": -0.5575125864956448,
+      "benchmark_multiple": 4.790396858980196
+    },
+    {
+      "path": "OLHC",
+      "base_cagr": 0.5996721547174215,
+      "refill_cagr": 0.4925405631531554,
+      "delta_cagr": -0.1071315915642661,
+      "base_multiple": 68.30671435725951,
+      "refill_multiple": 36.62584798980813,
+      "base_annual_wins": 7,
+      "refill_annual_wins": 7,
+      "base_mdd": -0.540909709379258,
+      "refill_mdd": -0.5306071093856499,
+      "benchmark_multiple": 4.790396858980196
+    }
+  ],
+  "files": {
+    "DECISION.csv": "626583f55973d882dfa6bc69aac79a7d4d624f7223314ba6ce3ea04ddcac9bc9",
+    "PERIODS.csv": "4a80855460413359abbb8e82771a09b116eb25aa0b72d5935a9fe2bcdeb3c00a",
+    "FUNNEL.csv": "66ab121bbd0841ba92d912428801fc2a7f94199f7f689842a64126c0a2ce5e11",
+    "FUNNEL_REASONS.csv": "d782b2379d2af1ecfd489a86a113f4981935216ca0bc48914e7bc7883329c5ab",
+    "DAILY_FUNNEL.csv.gz": "03209c1cb7ffab0f12089c6bc5858ba65431527378882bc74139c8689a1ce4be",
+    "FROZEN_INTENTS.csv.gz": "9ea46f7309e9e2016d104482d343f8c8fa315fd8b67c70a848ee6ce61d79bc8a",
+    "REFILL_ORDERS.csv.gz": "d034feaf1ef01c18ac6fd49e886369d15320205f3ab74de4e5957c795c57d654",
+    "DAILY_ACCOUNTS.csv.gz": "ac047369ede83f00245dee2a540c1a9f3550245438c2f1faf08c04fda351ba83",
+    "ATTRIBUTION.csv": "cf5c14b485d3beac22f62a2884adc5ffe0428a2ac97c7a7952ad0f8e730d7889",
+    "STOCK_DELTAS.csv": "aee5f66dcdc085757e9244f377adf8c17b75e80b9959f1e4fa60e7d60864f168"
+  },
+  "refill_improved_both_paths": false,
+  "archive_screen_836_reproduced": true,
+  "causal_strict_later_T2_and_limit_audited": true
+}

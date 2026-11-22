@@ -1,0 +1,904 @@
+{
+  "wallet": "DATA/local/tw-b0-return-verification-and-improvement-20261121/ADD_011_full",
+  "anchor_sha256": "299a4cdd97a76ec9dc81a9633ed04813f8efa324c714fad1c7536faaa5b6bf7d",
+  "source_sha256": {
+    "RESULTS/tw-b0-return-verification-and-improvement-20261121/CANDIDATE_AUDIT.json": "8efacd1461e4c58a4a0e5f85cabb76310c7cd93f4e69e14bef348c249080b79a",
+    "DATA/local/tw-b0-return-verification-and-improvement-20261121/ADD_011_full/VERIFIED.json": "299a4cdd97a76ec9dc81a9633ed04813f8efa324c714fad1c7536faaa5b6bf7d",
+    "RESULTS/tw-b0-return-verification-and-improvement-20261121/priority.py": "b113e12f03f5b1ba09b54ca18a1e73ea7327c413484a28ccd882c0363fc79b27",
+    "RESULTS/tw-b0-return-verification-and-improvement-20261121/replay_b0.py": "7df96483adf32230398e2dfd179aa3c04a4316da72ce5276aa984e90b4a68ab6",
+    "DATA/local/c1-data-integrity-repair-20261021/panel.npz": "81e43d5c5e45e1e5a1a90d8b67e26b045b29d6608e1b1975a7c190aa2225fb08",
+    "RESULTS/preopen-us-risk-research-20261110/FUBON_COST_NETTING.md": "eb79e223916523311adc73333255d1925e2e0f0ad5557267bfb367b946f06042"
+  },
+  "files_sha256": {
+    "annual_returns.json": "8ed06f49d22f924fc2aba127fab844644edd08358fd361813d8974d8c7aa781e",
+    "assumptions.json": "ffc36a6b69e86a654d1b538863632c6a7b3d6f84c3eab9fd96a62a7e5f9d707f",
+    "blocked_slots.csv": "cc5fcd2ca64c292a744f54a0e264509d0c7771123de7b4c5bf8f12f8a05db704",
+    "capacity.csv.gz": "3bf97fac87c5b22144e543de3cf703095fb744dfbf01c6a704cb7fd7c9a6cc9e",
+    "COMPLETE.json": "4257a36611b8bf074d39a0ccbcc55af4c1ff7db7b876b94996b8485bf39aa023",
+    "daily_account.csv": "ff65d9b8dfc50b1654cd033345a83d8028b5be3f5a849c480a38b00a12def7f8",
+    "drawdown_episodes.json": "0ea6b2f6785c6bc004c437ec5a4eecb95e6a23e08ea5ab1d5d255e923fcbbc22",
+    "EXECUTION.json": "cc095c06b7a0bdd040571d5b16ae0716d753359a515bd9c3befe7e591bd86968",
+    "fills.csv.gz": "f0460b7b47c3646616a6976a253f3356266ff224e45738e37e5dee3119b71083",
+    "holdings.csv.gz": "43186b662bcced70a73da5669281038c29ba9eaab1e690204cb477b4a36c08af",
+    "metrics.json": "cc129ff5e661bf84ccb1d3c576eac96dbedcb5a18ffd895c5ecbd1df79720b6f",
+    "orders.csv.gz": "55faecac4b3f94f4f504b23ece4016fc897a2a0be7d84997eaa9ed93c3598c89",
+    "pending_obligations.json": "ed658875aa11d4afb96c4bdaab0e8e86831d7a37642ce0d7c079a392ebc9465f",
+    "preopen_state.csv.gz": "af6e70b8c73362dedd540d1d2c5169353bfc1363b3cebc5d95efbe63a5ac6842",
+    "reservation.csv": "561d641e00c98be8ea978ce919bc31c55b7facc6c0547e0c665bc4d23ad120d4",
+    "result.pkl": "02f181e00e378398b440368be811cc8132b5d143e437998d60684c004d46e4dc",
+    "risk_daily.csv": "df46733049c709dd6686935870bb77fd368adb46d0e7086e8219204d6d375180",
+    "settlements.csv": "23c358eec6f32002de848e13630d24370b0122a9fbda0b6651a048dc1a148999",
+    "state.npz": "71a76d4844e781ebe5ce91c77ac9c6fe0553aa6dc7a9875911ba0f27410826af",
+    "stock_attribution.csv": "0efe41639ab829c2c70fcc11fd9916005f1f02f40dda274ec35af66fc3db4104",
+    "stock_weight_distribution.csv": "194680706a9c08805a74d2b2d7978e3aaa331fefdbcce1dd28cfcbee7ea15337"
+  },
+  "historical_window": "2017-2025",
+  "holdout": "2026_SEALED",
+  "modeled_starting_nav_twd": 1000000.0,
+  "modeled_ending_nav_twd": 87572666.62721996,
+  "modeled_orders": 10219,
+  "modeled_fills": 6871,
+  "sessions": 2194,
+  "screen_rule": "reservation.desired_twd > reservation.confirmed_twd + 1e-7, at least one saved model SELL with event_time < 3.0",
+  "planning_cash_twd": "max(0, confirmed T+2 preopen projection less 300 TWD)",
+  "cash": {
+    "settlement_rows": 1602,
+    "order_days_with_checked_prior_t2_projection": 1803,
+    "max_cash_balance_discrepancy_twd": 2.60770320892334e-08,
+    "minimum_projected_t2_twd": 342.930040499964,
+    "trailing_due_dates_only": [
+      "2026-01-02",
+      "2026-01-05"
+    ]
+  },
+  "max_budget_error_twd": 0.0,
+  "max_fee_error_twd": 1.4551915228366852e-11,
+  "max_ohlc_event_price_error_twd": 1.4210854715202004e-14,
+  "cap_rows_independently_checked": 5667,
+  "period": {
+    "full": {
+      "planning_days": 2193,
+      "funding_gap_days": 1131,
+      "days_with_early_sale": 1006,
+      "days_with_any_sale": 1119,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 836,
+        "FUNDING_GAP_NO_SALE": 226,
+        "FUNDING_GAP_SALE_ONLY_LATE": 69
+      },
+      "candidate_days": 836,
+      "competition_days": 436,
+      "slots_full_days": 327,
+      "candidates_with_open_sales": 571,
+      "candidates_with_no_sale_until_after_open": 265,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 970,
+          "twd": 1773224623.0847502
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 1112,
+          "twd": 574357760.500501
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 940,
+          "twd": 1137425049.9471312
+        },
+        "sale_early": {
+          "fills": 3022,
+          "twd": 3485007433.532383
+        },
+        "sale_late": {
+          "fills": 409,
+          "twd": 15920255.53085
+        },
+        "sale_early_board": {
+          "fills": 1819,
+          "twd": 3407632071.84225
+        },
+        "sale_early_odd": {
+          "fills": 1203,
+          "twd": 77375361.69013226
+        },
+        "sale_early_partial": {
+          "fills": 175,
+          "twd": 332661422.27962375
+        }
+      },
+      "early_sale_cash_median_twd": 2015042.3066375,
+      "early_sale_cash_mean_twd": 4168669.178866487,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 391355.95285500004,
+        "0.5": 2015042.3066375,
+        "0.75": 5668380.619507812
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.19631774487054177,
+      "aggregate_planner_gap_twd": 3701197260.821004,
+      "min_sale_vs_aggregate_gap_envelope_twd": 3008499598.9979134,
+      "candidate_days_sale_covers_aggregate_gap": 380,
+      "candidate_days_no_submitted_buy": 145,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 856,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 37,
+        "days_with_such_tickets": 23
+      },
+      "slot_blocked_rows": 665,
+      "prior_volume_buy_capped_rows": 80,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2017-21": {
+      "planning_days": 1223,
+      "funding_gap_days": 621,
+      "days_with_early_sale": 478,
+      "days_with_any_sale": 591,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 415,
+        "FUNDING_GAP_NO_SALE": 137,
+        "FUNDING_GAP_SALE_ONLY_LATE": 69
+      },
+      "candidate_days": 415,
+      "competition_days": 231,
+      "slots_full_days": 109,
+      "candidates_with_open_sales": 286,
+      "candidates_with_no_sale_until_after_open": 129,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 485,
+          "twd": 204336529.24874997
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 381,
+          "twd": 86241251.92866
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 330,
+          "twd": 116548918.91957
+        },
+        "sale_early": {
+          "fills": 1196,
+          "twd": 407126700.09698
+        },
+        "sale_late": {
+          "fills": 409,
+          "twd": 15920255.53085
+        },
+        "sale_early_board": {
+          "fills": 886,
+          "twd": 390386903.84575
+        },
+        "sale_early_odd": {
+          "fills": 310,
+          "twd": 16739796.251229998
+        },
+        "sale_early_partial": {
+          "fills": 19,
+          "twd": 11815605.012583753
+        }
+      },
+      "early_sale_cash_median_twd": 401216.725,
+      "early_sale_cash_mean_twd": 981028.193004771,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 181443.54374999998,
+        "0.5": 401216.725,
+        "0.75": 1024485.1041949999
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.20876785554148647,
+      "aggregate_planner_gap_twd": 457729892.28307784,
+      "min_sale_vs_aggregate_gap_envelope_twd": 374002975.564095,
+      "candidate_days_sale_covers_aggregate_gap": 136,
+      "candidate_days_no_submitted_buy": 47,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 476,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 3,
+        "days_with_such_tickets": 2
+      },
+      "slot_blocked_rows": 172,
+      "prior_volume_buy_capped_rows": 4,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2022-25": {
+      "planning_days": 970,
+      "funding_gap_days": 510,
+      "days_with_early_sale": 528,
+      "days_with_any_sale": 528,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 421,
+        "FUNDING_GAP_NO_SALE": 89
+      },
+      "candidate_days": 421,
+      "competition_days": 205,
+      "slots_full_days": 218,
+      "candidates_with_open_sales": 285,
+      "candidates_with_no_sale_until_after_open": 136,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 485,
+          "twd": 1568888093.836
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 731,
+          "twd": 488116508.571841
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 610,
+          "twd": 1020876131.0275612
+        },
+        "sale_early": {
+          "fills": 1826,
+          "twd": 3077880733.435402
+        },
+        "sale_late": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_board": {
+          "fills": 933,
+          "twd": 3017245167.9965
+        },
+        "sale_early_odd": {
+          "fills": 893,
+          "twd": 60635565.43890226
+        },
+        "sale_early_partial": {
+          "fills": 156,
+          "twd": 320845817.26704
+        }
+      },
+      "early_sale_cash_median_twd": 5402880.989624999,
+      "early_sale_cash_mean_twd": 7310880.601984328,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 2743013.217875,
+        "0.5": 5402880.989624999,
+        "0.75": 9856109.3694875
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.18404507045619004,
+      "aggregate_planner_gap_twd": 3243467368.5379267,
+      "min_sale_vs_aggregate_gap_envelope_twd": 2634496623.4338183,
+      "candidate_days_sale_covers_aggregate_gap": 244,
+      "candidate_days_no_submitted_buy": 98,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 380,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 34,
+        "days_with_such_tickets": 21
+      },
+      "slot_blocked_rows": 493,
+      "prior_volume_buy_capped_rows": 76,
+      "prior_volume_buy_unknown_rows": 0
+    }
+  },
+  "year": {
+    "2017": {
+      "planning_days": 245,
+      "funding_gap_days": 115,
+      "days_with_early_sale": 70,
+      "days_with_any_sale": 95,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 69,
+        "FUNDING_GAP_NO_SALE": 25,
+        "FUNDING_GAP_SALE_ONLY_LATE": 21
+      },
+      "candidate_days": 69,
+      "competition_days": 38,
+      "slots_full_days": 0,
+      "candidates_with_open_sales": 44,
+      "candidates_with_no_sale_until_after_open": 25,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 66,
+          "twd": 8006663.04375
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 27,
+          "twd": 3671242.547
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 43,
+          "twd": 4655806.4875
+        },
+        "sale_early": {
+          "fills": 136,
+          "twd": 16333712.078250002
+        },
+        "sale_late": {
+          "fills": 94,
+          "twd": 2931413.4912737496
+        },
+        "sale_early_board": {
+          "fills": 136,
+          "twd": 16333712.078250002
+        },
+        "sale_early_odd": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_partial": {
+          "fills": 0,
+          "twd": 0.0
+        }
+      },
+      "early_sale_cash_median_twd": 196128.275,
+      "early_sale_cash_mean_twd": 236720.46490217393,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 116283.16,
+        "0.5": 196128.275,
+        "0.75": 322416.96375
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.20517929649523903,
+      "aggregate_planner_gap_twd": 22589311.141037952,
+      "min_sale_vs_aggregate_gap_envelope_twd": 16050484.797805797,
+      "candidate_days_sale_covers_aggregate_gap": 10,
+      "candidate_days_no_submitted_buy": 2,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 107,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 0,
+        "days_with_such_tickets": 0
+      },
+      "slot_blocked_rows": 0,
+      "prior_volume_buy_capped_rows": 0,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2018": {
+      "planning_days": 247,
+      "funding_gap_days": 112,
+      "days_with_early_sale": 101,
+      "days_with_any_sale": 131,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 75,
+        "FUNDING_GAP_NO_SALE": 20,
+        "FUNDING_GAP_SALE_ONLY_LATE": 17
+      },
+      "candidate_days": 75,
+      "competition_days": 44,
+      "slots_full_days": 14,
+      "candidates_with_open_sales": 47,
+      "candidates_with_no_sale_until_after_open": 28,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 73,
+          "twd": 10015173.094999999
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 26,
+          "twd": 4299191.5225
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 49,
+          "twd": 8385280.2162500005
+        },
+        "sale_early": {
+          "fills": 148,
+          "twd": 22699644.833750002
+        },
+        "sale_late": {
+          "fills": 114,
+          "twd": 4773779.17042625
+        },
+        "sale_early_board": {
+          "fills": 148,
+          "twd": 22699644.833750002
+        },
+        "sale_early_odd": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_partial": {
+          "fills": 0,
+          "twd": 0.0
+        }
+      },
+      "early_sale_cash_median_twd": 282693.52125,
+      "early_sale_cash_mean_twd": 302661.9311166667,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 106227.8525,
+        "0.5": 282693.52125,
+        "0.75": 429540.83375
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.18132968585064213,
+      "aggregate_planner_gap_twd": 28797734.654398445,
+      "min_sale_vs_aggregate_gap_envelope_twd": 21098422.669185735,
+      "candidate_days_sale_covers_aggregate_gap": 25,
+      "candidate_days_no_submitted_buy": 4,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 98,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 0,
+        "days_with_such_tickets": 0
+      },
+      "slot_blocked_rows": 28,
+      "prior_volume_buy_capped_rows": 0,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2019": {
+      "planning_days": 242,
+      "funding_gap_days": 138,
+      "days_with_early_sale": 99,
+      "days_with_any_sale": 133,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 83,
+        "FUNDING_GAP_NO_SALE": 33,
+        "FUNDING_GAP_SALE_ONLY_LATE": 22
+      },
+      "candidate_days": 83,
+      "competition_days": 50,
+      "slots_full_days": 21,
+      "candidates_with_open_sales": 57,
+      "candidates_with_no_sale_until_after_open": 26,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 104,
+          "twd": 16257391.298749998
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 23,
+          "twd": 3589841.2925
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 45,
+          "twd": 6929898.63875
+        },
+        "sale_early": {
+          "fills": 172,
+          "twd": 26777131.230000004
+        },
+        "sale_late": {
+          "fills": 116,
+          "twd": 4800966.97992875
+        },
+        "sale_early_board": {
+          "fills": 172,
+          "twd": 26777131.230000004
+        },
+        "sale_early_odd": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_partial": {
+          "fills": 0,
+          "twd": 0.0
+        }
+      },
+      "early_sale_cash_median_twd": 267809.675,
+      "early_sale_cash_mean_twd": 322616.0389156627,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 148315.78562500002,
+        "0.5": 267809.675,
+        "0.75": 416822.36312500003
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.20516445719074677,
+      "aggregate_planner_gap_twd": 35548656.92402296,
+      "min_sale_vs_aggregate_gap_envelope_twd": 25545682.028549124,
+      "candidate_days_sale_covers_aggregate_gap": 15,
+      "candidate_days_no_submitted_buy": 10,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 111,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 0,
+        "days_with_such_tickets": 0
+      },
+      "slot_blocked_rows": 49,
+      "prior_volume_buy_capped_rows": 0,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2020": {
+      "planning_days": 245,
+      "funding_gap_days": 131,
+      "days_with_early_sale": 90,
+      "days_with_any_sale": 114,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 86,
+        "FUNDING_GAP_NO_SALE": 36,
+        "FUNDING_GAP_SALE_ONLY_LATE": 9
+      },
+      "candidate_days": 86,
+      "competition_days": 37,
+      "slots_full_days": 52,
+      "candidates_with_open_sales": 63,
+      "candidates_with_no_sale_until_after_open": 23,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 108,
+          "twd": 37570163.11124999
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 73,
+          "twd": 12757538.929371245
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 42,
+          "twd": 10405368.64455375
+        },
+        "sale_early": {
+          "fills": 223,
+          "twd": 60733070.685175
+        },
+        "sale_late": {
+          "fills": 85,
+          "twd": 3414095.88922125
+        },
+        "sale_early_board": {
+          "fills": 176,
+          "twd": 59315462.482499994
+        },
+        "sale_early_odd": {
+          "fills": 47,
+          "twd": 1417608.202675
+        },
+        "sale_early_partial": {
+          "fills": 3,
+          "twd": 627114.882765
+        }
+      },
+      "early_sale_cash_median_twd": 526061.8300000001,
+      "early_sale_cash_mean_twd": 706198.4963392442,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 298871.615,
+        "0.5": 526061.8300000001,
+        "0.75": 921284.5712656251
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.18597132012296164,
+      "aggregate_planner_gap_twd": 69951351.18157472,
+      "min_sale_vs_aggregate_gap_envelope_twd": 57470328.266476244,
+      "candidate_days_sale_covers_aggregate_gap": 31,
+      "candidate_days_no_submitted_buy": 27,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 64,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 0,
+        "days_with_such_tickets": 0
+      },
+      "slot_blocked_rows": 79,
+      "prior_volume_buy_capped_rows": 0,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2021": {
+      "planning_days": 244,
+      "funding_gap_days": 125,
+      "days_with_early_sale": 118,
+      "days_with_any_sale": 118,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 102,
+        "FUNDING_GAP_NO_SALE": 23
+      },
+      "candidate_days": 102,
+      "competition_days": 62,
+      "slots_full_days": 22,
+      "candidates_with_open_sales": 75,
+      "candidates_with_no_sale_until_after_open": 27,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 134,
+          "twd": 132487138.7
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 232,
+          "twd": 61923437.63728875
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 151,
+          "twd": 86172564.93251626
+        },
+        "sale_early": {
+          "fills": 517,
+          "twd": 280583141.269805
+        },
+        "sale_late": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_board": {
+          "fills": 254,
+          "twd": 265260953.22125
+        },
+        "sale_early_odd": {
+          "fills": 263,
+          "twd": 15322188.048555
+        },
+        "sale_early_partial": {
+          "fills": 16,
+          "twd": 11188490.12981875
+        }
+      },
+      "early_sale_cash_median_twd": 2469464.973906875,
+      "early_sale_cash_mean_twd": 2750815.1104882844,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 1368457.1253784376,
+        "0.5": 2469464.973906875,
+        "0.75": 3696447.992173125
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.253523320346476,
+      "aggregate_planner_gap_twd": 300842838.3820437,
+      "min_sale_vs_aggregate_gap_envelope_twd": 253838057.80207816,
+      "candidate_days_sale_covers_aggregate_gap": 55,
+      "candidate_days_no_submitted_buy": 4,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 96,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 3,
+        "days_with_such_tickets": 2
+      },
+      "slot_blocked_rows": 16,
+      "prior_volume_buy_capped_rows": 4,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2022": {
+      "planning_days": 246,
+      "funding_gap_days": 107,
+      "days_with_early_sale": 132,
+      "days_with_any_sale": 132,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 100,
+        "FUNDING_GAP_NO_SALE": 7
+      },
+      "candidate_days": 100,
+      "competition_days": 61,
+      "slots_full_days": 37,
+      "candidates_with_open_sales": 74,
+      "candidates_with_no_sale_until_after_open": 26,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 142,
+          "twd": 291926941.7645
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 204,
+          "twd": 74414574.91165951
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 171,
+          "twd": 161953876.96581125
+        },
+        "sale_early": {
+          "fills": 517,
+          "twd": 528295393.6419708
+        },
+        "sale_late": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_board": {
+          "fills": 263,
+          "twd": 518849197.75325
+        },
+        "sale_early_odd": {
+          "fills": 254,
+          "twd": 9446195.88872075
+        },
+        "sale_early_partial": {
+          "fills": 20,
+          "twd": 26988194.60675875
+        }
+      },
+      "early_sale_cash_median_twd": 4328773.4407049995,
+      "early_sale_cash_mean_twd": 5282953.936419708,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 2188731.3664912498,
+        "0.5": 4328773.4407049995,
+        "0.75": 7651243.241648125
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.23664879252602325,
+      "aggregate_planner_gap_twd": 474251075.8832151,
+      "min_sale_vs_aggregate_gap_envelope_twd": 426799001.3555262,
+      "candidate_days_sale_covers_aggregate_gap": 70,
+      "candidate_days_no_submitted_buy": 10,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 109,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 7,
+        "days_with_such_tickets": 4
+      },
+      "slot_blocked_rows": 51,
+      "prior_volume_buy_capped_rows": 14,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2023": {
+      "planning_days": 239,
+      "funding_gap_days": 135,
+      "days_with_early_sale": 132,
+      "days_with_any_sale": 132,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 114,
+        "FUNDING_GAP_NO_SALE": 21
+      },
+      "candidate_days": 114,
+      "competition_days": 59,
+      "slots_full_days": 47,
+      "candidates_with_open_sales": 73,
+      "candidates_with_no_sale_until_after_open": 41,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 128,
+          "twd": 346244030.35775
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 201,
+          "twd": 102522929.5865515
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 177,
+          "twd": 248092083.09297124
+        },
+        "sale_early": {
+          "fills": 506,
+          "twd": 696859043.0372727
+        },
+        "sale_late": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_board": {
+          "fills": 259,
+          "twd": 682237192.41825
+        },
+        "sale_early_odd": {
+          "fills": 247,
+          "twd": 14621850.61902275
+        },
+        "sale_early_partial": {
+          "fills": 52,
+          "twd": 108334521.00862125
+        }
+      },
+      "early_sale_cash_median_twd": 4467244.383385001,
+      "early_sale_cash_mean_twd": 6112798.623133971,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 2277953.926863125,
+        "0.5": 4467244.383385001,
+        "0.75": 7917747.79249125
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.17983354282857378,
+      "aggregate_planner_gap_twd": 779399784.7223191,
+      "min_sale_vs_aggregate_gap_envelope_twd": 616509390.1589653,
+      "candidate_days_sale_covers_aggregate_gap": 56,
+      "candidate_days_no_submitted_buy": 21,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 144,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 12,
+        "days_with_such_tickets": 8
+      },
+      "slot_blocked_rows": 100,
+      "prior_volume_buy_capped_rows": 23,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2024": {
+      "planning_days": 242,
+      "funding_gap_days": 132,
+      "days_with_early_sale": 136,
+      "days_with_any_sale": 136,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 105,
+        "FUNDING_GAP_NO_SALE": 27
+      },
+      "candidate_days": 105,
+      "competition_days": 40,
+      "slots_full_days": 70,
+      "candidates_with_open_sales": 70,
+      "candidates_with_no_sale_until_after_open": 35,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 103,
+          "twd": 377379224.76625
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 156,
+          "twd": 135304200.520035
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 135,
+          "twd": 288778638.69561
+        },
+        "sale_early": {
+          "fills": 394,
+          "twd": 801462063.981895
+        },
+        "sale_late": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_board": {
+          "fills": 202,
+          "twd": 786848121.605
+        },
+        "sale_early_odd": {
+          "fills": 192,
+          "twd": 14613942.376895
+        },
+        "sale_early_partial": {
+          "fills": 39,
+          "twd": 111969511.912835
+        }
+      },
+      "early_sale_cash_median_twd": 6069437.8658375,
+      "early_sale_cash_mean_twd": 7632972.037922809,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 3181592.1801475,
+        "0.5": 6069437.8658375,
+        "0.75": 10203736.58206
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.16007285433726015,
+      "aggregate_planner_gap_twd": 875195696.361954,
+      "min_sale_vs_aggregate_gap_envelope_twd": 675250941.514043,
+      "candidate_days_sale_covers_aggregate_gap": 63,
+      "candidate_days_no_submitted_buy": 37,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 68,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 6,
+        "days_with_such_tickets": 4
+      },
+      "slot_blocked_rows": 204,
+      "prior_volume_buy_capped_rows": 9,
+      "prior_volume_buy_unknown_rows": 0
+    },
+    "2025": {
+      "planning_days": 243,
+      "funding_gap_days": 136,
+      "days_with_early_sale": 128,
+      "days_with_any_sale": 128,
+      "gap_no_sale_counts": {
+        "FUNDING_GAP_AND_SALE_BEFORE_CLOSE": 102,
+        "FUNDING_GAP_NO_SALE": 34
+      },
+      "candidate_days": 102,
+      "competition_days": 45,
+      "slots_full_days": 64,
+      "candidates_with_open_sales": 68,
+      "candidates_with_no_sale_until_after_open": 34,
+      "cash_phase": {
+        "sale_open": {
+          "fills": 112,
+          "twd": 553337896.9475
+        },
+        "sale_after_open_through_odd_start": {
+          "fills": 170,
+          "twd": 175874803.553595
+        },
+        "sale_after_odd_start_before_close": {
+          "fills": 127,
+          "twd": 322051532.27316874
+        },
+        "sale_early": {
+          "fills": 409,
+          "twd": 1051264232.7742637
+        },
+        "sale_late": {
+          "fills": 0,
+          "twd": 0.0
+        },
+        "sale_early_board": {
+          "fills": 209,
+          "twd": 1029310656.22
+        },
+        "sale_early_odd": {
+          "fills": 200,
+          "twd": 21953576.55426375
+        },
+        "sale_early_partial": {
+          "fills": 45,
+          "twd": 73553589.73882501
+        }
+      },
+      "early_sale_cash_median_twd": 8098031.09313625,
+      "early_sale_cash_mean_twd": 10306512.086022193,
+      "early_sale_cash_quartiles_twd": {
+        "0.25": 3823408.17137125,
+        "0.5": 8098031.09313625,
+        "0.75": 12337872.532033127
+      },
+      "early_sale_cash_mean_share_of_prior_nav": 0.16185707668219568,
+      "aggregate_planner_gap_twd": 1114620811.5704381,
+      "min_sale_vs_aggregate_gap_envelope_twd": 915937290.405284,
+      "candidate_days_sale_covers_aggregate_gap": 55,
+      "candidate_days_no_submitted_buy": 30,
+      "candidate_known_open_buy_proxy": {
+        "archived_submitted_unfilled_tickets": 59,
+        "archived_submitted_unfilled_tickets_with_later_price_support": 9,
+        "days_with_such_tickets": 5
+      },
+      "slot_blocked_rows": 138,
+      "prior_volume_buy_capped_rows": 30,
+      "prior_volume_buy_unknown_rows": 0
+    }
+  },
+  "supplementary_buy_price_scope": "Already submitted archival buys only; t=2 ordinary low or t=4 ordinary close, after archived early sale. Joint price, venue, queue, released cash and capacity are unproven.",
+  "exact_unfunded_per_intent_remainder_in_archive": "UNKNOWN",
+  "broker_intraday_buying_power": "UNKNOWN",
+  "actual_odd_lot_queue": "UNKNOWN",
+  "output_sha256": {
+    "ARCHIVE_SCREEN.csv": "e3232c0c02834ecb512515364ed9487413b34bda0809eacdaf6c348074083faa",
+    "verify_screen.py": "68c74f156dba451bab51220979975ba4710bf374455528d4332904c6a6724c9b"
+  }
+}

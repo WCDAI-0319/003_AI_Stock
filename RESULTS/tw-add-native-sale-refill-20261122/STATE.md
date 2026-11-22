@@ -46,8 +46,9 @@ accepted_at: 2026-11-22T11:02:05+08:00
 publication_sha: 56911209da6a9f0115b04a96f890cdb9e9365ae2
 native_root_turn_id: 01a20133-6604-7d32-8500-cc8dabb18e8f
 host_runtime_record_sha256: 673e240831be6f054bd726c2fd74cfb25bd31a4b7f3e0af07f52d346a2c4b47b
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: PENDING_EXACT_SOURCE
+runtime_plan_digest: ef3de8256fa5f557e8fdf335e28463264b321aa6bc1a15351979e4c053e5dc3d
 input_path: RESULTS/tw-add-native-sale-refill-20261122/INPUT.md
 task_path: RESULTS/tw-add-native-sale-refill-20261122/TASK.md
 report_path: RESULTS/tw-add-native-sale-refill-20261122/REPORT.md
@@ -55,3 +56,13 @@ report_path: RESULTS/tw-add-native-sale-refill-20261122/REPORT.md
 ## 發布與接手
 
 Roadmap Alignment PASS。原 [結案工單](../tw-add-replacement-and-buy-allocation-20261121/TASK.md) 記錄 Writer 停止及成果 `36c582b22c2cc58c4f3f36585dc741619cf36841`；其 [來源 CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44916457895) 通過。由原 C_AIStock_2 核對本資料夾固定 INPUT／STATE／TASK，真實受理後同步狀態。本研究使用獨立 RESULTS 入口。
+
+## 研究執行與交付
+
+已核對原 ADD／OHLC 舊帳和 0050／OHLC 舊帳，完成六個連續帳戶（四組策略加兩組基準）、逐筆補買與逐日買力漏斗。歷史初篩重現 836 日，模型實際補買分別為 OHLC 579 日、OLHC 521 日。原 ADD 保留，兩種盤中價序的費後年化均下降。2026 維持封存。
+
+原 C_AIStock_2 沿同一執行緒執行。歷史初篩由既有助理重用完成。主 Writer 與助理皆實測 gpt-6.2-sol／high。599 項本機專案測試、7 項工單測試、套件驗證與全期對帳已通過。
+
+- 分工及原生終態證據：[DELEGATION.json](DELEGATION.json)
+- 逐日及逐筆驗證與來源指紋：[AUDIT.json](AUDIT.json)
+- 研究結論：[REPORT.md](REPORT.md)
