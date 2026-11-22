@@ -1,0 +1,50 @@
+# tw-add-paper-cutover-and-comparison-20261122
+
+003｜ADD 接續紙上模擬與 193 同期比較
+
+task_id: tw-add-paper-cutover-and-comparison-20261122
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+task_type: paper_operations_maintenance
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: 9849d7288110fdccc776bcec921d22f178fd3651
+predecessor_task_id: tw-add-native-sale-refill-20261122
+predecessor_state_blob_sha: 3f7bbc06dbe24a98fdc46e3f7c965322ff3da1ba
+predecessor_task_blob_sha: 99620caed554de3bf741929d8fcf1b6c4d61a2d0
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 67b886b32e67db10d6ce2364e9b27fa4ad593813
+spec_reference_sha: 6c43702882c9b71ac5492ada31d1107a716a9362
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 4ba816e60ddad3e61afe53be882f85d8c1e387da
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+input_path: RESULTS/tw-add-paper-cutover-and-comparison-20261122/INPUT.md
+task_path: RESULTS/tw-add-paper-cutover-and-comparison-20261122/TASK.md
+state_path: RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md
+report_path: RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md
+
+- 預計交付：在原 21:00 試跑接上定案 ADD，讀回策略、帳本及原排程，並交 193／ADD 從同一本金和同一段行情跑出的費後績效與逐日交易差異。
+- Roadmap 對應：003 Plan B 已定案結果接入既有 C1-LIVE.1/.4/.5 紙上模擬。沿原紙上日結入口驗收帳務與執行差異；用同口徑近期回放解答換版的資金和績效差距。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer_stopped: false
+input_blob_sha: 4ebf6481c1a80f47cddb1f7185510dba99294070
+accepted_input_blob_sha: null
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+paper_cutover_status: PENDING
+same_window_comparison_status: PENDING
+completion_sha: null
+
+原 C2 待受理。正式紙上版本的接續及同期績效由原 C2 和原雲端 Writer 依 [固定 INPUT](INPUT.md) 交付。以 [TASK](TASK.md) 和本頁核對真實接手與結果。

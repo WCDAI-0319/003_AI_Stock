@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-22 003｜ADD 接續紙上模擬與 193 同期比較
+
+原 ADD 已定案。依使用者新指示，將 ADD 接到原 21:00 紙上模擬，從同一本金和行情窗口比較前版 193。工單指定原 C_AIStock_2，發布後待原對話受理。 [固定 INPUT](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/INPUT.md) · [STATE](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) · [TASK](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/TASK.md)
+
 ## 2026-11-22 003｜ADD 原賣單成交後的盤中補買
 
 原 C_AIStock_2 已結案並停止寫入。核實 836 日候選篩選與逐筆補買。OHLC／OLHC 的補買費後 CAGR 均較原版低，保留原 ADD。 [研究報告](../RESULTS/tw-add-native-sale-refill-20261122/REPORT.md) · [TASK](../RESULTS/tw-add-native-sale-refill-20261122/TASK.md) · [STATE](../RESULTS/tw-add-native-sale-refill-20261122/STATE.md) · 來源 adcd28f [CI 44979811208](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44979811208) 通過。
