@@ -2,7 +2,7 @@
 
 ## 2026-11-22 ADD 嚴格 +5% 最終驗收
 
-已發布同成本最終裁決予原 C_AIStock_2。以既有結果裁決是否將嚴格 +5% 納入 ADD。沿原固定成本及已存對照，保留正式帳本與既有封存。[工單](../RESULTS/tw-add-strict-plus5-final-20261122/TASK.md) · [狀態](../RESULTS/tw-add-strict-plus5-final-20261122/STATE.md)
+原 C_AIStock_2 已完成標準成本最終裁決，保留 ADD／011。嚴格 +5% 全期終值 102.97 倍，原版 87.57 倍。後段年化增量縮至 0.85 個百分點，最大回撤深 1.77 個百分點。同額對照兩組領先、一組近乎持平。 [定案](../RESULTS/tw-add-strict-plus5-final-20261122/REPORT.md) · [狀態](../RESULTS/tw-add-strict-plus5-final-20261122/STATE.md) · [前案來源 CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/45028973031)。
 
 ## 2026-11-22 003｜從試跑首日改用 ADD；開放 2026 固定候選對照
 

@@ -35,13 +35,15 @@ user_authority: direct-user-20261122-final-dispatch-00234
 
 input_blob_sha: 9c948852602e2137f8b7aecb5ecd30fa4b1f2be3
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_COMPLETED
 native_handoff_status: ORIGINAL_THREAD_DIRECTED_JOB_ACCEPTED
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 9c948852602e2137f8b7aecb5ecd30fa4b1f2be3
-ci: PENDING_REUSE_VERIFICATION
+ci: REUSED_PASS_SOURCE_dae3dffffe2ae74ed1b5f98cbd8deb32c972b5c7
+source_ci_run: 45028973031
+research_decision: KEEP_ADD_011
 writer: C_AIStock_2
 accepted_at: 2026-11-22T22:00:17+08:00
 publication_sha: d532dd69f0c9503deb33fb49415be07dbca2cb76
@@ -49,4 +51,6 @@ native_root_turn_id: 01a2038e-c403-7551-8368-200012f2e155
 host_runtime_record_sha256: 16e6f07bdd4f16c8f680cfbd13d73598de09fd2bc6ce909840109cbb55ab2d6f
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
-completion_sha: null
+completion_sha: cbb288d0a77fe82ad980e471cca1887fd9cb880d
+
+原 C_AIStock_2 已完成標準成本裁決，保留原 ADD／011，停止本工單寫入。 [定案報告](REPORT.md) · [前案成果 CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/45028973031)
