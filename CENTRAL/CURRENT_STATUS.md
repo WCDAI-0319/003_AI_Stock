@@ -2,7 +2,7 @@
 
 ## 2026-11-22 003｜ADD 接續紙上模擬與 193 同期比較
 
-原 C2 已交 11/05–11/20 同期四帳、原 193 與 ADD 的模型結果與可執行接續包。原 193 +9.03%，同 011 成交條件的原順位 +6.95%，ADD +7.45%。正式 Library 及 21:00 原排程等原雲端 Writer 與最新接續包，尚未切換。 [報告](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md) · [STATE](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) · [TASK](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/TASK.md) · 來源 581fb8c1 [CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44988418769)。
+原 C2 已交 11/05–11/20 同期四帳、原 193 與 ADD 的模型結果與可執行接續包。原 193 +9.03%，同 011 成交條件的原順位 +6.95%，ADD +7.45%。使用者已[凍結 ADD／011](../MODEL/LATEST_MODEL.md)。台北 14:37 讀回原 21:00 排程的 ADD 接續設定，最近正式帳本為 11/20 的 v18。原雲端 Writer 先核正式 runtime 與最新接續包，結算封存的 193 委託後由 ADD 產生下一筆計畫，首次 ADD 自然日結和帳本新版本仍待驗收。 [報告](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md) · [STATE](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) · [TASK](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/TASK.md) · 來源 581fb8c1 [CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44988418769)。
 
 ## 2026-11-22 003｜ADD 原賣單成交後的盤中補買
 
