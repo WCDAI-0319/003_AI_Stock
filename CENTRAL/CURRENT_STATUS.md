@@ -6,6 +6,10 @@
 
 協調人已算完 2026-01-02 至 11-20 的 213 個交易日。[績效、逐日淨值及交叉核對](../RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/COORDINATOR_CHECKPOINT.md)。同一 011 成交條件與 100 萬元空倉下，ADD +81.31%、新訊號優先 +51.14%、原順位及釋出未用預留 +49.63%、0050 +29.79%。ADD 回撤 −39.83%。原 193 每日 15 票另列。用已曝光 2026 做費後比較，不重選模型參數。本段更新取代下方「先結算 193」的舊切換安排。
 
+## 2026-11-22 003｜同股訊號疊加、多指標與部位調整
+
+另發布獨立歷史研究工單，前案盤中補買已結案停寫。由原 C_AIStock_2 單線接手，比較兩套訊號先後與多種指標，測加碼、暫停加碼、減碼與提早退出，交相同費後報酬、最大回撤、完整平倉勝率與取捨。研究尚待原執行緒受理。[研究工單](../RESULTS/tw-add-signal-overlay-robustness-20261122/TASK.md) · [固定 INPUT](../RESULTS/tw-add-signal-overlay-robustness-20261122/INPUT.md) · [STATE](../RESULTS/tw-add-signal-overlay-robustness-20261122/STATE.md)
+
 ## 2026-11-22 003｜ADD 接續紙上模擬與 193 同期比較
 
 原 C2 已交 11/05–11/20 同期四帳、原 193 與 ADD 的模型結果與可執行接續包。原 193 +9.03%，同 011 成交條件的原順位 +6.95%，ADD +7.45%。使用者已[凍結 ADD／011](../MODEL/LATEST_MODEL.md)。台北 14:37 讀回原 21:00 排程的 ADD 接續設定，最近正式帳本為 11/20 的 v18。原雲端 Writer 先核正式 runtime 與最新接續包，結算封存的 193 委託後由 ADD 產生下一筆計畫，首次 ADD 自然日結和帳本新版本仍待驗收。 [報告](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md) · [STATE](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) · [TASK](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/TASK.md) · 來源 581fb8c1 [CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44988418769)。

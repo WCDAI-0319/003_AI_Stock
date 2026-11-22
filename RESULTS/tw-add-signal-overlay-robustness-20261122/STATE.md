@@ -1,0 +1,51 @@
+# tw-add-signal-overlay-robustness-20261122
+
+003｜同股訊號疊加、多指標與部位調整
+
+task_id: tw-add-signal-overlay-robustness-20261122
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+task_type: research
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: a846d0e89ebf8f9e2a53bab572bb661b0454c084
+predecessor_task_id: tw-add-native-sale-refill-20261122
+predecessor_state_blob_sha: 3f7bbc06dbe24a98fdc46e3f7c965322ff3da1ba
+predecessor_task_blob_sha: 99620caed554de3bf741929d8fcf1b6c4d61a2d0
+predecessor_writer_stopped: true
+pending_paper_task_id: tw-add-full-paper-restatement-and-2026-pk-20261122
+pending_paper_input_blob_sha: 1f124f8f92f8fa866c3dc00397e4522e1fea1832
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 67b886b32e67db10d6ce2364e9b27fa4ad593813
+spec_reference_sha: 6c43702882c9b71ac5492ada31d1107a716a9362
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 4ba816e60ddad3e61afe53be882f85d8c1e387da
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+input_path: RESULTS/tw-add-signal-overlay-robustness-20261122/INPUT.md
+state_path: RESULTS/tw-add-signal-overlay-robustness-20261122/STATE.md
+task_path: RESULTS/tw-add-signal-overlay-robustness-20261122/TASK.md
+report_path: RESULTS/tw-add-signal-overlay-robustness-20261122/REPORT.md
+
+- 預計交付：完成訊號先後 × 指標家族 × 加碼／停加碼／減碼／提早退出的四臂費後驗證。交最佳與負結果各有可重播帳，並列 CAGR、期末倍率、最大回撤、完整平倉勝率與分母、逐年對 0050、與可採用或淘汰的規則。
+- Roadmap 對應：003 C1 Plan B 的高投報及交易品質研究。原 ADD／011 已凍結，前案確認盤中補買無穩健增量，前兩輪同股訊號只覆蓋部分時間與條件。本單判定同股訊號是否改善部位調整，以及報酬、回撤、勝率的取捨。
+
+input_blob_sha: 5802667ab7ce3a941a243c2c1563f9dd165a00cc
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: NOT_STARTED
+native_handoff_status: PENDING_ORIGINAL_THREAD
+accepted_input_blob_sha: null
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+completion_sha: null
+ci: NOT_RUN
