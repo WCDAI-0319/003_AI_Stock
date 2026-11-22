@@ -39,14 +39,20 @@ report_path: RESULTS/tw-add-signal-overlay-robustness-20261122/REPORT.md
 - Roadmap 對應：003 C1 Plan B 的高投報及交易品質研究。原 ADD／011 已凍結，前案確認盤中補買無穩健增量，前兩輪同股訊號只覆蓋部分時間與條件。本單判定同股訊號是否改善部位調整，以及報酬、回撤、勝率的取捨。
 
 input_blob_sha: 5802667ab7ce3a941a243c2c1563f9dd165a00cc
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_STARTED
-native_handoff_status: PENDING_ORIGINAL_THREAD
-accepted_input_blob_sha: null
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_DIRECTED_JOB_ACCEPTED
+writer: C_AIStock_2
+writer_stopped: false
+accepted_input_blob_sha: 5802667ab7ce3a941a243c2c1563f9dd165a00cc
+accepted_at: 2026-11-22T20:26:32+08:00
+publication_sha: 24018a70bd94155b1f54af85c83f54d0084528cf
+native_root_turn_id: 01a20337-f885-74a0-a85a-c8aafb0b3018
+host_runtime_record_sha256: dd54f986438204e9c3c1b42da4dfc058d6a60ed10fc280b028d8da285fbe4aaa
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 completion_sha: null
 ci: NOT_RUN
 
