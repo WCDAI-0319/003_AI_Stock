@@ -40,12 +40,12 @@ report_path: RESULTS/tw-add-signal-overlay-robustness-20261122/REPORT.md
 
 input_blob_sha: 5802667ab7ce3a941a243c2c1563f9dd165a00cc
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: BLOCKED_SCOPE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_EXTERNAL_DEPENDENCY
 native_handoff_status: ORIGINAL_THREAD_DIRECTED_JOB_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 5802667ab7ce3a941a243c2c1563f9dd165a00cc
 accepted_at: 2026-11-22T20:26:32+08:00
 publication_sha: 24018a70bd94155b1f54af85c83f54d0084528cf
@@ -54,9 +54,14 @@ host_runtime_record_sha256: dd54f986438204e9c3c1b42da4dfc058d6a60ed10fc280b028d8
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
 completion_sha: null
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_6b18eb096a870f83f8c00f4d792d3da4217b93b9
 local_003_status: VERIFIED_21_WALLETS
 coordinator_002_standardized_events: UNKNOWN_NO_ADMITTED_EXPORT
 research_holdout_2026: SEALED
 
 原 C2 完成六個自有訊號、21 帳、7,714 筆原生意圖、錯期／同額對照及費稅壓力。保留原 ADD，002 兩臂仍缺正式標準化事件。原紙上工單獨立。 [報告](REPORT.md)
+
+partial_deliverable_sha: 6b18eb096a870f83f8c00f4d792d3da4217b93b9
+source_ci_run: 45023343193
+blocked_scope: COORDINATOR_002_NORMALIZED_EVENTS_AND_COVERAGE
+原 C2 已完成獨立 003 階段、停止本工單寫入，保留兩個 002 比較臂的 UNKNOWN。
