@@ -3,11 +3,32 @@ import argparse
 import json
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tw-add-paper-cutover-and-comparison-20261122'))
 
 from paper_cutover import NEW, add_identity, add_planner
 from paper_rules import digest, execution_011, settle_adapter
+
+
+RUNTIME_LIBRARY_ID='libfile_7dce892d4cc88191a6d9393e7ac49175'
+RUNTIME_LIBRARY_ALIAS='libfile_fde3_f-7dce892d4cc88191a6d9393e7ac49175_3012f7677bac8191b8ec65d8205353a9'
+
+
+def verify_library_runtime(verify, archive, identity_file, root):
+    if identity_file is None:
+        return verify(archive,identity_file,root)
+    native=json.loads(Path(identity_file).read_bytes())
+    if native.get('library_file_id')!=RUNTIME_LIBRARY_ALIAS:
+        return verify(archive,identity_file,root)
+    # The Library listing supplies this exact alias for the same fixed file.
+    # The native identity, including the alias, remains the transaction evidence.
+    canonical=dict(native,library_file_id=RUNTIME_LIBRARY_ID)
+    with TemporaryDirectory(prefix='add-v5-library-identity-') as temporary:
+        check=Path(temporary)/'identity.json'
+        check.write_text(json.dumps(canonical),encoding='utf8')
+        verify(archive,check,root)
+    return native
 
 
 def install_and_run(args):
@@ -17,9 +38,14 @@ def install_and_run(args):
     import planner193 as planner
     import resilient193 as resilient
     from fubon_cost_netting_replay import research_engine,replace_once
-    from runtime_identity import verify as verify_runtime
+    import runtime_identity
 
-    verify_runtime(args.runtime_archive,args.runtime_identity,root)
+    verify_runtime=runtime_identity.verify
+
+    def verify(archive,metadata,runtime_root):
+        return verify_library_runtime(verify_runtime,archive,metadata,runtime_root)
+
+    verify(args.runtime_archive,args.runtime_identity,root)
     if daily.read(args.checkpoint/'decision.json').get('schema')=='strategy193.final.v1':
         from read_final193 import summarize
         print(json.dumps(summarize(args.checkpoint),ensure_ascii=False))
@@ -50,6 +76,7 @@ def install_and_run(args):
         planner.dependency_identity=lambda: identity
         daily.settle_fubon=settle_adapter(daily.daily_settlement,executor,replace_once,reserve,True)
         resilient.transact=add_transact
+        runtime_identity.verify=verify
         if args.sources:
             return resilient.run(args.checkpoint,args.sources,args.output_root,args.runtime_archive,args.runtime_identity)
         import worker193
@@ -60,6 +87,7 @@ def install_and_run(args):
     finally:
         planner.plan,planner.dependency_identity=legacy_plan,dependency
         daily.settle_fubon,resilient.transact=legacy_settlement,transaction
+        runtime_identity.verify=verify_runtime
         sys.argv=argv
 
 

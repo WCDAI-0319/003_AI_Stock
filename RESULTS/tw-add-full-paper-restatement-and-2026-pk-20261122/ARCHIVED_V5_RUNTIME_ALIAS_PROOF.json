@@ -1,0 +1,23 @@
+{
+  "scope": "isolated historical runtime replay using the known full Library alias",
+  "native_metadata_preserved": true,
+  "archive_sha256": "ce0b02d41c4cf9857669fc0bb363026a1e4c1185133a8385951904a02c62fd9e",
+  "actual_library_alias": "libfile_fde3_f-7dce892d4cc88191a6d9393e7ac49175_3012f7677bac8191b8ec65d8205353a9",
+  "underlying_validation": "original archive, inventory, file identity, integer version, SHA and on-disk manifest verified",
+  "first": "COMMITTED",
+  "repeat": "NOOP",
+  "unchanged_economic_files": [
+    "account.json",
+    "next_state.json",
+    "decision.json",
+    "settlement.json"
+  ],
+  "guard_rejections": [
+    "foreign alias",
+    "wrong archive SHA-256",
+    "version was string",
+    "incorrect file ID format"
+  ],
+  "execution_adapter_sha256": "6b2ea32d192f3d2549e452c786106259a6e5613f300749d6e0041b113eeff1a5",
+  "isolated_checkpoint_sha256": "3c3632b98692a9ab8d0d6bf9acba0b613dbe902c1ff188de582d5f907768f13e"
+}

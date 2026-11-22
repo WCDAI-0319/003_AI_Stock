@@ -11,6 +11,8 @@
 
 ## v5 真正日結入口驗收
 
+Library 列表回傳固定 runtime 的完整 ID。日結介面只接受這個已實測的同檔別名及原短 ID；仍跑原 v5 完整的版本、file ID、ZIP 和載入檔案驗證，交易及續算證據保留 Library 真實返回的完整 ID。完整 ID 的實測同樣為 COMMITTED 後 NOOP，帳戶、控制器、結算與次日方案和短 ID 實測逐位元一致。 [完整 ID 驗收](ARCHIVED_V5_RUNTIME_ALIAS_PROOF.json)
+
 原 Writer 目前的 runtime ZIP 為 v5，SHA-256 `ce0b02d41c4cf9857669fc0bb363026a1e4c1185133a8385951904a02c62fd9e`。原始封存目錄包含 `strategy193_final` 和 `migration_supp_193`。需由原 Writer 讀取目前的 runtime Library ID、文件 ID、版本與 SHA 作為 native identity。隔離驗收可使用已封存歷史執行身分，指紋須等於該日期原讀回的 runtime ZIP。
 
 [回放程式](restate_archived_paper.py) 利用已封存的 7 個 ZIP 與前一頁的公開行情包，重建 11/06–11/20 的 ADD 交易歷史。同日快照保存獨立的控制器值，`probe.nav` 最後一筆必須與當日計畫的前一收盤 NAV 一致。原 v5 的逐日來源、歷史財務、權益、交易守衛與交易提交入口保持原樣；接入已核 ADD 的規則只使用 [v5 ADD 介面](run_add_v5.py)。產生正式接續包時，以 v5 已執行的輸出為準。
