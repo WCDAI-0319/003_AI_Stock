@@ -40,12 +40,12 @@ report_path: RESULTS/tw-add-signal-overlay-robustness-20261122/REPORT.md
 
 input_blob_sha: 5802667ab7ce3a941a243c2c1563f9dd165a00cc
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_COMPLETED
 native_handoff_status: ORIGINAL_THREAD_DIRECTED_JOB_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 5802667ab7ce3a941a243c2c1563f9dd165a00cc
 accepted_at: 2026-11-22T20:26:32+08:00
 publication_sha: 24018a70bd94155b1f54af85c83f54d0084528cf
@@ -53,10 +53,10 @@ native_root_turn_id: 01a20337-f885-74a0-a85a-c8aafb0b3018
 host_runtime_record_sha256: dd54f986438204e9c3c1b42da4dfc058d6a60ed10fc280b028d8da285fbe4aaa
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
-completion_sha: null
-ci: PASS_SOURCE_6b18eb096a870f83f8c00f4d792d3da4217b93b9
+completion_sha: dae3dffffe2ae74ed1b5f98cbd8deb32c972b5c7
+ci: PASS_SOURCE_dae3dffffe2ae74ed1b5f98cbd8deb32c972b5c7
 local_003_status: VERIFIED_21_WALLETS
-coordinator_002_standardized_events: PENDING_TRANSPORT_VERIFICATION
+coordinator_002_standardized_events: ADMITTED_AND_VERIFIED
 research_holdout_2026: SEALED
 
 ## 受理及順序
@@ -69,11 +69,11 @@ research_holdout_2026: SEALED
 
 [已完成的盤中補買研究](../tw-add-native-sale-refill-20261122/REPORT.md) · [既有紙上回算工單](../tw-add-full-paper-restatement-and-2026-pk-20261122/TASK.md) · [原 ADD 基準](../tw-b0-return-verification-and-improvement-20261121/REPORT.md)
 
-原 C2 完成六個自有訊號、21 帳、7,714 筆原生意圖、錯期／同額對照及費稅壓力。保留原 ADD，002 兩臂仍缺正式標準化事件。原紙上工單獨立。 [報告](REPORT.md)
+第一階段紀錄：原 C2 完成六個自有訊號、21 帳、7,714 筆原生意圖、錯期／同額對照及費稅壓力。保留原 ADD，002 兩臂仍缺正式標準化事件。原紙上工單獨立。 [報告](REPORT.md)
 
 partial_deliverable_sha: 6b18eb096a870f83f8c00f4d792d3da4217b93b9
-source_ci_run: 45023343193
-blocked_scope: COORDINATOR_002_NORMALIZED_EVENTS_AND_COVERAGE
+previous_source_ci_run: 45023343193
+previous_blocked_scope: COORDINATOR_002_NORMALIZED_EVENTS_AND_COVERAGE
 原 C2 已完成獨立 003 階段、停止本工單寫入，保留兩個 002 比較臂的 UNKNOWN。
 
 ## 原 C2 續接同股交叉驗證
@@ -84,3 +84,11 @@ resumed_host_sha256: a003086f87e6e6234bc01061d1eebd72b3a44e01703430182cd70e66e69
 accepted_mapping_digest: b7a1cc8cde264b4561bfe50376d88fbdd94c374f29b895a75f5e61a31aa13f3e
 
 依本回合使用者授權，先複驗既定 +5% 持股增購、同額對照，再測原停加碼家族的小劑量 −5% 增購與同額對照。沿同一固定 INPUT，保存前輪受理與成果。只用協調端通過範圍和指紋核對的標準化事件。
+
+source_ci_run: 45028973031
+cross_replay_status: VERIFIED_32_CROSS_WALLETS_AND_ADD
+strategy_adoption: KEEP_FROZEN_ADD_011
+
+原 C2 已完成固定 INPUT 可比較範圍與本回合嚴格 ±5% 驗證，停止本研究工單寫入。事件的精確盤中時鐘與輸出母體以外的 002 事件仍為 UNKNOWN。2026 封存。
+
+[交叉報告](CROSS_REPORT.md) · [來源 CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/45028973031)

@@ -8,7 +8,7 @@
 
 ## 2026-11-22 003｜同股訊號疊加、多指標與部位調整
 
-原 C2 已交 003 自有六個訊號家族及 21 帳。提早退出 CAGR 67.49%，完整平倉勝率降至 39.95%，且扣除 2020 相對貢獻後落後原 ADD。保留原 ADD。002 兩臂待協調端標準化事件。 [研究報告](../RESULTS/tw-add-signal-overlay-robustness-20261122/REPORT.md) · [STATE](../RESULTS/tw-add-signal-overlay-robustness-20261122/STATE.md) · 來源 6b18eb0 [CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/45023343193)。
+原 C2 已完成 003 自有六個訊號家族與 002 同股比較。先調目標的舊加碼精確重現 102.45 倍，只放大原核准買單的 +5% 為 102.97 倍。費稅壓力下增量反轉，排名減持與出清的嚴格 −5% 均弱於原版。原 ADD／011 保留，本研究 COMPLETE。 [報告](../RESULTS/tw-add-signal-overlay-robustness-20261122/CROSS_REPORT.md) · [STATE](../RESULTS/tw-add-signal-overlay-robustness-20261122/STATE.md) · 來源 dae3dff [CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/45028973031)。
 
 ## 2026-11-22 003｜ADD 接續紙上模擬與 193 同期比較
 
