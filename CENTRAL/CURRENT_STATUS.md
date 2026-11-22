@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-22 003｜ADD 原賣單成交後的盤中補買
+
+工單已發布予原 C_AIStock_2。以 [STATE](../RESULTS/tw-add-native-sale-refill-20261122/STATE.md) 與 [TASK](../RESULTS/tw-add-native-sale-refill-20261122/TASK.md) 核對 C2 的受理與成果。 [固定 INPUT](../RESULTS/tw-add-native-sale-refill-20261122/INPUT.md)
+
 ## 2026-11-21 003 高投報版整體換股和買力分配
 
 原 C_AIStock_2 已結案並停止寫入。保留原 ADD，001／011 均為 9/9。比例配置兩情境均降至 7/9；可執行換股未提高全期 CAGR。2023 官方可核限價壓力仍保年勝。 [研究報告](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/REPORT.md) · [TASK](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/TASK.md) · [STATE](../RESULTS/tw-add-replacement-and-buy-allocation-20261121/STATE.md) · 來源 36c582b [CI 44916457895](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44916457895) 通過。
