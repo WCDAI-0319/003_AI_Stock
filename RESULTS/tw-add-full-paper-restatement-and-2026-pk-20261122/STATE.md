@@ -19,7 +19,10 @@ writer_stopped: false
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
 status: RUNNING
-cloud_handoff_status: SENT_TO_ORIGINAL_WRITER
+cloud_handoff_status: VERIFIED_IN_ORIGINAL_THREAD
+cloud_handoff_message_id: 6268a6fc-137d-4d7b-8c17-a0f6a52b1155
+local_replay_state_check: PASS_11_SESSIONS_ARCHIVED_SOURCES
+ci: PENDING_EXACT_SOURCE
 formal_workbook_replacement: UNKNOWN
 completion_sha: null
 
@@ -28,3 +31,5 @@ completion_sha: null
 
 task_path: RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/TASK.md
 report_path: RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/REPORT.md
+
+本回合已核對 ADD 從 11/06 第一筆起的 11 日狀態與模擬成交。取用當時已保存的來源作隔離重播。正式切換由原雲端 Writer 執行，讀回待驗。 [報告](REPORT.md)

@@ -1,0 +1,98 @@
+{
+  "days": [
+    {
+      "date": "2026-11-06",
+      "fills": 11,
+      "nav": 1060143.820169,
+      "signal": "2026-11-05",
+      "state_sha256": "c5305f8384bdbf7be0f0415397248bfcdc042b8ec9b938d86c99fbe6800efa13",
+      "tickets": 11
+    },
+    {
+      "date": "2026-11-09",
+      "fills": 0,
+      "nav": 1129701.120169,
+      "signal": "2026-11-06",
+      "state_sha256": "ac3f78faaf7d144c81111e158cf5afd1dd5197eab0693ecb479eae432e1e3466",
+      "tickets": 0
+    },
+    {
+      "date": "2026-11-10",
+      "fills": 5,
+      "nav": 1199592.193311,
+      "signal": "2026-11-09",
+      "state_sha256": "fa8a31f50197d2fa3dd7ac8d02aadf7215b32d63b2e4d4fed27d4ac474c795b1",
+      "tickets": 7
+    },
+    {
+      "date": "2026-11-11",
+      "fills": 4,
+      "nav": 1231618.193885,
+      "signal": "2026-11-10",
+      "state_sha256": "62f3a60eda406afac719a65b6d6aded31034e77f23fab745a0ffe852be6f1593",
+      "tickets": 7
+    },
+    {
+      "date": "2026-11-12",
+      "fills": 2,
+      "nav": 1242161.800797,
+      "signal": "2026-11-11",
+      "state_sha256": "bbbb903410d94d960c746433269dacb977bf2bcacaef14b9388d5ac2a1f5546b",
+      "tickets": 3
+    },
+    {
+      "date": "2026-11-13",
+      "fills": 5,
+      "nav": 1207507.637117,
+      "signal": "2026-11-12",
+      "state_sha256": "fcd816194f8c21188ed6bee3f168f7a17c23f5e2777a07b7802ac3ab8978167e",
+      "tickets": 7
+    },
+    {
+      "date": "2026-11-16",
+      "fills": 3,
+      "nav": 1221073.36698,
+      "signal": "2026-11-13",
+      "state_sha256": "b4ab02bf35aa730db5019a07d128904bc923d28f450a9c953c32e652dab124e6",
+      "tickets": 4
+    },
+    {
+      "date": "2026-11-17",
+      "fills": 1,
+      "nav": 1184856.564147,
+      "signal": "2026-11-16",
+      "state_sha256": "88b20cfd9e4bdffb1a9a88f687ee06ff8340094abbe31504ff40202c6e26fd79",
+      "tickets": 1
+    },
+    {
+      "date": "2026-11-18",
+      "fills": 6,
+      "nav": 1153341.415062,
+      "signal": "2026-11-17",
+      "state_sha256": "c77af354073c18be2a8a3e030ec106902aa8d680e57a1b5aa1654f77e9e0c115",
+      "tickets": 6
+    },
+    {
+      "date": "2026-11-19",
+      "fills": 6,
+      "nav": 1101432.751684,
+      "signal": "2026-11-18",
+      "state_sha256": "c268bbf440d323d6fa11c913707349f18a174a4fe5b37fe74fb732a60f26b582",
+      "tickets": 7
+    },
+    {
+      "date": "2026-11-20",
+      "fills": 0,
+      "nav": 1074549.351684,
+      "signal": "2026-11-19",
+      "state_sha256": "243485e016be98905d41b87cfdffc4e3ed0f4a97df5a58fb9e14b47aa0dc383d",
+      "tickets": 1
+    }
+  ],
+  "first_order": "2026-11-06",
+  "formal_workbook_writable": false,
+  "program_sha256": "89b284c94f41b00294340d0398de11076479c5484913b6e3c00b56d0988242f6",
+  "scope": "RETROSPECTIVE_REPLAY_SIDE_CAR",
+  "source_cutoff": "2026-11-20",
+  "source_replay_sha256": "6109256811d4000502c1366c8c47107432a634bd72e0df762f2119a1c41e6cef"
+}
