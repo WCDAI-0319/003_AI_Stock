@@ -34,12 +34,12 @@ report_path: RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md
 - Roadmap 對應：003 Plan B 已定案結果接入既有 C1-LIVE.1/.4/.5 紙上模擬。沿原紙上日結入口驗收帳務與執行差異；用同口徑近期回放解答換版的資金和績效差距。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: BLOCKED_SCOPE
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_ACTIVE
+native_host_status: ORIGINAL_THREAD_EXTERNAL_DEPENDENCY
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 4ebf6481c1a80f47cddb1f7185510dba99294070
 accepted_input_blob_sha: 4ebf6481c1a80f47cddb1f7185510dba99294070
 accepted_at: 2026-11-22T12:56:22+08:00
@@ -51,7 +51,7 @@ observed_main_effort: high
 paper_cutover_status: AWAITING_CLOUD_WRITER_AND_LATEST_CHECKPOINT
 same_window_comparison_status: PASS_RETROSPECTIVE_FROZEN_FINANCIAL_VINTAGE
 completion_sha: null
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_581fb8c12a64a4908fd59e0cad72055407d052d8
 native_ADD_scheduled_settlement: UNKNOWN
 
 原 C2 待受理。正式紙上版本的接續及同期績效由原 C2 和原雲端 Writer 依 [固定 INPUT](INPUT.md) 交付。以 [TASK](TASK.md) 和本頁核對真實接手與結果。
@@ -62,3 +62,14 @@ native_ADD_scheduled_settlement: UNKNOWN
 
 - [研究報告](REPORT.md)及 [11 日同期結果](SUMMARY.csv)
 - [原雲端 Writer 接續操作](HANDOFF.md)及 [接續包程式身分](ADD_PROGRAM_IDENTITY.json)
+
+## 本次驗收
+
+accepted_deliverable_sha: 581fb8c12a64a4908fd59e0cad72055407d052d8
+source_ci_run: 44988418769
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44988418769
+local_cutover_status: PASS_ARCHIVED_CHECKPOINT_AND_ADD_SETTLEMENT
+formal_cutover_blocker: LATEST_LIBRARY_CHECKPOINT_AND_ORIGINAL_CLOUD_WRITER_PENDING
+cloud_writer_message_status: NOT_SENT_PENDING_USER_APPROVAL
+
+本機用封存接續包驗 193 日結後接上 ADD、兩次同日 NOOP、異輸入拒絕、首個 ADD 計畫及首批模型成交。已核 599 項本機專案測試、3 項接續身份測試、套件驗證與來源提交的 CI。 原 C2 暫停寫入，待原雲端 Writer 回報正式版本接續與第一筆 ADD 自然日結。

@@ -2,7 +2,7 @@
 
 ## 2026-11-22 003｜ADD 接續紙上模擬與 193 同期比較
 
-原 ADD 已定案。依使用者新指示，將 ADD 接到原 21:00 紙上模擬，從同一本金和行情窗口比較前版 193。工單指定原 C_AIStock_2，發布後待原對話受理。 [固定 INPUT](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/INPUT.md) · [STATE](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) · [TASK](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/TASK.md)
+原 C2 已交 11/05–11/20 同期四帳、原 193 與 ADD 的模型結果與可執行接續包。原 193 +9.03%，同 011 成交條件的原順位 +6.95%，ADD +7.45%。正式 Library 及 21:00 原排程等原雲端 Writer 與最新接續包，尚未切換。 [報告](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md) · [STATE](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) · [TASK](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/TASK.md) · 來源 581fb8c1 [CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44988418769)。
 
 ## 2026-11-22 003｜ADD 原賣單成交後的盤中補買
 
