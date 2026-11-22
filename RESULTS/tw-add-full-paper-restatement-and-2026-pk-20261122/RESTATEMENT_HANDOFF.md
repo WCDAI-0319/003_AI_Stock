@@ -1,5 +1,7 @@
 # 原 21:00 Writer｜ADD／011 全期更正與讀回
 
+> 這份 11/17 彙總的候選已由可驗證的逐日封存取代。正式換版使用[原 193 逐日封存更正](ARCHIVED_RESTATEMENT_HANDOFF.md)。
+
 原正式工作簿固定為 `libfile_ea05c6b0c0748191aaa68599e3f8ceff`。桌面與協調者唯讀核對的版本均為 v18、七個工作表、截至 11/20 的 193。原檔 SHA-256 `50a63bbe6079656788742342199771a9ddd5604dc143dbac387d5106bbc94bfa`。11/20 舊續算包 `libfile_091a3d269cf8819192db438a178873a5`，其 ZIP 預期 SHA-256 `50ee412a6c465aee9d2d7cd82f7ff3a09a1c05f7daf3199ef445779bc6aeaae5`。桌面在 Library 看到此續算包無存取權，原 21:00 Writer 用其既有權限取用。
 
 ## 來源與材料性

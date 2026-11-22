@@ -72,8 +72,10 @@ def apply_financials(panel,records,available):
     return updated
 
 
-def reproduce(panel,start,seed,actions,names):
-    trace=materialize(panel,start,deepcopy(seed),actions,names,engine.signal_context(panel))
+def reproduce(panel,start,seed,actions,names,*,historical_receipt=False):
+    # Historical saved hashes include the original mutable controller reference.
+    trace=materialize(panel,start,deepcopy(seed),actions,names,engine.signal_context(panel),
+                      snapshot_controller=not historical_receipt)
     if [row['plan']['date'] for row in trace]!=[x['date'] for x in engine.read(INPUT_RECEIPT)['days']]:
         raise ValueError('the 11 frozen trading sessions must reconcile')
     return trace
@@ -109,7 +111,8 @@ def plan_next(panel,last,company_rows,action_codes,path,binding_checkpoint):
     path.mkdir(parents=True,exist_ok=False)
     market=path/'market.npz'
     np.savez_compressed(market,**panel)
-    state=dict(last['controller'],identity=identity)
+    state=deepcopy(last['controller'])
+    state['identity']=identity
     answer=use_plan(market,account,state,company_rows)
     decision=dict(schema='strategy193.decision.v1',plan=answer['plan'],
                   account_sha256=engine.saved.digest(account),state_sha256=engine.saved.digest(answer['post_state']))
@@ -145,8 +148,9 @@ def run(output,binding_checkpoint):
     if changed & code_set:
         raise ValueError('market-axis qualification has changed: '+','.join(sorted(changed & code_set)))
 
+    archived=reproduce(panel,start,seed,actions,names,historical_receipt=True)
+    recorded_baseline(archived)
     baseline=reproduce(panel,start,seed,actions,names)
-    recorded_baseline(baseline)
     oct_panel=apply_financials(panel,october,DATED_SNAPSHOT)
     reconciled=reproduce(oct_panel,start,seed,actions,names)
     output.mkdir(parents=True,exist_ok=False)

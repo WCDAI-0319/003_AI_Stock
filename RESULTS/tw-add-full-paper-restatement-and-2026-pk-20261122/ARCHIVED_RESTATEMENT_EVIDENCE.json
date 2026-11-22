@@ -1,0 +1,345 @@
+{
+  "archive_proofs": {
+    "2026-11-11": {
+      "finance_receipt": {
+        "bytes": 607634,
+        "captured_utc": "2026-11-11T13:00:49.642217+00:00",
+        "sha256": "a58c04b3bdc2b94632027018ca4f09f6ad053848addb7b9580b372626542fc17",
+        "status": 200,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      },
+      "financial_first_seen_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "issuers": 1088,
+      "market_sha256": "39d916aa784211cd80bf229dace8658120762ad4be5c621e50964c810a570487",
+      "newly_admitted_counts": {},
+      "periods": {
+        "11509": 1088
+      },
+      "zip_sha256": "8804de679abc0fbcfbce6637e0567ed330df4b981a4e2f96defe564c7573cf13"
+    },
+    "2026-11-13": {
+      "finance_receipt": {
+        "bytes": 607634,
+        "captured_utc": "2026-11-11T13:00:49.642217+00:00",
+        "sha256": "a58c04b3bdc2b94632027018ca4f09f6ad053848addb7b9580b372626542fc17",
+        "status": 200,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      },
+      "financial_first_seen_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "issuers": 1088,
+      "market_sha256": "3f33782b33a5272e78569a66d7dbcd8d8e348c1d16bbf309fd1ca096a963031f",
+      "newly_admitted_counts": {},
+      "periods": {
+        "11509": 1088
+      },
+      "zip_sha256": "e315e4def8818bf0b9a239d2e07b39e84ab502c0ace0081a09784636421fd922"
+    },
+    "2026-11-16": {
+      "finance_receipt": {
+        "bytes": 607548,
+        "captured_utc": "2026-11-16T13:29:46.058695+00:00",
+        "sha256": "6be6ceb15a3889951c3775be1c5d3a7dbef12d010955a92c17df814274273c88",
+        "status": 200,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      },
+      "financial_first_seen_sha256": "cd4a71f843c0bb4b3d79aa111f796f50b936c916bc9a02616d5e8bf08200c241",
+      "issuers": 1085,
+      "market_sha256": "9b87915eb3a436670cf3bcd25d5f8b17a835068bd74f84b06418c40f87211499",
+      "newly_admitted_counts": {
+        "2026-11-16": 1080
+      },
+      "periods": {
+        "11510": 1085
+      },
+      "zip_sha256": "4a7238b766b834771477fb377f38a623a9a202779975149ac2b299ebc476e9fc"
+    },
+    "2026-11-17": {
+      "finance_receipt": {
+        "bytes": 607548,
+        "captured_utc": "2026-11-17T13:03:01.884309+00:00",
+        "sha256": "813b1872b358fb3d6c1332fa5d1dbadf578cc00216ea918ce6dc3b38a0a66e4f",
+        "status": 200,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      },
+      "financial_first_seen_sha256": "cd4a71f843c0bb4b3d79aa111f796f50b936c916bc9a02616d5e8bf08200c241",
+      "issuers": 1085,
+      "market_sha256": "dc5011a6c7330cb731497c9549ecadb14342e4bdfdf24d36bc598bb504119099",
+      "newly_admitted_counts": {},
+      "periods": {
+        "11510": 1085
+      },
+      "zip_sha256": "b10f7af096b54da79fbbe8abdccdc62fd5759dc949029045ce0f5af00aa9410a"
+    },
+    "2026-11-18": {
+      "finance_receipt": {
+        "bytes": 611239,
+        "captured_utc": "2026-11-18T13:53:30.485472+00:00",
+        "sha256": "207a141d007bd0d37f1313bfdf09ee0b63b64d55ae04913e6112b1cc54e97edf",
+        "status": 200,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      },
+      "financial_first_seen_sha256": "5adadf3b287b382c55d8984dad7070c8766548cf54104ca49f89b17cb46279ac",
+      "issuers": 1091,
+      "market_sha256": "487d6e24dcc30926535f042bb4955888de59be3194cb297393ccba074a8937c5",
+      "newly_admitted_counts": {
+        "2026-11-18": 6
+      },
+      "periods": {
+        "11510": 1091
+      },
+      "zip_sha256": "dac79966d1bbef529b24e2c693c5d9f74f438a89fa9a2b087bb3119bcd9be3dd"
+    },
+    "2026-11-19": {
+      "finance_receipt": {
+        "bytes": 611239,
+        "captured_utc": "2026-11-19T13:01:26.682940+00:00",
+        "sha256": "207a141d007bd0d37f1313bfdf09ee0b63b64d55ae04913e6112b1cc54e97edf",
+        "status": 200,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      },
+      "financial_first_seen_sha256": "5adadf3b287b382c55d8984dad7070c8766548cf54104ca49f89b17cb46279ac",
+      "issuers": 1091,
+      "market_sha256": "549df2c58d2764609f94ac261e0ecec1b3ddc33db8f62f683f5c8e7139f2a5d1",
+      "newly_admitted_counts": {},
+      "periods": {
+        "11510": 1091
+      },
+      "zip_sha256": "589f1a0fac63be58e7b9e112320bee148bb7307c708e331ae7e0506bd6fc82bf"
+    },
+    "2026-11-20": {
+      "finance_receipt": {
+        "bytes": 611239,
+        "captured_utc": "2026-11-20T13:00:08.191993+00:00",
+        "sha256": "207a141d007bd0d37f1313bfdf09ee0b63b64d55ae04913e6112b1cc54e97edf",
+        "status": 200,
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
+      },
+      "financial_first_seen_sha256": "5adadf3b287b382c55d8984dad7070c8766548cf54104ca49f89b17cb46279ac",
+      "issuers": 1091,
+      "market_sha256": "fa8087d5ae0d7e53c2dd368e5e056d87025bdab63eb07c95448b6791676bec36",
+      "newly_admitted_counts": {},
+      "periods": {
+        "11510": 1091
+      },
+      "zip_sha256": "50ee412a6c465aee9d2d7cd82f7ff3a09a1c05f7daf3199ef445779bc6aeaae5"
+    }
+  },
+  "checkpoint_hashes": {
+    "account.json": "002fa777d0f3ba86b89eec52626ffbc60917677af84b16968968c2f932a2b79f",
+    "checkpoint193.json": "d467fdffa10ec735271969398a24c210de9ff256028054305a3b141b2bf7325b",
+    "decision.json": "eb205572474462f62e1196f080da73c425f6c6fbe66f6eedd8cf17c474d599fc",
+    "market.npz": "cfcad9e16cbca4919fe74571616e30f160f3aecbf6a285356e61551e611228ea",
+    "next_state.json": "d7b98233d61f49484bf32c254fa1da30b091b6f67665207db9ce60a4f4efbc0b",
+    "settlement.json": "88583caa8fd0a9951b8cb8f66f5a7d63453433f589bf3f52c4cff649a932d287"
+  },
+  "cutoff": "2026-11-20",
+  "differences_except_finance_to_prior_panel": {
+    "actions": [
+      "2026-11-16"
+    ]
+  },
+  "first_order": "2026-11-06",
+  "next_order": "2026-11-23",
+  "portfolio_result": {
+    "end_nav": "1037660.40457249987",
+    "fills": 49,
+    "next_plan": {
+      "buying_power": 128511.30457249988,
+      "date": "2026-11-23",
+      "due": "2026-11-25",
+      "signal": "2026-11-20",
+      "tickets": []
+    },
+    "orders": 66,
+    "source_binding": "7fb95b1637aea023c14d1d89a18207fa3041a1730119c005b4b38cbcaecc0086"
+  },
+  "source_mode": "RETROSPECTIVE_ARCHIVED_DAILY_SOURCE_RECONSTRUCTION",
+  "target_expected_v18_checkpoint_sha256": "50ee412a6c465aee9d2d7cd82f7ff3a09a1c05f7daf3199ef445779bc6aeaae5",
+  "uses_exact_archived_earliest_capture": true,
+  "retrospective_candidate_superseded": true,
+  "financial_attribution": {
+    "compared_archived_financial_fields_only_vs_full_archived_panel": [
+      {
+        "date": "2026-11-06",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-09",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-10",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-11",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-12",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-13",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-16",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-17",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-18",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-19",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      },
+      {
+        "date": "2026-11-20",
+        "same_tickets": true,
+        "nav_difference": 0.0,
+        "same_settlement": true
+      }
+    ],
+    "market_factor_delta": [
+      [
+        "2026-11-16",
+        "3714",
+        1.0,
+        0.5897035881435257
+      ]
+    ]
+  },
+  "11_17_dated_candidate_delta": {
+    "added_tickets": [
+      [
+        "1416",
+        "SELL",
+        "BOARD",
+        11000,
+        19.45
+      ],
+      [
+        "1416",
+        "SELL",
+        "ODD_INTRADAY",
+        537,
+        19.45
+      ],
+      [
+        "2466",
+        "SELL",
+        "ODD_INTRADAY",
+        992,
+        402.5
+      ],
+      [
+        "2468",
+        "SELL",
+        "BOARD",
+        2000,
+        81.6
+      ],
+      [
+        "2468",
+        "SELL",
+        "ODD_INTRADAY",
+        122,
+        81.6
+      ],
+      [
+        "2471",
+        "BUY",
+        "BOARD",
+        1000,
+        77.4
+      ],
+      [
+        "2471",
+        "BUY",
+        "ODD_INTRADAY",
+        911,
+        77.4
+      ],
+      [
+        "4526",
+        "SELL",
+        "BOARD",
+        2000,
+        51.7
+      ],
+      [
+        "4526",
+        "SELL",
+        "ODD_INTRADAY",
+        468,
+        51.7
+      ]
+    ],
+    "archived_nav": "1187438.19201999988",
+    "date": "2026-11-17",
+    "fills": 3,
+    "old_candidate_nav": "1184856.56414749987",
+    "old_fills": 1,
+    "old_tickets": 1,
+    "removed_tickets": [
+      [
+        "2468",
+        "BUY",
+        "ODD_INTRADAY",
+        867,
+        80.7
+      ]
+    ],
+    "same_tickets": false,
+    "tickets": 9
+  },
+  "plan_sha256": "47ee473fa2f3148a1d6ac2749b6f30176049a98df08c3e4636c5de2b0fedfbfd",
+  "archive_panel_settlement_sha256": "88583caa8fd0a9951b8cb8f66f5a7d63453433f589bf3f52c4cff649a932d287",
+  "v5_acceptance": {
+    "historical_date": "2026-11-20",
+    "first": "COMMITTED",
+    "repeat": "NOOP",
+    "weekend": "NO_ACTION_AWAIT_ORDER_DATE 2026-11-23",
+    "before_history_length": 2407,
+    "after_history_length": 2408,
+    "native_account_controller_plan_exact": true,
+    "native_settlement_matches_replay_without_replay_marks": true,
+    "runtime_sha256": "ce0b02d41c4cf9857669fc0bb363026a1e4c1185133a8385951904a02c62fd9e",
+    "output_files": {
+      "account.json": "002fa777d0f3ba86b89eec52626ffbc60917677af84b16968968c2f932a2b79f",
+      "next_state.json": "d7b98233d61f49484bf32c254fa1da30b091b6f67665207db9ce60a4f4efbc0b",
+      "settlement.json": "c7d547166920e8e4994019d40c32c875fa2f9424c3f99bed55a112f60c8c8d8c",
+      "decision.json": "eb205572474462f62e1196f080da73c425f6c6fbe66f6eedd8cf17c474d599fc",
+      "checkpoint193.json": "0bf7a33faa8d59ae3ff539f11a1226b9c1ee4a1b7e825d4710ca7bf9aaa4082a"
+    },
+    "native_execution_adapter_sha256": "97a0d5dc49e1c140c5dbac3a44db4f82604ec436819ce104597d715c75c70dca",
+    "desktop_bundle_sha256": "ab38e9b2a516ac4f39add760a6c848b79caa5de66a8a23739ab1b98e2de0f4ab",
+    "desktop_bundle_bytes": 60857380
+  }
+}

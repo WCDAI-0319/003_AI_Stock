@@ -1,0 +1,21 @@
+{
+  "historical_date": "2026-11-20",
+  "first": "COMMITTED",
+  "repeat": "NOOP",
+  "weekend": "NO_ACTION_AWAIT_ORDER_DATE 2026-11-23",
+  "before_history_length": 2407,
+  "after_history_length": 2408,
+  "native_account_controller_plan_exact": true,
+  "native_settlement_matches_replay_without_replay_marks": true,
+  "runtime_sha256": "ce0b02d41c4cf9857669fc0bb363026a1e4c1185133a8385951904a02c62fd9e",
+  "output_files": {
+    "account.json": "002fa777d0f3ba86b89eec52626ffbc60917677af84b16968968c2f932a2b79f",
+    "next_state.json": "d7b98233d61f49484bf32c254fa1da30b091b6f67665207db9ce60a4f4efbc0b",
+    "settlement.json": "c7d547166920e8e4994019d40c32c875fa2f9424c3f99bed55a112f60c8c8d8c",
+    "decision.json": "eb205572474462f62e1196f080da73c425f6c6fbe66f6eedd8cf17c474d599fc",
+    "checkpoint193.json": "0bf7a33faa8d59ae3ff539f11a1226b9c1ee4a1b7e825d4710ca7bf9aaa4082a"
+  },
+  "native_execution_adapter_sha256": "97a0d5dc49e1c140c5dbac3a44db4f82604ec436819ce104597d715c75c70dca",
+  "desktop_bundle_sha256": "ab38e9b2a516ac4f39add760a6c848b79caa5de66a8a23739ab1b98e2de0f4ab",
+  "desktop_bundle_bytes": 60857380
+}

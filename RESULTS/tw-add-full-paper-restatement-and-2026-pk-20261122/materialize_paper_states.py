@@ -19,7 +19,7 @@ from paper_rules import digest, ticket_key
 import replay_paper as engine
 
 
-def materialize(panel, start, seed, actions, names, context):
+def materialize(panel, start, seed, actions, names, context, *, snapshot_controller=True):
     captured = []
 
     def capture(plan, account, base, probe, planner, market_prefix):
@@ -36,7 +36,9 @@ def materialize(panel, start, seed, actions, names, context):
         )
         if set(state['probe']) != {'current','good','nav','blocked','confirm','restore','bridge'}:
             raise ValueError('incomplete postdecision replay state')
-        captured.append(dict(plan=deepcopy(plan), account=deepcopy(account), controller=state))
+        # Live probe history is a mutable list shared by later loop iterations.
+        persisted = deepcopy(state) if snapshot_controller else state
+        captured.append(dict(plan=deepcopy(plan), account=deepcopy(account), controller=persisted))
 
     source = inspect.getsource(engine.replay)
     anchor = "        required = account['positions'].keys() | {o['code'] for o in tickets}"
