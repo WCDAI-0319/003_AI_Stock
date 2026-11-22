@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,15 +33,19 @@ research_budget_twd: 0
 - 預計交付：以 2017–2025 同一初始資金連續回放 ADD 原版與盤中補買，完成先高後低／先低後高四組帳，交逐日買力漏斗、實際模型補買股數與金額、費後年化、終值、最大回撤、逐年對 0050 和可驗證的採納或收束結論。
 - Roadmap 對應：003 Plan B 高投報研究。最新 ADD／011 為 87.573 倍、64.45% CAGR；前案換股及改分配無穩健增量，本單驗現金利用率與可成交改善能否直接縮小費後 CAGR 距離 75% 的研究差距，並逐年核 0050。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 1a67fd90212eb136e4014642c3516dd3ebbfbcc8
 input_blob_sha: 1a67fd90212eb136e4014642c3516dd3ebbfbcc8
+accepted_at: 2026-11-22T11:02:05+08:00
+publication_sha: 56911209da6a9f0115b04a96f890cdb9e9365ae2
+native_root_turn_id: 01a20133-6604-7d32-8500-cc8dabb18e8f
+host_runtime_record_sha256: 673e240831be6f054bd726c2fd74cfb25bd31a4b7f3e0af07f52d346a2c4b47b
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/tw-add-native-sale-refill-20261122/INPUT.md
