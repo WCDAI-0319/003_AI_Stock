@@ -34,11 +34,19 @@ report_path: RESULTS/tw-add-strict-plus5-final-20261122/REPORT.md
 user_authority: direct-user-20261122-final-dispatch-00234
 
 input_blob_sha: 9c948852602e2137f8b7aecb5ecd30fa4b1f2be3
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_STARTED
-native_handoff_status: PENDING_ORIGINAL_THREAD
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_DIRECTED_JOB_ACCEPTED
 writer_stopped: false
-accepted_input_blob_sha: null
-ci: NOT_RUN
+accepted_input_blob_sha: 9c948852602e2137f8b7aecb5ecd30fa4b1f2be3
+ci: PENDING_REUSE_VERIFICATION
+writer: C_AIStock_2
+accepted_at: 2026-11-22T22:00:17+08:00
+publication_sha: d532dd69f0c9503deb33fb49415be07dbca2cb76
+native_root_turn_id: 01a2038e-c403-7551-8368-200012f2e155
+host_runtime_record_sha256: 16e6f07bdd4f16c8f680cfbd13d73598de09fd2bc6ce909840109cbb55ab2d6f
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+completion_sha: null
