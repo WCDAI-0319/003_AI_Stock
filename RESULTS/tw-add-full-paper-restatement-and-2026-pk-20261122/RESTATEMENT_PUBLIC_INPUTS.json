@@ -1,0 +1,93 @@
+{
+  "2026-11-11": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261111&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:01.511658+00:00",
+    "bytes": 247881,
+    "sha256": "e4ff525e7611335616ce3d3a28b3a2efadf822f531271e26b2cb98a6e696df63"
+  },
+  "2026-11-12": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261112&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:01.765951+00:00",
+    "bytes": 249584,
+    "sha256": "87fb635ba32f86e95c0a264cb362bc2e32b88257a0d91e0f1a04a1c3478b6d05"
+  },
+  "2026-11-13": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261113&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:01.493118+00:00",
+    "bytes": 247687,
+    "sha256": "b51f87609d6e47eb82c818ab7bf1ef5a9e706504e10146cd49c24954969a9429"
+  },
+  "2026-11-16": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261116&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:01.670898+00:00",
+    "bytes": 251378,
+    "sha256": "2bc19ae2949bd98ce0f6462f9ea7b4d3f6c2f53a65dd4e704f7cc51bdc373a6c"
+  },
+  "2026-11-17": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261117&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:01.754136+00:00",
+    "bytes": 250232,
+    "sha256": "bd238ed4a75c95597df1739ea5bb25f4d5bb872c1959fe0883cdec31fd81ccc9"
+  },
+  "2026-11-18": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261118&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:01.869616+00:00",
+    "bytes": 248646,
+    "sha256": "c492acefb93de06c65e5a0864636f66d938b1dcff6fcf3acb6a3ef6f3c639f26"
+  },
+  "2026-11-19": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261119&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:01.952795+00:00",
+    "bytes": 252088,
+    "sha256": "a05efe5cfef492521aaa14a8faea1d07d609895d1d253383d128e2759f312672"
+  },
+  "2026-11-20": {
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261120&type=ALLBUT0999&response=json",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:02.006216+00:00",
+    "bytes": 252889,
+    "sha256": "c5cf6e276c6e24b871264650794b8cdd063405673718e12088ddaf899d2d153b"
+  },
+  "actions": {
+    "url": "https://www.twse.com.tw/rwd/en/exRight/TWT49U?response=json&startDate=20261105&endDate=20261124",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:02.083545+00:00",
+    "bytes": 4418,
+    "sha256": "089b7eba9f8d39a69555563a1ab07314ee5b152d2807f6afa7710c55fc1a8214"
+  },
+  "calendar": {
+    "url": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:02.131011+00:00",
+    "bytes": 4538,
+    "sha256": "df6e0f8fac14030c1cd2d7fd49ee915f9365d49b9d833c588d121567d49c0281"
+  },
+  "companies": {
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:02.417536+00:00",
+    "bytes": 1331091,
+    "sha256": "22418da76392747242b431a467c043c4775c0495b7e1b802749b576d450decce"
+  },
+  "revenue": {
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:02.242805+00:00",
+    "bytes": 611239,
+    "sha256": "207a141d007bd0d37f1313bfdf09ee0b63b64d55ae04913e6112b1cc54e97edf"
+  },
+  "upcoming": {
+    "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL",
+    "status": 200,
+    "captured_utc": "2026-11-22T04:58:02.274565+00:00",
+    "bytes": 7458,
+    "sha256": "276e2f753449ff812e24639f4ad05496f05f839e1f71c0612bbdfc447793ab67"
+  }
+}
