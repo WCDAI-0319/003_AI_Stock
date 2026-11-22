@@ -4,7 +4,7 @@
 
 使用者選定 **ADD／011** 為 003 的定版策略。以現有原 ADD 的選股、加碼優先順序、最多 15 檔有效持倉、盤前買力、成交與費稅規則為凍結基準。後續工作專注同版紙上接續、日結與驗收。
 
-程式來源固定為 `581fb8c12a64a4908fd59e0cad72055407d052d8`，逐檔核對 [程式指紋](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/ADD_PROGRAM_IDENTITY.json)。沿 [接續操作](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/HANDOFF.md) 讀回原 21:00 排程及最新有效帳本，先完成已封存的 193 計畫，再用同一帳戶產生下一交易日的 ADD 計畫。正式紙上生效及首次日結以 [原工單狀態](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) 和原排程回執為準。
+程式來源固定為 `581fb8c12a64a4908fd59e0cad72055407d052d8`，逐檔核對 [程式指紋](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/ADD_PROGRAM_IDENTITY.json)。本次試跑由 2026-11-05 收盤的 100 萬元空倉起點重建，11/06 第一筆即用 ADD／011。依當時可取得的來源逐日重算全部歷史委託、成交及帳務，原雲端 Writer 更新同一工作簿並讀回，保留舊版可追溯。2026 年初至最新共同交易日的既有候選另作同期診斷，詳見[本次固定範圍](../RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/INPUT.md)。
 
 以下是較早的版本與研究紀錄。ADD 的近期同期回放見 [比較報告](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md)。
 
