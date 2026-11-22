@@ -33,16 +33,21 @@ report_path: RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md
 - 預計交付：在原 21:00 試跑接上定案 ADD，讀回策略、帳本及原排程，並交 193／ADD 從同一本金和同一段行情跑出的費後績效與逐日交易差異。
 - Roadmap 對應：003 Plan B 已定案結果接入既有 C1-LIVE.1/.4/.5 紙上模擬。沿原紙上日結入口驗收帳務與執行差異；用同口徑近期回放解答換版的資金和績效差距。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+publication_status: PUBLISHED_AND_ADMITTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ORIGINAL_THREAD_ACTIVE
+native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
+writer: C_AIStock_2
 writer_stopped: false
 input_blob_sha: 4ebf6481c1a80f47cddb1f7185510dba99294070
-accepted_input_blob_sha: null
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+accepted_input_blob_sha: 4ebf6481c1a80f47cddb1f7185510dba99294070
+accepted_at: 2026-11-22T12:56:22+08:00
+publication_sha: 585f0a0b1a94c411ad5e1bda5146d1c932d009cc
+native_root_turn_id: 01a2019b-036a-7cb0-bee6-aca3a477b014
+host_runtime_record_sha256: 51844e396c2600848206fb2a854bb10cf81605a4d7245f823c952500cf0e5dbd
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 paper_cutover_status: PENDING
 same_window_comparison_status: PENDING
 completion_sha: null
