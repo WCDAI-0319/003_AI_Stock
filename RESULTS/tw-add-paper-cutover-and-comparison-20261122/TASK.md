@@ -48,10 +48,19 @@ native_root_turn_id: 01a2019b-036a-7cb0-bee6-aca3a477b014
 host_runtime_record_sha256: 51844e396c2600848206fb2a854bb10cf81605a4d7245f823c952500cf0e5dbd
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
-paper_cutover_status: PENDING
-same_window_comparison_status: PENDING
+paper_cutover_status: AWAITING_CLOUD_WRITER_AND_LATEST_CHECKPOINT
+same_window_comparison_status: PASS_RETROSPECTIVE_FROZEN_FINANCIAL_VINTAGE
 completion_sha: null
+ci: PENDING_EXACT_SOURCE
+native_ADD_scheduled_settlement: UNKNOWN
 
 ## Roadmap Alignment PASS
 
 原 [ADD 結案](../tw-add-native-sale-refill-20261122/STATE.md) 已停止寫入。這次直接把定案結果接到既有紙上入口，並用同一起點比較實際交易與資金差異。規格沿 [固定 INPUT](INPUT.md)。原 C2 在原執行緒收到 `Do job` 後，先核遠端 main、固定 INPUT、[STATE](STATE.md) 及原排程狀態，再同步受理。沿原紙上分工完成切換及對照。正式換版與實際日結以各自回執驗收。
+
+## 本機交付與雲端驗收
+
+已完成 11/05 收盤訊號至 11/20 收盤的 11 日、四帳、216 張模擬委託對帳。原紙上 193 +9.03%，共同 011 原順位 +6.95%，定案 ADD +7.45%。原 v10 帳本與 11/11 五票的封存接續已核回。台北原 21:00 的自然日結及最新 Library 工作簿仍待原 Writer 讀回。桌面直接進原 Library 遇人機驗證，排程檢視只顯示卡片，無最新原生 run ID。
+
+- [研究報告](REPORT.md)及 [11 日同期結果](SUMMARY.csv)
+- [原雲端 Writer 接續操作](HANDOFF.md)及 [接續包程式身分](ADD_PROGRAM_IDENTITY.json)

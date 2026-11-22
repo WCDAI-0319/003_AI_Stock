@@ -1,0 +1,14 @@
+{
+  "original_runtime_zip_sha256": "46fc4cbbebae45a68b22951035a28bad50c7d1381fbdc482cf1b4ed282b8d751",
+  "overlay_zip_sha256": "801c077e6c3b7311fcc4654cf2f19e1cab47c3bc7d7e1a96ef4aa98ae35b1a37",
+  "programs_sha256": {
+    "RESULTS/tw-193-executable-capacity-realistic-fills-20261112/replay_capacity.py": "f159afe8d43a3173e90b5749a7f1678190f87270572a415ae6710f05e03e7d15",
+    "RESULTS/tw-193-ignore-subshare-position-cap-20261112/subshare.py": "3e844debf3b4ebc6ecec422be2d5fdd4e5780f7fa9f2029fe9ac44650ff64f23",
+    "RESULTS/tw-193-oddlot-market-fill-integration-20261115/corrected_replay.py": "f606564868bd1293cd6e457ce69858376a111e85bb8beb82408c40f141c669cc",
+    "RESULTS/tw-193-uncapped-actions-holdings-policy-20261112/uncapped.py": "99068c6c0e4e7298802c04c16f123cb52e735aae104297706b9665969269f68e",
+    "RESULTS/tw-add-paper-cutover-and-comparison-20261122/paper_cutover.py": "07e33d44593774c54898c9adf6a76c5bcf841f0f551da0ebee3511a516e9cbad",
+    "RESULTS/tw-add-paper-cutover-and-comparison-20261122/paper_rules.py": "549892cba965e477cd81fd56a2ce8b1c3a8c362b073cab753efb7256a82ff309",
+    "RESULTS/tw-b0-return-verification-and-improvement-20261121/priority.py": "b113e12f03f5b1ba09b54ca18a1e73ea7327c413484a28ccd882c0363fc79b27"
+  },
+  "schema": "003.paper-add-overlay.v1"
+}
