@@ -1,5 +1,13 @@
 # 模型架構與目前版本
 
+## 2026-11-22 003 ADD／011 定版與凍結
+
+使用者選定 **ADD／011** 為 003 的定版策略。以現有原 ADD 的選股、加碼優先順序、最多 15 檔有效持倉、盤前買力、成交與費稅規則為凍結基準。後續工作專注同版紙上接續、日結與驗收。
+
+程式來源固定為 `581fb8c12a64a4908fd59e0cad72055407d052d8`，逐檔核對 [程式指紋](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/ADD_PROGRAM_IDENTITY.json)。沿 [接續操作](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/HANDOFF.md) 讀回原 21:00 排程及最新有效帳本，先完成已封存的 193 計畫，再用同一帳戶產生下一交易日的 ADD 計畫。正式紙上生效及首次日結以 [原工單狀態](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/STATE.md) 和原排程回執為準。
+
+以下是較早的版本與研究紀錄。ADD 的近期同期回放見 [比較報告](../RESULTS/tw-add-paper-cutover-and-comparison-20261122/REPORT.md)。
+
 ## 2026-11-12 使用者選定新研究基準與持倉變化風險研究
 
 使用者已選193原訊號＋取消每日15票上限＋最多15個至少1股持倉為後續研究基準；不足1股合成餘額不占位，但數量與估值仍留帳，不代表清倉或已解決真實權益／成交。配置與來源指標見[研究基準決策](../MODEL/research_baselines/193_holdings15_20261112.json)，前案plain_15完整模型為220.566153倍／年化82.2430%／MDD -52.4960%。這是研究採用，尚未部署紙上runtime，不倒改舊Freeze／帳本。
