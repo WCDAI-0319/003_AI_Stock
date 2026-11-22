@@ -1,0 +1,44 @@
+# tw-add-strict-plus5-final-20261122
+
+003｜ADD 嚴格加碼 5% 最終裁決
+
+task_id: tw-add-strict-plus5-final-20261122
+repo: WCDAI-0319/003_AI_Stock
+target_branch: main
+task_type: research
+executor_intended: C_AIStock_2
+writer_intended: C_AIStock_2
+native_thread_id_to_reuse: 01a15f28-0a1d-7ef2-9f40-6cbc374a5746
+source_head_sha: d18e0facd5d0d7c2806893149cf190c58d8fa549
+predecessor_task_id: tw-add-signal-overlay-robustness-20261122
+predecessor_state_blob_sha: 718f5d52fc19bf9ab5dc953de59d64d4847ee81e
+predecessor_task_blob_sha: 12709fece5d848fdc4c9e5c8eceb0fc36d71c3cf
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 6dffefcbbf825b3de4095c3ca7e673604e7be088
+publication_guard_central_state_blob_sha: 4ade0dd0729a5e2be8e8704c4aea958bdb452dc2
+roadmap_reference_sha: 67b886b32e67db10d6ce2364e9b27fa4ad593813
+spec_reference_sha: 6c43702882c9b71ac5492ada31d1107a716a9362
+dispatch_contract_sha: 3390d6c6cfa6d75583eceb80d7d44a28b75cec2f
+runtime_mapping_blob_sha: 4ba816e60ddad3e61afe53be882f85d8c1e387da
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+research_window: reuse 2017-2025 evidence
+holdout: 2026_SEALED
+input_path: RESULTS/tw-add-strict-plus5-final-20261122/INPUT.md
+state_path: RESULTS/tw-add-strict-plus5-final-20261122/STATE.md
+task_path: RESULTS/tw-add-strict-plus5-final-20261122/TASK.md
+report_path: RESULTS/tw-add-strict-plus5-final-20261122/REPORT.md
+user_authority: direct-user-20261122-final-dispatch-00234
+
+input_blob_sha: 9c948852602e2137f8b7aecb5ecd30fa4b1f2be3
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: NOT_STARTED
+native_handoff_status: PENDING_ORIGINAL_THREAD
+writer_stopped: false
+accepted_input_blob_sha: null
+ci: NOT_RUN
