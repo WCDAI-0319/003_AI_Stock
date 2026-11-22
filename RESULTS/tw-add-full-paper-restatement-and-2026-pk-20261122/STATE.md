@@ -8,11 +8,19 @@ input_blob_sha: 1f124f8f92f8fa866c3dc00397e4522e1fea1832
 requested_main_profile: SOL62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-accepted_input_blob_sha: null
-observed_main_model: UNKNOWN
-status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_AND_ADMITTED
+native_codex_started: true
+native_root_turn_id: 01a202f6-4f7b-7180-873f-a3149b944c10
+host_runtime_record_sha256: 961cd1117b0c74469a3bf967cff94b1e52db53299ab74fc14bb576c1d5138ca0
+accepted_input_blob_sha: 1f124f8f92f8fa866c3dc00397e4522e1fea1832
+accepted_at: 2026-11-22T19:15:41+08:00
+writer: C_AIStock_2
+writer_stopped: false
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+status: RUNNING
+cloud_handoff_status: SENT_TO_ORIGINAL_WRITER
+formal_workbook_replacement: UNKNOWN
 completion_sha: null
 
 - 預計交付：首筆起全 ADD 的原試跑帳本、可續跑狀態與 2026 共同條件比較。
