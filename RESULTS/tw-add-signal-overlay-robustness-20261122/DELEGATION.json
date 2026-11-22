@@ -1,0 +1,48 @@
+[
+  {
+    "task_id": "tw-add-signal-overlay-robustness-20261122",
+    "subtask_id": "cross_source",
+    "native_admitted": true,
+    "agent_id": "/root/baseline_b0_audit",
+    "native_tool": "collaboration.followup_task",
+    "native_work_started": true,
+    "completed": true,
+    "completion_verified": true,
+    "completion_event_sha256": "06add40af33a55b65e72c318a2ac814763788f5685a096ce6e02455fa42a809b",
+    "evidence_mode": "CALL_BOUND",
+    "observed_model": "gpt-6.2-sol",
+    "observed_effort": "high",
+    "integration_decision": "PENDING_PARENT_REVIEW",
+    "note": "Caller-supplied native receipt is correlated, not host authentication or task authorization",
+    "parent_turn": "01a20337-f885-74a0-a85a-c8aafb0b3018",
+    "call_id": "call_5fddc418ea81498aba60e1883f134d5d",
+    "host_turn": {
+      "source": "codex_host_rollout_turn_context",
+      "thread_id": "01a1fdcf-e35c-7952-a74d-fb0094271d05",
+      "turn_id": "01a20339-f7fe-70a1-86a5-4d5d1f5cf8a1",
+      "root_turn_id": "01a20339-f7fe-70a1-86a5-4d5d1f5cf8a1",
+      "agent_path": null,
+      "completed_at": "2026-11-22T12:30:30.606Z",
+      "host_call_id": null,
+      "opaque_message_sha256": null,
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "observed_at": "2026-11-22T12:27:40.518Z",
+      "record_line": 497,
+      "record_sha256": "df7394c66c97712925a88451b34d72c2e182a804bc61def3a87b5225b5a430fb"
+    },
+    "requested_configuration": {
+      "profile": "SOL62_HIGH",
+      "model": "gpt-6.2-sol",
+      "reasoning": "high"
+    },
+    "packet_sha256": "bff101c10fbe8f95cbd31cb88f56a036834a3e27e55fc7276628d34b9612e101",
+    "native_call_sha256": "1ea7773812c475a919e460b4a83854d4a6dcea2f267cd2f0b88936f6c7486ec0",
+    "original_completion_sha256": "95f8346160f8da90eed7d6fae1a6295d85457e1bdf1f8c3e471b38bdfde2a8a2",
+    "returned_files": {
+      "CROSS_SOURCE.md": "9dd7e0d1cccdeb5723b6dd0733e7f3778ded7888741451190fe25cc5a173a485"
+    },
+    "token_usage": "UNKNOWN",
+    "disposition": "ADOPTED_AFTER_PARENT_DIGEST_AND_SCOPE_CHECK"
+  }
+]

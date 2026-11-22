@@ -54,7 +54,10 @@ host_runtime_record_sha256: dd54f986438204e9c3c1b42da4dfc058d6a60ed10fc280b028d8
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
 completion_sha: null
-ci: NOT_RUN
+ci: PENDING_EXACT_SOURCE
+local_003_status: VERIFIED_21_WALLETS
+coordinator_002_standardized_events: UNKNOWN_NO_ADMITTED_EXPORT
+research_holdout_2026: SEALED
 
 ## 受理及順序
 
@@ -65,3 +68,5 @@ ci: NOT_RUN
 先報單因子與時序，接續跑部位改動與少數有增量的交互，到有可覆核的候選或完整負結果才結案。費後報酬、最大回撤、完整平倉勝率同表。以收益／回撤／勝率的取捨解讀，顯示逐年勝 0050 的影響。詳細研究矩陣、證據與交付位置見 [固定 INPUT](INPUT.md) · [STATE](STATE.md)。
 
 [已完成的盤中補買研究](../tw-add-native-sale-refill-20261122/REPORT.md) · [既有紙上回算工單](../tw-add-full-paper-restatement-and-2026-pk-20261122/TASK.md) · [原 ADD 基準](../tw-b0-return-verification-and-improvement-20261121/REPORT.md)
+
+原 C2 完成六個自有訊號、21 帳、7,714 筆原生意圖、錯期／同額對照及費稅壓力。保留原 ADD，002 兩臂仍缺正式標準化事件。原紙上工單獨立。 [報告](REPORT.md)

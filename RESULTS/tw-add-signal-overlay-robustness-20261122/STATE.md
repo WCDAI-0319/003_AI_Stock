@@ -54,4 +54,9 @@ host_runtime_record_sha256: dd54f986438204e9c3c1b42da4dfc058d6a60ed10fc280b028d8
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
 completion_sha: null
-ci: NOT_RUN
+ci: PENDING_EXACT_SOURCE
+local_003_status: VERIFIED_21_WALLETS
+coordinator_002_standardized_events: UNKNOWN_NO_ADMITTED_EXPORT
+research_holdout_2026: SEALED
+
+原 C2 完成六個自有訊號、21 帳、7,714 筆原生意圖、錯期／同額對照及費稅壓力。保留原 ADD，002 兩臂仍缺正式標準化事件。原紙上工單獨立。 [報告](REPORT.md)
