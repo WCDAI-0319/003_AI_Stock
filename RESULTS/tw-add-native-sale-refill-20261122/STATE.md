@@ -34,12 +34,12 @@ research_budget_twd: 0
 - Roadmap 對應：003 Plan B 高投報研究。最新 ADD／011 為 87.573 倍、64.45% CAGR；前案換股及改分配無穩健增量，本單驗現金利用率與可成交改善能否直接縮小費後 CAGR 距離 75% 的研究差距，並逐年核 0050。
 
 publication_status: PUBLISHED_AND_ADMITTED
-status: RUNNING
+status: COMPLETE
 native_codex_started: true
 native_host_status: ORIGINAL_THREAD_ACTIVE
 native_handoff_status: ORIGINAL_THREAD_USER_DO_ACCEPTED
 writer: C_AIStock_2
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 1a67fd90212eb136e4014642c3516dd3ebbfbcc8
 input_blob_sha: 1a67fd90212eb136e4014642c3516dd3ebbfbcc8
 accepted_at: 2026-11-22T11:02:05+08:00
@@ -47,7 +47,7 @@ publication_sha: 56911209da6a9f0115b04a96f890cdb9e9365ae2
 native_root_turn_id: 01a20133-6604-7d32-8500-cc8dabb18e8f
 host_runtime_record_sha256: 673e240831be6f054bd726c2fd74cfb25bd31a4b7f3e0af07f52d346a2c4b47b
 research_executed: true
-ci: PENDING_EXACT_SOURCE
+ci: PASS_SOURCE_adcd28f0101ec3f28c5961fd0697c846358efdf3
 runtime_plan_digest: ef3de8256fa5f557e8fdf335e28463264b321aa6bc1a15351979e4c053e5dc3d
 input_path: RESULTS/tw-add-native-sale-refill-20261122/INPUT.md
 task_path: RESULTS/tw-add-native-sale-refill-20261122/TASK.md
@@ -66,3 +66,16 @@ Roadmap Alignment PASS。原 [結案工單](../tw-add-replacement-and-buy-alloca
 - 分工及原生終態證據：[DELEGATION.json](DELEGATION.json)
 - 逐日及逐筆驗證與來源指紋：[AUDIT.json](AUDIT.json)
 - 研究結論：[REPORT.md](REPORT.md)
+
+## 驗收與終態
+
+completion_sha: adcd28f0101ec3f28c5961fd0697c846358efdf3
+completed_at_taipei: 2026-11-22T11:19:08.586256+08:00
+source_ci_run: 44979811208
+source_ci_url: https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44979811208
+source_ci_conclusion: success
+source_ci_receipt_sha256: 4cc6f65ebb21d78af44110063b5d1f3ceb351110543b89d432494e7cca7a69d2
+research_holdout_2026: SEALED
+acceptance: PASS_FOUR_CELLS_CAUSAL_LEDGER_REJECT_REFILL_RETAIN_ADD
+
+兩種盤中價序下，賣成後補買均使全期費後年化低於原 ADD。核回 836 日初篩與所有補買票資金時鐘，保留原 ADD。原 Writer 停止本工單寫入。

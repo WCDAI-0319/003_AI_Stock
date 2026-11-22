@@ -2,7 +2,7 @@
 
 ## 2026-11-22 003｜ADD 原賣單成交後的盤中補買
 
-工單已發布予原 C_AIStock_2。以 [STATE](../RESULTS/tw-add-native-sale-refill-20261122/STATE.md) 與 [TASK](../RESULTS/tw-add-native-sale-refill-20261122/TASK.md) 核對 C2 的受理與成果。 [固定 INPUT](../RESULTS/tw-add-native-sale-refill-20261122/INPUT.md)
+原 C_AIStock_2 已結案並停止寫入。核實 836 日候選篩選與逐筆補買。OHLC／OLHC 的補買費後 CAGR 均較原版低，保留原 ADD。 [研究報告](../RESULTS/tw-add-native-sale-refill-20261122/REPORT.md) · [TASK](../RESULTS/tw-add-native-sale-refill-20261122/TASK.md) · [STATE](../RESULTS/tw-add-native-sale-refill-20261122/STATE.md) · 來源 adcd28f [CI 44979811208](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/44979811208) 通過。
 
 ## 2026-11-21 003 高投報版整體換股和買力分配
 
