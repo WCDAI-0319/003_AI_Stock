@@ -6,7 +6,7 @@
 
 ## 2026-11-22 003｜從試跑首日改用 ADD；開放 2026 固定候選對照
 
-使用者更正全期試跑口徑。由 11/05 收盤空倉、100 萬元起步，第一日 11/06 及以後的委託和日結皆須用定版 ADD／011。原 21:00 排程已更新並核回同一 ID、時刻、截止日；11/22 即時呼叫由服務交回當前對話執行。正式工作簿最新讀回為 11/20 的 193 v18，正式原檔及接續包在本次歷史重建嘗試的傳輸階段遭拒。全期 ADD 正式換版以同一工作簿新版本、首日與末日 ADD 狀態讀回為準。原 C2 尚無新單受理回執。[工單](../RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/TASK.md) · [固定 INPUT](../RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/INPUT.md)
+正式 v19 已讀回，同一 Library ID、11/20 NAV NT$1,037,660.40 與 11/23 零票。 [原工單](../RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/TASK.md) · [來源與回讀](../RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/REPORT.md) · [來源 CI](https://github.com/WCDAI-0319/003_AI_Stock/actions/runs/45037333089)。
 
 協調人已算完 2026-01-02 至 11-20 的 213 個交易日。[績效、逐日淨值及交叉核對](../RESULTS/tw-add-full-paper-restatement-and-2026-pk-20261122/COORDINATOR_CHECKPOINT.md)。同一 011 成交條件與 100 萬元空倉下，ADD +81.31%、新訊號優先 +51.14%、原順位及釋出未用預留 +49.63%、0050 +29.79%。ADD 回撤 −39.83%。原 193 每日 15 票另列。用已曝光 2026 做費後比較，不重選模型參數。本段更新取代下方「先結算 193」的舊切換安排。
 
