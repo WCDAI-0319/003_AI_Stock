@@ -250,3 +250,8 @@ X_local由個股安全作用域放寬額外退出確認，歷史有支持；消�
 ## 已完成增量的歷史入口
 
 10/18–19 X_local、消融、路徑、25bps、X_local_3、H2及固定面板覆蓋，各自REPORT／TASK／source CI由[單一索引](../RESULTS/RESEARCH_INDEX.md)導航；完整當時規劃敘事見[整理前Roadmap](https://github.com/WCDAI-0319/003_AI_Stock/blob/82c24908371163a77598b98e4dd1c88963d2f6ed/CENTRAL/ROADMAP.md)。原任務歷史與未驗／UNKNOWN不改寫，已完成限定分支不等於全階段完成。
+
+
+## AI Center research coordination reference — 2026-12-23
+
+Current project coordination references the authorized private AI Center roadmap. Existing public roadmap and historical research records remain available. Access to the current internal project pointer is restricted to authorized collaborators: https://github.com/WCDAI-0319/000_AICenter/blob/main/docs/003-CURRENT-ROADMAP-POINTER.md
